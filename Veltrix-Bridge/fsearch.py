@@ -9,6 +9,7 @@
 """
 import argparse
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -85,6 +86,30 @@ def search(query, kind=None, limit=20):
     return {'query': query, 'kind': kind or 'all', 'count': len(results), 'results': results}
 
 
+def semantic(query, limit=10, ai='claude'):
+    """语义重排：grep 取候选 → AI 按相关性排序（只对本机候选，不外发文件内容）。"""
+    import ai_hub
+    candidates = search(query, None, 30)['results']
+    if not candidates:
+        return {'query': query, 'count': 0, 'results': [], 'note': '无候选'}
+    listing = '\n'.join('%d. [%s] %s: %s' % (i, c['kind'], c['source'].split('/')[-1], (c['text'] or '')[:100])
+                         for i, c in enumerate(candidates))
+    prompt = ('按与查询「%s」的相关性给下列代码/日志搜索结果排序，只输出 JSON 数组（元素是序号，'
+              '最相关在前，最多 %d 个）。\n%s' % (query, limit, listing))
+    task = ai_hub.new_adapter_task(ai, prompt, [], mode='read-only', timeout=120)
+    result = ai_hub.run_adapter_task(task)
+    ranked = []
+    try:
+        import json as _json
+        match = re.search(r'\[.*?\]', result.get('output') or '', re.S)
+        order = _json.loads(match.group(0)) if match else []
+        ranked = [candidates[i] for i in order if isinstance(i, int) and 0 <= i < len(candidates)][:limit]
+    except (ValueError, TypeError):
+        ranked = candidates[:limit]
+    return {'query': query, 'count': len(ranked), 'results': ranked,
+            'provider': result.get('provider'), 'note': 'AI 语义重排（候选来自本地 grep）'}
+
+
 def stats():
     path = STORE / 'index.json'
     if not path.is_file():
@@ -102,6 +127,7 @@ def main(argv=None):
     se.add_argument('--query', required=True)
     se.add_argument('--kind', choices=('code', 'log', 'report', 'project'))
     se.add_argument('--limit', type=int, default=20)
+    se.add_argument('--semantic', action='store_true')
     a = parser.parse_args(argv)
     if a.action == 'index':
         print(json.dumps(index(), ensure_ascii=False, indent=2))
@@ -110,7 +136,10 @@ def main(argv=None):
         print(json.dumps(stats(), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'search':
-        print(json.dumps(search(a.query, a.kind, a.limit), ensure_ascii=False, indent=2))
+        if a.semantic:
+            print(json.dumps(semantic(a.query, a.limit), ensure_ascii=False, indent=2))
+        else:
+            print(json.dumps(search(a.query, a.kind, a.limit), ensure_ascii=False, indent=2))
         return 0
 
 
