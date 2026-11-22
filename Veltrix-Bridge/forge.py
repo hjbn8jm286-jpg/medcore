@@ -81,7 +81,7 @@ def _extract_json(text):
         return None
 
 
-def run(objective, ai='deepseek', max_turns=6, timeout=120):
+def run(objective, ai='claude', max_turns=6, timeout=120):
     ctx = search_mod.context(objective[:60], str(BASE))
     context_text = json.dumps({'symbols': ctx['symbols'][:5], 'files': ctx['files'][:5],
                                'memory': ctx['memory'][:5]}, ensure_ascii=False)[:2500]
@@ -140,7 +140,7 @@ def main(argv=None):
     sub = parser.add_subparsers(dest='action', required=True)
     run_p = sub.add_parser('run')
     run_p.add_argument('--objective', required=True)
-    run_p.add_argument('--ai', default='deepseek')
+    run_p.add_argument('--ai', default='claude')
     run_p.add_argument('--max-turns', type=int, default=6)
     run_p.add_argument('--timeout', type=int, default=120)
     a = parser.parse_args(argv)

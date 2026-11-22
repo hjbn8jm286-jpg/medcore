@@ -54,7 +54,7 @@ LOW_RISK = {
 TOOL_WHITELIST = {
     'codex': {'Read', 'Glob', 'Grep', 'Edit', 'Write', 'Bash', 'apply_patch'},
     'deepseek': {'Read', 'Glob', 'Grep'},
-    'claude': {'Read', 'Glob', 'Grep'},
+    'claude': {'Read', 'Glob', 'Grep', 'search'},
     'user': {'*'},
 }
 
