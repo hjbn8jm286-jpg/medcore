@@ -17,7 +17,16 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE))
 
-DB = Path.home() / 'Documents/ChatGPT/MedCore/Sources/MedCoreCore/BundledContent/AnatomyApplied.sqlite'
+APP_DATA = Path.home() / 'Library/Containers/app.medcore.mac/Data/Library/Application Support/MedCore'
+BUNDLED = Path.home() / 'Documents/ChatGPT/MedCore/Sources/MedCoreCore/BundledContent/AnatomyApplied.sqlite'
+
+
+def discover():
+    """自动发现题库：优先 App 容器里的 package-*.sqlite，兜底 BundledContent。"""
+    packages = sorted(APP_DATA.glob('package-*.sqlite')) if APP_DATA.is_dir() else []
+    if packages:
+        return packages
+    return [BUNDLED] if BUNDLED.is_file() else []
 STORE = Path.home() / 'Veltrix-Workspace' / 'medcore' / 'index.json'
 
 
@@ -26,27 +35,37 @@ def now():
 
 
 def index(db=None):
-    source = Path(db) if db else DB
-    if not source.is_file():
-        raise ValueError('未找到 MedCore 数据库：' + str(source))
-    con = sqlite3.connect(str(source))
-    con.row_factory = sqlite3.Row
+    sources = [Path(db)] if db else discover()
+    if not sources:
+        raise ValueError('未找到 MedCore 题库（容器或 BundledContent）')
     rows = []
-    for row in con.execute('SELECT * FROM questions'):
-        item = {key: row[key] for key in row.keys()}
+    per_source = []
+    for source in sources:
         try:
-            item['options_list'] = json.loads(item.get('options') or '[]')
-        except (ValueError, TypeError):
-            item['options_list'] = []
-        rows.append(item)
-    con.close()
+            con = sqlite3.connect('file:%s?mode=ro' % source, uri=True)
+            con.row_factory = sqlite3.Row
+            count = 0
+            for row in con.execute('SELECT * FROM questions'):
+                item = {key: row[key] for key in row.keys()}
+                item['package'] = source.name
+                try:
+                    item['options_list'] = json.loads(item.get('options') or '[]')
+                except (ValueError, TypeError):
+                    item['options_list'] = []
+                rows.append(item)
+                count += 1
+            con.close()
+            per_source.append({'package': source.name[:40], 'questions': count})
+        except sqlite3.Error as exc:
+            per_source.append({'package': source.name[:40], 'error': str(exc)[:80]})
     STORE.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
-    doc = {'updated_at': now(), 'source': str(source), 'count': len(rows), 'questions': rows}
+    doc = {'updated_at': now(), 'sources': per_source, 'count': len(rows), 'questions': rows}
     STORE.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding='utf-8')
     books = {}
     for row in rows:
         books[row.get('textbook')] = books.get(row.get('textbook'), 0) + 1
-    return {'count': len(rows), 'textbooks': books, 'path': str(STORE)}
+    return {'count': len(rows), 'packages': len(per_source), 'textbooks': books,
+            'path': str(STORE)}
 
 
 def _load():
