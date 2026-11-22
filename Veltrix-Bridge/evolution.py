@@ -107,7 +107,7 @@ def run(lab, test_command='python3 -m py_compile $(git -C . ls-files "*.py")'):
     lab['steps']['analyze'] = {'status': analysis['status'], 'output': analysis['output'][:4000],
                                'error': analysis['error'], 'provider': analysis['provider']}
     # 1.5) 实现（Codex 主力；额度耗尽→DeepSeek；workspace-write 于隔离 worktree）
-    implement = run_ai('codex', '实现改进（直接改写文件）：' + lab['goal'], files,
+    implement = run_ai('codex', '直接修改工作区文件实现以下改进，必须实际写入文件（不要只输出方案）：' + lab['goal'], files,
                        mode='workspace-write', timeout=300, project=repo)
     lab['steps']['implement'] = {'status': implement['status'],
                                  'provider': implement['provider'],
@@ -125,10 +125,20 @@ def run(lab, test_command='python3 -m py_compile $(git -C . ls-files "*.py")'):
     lab['steps']['test'] = {'status': 'completed' if test.returncode == 0 else 'failed',
                             'exit_code': test.returncode,
                             'output': (test.stdout + test.stderr)[-3000:]}
-    # 4) 对比（修改前后 diff 统计）
+    # 4) 对比（实验室分支 + 实现 worktree 的 diff）
     diff = git(repo, 'diff', '--stat')
-    lab['steps']['compare'] = {'diff_stat': diff.stdout[-2000:] or '（暂无改动）',
-                               'changed_files': len(diff.stdout.splitlines())}
+    worktree = lab['steps']['implement'].get('worktree')
+    wt_diff = ''
+    if worktree and Path(worktree).is_dir():
+        wt = subprocess.run(['git', '-C', str(worktree), 'diff', '--stat'],
+                            capture_output=True, text=True)
+        wt_diff = wt.stdout.strip()
+    combined = (diff.stdout.strip() + '\n' + wt_diff).strip()
+    lab['steps']['compare'] = {
+        'diff_stat': diff.stdout.strip() or '（实验室分支暂无改动）',
+        'worktree_diff_stat': wt_diff or '（worktree 暂无改动）',
+        'changed_files': len([line for line in combined.splitlines() if line.strip()]),
+    }
     # 5) 候选与验收（不自动部署）
     accepted = (lab['steps']['analyze']['status'] == 'completed'
                 and lab['steps']['test']['status'] == 'completed')
@@ -141,6 +151,7 @@ def run(lab, test_command='python3 -m py_compile $(git -C . ls-files "*.py")'):
         'review': lab['steps']['review']['status'],
         'test': lab['steps']['test']['status'],
         'diff_stat': lab['steps']['compare']['diff_stat'],
+        'worktree_diff_stat': lab['steps']['compare']['worktree_diff_stat'],
         'accepted': accepted,
         'note': '候选版本未部署；部署需 approve。实现改动在隔离 worktree 分支，合并需人工/审批。',
     }
