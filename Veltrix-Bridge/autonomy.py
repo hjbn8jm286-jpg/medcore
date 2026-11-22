@@ -156,7 +156,15 @@ def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True, auto=Fals
                       'text': (result.get('output') or '')[:600]}
         except (OSError, ValueError) as exc:
             review = {'error': str(exc)[:120]}
-    trace['steps'].append({'step': 'learn', 'summary': summary, 'review': review})
+    # 同步到 Notion（尽力而为，失败不影响闭环结论）
+    notion_state = None
+    try:
+        import notion
+        notion_state = notion.push('veltrix/autonomy', limit=1)
+    except (ImportError, OSError, ValueError) as exc:
+        notion_state = {'error': str(exc)[:100]}
+    trace['steps'].append({'step': 'learn', 'summary': summary, 'review': review,
+                           'notion': notion_state})
 
     trace['elapsed_seconds'] = round(time.time() - started, 1)
     trace['finished_at'] = now()
