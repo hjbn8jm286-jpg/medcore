@@ -53,8 +53,9 @@ LOW_RISK = {
 # AI 工具调用白名单：写凭据/提权类工具默认全部禁止
 TOOL_WHITELIST = {
     'codex': {'Read', 'Glob', 'Grep', 'Edit', 'Write', 'Bash', 'apply_patch'},
-    'deepseek': {'Read', 'Glob', 'Grep'},
-    'claude': {'Read', 'Glob', 'Grep', 'search'},
+    'claude': {'Read', 'Glob', 'Grep', 'search', 'desktop_launch', 'desktop_stop'},
+    'deepseek': {'Read', 'Glob', 'Grep', 'desktop_launch'},
+    'codex': {'Read', 'Glob', 'Grep', 'Edit', 'Write', 'Bash', 'apply_patch', 'desktop_launch', 'desktop_stop'},
     'user': {'*'},
 }
 
