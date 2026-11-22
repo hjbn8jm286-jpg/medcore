@@ -45,6 +45,16 @@ INTENTS = {
     'build': {'ai': 'codex', 'fallback': 'deepseek', 'systems': ['fedora', 'opensuse', 'mac']},
     'test': {'ai': None, 'fallback': None, 'systems': ['opensuse', 'fedora', 'mac']},
     'diagnose': {'ai': None, 'fallback': None, 'systems': ['arch', 'opensuse', 'fedora', 'mac']},
+    'netcheck': {'ai': None, 'fallback': None, 'systems': ['arch', 'opensuse', 'fedora', 'mac']},
+    'logcheck': {'ai': None, 'fallback': None, 'systems': ['arch', 'opensuse', 'fedora', 'mac']},
+    'archive': {'ai': None, 'fallback': None, 'systems': ['arch', 'opensuse', 'fedora', 'mac']},
+}
+
+SHELL_COMMANDS = {
+    'diagnose': "uname -sm; free -m | head -2; df -h / | tail -1",
+    'netcheck': "ss -tln 2>/dev/null | head -10; ip -4 addr show 2>/dev/null | grep inet | head -5",
+    'logcheck': "journalctl -n 20 --no-pager 2>/dev/null | tail -20 || dmesg 2>/dev/null | tail -20",
+    'archive': "tar --version 2>/dev/null | head -1; df -h /tmp 2>/dev/null | tail -1",
 }
 
 INTENT_WORDS = [
@@ -55,6 +65,9 @@ INTENT_WORDS = [
     ('build', ('构建', '编译', 'build', '打包', '安装依赖')),
     ('test', ('测试', '验证', 'test', '回归', '验收')),
     ('diagnose', ('巡检', '健康检查', '系统状态', '磁盘', '内存', '网络状态')),
+    ('netcheck', ('网络连通', '连通性', '端口检查', '监听端口', '端口')),
+    ('logcheck', ('日志巡检', '系统日志', 'journalctl', 'dmesg')),
+    ('archive', ('归档', '打包', '压缩')),
 ]
 
 # 高风险关键词：仅做「需要明确授权」的标记，不自动执行、不假装已批准
@@ -165,6 +178,12 @@ def parse_goal(goal):
         chain += ['build', 'test']
     elif 'diagnose' in intents:
         chain += ['diagnose']
+    elif 'netcheck' in intents:
+        chain += ['netcheck']
+    elif 'logcheck' in intents:
+        chain += ['logcheck']
+    elif 'archive' in intents:
+        chain += ['archive']
     else:
         chain += ['analyze', 'test']
     steps = []
@@ -278,11 +297,11 @@ def run_cognitive_plan(plan, test_command='true', timeout=300, parallelism=2, ap
         if step['intent'] == 'test' and not step.get('ai'):
             sched_steps.append({'key': step['key'], 'kind': 'command',
                                 'command': test_command, 'needs': step['needs']})
-        elif step['intent'] == 'diagnose' and not step.get('ai'):
+        elif step['intent'] in SHELL_COMMANDS and not step.get('ai'):
             nodes = Path(__file__).resolve().parent / 'nodes.py'
-            diag = "uname -sm; free -m | head -2; df -h / | tail -1"
             command = (sys.executable + ' ' + str(nodes) + ' exec --node '
-                       + str(step.get('system') or 'mac') + " --command '" + diag + "'")
+                       + str(step.get('system') or 'mac') + " --command '"
+                       + SHELL_COMMANDS[step['intent']] + "'")
             sched_steps.append({'key': step['key'], 'kind': 'command',
                                 'command': command, 'needs': step['needs']})
         else:
