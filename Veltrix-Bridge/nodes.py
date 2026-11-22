@@ -91,6 +91,17 @@ def discover(client=None):
     return nodes
 
 
+def adapt_command(node, command):
+    """统一 shell 适配：Windows 用 PowerShell 语法，Unix 原样返回。"""
+    if node != 'windows':
+        return command
+    adapted = command
+    adapted = adapted.replace(' && ', '; ').replace('||', ';')
+    adapted = adapted.replace('python3 ', 'python ')
+    adapted = adapted.replace('shasum -a 256', 'Get-FileHash -Algorithm SHA256')
+    return adapted
+
+
 def target_online(client, node):
     """提交前检查目标在线；离线立即失败，不无限排队。"""
     if node == 'mac':

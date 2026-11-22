@@ -132,16 +132,16 @@ def pressure():
     else:
         free_note = '内存空闲 %d%%' % free
         if free < 10:
-            score += 2
+            score += 3
         elif free < 25:
             score += 1
     if swap_pct is None:
         swap_note = '无法读取 swap'
     else:
         swap_note = 'swap 已用 %.0f%%' % swap_pct
-        if swap_pct > 75:
-            score += 3
-        elif swap_pct > 50:
+        if swap_pct > 90:
+            score += 2
+        elif swap_pct > 75:
             score += 1
     if score >= 3:
         level, parallelism = 'critical', 1

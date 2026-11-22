@@ -140,7 +140,7 @@ def _run(name, command, nodes_list=None, timeout=180):
             results.append({'node': node, 'status': 'failed', 'exit': 1, 'output': err})
             continue
         if node == 'windows':
-            win_cmd = command.replace('python3', 'python').replace(' && ', '; ')
+            win_cmd = nodes.adapt_command('windows', command)
             remote = 'Set-Location "C:/Users/dangzihao/factory-%s"; %s' % (name, win_cmd)
             result = nodes.exec_command('windows', remote, timeout=timeout)
             results.append({'node': node, 'status': result['status'], 'exit': result.get('exit_code'),

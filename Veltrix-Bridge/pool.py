@@ -135,8 +135,25 @@ def start(node, apply=False):
                 'reason': '内存压力 critical，暂不启动'}
     subprocess.run(['open', str(utm)], capture_output=True)
     time.sleep(2)
-    clicked = _click_button('运行')
-    return {'node': node, 'action': 'start', 'clicked': clicked, 'ok': clicked == 'clicked'}
+    # 优先 AppleScript 直接启动（已验证对已停 VM 可靠）；点击法仅作兜底
+    applescript = subprocess.run(['osascript', '-e',
+                                  'tell application "UTM" to start virtual machine "%s"' % name],
+                                 capture_output=True, text=True, timeout=60)
+    applescript_ok = applescript.returncode == 0
+    if not applescript_ok:
+        clicked = _click_button('运行')
+        return {'node': node, 'action': 'start', 'method': 'click', 'clicked': clicked,
+                'ok': clicked == 'clicked', 'applescript_error': (applescript.stderr or '')[:120]}
+    # 等待 VM 真正可达（最多 120 秒）
+    for _ in range(12):
+        time.sleep(10)
+        probe = subprocess.run(['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=6', node, 'echo POOL_OK'],
+                               capture_output=True, text=True, timeout=30)
+        if 'POOL_OK' in (probe.stdout or ''):
+            return {'node': node, 'action': 'start', 'method': 'applescript',
+                    'ok': True, 'reachable': True}
+    return {'node': node, 'action': 'start', 'method': 'applescript', 'ok': False,
+            'reachable': False, 'reason': '启动命令已发，120 秒内未通过 SSH 验证'}
 
 
 def stop(node, apply=False, approved=False):
