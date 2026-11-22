@@ -1,0 +1,82 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:39",
+    "effectiveContentHash": "6b4a7033911b704e918825cac4bae81c7eb8f48440426ab194ff7edd53d9288d",
+    "level": 1,
+    "reason": "脑室扩张仅为背景，直接回忆侧脑室与第三脑室之间的孔。",
+    "confidence": "high",
+    "basis": "A；第三到第四才经过中脑水管。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:43",
+    "effectiveContentHash": "b576558f2523adaff54bcf1df1bff7d1635a2adc7abc59e990b21c34adac6f44",
+    "level": 2,
+    "reason": "将成人脊髓终止高度与仍存在的下腰部蛛网膜下隙及马尾联系起来，解释教材给定的位置。",
+    "confidence": "medium",
+    "basis": "B；不是给未提示的具体病例选择操作入路，也不声称没有血管或马尾。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:49",
+    "effectiveContentHash": "04127036149bc0096ab4a39f216595d00907e2679442d3a96722a5ebe30fe0fb",
+    "level": 2,
+    "reason": "辨析薄束承载来自较低节段纤维、楔束随上段传入加入，解释题面已见的后索组合。",
+    "confidence": "medium",
+    "basis": "A；胸段并非一概没有楔束；观察限定到较低胸段，建议题面补“下胸段”。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:29",
+    "effectiveContentHash": "60eaa0562fde402ca673893bc2cd12ff5a23fb8eaae6f2900003134eb4784fef",
+    "level": null,
+    "reason": "原稿无解析；E 将典型静脉较粗说反，但B“管腔内有静脉瓣”也可被读为普遍性质，很多静脉并无瓣，无法在不补限定的条件下保证唯一错误。",
+    "confidence": "hold",
+    "basis": "现键E；建议B改为“许多静脉，尤其四肢静脉有瓣”，E相应加“一般”，并补该版解析。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:30",
+    "effectiveContentHash": "b8848822b133f1134a808a4fa9b534f4308ad75bd37960127557a07f75989581",
+    "level": 1,
+    "reason": "直接回忆静脉角由同侧颈内与锁骨下静脉汇合而成。",
+    "confidence": "high",
+    "basis": "C；并非两条头臂静脉会合处。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:31",
+    "effectiveContentHash": "4e6fddadebe5df36525738dc0b1ebac0cee1322895532dd7a0d16523f7852c83",
+    "level": 2,
+    "reason": "区分汇成上腔静脉的直接组成与其更上一级的汇入关系。",
+    "confidence": "high",
+    "basis": "A；左右头臂先形成，后汇成上腔静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:32",
+    "effectiveContentHash": "a0884b5f9207751d168ee673e86c9c994c6ab2b5d9d54c7eb2a6e2ba9422fbcd",
+    "level": 2,
+    "reason": "区分肝静脉的直接回流与肝门静脉系统的间接路径。",
+    "confidence": "high",
+    "basis": "C；题面“直接”排除肝门、脾、肠系膜静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:33",
+    "effectiveContentHash": "90c419a8c8608671c7cc55a39eda023e3765e427a791c7d4f6736a86913cd6ed",
+    "level": 1,
+    "reason": "直接回忆题干已给侧别的常见静脉汇入点。",
+    "confidence": "high",
+    "basis": "A，左肾静脉；右侧通常入下腔静脉，题面不要求再判另一侧。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:34",
+    "effectiveContentHash": "0a6fe07a78689513eb1eb7c8088506093051a493e0aae7cadc8a6fc06e8b3ab1",
+    "level": 2,
+    "reason": "按收缩期的流向区分开放的肺动脉瓣与负责防返流的三尖瓣。",
+    "confidence": "high",
+    "basis": "B；不把两枚参与整体单向流的瓣当成同一时相都阻止回流。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:35",
+    "effectiveContentHash": "353a0ae0b1bf217ee310e92bab4ecef34d367fa69376ca756a39586ff81f3d9e",
+    "level": 1,
+    "reason": "由教材固定结构归属直接排除右室动脉圆锥。",
+    "confidence": "high",
+    "basis": "B；其余可见于左心室及其口部。"
+  }
+]

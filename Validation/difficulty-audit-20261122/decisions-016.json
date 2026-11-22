@@ -1,0 +1,1335 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:595",
+    "effectiveContentHash": "ade5fb649287b1e5ba8b9b6a5e68b98948fcf888dab68ee8ec0b73e2f00d6858",
+    "level": 1,
+    "reason": "直接回忆右冠两结支营养两结的典型事实。",
+    "confidence": "high",
+    "basis": "第六版心的动脉：右冠状动脉。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:51",
+    "effectiveContentHash": "c0770a99409c41a13be20e4665bd8d9ca183186b66dad08f360200cd57cb5e80",
+    "level": 2,
+    "reason": "区分脑膜和脑实质供血；上颌动脉经脑膜中动脉，颈内和椎动脉也是颅内来源。",
+    "confidence": "medium",
+    "basis": "第六版上颌动脉的脑膜中动脉及脑的动脉；原题缺解析，题面用“颅内”非“脑实质”。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "上颌动脉、棘孔及脑的动脉段互证B/C/D，问题不是只问脑实质。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:596",
+    "effectiveContentHash": "87323d91187afac28bcdad275c9518fbb4a1b70f9f0067834cf74a2ccbf16ee7",
+    "level": 1,
+    "reason": "根据教材的供区直接认出前室间支。",
+    "confidence": "high",
+    "basis": "第六版心的动脉：左冠状动脉及前室间支。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:52",
+    "effectiveContentHash": "7eb4fe4c8d474d26ea6cbe678f7f86e044b5b1475b0e07e1ca17b63a529bd232",
+    "level": 2,
+    "reason": "区分肺循环的血管方向与血液氧合性质，并排除肺组织营养供血的混淆。",
+    "confidence": "high",
+    "basis": "第六版肺循环、支气管动脉。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:597",
+    "effectiveContentHash": "0fddb8be57526b23f81a986e59c9cb5df706b01ed386a0a90ebb88063e049634",
+    "level": 1,
+    "reason": "直接回忆股动脉触诊的体表位置。",
+    "confidence": "high",
+    "basis": "第六版股动脉体表投影与摸脉点。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:53",
+    "effectiveContentHash": "530731fa754c2c8a77941295babd836c17a5a12baf599518ee93daf7859c0429",
+    "level": 2,
+    "reason": "区分属支与是否直接汇入；肠系膜下静脉可经脾静脉。",
+    "confidence": "medium",
+    "basis": "第六版肝门静脉及其属支列出肠系膜下静脉，同时明确它注入脾静脉；题未限定直接。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版第148页列其为属支且说明间接入流。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:598",
+    "effectiveContentHash": "be20f433c18051f450d96f771b7db09361835f60cd496d050673c9c332be3013",
+    "level": 3,
+    "reason": "由头臂干起始部异常联系其两支，再落到右头颈与右上肢的共同供区。",
+    "confidence": "high",
+    "basis": "第六版主动脉弓、右颈总动脉及右锁骨下动脉。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:54",
+    "effectiveContentHash": "3ed6623826e26a5bd328c6bf03db980920276a2f7b00922db34edefa8b12fc9d",
+    "level": null,
+    "reason": "题干未界定“相关”是否包括间接交通，椎静脉丛仅有总图标注。",
+    "confidence": "hold",
+    "basis": "第149页图6-49及其后三条主要侧支各段。",
+    "officialBefore": 4,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "第149页图6-49及正文仅无歧义支持食管、直肠、脐周；缺原解析支持D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:600",
+    "effectiveContentHash": "3b8a38b5d00200a314b4062b48372f816eda50464169b4848c57e0d03e7824f5",
+    "level": 1,
+    "reason": "直接回忆锁骨下动脉哪一支经过横突孔。",
+    "confidence": "high",
+    "basis": "第六版椎动脉。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:55",
+    "effectiveContentHash": "c8b914978a7bf43080c69f681e26b25da120d21e83ae0a3359c4dab51f0c79f4",
+    "level": 2,
+    "reason": "比较性腺和肾上腺静脉左右两组直接或间接注入下腔静脉的区别。",
+    "confidence": "high",
+    "basis": "第147–148页下腔静脉脏支。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:602",
+    "effectiveContentHash": "6435157afd0a7a92af9356a043927bf762c4e5f6a8c791621a888cf6bc13fbe5",
+    "level": 1,
+    "reason": "直接回忆头静脉经三角肌胸大肌间沟即可唯一选C。",
+    "confidence": "medium",
+    "basis": "第六版上肢静脉：头静脉。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版上肢静脉段同一条目还给腋或锁骨下静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:56",
+    "effectiveContentHash": "9084e6ee61090406501114e67a1b91fe8e165216c132dcbb4dfc57e3d23392f4",
+    "level": 2,
+    "reason": "按上下肢和浅深两项分类区分易混静脉，选AC。",
+    "confidence": "high",
+    "basis": "第六版上、下肢浅静脉。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:603",
+    "effectiveContentHash": "35175194dc24fea25f9d3651e89e16b9b28ab4135331c25032ed47cee7213486",
+    "level": 1,
+    "reason": "直接回忆腹主动脉分叉的L4椎体平面。",
+    "confidence": "high",
+    "basis": "第六版降主动脉和髂总动脉；更确切为L4下缘。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:57",
+    "effectiveContentHash": "cc4e2fe23e0e9b25c1ba55b5ad114eacbf99a5bc909cc03b8c546af486240b5c",
+    "level": 2,
+    "reason": "辨别主动脉弓的三个直接分支，与头臂干的右侧次级分支区分。",
+    "confidence": "high",
+    "basis": "第130–131页主动脉弓、头臂干。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:604",
+    "effectiveContentHash": "fb3435284848edb4296ec4c403ae6a66f29105ae884706fa083747b18078aeac",
+    "level": 1,
+    "reason": "直接回忆颈干来自颈外侧深淋巴结输出管。",
+    "confidence": "high",
+    "basis": "第六版头颈部淋巴管及淋巴结。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:58",
+    "effectiveContentHash": "9e210786577ccc984d83b49d5b39af48285e9655b11daa2ec9a18ed86a415e25",
+    "level": 2,
+    "reason": "区分上、下肠系膜动脉，并认出胰受其胰十二指肠下动脉部分供血。",
+    "confidence": "high",
+    "basis": "第六版肠系膜上动脉及其空肠支、胰十二指肠下动脉；“受供血”不要求全部或唯一供血。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:605",
+    "effectiveContentHash": "e565e1905127b5be9c0b21f52fe7582e7dc0b493c4ec57166366cada461971de",
+    "level": 1,
+    "reason": "直接识别肠干三组淋巴结输出管的固定来源。",
+    "confidence": "high",
+    "basis": "第六版腹部淋巴结、肠干。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:59",
+    "effectiveContentHash": "dd7e4832aedf4533b79e558931950bbc8b2f704f4338d523bde4f2d432810bae",
+    "level": null,
+    "reason": "现键另要求选心尖，教材明确逐项支持前四项；绕过心尖不能直接当成评分依据。",
+    "confidence": "hold",
+    "basis": "第六版心的动脉左冠条明确前四项；结合心尖主要为左室与前室间支绕心尖，支持E；原题缺解析。",
+    "officialBefore": 4,
+    "reviewerLevels": [
+      2,
+      null
+    ],
+    "adjudicated": true,
+    "review": "左冠条与心尖形态可解释此项为什么可能成立，但没有可核的独立供血说明，且原无解析。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:606",
+    "effectiveContentHash": "0013dc5df1dad3198e9ab1d9792ca6ef334eeb1aed38dd817f1aaed77c54a666",
+    "level": 1,
+    "reason": "直接回忆房间隔右心房面下部的卵圆窝。",
+    "confidence": "high",
+    "basis": "第六版右心房：房间隔及卵圆窝。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:60",
+    "effectiveContentHash": "524fc91f9b8aef999ac588838bb294959a3bbdb3d8726d9d8e21dd4ecae2db9e",
+    "level": 2,
+    "reason": "区分包裹心的外层纤维心包与分两层的浆膜心包。",
+    "confidence": "medium",
+    "basis": "第六版心包，D的原文概略能够成立；解析建议另精确写出大血管根部并不是当前题面。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版心包段描述纤维囊包裹心与大血管根部；D未排除血管根部。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:607",
+    "effectiveContentHash": "057e12dd97e1b1ea6b02c7d634c8f223080d310ff59e5653f3a47323e5d1f697",
+    "level": 1,
+    "reason": "直接回忆颈动脉结节为第6颈椎横突前结节。",
+    "confidence": "high",
+    "basis": "解剖6版颈总动脉段及颈椎标志，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:61",
+    "effectiveContentHash": "d24084f508cbe7c34558e7af7d67e346a2aa992261218fe534a5a500cbae4953",
+    "level": 2,
+    "reason": "区分直接关瓣与腱索协助约束瓣叶的机制，排除卵圆窝和冠状窦。",
+    "confidence": "high",
+    "basis": "解剖6版第123–125页瓣膜复合体及动脉瓣，完整ACD；腱索参与而非独立阀门。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:608",
+    "effectiveContentHash": "cc2cab7cc45e356bc76a10d8725ad1c4bd8ae0c74e79eded53931d206cbd6f0c",
+    "level": 1,
+    "reason": "直接识记腓动脉的母支是胫后动脉。",
+    "confidence": "high",
+    "basis": "解剖6版下肢动脉腓动脉段，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:62",
+    "effectiveContentHash": "a1d158b11282d42e09d662fb802f4f7a4819b15ab937b97fc3c26ce6fff0cf0f",
+    "level": 2,
+    "reason": "区分胸导管末端接受的左颈与左锁骨下干、经乳糜池汇入的肠干与右腰干，排除右颈干。",
+    "confidence": "high",
+    "basis": "解剖6版第152页胸导管及乳糜池，ACDE；“收集”不限直接末端汇入口。",
+    "officialBefore": 4,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:609",
+    "effectiveContentHash": "bed6d6aa7c7d38f04e7359917346c9da1160bd091e9ddfcfefe7c066ea367101",
+    "level": 1,
+    "reason": "回忆睾丸动脉直接发自腹主动脉。",
+    "confidence": "high",
+    "basis": "解剖6版腹主动脉成对脏支段，C；不是邻近肾动脉的一支。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:63",
+    "effectiveContentHash": "54ccd70f91441735b57aa3a60bb17982f13ffaa2fa92b2493fcebaefa92e18f9",
+    "level": 2,
+    "reason": "区分胸导管收集的双下肢、盆腹和左胸，与不在范围的右上肢。",
+    "confidence": "high",
+    "basis": "解剖6版第152页胸导管，ABCE。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:610",
+    "effectiveContentHash": "0a4ce4b9fbc351c74f0151ced45ee481eabb9c4586542591d9fddf58fa458828",
+    "level": 1,
+    "reason": "直接回忆冠状窦口位于下腔静脉口与右房室口之间。",
+    "confidence": "high",
+    "basis": "解剖6版第123页右心房段，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:64",
+    "effectiveContentHash": "2fc37332941a4a6bb67783e45a09c700e41791ec7b85aa0d159938519916c690",
+    "level": 2,
+    "reason": "对照颈外动脉四支和甲状颈干来源的甲状腺下动脉。",
+    "confidence": "high",
+    "basis": "解剖6版颈外动脉及锁骨下动脉段，ACDE。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:611",
+    "effectiveContentHash": "68315d076add2effefc172f45d06f794330c78f94b02a6b97fb2aaba2cbbf14c",
+    "level": 3,
+    "reason": "将已知的膜部修补位置和房室传导异常映射到正经过此段的房室束。",
+    "confidence": "high",
+    "basis": "解剖6版第128页房室束，B；单一解剖定位关系，不推断并发症处置。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:65",
+    "effectiveContentHash": "7a3916a9139444684ef994f118827c5dfe9e3d8f71135ec34cb6f7b91c9f9ad4",
+    "level": 2,
+    "reason": "区分腹主动脉成对脏支与不成对肠系膜动脉。",
+    "confidence": "high",
+    "basis": "解剖6版腹主动脉脏支段，ABC。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:614",
+    "effectiveContentHash": "838085652cd1d10962158950be6ab81177e2bc1b94371a38bd81fda793792370",
+    "level": 1,
+    "reason": "直接回忆甲状腺主要由上、下甲状腺动脉供血。",
+    "confidence": "high",
+    "basis": "解剖6版甲状腺血管及颈部动脉段，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:8",
+    "effectiveContentHash": "05d8a19e1aca3b0333a079ae691b838293885a1be28dcfb77aab962d1472b4a8",
+    "level": 3,
+    "reason": "把具体前臂、手足背和头颈区域连同侧别归进胸导管范围。",
+    "confidence": "medium",
+    "basis": "解剖6版第152页胸导管，ACE；文字给全区域，不依赖缺图。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": true,
+    "review": "题干本身可完成，不依赖图像；教材导管引流范围给出基准，不需多级推理。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:792",
+    "effectiveContentHash": "9be4271363e096ef4b7f5033354702bafadf5f9505318f0f3de2943ae72e67d4",
+    "level": 2,
+    "reason": "区分两循环并行连接的关系和肺循环始终点、交换功能。",
+    "confidence": "high",
+    "basis": "解剖6版第120页体肺循环，B为唯一错误。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:795",
+    "effectiveContentHash": "161868ab32c564950a2b12f0f1ff2b6b595fe44e1db0213ca40777d861da8105",
+    "level": 2,
+    "reason": "辨明冠状沟、前后室间沟以及左右房间分界，确认前室间沟所在面和右侧延伸。",
+    "confidence": "high",
+    "basis": "解剖6版第122页心表面四条沟，A；D/E都错写左侧。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:796",
+    "effectiveContentHash": "1e038271e80299ca1fa370debeb61d33ed008cccb156849638a63600100733e0",
+    "level": 1,
+    "reason": "直接识别右心室出口为肺动脉口。",
+    "confidence": "high",
+    "basis": "解剖6版第124页右心室，B；右房室口是入口。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:797",
+    "effectiveContentHash": "f9b760a9ae3e158ea621abf75657f23ffdaa0be4ad80106283a319b8f71d9577",
+    "level": 2,
+    "reason": "按心室舒张、动脉向心室逆流方向，区分两动脉瓣与房室瓣。",
+    "confidence": "high",
+    "basis": "解剖6版第124–125页肺动脉瓣和主动脉瓣，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:798",
+    "effectiveContentHash": "82330a8bf7992be2eda84bd61402a3a85b576b779ec8d731ca92a30419588b33",
+    "level": 1,
+    "reason": "直接按既定顺序回忆窦房结、房室结、房室束、左右束支及末梢网。",
+    "confidence": "high",
+    "basis": "解剖6版第127–128页心传导系统，A；不需按病变定位反推。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:799",
+    "effectiveContentHash": "9561760016e67554f67cd0011c98cda5725e12b3c00c8e509a166002997a0b24",
+    "level": 2,
+    "reason": "区分椎动脉起源、横突孔范围、入颅孔及供区，只有枕骨大孔叙述正确。",
+    "confidence": "high",
+    "basis": "解剖6版锁骨下动脉椎动脉段，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:800",
+    "effectiveContentHash": "83b209c508e06d43e8d3557063b87cae2c6b5e90cee8ce6512e51411e6ca94bc",
+    "level": 1,
+    "reason": "直接识记胃网膜右动脉的直接母支为胃十二指肠动脉。",
+    "confidence": "high",
+    "basis": "解剖6版第137页，C；肝总动脉与腹腔干是更上游。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:801",
+    "effectiveContentHash": "a569a4e301bd6d5a259670b08edf9ced5e6bb91928dcfa42dda88bc868d13459",
+    "level": 1,
+    "reason": "直接回忆颈外静脉注入锁骨下静脉。",
+    "confidence": "high",
+    "basis": "解剖6版颈外静脉段，C；按教材正常描述。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:404",
+    "effectiveContentHash": "6d59a5c77331e7663eec260c205cfe7bcbafead09d296f0d450ff3701de769b0",
+    "level": 1,
+    "reason": "直接回忆动眼神经出脑处。",
+    "confidence": "high",
+    "basis": "B，中脑脚间窝；其他位置非动眼神经。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:443",
+    "effectiveContentHash": "0e9d8c5d7aa14a0ce31a759b2bae0b6bd7e6aa5743515e701c14a55d230900bd",
+    "level": 2,
+    "reason": "区分小脑延髓池和含马尾的终池。",
+    "confidence": "medium",
+    "basis": "配伍A/B；第1问“第四脑室孔”宜注明正中孔，解释已补足。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版脑池和脑室段；题面应指明第四脑室正中孔，现两小问仍分别唯一。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:460",
+    "effectiveContentHash": "7d6fd248a7735d13d7acac660f562a2da7ce0745b1d7494c86632fab58692b95",
+    "level": 2,
+    "reason": "辨认舌下神经的支配、出颅与核下偏斜，排除味觉和绝不偏斜。",
+    "confidence": "medium",
+    "basis": "BCD；A的“同等”“绝不”不成立；皮质输入的对侧优势宜联系颏舌肌功能，不将整个舌下核普遍当作纯单侧。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版舌下神经与皮质核束段支持，不能推为所有舌肌核上均纯单侧输入。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:650",
+    "effectiveContentHash": "d83dd2ef2fe585cd5875eee8b4bbd1b0c9ed994c7283a6a059280c73171066c5",
+    "level": 1,
+    "reason": "直接复述间隙在两层膜之间、含脑脊液和小梁的定义。",
+    "confidence": "high",
+    "basis": "蛛网膜和软膜之间，与硬膜下隙区分。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:675",
+    "effectiveContentHash": "1203115385c1fb4b80135bd7e167d671970b8682c91319c237920ab87aede011",
+    "level": 2,
+    "reason": "组织已学起点、锥体交叉和前、侧束终止关系。",
+    "confidence": "medium",
+    "basis": "第226页已核签名定位；“前角运动细胞”不要扩大成所有或大多数直接突触，终止于脊髓前角运动相关神经元更稳妥。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "第226页支持熟悉路线；不推称所有纤维与运动神经元直接接触。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:682",
+    "effectiveContentHash": "c037c485e0efab18d91bfa9ce46580740aa71b528c50786ba5b77651a4601336",
+    "level": 1,
+    "reason": "直接判断两处蛛网膜下隙是否相续。",
+    "confidence": "high",
+    "basis": "正确，经枕骨大孔。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:405",
+    "effectiveContentHash": "8957c2fe7b59fa903ac88d7499a1604658ec1cbf225482e849903aa4e051a7a0",
+    "level": 1,
+    "reason": "直接回忆咀嚼肌运动支来自三叉神经下颌支。",
+    "confidence": "high",
+    "basis": "B；面神经支配表情肌，舌下神经支配大部分舌肌。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:462",
+    "effectiveContentHash": "8ad6966d72e68ce7b634c3c59ce0b52389660591e5c2e3cbdd92df2aad52e480",
+    "level": 2,
+    "reason": "比较丘脑中继的躯干四肢与头面两组映射及中央后回部位。",
+    "confidence": "high",
+    "basis": "A/B；外侧/内侧膝状体为视听，视上核不是本题丘脑感觉中继。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:461",
+    "effectiveContentHash": "03eb64d02578905d5aae0a5800672c54f7ea51d64fc83e7a055d033e87da9003",
+    "level": 2,
+    "reason": "按成组交感和副交感神经节鉴别，排除交感的椎前腹腔神经节。",
+    "confidence": "high",
+    "basis": "ABDE；器官壁内项已明确是副交感神经节。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:674",
+    "effectiveContentHash": "faaa886114a94ef7d0bea4c6dc5f09cff07362a45e8f01db0df7838e6584a4b0",
+    "level": 1,
+    "reason": "直接复述锥体束两个分束及随意运动的定义。",
+    "confidence": "high",
+    "basis": "皮质脊髓、皮质核；经过延髓锥体非两个分束都必须满足。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:706",
+    "effectiveContentHash": "04654dd9db303a34ad79a601bb97d1045bb20e4feca238a0cc17db561fe793e6",
+    "level": 1,
+    "reason": "直接辨认胶质不能代替神经元传导，即可判合取句为假。",
+    "confidence": "medium",
+    "basis": "错误；合取句不要求否定所有胶质可能存在的电活动，仅需否定能取代神经元传导。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版神经胶质功能；无需作所有胶质均无电活动的断言。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:406",
+    "effectiveContentHash": "327c488af525f0da127fe3b7eaf64493ef669e91a1e262799e19683578e5daa5",
+    "level": 1,
+    "reason": "直接回忆前庭蜗神经经内耳门入颅。",
+    "confidence": "medium",
+    "basis": "A，内耳门并通内耳道；从脑干追踪时宜写“经何处进入内耳道”而非不明方向的入颅。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版前庭蜗神经段同样措辞，按感觉传入方向。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:463",
+    "effectiveContentHash": "91e335e39ba4c4280a7cf0ac9956e4d3dbe474dd3073fcc0aa33600fc79e3a18",
+    "level": 2,
+    "reason": "在邻近脑干地标间区分两种脑神经出脑处，避免混入出颅处。",
+    "confidence": "high",
+    "basis": "D/E，桥延沟外侧与橄榄前沟。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:477",
+    "effectiveContentHash": "ef1cccc9e24db3c87325b26366a29334cce2158f1b3ff5bd0f92a1ac8228ca68",
+    "level": 2,
+    "reason": "按前后根分别区分感觉、躯体和胸腰段内脏运动纤维，并查清脊神经节所在。",
+    "confidence": "high",
+    "basis": "ABC；不是仅背前根运动就足够排出完整键。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:91",
+    "effectiveContentHash": "a207651b555f811470e0a38c390aa0d681b61b70de29d8684cd96438b6a90bcb",
+    "level": 1,
+    "reason": "直接复述鼓索来源、纤维类型与加入舌神经的固定定义。",
+    "confidence": "high",
+    "basis": "舌前2/3味觉及下颌下、舌下腺副交感；无指定损伤机制必答。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:407",
+    "effectiveContentHash": "d1f1bf8b20b4009223249f9090fb6ffb83c7d1af6b78928c23cf2db874fcaeb8",
+    "level": 1,
+    "reason": "直接回忆IX、X、XI共同出颅孔。",
+    "confidence": "high",
+    "basis": "B，颈静脉孔。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:639",
+    "effectiveContentHash": "5a2f2e3023a895c1ebcb6c83603ccdd212f3ec2266191513e19545b7098a0adb",
+    "level": 1,
+    "reason": "分别再认前角躯体运动胞体与后角躯体感觉传入的一一对应。",
+    "confidence": "high",
+    "basis": "A/B；两个熟悉独立对应，未要求推导反射弧。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:478",
+    "effectiveContentHash": "94fcea7608d18c7efbd498f04ecd3dd4c42021b03866450cd24bc22a6a82edda",
+    "level": 2,
+    "reason": "对照两神经的共同来源、肌群分布和皮区交换干扰项；题面未实际要求病例定位。",
+    "confidence": "high",
+    "basis": "ABC；第一趾蹼腓深、足背大部分腓浅。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:408",
+    "effectiveContentHash": "3a7c533cd56abe2a481157ed623845d32d59ddc479247baef600bb3333580467",
+    "level": 1,
+    "reason": "由椎旁神经节串联直接回忆交感干。",
+    "confidence": "high",
+    "basis": "A；奇神经节位置仅为解释补充。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:640",
+    "effectiveContentHash": "2dc06285a89f41b8cb6daa309b80bbdb142e5da87c61fb13776b93f130ac5af1",
+    "level": 1,
+    "reason": "独立回忆听及视初级皮质两个既定定位。",
+    "confidence": "high",
+    "basis": "C/D，未要求根据缺失表现逆推。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:479",
+    "effectiveContentHash": "9a703087150ef46a114535f871762da2a89791c3800d153517b8772fdcfa6765",
+    "level": 2,
+    "reason": "按边缘叶的内侧弧形结构归类，不把感觉/运动皮质的中央前回或楔叶计入。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·端脑内侧面与边缘系统",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:409",
+    "effectiveContentHash": "ee973e60a909e7f6ac6c3ec6b0827856a3a5418495a52a1b77c43b1ffc101a64",
+    "level": 1,
+    "reason": "S2–S4为盆内脏神经的固定节段来源。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·自主神经·骶副交感",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:645",
+    "effectiveContentHash": "7861295142b0084139cae996ae847c3666ab54d40da4ac719a83be7fbf606259",
+    "level": 1,
+    "reason": "分别回忆展神经支配外直肌、三叉神经负责面部一般感觉。",
+    "confidence": "medium",
+    "basis": "本版《人体解剖学》第六版·展神经与三叉神经感觉分布",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版支持D/C；第二小问原解释错讲运动成分，应补一般感觉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:480",
+    "effectiveContentHash": "c04a497ea5fca5c5b313249967ea003a32087927642e0b9dd1ddae7e92135086",
+    "level": 1,
+    "reason": "直接复认本版颈内动脉分支固定名单。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑的动脉·颈内动脉",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:410",
+    "effectiveContentHash": "f18519cdace6810021cd7f49f6239be21fd2cb45660da40f2727142e8e9b6a55",
+    "level": 1,
+    "reason": "大脑半球外侧主体对应大脑中动脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑的动脉·大脑中动脉",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:646",
+    "effectiveContentHash": "593fcb570f42e154fdaf0879cbdd2df3831f3d2bb8f6bc887dc2b7fb28405435",
+    "level": 1,
+    "reason": "两小问分别复认软膜附着和蛛网膜下隙含脑脊液；相互独立。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑和脊髓的被膜",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:481",
+    "effectiveContentHash": "41e06bd72d8be4719b26a01bd79194ed9f4dc21159a833a3ab3cc116419b881b",
+    "level": 2,
+    "reason": "需区分脊髓四组沟裂的正中/外侧与运动/感觉根关系，且排除脑干界沟。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓外形、菱形窝",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:411",
+    "effectiveContentHash": "74e2b88fca2572d56b088e22fd34a167b936b29259ac40269df1feabf2d39e10",
+    "level": 1,
+    "reason": "直接复认基底动脉终末分为左右大脑后动脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑动脉·椎基底系统",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:677",
+    "effectiveContentHash": "deff89720784bcc268c5ba9dc04fb550ce01c4f15de9a8f777c54cc1d165dfaf",
+    "level": 1,
+    "reason": "骶丛—坐骨神经与胸神经前支—肋间神经两项为独立记忆；不必判断胸1、胸12分丛细节。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊神经·骶丛、胸神经前支",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:495",
+    "effectiveContentHash": "5dcfefd8c0512e4ef2426d49f321df6254062ba118b961457f0bd18fb0315e4a",
+    "level": 2,
+    "reason": "按眶上裂与视神经管的不同通过内容分组；末项限于眼神经的入眶分支。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑神经出入颅腔表与眶",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:416",
+    "effectiveContentHash": "3ebe79e207317e342bccd3544c1b8ba68d5bff9e749fe1c9b0821956734e246d",
+    "level": 1,
+    "reason": "第四脑室底的固定名称为菱形窝。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·第四脑室及菱形窝",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:679",
+    "effectiveContentHash": "f3dcbbc10a425238b03f53f942a70ea2755a49c020d0e87dd1f6a04235cbabd2",
+    "level": 1,
+    "reason": "两小问分别复认颈膨大和终丝，互不依赖。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓外形及软脊膜",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:641",
+    "effectiveContentHash": "605c29c8adfd253d576d48092a90dfb240ee905aaddc40475657c7d0d9dd2525",
+    "level": 1,
+    "reason": "三种端脑白质纤维为一组固定名称，两个干扰项不属神经联系类型。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·端脑半球白质",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:417",
+    "effectiveContentHash": "1055dedb947c631cac8e5e182a676b5a240333f8166ef37c70f0982d4005cef6",
+    "level": 1,
+    "reason": "尺神经损伤及相关瘫痪已经给出，直接识别教材固定爪形手表征。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·臂丛·尺神经损伤",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:681",
+    "effectiveContentHash": "fcca28b0949a816dc6418fa7842582791c2d5eb6295fa3ce638c1e6b8d1eb778",
+    "level": 1,
+    "reason": "两个小问独立复认第三脑室及蛛网膜粒的直接定义；题干已给通路关系。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑室与脑脊液循环",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:647",
+    "effectiveContentHash": "972494c0069b6258d7b30c07ea2534c1b4eddc13462fa4832a4ef463d09aa456",
+    "level": 2,
+    "reason": "须在同类脑神经中区分颅副交感节前纤维走行与非该类神经，选择给定范围的三项。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·自主神经·颅部副交感",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:418",
+    "effectiveContentHash": "dc8ad7e06297c686c7d10bc85c87b70394b4c1fc7c97d4d5ae00ba0cfa936ac4",
+    "level": 1,
+    "reason": "传入视神经、传出动眼神经是教材固定反射通路对应。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·瞳孔对光反射通路",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:693",
+    "effectiveContentHash": "fdf7007b62710ab9ba2a00f48cb5e7b72c14c597768b06dba2f97ba219cdecbd",
+    "level": 1,
+    "reason": "滑车、展神经出脑点是同一表中独立固定定位。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑神经出脑及出颅位置表",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:666",
+    "effectiveContentHash": "f03afee4e8db012465659280a574e0ee604f242cd387534eac9bd411b506558d",
+    "level": 2,
+    "reason": "从分布功能识别面神经的运动、味觉及副交感三种成分，排除咀嚼和舌肌支配。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·面神经纤维成分、鼓索与舌下神经",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:419",
+    "effectiveContentHash": "af739ff40cbf02ac54d479de898844ccd438e0b00aed18d605fcca4c7352de42",
+    "level": 2,
+    "reason": "将教材已给的单侧传入损伤表现对应到右眼。",
+    "confidence": "medium",
+    "basis": "本版《人体解剖学》第六版·对光反射正文的视神经与动眼神经损伤对照",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": true,
+    "review": "第226页明确写患侧受光双眼均无、健侧受光双眼均有；非新场景推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:73",
+    "effectiveContentHash": "41a4deac32c0560bf355270c497a2414cf04d0ef9769d7325c374fff99852051",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以关节囊前附转子间线、后包内侧三分之二判断后方外侧三分之一在外。",
+    "basis": "第六版髋关节囊，D。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:93",
+    "effectiveContentHash": "a4ad960a161b2833e0b7618066dd94760c1d1f09d9e7cdc4115f3aab09bd926d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较五个关节的辅助结构，选择腕、颞下颌的关节盘而非肩髋的关节唇。",
+    "basis": "本版桡腕和颞下颌关节，CE。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:149",
+    "effectiveContentHash": "0e8f0fd8c7e86e082d25fedcef50315049e037fedbfd65343dd75ec2a29d7936",
+    "level": null,
+    "confidence": "hold",
+    "reason": "参考只列竖脊肌，但本版同段也称骶棘肌；两者均应接受。",
+    "basis": "第六版竖脊肌走行和双侧作用清楚，也称骶棘肌；比较级非必要特征。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "教材确认脊柱后伸和仰头，未见最长最大限定；此为参考答案不全，不是自评软件判错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:74",
+    "effectiveContentHash": "b42d4c13da5dedaf332c53fff70088df27e16291fe6b3e0a72f3c225e51ac930",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨膝关节组成、半月板、囊和运动，排除腓骨、关节唇及环转。",
+    "basis": "膝关节条目，C。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:94",
+    "effectiveContentHash": "10b16b93b8c6566c81c445dce112c88f572a4e4da7460d9a9d7f93cd4e4c74fe",
+    "level": 2,
+    "confidence": "high",
+    "reason": "逐关节检查囊内韧带以及盘，排除髋膝和颞下颌。",
+    "basis": "本版肘桡骨环状韧带为囊纤维层形成，非独立囊内韧带；本版总论把半月板纳入特殊关节盘，AB。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:150",
+    "effectiveContentHash": "8274f5310f8b8442ef9f6f9ff9f3136f889dfcfd8f5f4068cc37106ad2fb445f",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆胸上肢肌和胸固有肌两类；无需比较肌起止本身。",
+    "basis": "第六版胸肌分组，题未指定列表顺序。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:75",
+    "effectiveContentHash": "549f4b77b2a740fcb6fa414020e816565c3b4139633bf0ede1c8b6f5d2359208",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以膝囊内与前方/两侧囊周布局区分前交叉及其余项。",
+    "basis": "本版膝关节特点，A。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:131",
+    "effectiveContentHash": "8c24ec04435d092fe94f2aee6b5887f149b7aacf7deebb178f7fc982f3150171",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较筋膜、腱鞘分层、腱系膜通路和滑膜囊的交通，选全 ABC。",
+    "basis": "第六版肌的辅助装置，滑膜折转为血管神经走行处。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:151",
+    "effectiveContentHash": "c4c467ff5cdecfb0b1f8e7424aba27f00d6914e7a7b7ae44abad101dae441093",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按形态、位置和功能分类膈肌，并辨认三个裂孔。",
+    "basis": "第六版膈肌属躯干肌、扁薄阔肌且参与呼吸；后三空未定顺序。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版躯干肌下有膈肌，形态和三孔明确，后三空无固定自评顺序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:76",
+    "effectiveContentHash": "56ed5a8454d1f4895dc3766148764f61d9a6eabb4feae6bd9630aa1d26280bfc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "识别膝相关的交叉韧带、半月板、翼襞及髌上囊，股骨头韧带在髋。",
+    "basis": "本版膝髋条目，排除 E。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:132",
+    "effectiveContentHash": "34d9350501ad1bd1a4b132d8ac76893e5943aa8048124b2d1d7adbd06b966389",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分肌的位置分类与形态分类，排除阔肌，选躯干、头颈、上下肢。",
+    "basis": "第六版骨骼肌配布，ACDE。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:152",
+    "effectiveContentHash": "8757a815a488a1ae29df0c5e2abd33d70bae820c4a9f3656f717cf5daa88694b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按前外侧腹壁实际浅深依次排列外斜、内斜和横肌。",
+    "basis": "本版腹肌段，三个空有指定顺序。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:77",
+    "effectiveContentHash": "c8381d92a62086571f0b07d232f38032321e79f332e7ac1e3c720bf8410c451f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把下颌头及颞骨关节面与囊、外强化带、盘和双侧运动相互区分。",
+    "basis": "本版颞下颌关节，A。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:133",
+    "effectiveContentHash": "ce1788487ad35ea03d16a739030177b3505f8e9b46e08b7987385f40b749c9c2",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按所在部位和层次筛选斜方、背阔，排除深部竖脊或颈/腹肌。",
+    "basis": "第六版躯干背肌，AD。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:153",
+    "effectiveContentHash": "72babe887334e1033026488cca4584250505aa7983bbd56aee3936f080dfadd2",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆头肌分面肌与咀嚼肌。",
+    "basis": "第六版头肌段；两空无先后限定，面肌的同义词表情肌见解释。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "现解析已明确面肌又称表情肌；两空无固定次序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:114",
+    "effectiveContentHash": "1f2d4d319f972ffb5cd07b5069bfdfdd7efec5a88c72b295f383ace0d4df1714",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以本版骨骼肌总论区分结构、附着点的相对称谓及长短阔轮匝的形态分类。",
+    "basis": "本版明列每块肌肌腹和肌腱，且轮匝是第四类，E 唯一错误。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:134",
+    "effectiveContentHash": "6f6f6bf338043c47c95dfc3b315ff3bc1a1da6e960d762c9631ba7cefe8eb986",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分作用于上肢带/上肢的胸肌与肋间固有肌，选胸大胸小及前锯。",
+    "basis": "本版胸肌分组，ABE。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:154",
+    "effectiveContentHash": "7da5ce728b3bfa97fbe5eff06ef5574a59a0959413f370878e20045841e0db70",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "区分肱二头肌屈肘、旋后与长头协助屈肩。",
+    "basis": "第六版第48页明确已旋前条件；前两空的列举顺序未限定。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "第48页支持已旋前限定；前两空无固定自评次序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:115",
+    "effectiveContentHash": "ad46f5daea82f458330389aadaf485971d9b7f4ed6e30952c982051cb8904567",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接将形成肌间隔归入深筋膜。",
+    "basis": "第六版筋膜段，B。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:135",
+    "effectiveContentHash": "54e7a330167bb20972d17f84313699421b875dd081f6e422147e4b7a8faf8b8b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按本版对固定肩带时胸肌提肋及普通呼吸肌功能的归类，选胸大胸小、外肋间和膈。",
+    "basis": "第六版胸肌/肋间肌和膈，ABCE；题面明确教材概括，不套用其他资料的内肋间部分例外。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  }
+]

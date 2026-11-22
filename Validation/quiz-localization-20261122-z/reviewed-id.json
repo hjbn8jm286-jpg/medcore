@@ -1,0 +1,61 @@
+{
+  "101": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, apakah pemacu irama normal jantung?",
+    "options": [
+      "Nodus sinoatrial",
+      "Nodus atrioventrikular",
+      "Berkas atrioventrikular",
+      "Cabang berkas kiri dan kanan",
+      "Jaringan serabut Purkinje"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 127): Nodus sinoatrial adalah pemacu irama normal jantung. Impuls kemudian diteruskan melalui nodus atrioventrikular, berkas atrioventrikular, dan cabang-cabangnya.",
+    "references": [
+      "https://mooc.ugm.ac.id/mengenal-jantung/",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ]
+  },
+  "175": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah struktur berikut yang merupakan bagian dari labirin tulang?",
+    "options": [
+      "Duktus koklea",
+      "Duktus reuniens",
+      "Sakulus",
+      "Vestibulum",
+      "Utrikulus"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 173–174): Labirin tulang terdiri atas koklea, vestibulum, dan kanalis semisirkularis tulang. Sakulus dan utrikulus berada di dalam vestibulum, tetapi keduanya termasuk labirin membranosa, begitu pula duktus koklea dan duktus reuniens.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714803563_71b38ab9a0c1629d3bd4.pdf",
+      "https://repository.unhas.ac.id/id/eprint/50309/2/C035192001-1-2.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ]
+  },
+  "178": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, bagaimana urutan tulang-tulang pendengaran dari lateral ke medial?",
+    "options": [
+      "Stapes → Maleus → Inkus",
+      "Stapes → Inkus → Maleus",
+      "Maleus → Inkus → Stapes",
+      "Inkus → Stapes → Maleus",
+      "Inkus → Maleus → Stapes"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 172): Urutannya dari lateral ke medial adalah maleus, inkus, lalu stapes. Tangkai maleus melekat pada permukaan medial membran timpani; lempeng dasar stapes menutup jendela oval (jendela vestibular).",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/module-practicum-block-5-anatomy-neuromusculoskeletal-and-basic-sense-module.pdf",
+      "https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/PEBI441502-M1.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ]
+  }
+}

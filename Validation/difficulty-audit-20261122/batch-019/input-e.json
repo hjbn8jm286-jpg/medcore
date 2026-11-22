@@ -1,0 +1,217 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:44",
+    "effectiveContentHash": "87a0bd030f47d03d5c43582924ba3fdc5aeef6e2b9561c19a6ec600d8c948e3f",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "脑膜中动脉是上颌动脉的分支，经棘孔进入颅腔后分布于硬脑膜等。",
+    "kind": "单选",
+    "knowledge": "动脉",
+    "localID": 44,
+    "medicallyReviewed": true,
+    "options": [
+      "大脑中动脉",
+      "面动脉",
+      "颈内动脉",
+      "上颌动脉",
+      "大脑后动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "脑膜中动脉发自()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 44",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:45",
+    "effectiveContentHash": "d1977c6a0d6472887a288e904cd3a04930522b45aa0406ddbecfa671dcb4f9a6",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "心形似倒置圆锥，前后稍扁，并非左右稍扁；心尖朝左前下，心底朝右后上。",
+    "kind": "单选",
+    "knowledge": "心",
+    "localID": 45,
+    "medicallyReviewed": true,
+    "options": [
+      "略似倒置的圆锥体",
+      "左右略扁,周围裹以心包",
+      "心尖朝向左前下方",
+      "心底朝向右后上方",
+      "大小与本人拳头类似"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "关于心脏外形的描述,错误的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 45",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:46",
+    "effectiveContentHash": "f28d370017a263c99a4cd34fe29ac6a4263ff585f42ecda230adaa08d3cfb06b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "右心房有上腔静脉口、下腔静脉口、冠状窦口及右房室口；肺静脉口在左心房。",
+    "kind": "单选",
+    "knowledge": "心房",
+    "localID": 46,
+    "medicallyReviewed": true,
+    "options": [
+      "肺静脉口",
+      "冠状窦口",
+      "上腔静脉口",
+      "下腔静脉口",
+      "右房室口"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "下列结构中哪个不与右心房相通()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 46",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:47",
+    "effectiveContentHash": "3424bd9aabcc94393f22163e1b91b7c9d1645c87b15a0c069d6fc9cd5f31c768",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "毛细淋巴管",
+    "localID": 47,
+    "medicallyReviewed": true,
+    "options": [
+      "脊髓",
+      "皮肤",
+      "骨骼肌",
+      "肝",
+      "肾"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "毛细淋巴管不分布于()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 47",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:48",
+    "effectiveContentHash": "e3b6ec526017873aec89a709a9ba627da76441d7c60b6bedb70fa621d9d3ab65",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 48,
+    "medicallyReviewed": true,
+    "options": [
+      "颈外静脉",
+      "头静脉",
+      "大隐静脉",
+      "肘正中静脉",
+      "面静脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "临床上常常不用作静脉穿刺的是 ()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 48",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:49",
+    "effectiveContentHash": "80979177631e02f69d2a9333b7f6fa4023102a1e0ec8eb8b1ddb2c6fdba41c85",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "肝静脉是肝的静脉流出道，直接入下腔静脉，不是肝门静脉的属支。",
+    "kind": "单选",
+    "knowledge": "肝门静脉",
+    "localID": 49,
+    "medicallyReviewed": true,
+    "options": [
+      "肠系膜上静脉",
+      "肠系膜下静脉",
+      "脾静脉",
+      "肝静脉",
+      "附脐静脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "不参与肝门静脉系统的属支是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 49",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:50",
+    "effectiveContentHash": "800d2e4e21cbfb6c77e5ca45fe8d50c3536bbf32fbb9c96423f9b0d98fba5fe6",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "肝门静脉、静脉",
+    "localID": 50,
+    "medicallyReviewed": true,
+    "options": [
+      "食管静脉丛",
+      "直肠静脉丛",
+      "脐周静脉网",
+      "椎静脉丛",
+      "子宫阴道静脉丛"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "肝门静脉与上、下腔静脉建立侧支循环的静脉丛(网)不包括 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 50",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:7",
+    "effectiveContentHash": "93548094dabee5b2d495468e82826e89f95e0bf54cd9580341c44c9a6368954a",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "先根据反流的起点和终点定位瓣膜：左心室与左心房之间是二尖瓣。心室射血时它本应关闭，闭合不严会使血液返入左心房。主动脉瓣关闭不全时，反流路径是主动脉回到左心室。",
+    "kind": "单选",
+    "knowledge": "心血管系统、心瓣膜与血流方向、二尖瓣",
+    "localID": 7,
+    "medicallyReviewed": false,
+    "options": [
+      "二尖瓣开放受限",
+      "主动脉瓣开放受限",
+      "主动脉瓣关闭不全",
+      "二尖瓣关闭不全"
+    ],
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "prompt": "观察左心血流动画时发现，在左心室向主动脉射血的同时，有一股血流由左心室返入左心房。下列哪项最能解释这股反向血流？",
+    "sourceReference": "原图 7394，图 6-11～6-13",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  }
+]

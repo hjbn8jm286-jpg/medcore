@@ -78,7 +78,8 @@ def main(argv=None):
     add_p = goal_sub.add_parser('add')
     add_p.add_argument('--title', required=True)
     add_p.add_argument('--milestones', default='')
-    goal_sub.add_parser('list')
+    list_p = goal_sub.add_parser('list')
+    list_p.add_argument('--with-progress', action='store_true')
     show_p = goal_sub.add_parser('show')
     show_p.add_argument('--id', required=True)
     plan_p = goal_sub.add_parser('plan')
@@ -102,8 +103,16 @@ def main(argv=None):
             return 0
         if a.goal_action == 'list':
             doc = goals.load()
-            rows = [{'id': g['id'][:8], 'title': g['title'], 'status': g['status'],
-                     'milestones': len(g.get('milestones', []))} for g in doc['goals'].values()]
+            rows = []
+            for g in doc['goals'].values():
+                row = {'id': g['id'][:8], 'title': g['title'], 'status': g['status'],
+                       'milestones': len(g.get('milestones', []))}
+                if a.with_progress:
+                    try:
+                        row['progress'] = goal_progress(g['id'])['progress']
+                    except (OSError, ValueError):
+                        row['progress'] = None
+                rows.append(row)
             print(json.dumps({'goals': rows}, ensure_ascii=False, indent=2))
             return 0
         if a.goal_action == 'show':

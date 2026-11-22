@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:181",
+    "effectiveContentHash": "6665c9e752843b77ee533cb4140651e73993c71035e13e56462c0451546fe7fd",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨鼻甲鼻道数与筛板颅前窝、鼻中隔组成、鼻泪管下鼻道三种排除。",
+    "basis": "第六版骨性鼻腔、鼻泪管条目，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:206",
+    "effectiveContentHash": "067ba13d3df0fe0994cf78169a711a711e5f3c8b2e8d32efa58361a6063578aa",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把胫骨前后肌的内翻与腓骨长短肌的外翻区分，不能由背屈/跖屈推出相同内翻。",
+    "basis": "第六版小腿肌各组作用，AC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:182",
+    "effectiveContentHash": "7d563139578948fc3574d2fc9b9f121f95cba25c0ecc1cf4b231f58b86e54bac",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较腰椎的椎孔、关节面、板状棘突及间隙，只选相邻棘突隙宽。",
+    "basis": "第六版各段椎骨特点，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:211",
+    "effectiveContentHash": "5e63935061c5bd72ae0da447873281ac2cb5ff146ba842a8a779df77cc9bad2f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分骨腭前后的上颌、腭骨与犁骨和软腭，并理解鼻、口隔界。",
+    "basis": "第六版骨腭条目，ABD；手术仅背景。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:183",
+    "effectiveContentHash": "f6c6642a282c55b1ca878a54cfea0b86f7395e6d9566fc26d43bff5a12c4d24a",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区别胸骨柄、体和角的关系及联系的肋序，确认胸骨角对 T4 椎体下缘。",
+    "basis": "第六版胸骨/骨性标志，D；第2肋软骨在胸骨角非胸骨体中段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:212",
+    "effectiveContentHash": "0be539e4974d46985e4d22edf100d215d6483c801e1602c8f44ec2674ec8569e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按肱骨远端的滑车、小头各配尺切迹、桡头凹，同时辨伸肘时鹰嘴所入窝。",
+    "basis": "第六版肱骨、肘关节形态，CDE；非未标记标本推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:184",
+    "effectiveContentHash": "564475f99c4cfb740178f59abdee558d0357945f7bab7b731edabb3425d836e7",
+    "level": 1,
+    "confidence": "high",
+    "reason": "从所列面颅骨回忆唯一不成对者犁骨。",
+    "basis": "第六版颅组成，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:213",
+    "effectiveContentHash": "48fdc84c0fa0754bc346063d0567e6a02321c1850d362fe8e27cb3b57e77fc43",
+    "level": 2,
+    "confidence": "high",
+    "reason": "依据骶骨上底下尖、前后孔开面和与椎管连续辨全项。",
+    "basis": "第六版骶骨构造，ABDE；骨折只是语境。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:185",
+    "effectiveContentHash": "3a936bb6a89e8b1f44acb3230bddd46701508601c635e155a430acabf56546c7",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出内耳门为颅后窝地标，不问通路推断。",
+    "basis": "第六版颅底内面，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:214",
+    "effectiveContentHash": "78cd6d0b85dd41e5ad65347f8ef404109ae9d7b4bda645cae4bb5487e71a6e65",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨一个正中与两个外侧的组成，定位齿突和寰枢面，排除枕髁及所谓椎间盘。",
+    "basis": "第六版脊柱关节条目，BCE；无具体影像需判读。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:186",
+    "effectiveContentHash": "1c4f784965d6d013373edb244596bd7e093d18723fd5cc7b7ced058f6f8f872a",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分下颌窝加结节、纤维软骨盘、盘囊连接及双侧多方向运动。",
+    "basis": "第六版颞下颌关节与关节盘总论，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:215",
+    "effectiveContentHash": "64d62ae76655953cad285d728e4d4cc611b65a8ee30cf1bba6a0b8e561c9cec8",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨腱鞘外纤维层与内滑膜层的脏、壁两层和各自功能，不把腱腔写成关节腔。",
+    "basis": "第六版肌辅助装置，ABCE；感染只是背景。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:187",
+    "effectiveContentHash": "07e4f42d506e669d6fce76a7575a3a5c099453196299f97d08ddcfefe71e8007",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较膝囊、髌韧带止点与半月板形状，确认只有最大最复杂一项真。",
+    "basis": "第六版膝关节，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:216",
+    "effectiveContentHash": "178e8f46be70c3e707b8e303cd7c424c98ae9818fd2fb2ccd2a091cb0988813d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分手内在蚓状肌的指深屈肌腱起点、指背腱膜止点与屈掌指伸指间作用。",
+    "basis": "第六版手肌作用及肌表，ACD；无新损伤规律要反推。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:188",
+    "effectiveContentHash": "434880b9192ad0aa9d2835bc97d8debc428a7c8478dc6e401d13f0870f582e13",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把囊薄弱点定位于后下；这是本版直接给出的关系，非临床移位方向预测。",
+    "basis": "第六版第34页明确囊后下较薄，D；题干清楚限定薄弱部。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:217",
+    "effectiveContentHash": "2963012c5bf461fb5f709783ae61928400207734ffa0fabd8cc9a5cfc5f4e820",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分腹股沟管四壁及男性内容，股血管经韧带深面而非此管。",
+    "basis": "第六版腹股沟管，ABDE；未要求推演斜疝。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:189",
+    "effectiveContentHash": "7f9e45ecc9b0670afa452ec706ef0518c4e55c9bf574efd7b8939045815cfd32",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨背阔肌的内收、后伸与旋内，不能把旋内错当旋外。",
+    "basis": "第六版背肌，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:218",
+    "effectiveContentHash": "e1922823626cac192fdaa615ce23159e5fbcf9d07265afccbbb7581d0989d95e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较股二头长短头与半腱半膜的起止和是否跨髋，排除短头直接伸髋。",
+    "basis": "第六版大腿后群，BCE；已知结构功能关系。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:190",
+    "effectiveContentHash": "5d758aef0332bbb984841e40ff56c3f32380d06ffad23d5f85e81a36d2703a5a",
+    "level": 2,
+    "confidence": "high",
+    "reason": "在股直、臀大及髂腰和腘绳肌间辨同时具伸髋屈膝二作用的半膜肌。",
+    "basis": "第六版大腿后群，D；每个其他项不同时满足两动作。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:220",
+    "effectiveContentHash": "75a208b5399c4e3d42d2bcd0142e19539baf15d4f8969b94b38269a31faaea1d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "核对胸锁三骨性组成、内部盘、运动和囊韧带，排除所谓通往肩锁腔。",
+    "basis": "第六版胸锁关节段，ABCE。"
+  }
+]

@@ -1,0 +1,719 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:203",
+    "effectiveContentHash": "0f78d13c3705f7ea4eaba2f0169d9dc3b90c761efa44bf7f2efacedfdd0fb5a4",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆肩袖四肌，排除不参与的大圆肌。",
+    "basis": "第六版上肢肌肩袖段明列四条肌腱，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:208",
+    "effectiveContentHash": "fc92dffb097082fd87f531eb69be073ee240c0e9538450e106313046cf1637c5",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以骨性来源区分同属筛骨的上、中鼻甲和独立的下鼻甲。",
+    "basis": "第六版筛骨与骨性鼻腔，A；干颅为背景，无未知标本指认。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:209",
+    "effectiveContentHash": "2f395ba73b3b343c0b8ccec836153f816c6d4cc15a4fbca2dfccd4a7ccc789a6",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "题已命名耻骨联合，按已学连结类型识别软骨连结。",
+    "basis": "第六版骨连结分类及耻骨联合，B；把分类标准施于明示组织证据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": true,
+    "review": "本版耻骨联合和骨连结分类；图像叙述不是必需的新线索。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:210",
+    "effectiveContentHash": "276c02a95c2cf3f46edafc0ce450ee45f2697f884d03d8cdcf74ae360d9073ef",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把可被牵拉的小转子骨片沿止点对应到髂腰肌，屈髋痛支持，而不是按大转子邻肌选。",
+    "basis": "第六版髂腰肌止于股骨小转子且屈髋，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:356",
+    "effectiveContentHash": "3759149eed0fdfc1ae435c14eb220ee04e53f5281c7df756d0518c4b62ca629c",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆眼轮匝肌闭眼、面神经支配；不需要由新病例反推。",
+    "basis": "第六版面肌及面神经通路，A。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:486",
+    "effectiveContentHash": "f5dd7b6d418a70d59c9275559e1918e23b3b5a44fb20b2b516984da9a07c0350",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分三角肌前后部以及后伸与略旋外的组合，不能套整肌外展。",
+    "basis": "第六版三角肌，第45页附近，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:487",
+    "effectiveContentHash": "c45389ee89252d762906026133d17b17601d47dea392dfd135a8463b31547fe2",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对比寰椎和枢椎等颈椎形态，确认前后弓及侧块、无椎体棘突但有横突孔。",
+    "basis": "第六版颈椎特征，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:488",
+    "effectiveContentHash": "410039244c826b23e7ae5f4f95e2e3ca437941b2aa4ffc2a3060a1fe1b89edac",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "回忆前囟约一岁半闭合即可唯一选A。",
+    "basis": "第六版新生儿颅骨原文，A；前囟菱形、后囟三角约三个月。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版颅囟形态与关闭时间条文直接对应。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:489",
+    "effectiveContentHash": "a0a38d7f0978760fc2fc8114bf4fa2320fe4ed7169a0dd11656d9e9968cff816",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接对应下颌支内面中部的孔为下颌孔。",
+    "basis": "第六版下颌骨形态，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:490",
+    "effectiveContentHash": "07feb1d33926d3a36175fbe121135947c7eacaf88d84a432f2d592aeed6ccfc9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆肩胛骨下角对应第7肋或同编号肋间隙。",
+    "basis": "第六版肩胛骨及体表标志两处直证，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:491",
+    "effectiveContentHash": "8ad3e750dafa66f855792baf82af2d3ebec6ee12bba5e63e020e9c3f0f06c444",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆两髂嵴最高点连线约平第4腰椎棘突。",
+    "basis": "第六版髂骨骨性标志，D；题意不涉及穿刺执行。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:492",
+    "effectiveContentHash": "97603e3c43f241e59cdd82bb002a6d1dad9e294be245b4bb471bf8ae70860d4e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分前脱位时下颌头越过结节，而不是仍在窝内或仅移至窝前。",
+    "basis": "第六版颞下颌关节运动明写关节结节前方，B；已知方向，无损伤推断。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:493",
+    "effectiveContentHash": "fd8967cbcdcb61143bda5b99554de3b71f80e9e8f9be6939f8dea16c2fcbff79",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接认出踝内侧三角韧带较坚韧。",
+    "basis": "第六版距小腿关节，A。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版距小腿关节明确；固定事实足以解决。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:494",
+    "effectiveContentHash": "725717396d6e3799abd436b8d3683991d2c6fe0ad204474318794e1535c47054",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆旋前的主要肌对为旋前圆肌和旋前方肌。",
+    "basis": "第六版前臂肌及上肢动作汇总，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:498",
+    "effectiveContentHash": "4707ea525a5b8e4b2db7c75c7bc014f1b8f17b99f3499ee4a1dad7dcc1ff124a",
+    "level": 2,
+    "reason": "区分分隔大小骨盆的上口界线与坐骨结节参与围成的下口。",
+    "confidence": "high",
+    "basis": "第六版电子第33页，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:499",
+    "effectiveContentHash": "e685769fdf79a84e9970f5791aa23e715720a0a9ce8d01f9766cb77714acd68e",
+    "level": 2,
+    "reason": "区别椎体间椎间盘软骨连结与关节突间滑膜关节。",
+    "confidence": "medium",
+    "basis": "第六版电子第24–26页，D；用典型有椎间盘的椎骨连接识别教材组合。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版脊柱连结；典型有椎间盘节段适用，不概括到寰枢。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:500",
+    "effectiveContentHash": "d633110d9a823fd1307dce24dd7586b8261de02acadf184b8cc87df6515ffa3f",
+    "level": 3,
+    "reason": "根据腰椎后方正中途径，将棘间韧带后续位置对应到两椎弓板间的韧带。",
+    "confidence": "high",
+    "basis": "第六版电子第26页，D；依据为椎管后壁形态与椎间韧带位置。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:501",
+    "effectiveContentHash": "b13eebfc3bc8a4008e7c289e806801b91747455ac23690f068f5997b64fcfdaf",
+    "level": 3,
+    "reason": "按单侧翼外肌把下颌移向对侧的规律，解释健侧肌作用使下颌偏向患侧。",
+    "confidence": "high",
+    "basis": "第六版电子第67页翼外肌条、第217页三叉神经损伤条，A。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:502",
+    "effectiveContentHash": "e5a23f74d6d175b62031599046f36ccf7af75a523e3a9e16e5dea3bf226bffb4",
+    "level": 2,
+    "reason": "以近端股三角的股动脉为参照分清外侧神经和内侧静脉。",
+    "confidence": "high",
+    "basis": "第六版电子第56、140页，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:503",
+    "effectiveContentHash": "7572ac579d54c1d31691f5202c5e6f62d31a531ed982ac13f96c41fbd23c0d5d",
+    "level": 1,
+    "reason": "依据紧贴股骨前面直接识别股中间肌；且四项中只有它属于股四头肌。",
+    "confidence": "high",
+    "basis": "第六版电子第52页，C；切口背景未增加必要推理。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:504",
+    "effectiveContentHash": "7fe664a61ad5046e9a9c8629e21ed1af07cb6e7bc0ac288f3038d7759293261e",
+    "level": 3,
+    "reason": "根据指间屈曲失去而掌指仍可屈，定位负责跨指间关节的拇长屈肌腱。",
+    "confidence": "high",
+    "basis": "第六版电子第49–50页，C；拇长屈肌也可屈掌指关节，但残余掌指屈曲不排除该肌受损。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3,
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:507",
+    "effectiveContentHash": "3e78f40908a1fe29009d755c068c5a73cd4b09297c87bdc0da89634bf5b00613",
+    "level": 2,
+    "reason": "对照本版两种典型骨盆的耻骨下角及上口、骨盆腔形态。",
+    "confidence": "high",
+    "basis": "第六版电子第33页，C；角度是教材的典型值，非个人性别判定标准。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:513",
+    "effectiveContentHash": "266535ece5a94e6ac79d8ff80040a590cea1c27d4d70fa1be90e0c1cf25d3d84",
+    "level": 1,
+    "reason": "再认本版所列臀大肌常用肌内注射区域。",
+    "confidence": "high",
+    "basis": "第六版电子第52页，E；仅为教材表述的知识考查。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:707",
+    "effectiveContentHash": "f4ab7c1cd6e130fce8e163c35d19fcdf7d59791e750e9f28b2342dfe4af4e0bd",
+    "level": 1,
+    "reason": "直接回忆指定起止方向的肋间外肌肌束斜行方向。",
+    "confidence": "high",
+    "basis": "第六版电子第43页，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:1",
+    "effectiveContentHash": "b45a999af2f30528b7daf3384cf73f9a53f7f678ad70394c972b56eaa176f469",
+    "level": 3,
+    "reason": "看清被固定的是股骨，再将去除后胫骨前移增大归因于失去限制前移的前交叉韧带。",
+    "confidence": "high",
+    "basis": "第六版电子第34页，C；屈膝场景并不把前移的限制改成后交叉韧带。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:2",
+    "effectiveContentHash": "cd1863fed23b67f77bface6b5cce070515d8c5afba7b0067d4130de2a3dc32c6",
+    "level": 2,
+    "reason": "内侧缘和下角翘起在教材已直接通向前锯肌受损；前推无力可验证但非另一必需证据。",
+    "confidence": "medium",
+    "basis": "第六版电子第42–43页，B；胸小肌亦牵拉肩胛骨向前下，但不是该翘起的教材典型对应。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      4
+    ],
+    "adjudicated": true,
+    "review": "第42–43页胸小肌能牵引向前下，前锯肌麻痹却直接给出翼状肩胛；典型结论不升L4。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:67",
+    "effectiveContentHash": "756b64e38828923d36f73c2bbe64599d57a6ec1431bbc68b7aed157b9f76d6ba",
+    "level": 2,
+    "reason": "区分滑膜及关节软骨共同围腔与关节囊的两层，再辨认滑液和负压。",
+    "confidence": "high",
+    "basis": "第六版电子第24–25页，A/B/D/E。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:39",
+    "effectiveContentHash": "6b4a7033911b704e918825cac4bae81c7eb8f48440426ab194ff7edd53d9288d",
+    "level": 1,
+    "reason": "脑室扩张仅为背景，直接回忆侧脑室与第三脑室之间的孔。",
+    "confidence": "high",
+    "basis": "A；第三到第四才经过中脑水管。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:43",
+    "effectiveContentHash": "b576558f2523adaff54bcf1df1bff7d1635a2adc7abc59e990b21c34adac6f44",
+    "level": 2,
+    "reason": "把成人脊髓较高的终止高度与下腰部蛛网膜下隙联系。",
+    "confidence": "medium",
+    "basis": "B；不是给未提示的具体病例选择操作入路，也不声称没有血管或马尾。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版脊髓和被膜段；是教材机制，不是实际操作建议。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:49",
+    "effectiveContentHash": "04127036149bc0096ab4a39f216595d00907e2679442d3a96722a5ebe30fe0fb",
+    "level": 2,
+    "reason": "按下胸段传导束的构成区分薄束及上段加入的楔束。",
+    "confidence": "medium",
+    "basis": "A；胸段并非一概没有楔束；观察限定到较低胸段，建议题面补“下胸段”。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版后索段，观察本身限定较低胸段；改明说下胸段可少歧义。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:29",
+    "effectiveContentHash": "60eaa0562fde402ca673893bc2cd12ff5a23fb8eaae6f2900003134eb4784fef",
+    "level": null,
+    "reason": "静脉有瓣未限定范围，可读成所有静脉具有，使B和原键E都受质疑。",
+    "confidence": "hold",
+    "basis": "现键E；建议B改为“许多静脉，尤其四肢静脉有瓣”，E相应加“一般”，并补该版解析。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "本版静脉概述；原解析缺失，宜注明典型或许多四肢静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:30",
+    "effectiveContentHash": "b8848822b133f1134a808a4fa9b534f4308ad75bd37960127557a07f75989581",
+    "level": 1,
+    "reason": "直接回忆静脉角由同侧颈内与锁骨下静脉汇合而成。",
+    "confidence": "high",
+    "basis": "C；并非两条头臂静脉会合处。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:31",
+    "effectiveContentHash": "4e6fddadebe5df36525738dc0b1ebac0cee1322895532dd7a0d16523f7852c83",
+    "level": 2,
+    "reason": "区分汇成上腔静脉的直接组成与其更上一级的汇入关系。",
+    "confidence": "high",
+    "basis": "A；左右头臂先形成，后汇成上腔静脉。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:32",
+    "effectiveContentHash": "a0884b5f9207751d168ee673e86c9c994c6ab2b5d9d54c7eb2a6e2ba9422fbcd",
+    "level": 2,
+    "reason": "区分肝静脉的直接回流与肝门静脉系统的间接路径。",
+    "confidence": "high",
+    "basis": "C；题面“直接”排除肝门、脾、肠系膜静脉。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:33",
+    "effectiveContentHash": "90c419a8c8608671c7cc55a39eda023e3765e427a791c7d4f6736a86913cd6ed",
+    "level": 1,
+    "reason": "直接回忆题干已给侧别的常见静脉汇入点。",
+    "confidence": "high",
+    "basis": "A，左肾静脉；右侧通常入下腔静脉，题面不要求再判另一侧。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:34",
+    "effectiveContentHash": "0a6fe07a78689513eb1eb7c8088506093051a493e0aae7cadc8a6fc06e8b3ab1",
+    "level": 2,
+    "reason": "按收缩期的流向区分开放的肺动脉瓣与负责防返流的三尖瓣。",
+    "confidence": "high",
+    "basis": "B；不把两枚参与整体单向流的瓣当成同一时相都阻止回流。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:35",
+    "effectiveContentHash": "353a0ae0b1bf217ee310e92bab4ecef34d367fa69376ca756a39586ff81f3d9e",
+    "level": 1,
+    "reason": "由教材固定结构归属直接排除右室动脉圆锥。",
+    "confidence": "high",
+    "basis": "B；其余可见于左心室及其口部。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:36",
+    "effectiveContentHash": "70dd5e38388b755c27cc683650d21400250b1a066c05d2f1b096bb27d9042b1c",
+    "level": null,
+    "reason": "B给最完整范围，但D和E按“收集其中的血”也可成立，题未要求最全面的单项。",
+    "confidence": "hold",
+    "basis": "本版《人体解剖学》第六版·心的静脉与冠状窦",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版冠状窦明确为大部分；冠状窦主要属支同时收集心室和部分心房静脉血。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:37",
+    "effectiveContentHash": "2590757a23d652b4b4670503dad5ef587b82c32269ad4aac72b55c2fb5b047aa",
+    "level": 2,
+    "reason": "分清心包的两种分类层级和浆膜脏、壁两层之间的腔；C把层级设错。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·心包与心包腔",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:38",
+    "effectiveContentHash": "68b5e4eeaac6570e0429cf1963fdacdc1b6a701abadafa90dac19e694d42e3ca",
+    "level": 2,
+    "reason": "在肺循环成组表述中分清血管起点、携血性质及肺静脉条数；A符合。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·肺循环血管",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:39",
+    "effectiveContentHash": "bcec53b83ba0bc9065cb6465d27a84ac53ee410c1b526298875d6381060065e3",
+    "level": 2,
+    "reason": "需完整辨认弓凸侧三直接分支的内在顺序，排除头臂干的次级分支。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·主动脉弓及头臂干",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:40",
+    "effectiveContentHash": "cb62beedd00c8ba8f16c1f50cde86d05d44723392fa134c712fdcb925bd83056",
+    "level": 2,
+    "reason": "以位置和感受器性质区分颈动脉小球与颈动脉窦；C符合。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·颈总动脉分叉相关结构",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:41",
+    "effectiveContentHash": "bc75f2c7269ebed290791c72875f1aa3cab99c3d13fef40478658aa7ee5be048",
+    "level": 1,
+    "reason": "头静脉是上肢浅静脉固定名单中的一项，掌浅弓不是静脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·上肢浅静脉与掌浅弓",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:42",
+    "effectiveContentHash": "14a4acbce5e870da28e3658ab90c70cd2297834900f2173211fa575d26abc992",
+    "level": 1,
+    "reason": "直接识别奇静脉汇入上腔静脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·上腔静脉系·奇静脉",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:43",
+    "effectiveContentHash": "c27bf53436b23dbd8b2c902b8b96a77f94f69435a74903ae8c8211e8de856bd8",
+    "level": 2,
+    "reason": "辨别颈外动脉直接分支与来自锁骨下动脉的椎动脉；四个干扰项均属前者。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·颈外动脉、锁骨下动脉分支",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:44",
+    "effectiveContentHash": "87a0bd030f47d03d5c43582924ba3fdc5aeef6e2b9561c19a6ec600d8c948e3f",
+    "level": 1,
+    "reason": "直接回忆脑膜中动脉发自上颌动脉。",
+    "confidence": "high",
+    "basis": "第六版上颌动脉：脑膜中动脉经棘孔入颅。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:45",
+    "effectiveContentHash": "d1977c6a0d6472887a288e904cd3a04930522b45aa0406ddbecfa671dcb4f9a6",
+    "level": 1,
+    "reason": "直接回忆心前后略扁即可排除左右略扁。",
+    "confidence": "medium",
+    "basis": "第六版心的外形，开头明载前后稍扁、形状与大小。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "本版心脏外形固定描述，有无熟悉同类干扰不必逐项分析。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:46",
+    "effectiveContentHash": "f28d370017a263c99a4cd34fe29ac6a4263ff585f42ecda230adaa08d3cfb06b",
+    "level": 2,
+    "reason": "辨清左、右心房的开口归属；右房室口虽为出口也确与右心房相通。",
+    "confidence": "high",
+    "basis": "第六版各心腔。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:47",
+    "effectiveContentHash": "3424bd9aabcc94393f22163e1b91b7c9d1645c87b15a0c069d6fc9cd5f31c768",
+    "level": null,
+    "reason": "当前键称脊髓无淋巴管，但本版核到的无管处清单未明确脊髓，且题未区分实质与周围膜结构。",
+    "confidence": "hold",
+    "basis": "第151页毛细淋巴管；指定版未定位明确的脊髓例外。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "本版淋巴分布段无相应精确原文，原解析缺失。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:48",
+    "effectiveContentHash": "e3b6ec526017873aec89a709a9ba627da76441d7c60b6bedb70fa621d9d3ab65",
+    "level": null,
+    "reason": "题干未定义何种临床场景或常用频率，不能依据本版稳定比较全部备选。",
+    "confidence": "hold",
+    "basis": "第六版上肢浅静脉、大隐静脉、颈外静脉、面静脉；原解析为空且无场景限定。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null,
+      null
+    ],
+    "adjudicated": true,
+    "review": "本版浅静脉段支持部分常见位置但没有建立颈外与面静脉的全面频率标准；不作实际穿刺指导。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:49",
+    "effectiveContentHash": "80979177631e02f69d2a9333b7f6fa4023102a1e0ec8eb8b1ddb2c6fdba41c85",
+    "level": 2,
+    "reason": "区分门静脉系统进肝的属支/间接属支和经下腔静脉回流的肝静脉。",
+    "confidence": "high",
+    "basis": "第六版肝门静脉及其属支；肠系膜下静脉经脾静脉，未限定直接。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:50",
+    "effectiveContentHash": "800d2e4e21cbfb6c77e5ca45fe8d50c3536bbf32fbb9c96423f9b0d98fba5fe6",
+    "level": null,
+    "reason": "椎静脉丛在总图有标注，但正文不把它或子宫阴道静脉丛列为三条主要路线。",
+    "confidence": "hold",
+    "basis": "第149页图6-49及三条主要侧支循环；原解析为空。",
+    "officialBefore": 4,
+    "reviewerLevels": [
+      null,
+      null
+    ],
+    "adjudicated": true,
+    "review": "第149页图6-49及相邻三条正文；排除标准不唯一，与第016批同来源题一致。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:7",
+    "effectiveContentHash": "93548094dabee5b2d495468e82826e89f95e0bf54cd9580341c44c9a6368954a",
+    "level": 3,
+    "reason": "以动画给出的反流起止位置判断异常跨越二尖瓣，再利用射血期应关闭判定闭合不全，排除开放受限或主动脉瓣异常。",
+    "confidence": "high",
+    "basis": "第六版左心室二尖瓣、主动脉瓣位置和防返流方向。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  }
+]

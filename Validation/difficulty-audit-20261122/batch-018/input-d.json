@@ -1,0 +1,530 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:697",
+    "effectiveContentHash": "fe9262d407982be0cdfeeb0755f1104e24395acb87f018fb14f64d958d2afb08",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "教材体表节段对应表中，脐平面对应第10胸节。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 697,
+    "medicallyReviewed": false,
+    "options": [
+      "第 4 胸神经",
+      "第 6 胸神经",
+      "第 8 胸神经",
+      "第 10 胸神经",
+      "第 12 胸神经（肋下神经）"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "平对脐平面的腹前壁皮肤，其节段性感觉通常主要由哪一对胸神经前支管理？",
+    "sourceReference": "原题号 AN-2372；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:698",
+    "effectiveContentHash": "4c317dec171f3c448c27827dd84eab4382076c51109b7abd78268848b1cc4ebb",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "隐神经是股神经的皮支，经收肌管后分布于小腿内侧面和足内侧缘。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 698,
+    "medicallyReviewed": false,
+    "options": [
+      "闭孔神经皮支",
+      "隐神经",
+      "股外侧皮神经",
+      "腓肠神经",
+      "股后皮神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "与股血管共同通过收肌管，后来分布于小腿内侧面及足内侧缘的皮神经是？",
+    "sourceReference": "原题号 AN-2374；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:699",
+    "effectiveContentHash": "55b5a454f08c0425043fb60051fbed35505cb416c8dbedbaada048ea3f8f9534",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "骶丛位于盆腔内，在骶骨和梨状肌的前面。它由第 4 腰神经前支的一部分、第 5 腰神经前支以及全部骶神经和尾神经前支交织而成。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 699,
+    "medicallyReviewed": false,
+    "options": [
+      "腰大肌前面",
+      "梨状肌前面",
+      "闭孔外肌前面",
+      "臀大肌浅面",
+      "髂肌前面"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "骶丛位于盆腔内，在下列哪一块肌的前面？",
+    "sourceReference": "原题号 AN-2376；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:700",
+    "effectiveContentHash": "7bd9734d53f0312fd43b85d7c80edacf46569ebd20ede5aa8f6ec17bb3afcd9a",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "本版教材记载两条脊髓后动脉自椎动脉发出，沿脊髓后外侧沟下行。",
+    "kind": "单选",
+    "knowledge": "第八节 脊髓和脑的血管",
+    "localID": 700,
+    "medicallyReviewed": false,
+    "options": [
+      "一条，沿前正中裂下行",
+      "两条，沿后外侧沟附近下行",
+      "两条，沿前正中裂下行",
+      "一条，沿后正中沟下行",
+      "四条，环绕脊髓均匀分布且没有固定沟裂"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "脊髓后动脉通常为几条，主要沿哪一沟下行？",
+    "sourceReference": "原题号 AN-2386；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:701",
+    "effectiveContentHash": "cde2a37d16c6618d161f6344d5b18b84d9be959fd13cabafcee416e445602884",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "杏仁体位于海马旁回钩的深面，与内脏活动及情绪有关。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 701,
+    "medicallyReviewed": false,
+    "options": [
+      "位于小脑齿状核内，专管精细触觉",
+      "位于海马旁回钩的深面，参与情绪和内脏活动的调节",
+      "就是内侧膝状体的别名",
+      "位于延髓橄榄的深面",
+      "属于一般躯体运动柱的脑神经核"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "杏仁体的位置和功能，符合通行解剖学描述的是？",
+    "sourceReference": "原题号 AN-2398；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:702",
+    "effectiveContentHash": "c7ccf66bfaf69db6d4fa6de3ac8bff4c96f8e1370297141cc1e37114718b9055",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "皮质脊髓前束只下行至颈髓和上胸髓。纤维大部分经白质前连合逐节交叉，支配躯干肌和上肢近端肌；不交叉部分主要支配同侧躯干肌。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 702,
+    "medicallyReviewed": false,
+    "options": [
+      "走在后索内，支配对侧手部骨间肌",
+      "走在外侧索，并在脊髓内再次全部交叉",
+      "走在前索，大部分纤维经白质前连合逐节交叉，主要支配躯干肌和上肢近端肌",
+      "走在脊髓丘脑侧束的浅面，专管痛温觉",
+      "只存在于骶髓，支配足底肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "皮质脊髓前束在脊髓内的主要位置和支配特点是？",
+    "sourceReference": "原题号 AN-2401；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:703",
+    "effectiveContentHash": "bec3880b2468b580a0db4b12c1739930af2d165b7c3e5de7636d5552c1d8e920",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "髂腹股沟神经可分布至阴囊皮肤；题设保留伸膝和小腿内侧感觉，不符合股神经主干损伤。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 703,
+    "medicallyReviewed": false,
+    "options": [
+      "股神经主干",
+      "髂腹股沟神经",
+      "坐骨神经",
+      "胫神经",
+      "腓深神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "腹股沟疝修补后出现腹股沟部和阴囊皮肤感觉减退，伸膝和小腿内侧感觉保留。下列哪条神经最可能受损？",
+    "sourceReference": "原题号 AN-2409；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:704",
+    "effectiveContentHash": "0f516103b0892d35e8feea9ea3f2d5c174bab64736cc1f4d153b2d4d8b5d9685",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "舌咽神经内脏感觉纤维的周围突分布于颈动脉窦和颈动脉小球，中枢突止于孤束核。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 704,
+    "medicallyReviewed": false,
+    "options": [
+      "舌下神经",
+      "舌咽神经",
+      "副神经脊髓根",
+      "嗅神经",
+      "展神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "一侧颈动脉窦压力感受器的传入障碍后，该侧窦部的压力变化难以引起正常的心率和血压反射。这些传入纤维主要走行于哪对脑神经？",
+    "sourceReference": "原题号 AN-2410；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:714",
+    "effectiveContentHash": "667fe027d80b3fff1816ac5da47b267f65daa9a709c4415d1bde371c7e4f1f50",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "中央旁小叶前部和中央前回上部均有下肢运动代表区，主要管理对侧下肢的随意运动。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 714,
+    "medicallyReviewed": false,
+    "options": [
+      "对侧上肢",
+      "对侧下肢",
+      "同侧下肢",
+      "对侧面下部",
+      "同侧上肢"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "中央旁小叶前部的躯体运动代表区主要管理哪一部分的随意运动？",
+    "sourceReference": "原题号 AN-2291；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:4",
+    "effectiveContentHash": "c125d50c8d10df6623c6ca2dfc016b43cb31563ef28c544f21763493b8a743ff",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "骶副交感节前纤维来自脊髓S₂～₄，组成盆内脏神经加入盆丛，分支到达结肠左曲以下的降结肠、乙状结肠等。",
+    "kind": "单选",
+    "knowledge": "内脏神经",
+    "localID": 4,
+    "medicallyReviewed": true,
+    "options": [
+      "盆内脏神经（S2–4）",
+      "动眼神经",
+      "胸交感干作为副交感来源"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "结肠左曲以下的降结肠、乙状结肠接受哪组副交感神经支配？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 内脏神经 · AN-1365 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:6",
+    "effectiveContentHash": "43134d027f2ae97f690a0c1b29f58088f76f9a7ed1356dc1431d438e1d147b92",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "必须把小脑扁桃体与枕骨大孔的毗邻记牢。",
+    "kind": "单选",
+    "knowledge": "脑",
+    "localID": 6,
+    "medicallyReviewed": true,
+    "options": [
+      "小脑扁桃体经枕骨大孔疝出压迫延髓",
+      "乙状结肠扭转作为直接颅内原因"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "颅内压增高患者突然呼吸心跳骤停，最危险的是？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑 · AN-1356 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:7",
+    "effectiveContentHash": "0874749db4bfe53cc7f34e5f6b38fae1d09672ad48c4499b89887fcd3851b945",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "感觉性语言中枢在颞上回后部。",
+    "kind": "单选",
+    "knowledge": "脑",
+    "localID": 7,
+    "medicallyReviewed": true,
+    "options": [
+      "运动性失语（Broca失语）",
+      "感觉性失语作为额下回后部损伤的典型"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "优势半球额下回后部受损，出现能理解他人言语但不能说话，称为？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑 · AN-1358 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:10",
+    "effectiveContentHash": "e11c55401699a35a5f8e2475d83d49468ab77c0506a004c305b9bc23b85b63fb",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "小脑半球主要协调同侧肢体运动。",
+    "kind": "单选",
+    "knowledge": "中枢神经系统",
+    "localID": 10,
+    "medicallyReviewed": true,
+    "options": [
+      "只在对侧面部",
+      "双眼视网膜",
+      "对侧嗅觉黏膜",
+      "同侧肢体"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "患者一侧小脑半球受损，肢体协调异常通常主要出现于？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 中枢神经系统 · AN-0274 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:16",
+    "effectiveContentHash": "ae18caca056500e1905dafdfc9d7697d29353dcd69e8d21f94643d2bad74e471",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "“三偏”是内囊损害的经典表现。",
+    "kind": "单选",
+    "knowledge": "脑",
+    "localID": 16,
+    "medicallyReviewed": true,
+    "options": [
+      "内囊只含联络纤维",
+      "内囊集中了皮质脊髓束、丘脑皮质束和视辐射等"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "右侧内囊出血出现左侧偏瘫、左侧偏身感觉障碍和偏盲，是因为？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑 · AN-1357 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:26",
+    "effectiveContentHash": "6bc28b4d2573945c905ca2e3ec653a29852b40396864d7d0cab95195d3184f71",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "感觉性语言中枢位于优势半球颞上回后部，受损后引起感觉性失语：能发音说话，但不能理解言语的含义。额下回后部是运动性语言中枢，损伤后能理解言语但不能说话；中央前回为躯体运动中枢；距状沟两岸为视觉中枢。",
+    "kind": "单选",
+    "knowledge": "脑",
+    "localID": 26,
+    "medicallyReviewed": true,
+    "options": [
+      "额下回后部",
+      "颞上回后部",
+      "中央前回上2/3",
+      "距状沟两岸"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "患者能流畅说话，但听不懂他人讲话，也不能理解自己所说内容。病灶最可能位于优势半球的？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑 · AN-1939 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:28",
+    "effectiveContentHash": "885324917837a0e3ca8e6553a279320755dddd9ce2deeedc2d078b0fe87b6c7e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "由于脊髓短于椎管，腰髓节约平对第10～12胸椎，骶、尾髓节约平对第1腰椎，故不能按同序数椎骨来理解腰骶节段的位置。",
+    "kind": "单选",
+    "knowledge": "脊髓",
+    "localID": 28,
+    "medicallyReviewed": true,
+    "options": [
+      "第1～5腰椎椎体",
+      "全部骶椎",
+      "第10～12胸椎",
+      "第3～7颈椎"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "成人腰髓节段大约平对哪些椎骨？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脊髓 · AN-1880 · 经典考点改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:29",
+    "effectiveContentHash": "e39d088bdc647c7f0c8cb5b1335dc2c61b106b3bbd75d0585dcccbfbc4a7b5f5",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "正中神经在腕部位置浅表，损伤后鱼际肌瘫痪、对掌不能，并出现桡侧三个半指掌面感觉障碍，呈现猿手外观。",
+    "kind": "单选",
+    "knowledge": "周围神经系统",
+    "localID": 29,
+    "medicallyReviewed": true,
+    "options": [
+      "桡神经深支（仅支配伸肌，不含鱼际肌）",
+      "腋神经",
+      "正中神经",
+      "肋间神经"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "患者腕掌部切割伤后，拇指不能对掌，手掌鱼际平坦，第1、2指掌面感觉减退。最可能损伤的神经是？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 周围神经系统 · AN-1884 · 经典考点改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:30",
+    "effectiveContentHash": "5400efa00ba35795183bc42a03de152a74a0b147544e97fc8e9bf85f4915fd41",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "传出是面神经。",
+    "kind": "单选",
+    "knowledge": "脑神经",
+    "localID": 30,
+    "medicallyReviewed": true,
+    "options": [
+      "视神经作为角膜反射的唯一传入",
+      "舌下神经",
+      "三叉神经眼神经"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "角膜反射消失，若能闭眼但不能引出反射，首先考虑传入障碍，传入神经是？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑神经 · AN-1363 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:31",
+    "effectiveContentHash": "8f779f1907ec596a6c9bc05a1b57ef4f5c09009efb3574844bc0265b70460e94",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "躯体感觉皮质主要接受对侧传入，定位需结合部位。",
+    "kind": "单选",
+    "knowledge": "中枢神经系统",
+    "localID": 31,
+    "medicallyReviewed": true,
+    "options": [
+      "左侧嗅觉",
+      "双眼屈光",
+      "右侧听骨活动",
+      "右侧躯体一般感觉"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "病变位于左侧中央后回，最可能影响什么？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 中枢神经系统 · AN-0275 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:38",
+    "effectiveContentHash": "5d516e83973f6b3d78aade876a7569f2290b8a54b34a5102a99a00dc4ccaa634",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "解剖上终池虽安全，但颅内压关系全局。",
+    "kind": "单选",
+    "knowledge": "脑脊膜与血管",
+    "localID": 38,
+    "medicallyReviewed": true,
+    "options": [
+      "脊髓圆锥被针头完整切断作为最常见必发事件",
+      "小脑扁桃体疝等危险"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腰穿测压或放液前须排除颅内高压并谨慎操作，是因为突然减压可能导致？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑脊膜与血管 · AN-1367 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

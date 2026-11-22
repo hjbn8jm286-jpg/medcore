@@ -1,0 +1,77 @@
+[
+  {
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "咽上起颅底，下于第6颈椎体下缘移行为食管；喉口只是喉咽与喉腔相通的开口。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 201,
+    "medicallyReviewed": true,
+    "options": [
+      "上起颅底,下至喉口",
+      "咽的前壁是不完整的",
+      "咽分为鼻咽、口咽和喉咽三部分",
+      "咽经喉和气管相通",
+      "咽是空气和食物的共同通道"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "有关咽的描述,哪个是错误的( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 12",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "第三狭窄位于穿膈食管裂孔处，平第10胸椎体，距中切牙约40 cm。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 215,
+    "medicallyReviewed": true,
+    "options": [
+      "中切牙25cm",
+      "中切牙40cm",
+      "咽峡40cm",
+      "中切牙45cm",
+      "咽峡45cm"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管的第三个狭窄距( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 26",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "肺外呼吸道由鼻、咽、喉、气管和主支气管构成；只列前四部分遗漏主支气管。",
+    "kind": "单选",
+    "knowledge": "呼吸系统组成",
+    "localID": 222,
+    "medicallyReviewed": true,
+    "options": [
+      "呼吸系统由肺和肺外呼吸道两部分构成",
+      "鼻、咽、喉称上呼吸道",
+      "气管及各级支气管称下呼吸道",
+      "肺外呼吸道仅包括鼻、咽、喉和气管，不包括主支气管",
+      "肺由肺内各级支气管及肺泡构成"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 33",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

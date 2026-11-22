@@ -1,0 +1,35 @@
+{
+  "chapterAndExcludedKindRuns" : 41,
+  "explicitTopicDifficultyRuns" : 8,
+  "levelHistogram" : [
+    {
+      "count" : 71,
+      "level" : 1
+    },
+    {
+      "count" : 332,
+      "level" : 2
+    },
+    {
+      "count" : 1433,
+      "level" : 3
+    },
+    {
+      "count" : 29,
+      "level" : 4
+    },
+    {
+      "count" : 5,
+      "level" : 5
+    }
+  ],
+  "matchedHolds" : 75,
+  "multiPageRankedSearchCases" : 2,
+  "nativePaperRuns" : 7,
+  "packageDifficultyRuns" : 90,
+  "presetFallbackAll" : true,
+  "rankedSearchRuns" : 5,
+  "rows" : 1870,
+  "sparseFirstMatchPastFirstPage" : true,
+  "visibleGradeChanges" : 0
+}

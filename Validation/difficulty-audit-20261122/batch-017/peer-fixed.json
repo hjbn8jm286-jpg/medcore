@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:155",
+    "effectiveContentHash": "5b04123c5589ce079ecb95bef5d3064219c43ed3268c0259908ac1b0552fcf8e",
+    "level": 1,
+    "reason": "直接回忆肱三头肌共同肌腱止于尺骨鹰嘴",
+    "confidence": "high",
+    "basis": "臂肌"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:139",
+    "effectiveContentHash": "cb8d8bfa378e58e5c87f310df1dd86cc0205eceb7eb6803cbb4ccd932db7586e",
+    "level": 2,
+    "reason": "区分咀嚼肌与有相近口周位置的表情肌",
+    "confidence": "high",
+    "basis": "头肌"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:177",
+    "effectiveContentHash": "3ee5865a8e35642869b4bda2d115d259a26ce46105fd5d36567688dd5d09816d",
+    "level": 1,
+    "reason": "直接回忆关节囊内层滑膜",
+    "confidence": "high",
+    "basis": "关节基本构造"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:143",
+    "effectiveContentHash": "8d36f00ac146f349e77b22a28aeaff6d741f8930aea4e145b39565af917ccfbe",
+    "level": 2,
+    "reason": "区分三头共同伸肘与长头跨肩协助伸肩",
+    "confidence": "high",
+    "basis": "臂肌"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:174",
+    "effectiveContentHash": "6d92f4db91baa4b15f404f7d299e81d3e91b271b45bc6caba613db24597d04f7",
+    "level": 2,
+    "reason": "在熟悉运动分类中按矢状轴的收、展和侧屈规则归类，排除屈伸和旋转",
+    "confidence": "high",
+    "basis": "关节运动与轴"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:175",
+    "effectiveContentHash": "5bca372e3154bc97cc503407b9afbab84f0d532a00b0cea155ab792dba9689ed",
+    "level": 3,
+    "reason": "把鼻部外伤后脑脊液经鼻外漏归因于隔开鼻腔与颅前窝的薄筛板",
+    "confidence": "high",
+    "basis": "筛骨与颅前窝"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:694",
+    "effectiveContentHash": "e394c0f28868ba1e28c3c50698b37acd88de7de417fb6bf97d10509b2c82b7ae",
+    "level": 3,
+    "reason": "分别从膈肌障碍和臂前屈肌合并前臂外侧感觉障碍定位神经；两小问相互独立。答案仅文本存储",
+    "confidence": "medium",
+    "basis": "颈丛及臂丛"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:447",
+    "effectiveContentHash": "a5adebbcb814e2c5c0a462d41394928b5940873f7d206411af0d632a8e96538f",
+    "level": 1,
+    "reason": "识别薄楔束结节深面的同名核",
+    "confidence": "high",
+    "basis": "延髓外形"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:467",
+    "effectiveContentHash": "b05913f68b1ea8aa3a3618b698c4e5c444cb80038e42cb1433a8e9da98bea44a",
+    "level": 1,
+    "reason": "直接回忆枕大神经源自C2后支",
+    "confidence": "high",
+    "basis": "颈脊神经后支"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:472",
+    "effectiveContentHash": "01dc46a9ad7d2bdbe179fcf8b2f62b6c86362940374688a44d9072fa6bb05190",
+    "level": 1,
+    "reason": "直接回忆星状神经节的两个固定融合成分",
+    "confidence": "high",
+    "basis": "交感干"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:635",
+    "effectiveContentHash": "a91b5f27e68166cd9bb4bd988dce79a2045135ca97a124c6337809eaf71ab0ef",
+    "level": 1,
+    "reason": "直接回忆听觉一级胞体在螺旋神经节",
+    "confidence": "high",
+    "basis": "听觉传导"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:657",
+    "effectiveContentHash": "b3875ef611b13a63c0143397f4eebb5a256b7dd4635ea9a8424cbeec7646f59c",
+    "level": 1,
+    "reason": "直接回忆第四脑室与延髓及脊髓中央管的向下连通",
+    "confidence": "high",
+    "basis": "第四脑室"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:856",
+    "effectiveContentHash": "318440c5edd1e9e0ab7ebdde22a12ab0af4a37710f7f00a31e18e32673cdffe5",
+    "level": 1,
+    "reason": "熟悉走行原句和分布可直接再认颞浅动脉",
+    "confidence": "high",
+    "basis": "颈外动脉分支"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:961",
+    "effectiveContentHash": "f968eb2ab228377910d4ce5f5c5e0d2931ffb4fd943321782bece63c15369987",
+    "level": 2,
+    "reason": "对照两条浅静脉桡尺侧起点，并辨肘正中静脉交通",
+    "confidence": "high",
+    "basis": "上肢浅静脉"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:6",
+    "effectiveContentHash": "edb78e0d866d17bed8ee79e0119bb0eaad2cf3fdd2a95ec7c3ce93c5ca3b565e",
+    "level": 1,
+    "reason": "直接回忆心及心包位于中纵隔",
+    "confidence": "high",
+    "basis": "纵隔"
+  }
+]

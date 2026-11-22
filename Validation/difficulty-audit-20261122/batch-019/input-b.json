@@ -1,0 +1,355 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:498",
+    "effectiveContentHash": "4707ea525a5b8e4b2db7c75c7bc014f1b8f17b99f3499ee4a1dad7dcc1ff124a",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "本版大、小骨盆界线经过骶骨岬、弓状线、耻骨梳、耻骨结节和耻骨联合上缘，围成上口；坐骨结节参与围成下口。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 498,
+    "medicallyReviewed": false,
+    "options": [
+      "耻骨梳和耻骨联合上缘",
+      "骶骨岬",
+      "坐骨结节",
+      "弓状线"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "分界大、小骨盆的界线不包括( )",
+    "sourceReference": "原题号 AN-1528；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:499",
+    "effectiveContentHash": "e685769fdf79a84e9970f5791aa23e715720a0a9ce8d01f9766cb77714acd68e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "相邻椎体之间以椎间盘形成软骨连结，相邻椎骨的关节突形成滑膜关节。所列三条韧带既不是滑膜关节，也不是椎间盘。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 499,
+    "medicallyReviewed": false,
+    "options": [
+      "椎间盘为滑膜关节，关节突关节为软骨连结",
+      "棘间韧带为滑膜关节，椎间盘属于缝",
+      "前纵韧带为滑膜关节，黄韧带为软骨连结",
+      "椎间盘为软骨连结，关节突关节为滑膜关节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "相邻两椎骨之间，既有软骨连结又有滑膜关节，其正确组合是( )",
+    "sourceReference": "原题号 AN-1532；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:500",
+    "effectiveContentHash": "d633110d9a823fd1307dce24dd7586b8261de02acadf184b8cc87df6515ffa3f",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "黄韧带连于相邻椎弓板，参与构成椎管后壁，在棘间韧带的前方。前、后纵韧带分别位于椎体前、后；髂股韧带则属于髋关节。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 500,
+    "medicallyReviewed": false,
+    "options": [
+      "后纵韧带",
+      "髂股韧带",
+      "前纵韧带",
+      "黄韧带"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "从后方经腰椎间隙正中入路穿刺，穿过棘上韧带和棘间韧带后，接下来遇到哪条韧带？",
+    "sourceReference": "原题号 AN-1534；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:501",
+    "effectiveContentHash": "b13eebfc3bc8a4008e7c289e806801b91747455ac23690f068f5997b64fcfdaf",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "单侧翼外肌收缩可使下颌移向对侧。患侧翼外肌瘫痪时，健侧翼外肌把下颌推向对侧，即患侧。咬肌主要上提下颌，眼轮匝肌和颊肌属于由面神经支配的面肌。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 501,
+    "medicallyReviewed": false,
+    "options": [
+      "翼外肌",
+      "眼轮匝肌",
+      "咬肌",
+      "颊肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "一侧下颌神经损伤后，患者张口时下颌偏向患侧，主要是因为患侧哪块肌瘫痪( )",
+    "sourceReference": "原题号 AN-1536；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:502",
+    "effectiveContentHash": "e5a23f74d6d175b62031599046f36ccf7af75a523e3a9e16e5dea3bf226bffb4",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "腹股沟韧带下方，股动脉外侧为股神经，内侧为股静脉；由外向内依次为股神经、股动脉、股静脉。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 502,
+    "medicallyReviewed": false,
+    "options": [
+      "股静脉、股动脉、股神经",
+      "股动脉、股神经、股静脉",
+      "股神经、股动脉、股静脉",
+      "股神经、股静脉、股动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "紧邻腹股沟韧带下方，股三角内主要神经和血管由外向内通常怎样排列？",
+    "sourceReference": "原题号 AN-1543；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:503",
+    "effectiveContentHash": "7572ac579d54c1d31691f5202c5e6f62d31a531ed982ac13f96c41fbd23c0d5d",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "股中间肌属于股四头肌，位于股直肌深面，起于股骨体前面。其余三块均不是股四头肌的组成部分。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 503,
+    "medicallyReviewed": false,
+    "options": [
+      "股薄肌",
+      "长收肌",
+      "股中间肌",
+      "半膜肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "大腿前方切口需将股直肌与深面的肌分开，紧贴股骨体前面的股四头肌组成部分是？",
+    "sourceReference": "原题号 AN-1548；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:504",
+    "effectiveContentHash": "7fe664a61ad5046e9a9c8629e21ed1af07cb6e7bc0ac288f3038d7759293261e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "拇长屈肌止于拇指远节指骨底，使拇指指间关节屈曲；拇短屈肌止于近节指骨，主要屈掌指关节。拇长伸肌伸拇指，拇长展肌展拇指。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 504,
+    "medicallyReviewed": false,
+    "options": [
+      "拇短屈肌腱",
+      "拇长伸肌腱",
+      "拇长屈肌腱",
+      "拇长展肌腱"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "拇指末节屈曲消失、其掌指关节仍能主动屈曲，损伤最符合哪条肌腱？",
+    "sourceReference": "原题号 AN-1549；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:507",
+    "effectiveContentHash": "3e78f40908a1fe29009d755c068c5a73cd4b09297c87bdc0da89634bf5b00613",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "女性骨盆较宽短，上口近似圆形，骨盆腔呈圆桶状，耻骨下角为90°～100°；男性上口近似桃形，骨盆腔似漏斗，耻骨下角为70°～75°。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 507,
+    "medicallyReviewed": false,
+    "options": [
+      "入口更近似心形，骨盆腔呈漏斗状",
+      "耻骨下角明显为锐角，通常小于 70 度",
+      "耻骨下角较大，约90°～100°",
+      "骶骨岬更为突出，界线呈明显心形"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "识别男、女性骨盆时，下列哪项通常更符合女性骨盆的特点？",
+    "sourceReference": "原题号 AN-1818；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:513",
+    "effectiveContentHash": "266535ece5a94e6ac79d8ff80040a590cea1c27d4d70fa1be90e0c1cf25d3d84",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "本版教材称臀大肌外上1/4深面无较大的血管和神经，因此列为常用的肌内注射部位。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 513,
+    "medicallyReviewed": false,
+    "options": [
+      "内上象限",
+      "外下象限",
+      "内下象限",
+      "中央",
+      "臀大肌外上1/4"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "本教材所述臀大肌肌内注射的常用部位位于何处？",
+    "sourceReference": "原题号 AN-NOTION-20261112-088；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:707",
+    "effectiveContentHash": "f4ab7c1cd6e130fce8e163c35d19fcdf7d59791e750e9f28b2342dfe4af4e0bd",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肋间外肌位于肋间隙浅层，自上位肋骨下缘起，肌束斜向前下，止于下位肋骨上缘。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 707,
+    "medicallyReviewed": false,
+    "options": [
+      "向后下方",
+      "向前上方",
+      "垂直向下",
+      "向前下方"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肋间外肌从上位肋骨下缘到下位肋骨上缘，肌束向哪个方向斜行？",
+    "sourceReference": "原题号 orig-038；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:1",
+    "effectiveContentHash": "b45a999af2f30528b7daf3384cf73f9a53f7f678ad70394c972b56eaa176f469",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "判断时要先看哪块骨被固定。题中移动的是胫骨，前交叉韧带限制胫骨相对股骨向前移，后交叉韧带则限制胫骨向后移。",
+    "kind": "单选",
+    "knowledge": "关节学、膝关节、前交叉韧带",
+    "localID": 1,
+    "medicallyReviewed": false,
+    "options": [
+      "后交叉韧带",
+      "胫侧副韧带",
+      "前交叉韧带",
+      "腓侧副韧带"
+    ],
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "prompt": "在膝关节标本上固定股骨，使膝关节保持屈曲。去除一条韧带后，与完整标本相比，胫骨上端向前移动的幅度明显增大。去除的最可能是哪条韧带？",
+    "sourceReference": "原图 7348",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:2",
+    "effectiveContentHash": "cd1863fed23b67f77bface6b5cce070515d8c5afba7b0067d4130de2a3dc32c6",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "前锯肌既牵引肩胛骨向前，也使其内侧缘贴紧胸廓。胸小肌同样能牵拉肩胛骨向前下方，因此只看“前推无力”容易误选；内侧缘和下角翘起才是鉴别线索。",
+    "kind": "单选",
+    "knowledge": "肌学、肩胛骨的运动、前锯肌",
+    "localID": 2,
+    "medicallyReviewed": false,
+    "options": [
+      "菱形肌",
+      "前锯肌",
+      "胸小肌",
+      "肩胛提肌"
+    ],
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "prompt": "一名学生做双手推墙动作时，右侧肩胛骨内侧缘和下角明显翘起。下列哪块肌肉的作用减弱，最能同时解释“向前推的力量减弱”和“肩胛骨翘起”？",
+    "sourceReference": "原图 7352",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:67",
+    "effectiveContentHash": "756b64e38828923d36f73c2bbe64599d57a6ec1431bbc68b7aed157b9f76d6ba",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "chapter": "第一章 运动系统",
+    "developmentOnly": true,
+    "explanation": "滑膜与关节软骨围成关节腔，内有少量滑液且为负压；不能说由纤维膜与滑膜之间围成。",
+    "kind": "多选",
+    "knowledge": "关节学",
+    "localID": 67,
+    "medicallyReviewed": true,
+    "options": [
+      "关节面覆盖有一层关节软骨",
+      "关节囊分为纤维膜和滑膜",
+      "关节腔由关节囊的纤维膜和滑膜围成",
+      "关节腔内有少量滑液",
+      "关节腔内呈负压"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于关节的描述，正确的有？",
+    "sourceReference": "卷01.docx / 第一章 运动系统 / 关节学 · orig-066 · 用户提供题库 / 原题库",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

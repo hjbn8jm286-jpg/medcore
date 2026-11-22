@@ -1,0 +1,560 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:424",
+    "effectiveContentHash": "420fc90d47c716e381e2f335ebe150a067967eda7cae790b02a0a14fe4df65ac",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "头面部的痛温觉第一级神经元胞体在三叉神经节，中枢突进入脑干后下降，在三叉神经脊束核换元；第二级纤维交叉至对侧，经三叉丘系上行至丘脑腹后内侧核。脊神经节是躯干四肢感觉的第一级胞体所在；薄束核是躯干四肢意识性本体感觉在延髓的换元核；外侧膝状体是视觉通路的中继核。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 424,
+    "medicallyReviewed": false,
+    "options": [
+      "脊神经节",
+      "三叉神经脊束核",
+      "薄束核",
+      "外侧膝状体"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "头面部痛温觉传导通路的第二级神经元胞体主要位于？",
+    "sourceReference": "原题号 AN-2195；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:669",
+    "effectiveContentHash": "ee01e21e7252fb989d551c525306b14a47b9febdce6e0ab72249f81f4a75193e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "红核和黑质与运动调节有关；大脑脚底的锥体束属于随意运动的下行传导通路。",
+    "kind": "多选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 669,
+    "medicallyReviewed": false,
+    "options": [
+      "红核",
+      "黑质",
+      "大脑脚底的锥体束纤维",
+      "小脑齿状核",
+      "端脑的豆状核"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "中脑内与运动调节或随意运动传导有关的结构有？",
+    "sourceReference": "原题号 AN-1883；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:694",
+    "effectiveContentHash": "e394c0f28868ba1e28c3c50698b37acd88de7de417fb6bf97d10509b2c82b7ae",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：E；第2小问：D",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 E：膈神经为颈丛分支并支配膈。第2小问 D：肌皮神经支配臂前群肌，终支延续为前臂外侧皮神经。",
+    "kind": "配伍",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 694,
+    "medicallyReviewed": false,
+    "options": [
+      "股外侧皮神经",
+      "髂腹下神经",
+      "桡神经深支（骨间后神经）",
+      "肌皮神经",
+      "膈神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 损伤后同侧膈肌运动障碍，严重时可出现呼吸困难的是？\n(2) 损伤后屈肘力量明显减弱，并有前臂外侧皮肤感觉减退的是？",
+    "sourceReference": "原题号 AN-2338；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:425",
+    "effectiveContentHash": "d133c303036eb6f7305fbe2c8e29ba2e7cc56486a903b9af51d1864606e3404c",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "右侧视束传导的是双眼右半侧视网膜的信息，对应于双眼左侧半视野。因此右侧视束完全损伤后出现双眼左侧同向性偏盲。一眼全盲多见于该侧视神经损伤；双眼颞侧偏盲是视交叉中央部（交叉的鼻侧纤维）受损的典型表现，与视束损伤不同。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 425,
+    "medicallyReviewed": false,
+    "options": [
+      "右眼全盲",
+      "双眼右侧半视野缺损",
+      "双眼左侧半视野缺损（同向性偏盲）",
+      "双眼颞侧半视野缺损"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患者因颅脑外伤完全损伤右侧视束。检查时最典型的视野改变是？",
+    "sourceReference": "原题号 AN-2196；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:670",
+    "effectiveContentHash": "7516e57cf301eefc4f8a090c048128d7ff0f7a4150914fdf2ba68b86f5233d7c",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "股神经、闭孔神经和股外侧皮神经来自腰丛。坐骨神经来自骶丛；膈神经来自颈丛。",
+    "kind": "多选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 670,
+    "medicallyReviewed": false,
+    "options": [
+      "股神经",
+      "闭孔神经",
+      "股外侧皮神经",
+      "坐骨神经",
+      "膈神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "腰丛位于腰大肌深面。由该丛发出并主要分布于下肢的神经通常有？",
+    "sourceReference": "原题号 AN-1936；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:705",
+    "effectiveContentHash": "db5695d411aee79fbda663f4d385f984c2ff8fa91febde2c89b080042c0b95bf",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：A；第2小问：B",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第 1 小问 A：动眼神经副核位于中脑，其节前纤维随动眼神经出脑，到睫状神经节交换神经元。节后纤维支配瞳孔括约肌和睫状肌，分别参与缩瞳和视近调节。第 2 小问 B：上泌涎核位于脑桥，其节前纤维随面神经走行。一部分经岩大神经到翼腭神经节，节后纤维分布于泪腺和鼻腔黏膜腺；另一部分经鼓索加入舌神经，到下颌下神经节，节后纤维分布于下颌下腺和舌下腺。下泌涎核与腮腺有关；迷走神经背核支配大部分胸腹腔脏器；疑核支配咽喉肌，不属于副交感核。",
+    "kind": "配伍",
+    "knowledge": "第五节 内脏神经系统",
+    "localID": 705,
+    "medicallyReviewed": false,
+    "options": [
+      "动眼神经副核（E-W 核）",
+      "上泌涎核",
+      "下泌涎核",
+      "迷走神经背核",
+      "疑核"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 使瞳孔缩小并参与晶状体视近调节的副交感节前神经元，其胞体位于中脑，轴突随动眼神经出脑。该核团是哪一个？\n(2) 调节泪腺、下颌下腺和舌下腺分泌的副交感节前神经元，其胞体位于脑桥，轴突加入面神经。该核团是哪一个？",
+    "sourceReference": "原题号 AN-2430；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:442",
+    "effectiveContentHash": "1a0bb3286ab208316026a45378e021523fe264fbb12913b28479498537a7f10d",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "脑和脊髓表面都有三层被膜，由外向内为硬膜、蛛网膜和软膜。硬膜坚韧，蛛网膜薄而透明，软膜紧贴脑和脊髓表面并随沟裂深入。层次记错，就会把硬膜外隙、硬膜下隙和蛛网膜下隙的位置写反。",
+    "kind": "单选",
+    "knowledge": "第六节 脊髓和脑的被膜",
+    "localID": 442,
+    "medicallyReviewed": false,
+    "options": [
+      "软膜、蛛网膜、硬膜",
+      "硬膜、蛛网膜、软膜",
+      "硬膜、软膜、蛛网膜",
+      "蛛网膜、硬膜、软膜"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "脑和脊髓的被膜由外向内依次是？",
+    "sourceReference": "原题号 AN-2252；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:692",
+    "effectiveContentHash": "008e95fff27141a5ee275ad461d4bdfa0fccfb74eaaa6ead539998b7ca3e82a4",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "本版教材列出四对小脑核：齿状核、栓状核、球状核和顶核。",
+    "kind": "多选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 692,
+    "medicallyReviewed": false,
+    "options": [
+      "红核",
+      "齿状核",
+      "顶核",
+      "下橄榄核",
+      "栓状核"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "属于小脑核的有？",
+    "sourceReference": "原题号 AN-2323；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:76",
+    "effectiveContentHash": "0efb153c8303612c182ab8c37e400c6b04970474b8d532daa185059596aa4845",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "(1) A；(2) C",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "颜色和节段都是辨认要点。",
+    "kind": "配伍",
+    "knowledge": "内脏神经",
+    "localID": 76,
+    "medicallyReviewed": true,
+    "options": [
+      "白交通支",
+      "灰交通支",
+      "盆内脏神经",
+      "迷走神经",
+      "膈神经"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 含交感节前纤维，仅见于胸腰段脊神经\n(2) 含骶副交感节前纤维",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 内脏神经 · AN-1377 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:446",
+    "effectiveContentHash": "5452185ee049c90807bd7451143cf6d380495eae04b467c862b16cadde66bbe6",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "颈神经有 8 对，颈椎只有 7 块。C1–C7 神经在同序数颈椎上方出椎管，C8 神经则经第 7 颈椎与第 1 胸椎之间的椎间孔穿出。故选 C。A 虚构了第 8 颈椎；B 是 C7 神经的出口；D 相当于 T1 神经的出口；E 与第 1、2 颈神经相关，不是 C8。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 446,
+    "medicallyReviewed": false,
+    "options": [
+      "第 8 颈椎椎弓下方（人体有第 8 颈椎）",
+      "第 7 颈椎上方的椎间孔",
+      "第 7 颈椎与第 1 胸椎之间的椎间孔",
+      "第 1 胸椎下方的椎间孔",
+      "寰椎与枢椎之间"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "第 8 颈神经出椎管的部位是？",
+    "sourceReference": "原题号 AN-2278；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:447",
+    "effectiveContentHash": "a5adebbcb814e2c5c0a462d41394928b5940873f7d206411af0d632a8e96538f",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "薄束、楔束在延髓下部背面形成薄束结节和楔束结节，其深面即薄束核与楔束核，为意识性本体感觉和精细触觉通路的第二级神经元所在，故选 A。红核、黑质在中脑；脑桥核在脑桥基底；齿状核、顶核是小脑核；丘脑腹后核和膝状体属于间脑。C、B、D、E 均定位错误。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 447,
+    "medicallyReviewed": false,
+    "options": [
+      "薄束核和楔束核",
+      "脑桥核和面神经核",
+      "红核和黑质",
+      "齿状核和顶核",
+      "丘脑腹后核和膝状体"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "延髓背侧面下部，薄束、楔束上端深面的核团分别是？",
+    "sourceReference": "原题号 AN-2280；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:448",
+    "effectiveContentHash": "bb3f826a6ac497e724f365ef52e7f4a9b625ea7b274dc4b95bb11d80c2074129",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "视上核和室旁核属于下丘脑的神经内分泌核团，其神经元合成抗利尿激素（血管升压素）和催产素，轴突经漏斗（垂体柄）到达垂体后叶释放，故选 C。视觉、听觉的特异性中继核分别是外侧、内侧膝状体（属后丘脑），不是视上核、室旁核；下丘脑不发起随意运动；躯干四肢痛温觉在腹后外侧核中继。A、B、D、E 均不正确。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 448,
+    "medicallyReviewed": false,
+    "options": [
+      "作为视觉的特异性中继核，发出视辐射",
+      "作为听觉的特异性中继核，发出听辐射",
+      "合成抗利尿激素和催产素等，经垂体柄输送到垂体后叶",
+      "发起全部随意运动",
+      "中继躯干四肢的痛温觉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下丘脑的视上核和室旁核，最主要的功能联系是？",
+    "sourceReference": "原题号 AN-2288；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:449",
+    "effectiveContentHash": "5d9747adbd1622b66cd1dba23aab64d0d6025461aaad008e0f0a66586d331acc",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "豆状核位于岛叶深面，被内囊与尾状核、丘脑隔开，分为外侧的壳和内侧的苍白球，故选 A。尾状核与壳合称新纹状体，并不是豆状核本身；尾状核也不与苍白球组成豆状核；屏状核、杏仁体属广义基底核的其他部分。B 是最常见的概念混淆。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 449,
+    "medicallyReviewed": false,
+    "options": [
+      "壳和苍白球",
+      "尾状核和壳",
+      "尾状核和苍白球",
+      "屏状核和杏仁体",
+      "仅由苍白球构成"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "豆状核的组成是？",
+    "sourceReference": "原题号 AN-2293；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:450",
+    "effectiveContentHash": "1c75b97869d3b6171fca7567746604fcc7dbdb96271d780300f4481b6e47fd88",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "直窦由下矢状窦与大脑大静脉汇合而成，位于大脑镰与小脑幕相接处，向后注入窦汇（窦汇再分流入两侧横窦），故选 D。海绵窦在蝶鞍两侧，不直接接收直窦；上矢状窦后端也可汇入窦汇，但直窦并不注入上矢状窦前端；颈内静脉是乙状窦出颅后的延续；岩下窦沟通海绵窦与颈内静脉。",
+    "kind": "单选",
+    "knowledge": "第六节 脊髓和脑的被膜",
+    "localID": 450,
+    "medicallyReviewed": false,
+    "options": [
+      "海绵窦",
+      "上矢状窦的前端",
+      "直接延续为颈内静脉",
+      "窦汇",
+      "岩下窦"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "直窦向后通常注入哪一结构？",
+    "sourceReference": "原题号 AN-2298；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:451",
+    "effectiveContentHash": "02f32d9e1fc43ab7aa9f68b78a4a0eace375c2f398b8929bdf3a633005030e64",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "颈丛皮支（枕小、耳大、颈横、锁骨上神经）在胸锁乳突肌后缘中点处集中浅出，该处称为神经点，是颈部浅层神经阻滞的常用部位，故选 E。臂丛经斜角肌间隙出到锁骨下，并不在胸锁乳突肌后缘中点成组浅出；腰丛、骶丛在腰骶部；胸神经后支沿脊柱两侧节段性出现，并非在此处集中。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 451,
+    "medicallyReviewed": false,
+    "options": [
+      "臂丛",
+      "胸神经后支在此集中浅出",
+      "腰丛",
+      "骶丛",
+      "颈丛"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "在胸锁乳突肌后缘中点附近浅出的皮神经，主要来自哪一神经丛？",
+    "sourceReference": "原题号 AN-2300；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:452",
+    "effectiveContentHash": "672511c1816a4c7e355fa35180fdd750e55618d0145d3384ab81af03b8fb2e9e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "头面部痛温觉的第一级神经元在三叉神经节，第二级主要在三叉神经脊束核，发出纤维交叉到对侧组成三叉丘系，终止于丘脑腹后内侧核，故选 A。内侧丘系传导对侧躯干四肢的意识性本体感觉和精细触觉；外侧丘系是听觉上行纤维；视束属视觉通路；脊髓丘脑束传导对侧躯干四肢的痛温觉和粗触觉，不承担头面部痛温觉。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 452,
+    "medicallyReviewed": false,
+    "options": [
+      "三叉丘系",
+      "内侧丘系",
+      "外侧丘系",
+      "视束",
+      "脊髓丘脑束"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "头面部痛温觉第二级纤维交叉后上行，其主要纤维束称为？",
+    "sourceReference": "原题号 AN-2309；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:453",
+    "effectiveContentHash": "d07e397f14807b2ffce342bd7df266c15615a82ae658a075993e7f3e4bb07baf",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "瞳孔对光反射的传入经视神经、视交叉、视束和上丘臂到达顶盖前区，再联系两侧动眼神经副核，经动眼神经、睫状神经节到达瞳孔括约肌。该反射弧不经过外侧膝状体以后的视辐射和视皮质，因此皮质盲患者仍可保留对光反射，故选 C。A 把反射弧误接到视皮质；B 把传出说成视神经，方向错误；交感神经使瞳孔开大而不是缩小；调节反射与视皮质关系更密切，且不是“只有调节、没有对光”。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 453,
+    "medicallyReviewed": false,
+    "options": [
+      "瞳孔对光反射必须先到达视皮质才能完成",
+      "对光反射的传出纤维改道走视神经",
+      "对光反射弧在顶盖前区换元后经动眼神经完成，不必须经过视皮质",
+      "睫状神经节已被破坏，由交感神经代替缩瞳",
+      "闪光只能引起调节反射，不能引起对光反射"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患者因双侧枕叶视皮质广泛损伤而完全看不见外界景物，但用手电筒照射眼球时，两侧瞳孔仍能缩小。最合理的解剖学解释是？",
+    "sourceReference": "原题号 AN-2317；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:467",
+    "effectiveContentHash": "b05913f68b1ea8aa3a3618b698c4e5c444cb80038e42cb1433a8e9da98bea44a",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "枕大神经是第 2 颈神经后支的皮支，穿过斜方肌上份后管理枕部皮肤，是较粗大、保持节段性的脊神经后支之一。第 1 颈神经主要是运动性的枕下神经；颈丛的皮支来自前支，其中枕小神经也到枕部外侧，但不是枕大神经；面神经耳后支主要含运动纤维；副神经支配胸锁乳突肌和斜方肌。不要把枕大神经写成颈丛（前支）的皮支。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 467,
+    "medicallyReviewed": false,
+    "options": [
+      "第 1 颈神经前支",
+      "第 2 颈神经后支",
+      "第 5 颈神经前支（加入臂丛）",
+      "面神经的耳后支",
+      "副神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "枕大神经主要来自哪一神经的后支，并管理枕部皮肤的感觉？",
+    "sourceReference": "原题号 AN-2366；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:468",
+    "effectiveContentHash": "520495093a13e1899a0956fb75b0cd84748c854baa51fd704125f0fc3d5e6b4d",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "膈神经由颈丛发出后，在颈部沿前斜角肌前面下降，随后经锁骨下动、静脉之间入胸腔。中、后斜角肌位于前斜角肌的后外侧，不是膈神经贴行的那一面；胸锁乳突肌浅面和斜方肌上缘都是更浅或更后的层次，膈神经并不在皮下沿这两块肌表面下行。记住“前斜角肌前面”有助于在颈部手术中保护膈神经。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 468,
+    "medicallyReviewed": false,
+    "options": [
+      "中斜角肌前面",
+      "后斜角肌前面",
+      "前斜角肌前面",
+      "胸锁乳突肌浅面（皮下）",
+      "斜方肌上缘"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "膈神经在颈部下行时，紧贴哪一块肌的前面？",
+    "sourceReference": "原题号 AN-2368；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:469",
+    "effectiveContentHash": "7fa8f6c9bef1ce1e82d820067e5bec9ce4d8420e6451d2b3874bd16258ffc51a",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "肌皮神经自臂丛外侧束发出后，在臂部穿过喙肱肌，再于肱二头肌与肱肌之间下行，终支在肘部外侧浅出为前臂外侧皮神经。肱桡肌与桡神经关系密切；旋前圆肌与正中神经（或其骨间前神经）关系密切；旋后肌与桡神经深支（骨间后神经）关系密切；尺侧腕屈肌与尺神经关系密切。这些都是邻近、易混淆的“穿肌”关系，但不是肌皮神经的典型行程。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 469,
+    "medicallyReviewed": false,
+    "options": [
+      "肱桡肌",
+      "喙肱肌",
+      "旋前圆肌",
+      "旋后肌",
+      "尺侧腕屈肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肌皮神经在臂部通常先穿过哪一块肌，再进入臂前群各肌之间？",
+    "sourceReference": "原题号 AN-2369；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

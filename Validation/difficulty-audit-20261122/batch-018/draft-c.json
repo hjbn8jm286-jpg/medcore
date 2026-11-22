@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:660",
+    "effectiveContentHash": "cb354f5e232fea396180440f2ed649e7d24473a2c95a6622bd97863f283fc283",
+    "level": 2,
+    "reason": "对照白交通支的节前纤维及胸腰段范围、灰交通支的节后纤维及全脊神经范围。",
+    "confidence": "medium",
+    "basis": "A依本版第1–3腰；其它教材常说T1–L2或偶至L3，建议锁定本版表述。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:661",
+    "effectiveContentHash": "15f8987aa8cbe5db63641170b19557c93cdf4ae301687f2546330c379685345b",
+    "level": 1,
+    "reason": "从小肠的副交感固定支配直接回忆迷走神经。",
+    "confidence": "high",
+    "basis": "B；盆内脏神经不支配该肠段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:662",
+    "effectiveContentHash": "502702f438e9d2ecfc78e75b5a96ca65efd6ab458ba16fb272f536cf0b04789d",
+    "level": 1,
+    "reason": "直接回忆脊柱内硬膜外隙的两侧界面。",
+    "confidence": "medium",
+    "basis": "A；B、C 分别误作硬膜下与蛛网膜下层面；若需可明示“椎管内”。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:663",
+    "effectiveContentHash": "eba948217aa092b0a4560a0723699d8cd3e174279837306585ef28022b685064",
+    "level": 1,
+    "reason": "直接再认大脑前动脉典型皮质分布。",
+    "confidence": "high",
+    "basis": "C，额顶内侧及上外侧缘；无缺损病例。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:664",
+    "effectiveContentHash": "0c5d8165a53183b40c276b30b67ec1f8475aa087b00abb879b32e7c1707b7544",
+    "level": 1,
+    "reason": "题干已经明说脊髓半横断且完整呈现经典表现，只须报出熟悉综合征。",
+    "confidence": "high",
+    "basis": "B；躯体深感觉和运动同侧，痛温对侧略低；未要求凭表现判病灶。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:665",
+    "effectiveContentHash": "4be0ab632526c3596b0ef80b13cff70ad39bd5fa42a1c6db0177948f60aaa79e",
+    "level": 1,
+    "reason": "其余选项仅涉及嗅、听，不用比较不同视野改变；识别距状沟视觉皮质即可。",
+    "confidence": "medium",
+    "basis": "B 是对应典型改变；若增加对侧同向与同侧同向等干扰，才必须进行侧别推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:668",
+    "effectiveContentHash": "b92ab563762ac795743a22e0a58682a03aa0d6c36433f67b057b01ec8550e05b",
+    "level": 1,
+    "reason": "题干事实上给出“黑质病变”，直接取同名结构。",
+    "confidence": "medium",
+    "basis": "C；显示答案的线索属命题质量问题，勿把措辞冗长作难度。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:671",
+    "effectiveContentHash": "0094ef7486a8909266469c438a83903fdc8ff182597c60a94daa94950a88ff49",
+    "level": 1,
+    "reason": "以已指定的内囊膝部直接回忆其典型下行束。",
+    "confidence": "high",
+    "basis": "B；皮质脊髓束主要位于后肢，额桥束于前肢。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:673",
+    "effectiveContentHash": "8e384e639615bdc5e08406b62bf997274cfa166807c5e15df1d4423a7a67ab6a",
+    "level": 3,
+    "reason": "将对侧本体觉与精细触觉受损运用于延髓感觉束定位，痛温保留辅助排除脊髓丘脑束。",
+    "confidence": "high",
+    "basis": "A；内侧丘系已在延髓交叉后上行；已给损伤侧区，单一感觉类型足以区分。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:683",
+    "effectiveContentHash": "51f164b1b59c05b70f3255b119f5b8c4a36b02ef46185daed21c713175e0901f",
+    "level": 1,
+    "reason": "直接复述假单极感觉神经元胞体的经典位置。",
+    "confidence": "high",
+    "basis": "A，脊神经节及部分脑神经感觉神经节。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:684",
+    "effectiveContentHash": "a7cba44d67cdca1cc9c84fb2864cc563904476c85dc45cb3b73bbe3411b6e389",
+    "level": 1,
+    "reason": "直接回忆颈髓后索两条束的固定内外排列。",
+    "confidence": "high",
+    "basis": "E，薄内楔外；解答不要求根据偏侧损伤逆推。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:685",
+    "effectiveContentHash": "83b15945d5a7ff2534c5b2a25cde96f7f05de5049e47e1d2f8fbccb8153263de",
+    "level": 1,
+    "reason": "由给定部位和橄榄之名直接回忆深部核团。",
+    "confidence": "high",
+    "basis": "B，下橄榄核；非薄束等延髓背侧结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:686",
+    "effectiveContentHash": "79674f466e57f9f2e1faa84dee84676b9b0f6fb55216ed01704353d23a5b2fd5",
+    "level": 1,
+    "reason": "直接回忆脑桥纤维进入小脑的固定中脚关联。",
+    "confidence": "high",
+    "basis": "A；不要求另推脑桥病变。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:687",
+    "effectiveContentHash": "f198b090cb8824eedc0b247928c85efa95803f75add93daf847f9244ff18fb91",
+    "level": 1,
+    "reason": "直接回忆小脑上脚为主要出向中脑的路径。",
+    "confidence": "high",
+    "basis": "A，题干限定主要而非全部。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:688",
+    "effectiveContentHash": "c1f523f176634e13903f8b49463e3921eaabe93121b724198740e8e57353e7b3",
+    "level": 1,
+    "reason": "从背诵间脑腹面结构组直接对应下丘脑。",
+    "confidence": "high",
+    "basis": "D；灰结节、漏斗、乳头体为教材下丘脑结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:689",
+    "effectiveContentHash": "7e16368ef7072e9e906ad4f1d529a796d120ff456517ec8041f3fd1f29b57b7c",
+    "level": 1,
+    "reason": "直接回忆横窦的唯一给定后续名称。",
+    "confidence": "high",
+    "basis": "B，乙状窦；颈内静脉为更后下一级。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:690",
+    "effectiveContentHash": "278be76dca4e074455d9e94f7500bb313f26da6b071ba3bde4ddf83cf12b4ca2",
+    "level": 1,
+    "reason": "固定体表节段乳头与T4的再认。",
+    "confidence": "high",
+    "basis": "B，通常相当T4；非要求实际确定变异。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:691",
+    "effectiveContentHash": "8bdccaa6ef4f34c8cc2573efb15fd3bdf08ef603bfaf4b786038439356a765ea",
+    "level": 3,
+    "reason": "用伸膝和髌反射损害在备选神经中直接定位股神经，皮区与保留肌群验证而不是独立必需。",
+    "confidence": "medium",
+    "basis": "C；若更难的备选要区分L2–L4根、腰丛、股神经远近段，才可能必须整合且升L4。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:695",
+    "effectiveContentHash": "c76804967b6eb843802bcd1d3a90877734f07f318275b5fa9104cd3f034cbee3",
+    "level": 1,
+    "reason": "题面给出正中神经与前臂已知段，直接回忆走行在哪两层屈肌之间。",
+    "confidence": "high",
+    "basis": "A；其它组织位置不符合该典型走行。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:696",
+    "effectiveContentHash": "33b5eb2068e03f7bad803fc9fd359f89e4a0380d8020b88d381e483634f6e2b0",
+    "level": 2,
+    "reason": "比较蚓状肌内外侧分配、骨间肌和鱼际肌的成组支配，排除同类替换。",
+    "confidence": "medium",
+    "basis": "B；解释不宜推广“除拇收肌外所有鱼际肌都正中”到拇短屈肌深头，正确键未依赖该扩展。"
+  }
+]

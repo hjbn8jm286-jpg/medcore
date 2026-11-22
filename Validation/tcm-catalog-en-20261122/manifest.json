@@ -1,0 +1,14 @@
+{
+  "edition": "9787524703235",
+  "locale": "en",
+  "chapters": 10,
+  "distinctLabels": 49,
+  "resolvedBefore": 5,
+  "resolvedAfter": 49,
+  "newCoverage": 44,
+  "unrelatedPreserved": 211,
+  "installedEditionSHA": "b1009169f01e19f9855a99c19ef58ee7c2427d3d0b2bd7d83f021671817d3f31",
+  "originalCatalogSHA": "773fcf9f42813476112a1e54db1fdef38291fde889c866743eaeac809eb0fd49",
+  "stagedCatalogSHA": "d21386aff469d5753ba59dd586997b574562188a1837b1377003e1aea2f2c04d",
+  "installed": false
+}

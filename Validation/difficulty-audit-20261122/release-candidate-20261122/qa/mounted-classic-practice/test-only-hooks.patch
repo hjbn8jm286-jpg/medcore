@@ -1,0 +1,63 @@
+--- a/Sources/MedCore/StudyView.swift
++++ b/Sources/MedCore/StudyView.swift
+@@ -8,6 +8,7 @@
+ }
+ 
+ struct StudyView: View {
++    var offlineDifficultyProbe: OfflineDifficultyProbe? = nil
+     @Environment(\.locale) private var locale
+     @Environment(\.openSettings) private var openSettings
+     @FocusState private var searchFocused: Bool
+@@ -428,6 +429,13 @@
+         }
+     }
+     var body: some View {
++        if let offlineDifficultyProbe {
++            offlinePracticeLayout(offlineDifficultyProbe)
++        } else {
++            normalBody
++        }
++    }
++    private var normalBody: some View {
+         loadedLayout.onReceive(NotificationCenter.default.publisher(for: Store.mistakeChanged)) { _ in if scope == .mistakes { Task { await load(preserveReview: true) } } }
+         .onReceive(NotificationCenter.default.publisher(for: Store.archiveChanged).receive(on: RunLoop.main)) { _ in pages.removeAll(); practiceRevision += 1; Task { await load() } }
+         .onChange(of: route) { old, new in
+@@ -1328,3 +1336,25 @@
+     }
+ }
+ 
++
++extension StudyView {
++    private func offlinePracticeLayout(_ probe: OfflineDifficultyProbe) -> some View {
++        OfflineDifficultyPracticeHost(probe: probe, content: practiceColumn) { action in
++            if store == nil {
++                store = probe.store
++                book = probe.book
++                expandedFilters = true
++                browsingTextbookEditions = false
++            }
++            switch action {
++            case .show(let level, let k):
++                difficulty = level; selectedKind = k; showAllQuestions = true; anchor = 0
++                await load()
++            case .more:
++                await load(more: true)
++            }
++            probe.result = .init(rows: questions.map { .init(id: $0.id, level: $0.difficulty) },
++                                 counts: kindCounts, hasMore: hasMore, error: error)
++        }
++    }
++}
+--- a/Sources/MedCore/MedCoreApp.swift
++++ b/Sources/MedCore/MedCoreApp.swift
+@@ -51,6 +51,10 @@
+     }
+ 
+     @MainActor private static func run() async throws {
++        if CommandLine.arguments.count == 3, CommandLine.arguments[1] == "--isolated-difficulty-practice-fixture" {
++            try await checkOfflineDifficultyPractice(root: URL(fileURLWithPath: CommandLine.arguments[2], isDirectory: true))
++            return
++        }
+         if let illustrated=CommandLine.arguments.first(where:{$0.hasPrefix("--offline-tcm-route-check=")}),
+            let anatomy=CommandLine.arguments.first(where:{$0.hasPrefix("--offline-anatomy-book=")}) {
+             try await checkLocalTCMAutomaticRoutes(textbookRoot: URL(fileURLWithPath: String(illustrated.dropFirst("--offline-tcm-route-check=".count)),isDirectory:true),

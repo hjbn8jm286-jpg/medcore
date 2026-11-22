@@ -1,15 +1,15 @@
 {
   "build": 114,
   "total": 1870,
-  "reviewed": 1517,
-  "preciselyGraded": 1453,
-  "held": 64,
-  "remaining": 353,
+  "reviewed": 1870,
+  "preciselyGraded": 1795,
+  "held": 75,
+  "remaining": 0,
   "distribution": {
-    "1": 740,
-    "2": 652,
-    "None": 64,
-    "3": 49,
+    "1": 904,
+    "2": 810,
+    "None": 75,
+    "3": 69,
     "4": 12
   },
   "batches": [
@@ -167,6 +167,46 @@
       "independentDispersedSample": 15,
       "initialExactAgreement": 13,
       "targetedAdjudications": 12
+    },
+    {
+      "file": "decisions-016.json",
+      "sha256": "9a929aa37db394cbffc98c65c36c1c7f5cb8feda09663231ca50e9a0895a5815",
+      "dispositioned": 100,
+      "graded": 97,
+      "held": 3,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 10,
+      "targetedAdjudications": 18
+    },
+    {
+      "file": "decisions-017.json",
+      "sha256": "d69f9d8f9c80c4d7348919afdbb9675dbea71dee8aaad7965c26d84bb9d32c48",
+      "dispositioned": 100,
+      "graded": 99,
+      "held": 1,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 14,
+      "targetedAdjudications": 15
+    },
+    {
+      "file": "decisions-018.json",
+      "sha256": "eab874770ba2d0d15fb4b6ecd0b41602dd499b235e80f132efd8098ae9c90a84",
+      "dispositioned": 100,
+      "graded": 98,
+      "held": 2,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 10,
+      "targetedAdjudications": 16
+    },
+    {
+      "file": "decisions-019.json",
+      "sha256": "8c44bc2bd092bdc91de85db2c22204ab5df6e573f7caeb564a900dc78cee54b2",
+      "dispositioned": 53,
+      "graded": 48,
+      "held": 5,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 11,
+      "targetedAdjudications": 13
     }
   ],
   "desktopUnchanged": true

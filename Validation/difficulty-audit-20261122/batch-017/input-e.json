@@ -1,0 +1,554 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:802",
+    "effectiveContentHash": "9a4bbab55dcd9cbac12bab6fdec6434af5501343e234fc577ef88b642a5f2901",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "贵要静脉起自手背静脉网尺侧。肘正中静脉通常在头静脉与贵要静脉之间形成交通。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 802,
+    "medicallyReviewed": false,
+    "options": [
+      "起自手背静脉网的桡侧",
+      "在臂上部汇入头静脉",
+      "与头静脉间无交通支",
+      "注入锁骨下静脉",
+      "起自手背静脉网尺侧"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于贵要静脉的描述，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2562行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:803",
+    "effectiveContentHash": "e801d5a484c813863fca3cb4ab5ffe9fc1302bdbadcfe0254467e359ab3029ec",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "下腔静脉由左、右髂总静脉汇合而成，沿腹主动脉右侧上行，穿腔静脉孔后注入右心房。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 803,
+    "medicallyReviewed": false,
+    "options": [
+      "收集胸部、腹部和下肢的静脉血",
+      "由左、右髂外静脉汇合而成",
+      "沿腹主动脉左侧上行",
+      "注入右心房",
+      "注入左心房"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于下腔静脉的描述，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2571行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:856",
+    "effectiveContentHash": "318440c5edd1e9e0ab7ebdde22a12ab0af4a37710f7f00a31e18e32673cdffe5",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "颞浅动脉在外耳门前方上行，跨过颧弓根部至颞部，其分支分布于腮腺和额、顶、颞部软组织，故选D。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 856,
+    "medicallyReviewed": false,
+    "options": [
+      "面动脉",
+      "颈外动脉",
+      "上颌动脉",
+      "颞浅动脉",
+      "椎动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列何者在外耳门前方上行，跨颧弓根部至颞部，并分布于额、顶、颞部软组织？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2508行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:857",
+    "effectiveContentHash": "ea746952cfde9e19f019be337cce052638de7e539c460e14800b866c6bade449",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "肱动脉沿肱二头肌内侧沟下行至肘窝，约在桡骨颈水平分为尺动脉和桡动脉，故选B。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 857,
+    "medicallyReviewed": false,
+    "options": [
+      "腋动脉",
+      "肱动脉",
+      "尺动脉",
+      "桡动脉",
+      "锁骨下动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列哪条动脉沿肱二头肌内侧沟下行，并约在桡骨颈水平分为尺动脉和桡动脉？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2526行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:955",
+    "effectiveContentHash": "427837b7a1e3c84136aaeeaff19ca1f0205b735fed32bee9c0c38e79febc988f",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "胸肋面朝前上方，大部分由右心房、右心室构成；膈面朝后下方并邻膈肌，大部分由左心室、小部分由右心室构成。因此D错误。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 955,
+    "medicallyReviewed": false,
+    "options": [
+      "胸肋面又称前面，朝向前上方",
+      "胸肋面大部分由右心房和右心室构成",
+      "膈面又称下面，朝向后下方",
+      "膈面大部分由右心室构成",
+      "膈面与膈肌相邻"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，关于心的胸肋面与膈面，下列描述错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2334行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:956",
+    "effectiveContentHash": "d2224cf11fd370cf1aa8131555119a5b3debb356f8bb6b9b9541f934e8e2adc6",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "卵圆窝是胚胎时期卵圆孔闭合后的遗迹，成年位置在房间隔右侧面的下部，故选D。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 956,
+    "medicallyReviewed": false,
+    "options": [
+      "冠状窦口",
+      "肺动脉口",
+      "下腔静脉口",
+      "卵圆孔",
+      "右房室口"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，右心房的卵圆窝是胚胎时期哪一结构闭合后的遗迹？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2343行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:957",
+    "effectiveContentHash": "71c558d0b0a1f662b6597df6b22156ef3251c94fd4c05ca5040ee82cfe153cdb",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "掌腱膜深面为掌浅弓，由尺动脉终支与桡动脉掌浅支吻合；指深屈肌腱深面为掌深弓，由桡动脉终支与尺动脉掌深支吻合，故选C。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 957,
+    "medicallyReviewed": false,
+    "options": [
+      "前者：尺动脉终支和桡动脉终支；后者：桡动脉终支和尺动脉掌深支",
+      "前者：尺动脉终支和桡动脉掌浅支；后者：尺动脉终支和桡动脉掌浅支",
+      "前者：尺动脉终支和桡动脉掌浅支；后者：桡动脉终支和尺动脉掌深支",
+      "前者：桡动脉终支和尺动脉掌深支；后者：尺动脉终支和桡动脉掌浅支",
+      "前者：尺动脉终支和桡动脉掌浅支；后者：桡动脉终支和尺动脉终支"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，掌腱膜深面的动脉弓和指深屈肌腱深面的动脉弓，分别由哪组动脉吻合而成？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2470行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:958",
+    "effectiveContentHash": "9278a84c2566b9560a458424d800e1fc86e4b707955f764a844dfe465cc99b0c",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "这条动脉是卵巢动脉。它经卵巢悬韧带入盆腔，是腹主动脉的成对脏支，故选A。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 958,
+    "medicallyReviewed": false,
+    "options": [
+      "腹主动脉",
+      "髂总动脉",
+      "髂外动脉",
+      "髂内动脉",
+      "肠系膜下动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，一条动脉经卵巢悬韧带下行入盆腔，分布于卵巢和输卵管；该动脉直接起自何处？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2479行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:959",
+    "effectiveContentHash": "679921e9e58c7a64a2e93a7a3b0fd31142c72d0ebc245d002c7d0a920e788601",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "中结肠动脉起自肠系膜上动脉，行于横结肠系膜内，分布于横结肠，故选B。左结肠、乙状结肠及直肠上动脉属于肠系膜下动脉。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 959,
+    "medicallyReviewed": false,
+    "options": [
+      "脾动脉",
+      "中结肠动脉",
+      "左结肠动脉",
+      "乙状结肠动脉",
+      "直肠上动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，哪条动脉是肠系膜上动脉的分支，行于横结肠系膜内并分布于横结肠？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2499行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:960",
+    "effectiveContentHash": "9fd71446c7f77a906f03fcbe0004be5fccb2834fd65129d1ccf4e657c013dc23",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "面动脉至面部后，沿口角和鼻翼外侧上行，到眼内眦更名为内眦动脉，因此选A。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 960,
+    "medicallyReviewed": false,
+    "options": [
+      "面动脉",
+      "颞浅动脉",
+      "上颌动脉",
+      "颈外动脉",
+      "椎动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，哪条动脉经口角和鼻翼外侧迂曲上行，到眼内眦处延续为内眦动脉？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2517行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:961",
+    "effectiveContentHash": "f968eb2ab228377910d4ce5f5c5e0d2931ffb4fd943321782bece63c15369987",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "头静脉起于手背静脉网桡侧，贵要静脉起于尺侧；肘正中静脉连接两者。因此选A。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 961,
+    "medicallyReviewed": false,
+    "options": [
+      "头静脉起自桡侧、贵要静脉起自尺侧；两者可通过肘正中静脉交通",
+      "头静脉起自尺侧、贵要静脉起自桡侧；两者可通过肘正中静脉交通",
+      "头静脉起自桡侧、贵要静脉起自尺侧；两者在肘部没有交通",
+      "二者均起自桡侧，由肘正中静脉交通",
+      "二者均起自尺侧，也不经肘正中静脉交通"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，关于头静脉与贵要静脉的起点和交通，下列配对正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2553行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:962",
+    "effectiveContentHash": "d5fc8b09d2168c0b1e1ede25ee5f274157fed78ef0a9cf1a3632ab8a010b91df",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "小隐静脉起于足背静脉弓外侧端，经外踝后方；大隐静脉起于内侧端，经内踝前方，故选B。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 962,
+    "medicallyReviewed": false,
+    "options": [
+      "小隐静脉：足背静脉弓内侧端、外踝后方；大隐静脉：外侧端、内踝前方",
+      "小隐静脉：足背静脉弓外侧端、外踝后方；大隐静脉：内侧端、内踝前方",
+      "小隐静脉：足背静脉弓外侧端、外踝前方；大隐静脉：内侧端、内踝后方",
+      "小隐静脉：足背静脉弓内侧端、内踝前方；大隐静脉：外侧端、外踝后方",
+      "两者均起自足背静脉弓内侧端，均经内踝前方"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，哪一项将小隐静脉和大隐静脉的足背起点及踝部走行都配对正确？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2589行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:1",
+    "effectiveContentHash": "408a01874907536b20b39efb167ccbdc86712c6275185140e7d7dee74c027360",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "窦房结位于上腔静脉与右心耳之间的心外膜深面，是心的正常起搏点。",
+    "kind": "单选",
+    "knowledge": "心传导系统",
+    "localID": 1,
+    "medicallyReviewed": true,
+    "options": [
+      "窦房结",
+      "房室结",
+      "房室束",
+      "左、右束支",
+      "纤维网"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "心的正常起搏点是？",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 1",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:2",
+    "effectiveContentHash": "cdd38b40d7e167e27323a42218c32db7e3af2916ef21f316d8e2daf2db6ed951",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "心瓣膜",
+    "localID": 2,
+    "medicallyReviewed": true,
+    "options": [
+      "纤维环",
+      "乳头肌",
+      "腱索",
+      "瓣膜",
+      "肉柱"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "与防止血液逆流无关的结构为 ()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 2",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:3",
+    "effectiveContentHash": "f5bcb131915c4a5248802ca6622213010f6480d32b590e907718a4e8627e39f0",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "左、右冠状动脉起自主动脉根部，分支分布于心壁，负责心本身的血供。前、后室间沟内主要是相应的室间支，不能概括为两条冠状动脉主干。",
+    "kind": "单选",
+    "knowledge": "冠状动脉",
+    "localID": 3,
+    "medicallyReviewed": true,
+    "options": [
+      "是营养心的血管",
+      "发自肺动脉干起始部",
+      "走在前、后室间沟内",
+      "只有一条",
+      "仅分布于左、右心室壁"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "下列关于冠状动脉描述,正确的是( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 3",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:4",
+    "effectiveContentHash": "bc5693a4ca2c769a7b64e49e05a9522d712c739eb7574caf32862edb3655f293",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "左冠状动脉起自升主动脉起始部的左侧壁，分为前室间支和旋支。",
+    "kind": "单选",
+    "knowledge": "冠状动脉",
+    "localID": 4,
+    "medicallyReviewed": true,
+    "options": [
+      "起自主动脉弓",
+      "分前室间支和旋支",
+      "旋支主要分布于右心室壁",
+      "分前室间支和后室间支",
+      "分支分布于室间隔的后1/3"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "下列关于左冠状动脉,正确的描述的是( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 4",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:5",
+    "effectiveContentHash": "a196164fbed16e78d1942f72e76aa527caee9888d5788baaad1e75df8f003675",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "心室处于射血期时，两侧室流出道的半月瓣开放，即肺动脉瓣和主动脉瓣开放；房室瓣此时保持关闭。",
+    "kind": "单选",
+    "knowledge": "心",
+    "localID": 5,
+    "medicallyReviewed": true,
+    "options": [
+      "主动脉瓣和肺动脉瓣开放",
+      "主动脉瓣和肺动脉瓣关闭",
+      "主动脉瓣开放,肺动脉瓣关闭",
+      "主动脉瓣关闭,肺动脉瓣开放",
+      "二尖瓣开放,主动脉瓣关闭"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "心脏收缩射血期( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 5",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:6",
+    "effectiveContentHash": "edb78e0d866d17bed8ee79e0119bb0eaad2cf3fdd2a95ec7c3ce93c5ca3b565e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "中纵隔包含心和心包，因此心位于胸腔的中纵隔。",
+    "kind": "单选",
+    "knowledge": "心",
+    "localID": 6,
+    "medicallyReviewed": true,
+    "options": [
+      "上纵隔内",
+      "前纵隔内",
+      "中纵隔内",
+      "后纵隔内",
+      "下纵隔前部"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "心位于胸腔的( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 6",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:7",
+    "effectiveContentHash": "164f2328db7048c8a5fe6ba8d7b1fee9541c8bf7cdbfc8b3a78c4bde608e31ef",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "大隐静脉是下肢浅静脉，从足背静脉弓内侧起始，经内踝前方上行，最后注入股静脉。",
+    "kind": "单选",
+    "knowledge": "大隐静脉",
+    "localID": 7,
+    "medicallyReviewed": true,
+    "options": [
+      "为下肢的深静脉",
+      "经内踝后方上行",
+      "注入股静脉",
+      "注入腘静脉",
+      "起自足背静脉弓的外侧部"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "大隐静脉,下列叙述正确的是( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 7",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:8",
+    "effectiveContentHash": "0421b94fd1a166ca85da73053948bcaec4ee61b91ad50191e22a6c590770adf3",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "掌深弓由桡动脉终支与尺动脉掌深支吻合而成；它在指深屈肌腱的深面。",
+    "kind": "单选",
+    "knowledge": "掌深弓",
+    "localID": 8,
+    "medicallyReviewed": true,
+    "options": [
+      "由桡动脉掌深支和尺动脉末端组成",
+      "由桡动脉掌深支和尺动脉掌深支组成",
+      "由尺动脉掌深支和桡动脉末端组成",
+      "由桡尺动脉末端组成",
+      "位于指浅屈肌腱深面"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关掌深弓的描述,正确的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 8",
+    "textbook": "人体解剖学 · 循环系统"
+  }
+]

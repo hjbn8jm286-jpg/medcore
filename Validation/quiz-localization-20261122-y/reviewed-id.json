@@ -1,0 +1,62 @@
+{
+  "201": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan yang keliru tentang faring?",
+    "options": [
+      "Faring membentang dari dasar tengkorak hingga pintu masuk laring (aditus laringis)",
+      "Dinding anterior faring tidak utuh",
+      "Faring terbagi menjadi nasofaring, orofaring, dan laringofaring",
+      "Faring terhubung dengan trakea melalui laring",
+      "Faring merupakan jalur yang dilalui udara dan makanan"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 75): Faring membentang dari dasar tengkorak hingga tepi bawah korpus vertebra servikal keenam (C6), lalu berlanjut sebagai esofagus. Pintu masuk laring menghubungkan laringofaring dengan rongga laring, bukan menandai batas bawah faring.",
+    "references": [
+      "https://db-fk.usk.ac.id/fk_lama/assets/file/modul-pratikum-anatomi-blok-2-anatomi-sistem-repirasi-dan-kardiovaskular.pdf",
+      "https://jurnal.fk.unand.ac.id/index.php/jka/article/download/103/98",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "215": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, berapa jarak ke penyempitan ketiga esofagus, dan dari titik mana jarak itu diukur?",
+    "options": [
+      "25 cm dari gigi seri tengah",
+      "40 cm dari gigi seri tengah",
+      "40 cm dari istmus faucium",
+      "45 cm dari gigi seri tengah",
+      "45 cm dari istmus faucium"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 76): Penyempitan ketiga terdapat pada hiatus esofagus di diafragma, setinggi korpus vertebra torakal kesepuluh (T10). Buku ini menyebut jaraknya sekitar 40 cm dari gigi seri tengah.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714803334_518948d7c7bef8ea1839.pdf",
+      "https://jurnal.fk.unand.ac.id/index.php/jka/article/download/103/98",
+      "https://repository.ubt.ac.id/repository/UBT25-03-2024-123046.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "222": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan yang keliru tentang sistem pernapasan?",
+    "options": [
+      "Sistem pernapasan terdiri atas paru-paru dan saluran pernapasan ekstrapulmonal",
+      "Hidung, faring, dan laring disebut saluran pernapasan atas",
+      "Trakea dan semua tingkat percabangan bronkus disebut saluran pernapasan bawah",
+      "Saluran pernapasan ekstrapulmonal hanya mencakup hidung, faring, laring, dan trakea, tidak termasuk bronkus utama",
+      "Paru-paru mencakup, antara lain, cabang-cabang bronkus intrapulmonal dan alveoli"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 88): Dalam edisi ini, saluran pernapasan ekstrapulmonal mencakup hidung, faring, laring, trakea, dan bronkus utama. Daftar yang berhenti pada trakea mengabaikan bronkus utama.",
+    "references": [
+      "https://repo.uds.ac.id/id/eprint/2730/2/Modul%20Anatomi%20Tubuh%20Manusia.pdf",
+      "https://eprints.undip.ac.id/42541/1/BAB_I-III.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

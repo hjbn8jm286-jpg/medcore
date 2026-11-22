@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:116",
+    "effectiveContentHash": "e090557a1422493c921a94cfcd44cf2cf08d4643083c01cc84d68cf5c9f59647",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认斜方肌为背部浅层肌，其他肌均属别组。",
+    "basis": "第六版背肌分组，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:136",
+    "effectiveContentHash": "21edadfd6d027f46b0d735142193029d226563d83722b403aaffbcf43b13477f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按膈三个孔道所通过结构区分食管及迷走神经干，与主动脉、胸导管及腔静脉分开。",
+    "basis": "第六版膈肌三孔，BD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:155",
+    "effectiveContentHash": "5b04123c5589ce079ecb95bef5d3064219c43ed3268c0259908ac1b0552fcf8e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆肱三头肌共同止于尺骨鹰嘴。",
+    "basis": "第六版臂后群肌条目。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:117",
+    "effectiveContentHash": "f146e1e1752c51ca8069e5ffe1a0ca49abbae9dffe82ce4dc9b8b4cb0407ed5b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨竖脊肌深层、骶部起始、多节段止点及单侧/双侧功能，唯止点项正确。",
+    "basis": "第六版竖脊肌条目，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:137",
+    "effectiveContentHash": "e3ece37d604d19f793c501ddd969abab174ba44af65e4462c0d9dd3174a5e141",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按膈的位置、边缘和中心、起点、裂孔与功能进行成组比较，排除把肌性和腱性互换。",
+    "basis": "第六版膈肌条目，ACDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:156",
+    "effectiveContentHash": "7ae29eb03f40d67ee8b25781810f85c110b01b70c1a4e8b3b847af9c9add0ff3",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接列教材概括的后群主要动作，伸腕、伸指和前臂旋后。",
+    "basis": "第六版前臂后群确列三项；题面省略“主要”，列表无先后，个别子肌另有作用。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:118",
+    "effectiveContentHash": "96866c4a46e21d7e8abefff18ac46f5d920eacc9f17d2aa1d499c394745cf9d2",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按胸大肌的位置起点、止点和作用辨析，选错把大结节嵴写成小结节嵴。",
+    "basis": "第六版胸大肌条目，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:138",
+    "effectiveContentHash": "63471d229cae91bc77108a4f258f7d71ae56773eb0de4cf32d27e39b42379b28",
+    "level": 2,
+    "confidence": "high",
+    "reason": "位置分类：腹直肌和三层扁肌属前外侧群，腰大肌不在此群。",
+    "basis": "第六版腹肌正文，ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:157",
+    "effectiveContentHash": "e82271d65d0d3f088a72dad00e2cf01fda19ac7ebaff57283dca91d178526e26",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "按教学版的举例直接列臀大肌和三角肌，不需要选择临床部位。",
+    "basis": "第六版三角肌与臀大肌段分别明确作例；两个空没有顺序要求。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:119",
+    "effectiveContentHash": "1449ec3adbf8db880b1cb0e44743285dcc3683f62a0ef9480a7c6239bffca591",
+    "level": 2,
+    "confidence": "high",
+    "reason": "在膈的三个孔位水平中区分主动脉孔约 T12 和另两孔水平。",
+    "basis": "第六版膈肌条目，E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:139",
+    "effectiveContentHash": "cb8d8bfa378e58e5c87f310df1dd86cc0205eceb7eb6803cbb4ccd932db7586e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分咬肌、颞肌作为咀嚼肌与口轮匝肌、颊肌为表情肌。",
+    "basis": "第六版头肌分组，BC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:158",
+    "effectiveContentHash": "5d0c742e159fe57c5e00bc2c933a1d257f19934c5c382d297d5eb6d4eb48d717",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按四头组成与共同腱—髌韧带—胫骨粗隆的关系核对完整答案。",
+    "basis": "第六版股四头肌正文；四个肌头填空无次序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:120",
+    "effectiveContentHash": "c4e7c28db34ce202d2edc23d335bb0a381c42b8de53281dcf32b1f285f34c934",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对应收缩导致下降、胸腔增大和吸气，辨另一方向及舒张相。",
+    "basis": "第六版膈肌功能，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:140",
+    "effectiveContentHash": "c321330b4436d35b6250fe42e4c47bee4721fffa72cfbce541e062f46a395d26",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分双、单侧收缩和侧屈/转面方向，并识别起点在胸骨柄。",
+    "basis": "第六版胸锁乳突肌正文，ABD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:159",
+    "effectiveContentHash": "bb27d4b5581d1c96d85a987f42e0713497c42c41b57b6944fe10fdfb60660248",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "把腓肠肌两头和比目鱼肌归为一个三头肌，并标跟腱过渡和止于跟骨结节。",
+    "basis": "第六版小腿后群，首两空无先后。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:121",
+    "effectiveContentHash": "829ad7a0d98e5665fd11844f931b7a6d7ab120ce1378c9276bf78efe709ee9e7",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认腱划是腹直肌标志。",
+    "basis": "第六版肌的形态总论及腹直肌，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:141",
+    "effectiveContentHash": "c769fde2edd905ea47534d2f321baac0e1bb460a28a067a3fc3f9953385519d3",
+    "level": 2,
+    "confidence": "high",
+    "reason": "核对三角肌肩肌归类、外展作用、止点、外侧起始和前部功能。",
+    "basis": "第六版三角肌段明列，BCE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:177",
+    "effectiveContentHash": "3ee5865a8e35642869b4bda2d115d259a26ce46105fd5d36567688dd5d09816d",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆关节囊内层及分泌滑液的组织称滑膜。",
+    "basis": "第六版关节囊内层用滑膜层；应认可滑膜与滑膜层，程序未测试。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:122",
+    "effectiveContentHash": "0f4c0f12e701bb582e371bc58f90a7ad4f4f1904315ac6dea868653cd379d459",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出腹外斜肌腱膜下缘形成腹股沟韧带。",
+    "basis": "第六版腹外斜肌段，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:142",
+    "effectiveContentHash": "3673c637c5fda0aeaa25f9641baf84dab22f9b47cc6741c32ab760bb63c52be5",
+    "level": 2,
+    "confidence": "high",
+    "reason": "核对肱二头肌臂前群、长短头起始、桡骨止点及屈肘/屈肩作用，选全错项 AC。",
+    "basis": "第六版上肢肌正文长头关节盂上方，骨图标盂上结节；长头辅助屈肩。"
+  }
+]

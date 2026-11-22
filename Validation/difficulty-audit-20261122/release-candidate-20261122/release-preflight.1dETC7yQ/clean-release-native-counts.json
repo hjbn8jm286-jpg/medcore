@@ -1,0 +1,41 @@
+{
+  "catalogAliasRowsSuppressedByExpectedReference" : 3695,
+  "chapterAndExcludedKindRuns" : 41,
+  "emptyCatalogCountChecks" : 120,
+  "exactCatalogDifficultyCountChecks" : 210,
+  "explicitTopicDifficultyRuns" : 8,
+  "levelHistogram" : [
+    {
+      "count" : 907,
+      "level" : 1
+    },
+    {
+      "count" : 821,
+      "level" : 2
+    },
+    {
+      "count" : 120,
+      "level" : 3
+    },
+    {
+      "count" : 19,
+      "level" : 4
+    },
+    {
+      "count" : 3,
+      "level" : 5
+    }
+  ],
+  "matchedHolds" : 75,
+  "multiPageRankedSearchCases" : 2,
+  "nativePaperRuns" : 7,
+  "packageDifficultyRuns" : 90,
+  "presetFallbackAll" : false,
+  "rankedSearchRuns" : 5,
+  "rows" : 1870,
+  "sparseFirstMatchPastFirstPage" : true,
+  "staleNamespace" : "",
+  "staleNamespaceRows" : 0,
+  "visibleGradeChanges" : 1530,
+  "wouldOtherwiseChangeInStaleNamespace" : 0
+}

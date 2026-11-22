@@ -1,0 +1,38 @@
+{
+  "chapterAndExcludedKindRuns" : 41,
+  "explicitTopicDifficultyRuns" : 8,
+  "levelHistogram" : [
+    {
+      "count" : 817,
+      "level" : 1
+    },
+    {
+      "count" : 836,
+      "level" : 2
+    },
+    {
+      "count" : 183,
+      "level" : 3
+    },
+    {
+      "count" : 29,
+      "level" : 4
+    },
+    {
+      "count" : 5,
+      "level" : 5
+    }
+  ],
+  "matchedHolds" : 75,
+  "multiPageRankedSearchCases" : 2,
+  "nativePaperRuns" : 7,
+  "packageDifficultyRuns" : 90,
+  "presetFallbackAll" : false,
+  "rankedSearchRuns" : 5,
+  "rows" : 1870,
+  "sparseFirstMatchPastFirstPage" : true,
+  "staleNamespace" : "E1CB0001-0000-4000-8000-000000000001",
+  "staleNamespaceRows" : 203,
+  "visibleGradeChanges" : 1392,
+  "wouldOtherwiseChangeInStaleNamespace" : 138
+}

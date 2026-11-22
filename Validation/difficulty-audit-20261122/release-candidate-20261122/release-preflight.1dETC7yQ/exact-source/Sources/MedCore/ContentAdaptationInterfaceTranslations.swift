@@ -1,0 +1,22 @@
+import Foundation
+
+enum ContentAdaptationInterfaceTranslations {
+    static let entries: [String:[String:String]] = [
+        "翻译进度|翻譯進度|Translation Progress|Progression de la traduction|تقدّم الترجمة|Ход перевода|Progreso de la traducción|Progresso da tradução|翻訳の進捗|번역 진행률|Übersetzungsfortschritt",
+        "当前语言优先；原文和答案不变。|優先處理目前語言，原文和答案維持不變。|The current language is prioritized. Original text and answers stay unchanged.|La langue actuelle est prioritaire. Le texte original et les réponses restent inchangés.|تُعطى الأولوية للغة الحالية، ويبقى النص الأصلي والإجابات دون تغيير.|Текущий язык в приоритете. Исходный текст и ответы не меняются.|Se da prioridad al idioma actual. El texto original y las respuestas no cambian.|O idioma atual tem prioridade. O texto original e as respostas não mudam.|現在の言語を優先します。原文と解答は変更しません。|현재 언어를 우선합니다. 원문과 정답은 변경되지 않습니다.|Die aktuelle Sprache hat Vorrang. Originaltext und Antworten bleiben unverändert.",
+        "已完成 %lld / %lld|已完成 %lld / %lld|Completed %lld / %lld|Terminé : %lld / %lld|اكتمل %lld / %lld|Готово: %lld / %lld|Completado: %lld / %lld|Concluído: %lld / %lld|完了 %lld / %lld|완료 %lld / %lld|Abgeschlossen: %lld / %lld",
+        "等待 %lld · 缺少模型 %lld · 失败 %lld|等待 %lld・缺少模型 %lld・失敗 %lld|Pending: %lld · Missing model: %lld · Failed: %lld|En attente : %lld · Modèle manquant : %lld · Échecs : %lld|قيد الانتظار: %lld · النموذج غير متاح: %lld · فشل: %lld|Ожидают: %lld · Нет модели: %lld · Ошибки: %lld|Pendientes: %lld · Sin modelo: %lld · Fallos: %lld|Pendentes: %lld · Sem modelo: %lld · Falhas: %lld|待機 %lld・モデルなし %lld・失敗 %lld|대기 %lld · 모델 없음 %lld · 실패 %lld|Ausstehend: %lld · Modell fehlt: %lld · Fehlgeschlagen: %lld",
+        "暂停后台翻译|暫停背景翻譯|Pause Background Translation|Mettre en pause la traduction en arrière-plan|أوقف الترجمة في الخلفية مؤقتًا|Приостановить фоновый перевод|Pausar la traducción en segundo plano|Pausar a tradução em segundo plano|バックグラウンド翻訳を一時停止|백그라운드 번역 일시 정지|Hintergrundübersetzung pausieren",
+        "继续后台翻译|繼續背景翻譯|Resume Background Translation|Reprendre la traduction en arrière-plan|استأنف الترجمة في الخلفية|Возобновить фоновый перевод|Reanudar la traducción en segundo plano|Retomar a tradução em segundo plano|バックグラウンド翻訳を再開|백그라운드 번역 재개|Hintergrundübersetzung fortsetzen",
+        "重新检查可用模型|重新檢查可用模型|Check Available Models Again|Vérifier à nouveau les modèles disponibles|تحقّق مجددًا من النماذج المتاحة|Снова проверить доступные модели|Volver a comprobar los modelos disponibles|Verificar novamente os modelos disponíveis|利用可能なモデルを再確認|사용 가능한 모델 다시 확인|Verfügbare Modelle erneut prüfen",
+        "未下载任何语言模型。|未下載任何語言模型。|No language models have been downloaded.|Aucun modèle de langue n’a été téléchargé.|لم يُنزَّل أي نموذج لغوي.|Языковые модели не загружены.|No se ha descargado ningún modelo de idioma.|Não foi baixado nenhum modelo de idioma.|言語モデルはダウンロードされていません。|다운로드된 언어 모델이 없습니다.|Es wurden keine Sprachmodelle heruntergeladen.",
+        "机器译文未经人工医学审校。|機器譯文未經人工醫學審校。|Machine translations have not been reviewed by a medical professional.|La traduction automatique n’a pas été validée par un professionnel de santé.|لم يراجع مختص طبي الترجمة الآلية.|Машинный перевод не проверен медицинским специалистом.|La traducción automática no ha sido revisada por un profesional médico.|A tradução automática não foi revisada por um profissional de saúde.|機械翻訳は医療専門家による確認を受けていません。|기계 번역은 의료 전문가의 검토를 거치지 않았습니다.|Die maschinelle Übersetzung wurde nicht medizinisch geprüft.",
+        "后台翻译已暂停|背景翻譯已暫停|Background Translation Paused|Traduction en arrière-plan en pause|الترجمة في الخلفية متوقفة مؤقتًا|Фоновый перевод приостановлен|Traducción en segundo plano en pausa|Tradução em segundo plano pausada|バックグラウンド翻訳を一時停止中|백그라운드 번역 일시 정지됨|Hintergrundübersetzung pausiert",
+        "正在本机适配新内容…|正在本機調整新內容…|Adapting new content on this Mac…|Adaptation du nouveau contenu sur ce Mac…|جارٍ تكييف المحتوى الجديد على هذا الـMac…|Адаптация нового содержимого на этом Mac…|Adaptando contenido nuevo en este Mac…|Adaptando conteúdo novo neste Mac…|このMacで新しいコンテンツを調整中…|이 Mac에서 새 콘텐츠를 변환하는 중…|Neue Inhalte werden auf diesem Mac angepasst…"
+    ].reduce(into: [:]) { result, row in
+        let labels = row.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
+        let locales = ["zh-Hans","zh-Hant","en","fr","ar","ru","es","pt","ja","ko","de"]
+        precondition(labels.count == locales.count)
+        result[labels[0]] = Dictionary(uniqueKeysWithValues: zip(locales, labels))
+    }
+}

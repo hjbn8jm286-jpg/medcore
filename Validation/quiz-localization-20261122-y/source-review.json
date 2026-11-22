@@ -1,0 +1,70 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "201": {
+      "answerIndices": [
+        0
+      ],
+      "evidence": [
+        {
+          "anchor": "1. 鼻咽 nasopharynx　位于鼻腔的后方，向前借鼻后孔与鼻腔相通，为颅底至软腭后缘之间的一段。在其两侧壁上，下鼻甲后方约1cm处有咽鼓管咽口，空气可由此口经咽鼓管进入中耳鼓室。该口的前、上、",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "b5a6f96f70b4e731faf73ebdbc4c8ea63574c88083fc86da567c6a221fe6271d"
+        },
+        {
+          "anchor": "2. 口咽 oropharynx　位于口腔的后方，上接鼻咽，下通喉咽，向前借咽峡与口腔相通，为软腭后缘与会厌上缘之间的一段。在其侧壁上，腭舌弓与腭咽弓之间有一凹窝，称为扁桃体窝，窝内容纳腭扁桃体。腭扁",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "b1d55c15a1bcc3c22f314917a94412e5c56a2cab68847c2fbabd3ed5c1f221c7"
+        },
+        {
+          "anchor": "3. 喉咽 laryngopharynx　位于喉的后方，为会厌上缘至第6颈椎体下缘之间的一段，向前经喉口通喉腔，向下续于食管。在喉口两侧与咽侧壁之间各有一个深窝，称为梨状隐窝，是异物易滞留的部位。",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "3e752f1232232926e81343e23bc54ac3ed3a1b7a689322cc1569f30e6e92cd23"
+        }
+      ],
+      "key": "A",
+      "qa": "A is false: upper endpoint is skull base, but lower endpoint continues as the oesophagus at inferior border of C6, not the laryngeal inlet. D is a mediated continuity through larynx, not a direct connection. B/C/E supported in p75 opening text.",
+      "supplementalEvidence": [
+        {
+          "anchor": "咽 pharynx 为消化管上端膨大的部分，是消化和呼吸的共同通道。咽为前后略扁的漏斗形肌性管道，全长约12cm。咽位于第1～6颈椎体前方，上起自颅底，下至第6颈椎体下缘高度移行为食管。咽的前壁不完整",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "b6ec5295365093357b797dae792b5fa4ad47148ae6b46f81e28420bb53c12306"
+        }
+      ]
+    },
+    "215": {
+      "answerIndices": [
+        1
+      ],
+      "evidence": [
+        {
+          "anchor": "3. 第三狭窄　位于食管穿过膈肌的食管裂孔处，平第10胸椎体，距中切牙约40cm。",
+          "edition": "9787524700302",
+          "page": 76,
+          "paragraphHash": "9e6a4807cdaffd059fa1c5214e4c2754590776386945eaa15d58f11f735680b7"
+        }
+      ],
+      "key": "B",
+      "qa": "B alone matches approximate 40 cm measured from central incisors for third constriction at oesophageal hiatus near T10. A is second constriction; D has wrong distance; C/E use a wrong baseline. No absolute clinical distance."
+    },
+    "222": {
+      "answerIndices": [
+        3
+      ],
+      "evidence": [
+        {
+          "anchor": "呼吸系统 respiratory system 由肺外呼吸道和肺组成（图3-1）。肺外呼吸道包括鼻、咽、喉、气管和主支气管。肺由肺内各级支气管、肺泡等构成。呼吸道是气体进出的通道，包括肺外呼吸道和肺内",
+          "edition": "9787524700302",
+          "page": 88,
+          "paragraphHash": "fa9e3f9e885dfde1fe9b99de48bb392e5abdbe49b91fc7ddfb68c36544b6839e"
+        }
+      ],
+      "key": "D",
+      "qa": "D alone is false: extrapulmonary airways include main bronchi along with nose, pharynx, larynx, trachea. Upper/lower airway division is distinct; E states pulmonary components without a claim of exhaustiveness. Preserve nonexhaustive meaning and explicit sixth-edition scope."
+    }
+  }
+}

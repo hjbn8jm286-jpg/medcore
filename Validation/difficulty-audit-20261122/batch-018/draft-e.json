@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:9",
+    "effectiveContentHash": "ab31a39d9f7e12e1c8cb768003d6f54a502a60bd112ce6a13d8036bcbeba265b",
+    "level": 2,
+    "reason": "区别动静脉的血流方向与氧合状态，识别静脉血由肺动脉送往肺。",
+    "confidence": "high",
+    "basis": "第六版肺循环。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:10",
+    "effectiveContentHash": "45eb9667bfdfcbbea1028cd0b11360ffd67a3f532b5cde83cf399495fb30736c",
+    "level": 1,
+    "reason": "直接识别大隐静脉为皮下浅静脉。",
+    "confidence": "high",
+    "basis": "第六版下肢浅、深静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:11",
+    "effectiveContentHash": "85e05f323335eea47f639641c214bfc6644a106abe1758e9ed5d0940ac5ca5bf",
+    "level": 1,
+    "reason": "直接回忆房间隔缺损好发于卵圆窝；A为重复器官名并非具体定位。",
+    "confidence": "high",
+    "basis": "第六版右心房卵圆窝。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:12",
+    "effectiveContentHash": "05a8c196a91cae1e7e282096cd30d4b837d03efe3460306abf8d5083e2d85bf5",
+    "level": 2,
+    "reason": "区分肝门静脉入肝前收集的脏器与肝静脉引流的肝自身。",
+    "confidence": "high",
+    "basis": "第六版肝门静脉系。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:13",
+    "effectiveContentHash": "25c8d3dab563a9def3e4c82f8527fbff276cb24a7fb38a97e200ac338cab95d5",
+    "level": 1,
+    "reason": "直接回忆左第5肋间、锁骨中线内侧的心尖搏动点。",
+    "confidence": "medium",
+    "basis": "第六版心尖原文内侧1～2厘米；E为唯一相容的近似点而非唯一固定距离。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:14",
+    "effectiveContentHash": "5a0d47f9247ffe4202b9ba3840d197a8f11ad756f8366d7af25725f9a7d8ad50",
+    "level": 2,
+    "reason": "辨别肠系膜上动脉直接分支回结肠动脉与更下级的阑尾动脉。",
+    "confidence": "medium",
+    "basis": "第六版肠系膜上动脉分支清单及回结肠动脉；建议题面明确“直接”。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:15",
+    "effectiveContentHash": "df853af8770f754937bce8ce25af174194c1630d8bf999372dc2f2c9fd3ec026",
+    "level": 1,
+    "reason": "直接回忆回结肠动脉发出阑尾动脉。",
+    "confidence": "high",
+    "basis": "第六版肠系膜上动脉的回结肠动脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:16",
+    "effectiveContentHash": "82dc4831742c373acd7df739e40c0b0b5ceb15d49bc0ef41cbc02eaafea4a243",
+    "level": 2,
+    "reason": "区分冠状沟的房室分界与前后室间沟的室间分界。",
+    "confidence": "high",
+    "basis": "第六版心的外形、心表各沟。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:17",
+    "effectiveContentHash": "6ca68f0364ae425ee744f0a7704f3a0f98ffee8884e836ffb2eef4af8f3e9aa8",
+    "level": 2,
+    "reason": "比较左右睾丸静脉的受流静脉和角度，从同一对照识别E错误。",
+    "confidence": "medium",
+    "basis": "第147–148页；C按远端血管丛的连续关系成立，严格流向描述为蔓状丛向上汇合成睾丸静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:18",
+    "effectiveContentHash": "98975ab76791c7752f677bf28ded4d886bd56c4b33e48f404cf6354258aa4745",
+    "level": 2,
+    "reason": "在熟悉的胸导管走行中区分两个膈孔及终点侧别，C为错。",
+    "confidence": "high",
+    "basis": "第152页胸导管。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:19",
+    "effectiveContentHash": "b5dc360a326caed2e76880161241f8a4fcc41227f8df2b2a379c5015aa79d06e",
+    "level": 2,
+    "reason": "把尺动脉终支与桡动脉掌浅支组成的浅弓和深弓的交叉配对区分。",
+    "confidence": "high",
+    "basis": "第六版掌浅弓与掌深弓。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:20",
+    "effectiveContentHash": "c3475a2dc7bae5368aa425f47df95a3c16bd7a3e4bf027bd8f65fa81bbf2f83d",
+    "level": 2,
+    "reason": "辨别四处体表可摸脉点与深在眶内的眼动脉，选B。",
+    "confidence": "high",
+    "basis": "第六版体表动脉摸脉点及眼动脉入眶路径。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:21",
+    "effectiveContentHash": "aeb588ef108983af028128ed5048f5d6fad11560e14a47e26459caa30d028687",
+    "level": 2,
+    "reason": "辨别门静脉的汇成点与肝静脉/腔静脉的流出关系，排除错误的收集范围。",
+    "confidence": "high",
+    "basis": "第六版肝门静脉系，D。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:22",
+    "effectiveContentHash": "b402707815c4f3746d29ffa04293ac1fd815b8250fc13f7078383363217e21a1",
+    "level": null,
+    "reason": "B的“在肾实质内按节段分布”未在本版锁定：正文仅述至肾门分4～5支入肾，未说明肾实质节段归属；原解析为空，不能以分支数替代节段证据。",
+    "confidence": "hold",
+    "basis": "第六版肾动脉条与泌尿系统肾门/肾结构；节段供血范围未定位。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:23",
+    "effectiveContentHash": "7129070465a89f022907e4cec8da37951c454e29d20631bf782791f15c58aed0",
+    "level": 2,
+    "reason": "识别腹腔干相关胃供血分支，并把肠系膜下动脉排除。",
+    "confidence": "high",
+    "basis": "第六版腹腔干和肠系膜下动脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:24",
+    "effectiveContentHash": "488ddefbbd9bce08154ed48638904b391dc1d977e078be90a6ede05319ef656e",
+    "level": 1,
+    "reason": "直接回忆乳糜池由两腰干及肠干汇合形成。",
+    "confidence": "high",
+    "basis": "第152页胸导管与乳糜池。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:25",
+    "effectiveContentHash": "1488b7ddcca34c03ab0ae6312f740f1d3a3741c5638a7d1e291eba7c2c6c188b",
+    "level": 1,
+    "reason": "直接识别甲状腺属内分泌腺，不属淋巴器官。",
+    "confidence": "high",
+    "basis": "第六版淋巴系统组成及内分泌系统。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:26",
+    "effectiveContentHash": "53ac21245dd5be0ce93f6f90a3fe02c635b993c341e8b520b74e8d2a1fb56e08",
+    "level": 2,
+    "reason": "按胸主动脉壁、脏支的归属与起自右心室的肺循环主干作区别。",
+    "confidence": "high",
+    "basis": "第六版胸主动脉及肺循环动脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:27",
+    "effectiveContentHash": "a0235833a99869173f5876f9c3dda01e65b0821917d4bca8e3c2f321eaec9481",
+    "level": 2,
+    "reason": "按该版典型供区区分腹腔干及肾上腺的供血归属。",
+    "confidence": "high",
+    "basis": "第六版腹腔干各支及图6-20、图7-4肾上腺动脉，按该版典型分支。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:28",
+    "effectiveContentHash": "306453b0d2fcdee5245d55547cf9ac57d27bfc3d616e6fc440064316a061f582",
+    "level": 1,
+    "reason": "直接再认肠系膜下动脉的成组教材供区，其他选项不含合理竞争组合。",
+    "confidence": "high",
+    "basis": "第六版肠系膜下动脉。"
+  }
+]

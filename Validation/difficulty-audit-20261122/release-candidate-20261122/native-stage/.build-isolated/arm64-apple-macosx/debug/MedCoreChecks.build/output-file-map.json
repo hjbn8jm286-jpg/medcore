@@ -1,0 +1,117 @@
+{
+  "": {
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/primary.swiftdeps"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/AccountIntegrationChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AccountIntegrationChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AccountIntegrationChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AccountIntegrationChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AccountIntegrationChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AccountIntegrationChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/AnswerValidationChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AnswerValidationChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AnswerValidationChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AnswerValidationChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AnswerValidationChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/AnswerValidationChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/BrowseChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/BrowseChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/BrowseChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/BrowseChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/BrowseChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/BrowseChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/ContributionChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ContributionChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ContributionChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ContributionChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ContributionChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ContributionChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/CoreChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/CoreChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/CoreChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/CoreChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/CoreChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/CoreChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/ExamParserChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ExamParserChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ExamParserChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ExamParserChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ExamParserChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ExamParserChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/GoogleOAuthChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/GoogleOAuthChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/GoogleOAuthChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/GoogleOAuthChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/GoogleOAuthChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/GoogleOAuthChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/KnowledgeChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/KnowledgeChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/KnowledgeChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/KnowledgeChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/KnowledgeChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/KnowledgeChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/MaterialQuizChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MaterialQuizChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MaterialQuizChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MaterialQuizChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MaterialQuizChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MaterialQuizChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/MedicalReviewCases.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MedicalReviewCases.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MedicalReviewCases.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MedicalReviewCases~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MedicalReviewCases.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MedicalReviewCases.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/MistakeStreakChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MistakeStreakChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MistakeStreakChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MistakeStreakChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MistakeStreakChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/MistakeStreakChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/PackageChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PackageChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PackageChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PackageChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PackageChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PackageChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/PersonalBackupChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PersonalBackupChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PersonalBackupChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PersonalBackupChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PersonalBackupChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/PersonalBackupChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/ReviewImportChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ReviewImportChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ReviewImportChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ReviewImportChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ReviewImportChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ReviewImportChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/ServiceChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ServiceChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ServiceChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ServiceChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ServiceChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/ServiceChecks.dia"
+  },
+  "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/Sources/MedCoreChecks/SyncChecks.swift": {
+    "dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/SyncChecks.d",
+    "object": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/SyncChecks.swift.o",
+    "swiftmodule": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/SyncChecks~partial.swiftmodule",
+    "swift-dependencies": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/SyncChecks.swiftdeps",
+    "diagnostics": "/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/native-stage/.build-isolated/arm64-apple-macosx/debug/MedCoreChecks.build/SyncChecks.dia"
+  }
+}

@@ -1,0 +1,9 @@
+^DBundle.main public images: four pinned PDFs decoded, single-page A4, exact language/order and unsupported-language isolation passed; no visual UI
+Public image catalog: locale isolation/order/Hant explicit fallback/unsupported locale/duplicate/path rejection passed; synthetic metadata only
+AI formatted response: long Chinese cells, escaped literal pipe, prose, Japanese, malformed table and code fence checks passed; no network
+Knowledge excerpt quiz: bounded JSON, source/evidence/answer spans, flexible stem, duplicate and invalid shape guards, empty result and both model payloads passed; mock only
+Reviewed localization: exact identity/key/edition/source digest/language, duplicate rejection, scoring change, original fallback, excerpt page/hash gates and separate note/3 prompts passed; no DB or cache writes
+Bundle.main pinned reviewed resources: all native shipped lookups passed
+Actual reviewed assets: 111 page-language rows verified; 886 quiz rows: matched 886, absent fixture 0, declined 0. No original/cache/DB changes.
+Textbook selection AI: 17 synthetic request/native-selection/error checks passed; no credentials, network or textbook read
+Italian/Indonesian preview: picker, bundled strings, placeholder substitution and original fallback passed

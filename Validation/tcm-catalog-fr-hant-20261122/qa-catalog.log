@@ -1,0 +1,4 @@
+fr baseline: 1/49 exact target labels, 0 direct catalog keys, 231 unrelated keys preserved
+fr staged: 49/49 exact target labels, 49 direct catalog keys, 231 unrelated keys preserved
+zh-Hant baseline: 49/49 exact target labels, 0 direct catalog keys, 4 unrelated keys preserved
+zh-Hant staged: 49/49 exact target labels, 49 direct catalog keys, 4 unrelated keys preserved

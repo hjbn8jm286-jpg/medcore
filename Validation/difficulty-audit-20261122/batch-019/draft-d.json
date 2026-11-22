@@ -1,0 +1,66 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:36",
+    "effectiveContentHash": "70dd5e38388b755c27cc683650d21400250b1a066c05d2f1b096bb27d9042b1c",
+    "level": 1,
+    "reason": "直接再认冠状窦收集心的大部分静脉血；D/E仅按来源指称、不完整，不能替代本版总述。原无解析，教材直接可锁键。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·心的静脉与冠状窦"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:37",
+    "effectiveContentHash": "2590757a23d652b4b4670503dad5ef587b82c32269ad4aac72b55c2fb5b047aa",
+    "level": 2,
+    "reason": "分清心包的两种分类层级和浆膜脏、壁两层之间的腔；C把层级设错。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·心包与心包腔"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:38",
+    "effectiveContentHash": "68b5e4eeaac6570e0429cf1963fdacdc1b6a701abadafa90dac19e694d42e3ca",
+    "level": 2,
+    "reason": "在肺循环成组表述中分清血管起点、携血性质及肺静脉条数；A符合。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·肺循环血管"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:39",
+    "effectiveContentHash": "bcec53b83ba0bc9065cb6465d27a84ac53ee410c1b526298875d6381060065e3",
+    "level": 2,
+    "reason": "需完整辨认弓凸侧三直接分支的内在顺序，排除头臂干的次级分支。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·主动脉弓及头臂干"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:40",
+    "effectiveContentHash": "cb62beedd00c8ba8f16c1f50cde86d05d44723392fa134c712fdcb925bd83056",
+    "level": 2,
+    "reason": "以位置和感受器性质区分颈动脉小球与颈动脉窦；C符合。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·颈总动脉分叉相关结构"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:41",
+    "effectiveContentHash": "bc75f2c7269ebed290791c72875f1aa3cab99c3d13fef40478658aa7ee5be048",
+    "level": 1,
+    "reason": "头静脉是上肢浅静脉固定名单中的一项，掌浅弓不是静脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·上肢浅静脉与掌浅弓"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:42",
+    "effectiveContentHash": "14a4acbce5e870da28e3658ab90c70cd2297834900f2173211fa575d26abc992",
+    "level": 1,
+    "reason": "直接识别奇静脉汇入上腔静脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·上腔静脉系·奇静脉"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:43",
+    "effectiveContentHash": "c27bf53436b23dbd8b2c902b8b96a77f94f69435a74903ae8c8211e8de856bd8",
+    "level": 2,
+    "reason": "辨别颈外动脉直接分支与来自锁骨下动脉的椎动脉；四个干扰项均属前者。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·颈外动脉、锁骨下动脉分支"
+  }
+]

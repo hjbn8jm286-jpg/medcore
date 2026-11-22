@@ -1,0 +1,58 @@
+{
+  "101": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, qual è la sede del normale pacemaker cardiaco?",
+    "options": [
+      "Nodo senoatriale",
+      "Nodo atrioventricolare",
+      "Fascio atrioventricolare",
+      "Branche sinistra e destra del fascio",
+      "Rete delle fibre di Purkinje"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 127 dell’edizione elettronica, ISBN 9787524700302): Il nodo senoatriale è il normale pacemaker del cuore. L’impulso si trasmette quindi al nodo atrioventricolare, al fascio atrioventricolare e alle sue branche.",
+    "references": [
+      "https://medicina.elearning.unipd.it/pluginfile.php/157868/mod_resource/content/1/Tessuto%20muscolare%20cardiaco.pdf",
+      "https://thesis.unipd.it/retrieve/11b58c61-fc9d-4e43-b0c4-1244dec94700/Crestani_Alice.pdf"
+    ]
+  },
+  "175": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale delle seguenti strutture appartiene al labirinto osseo?",
+    "options": [
+      "Condotto cocleare",
+      "Condotto reuniente",
+      "Sacculo",
+      "Vestibolo",
+      "Utricolo"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pagg. 173–174 dell’edizione elettronica, ISBN 9787524700302): Coclea, vestibolo e canali semicircolari ossei costituiscono il labirinto osseo. Il vestibolo accoglie l’utricolo e il sacculo, che appartengono però al labirinto membranoso, come il condotto cocleare.",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/9_%20Orecchio%20interno.pdf"
+    ]
+  },
+  "178": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, in quale ordine sono disposti gli ossicini dell’udito, procedendo da laterale a mediale?",
+    "options": [
+      "Staffa → martello → incudine",
+      "Staffa → incudine → martello",
+      "Martello → incudine → staffa",
+      "Incudine → staffa → martello",
+      "Incudine → martello → staffa"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 172 dell’edizione elettronica, ISBN 9787524700302): Da laterale a mediale si susseguono il martello, l’incudine e la staffa. Il manico del martello è fissato alla faccia interna della membrana timpanica; la base della staffa chiude la finestra vestibolare (ovale).",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/8_%20Orecchio%20esterno-medio.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez43e44_neuroanatomia_celeghini_orecchioeVIIIncparte1e2.pdf"
+    ]
+  }
+}

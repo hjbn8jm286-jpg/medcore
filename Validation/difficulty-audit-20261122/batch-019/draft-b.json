@@ -1,0 +1,106 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:498",
+    "effectiveContentHash": "4707ea525a5b8e4b2db7c75c7bc014f1b8f17b99f3499ee4a1dad7dcc1ff124a",
+    "level": 2,
+    "reason": "区分分隔大小骨盆的上口界线与坐骨结节参与围成的下口。",
+    "confidence": "high",
+    "basis": "第六版电子第33页，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:499",
+    "effectiveContentHash": "e685769fdf79a84e9970f5791aa23e715720a0a9ce8d01f9766cb77714acd68e",
+    "level": 2,
+    "reason": "按椎体间连接与关节突间连接分别分类，排除把韧带和椎间盘当滑膜关节。",
+    "confidence": "medium",
+    "basis": "第六版电子第24–26页，D；用典型有椎间盘的椎骨连接识别教材组合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:500",
+    "effectiveContentHash": "d633110d9a823fd1307dce24dd7586b8261de02acadf184b8cc87df6515ffa3f",
+    "level": 3,
+    "reason": "根据腰椎后方正中途径，将棘间韧带后续位置对应到两椎弓板间的韧带。",
+    "confidence": "high",
+    "basis": "第六版电子第26页，D；依据为椎管后壁形态与椎间韧带位置。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:501",
+    "effectiveContentHash": "b13eebfc3bc8a4008e7c289e806801b91747455ac23690f068f5997b64fcfdaf",
+    "level": 3,
+    "reason": "按单侧翼外肌把下颌移向对侧的规律，解释健侧肌作用使下颌偏向患侧。",
+    "confidence": "high",
+    "basis": "第六版电子第67页翼外肌条、第217页三叉神经损伤条，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:502",
+    "effectiveContentHash": "e5a23f74d6d175b62031599046f36ccf7af75a523e3a9e16e5dea3bf226bffb4",
+    "level": 2,
+    "reason": "以近端股三角的股动脉为参照分清外侧神经和内侧静脉。",
+    "confidence": "high",
+    "basis": "第六版电子第56、140页，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:503",
+    "effectiveContentHash": "7572ac579d54c1d31691f5202c5e6f62d31a531ed982ac13f96c41fbd23c0d5d",
+    "level": 1,
+    "reason": "依据紧贴股骨前面直接识别股中间肌；且四项中只有它属于股四头肌。",
+    "confidence": "high",
+    "basis": "第六版电子第52页，C；切口背景未增加必要推理。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:504",
+    "effectiveContentHash": "7fe664a61ad5046e9a9c8629e21ed1af07cb6e7bc0ac288f3038d7759293261e",
+    "level": 3,
+    "reason": "根据指间屈曲失去而掌指仍可屈，定位负责跨指间关节的拇长屈肌腱。",
+    "confidence": "high",
+    "basis": "第六版电子第49–50页，C；拇长屈肌也可屈掌指关节，但残余掌指屈曲不排除该肌受损。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:507",
+    "effectiveContentHash": "3e78f40908a1fe29009d755c068c5a73cd4b09297c87bdc0da89634bf5b00613",
+    "level": 2,
+    "reason": "对照本版两种典型骨盆的耻骨下角及上口、骨盆腔形态。",
+    "confidence": "high",
+    "basis": "第六版电子第33页，C；角度是教材的典型值，非个人性别判定标准。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:513",
+    "effectiveContentHash": "266535ece5a94e6ac79d8ff80040a590cea1c27d4d70fa1be90e0c1cf25d3d84",
+    "level": 1,
+    "reason": "再认本版所列臀大肌常用肌内注射区域。",
+    "confidence": "high",
+    "basis": "第六版电子第52页，E；仅为教材表述的知识考查。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:707",
+    "effectiveContentHash": "f4ab7c1cd6e130fce8e163c35d19fcdf7d59791e750e9f28b2342dfe4af4e0bd",
+    "level": 1,
+    "reason": "直接回忆指定起止方向的肋间外肌肌束斜行方向。",
+    "confidence": "high",
+    "basis": "第六版电子第43页，D。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:1",
+    "effectiveContentHash": "b45a999af2f30528b7daf3384cf73f9a53f7f678ad70394c972b56eaa176f469",
+    "level": 3,
+    "reason": "看清被固定的是股骨，再将去除后胫骨前移增大归因于失去限制前移的前交叉韧带。",
+    "confidence": "high",
+    "basis": "第六版电子第34页，C；屈膝场景并不把前移的限制改成后交叉韧带。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:2",
+    "effectiveContentHash": "cd1863fed23b67f77bface6b5cce070515d8c5afba7b0067d4130de2a3dc32c6",
+    "level": 2,
+    "reason": "翼状肩胛的内侧缘和下角翘起本身即可关联前锯肌；前推无力是补强线索，不是获取满分的第二项独立证据。",
+    "confidence": "medium",
+    "basis": "第六版电子第42–43页，B；胸小肌亦牵拉肩胛骨向前下，但不是该翘起的教材典型对应。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:67",
+    "effectiveContentHash": "756b64e38828923d36f73c2bbe64599d57a6ec1431bbc68b7aed157b9f76d6ba",
+    "level": 2,
+    "reason": "区分滑膜及关节软骨共同围腔与关节囊的两层，再辨认滑液和负压。",
+    "confidence": "high",
+    "basis": "第六版电子第24–25页，A/B/D/E。"
+  }
+]

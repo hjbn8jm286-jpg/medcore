@@ -1,0 +1,576 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:191",
+    "effectiveContentHash": "91b292de18febea3fe38f4a0347dd57271c1c2f183cb18a04a39445c12b4c0db",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "缝匠肌从髂前上棘至胫骨近端内侧，能屈髋并屈膝。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 191,
+    "medicallyReviewed": false,
+    "options": [
+      "股直肌",
+      "股二头肌",
+      "缝匠肌",
+      "半膜肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "既能屈髋关节又能屈膝关节的肌是？",
+    "sourceReference": "原题号 orig-047；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:223",
+    "effectiveContentHash": "477a3c2c3aa0a583ec62b4f92c726ae197d1893a2b941430edb61509dd2ef8b0",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "内收肌结节在股骨下端。",
+    "kind": "多选",
+    "knowledge": "第二节 骨学",
+    "localID": 223,
+    "medicallyReviewed": false,
+    "options": [
+      "股骨头",
+      "股骨颈",
+      "大转子",
+      "小转子",
+      "内收肌结节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "位于股骨上端的结构有：",
+    "sourceReference": "原题号 AN-NOTION-20261112-018；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:194",
+    "effectiveContentHash": "7e6ddb8b98a29c28199c79b558c834b98393a012bc4d025f945774f67706aa80",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "面颅骨 15 块：成对的上颌骨、鼻骨、泪骨、颧骨、下鼻甲、腭骨，不成对的犁骨、下颌骨、舌骨。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 194,
+    "medicallyReviewed": false,
+    "options": [
+      "15 块",
+      "8 块",
+      "12 块",
+      "23 块"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "面颅骨共有几块？",
+    "sourceReference": "原题号 mcq50-012；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:224",
+    "effectiveContentHash": "98c1d7ec2656ccb7ba0212f42710e877c606223fa2570f28ab372062036d85b4",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "斜方肌止于锁骨外侧段、肩峰和肩胛冈，不止于肱骨。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 224,
+    "medicallyReviewed": false,
+    "options": [
+      "受副神经支配",
+      "上部纤维可上提肩胛骨",
+      "下部纤维可下降肩胛骨",
+      "全肌收缩使肩胛骨向脊柱靠拢",
+      "止于肱骨"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于斜方肌，正确的有：",
+    "sourceReference": "原题号 AN-NOTION-20261112-052；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:195",
+    "effectiveContentHash": "e3eb7dbfdaf35b179290ec9a09c216fe2bd9e053f615b5952449a30422d94079",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "伸髋：臀大肌、股二头肌、半腱肌、半膜肌；其余选项为屈髋肌。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 195,
+    "medicallyReviewed": false,
+    "options": [
+      "髂腰肌",
+      "缝匠肌",
+      "臀大肌",
+      "股直肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列能伸髋关节的肌是？",
+    "sourceReference": "原题号 mcq50-039；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:225",
+    "effectiveContentHash": "2c6bdd0e131b03f88c9c027a61af119a08bdbd464e55deb1ac5404d894438ce0",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肱三头肌属后群，肱桡肌属前臂肌。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 225,
+    "medicallyReviewed": false,
+    "options": [
+      "肱二头肌",
+      "喙肱肌",
+      "肱肌",
+      "肱三头肌",
+      "肱桡肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "属于臂肌前群的有：",
+    "sourceReference": "原题号 AN-NOTION-20261112-062；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:196",
+    "effectiveContentHash": "3d690417e3c4418d92a944b94c75da830b52d4947f497a6d3de0fb2ef2237bca",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "幼年时骨干与骺之间为骺软骨，成年后骺软骨骨化，骨干与骺融合，遗留骺线。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 196,
+    "medicallyReviewed": false,
+    "options": [
+      "骺软骨",
+      "关节软骨",
+      "骨髓腔",
+      "骺线"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "成年后长骨骨干与骺之间遗留的结构是？",
+    "sourceReference": "原题号 new50-003；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:484",
+    "effectiveContentHash": "3dee9eebbba47d1e0c5ad2a54d723a9d56f9ed5cc6fd9d19bbaff710795de4ac",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "胫骨有内侧髁、内踝和胫骨粗隆。内上髁位于股骨下端；外踝位于腓骨下端。",
+    "kind": "多选",
+    "knowledge": "第二节 骨学",
+    "localID": 484,
+    "medicallyReviewed": false,
+    "options": [
+      "内侧髁",
+      "内上髁",
+      "内踝",
+      "外踝",
+      "胫骨粗隆"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "属于胫骨上的结构有？",
+    "sourceReference": "原题号 orig-063；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:197",
+    "effectiveContentHash": "cbb751fd4d35148002e5f85274a2c272658cc41bc0002b42b5397e352a079048",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "骶骨由 5 块骶椎融合而成，有 4 对骶前孔和骶后孔；耳状面与髂骨耳状面构成骶髂关节。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 197,
+    "medicallyReviewed": false,
+    "options": [
+      "由 4 块骶椎融合而成",
+      "前面有 5 对骶前孔",
+      "骶管裂孔两侧有骶角，是骶管麻醉的定位标志",
+      "耳状面与股骨相关节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于骶骨的描述，正确的是？",
+    "sourceReference": "原题号 new50-006；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:485",
+    "effectiveContentHash": "1025558cc5229edef64bbb29ed729cc6f941e1a8251ba35f76365dca9f5662a0",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肱骨、尺骨和桡骨构成肘关节的三个关节，共用关节囊和关节腔。囊前后壁薄弱而松弛，两侧有侧副韧带加强。肘关节可屈伸，肱桡与桡尺近侧关节还参与前臂旋转；桡骨环状韧带并不是关节盘。",
+    "kind": "多选",
+    "knowledge": "第三节 关节学",
+    "localID": 485,
+    "medicallyReviewed": false,
+    "options": [
+      "仅由肱骨和尺骨构成",
+      "关节囊两侧有侧副韧带加强",
+      "囊前、后壁薄弱而松弛",
+      "主要是做屈、伸运动",
+      "关节腔内有关节盘"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于肘关节的描述，正确的有？",
+    "sourceReference": "原题号 orig-069；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:198",
+    "effectiveContentHash": "bda3f82cab1618e58681d3ac9d6023716f896cb26e50f119bb413bb373d2b39a",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "椎间盘由中央的髓核和周围的纤维环构成，腰部最厚；寰枢椎之间无椎间盘；纤维环后外侧薄弱，髓核易向后外侧突出。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 198,
+    "medicallyReviewed": false,
+    "options": [
+      "髓核易向后外侧脱出，压迫脊神经根",
+      "由中央的纤维环和周围的髓核构成",
+      "胸部的椎间盘最厚",
+      "第 1、2 颈椎之间也有椎间盘"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于椎间盘的描述，正确的是？",
+    "sourceReference": "原题号 new50-007；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:496",
+    "effectiveContentHash": "a57337f243e812776fafe1d01c4ec542110eef93e6c11b138821477ed12acbc0",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "内侧半月板较大，呈C形，外侧较小，近O形；两者上凹下平。半月板加深关节窝并增加膝关节的稳固性，材质为纤维软骨而非透明软骨。",
+    "kind": "多选",
+    "knowledge": "第三节 关节学",
+    "localID": 496,
+    "medicallyReviewed": false,
+    "options": [
+      "内侧半月板较大，呈“C”形",
+      "外侧半月板较小，近似“O”形",
+      "上面凹陷，下面平坦",
+      "可加深关节窝，增加关节的稳固性",
+      "由透明软骨构成"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于膝关节半月板的描述，正确的有？",
+    "sourceReference": "原题号 new50-045；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:199",
+    "effectiveContentHash": "4902d24aa6ff1b9045d3391176b0cdd5f43af3173dda79cb234b37a68eb548e6",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "蝶骨体上面呈马鞍状称蝶鞍，其中央凹陷为垂体窝，容纳垂体。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 199,
+    "medicallyReviewed": false,
+    "options": [
+      "枕骨",
+      "颞骨",
+      "筛骨",
+      "蝶骨"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "垂体窝位于哪一块骨？",
+    "sourceReference": "原题号 new50-010；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:505",
+    "effectiveContentHash": "1754e1c8a8b60cf64dadc0c129249ca2dc7fa9d2195b095ec20dea8d6f6691a3",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "按本版分类，有拇短展肌、拇短屈肌、拇对掌肌和拇收肌，拇收肌未列入选项。小指对掌肌属于小鱼际；拇长屈肌属于前臂肌。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 505,
+    "medicallyReviewed": false,
+    "options": [
+      "拇短展肌",
+      "拇长屈肌",
+      "小指对掌肌",
+      "拇对掌肌",
+      "拇短屈肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列哪些属于本教材所列的手肌外侧群（鱼际）？",
+    "sourceReference": "原题号 AN-1578；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:200",
+    "effectiveContentHash": "53f909f818ccf1ab16bdafbdd48461966bf7fe79186d864e4c025e2a477564aa",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "外科颈位于肱骨上端与体交界处稍细的部分，较易发生骨折。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 200,
+    "medicallyReviewed": false,
+    "options": [
+      "外科颈",
+      "解剖颈",
+      "大结节",
+      "肱骨小头"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肱骨较易发生骨折的部位是？",
+    "sourceReference": "原题号 new50-015；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:511",
+    "effectiveContentHash": "d9b9a533b2c6176171a0d16327c9571f3d2345c7a151c7735226444b55606250",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "靠近正中线或肢体近端的附着通常为起点；肌收缩时的定点和动点是相对的，在一定条件下可互换。扁肌的薄膜状肌腱称为腱膜；有的皮肌可止于皮肤。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 511,
+    "medicallyReviewed": false,
+    "options": [
+      "通常靠近身体正中面或四肢近侧的附着点称为起点",
+      "肌收缩时，附着在相对移动处的一端称为止点（动点）",
+      "在一定条件下，起点和止点可以互换",
+      "扁肌的腱性部分可呈薄膜状，称为腱膜",
+      "所有骨骼肌都只能止于另一块骨，不能止于皮肤"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于骨骼肌起止的叙述，正确的有？",
+    "sourceReference": "原题号 AN-2080；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:201",
+    "effectiveContentHash": "9df66ab54d4724a6b3b9567ba4b2dbb58ca16336f5872606c351791fcbe62cf6",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "近侧列由桡侧向尺侧为手舟骨、月骨、三角骨、豌豆骨；远侧列为大多角骨、小多角骨、头状骨、钩骨。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 201,
+    "medicallyReviewed": false,
+    "options": [
+      "大多角骨、小多角骨、头状骨、钩骨",
+      "月骨、手舟骨、三角骨、豌豆骨",
+      "手舟骨、月骨、三角骨、豌豆骨",
+      "手舟骨、月骨、豌豆骨、三角骨"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "腕骨近侧列由桡侧向尺侧依次为？",
+    "sourceReference": "原题号 new50-017；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:512",
+    "effectiveContentHash": "2044e07bc726989eb4fa7c272934e16b37dc293910b9d377e3ecbc86fb1690bb",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "本版把臀大肌、臀中肌、臀小肌和梨状肌列入髋肌后群，髂腰肌属于髋肌前群。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 512,
+    "medicallyReviewed": false,
+    "options": [
+      "臀大肌",
+      "臀中肌",
+      "臀小肌",
+      "梨状肌",
+      "髂腰肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列哪些属于本版教材所说的髋肌后群（臀肌）？",
+    "sourceReference": "原题号 AN-NOTION-20261112-067；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:202",
+    "effectiveContentHash": "e67e696c8b6841223236469d2d9b972a45819de4835c7a693ffc943b8ed77554",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "寰枢关节使头连同寰椎绕齿突作旋转运动；寰枕关节使头做俯仰和侧屈运动。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 202,
+    "medicallyReviewed": false,
+    "options": [
+      "屈伸运动",
+      "旋转运动",
+      "侧屈运动",
+      "前后滑动"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "寰枢关节可使头做哪种运动？",
+    "sourceReference": "原题号 new50-026；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "F1CB0001-0000-4000-8000-000000000701:1",
+    "effectiveContentHash": "6c835c75e1fd0442b0fc50b0408cadc205a351843f6a5d0a3f8669ed3a060072",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "chapter": "第一章 运动系统",
+    "developmentOnly": true,
+    "explanation": "主动脉裂孔平第12胸椎体，有主动脉和胸导管通过；食管裂孔约平第10胸椎体，有食管和迷走神经前、后干通过；腔静脉孔约平第8胸椎体，有下腔静脉通过。膈肌由膈神经支配。",
+    "kind": "多选",
+    "knowledge": "肌学、膈",
+    "localID": 1,
+    "medicallyReviewed": false,
+    "options": [
+      "膈有三个裂孔：主动脉裂孔、食管裂孔、腔静脉孔",
+      "腔静脉孔约平第8胸椎体，有下腔静脉通过",
+      "食管裂孔约平第10胸椎体，有食管和迷走神经前、后干通过",
+      "主动脉裂孔平第12胸椎体，有主动脉和胸导管通过",
+      "膈由肋间神经支配"
+    ],
+    "packageNamespace": "F1CB0001-0000-4000-8000-000000000701",
+    "prompt": "关于膈的结构与功能，下列说法正确的有（　）",
+    "textbook": "人体解剖学 · 第一章 运动系统 · 肌学补充题"
+  }
+]

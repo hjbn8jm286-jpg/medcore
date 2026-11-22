@@ -1,0 +1,114 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:203",
+    "effectiveContentHash": "0f78d13c3705f7ea4eaba2f0169d9dc3b90c761efa44bf7f2efacedfdd0fb5a4",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆肩袖四肌，排除不参与的大圆肌。",
+    "basis": "第六版上肢肌肩袖段明列四条肌腱，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:208",
+    "effectiveContentHash": "fc92dffb097082fd87f531eb69be073ee240c0e9538450e106313046cf1637c5",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以骨性来源区分同属筛骨的上、中鼻甲和独立的下鼻甲。",
+    "basis": "第六版筛骨与骨性鼻腔，A；干颅为背景，无未知标本指认。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:209",
+    "effectiveContentHash": "2f395ba73b3b343c0b8ccec836153f816c6d4cc15a4fbca2dfccd4a7ccc789a6",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把纤维软骨、无典型滑膜腔的组织特征用于所示耻骨联合，判为软骨连结而非滑膜关节或缝。",
+    "basis": "第六版骨连结分类及耻骨联合，B；把分类标准施于明示组织证据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:210",
+    "effectiveContentHash": "276c02a95c2cf3f46edafc0ce450ee45f2697f884d03d8cdcf74ae360d9073ef",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把可被牵拉的小转子骨片沿止点对应到髂腰肌，屈髋痛支持，而不是按大转子邻肌选。",
+    "basis": "第六版髂腰肌止于股骨小转子且屈髋，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:356",
+    "effectiveContentHash": "3759149eed0fdfc1ae435c14eb220ee04e53f5281c7df756d0518c4b62ca629c",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆眼轮匝肌闭眼、面神经支配；不需要由新病例反推。",
+    "basis": "第六版面肌及面神经通路，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:486",
+    "effectiveContentHash": "f5dd7b6d418a70d59c9275559e1918e23b3b5a44fb20b2b516984da9a07c0350",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分三角肌前后部以及后伸与略旋外的组合，不能套整肌外展。",
+    "basis": "第六版三角肌，第45页附近，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:487",
+    "effectiveContentHash": "c45389ee89252d762906026133d17b17601d47dea392dfd135a8463b31547fe2",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对比寰椎和枢椎等颈椎形态，确认前后弓及侧块、无椎体棘突但有横突孔。",
+    "basis": "第六版颈椎特征，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:488",
+    "effectiveContentHash": "410039244c826b23e7ae5f4f95e2e3ca437941b2aa4ffc2a3060a1fe1b89edac",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对照前后囟的位置、形状和关闭时间，选约一岁半闭合的前囟。",
+    "basis": "第六版新生儿颅骨原文，A；前囟菱形、后囟三角约三个月。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:489",
+    "effectiveContentHash": "a0a38d7f0978760fc2fc8114bf4fa2320fe4ed7169a0dd11656d9e9968cff816",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接对应下颌支内面中部的孔为下颌孔。",
+    "basis": "第六版下颌骨形态，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:490",
+    "effectiveContentHash": "07feb1d33926d3a36175fbe121135947c7eacaf88d84a432f2d592aeed6ccfc9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆肩胛骨下角对应第7肋或同编号肋间隙。",
+    "basis": "第六版肩胛骨及体表标志两处直证，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:491",
+    "effectiveContentHash": "8ad3e750dafa66f855792baf82af2d3ebec6ee12bba5e63e020e9c3f0f06c444",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆两髂嵴最高点连线约平第4腰椎棘突。",
+    "basis": "第六版髂骨骨性标志，D；题意不涉及穿刺执行。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:492",
+    "effectiveContentHash": "97603e3c43f241e59cdd82bb002a6d1dad9e294be245b4bb471bf8ae70860d4e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分前脱位时下颌头越过结节，而不是仍在窝内或仅移至窝前。",
+    "basis": "第六版颞下颌关节运动明写关节结节前方，B；已知方向，无损伤推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:493",
+    "effectiveContentHash": "fd8967cbcdcb61143bda5b99554de3b71f80e9e8f9be6939f8dea16c2fcbff79",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用距骨滑车、内外韧带及跖屈稳定性对照，确定内侧坚韧三角韧带。",
+    "basis": "第六版距小腿关节，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:494",
+    "effectiveContentHash": "725717396d6e3799abd436b8d3683991d2c6fe0ad204474318794e1535c47054",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆旋前的主要肌对为旋前圆肌和旋前方肌。",
+    "basis": "第六版前臂肌及上肢动作汇总，C。"
+  }
+]
