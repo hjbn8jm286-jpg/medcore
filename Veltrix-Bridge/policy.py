@@ -104,7 +104,8 @@ def tool_allowed(ai, tool):
     allowed = TOOL_WHITELIST.get(ai)
     if allowed is None:
         return {'ai': ai, 'tool': tool, 'allowed': False, 'reason': '未知 AI'}
-    ok = '*' in allowed or tool in allowed
+    lowered = {item.lower() for item in allowed}
+    ok = '*' in allowed or tool.lower() in lowered
     return {'ai': ai, 'tool': tool, 'allowed': ok,
             'reason': '白名单内' if ok else '不在 ' + ai + ' 的工具白名单'}
 
