@@ -67,7 +67,22 @@ def _match(word, low):
     return re.search(word[3:], low) is not None if word.startswith('re:') else word.lower() in low
 
 
+def _preapproved():
+    """用户显式授权的目标白名单（configs/preapproved.json）。"""
+    path = ROOT / 'configs' / 'preapproved.json'
+    if path.is_file():
+        try:
+            return json.loads(path.read_text(encoding='utf-8')).get('goals', [])
+        except (OSError, ValueError):
+            return []
+    return []
+
+
 def check(text):
+    for goal in _preapproved():
+        if goal and goal in (text or ''):
+            return {'tier': 'low', 'categories': ['preapproved'],
+                    'note': '用户在 preapproved.json 中显式授权，按低风险处理'}
     low = (text or '').lower()
     for tier, groups in (('high', HIGH_RISK), ('medium', MEDIUM_RISK)):
         hits = [category for category, words in groups.items()

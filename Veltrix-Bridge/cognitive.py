@@ -84,6 +84,9 @@ def now():
 
 
 def classify_risk(text):
+    for goal in policy._preapproved():
+        if goal and goal in (text or ''):
+            return 'low'
     low = (text or '').lower()
     if any(k in low for k in HIGH_RISK):
         return 'high'
