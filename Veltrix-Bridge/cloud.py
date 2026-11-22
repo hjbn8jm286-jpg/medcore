@@ -83,9 +83,10 @@ def route(task):
 def probe(name):
     """真实探测：带凭据请求各提供商的模型列表端点。"""
     if name == 'api123':
-        base = os.environ.get('ANTHROPIC_BASE_URL') or PROVIDERS[name].get('base')
-        url = base.rstrip('/') + '/v1/models'
+        base = os.environ.get('ANTHROPIC_BASE_URL') or _cred('ANTHROPIC_BASE_URL') or PROVIDERS[name].get('base')
+        url = base.rstrip('/') + '/v1/messages'
         key = _cred('ANTHROPIC_API_KEY')
+        relay_mode = True
     elif name == 'openai':
         url, key = 'https://api.openai.com/v1/models', _cred('OPENAI_API_KEY')
     elif name == 'anthropic':
@@ -99,7 +100,19 @@ def probe(name):
     if not key:
         return {'provider': name, 'reachable': False, 'status': None, 'note': '无凭据'}
     try:
-        result = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code}',
+        if 'relay_mode' in dir() or (name == 'api123'):
+            import json as _json
+            model = _cred('ANTHROPIC_MODEL') or 'claude-sonnet-4-20250514'
+            payload = _json.dumps({'model': model, 'max_tokens': 8,
+                                   'messages': [{'role': 'user', 'content': 'ping'}]})
+            result = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code}',
+                                     '--max-time', '20', '-X', 'POST', url,
+                                     '-H', 'x-api-key: ' + key,
+                                     '-H', 'anthropic-version: 2023-06-01',
+                                     '-H', 'content-type: application/json',
+                                     '-d', payload], capture_output=True, text=True)
+        else:
+            result = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code}',
                                  '--max-time', '12', '-H', 'Authorization: Bearer ' + key, url],
                                 capture_output=True, text=True, timeout=20)
         code = result.stdout.strip()
@@ -114,7 +127,12 @@ def _cred(name):
         return os.environ[name]
     if CRED_FILE.is_file():
         match = re.search(r'^\s+' + name + r':\s*(\S+)', CRED_FILE.read_text(encoding='utf-8'), re.M)
-        return match.group(1) if match else None
+        if not match:
+            return None
+        value = match.group(1).strip()
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in ('"', "'"):
+            value = value[1:-1]
+        return value
     return None
 
 
