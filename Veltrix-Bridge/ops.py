@@ -72,6 +72,42 @@ def plan(simulate=None):
     return {'sampled_at': now(), 'health': health, 'offline': offline, 'tasks': tasks}
 
 
+ALLOWED_KINDS = ('reconnect', 'backup_reverify', 'index_refresh', 'test_rerun', 'cache_cleanup')
+
+
+def ai_plan(ai='claude', timeout=120):
+    """AI 参与规划：把真实监测快照交给 AI，让其提出维护建议；规则引擎只接受白名单动作。"""
+    import ai_hub
+    import re as _re
+    snapshot = plan()
+    prompt = ('你是运维规划器。下面是七系统真实监测快照。请只输出 JSON 对象：'
+              '{"tasks":[{"kind":"reconnect|backup_reverify|index_refresh|test_rerun|cache_cleanup",'
+              '"node":"节点名或 null","reason":"依据"}]}。'
+              '只能选择 above 白名单动作；不要建议系统升级/删除数据/改网络。\n'
+              + json.dumps({'offline': snapshot['offline'],
+                            'health': snapshot.get('health'),
+                            'rule_tasks': snapshot['tasks']}, ensure_ascii=False, default=str)[:4000])
+    task = ai_hub.new_adapter_task(ai, prompt, [], mode='read-only', timeout=timeout)
+    result = ai_hub.run_adapter_task(task)
+    accepted, rejected = [], []
+    try:
+        match = _re.search(r'\{.*\}', result.get('output') or '', _re.S)
+        payload = json.loads(match.group(0)) if match else {}
+        for item in payload.get('tasks', [])[:10]:
+            kind = str(item.get('kind', ''))
+            if kind in ALLOWED_KINDS:
+                accepted.append({'kind': kind, 'node': item.get('node'),
+                                 'risk': 'low', 'reason': '[AI] ' + str(item.get('reason', ''))[:160],
+                                 'action': '规则引擎执行'})
+            else:
+                rejected.append(kind or 'unknown')
+    except (ValueError, TypeError):
+        pass
+    return {'provider': result.get('provider'), 'status': result.get('status'),
+            'accepted': accepted, 'rejected': rejected,
+            'rule_tasks': snapshot['tasks'], 'offline': snapshot['offline']}
+
+
 def _record(entry):
     STORE.mkdir(parents=True, exist_ok=True, mode=0o700)
     rows = []
@@ -86,8 +122,11 @@ def _record(entry):
                     encoding='utf-8')
 
 
-def run(apply=False, simulate=None):
+def run(apply=False, simulate=None, use_ai=False):
     planned = plan(simulate)
+    if use_ai:
+        ai = ai_plan()
+        planned['tasks'] = planned['tasks'] + ai['accepted']
     executed = []
     for task in planned['tasks']:
         if task['risk'] != 'low':
@@ -107,6 +146,13 @@ def run(apply=False, simulate=None):
         elif task['kind'] == 'index_refresh':
             result = fsearch.index()
             entry.update({'ok': bool(result.get('count')), 'evidence': {'count': result.get('count')}})
+        elif task['kind'] == 'cache_cleanup':
+            import shutil
+            removed = 0
+            for cache in (Path.home() / 'Veltrix-Workspace').rglob('__pycache__'):
+                shutil.rmtree(cache, ignore_errors=True)
+                removed += 1
+            entry.update({'ok': True, 'evidence': {'caches_removed': removed}})
         else:
             entry.update({'ok': True, 'evidence': 'no-op'})
         _record(entry)
@@ -130,6 +176,9 @@ def main(argv=None):
     ru = sub.add_parser('run')
     ru.add_argument('--apply', action='store_true')
     ru.add_argument('--simulate')
+    ru.add_argument('--ai', action='store_true')
+    pl = sub.add_parser('ai-plan')
+    pl.add_argument('--ai', default='claude')
     pl = sub.add_parser('plan2')
     his = sub.add_parser('history')
     his.add_argument('--limit', type=int, default=20)
@@ -137,8 +186,11 @@ def main(argv=None):
     if a.action == 'plan':
         print(json.dumps(plan(), ensure_ascii=False, indent=2))
         return 0
+    if a.action == 'ai-plan':
+        print(json.dumps(ai_plan(a.ai), ensure_ascii=False, indent=2))
+        return 0
     if a.action == 'run':
-        print(json.dumps(run(a.apply, getattr(a, 'simulate', None)), ensure_ascii=False, indent=2))
+        print(json.dumps(run(a.apply, getattr(a, 'simulate', None), getattr(a, 'ai', False)), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'history':
         print(json.dumps(history(a.limit), ensure_ascii=False, indent=2))
