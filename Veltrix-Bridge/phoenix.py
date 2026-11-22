@@ -251,7 +251,8 @@ def backup(tag, dest=None):
             digest = sha256(path)
             manifest[key] = digest
             out = target / key
-            if previous.get(key) == digest and out.is_file():
+            # 必须同时校验「备份副本」本身，否则损坏的副本永远不会被修复
+            if previous.get(key) == digest and out.is_file() and sha256(out) == digest:
                 skipped += 1
                 continue
             out.parent.mkdir(parents=True, exist_ok=True)
