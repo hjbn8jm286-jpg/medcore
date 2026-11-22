@@ -168,6 +168,53 @@ def backup(tag, dest=None):
             'copied': copied, 'unchanged': skipped, 'verify': verify(tag)}
 
 
+def _vault_key():
+    key = BACKUPS / '.vault-key'
+    if not key.is_file():
+        BACKUPS.mkdir(parents=True, exist_ok=True, mode=0o700)
+        key.write_text(os.urandom(32).hex(), encoding='utf-8')
+        key.chmod(0o600)
+    return key
+
+
+def seal(tag, dest=None):
+    """把备份目录加密成单个 .tar.gz.enc（AES-256-CBC + PBKDF2），manifest 保留明文哈希。"""
+    source = Path(dest) if dest else (BACKUPS / tag)
+    if not (source / 'manifest.json').is_file():
+        raise ValueError('备份不存在：' + str(source))
+    sealed = source.parent / (tag + '.tar.gz.enc')
+    tar = subprocess.run(['tar', '-C', str(source), '-czf', '-', '.'], capture_output=True, timeout=600)
+    if tar.returncode != 0:
+        raise ValueError('打包失败')
+    enc = subprocess.run(['openssl', 'enc', '-aes-256-cbc', '-pbkdf2', '-salt',
+                          '-pass', 'file:' + str(_vault_key())],
+                         input=tar.stdout, capture_output=True, timeout=600)
+    if enc.returncode != 0:
+        raise ValueError('加密失败')
+    sealed.write_bytes(enc.stdout)
+    return {'tag': tag, 'sealed': str(sealed), 'bytes': len(enc.stdout),
+            'sha256': sha256(sealed), 'note': '密钥文件在 backups/.vault-key（0600），丢失无法解密'}
+
+
+def unseal(tag, to, sealed_path=None):
+    """解密 .tar.gz.enc 并解包到目标目录。"""
+    sealed = Path(sealed_path) if sealed_path else (BACKUPS / (tag + '.tar.gz.enc'))
+    if not sealed.is_file():
+        raise ValueError('加密备份不存在：' + str(sealed))
+    dec = subprocess.run(['openssl', 'enc', '-d', '-aes-256-cbc', '-pbkdf2',
+                          '-pass', 'file:' + str(_vault_key())],
+                         input=sealed.read_bytes(), capture_output=True, timeout=600)
+    if dec.returncode != 0:
+        raise ValueError('解密失败（密钥不匹配或文件损坏）')
+    target = Path(to).expanduser()
+    target.mkdir(parents=True, exist_ok=True)
+    untar = subprocess.run(['tar', '-xzf', '-', '-C', str(target)], input=dec.stdout,
+                           capture_output=True, timeout=600)
+    if untar.returncode != 0:
+        raise ValueError('解包失败')
+    return {'tag': tag, 'to': str(target), 'ok': True}
+
+
 def verify(tag, dest=None):
     target = Path(dest) if dest else (BACKUPS / tag)
     path = target / 'manifest.json'
@@ -283,6 +330,11 @@ def main(argv=None):
     r.add_argument('--to', required=True)
     r.add_argument('--dest')
     sub.add_parser('backups')
+    sl = sub.add_parser('seal')
+    sl.add_argument('--tag', required=True)
+    us = sub.add_parser('unseal')
+    us.add_argument('--tag', required=True)
+    us.add_argument('--to', required=True)
     res = sub.add_parser('resurrect')
     res.add_argument('--task', required=True)
     res.add_argument('--apply', action='store_true')
@@ -304,6 +356,12 @@ def main(argv=None):
         return 0
     if a.action == 'restore':
         print(json.dumps(restore(a.tag, a.to, a.dest), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'seal':
+        print(json.dumps(seal(a.tag), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'unseal':
+        print(json.dumps(unseal(a.tag, a.to), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'backups':
         print(json.dumps(backup_list(), ensure_ascii=False, indent=2))
