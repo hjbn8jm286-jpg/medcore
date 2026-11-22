@@ -24,6 +24,7 @@ TESTS = [
     ('Phase 7 资源与配额', 'test_phase7.py'),
     ('Phase 8 配额与调度', 'test_phase8.py'),
     ('Phase 9 维护与清理', 'test_phase9.py'),
+    ('Phase 10 一键执行', 'test_phase10.py'),
 ]
 
 

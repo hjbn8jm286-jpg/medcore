@@ -350,6 +350,29 @@ def dashboard():
     }
 
 
+def auto(goal, timeout=300, approve=False, test_command='true'):
+    """一键：目标 → 计划 → Shield 闸门 → 执行 → Memory 记录 → 结构化汇报。"""
+    plan = build_plan(goal)
+    save_plan(plan)
+    if plan['policy']['needs_approval'] and not approve:
+        plan['status'] = 'awaiting_approval'
+        save_plan(plan)
+        return {'plan': plan['id'], 'status': 'awaiting_approval', 'risk': plan['risk'],
+                'approvals': plan['policy']['needs_approval'],
+                'note': '高风险目标，需 approve 后再执行'}
+    result = run_cognitive_plan(plan, test_command=test_command, timeout=timeout, approve=approve)
+    try:
+        import memory
+        memory.add('progress', 'auto：' + goal + ' → ' + result['status'],
+                   project='veltrix', source='system')
+    except (ImportError, OSError, ValueError):
+        pass
+    return {'plan': plan['id'], 'status': result['status'], 'risk': result['risk'],
+            'execution': result.get('execution'),
+            'steps': [{'key': s['key'], 'ai': s.get('ai'), 'system': s.get('system')}
+                      for s in result['steps']]}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -372,6 +395,11 @@ def main(argv=None):
     report.add_argument('--id', required=True)
     sub.add_parser('registry')
     sub.add_parser('dashboard')
+    auto_p = sub.add_parser('auto')
+    auto_p.add_argument('goal')
+    auto_p.add_argument('--timeout', type=int, default=300)
+    auto_p.add_argument('--approve', action='store_true')
+    auto_p.add_argument('--test', default='true')
     a = parser.parse_args(argv)
 
     if a.action == 'dashboard':
@@ -383,6 +411,10 @@ def main(argv=None):
                          ensure_ascii=False, indent=2))
         return 0
 
+    if a.action == 'auto':
+        print(json.dumps(auto(a.goal, a.timeout, a.approve, a.test),
+                         ensure_ascii=False, indent=2))
+        return 0
     if a.action == 'plan':
         plan = build_plan(a.goal, a.files)
         path = save_plan(plan)
