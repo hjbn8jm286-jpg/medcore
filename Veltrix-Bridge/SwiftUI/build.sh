@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 app="${VELTRIX_BUILD_ROOT:-$HOME/Veltrix-Workspace/projects/Veltrix-Bridge-Build}/Veltrix Bridge.app"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources/cli"
-xcrun swiftc -swift-version 5 -parse-as-library -O -target arm64-apple-macosx14.0 SwiftUI/VeltrixBridge.swift SwiftUI/AIHub.swift SwiftUI/TriAIView.swift SwiftUI/CognitiveView.swift SwiftUI/Phase1Views.swift -o "$app/Contents/MacOS/VeltrixBridge"
+xcrun swiftc -swift-version 5 -parse-as-library -O -target arm64-apple-macosx14.0 SwiftUI/VeltrixBridge.swift SwiftUI/AIHub.swift SwiftUI/TriAIView.swift SwiftUI/CognitiveView.swift SwiftUI/Phase1Views.swift SwiftUI/Phase2Views.swift -o "$app/Contents/MacOS/VeltrixBridge"
 cp -X bridge center_bridge.py inventory.py ai_hub.py tri_ai.py tri_workflow.py tri_scheduler.py grok_ui.py cognitive.py nodes.py memory.py policy.py hooks.py modules.py evolution.py flow.py search.py cloud.py "$app/Contents/Resources/cli/"
 cat > "$app/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>

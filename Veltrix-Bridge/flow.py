@@ -180,6 +180,20 @@ def record(doc, task_id, output, status='completed'):
     return task
 
 
+def context(doc, task_id):
+    """任务恢复上下文：调用 search.py context（符号/文件/记忆）。"""
+    task = doc['tasks'][find_task(doc, task_id)]
+    query = task['objective'][:60]
+    search_py = Path(__file__).resolve().parent / 'search.py'
+    try:
+        result = subprocess.run([sys.executable, str(search_py), 'context', '--query', query],
+                                capture_output=True, text=True, timeout=90)
+        data = json.loads(result.stdout)
+    except (subprocess.SubprocessError, ValueError, OSError):
+        data = {'query': query, 'symbols': [], 'files': [], 'memory': []}
+    return {'task': task['id'][:8], 'state': task['state'], **data}
+
+
 def run_task(doc, task_id, command, project=None, rollback=None, resources_ok=False, timeout=120):
     """端到端：Shield 闸门 → 执行命令 → 结果写 Memory。"""
     verdict = gate(doc, task_id, project, rollback, resources_ok)
@@ -232,6 +246,8 @@ def main(argv=None):
     run_p.add_argument('--rollback')
     run_p.add_argument('--resources-ok', action='store_true')
     run_p.add_argument('--timeout', type=int, default=120)
+    ctx_p = sub.add_parser('context')
+    ctx_p.add_argument('--id', required=True)
     sub.add_parser('stop')
     a = parser.parse_args(argv)
 
@@ -288,6 +304,9 @@ def main(argv=None):
         task = record(doc, a.id, a.output, a.status)
         save(doc)
         print(json.dumps({'id': task['id'][:8], 'state': task['state']}, ensure_ascii=False))
+        return 0
+    if a.action == 'context':
+        print(json.dumps(context(doc, a.id), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'run':
         result = run_task(doc, a.id, a.command, a.project, a.rollback, a.resources_ok, a.timeout)
