@@ -292,6 +292,8 @@ def run_cognitive_plan(plan, test_command='true', timeout=300, parallelism=2, ap
         save_plan(plan)
         return plan
     import tri_scheduler
+    import resources
+    effective = min(parallelism, resources.gate()['parallelism'])
     sched_steps = []
     for step in plan['steps']:
         if step['intent'] == 'test' and not step.get('ai'):
@@ -311,7 +313,7 @@ def run_cognitive_plan(plan, test_command='true', timeout=300, parallelism=2, ap
                                 'files': step.get('files', []),
                                 'perm': 'read-only', 'needs': step['needs']})
     sched_plan = {'mode': 'primary', 'objective': plan['goal'], 'steps': sched_steps}
-    run = tri_scheduler.Scheduler(parallelism).run_plan(sched_plan, timeout)
+    run = tri_scheduler.Scheduler(effective).run_plan(sched_plan, timeout)
     plan['execution'] = {'run_id': run['id'], 'status': run['status'],
                          'steps': {k: v['status'] for k, v in run['steps'].items()}}
     plan['status'] = {'completed': 'accepted', 'partial': 'partial'}.get(run['status'], 'failed')
