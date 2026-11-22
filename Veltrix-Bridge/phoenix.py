@@ -91,6 +91,63 @@ PRLCTL = '/Applications/Parallels Desktop.app/Contents/MacOS/prlctl'
 UTMCTL = '/Applications/UTM.app/Contents/MacOS/utmctl'
 
 
+FAULTS = {
+    'network': {'name': '临时网络中断', 'detect': 'SSH 超时/连接重置', 'risk': 'low',
+                'auto': True, 'max_retry': 3, 'action': 'ping 重连',
+                'escalate': '标记节点离线，跳过该节点继续其他任务'},
+    'ai_timeout': {'name': 'AI 调用超时', 'detect': 'adapter status=timed_out', 'risk': 'low',
+                   'auto': True, 'max_retry': 2, 'action': '换 provider 重试',
+                   'escalate': '降级为人工/延后'},
+    'ai_quota': {'name': 'AI 额度耗尽', 'detect': 'insufficient quota / 403', 'risk': 'medium',
+                 'auto': True, 'max_retry': 1, 'action': '切备用 AI（deepseek↔claude）',
+                 'escalate': '暂停 AI 任务，保留队列'},
+    'task_failure': {'name': '任务执行失败', 'detect': 'Flow state=FAILED', 'risk': 'low',
+                     'auto': True, 'max_retry': 3, 'action': 'auto-retry（仅可恢复错误）',
+                     'escalate': '标记 FAILED 并出诊断'},
+    'build_failure': {'name': '构建失败', 'detect': 'buildmatrix 退出码非 0', 'risk': 'low',
+                      'auto': True, 'max_retry': 2, 'action': 'repair 流水线',
+                      'escalate': '诊断 + 人工介入'},
+    'transfer_failure': {'name': '文件传输失败', 'detect': 'sha256 不匹配 / scp 失败', 'risk': 'low',
+                         'auto': True, 'max_retry': 3, 'action': '重新同步',
+                         'escalate': '标记数据不完整，禁止继续'},
+    'vm_crash': {'name': '虚拟机意外退出', 'detect': 'QEMU 进程消失 / 节点不可达', 'risk': 'medium',
+                 'auto': False, 'max_retry': 1, 'action': '需用户确认后重启 VM',
+                 'escalate': '只在用户确认时重启'},
+    'resource_low': {'name': '资源不足', 'detect': 'swap>75% / free<15%', 'risk': 'medium',
+                     'auto': True, 'max_retry': 0, 'action': '暂停新任务，降并发',
+                     'escalate': '拒绝新任务直到恢复'},
+    'data_corrupt': {'name': '数据完整性错误', 'detect': '备份 verify corrupt 非空', 'risk': 'high',
+                     'auto': False, 'max_retry': 1, 'action': '从源重建备份',
+                     'escalate': '告警，禁止用损坏备份恢复'},
+    'boot_failure': {'name': '系统启动失败', 'detect': '节点长时间不可达且 VM 在运行', 'risk': 'high',
+                     'auto': False, 'max_retry': 0, 'action': '需人工排查',
+                     'escalate': '停止自动重试，出报告'},
+}
+
+
+def classify_fault(text):
+    low = (text or '').lower()
+    if 'insufficient quota' in low or 'remaining quota' in low:
+        return 'ai_quota'
+    if 'timed out' in low or 'timeout' in low:
+        return 'ai_timeout'
+    if 'connection reset' in low or 'operation timed out' in low or 'no route' in low:
+        return 'network'
+    if 'sha256' in low or 'hash' in low or 'corrupt' in low:
+        return 'data_corrupt'
+    if 'py_compile' in low or 'build' in low:
+        return 'build_failure'
+    if 'scp' in low or 'transfer' in low:
+        return 'transfer_failure'
+    if 'swap' in low or 'memory' in low:
+        return 'resource_low'
+    return 'task_failure'
+
+
+def faults():
+    return {'faults': FAULTS, 'note': '所有恢复动作有最大重试上限；high 风险类不自动执行'}
+
+
 def probe_snapshots():
     """只读探测三平台真实快照能力，不创建任何快照。"""
     result = {'sampled_at': now()}
@@ -316,6 +373,9 @@ def main(argv=None):
     sub = parser.add_subparsers(dest='action', required=True)
     sub.add_parser('monitor')
     sub.add_parser('snapshots')
+    sub.add_parser('faults')
+    cf = sub.add_parser('classify')
+    cf.add_argument('--text', required=True)
     pg = sub.add_parser('ping')
     pg.add_argument('--node', required=True)
     pg.add_argument('--max', type=int, default=3)
@@ -341,6 +401,13 @@ def main(argv=None):
     a = parser.parse_args(argv)
     if a.action == 'monitor':
         print(json.dumps(monitor(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'faults':
+        print(json.dumps(faults(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'classify':
+        cls = classify_fault(a.text)
+        print(json.dumps({'class': cls, 'policy': FAULTS.get(cls)}, ensure_ascii=False, indent=2))
         return 0
     if a.action == 'snapshots':
         print(json.dumps(probe_snapshots(), ensure_ascii=False, indent=2))
