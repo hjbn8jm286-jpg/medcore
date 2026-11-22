@@ -181,7 +181,12 @@ def record(doc, task_id, output, status='completed'):
 
 
 def plan_task(doc, task_id, timeout=300):
-    """低风险端到端：Shield 闸门 → cognitive.py 规划并执行 → Memory 记录。"""
+    """低风险端到端：资源闸门 → Shield 闸门 → cognitive.py 规划并执行 → Memory 记录。"""
+    import resources
+    pressure = resources.gate()
+    if not pressure['allow_new_tasks']:
+        return {'gate': {'tier': 'pressure', 'allowed': False}, 'planned': False,
+                'queued': True, 'pressure': pressure}
     verdict = gate(doc, task_id)
     if not verdict['allowed']:
         return {'gate': verdict, 'planned': False}
@@ -217,7 +222,12 @@ def context(doc, task_id):
 
 
 def run_task(doc, task_id, command, project=None, rollback=None, resources_ok=False, timeout=120):
-    """端到端：Shield 闸门 → 执行命令 → 结果写 Memory。"""
+    """端到端：资源闸门 → Shield 闸门 → 执行命令 → 结果写 Memory。"""
+    import resources
+    pressure = resources.gate()
+    if not pressure['allow_new_tasks']:
+        return {'gate': {'tier': 'pressure', 'allowed': False}, 'executed': False,
+                'queued': True, 'pressure': pressure}
     verdict = gate(doc, task_id, project, rollback, resources_ok)
     if not verdict['allowed']:
         return {'gate': verdict, 'executed': False}
