@@ -15,6 +15,7 @@ CLI：
 """
 import argparse
 import json
+import subprocess
 import sys
 import uuid
 from datetime import datetime, timezone
@@ -179,6 +180,24 @@ def record(doc, task_id, output, status='completed'):
     return task
 
 
+def run_task(doc, task_id, command, project=None, rollback=None, resources_ok=False, timeout=120):
+    """端到端：Shield 闸门 → 执行命令 → 结果写 Memory。"""
+    verdict = gate(doc, task_id, project, rollback, resources_ok)
+    if not verdict['allowed']:
+        return {'gate': verdict, 'executed': False}
+    try:
+        proc = subprocess.run(command, shell=True, capture_output=True, text=True, timeout=timeout)
+        output = (proc.stdout or proc.stderr or '').strip()[:2000]
+        status = 'completed' if proc.returncode == 0 else 'failed'
+        code = proc.returncode
+    except subprocess.TimeoutExpired:
+        output = '执行超时（' + str(timeout) + 's）'
+        status = 'failed'
+        code = -1
+    record(doc, task_id, output, status)
+    return {'gate': verdict, 'executed': True, 'returncode': code, 'status': status}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -206,6 +225,13 @@ def main(argv=None):
     rec.add_argument('--id', required=True)
     rec.add_argument('--output', required=True)
     rec.add_argument('--status', default='completed', choices=('completed', 'failed'))
+    run_p = sub.add_parser('run')
+    run_p.add_argument('--id', required=True)
+    run_p.add_argument('--command', required=True)
+    run_p.add_argument('--project')
+    run_p.add_argument('--rollback')
+    run_p.add_argument('--resources-ok', action='store_true')
+    run_p.add_argument('--timeout', type=int, default=120)
     sub.add_parser('stop')
     a = parser.parse_args(argv)
 
@@ -263,6 +289,13 @@ def main(argv=None):
         save(doc)
         print(json.dumps({'id': task['id'][:8], 'state': task['state']}, ensure_ascii=False))
         return 0
+    if a.action == 'run':
+        result = run_task(doc, a.id, a.command, a.project, a.rollback, a.resources_ok, a.timeout)
+        save(doc)
+        print(json.dumps({'id': a.id[:8], 'gate': result['gate']['tier'],
+                          'executed': result['executed'],
+                          'status': result.get('status', 'blocked')}, ensure_ascii=False))
+        return 0 if result.get('status') == 'completed' else 1
     if a.action == 'stop':
         for t in doc['tasks'].values():
             if t['state'] not in TERMINAL:
