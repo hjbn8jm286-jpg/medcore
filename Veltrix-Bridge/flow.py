@@ -152,6 +152,33 @@ def retry(doc, task_id, maximum=3):
     return task
 
 
+def gate(doc, task_id, project=None, rollback=None, resources_ok=False):
+    """Shield 闸门：先过权限检查，再决定 RUNNING 还是 WAITING_APPROVAL。"""
+    import policy
+    task = doc['tasks'][find_task(doc, task_id)]
+    if task['state'] == 'PENDING':
+        transition(doc, task['id'], 'READY')
+    verdict = policy.authorize(task['objective'], project, rollback, resources_ok)
+    if verdict['allowed']:
+        transition(doc, task['id'], 'RUNNING')
+    else:
+        transition(doc, task['id'], 'WAITING_APPROVAL')
+    return verdict
+
+
+def record(doc, task_id, output, status='completed'):
+    """执行结果写回任务状态，并落到 Memory 供三 AI 共享。"""
+    import memory
+    task = doc['tasks'][find_task(doc, task_id)]
+    task['output'] = output
+    target = 'COMPLETED' if status == 'completed' else 'FAILED'
+    transition(doc, task['id'], target)
+    section = 'progress' if status == 'completed' else 'failures'
+    memory.add(section, task['objective'] + ' → ' + status + '：' + output[:200],
+               project='veltrix', source='system')
+    return task
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -170,6 +197,15 @@ def main(argv=None):
     rt = sub.add_parser('retry')
     rt.add_argument('--id', required=True)
     rt.add_argument('--max', type=int, default=3)
+    gate_p = sub.add_parser('gate')
+    gate_p.add_argument('--id', required=True)
+    gate_p.add_argument('--project')
+    gate_p.add_argument('--rollback')
+    gate_p.add_argument('--resources-ok', action='store_true')
+    rec = sub.add_parser('record')
+    rec.add_argument('--id', required=True)
+    rec.add_argument('--output', required=True)
+    rec.add_argument('--status', default='completed', choices=('completed', 'failed'))
     sub.add_parser('stop')
     a = parser.parse_args(argv)
 
@@ -213,6 +249,19 @@ def main(argv=None):
         save(doc)
         print(json.dumps({'id': task['id'][:8], 'state': task['state'],
                           'attempts': task['attempts']}, ensure_ascii=False))
+        return 0
+    if a.action == 'gate':
+        verdict = gate(doc, a.id, a.project, a.rollback, a.resources_ok)
+        save(doc)
+        print(json.dumps({'id': a.id[:8], 'tier': verdict['tier'],
+                          'allowed': verdict['allowed'],
+                          'state': doc['tasks'][find_task(doc, a.id)]['state']},
+                         ensure_ascii=False))
+        return 0 if verdict['allowed'] else 1
+    if a.action == 'record':
+        task = record(doc, a.id, a.output, a.status)
+        save(doc)
+        print(json.dumps({'id': task['id'][:8], 'state': task['state']}, ensure_ascii=False))
         return 0
     if a.action == 'stop':
         for t in doc['tasks'].values():
