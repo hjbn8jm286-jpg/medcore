@@ -62,7 +62,8 @@ def is_quota_exhausted(text):
 def classify_error(text):
     """错误归类：quota / auth / network / unknown。只有 quota 才允许按「额度耗尽」接管。"""
     value = (text or '').lower()
-    if re.search(r'usage limit|usage_limit|purchase more credits|额度已用尽|额度不足|quota exhausted', value):
+    if re.search(r'usage limit|usage_limit|purchase more credits|额度已用尽|额度不足|quota exhausted'
+                 r'|insufficient.{0,20}quota|quota.{0,20}insufficient|remaining quota', value):
         return 'quota'
     if re.search(r'not logged in|please run /login|authentication|unauthorized|invalid api key|api key|401|403', value):
         return 'auth'
