@@ -1,39 +1,112 @@
 #!/usr/bin/env python3
-"""VELTRIX 资源优化 —— 读取 macOS 内存压力，给出并发建议与任务闸门。
+"""VELTRIX 资源与配额监控 —— 内存 + swap + 磁盘 + VM + AI 调用统计。
 
-压力分级（按可用内存百分比）：
-  ok       >= 30%  → 并发 3（调度器硬上限）
-  warn     >= 15%  → 并发 2
-  critical <  15%  → 并发 1，且新任务排队（不启动）
+并发闸门不再只看 free%，而是综合 free% 与 swap 使用率：
+  score = (free<10 → +2, free<25 → +1) + (swap>75% → +2, swap>50% → +1)
+  score>=3 → critical(并=1, 排队) ; score>=1 → warn(并=2) ; 否则 ok(并=3)
 
 CLI：
   resources.py pressure
   resources.py gate
+  resources.py snapshot
+  resources.py usage
 """
 import argparse
 import json
 import re
 import subprocess
 import sys
+from pathlib import Path
+
+TASKS = Path.home() / 'Veltrix-Workspace' / 'reports' / 'tri-ai'
+
+
+def _run(args):
+    try:
+        return subprocess.run(args, capture_output=True, text=True, timeout=15).stdout
+    except (OSError, subprocess.SubprocessError):
+        return ''
+
+
+def memory_free():
+    out = _run(['memory_pressure'])
+    match = re.search(r'free percentage:\s+(\d+)%', out)
+    return int(match.group(1)) if match else None
+
+
+def swap():
+    out = _run(['sysctl', 'vm.swapusage'])
+    match = re.search(r'total = ([\d.]+)M\s+used = ([\d.]+)M\s+free = ([\d.]+)M', out)
+    if not match:
+        return {'total_mb': None, 'used_mb': None, 'used_percent': None}
+    total, used, free = (float(x) for x in match.groups())
+    return {'total_mb': total, 'used_mb': used, 'free_mb': free,
+            'used_percent': round(used / total * 100, 1) if total else None}
+
+
+def disk():
+    out = _run(['df', '-k', '/'])
+    lines = out.strip().splitlines()
+    if len(lines) < 2:
+        return {'used_percent': None}
+    parts = lines[1].split()
+    try:
+        return {'used_percent': int(parts[4].rstrip('%')), 'avail_kb': int(parts[3])}
+    except (IndexError, ValueError):
+        return {'used_percent': None}
+
+
+def vms():
+    utm = _run(['ps', '-Ao', 'command'])
+    qemu = len([line for line in utm.splitlines() if 'qemu-aarch64-softmmu' in line])
+    virtualbuddy = len(_run(['pgrep', '-f', 'Virtualization.VirtualMachine']).split())
+    return {'utm_processes': qemu, 'virtualbuddy': virtualbuddy}
+
+
+def ai_usage(limit=500):
+    counts = {}
+    if TASKS.is_dir():
+        files = sorted(TASKS.glob('*.json'), key=lambda p: p.stat().st_mtime, reverse=True)[:limit]
+        for path in files:
+            try:
+                data = json.loads(path.read_text(encoding='utf-8'))
+            except (OSError, ValueError):
+                continue
+            provider = data.get('provider') or data.get('requested_provider') or 'unknown'
+            counts[provider] = counts.get(provider, 0) + 1
+    return {'by_provider': counts, 'sample': len([p for p in TASKS.glob('*.json')][:limit]) if TASKS.is_dir() else 0}
 
 
 def pressure():
-    try:
-        out = subprocess.run(['memory_pressure'], capture_output=True, text=True, timeout=10).stdout
-    except (OSError, subprocess.SubprocessError):
-        out = ''
-    match = re.search(r'free percentage:\s+(\d+)%', out)
-    free = int(match.group(1)) if match else None
+    free = memory_free()
+    swap_info = swap()
+    swap_pct = swap_info.get('used_percent')
+    score = 0
     if free is None:
-        return {'free_percent': None, 'level': 'unknown', 'parallelism': 2,
-                'reason': '无法读取内存压力，保守并发 2'}
-    if free >= 30:
-        level, parallelism, reason = 'ok', 3, '内存充足，允许满并发'
-    elif free >= 15:
-        level, parallelism, reason = 'warn', 2, '内存偏紧，降并发到 2'
+        free_note = '无法读取内存压力'
     else:
-        level, parallelism, reason = 'critical', 1, '内存紧张，降并发到 1 并排队新任务'
-    return {'free_percent': free, 'level': level, 'parallelism': parallelism, 'reason': reason}
+        free_note = '内存空闲 %d%%' % free
+        if free < 10:
+            score += 2
+        elif free < 25:
+            score += 1
+    if swap_pct is None:
+        swap_note = '无法读取 swap'
+    else:
+        swap_note = 'swap 已用 %.0f%%' % swap_pct
+        if swap_pct > 75:
+            score += 2
+        elif swap_pct > 50:
+            score += 1
+    if score >= 3:
+        level, parallelism = 'critical', 1
+    elif score >= 1:
+        level, parallelism = 'warn', 2
+    else:
+        level, parallelism = 'ok', 3
+    return {'free_percent': free, 'swap_percent': swap_pct, 'score': score,
+            'level': level, 'parallelism': parallelism,
+            'reason': free_note + '，' + swap_note}
 
 
 def gate():
@@ -42,17 +115,28 @@ def gate():
             'parallelism': state['parallelism'], 'state': state}
 
 
+def snapshot():
+    return {'memory': pressure(), 'swap': swap(), 'disk': disk(), 'vms': vms(),
+            'ai_usage': ai_usage()}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
-    sub.add_parser('pressure')
-    sub.add_parser('gate')
+    for action in ('pressure', 'gate', 'snapshot', 'usage'):
+        sub.add_parser(action)
     a = parser.parse_args(argv)
     if a.action == 'pressure':
         print(json.dumps(pressure(), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'gate':
         print(json.dumps(gate(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'snapshot':
+        print(json.dumps(snapshot(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'usage':
+        print(json.dumps(ai_usage(), ensure_ascii=False, indent=2))
         return 0
 
 
