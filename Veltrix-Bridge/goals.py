@@ -42,18 +42,38 @@ def save(doc):
     tmp.replace(STORE)
 
 
-def add(title, project='veltrix', milestones=None):
+def add(title, project='veltrix', milestones=None, outcome='', acceptance=None,
+        priority=5, scope=None, budget=None, deps=None, plan=None):
     doc = load()
     goal_id = uuid.uuid4().hex
     items = []
     for text in (milestones or []):
         items.append({'id': uuid.uuid4().hex[:8], 'title': text, 'status': 'pending',
                       'tasks': [], 'created_at': now()})
-    doc['goals'][goal_id] = {'id': goal_id, 'title': title, 'project': project,
-                             'status': 'active', 'created_at': now(),
-                             'milestones': items, 'history': []}
+    doc['goals'][goal_id] = {
+        'id': goal_id, 'title': title, 'project': project, 'status': 'active',
+        'created_at': now(), 'milestones': items, 'history': [],
+        'outcome': outcome,
+        'acceptance': acceptance or [],
+        'priority': int(priority),
+        'scope': scope or {'auto': ['read_only'], 'confirm': ['system_change']},
+        'budget': budget or {'max_tasks': 20, 'max_minutes': 120},
+        'deps': deps or [],
+        'plan': plan or [],
+        'paused_reason': '',
+    }
     save(doc)
     return doc['goals'][goal_id]
+
+
+def set_status(goal_id, status, reason=''):
+    doc = load()
+    goal = find(doc, goal_id)
+    goal['status'] = status
+    goal['paused_reason'] = reason if status == 'paused' else ''
+    goal.setdefault('history', []).append({'at': now(), 'to': status, 'reason': reason})
+    save(doc)
+    return {'id': goal['id'][:8], 'status': status, 'reason': reason}
 
 
 def find(doc, goal_id):
@@ -81,6 +101,9 @@ def main(argv=None):
     add_p.add_argument('--title', required=True)
     add_p.add_argument('--project', default='veltrix')
     add_p.add_argument('--milestones', default='')
+    add_p.add_argument('--outcome', default='')
+    add_p.add_argument('--acceptance', default='')
+    add_p.add_argument('--priority', type=int, default=5)
     sub.add_parser('list')
     show_p = sub.add_parser('show')
     show_p.add_argument('--id', required=True)
@@ -90,12 +113,25 @@ def main(argv=None):
     st = sub.add_parser('status')
     st.add_argument('--id', required=True)
     st.add_argument('--status', required=True, choices=STATUSES)
+    st.add_argument('--reason', default='')
+    pz = sub.add_parser('pause')
+    pz.add_argument('--id', required=True)
+    pz.add_argument('--reason', default='用户暂停')
+    rs = sub.add_parser('resume')
+    rs.add_argument('--id', required=True)
     a = parser.parse_args(argv)
 
+    if a.action in ('pause', 'resume'):
+        result = set_status(a.id, 'paused' if a.action == 'pause' else 'active',
+                            getattr(a, 'reason', '') if a.action == 'pause' else '')
+        print(json.dumps(result, ensure_ascii=False))
+        return 0
     doc = load()
     if a.action == 'add':
         items = [m.strip() for m in a.milestones.split(',') if m.strip()]
-        goal = add(a.title, a.project, items)
+        goal = add(a.title, a.project, items, outcome=a.outcome,
+                   acceptance=[x.strip() for x in a.acceptance.split(';') if x.strip()],
+                   priority=a.priority)
         print(json.dumps({'id': goal['id'], 'title': goal['title'],
                           'milestones': [m['title'] for m in goal['milestones']]},
                          ensure_ascii=False))
