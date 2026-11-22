@@ -61,7 +61,11 @@ def probe_ai(name, timeout=90, cache_minutes=30):
         result = run_adapter_task(task)
         usable = result.get('status') == 'completed'
         error = ''
-        if not usable:
+        fallback = result.get('fallback') or {}
+        if fallback.get('from') == name:
+            usable = False
+            error = '回退：' + (fallback.get('reason') or '')[:140]
+        elif not usable:
             error = (result.get('error') or result.get('status') or '')[:160]
     except (OSError, ValueError, KeyError) as exc:
         usable, error = False, str(exc)[:160]

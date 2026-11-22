@@ -58,8 +58,10 @@ def run(project, spec, timeout=240):
         item = item.strip()
         if not item:
             continue
-        name, _, ai = item.partition(':')
-        name, ai = name.strip(), (ai.strip() or 'deepseek')
+        parts = item.split(':')
+        name = parts[0].strip()
+        ai = (parts[1].strip() if len(parts) > 1 else 'deepseek') or 'deepseek'
+        desc = ':'.join(parts[2:]).strip() if len(parts) > 2 else ''
         branch = 'ai/' + name
         worktree = WORKTREE_ROOT / (project + '-' + name)
         if worktree.exists():
@@ -75,8 +77,14 @@ def run(project, spec, timeout=240):
             entry['error'] = (created.stderr or '')[:160]
             entries.append(entry)
             continue
-        prompt = ('请在当前目录为子任务「%s」生成实现代码。只输出 JSON：{"文件名":"完整内容"}，'
-                  '文件名以 .py 结尾。不要输出解释。' % name)
+        task_desc = desc or ('实现与「%s」相关的功能' % name)
+        module = str(name).replace('-', '_') + '.py'
+        prompt = (
+            '为以下需求写一个 Python 模块：' + task_desc + chr(10) +
+            '严格按以下格式输出，不要任何解释、不要推理过程：' + chr(10) +
+            '```json' + chr(10) + '{"' + module + '": "完整源码"}' + chr(10) + '```' + chr(10) +
+            '源码里只放标准库实现，不要写测试。'
+        )
         task = ai_hub.new_adapter_task(ai, prompt, [], mode='read-only', timeout=timeout)
         result = ai_hub.run_adapter_task(task)
         files = factory._extract_files(result.get('output') or '') or {}

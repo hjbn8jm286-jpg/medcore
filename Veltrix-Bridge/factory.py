@@ -31,33 +31,55 @@ def now():
 
 
 def _extract_files(text):
-    """从 AI 输出里提取 {文件名: 内容} 的 JSON。"""
-    blocks = []
-    depth = 0
-    start = None
-    for index, char in enumerate(text or ''):
+    """从 AI 输出里提取 {文件名: 内容}。支持裸 JSON、markdown 围栏、{"files": {...}} 包装、逐文件代码块。"""
+    import re as _re
+    body = text or ''
+    # 1) markdown 围栏里的 JSON
+    for match in _re.finditer(r'```(?:json)?\s*(\{.*?\})\s*```', body, _re.S):
+        try:
+            obj = json.loads(match.group(1))
+        except ValueError:
+            continue
+        if isinstance(obj, dict):
+            if 'files' in obj and isinstance(obj['files'], dict):
+                obj = obj['files']
+            if any(str(k).endswith('.py') for k in obj):
+                return {str(k): str(v) for k, v in obj.items() if isinstance(v, str)}
+    # 2) 裸 JSON（朴素括号扫描）
+    blocks, depth, start_at = [], 0, None
+    for index, char in enumerate(body):
         if char == '{':
             if depth == 0:
-                start = index
+                start_at = index
             depth += 1
         elif char == '}' and depth > 0:
             depth -= 1
-            if depth == 0 and start is not None:
-                blocks.append(text[start:index + 1])
-                start = None
+            if depth == 0 and start_at is not None:
+                blocks.append(body[start_at:index + 1])
+                start_at = None
     for block in reversed(blocks):
         try:
             obj = json.loads(block)
         except ValueError:
             continue
-        if isinstance(obj, dict) and any(str(k).endswith('.py') for k in obj):
-            return {str(k): str(v) for k, v in obj.items()}
+        if isinstance(obj, dict):
+            if 'files' in obj and isinstance(obj['files'], dict):
+                obj = obj['files']
+            if any(str(k).endswith('.py') for k in obj):
+                return {str(k): str(v) for k, v in obj.items() if isinstance(v, str)}
+    # 3) 逐文件代码块：### 文件名.py 或 **文件名.py** 后跟 ```python
+    pattern = _re.compile(r'(?:^|\n)[#*`\s]*([A-Za-z0-9_./-]+\.py)[#*`\s]*\n+```(?:python)?\n(.*?)```', _re.S)
+    found = {m.group(1): m.group(2) for m in pattern.finditer(body)}
+    if found:
+        return found
     return None
 
 
 def new(name, requirement, ai='claude', timeout=240):
-    prompt = ('请根据需求生成一个可运行的 Python 项目。只输出一个 JSON 对象，键是文件名，值是文件内容。'
-              '至少包含 main.py 和 test_main.py。不要输出任何解释。\n需求：' + requirement)
+    prompt = ('根据需求生成可运行的 Python 项目。\n'
+              '严格按以下格式输出，不要解释、不要推理：\n'
+              '```json\n{"main.py": "源码", "test_main.py": "测试源码"}\n```\n'
+              '只用标准库。\n需求：' + requirement)
     task = ai_hub.new_adapter_task(ai, prompt, [], mode='read-only', timeout=timeout)
     result = ai_hub.run_adapter_task(task)
     if result['status'] != 'completed':
