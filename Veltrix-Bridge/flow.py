@@ -207,6 +207,28 @@ def plan_task(doc, task_id, timeout=300):
     return {'gate': verdict, 'planned': True, 'plan': plan_id, 'returncode': result.returncode}
 
 
+def approve_task(doc, task_id, note=''):
+    """批准 WAITING_APPROVAL 任务：→ READY（可继续 run/plan），并写审计。"""
+    import policy
+    task = doc['tasks'][find_task(doc, task_id)]
+    if task['state'] != 'WAITING_APPROVAL':
+        raise ValueError('只有 WAITING_APPROVAL 任务可批准')
+    transition(doc, task['id'], 'READY')
+    policy.approve(task['objective'], note)
+    return task
+
+
+def reject_task(doc, task_id, note=''):
+    """拒绝 WAITING_APPROVAL 任务：→ CANCELLED，并写审计。"""
+    import policy
+    task = doc['tasks'][find_task(doc, task_id)]
+    if task['state'] != 'WAITING_APPROVAL':
+        raise ValueError('只有 WAITING_APPROVAL 任务可拒绝')
+    transition(doc, task['id'], 'CANCELLED')
+    policy.audit({'kind': 'reject', 'target': task['objective'], 'note': note})
+    return task
+
+
 def context(doc, task_id):
     """任务恢复上下文：调用 search.py context（符号/文件/记忆）。"""
     task = doc['tasks'][find_task(doc, task_id)]
@@ -283,6 +305,12 @@ def main(argv=None):
     plan_p = sub.add_parser('plan')
     plan_p.add_argument('--id', required=True)
     plan_p.add_argument('--timeout', type=int, default=300)
+    ap = sub.add_parser('approve')
+    ap.add_argument('--id', required=True)
+    ap.add_argument('--note', default='')
+    rj = sub.add_parser('reject')
+    rj.add_argument('--id', required=True)
+    rj.add_argument('--note', default='')
     sub.add_parser('stop')
     a = parser.parse_args(argv)
 
@@ -339,6 +367,18 @@ def main(argv=None):
         task = record(doc, a.id, a.output, a.status)
         save(doc)
         print(json.dumps({'id': task['id'][:8], 'state': task['state']}, ensure_ascii=False))
+        return 0
+    if a.action == 'approve':
+        task = approve_task(doc, a.id, a.note)
+        save(doc)
+        print(json.dumps({'id': task['id'][:8], 'state': task['state'], 'approved': True},
+                         ensure_ascii=False))
+        return 0
+    if a.action == 'reject':
+        task = reject_task(doc, a.id, a.note)
+        save(doc)
+        print(json.dumps({'id': task['id'][:8], 'state': task['state'], 'rejected': True},
+                         ensure_ascii=False))
         return 0
     if a.action == 'plan':
         result = plan_task(doc, a.id, a.timeout)

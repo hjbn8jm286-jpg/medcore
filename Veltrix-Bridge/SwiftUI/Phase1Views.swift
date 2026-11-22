@@ -44,6 +44,20 @@ struct FlowView: View {
                                 Spacer()
                                 if !t.needs.isEmpty { Text("依赖 \(t.needs.count)").font(.caption2).foregroundStyle(.secondary) }
                                 Text("P\(t.priority)").font(.caption).foregroundStyle(.secondary)
+                                if t.state == "WAITING_APPROVAL" {
+                                    Button("批准") {
+                                        Task {
+                                            _ = await bridgeCall(["approve", "--id", t.id, "--note", "SwiftUI 批准"], executable: "flow.py")
+                                            await refresh()
+                                        }
+                                    }
+                                    Button("拒绝") {
+                                        Task {
+                                            _ = await bridgeCall(["reject", "--id", t.id, "--note", "SwiftUI 拒绝"], executable: "flow.py")
+                                            await refresh()
+                                        }
+                                    }
+                                }
                             }
                             .padding(.vertical, 2)
                         }
