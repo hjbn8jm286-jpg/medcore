@@ -86,6 +86,24 @@ def _previous_manifest(tag):
     return {}
 
 
+def ping(node, max_attempts=3, backoff=1.0):
+    """有限次数的 SSH 可达性重连；每次尝试记录时间与结果，超限即失败（不无限重试）。"""
+    import time as _t
+    attempts = []
+    for attempt in range(1, max_attempts + 1):
+        result = nodes.exec_command(node, 'echo PHOENIX_OK', timeout=15)
+        ok = result.get('status') == 'completed' and 'PHOENIX_OK' in (result.get('output') or '')
+        attempts.append({'attempt': attempt, 'ok': ok, 'at': now(),
+                         'detail': (result.get('output') or result.get('error') or '')[:80]})
+        if ok:
+            return {'node': node, 'ok': True, 'attempts': attempts,
+                    'note': '重连成功（第 %d 次）' % attempt}
+        if attempt < max_attempts:
+            _t.sleep(backoff * attempt)
+    return {'node': node, 'ok': False, 'attempts': attempts,
+            'diagnosis': '连续 %d 次不可达，已停止重试' % max_attempts}
+
+
 def backup(tag, dest=None):
     target = Path(dest) if dest else (BACKUPS / tag)
     target.mkdir(parents=True, exist_ok=True, mode=0o700)
@@ -189,6 +207,9 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
     sub.add_parser('monitor')
+    pg = sub.add_parser('ping')
+    pg.add_argument('--node', required=True)
+    pg.add_argument('--max', type=int, default=3)
     b = sub.add_parser('backup')
     b.add_argument('--tag', required=True)
     b.add_argument('--dest')
@@ -205,6 +226,9 @@ def main(argv=None):
     a = parser.parse_args(argv)
     if a.action == 'monitor':
         print(json.dumps(monitor(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'ping':
+        print(json.dumps(ping(a.node, a.max), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'backup':
         print(json.dumps(backup(a.tag, a.dest), ensure_ascii=False, indent=2))
