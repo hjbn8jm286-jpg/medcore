@@ -284,7 +284,7 @@ class ClaudeAdapter(Provider):
         key = read_credential('ANTHROPIC_API_KEY')
         if key:
             env['ANTHROPIC_API_KEY'] = key
-        base = read_credential('ANTHROPIC_BASE_URL')
+        base = task.get('relay_base') or read_credential('ANTHROPIC_BASE_URL')
         if base:
             env['ANTHROPIC_BASE_URL'] = base
         return args, env, None
@@ -619,11 +619,26 @@ def run_adapter_task(task, runner=subprocess.Popen, approve=None, confirm_effect
         task['error_kind'] = kind
         # 仅「额度明确耗尽」允许按接管链转交；网络/认证/未知错误如实记录，不冒充额度耗尽。
         if task['status'] == 'failed' and kind == 'quota':
-            task['status'] = 'quota_exhausted'
-            task['error'] = adapter.name + ' 额度明确耗尽（usage limit），按接管链转交'
-            save_adapter_task(task)
-            last_error = provider_id + ':quota_exhausted（' + (task['error'] or '') + '）'
-            continue
+            if provider_id == 'claude' and not task.get('relay_retry'):
+                base2 = read_credential('ANTHROPIC_BASE_URL_2')
+                if base2:
+                    task['relay_retry'] = True
+                    task['relay_base'] = base2
+                    task['status'] = 'pending'
+                    task['output'] = ''
+                    task['error'] = ''
+                    task['error_kind'] = None
+                    _run_single(task, runner, approve, confirm_effects, mac_action)
+                    if task['status'] == 'completed':
+                        return task
+                    kind = classify_error((task.get('output') or '') + '\n' + (task.get('error') or ''))
+                    task['error_kind'] = kind
+            if task['status'] == 'failed' and kind == 'quota':
+                task['status'] = 'quota_exhausted'
+                task['error'] = adapter.name + ' 额度明确耗尽（usage limit），按接管链转交'
+                save_adapter_task(task)
+                last_error = provider_id + ':quota_exhausted（' + (task['error'] or '') + '）'
+                continue
         if task['status'] == 'handoff':
             last_error = provider_id + ':handoff（无程序接口）'
             continue
