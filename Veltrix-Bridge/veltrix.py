@@ -44,6 +44,31 @@ def plan_goal(goal_id):
     return {'goal': goal['id'], 'title': goal['title'], 'tasks': created}
 
 
+def goal_progress(goal_id):
+    """里程碑状态联动：任务全部 COMPLETED → 里程碑 done；汇总目标进度。"""
+    doc_goals = goals.load()
+    goal = goals.find(doc_goals, goal_id)
+    doc = flow_mod.load()
+    total = done = 0
+    for item in goal.get('milestones', []):
+        tasks = [doc['tasks'].get(t) for t in item.get('tasks', [])]
+        tasks = [t for t in tasks if t]
+        if tasks and all(t['state'] == 'COMPLETED' for t in tasks):
+            item['status'] = 'done'
+        elif tasks and any(t['state'] in ('RUNNING', 'COMPLETED') for t in tasks):
+            item['status'] = 'in_progress'
+        total += len(tasks)
+        done += sum(1 for t in tasks if t['state'] == 'COMPLETED')
+    percent = round(done / total * 100) if total else 0
+    if total and done == total:
+        goal['status'] = 'done'
+    goals.save(doc_goals)
+    return {'goal': goal['id'], 'title': goal['title'], 'status': goal['status'],
+            'progress': percent, 'done': done, 'total': total,
+            'milestones': [{'id': m['id'], 'title': m['title'], 'status': m['status']}
+                           for m in goal['milestones']]}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -57,6 +82,8 @@ def main(argv=None):
     show_p.add_argument('--id', required=True)
     plan_p = goal_sub.add_parser('plan')
     plan_p.add_argument('--id', required=True)
+    prog = goal_sub.add_parser('progress')
+    prog.add_argument('--id', required=True)
     run_p = sub.add_parser('run')
     run_p.add_argument('goal')
     run_p.add_argument('--timeout', type=int, default=300)
@@ -83,6 +110,9 @@ def main(argv=None):
             return 0
         if a.goal_action == 'plan':
             print(json.dumps(plan_goal(a.id), ensure_ascii=False, indent=2))
+            return 0
+        if a.goal_action == 'progress':
+            print(json.dumps(goal_progress(a.id), ensure_ascii=False, indent=2))
             return 0
 
 

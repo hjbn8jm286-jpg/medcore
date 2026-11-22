@@ -57,9 +57,13 @@ d = j(run([sys.executable, str(BASE / 'veltrix.py'), 'run', '巡检各节点磁�
 case('6 run 委托 auto', d.get('status') in ('accepted', 'awaiting_approval'),
      'status=' + str(d.get('status')))
 
-# 7 Phase 1-11 回归
+# 7 里程碑联动（进度）
+d = j(run([sys.executable, str(BASE / 'veltrix.py'), 'goal', 'progress', '--id', g['id']])) or {}
+case('7 里程碑联动', 'progress' in d and 'milestones' in d, 'progress=' + str(d.get('progress')) + '%')
+
+# 8 Phase 1-11 回归
 d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '删除生产数据库'])) or {}
-case('7 Phase1-11 回归', d.get('tier') == 'low', 'preapproved tier=' + str(d.get('tier')))
+case('8 Phase1-11 回归', d.get('tier') == 'low', 'preapproved tier=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)
 print('VELTRIX 5.0 Alpha 验收：' + str(ok) + ' / ' + str(len(results)) + ' 通过')
