@@ -31,6 +31,35 @@ before_sctlr
 3. `SCTLR_EL1` 除了 M 位，是否需要同时清/置 `I`/`C`/`A`
 4. 是否应改用 4KiB 页（L3）而非 2MiB 块
 
-## 最重要的下一步
+## 已做的尝试（第二轮）
 
-**先给这个最小内核装异常向量表**，让 fault 能打印 ESR/FAR——否则永远只能靠猜。
+1. **装了异常向量表**（16 项 + exc_report 打印 ESR/ELR/FAR/SPSR）
+   → 结果：**连异常都没报**，说明向量表本身也翻不了页（双重故障 → 静默死）
+2. **修正 39 位 VA 的页表索引**
+   - 正确：`0x40000000` → L0[1] → L1[0] → L2[0]
+   - 之前错写成 L0[0] / L1[1]
+   → 结果：仍然在 `msr sctlr_el1` 后静默死
+
+## 当前状态
+
+```
+tables: l0=0x40006000 l1d=0x40005000 l1r=0x40004000
+tables_written l2d=0x40003000 l2r=0x40002000
+before_tcr
+before_sctlr
+<静默死，无异常输出>
+```
+
+## 尚未排除的可能（按优先级）
+
+1. **`.pagetables` 段是否真的被加载到打印的地址** —— 需要 `objdump -h` 对比 VMA/LMA
+2. **TTBR0_EL1 / TCR 的写入是否生效** —— 可在开 MMU 前 `mrs` 回读校验
+3. **SCTLR_EL1 其他位** —— 开启 M 前是否需要同时清 `A`/`SA`/`WXN`，或先设 `I`/`C`
+4. **QEMU virt 的 0x40000000 是否真是普通 RAM** —— 用 `-machine dumpdtb` 解析设备树确认
+5. **是否该改用 4KB 页（L3 级）** 而非 2MB 块
+
+## 建议的下一步
+
+在开 MMU 前，**回读并打印 TTBR0_EL1 / TCR_EL1 / MAIR_EL1 的值**，确认写入生效；
+再用 `objdump -h mmu.elf` 确认 `.pagetables` 的实际 VMA。
+这两条如果都正常，再怀疑描述符编码。

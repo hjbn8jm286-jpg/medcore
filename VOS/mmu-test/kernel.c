@@ -24,9 +24,21 @@ static void ph(u64 v) {
 #define UXN        (1UL << 54)
 
 static u64 l0[512] __attribute__((aligned(4096), section(".pagetables")));
-static u64 l1[512] __attribute__((aligned(4096), section(".pagetables")));
+static u64 l1_dev[512] __attribute__((aligned(4096), section(".pagetables")));
+static u64 l1_ram[512] __attribute__((aligned(4096), section(".pagetables")));
 static u64 l2_dev[512] __attribute__((aligned(4096), section(".pagetables")));
 static u64 l2_ram[512] __attribute__((aligned(4096), section(".pagetables")));
+
+/* 异常报告：直接串口打印，不依赖任何映射 */
+void exc_report(u64 vec, u64 esr, u64 elr, u64 far, u64 spsr) {
+    ps("\n!!! EXCEPTION vector="); ph(vec); ps("\n");
+    ps("ESR="); ph(esr); ps("\n");
+    ps("ELR="); ph(elr); ps("\n");
+    ps("FAR="); ph(far); ps("\n");
+    ps("SPSR="); ph(spsr); ps("\n");
+    ps("EXC_REPORTED\n");
+    for (;;) { __asm__ volatile ("wfe"); }
+}
 
 static u64 mmu_on(void) { u64 s; __asm__ volatile ("mrs %0, sctlr_el1" : "=r"(s)); return s & 1UL; }
 
@@ -34,17 +46,20 @@ void kernel_main(void) {
     int i;
     ps("MMU_TEST start\n");
     ps("tables: l0="); ph((u64)l0);
-    ps(" l1="); ph((u64)l1); ps("\n");
+    ps(" l1d="); ph((u64)l1_dev); ps(" l1r="); ph((u64)l1_ram); ps("\n");
 
     /* 表对齐自检 */
-    if (((u64)l0 & 0xFFF) || ((u64)l1 & 0xFFF)) { ps("FAIL table_align\n"); goto halt; }
+    if (((u64)l0 & 0xFFF) || ((u64)l1_dev & 0xFFF) || ((u64)l1_ram & 0xFFF)) { ps("FAIL table_align\n"); goto halt; }
 
-    for (i = 0; i < 512; i++) { l0[i] = 0; l1[i] = 0; l2_dev[i] = 0; l2_ram[i] = 0; }
+    for (i = 0; i < 512; i++) { l0[i] = 0; l1_dev[i] = 0; l1_ram[i] = 0; l2_dev[i] = 0; l2_ram[i] = 0; }
 
-    /* 页表层级：L0[0] -> L1；L1[0] -> l2_dev（0-1GB），L1[1] -> l2_ram（1-2GB） */
-    l0[0] = ((u64)l1) | 0x3UL;
-    l1[0] = ((u64)l2_dev) | 0x3UL;
-    l1[1] = ((u64)l2_ram) | 0x3UL;
+    /* 39 位 VA：L0 索引 = VA[38:30]，L1 索引 = VA[29:21]
+       0x09000000 -> L0[0], L1[0] -> l2_dev
+       0x40000000 -> L0[1], L1[0] -> l2_ram   (关键：不是 L1[1]!) */
+    l0[0] = ((u64)l1_dev) | 0x3UL;
+    l0[1] = ((u64)l1_ram) | 0x3UL;
+    l1_dev[0] = ((u64)l2_dev) | 0x3UL;
+    l1_ram[0] = ((u64)l2_ram) | 0x3UL;
 
     /* 设备块：0x09000000 -> L2 索引 (0x09000000>>21)=72 */
     l2_dev[72] = BLOCK_2M | ATTR(0) | AF | UXN;
