@@ -167,9 +167,17 @@ private struct AuditEvent: Decodable, Identifiable {
     let time: String
 }
 
+private struct ApprovalItem: Decodable, Identifiable {
+    let id: String
+    let objective: String
+    let tier: String
+    let priority: Int
+}
+
 struct ShieldView: View {
     @ObservedObject var center: Center
     @State private var events: [AuditEvent] = []
+    @State private var approvals: [ApprovalItem] = []
     @State private var error = ""
 
     private let tiers: [(String, String, String)] = [
@@ -188,6 +196,33 @@ struct ShieldView: View {
                     HStack(alignment: .top, spacing: 8) {
                         Text(tier.0).font(.caption).bold().frame(width: 56, alignment: .leading)
                         Text(tier.1).font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+                Divider()
+                Text("待审批（高风险优先）").font(.headline)
+                if approvals.isEmpty {
+                    Text("暂无待审批").font(.caption).foregroundStyle(.secondary)
+                } else {
+                    ForEach(approvals) { item in
+                        HStack(spacing: 8) {
+                            Text(item.tier).font(.caption2).bold()
+                                .foregroundStyle(item.tier == "high" ? .red : .orange)
+                                .frame(width: 52, alignment: .leading)
+                            Text(item.objective).lineLimit(1)
+                            Spacer()
+                            Button("批准") {
+                                Task {
+                                    _ = await bridgeCall(["approve", "--id", item.id, "--note", "Shield 批准"], executable: "flow.py")
+                                    await refresh()
+                                }
+                            }
+                            Button("拒绝") {
+                                Task {
+                                    _ = await bridgeCall(["reject", "--id", item.id, "--note", "Shield 拒绝"], executable: "flow.py")
+                                    await refresh()
+                                }
+                            }
+                        }
                     }
                 }
                 Divider()
@@ -224,6 +259,11 @@ struct ShieldView: View {
             error = ""
         } else {
             error = "无法读取审计日志（退出码 " + String(result.code) + "）"
+        }
+        let pending = await bridgeCall(["approvals"], executable: "flow.py")
+        if pending.code == 0, let data = pending.text.data(using: .utf8),
+           let value = try? JSONDecoder().decode([ApprovalItem].self, from: data) {
+            approvals = value
         }
     }
 }

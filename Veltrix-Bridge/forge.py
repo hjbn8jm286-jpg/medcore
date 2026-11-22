@@ -98,7 +98,20 @@ def _extract_json(text):
     return parsed[-1] if parsed else None
 
 
-def run(objective, ai='claude', max_turns=6, timeout=120):
+TOOL_HEAVY = ('读取', '找到', '搜索', 'grep', 'read', '查看', '文件', '代码', '定位', '查找', '扫描')
+
+
+def choose_ai(objective):
+    """按任务类型选模型：工具密集型→Claude（JSON 协议稳定），纯分析→DeepSeek。"""
+    text = (objective or '').lower()
+    if any(word.lower() in text for word in TOOL_HEAVY):
+        return 'claude'
+    return 'deepseek'
+
+
+def run(objective, ai='auto', max_turns=6, timeout=120):
+    if ai == 'auto':
+        ai = choose_ai(objective)
     ctx = search_mod.context(objective[:60], str(BASE))
     context_text = json.dumps({'symbols': ctx['symbols'][:5], 'files': ctx['files'][:5],
                                'memory': ctx['memory'][:5]}, ensure_ascii=False)[:2500]
@@ -164,7 +177,7 @@ def main(argv=None):
     sub = parser.add_subparsers(dest='action', required=True)
     run_p = sub.add_parser('run')
     run_p.add_argument('--objective', required=True)
-    run_p.add_argument('--ai', default='claude')
+    run_p.add_argument('--ai', default='auto')
     run_p.add_argument('--max-turns', type=int, default=6)
     run_p.add_argument('--timeout', type=int, default=120)
     a = parser.parse_args(argv)

@@ -229,6 +229,22 @@ def reject_task(doc, task_id, note=''):
     return task
 
 
+def approvals(doc):
+    """待审批列表：高风险优先，其次按创建时间升序。"""
+    import policy
+    rows = []
+    for task in doc['tasks'].values():
+        if task['state'] != 'WAITING_APPROVAL':
+            continue
+        tier = policy.check(task['objective'])['tier']
+        rows.append({'id': task['id'][:8], 'objective': task['objective'],
+                     'tier': tier, 'priority': task['priority'],
+                     'created_at': task['created_at']})
+    order = {'high': 0, 'medium': 1, 'low': 2}
+    rows.sort(key=lambda row: (order.get(row['tier'], 3), row['created_at']))
+    return rows
+
+
 def context(doc, task_id):
     """任务恢复上下文：调用 search.py context（符号/文件/记忆）。"""
     task = doc['tasks'][find_task(doc, task_id)]
@@ -276,6 +292,7 @@ def main(argv=None):
     add.add_argument('--irreversible', action='store_true')
     sub.add_parser('list')
     sub.add_parser('ready')
+    sub.add_parser('approvals')
     tr = sub.add_parser('transition')
     tr.add_argument('--id', required=True)
     tr.add_argument('--to', required=True)
@@ -328,6 +345,9 @@ def main(argv=None):
             {'id': t['id'][:8], 'state': t['state'], 'priority': t['priority'],
              'needs': t['needs'], 'objective': t['objective'][:40]} for t in rows]},
             ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'approvals':
+        print(json.dumps(approvals(doc), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'ready':
         rows = ready_tasks(doc)
