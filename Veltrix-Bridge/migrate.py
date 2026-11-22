@@ -45,6 +45,61 @@ def _find(task_id):
     return _load(matches[0])
 
 
+WINDOWS_SSH = 'dangzihao@10.211.55.3'
+WINDOWS_BASE = 'C:/Users/dangzihao/veltrix-ws-'
+
+
+def _win_dir(project_id):
+    return WINDOWS_BASE + project_id[:8]
+
+
+def _win_sync(source, remote_dir):
+    """本地打包 → scp 上传 → Windows tar.exe 解包。"""
+    import tempfile
+    ssh_common = ['-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10',
+                  '-o', 'StrictHostKeyChecking=no', '-o', 'UserKnownHostsFile=/dev/null',
+                  '-i', str(Path.home() / '.ssh/medcore-mesh/id_ed25519')]
+    mk = subprocess.run(['ssh'] + ssh_common + [WINDOWS_SSH,
+                         'New-Item -ItemType Directory -Force -Path "%s" | Out-Null' % remote_dir],
+                        capture_output=True, text=True, timeout=60)
+    if mk.returncode != 0:
+        return 'mkdir 失败: ' + mk.stderr[-200:]
+    with tempfile.NamedTemporaryFile(suffix='.tar.gz', delete=False) as handle:
+        tarball = handle.name
+    tar = subprocess.run(['tar', '-C', source, '-czf', tarball,
+                          '--exclude=.git', '--exclude=__pycache__', '.'],
+                         capture_output=True, text=True, timeout=300)
+    if tar.returncode != 0:
+        Path(tarball).unlink(missing_ok=True)
+        return '打包失败'
+    win_tar = 'C:/Users/dangzihao/veltrix-ws.tar.gz'
+    cp = subprocess.run(['scp'] + ssh_common + [tarball, WINDOWS_SSH + ':' + win_tar],
+                        capture_output=True, text=True, timeout=600)
+    Path(tarball).unlink(missing_ok=True)
+    if cp.returncode != 0:
+        return 'scp 失败: ' + cp.stderr[-200:]
+    unpack = subprocess.run(['ssh'] + ssh_common + [WINDOWS_SSH,
+                            'tar -xzf "%s" -C "%s"' % (win_tar, remote_dir)],
+                            capture_output=True, text=True, timeout=600)
+    if unpack.returncode != 0:
+        return '解包失败: ' + unpack.stderr[-200:]
+    return ''
+
+
+def _win_hashes(remote_dir):
+    ps = ('Get-ChildItem -Recurse -File "%s" | Get-FileHash -Algorithm SHA256 | '
+          'ForEach-Object { $_.Hash.ToLower() + " " + $_.Path }' % remote_dir)
+    result = nodes.exec_command('windows', ps, timeout=120)
+    rows = {}
+    for line in (result.get('output') or '').splitlines():
+        parts = line.strip().split(' ', 1)
+        if len(parts) == 2 and len(parts[0]) == 64:
+            path = parts[1].replace('\\', '/')
+            name = path.split('/veltrix-ws-' + remote_dir.rsplit('-', 1)[-1] + '/')[-1]
+            rows[name] = parts[0]
+    return rows
+
+
 def _remote_hashes(node, remote_dir):
     command = ('cd %s 2>/dev/null && (command -v sha256sum >/dev/null 2>&1 && '
                'find . -type f -exec sha256sum {} \\; || find . -type f -exec shasum -a 256 {} \\;)') % remote_dir
@@ -62,20 +117,35 @@ def _remote_hashes(node, remote_dir):
 def run(project_id, command, node, timeout=180):
     """在节点上执行任务，生成检查点（输出 + 产物哈希）。"""
     project = workspace.workspace.load(workspace._pid_path(project_id)) if False else None
-    workspace.sync(project_id, node)
-    remote_dir = '/tmp/veltrix-ws-' + _project_id(project_id)[:8]
-    full = 'cd %s && %s' % (remote_dir, command)
-    result = nodes.exec_command(node, full, timeout=timeout)
+    if node == 'windows':
+        pid_full = _project_id(project_id)
+        remote_dir = _win_dir(pid_full)
+        record_path = _project_path(project_id)
+        err = _win_sync(record_path, remote_dir)
+        if err:
+            raise ValueError('Windows 同步失败：' + err)
+        result = nodes.exec_command('windows', 'Set-Location "%s"; %s' % (remote_dir, command), timeout=timeout)
+        artifacts = _win_hashes(remote_dir)
+    else:
+        workspace.sync(project_id, node)
+        remote_dir = '/tmp/veltrix-ws-' + _project_id(project_id)[:8]
+        full = 'cd %s && %s' % (remote_dir, command)
+        result = nodes.exec_command(node, full, timeout=timeout)
+        artifacts = _remote_hashes(node, remote_dir)
     record = {'id': uuid.uuid4().hex, 'project': _project_id(project_id),
               'command': command, 'node': node, 'created_at': now(),
               'output': (result.get('output') or '')[-2000:],
               'exit': result.get('exit_code'),
               'status': 'completed' if result['status'] == 'completed' else 'failed',
-              'checkpoint': {'remote_dir': remote_dir,
-                             'artifacts': _remote_hashes(node, remote_dir)}}
+              'checkpoint': {'remote_dir': remote_dir, 'artifacts': artifacts}}
     _save(record)
     return {'task': record['id'], 'node': node, 'status': record['status'],
             'exit': record['exit'], 'artifacts': len(record['checkpoint']['artifacts'])}
+
+
+def _project_path(project_id):
+    path = workspace._pid_path(project_id)
+    return json.loads(path.read_text(encoding='utf-8'))['path']
 
 
 def _project_id(project_id):
@@ -87,11 +157,20 @@ def move(task_id, to_node, timeout=180):
     """把任务迁移到另一节点：同步 → 重跑 → 对比产物哈希。"""
     record = _find(task_id)
     project_id = record['project']
-    workspace.sync(project_id, to_node)
-    remote_dir = '/tmp/veltrix-ws-' + project_id[:8]
-    full = 'cd %s && %s' % (remote_dir, record['command'])
-    result = nodes.exec_command(to_node, full, timeout=timeout)
-    artifacts = _remote_hashes(to_node, remote_dir)
+    if to_node == 'windows':
+        remote_dir = _win_dir(project_id)
+        err = _win_sync(_project_path(project_id), remote_dir)
+        if err:
+            raise ValueError('Windows 同步失败：' + err)
+        result = nodes.exec_command('windows', 'Set-Location "%s"; %s' % (remote_dir, record['command']),
+                                    timeout=timeout)
+        artifacts = _win_hashes(remote_dir)
+    else:
+        workspace.sync(project_id, to_node)
+        remote_dir = '/tmp/veltrix-ws-' + project_id[:8]
+        full = 'cd %s && %s' % (remote_dir, record['command'])
+        result = nodes.exec_command(to_node, full, timeout=timeout)
+        artifacts = _remote_hashes(to_node, remote_dir)
     before = record['checkpoint']['artifacts']
     same = {name: (before.get(name) == artifacts.get(name)) for name in sorted(set(before) | set(artifacts))}
     migration = {'id': uuid.uuid4().hex, 'task': record['id'],
