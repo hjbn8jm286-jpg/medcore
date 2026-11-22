@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""VELTRIX Autonomy —— 自主决策闭环（一次 cycle 走完 7 步）。
+
+  autonomy.py cycle [--simulate ghost] [--ai deepseek] [--reviewer claude]
+  autonomy.py status
+
+闭环：Monitor → Diagnose → Plan → Policy → Execute → Verify → Learn
+安全：AI 只能从白名单选动作；高风险只报告不执行；AI 不能改策略。
+"""
+import argparse
+import json
+import sys
+import time
+import uuid
+from datetime import datetime, timezone
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+sys.path.insert(0, str(BASE))
+import knowledge
+import ops
+import phoenix
+
+STORE = Path.home() / 'Veltrix-Workspace' / 'autonomy'
+LOW_RISK = {'reconnect', 'backup_reverify', 'index_refresh', 'test_rerun', 'cache_cleanup'}
+BUDGET = {'max_tasks': 3, 'max_seconds': 240, 'max_retries': 2}
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _audit(cycle):
+    STORE.mkdir(parents=True, exist_ok=True, mode=0o700)
+    path = STORE / 'cycles.json'
+    rows = []
+    if path.is_file():
+        try:
+            rows = json.loads(path.read_text(encoding='utf-8')).get('cycles', [])
+        except (OSError, ValueError):
+            rows = []
+    rows.append(cycle)
+    path.write_text(json.dumps({'cycles': rows[-200:]}, ensure_ascii=False, indent=2),
+                    encoding='utf-8')
+
+
+def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True):
+    started = time.time()
+    run_id = uuid.uuid4().hex[:8]
+    trace = {'id': run_id, 'started_at': now(), 'steps': []}
+
+    # 1) Monitor
+    health = phoenix.monitor()
+    trace['steps'].append({'step': 'monitor', 'nodes_online': health.get('nodes', {}).get('online'),
+                           'flow_total': health.get('flow', {}).get('total')})
+
+    # 2) Diagnose（真实异常 + 可选模拟）
+    planned = ops.plan(simulate)
+    offline = planned.get('offline') or []
+    trace['steps'].append({'step': 'diagnose', 'offline': offline,
+                           'rule_tasks': len(planned.get('tasks', []))})
+
+    # 3) Plan（AI 参与，仅白名单）
+    ai_result = None
+    try:
+        ai_result = ops.ai_plan(ai)
+        trace['steps'].append({'step': 'plan', 'provider': ai_result.get('provider'),
+                               'accepted': len(ai_result.get('accepted', [])),
+                               'rejected': ai_result.get('rejected')})
+    except (OSError, ValueError) as exc:
+        trace['steps'].append({'step': 'plan', 'error': str(exc)[:120]})
+
+    candidates = list(planned.get('tasks', []))
+    if ai_result:
+        candidates += ai_result.get('accepted', [])
+
+    # 4) Policy Check（风险 + 预算；AI 不可绕过）
+    approved, blocked = [], []
+    seen = set()
+    for task in candidates:
+        key = (task.get('kind'), task.get('node'))
+        if key in seen:
+            continue
+        seen.add(key)
+        if task.get('kind') not in LOW_RISK:
+            blocked.append({**task, 'reason_block': '不在低风险白名单，需人工确认'})
+        elif len(approved) >= BUDGET['max_tasks']:
+            blocked.append({**task, 'reason_block': '超出单轮任务预算'})
+        else:
+            approved.append(task)
+    trace['steps'].append({'step': 'policy', 'approved': len(approved), 'blocked': len(blocked),
+                           'budget': BUDGET})
+
+    # 5) Execute（仅低风险）
+    executed = []
+    if apply:
+        for task in approved:
+            entry = ops_run_one(task)
+            executed.append(entry)
+    trace['steps'].append({'step': 'execute', 'results': executed})
+
+    # 6) Verify（真实复检）
+    recheck = ops.plan()
+    still_offline = recheck.get('offline') or []
+    trace['steps'].append({'step': 'verify', 'offline_after': still_offline,
+                           'ok': len(still_offline) == 0 and not planned.get('offline') or (
+                               len(still_offline) < len(planned.get('offline') or []))})
+
+    # 7) Learn（写 Memory + 审计）
+    summary = 'cycle %s：%d 个异常，批准 %d，执行 %d，剩余异常 %d' % (
+        run_id, len(offline), len(approved), len(executed), len(still_offline))
+    try:
+        knowledge.record('veltrix/autonomy', 'recovery', summary,
+                         {'cycle': run_id, 'offline': offline, 'executed': len(executed)})
+    except (OSError, ValueError) as exc:
+        summary += '（memory 写入失败：%s）' % str(exc)[:60]
+    review = None
+    if reviewer and executed:
+        try:
+            import ai_hub
+            prompt = ('请独立审查本次自动维护：是否合理、有无遗漏或风险？输出 3 句以内中文结论。\\n'
+                      + json.dumps({'offline': offline, 'executed': executed,
+                                    'after': still_offline}, ensure_ascii=False, default=str)[:2500])
+            task = ai_hub.new_adapter_task(reviewer, prompt, [], mode='read-only', timeout=120)
+            result = ai_hub.run_adapter_task(task)
+            review = {'provider': result.get('provider'), 'status': result.get('status'),
+                      'text': (result.get('output') or '')[:600]}
+        except (OSError, ValueError) as exc:
+            review = {'error': str(exc)[:120]}
+    trace['steps'].append({'step': 'learn', 'summary': summary, 'review': review})
+
+    trace['elapsed_seconds'] = round(time.time() - started, 1)
+    trace['finished_at'] = now()
+    trace['ok'] = True
+    _audit(trace)
+    return trace
+
+
+def ops_run_one(task):
+    """执行单个低风险维护任务（复用 ops.run 的单任务逻辑）。"""
+    import subprocess
+    entry = {'kind': task.get('kind'), 'node': task.get('node'), 'at': now()}
+    if task['kind'] == 'reconnect':
+        result = phoenix.ping(task['node'], 3)
+        entry.update({'ok': result.get('ok'), 'evidence': {'attempts': len(result.get('attempts', []))}})
+    elif task['kind'] == 'backup_reverify':
+        result = phoenix.backup('daily')
+        entry.update({'ok': result.get('verify', {}).get('ok'), 'evidence': result.get('verify')})
+    elif task['kind'] == 'index_refresh':
+        import fsearch
+        result = fsearch.index()
+        entry.update({'ok': bool(result.get('count')), 'evidence': {'count': result.get('count')}})
+    elif task['kind'] == 'cache_cleanup':
+        removed = 0
+        for cache in (Path.home() / 'Veltrix-Workspace').rglob('__pycache__'):
+            import shutil
+            shutil.rmtree(cache, ignore_errors=True)
+            removed += 1
+        entry.update({'ok': True, 'evidence': {'caches_removed': removed}})
+    else:
+        entry.update({'ok': False, 'evidence': '未实现的动作'})
+    return entry
+
+
+def status():
+    path = STORE / 'cycles.json'
+    if not path.is_file():
+        return {'cycles': 0}
+    rows = json.loads(path.read_text(encoding='utf-8')).get('cycles', [])
+    return {'cycles': len(rows), 'last': rows[-1] if rows else None}
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest='action', required=True)
+    cy = sub.add_parser('cycle')
+    cy.add_argument('--simulate')
+    cy.add_argument('--ai', default='deepseek')
+    cy.add_argument('--reviewer', default='claude')
+    cy.add_argument('--dry-run', action='store_true')
+    sub.add_parser('status')
+    a = parser.parse_args(argv)
+    if a.action == 'cycle':
+        print(json.dumps(cycle(a.simulate, a.ai, a.reviewer, not a.dry_run),
+                         ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'status':
+        print(json.dumps(status(), ensure_ascii=False, indent=2))
+        return 0
+
+
+if __name__ == '__main__':
+    try:
+        raise SystemExit(main())
+    except (OSError, ValueError, KeyError) as exc:
+        print(str(exc), file=sys.stderr)
+        sys.exit(2)
