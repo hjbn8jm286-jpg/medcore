@@ -373,6 +373,20 @@ def auto(goal, timeout=300, approve=False, test_command='true'):
                       for s in result['steps']]}
 
 
+def batch(goals, timeout=300, approve=False):
+    """多个目标依次 auto，汇总结果。"""
+    rows = []
+    for goal in goals:
+        try:
+            result = auto(goal, timeout, approve)
+            rows.append({'goal': goal, 'status': result.get('status'),
+                         'risk': result.get('risk'), 'plan': result.get('plan')})
+        except (OSError, ValueError) as exc:
+            rows.append({'goal': goal, 'status': 'error', 'error': str(exc)})
+    accepted = sum(1 for row in rows if row['status'] == 'accepted')
+    return {'count': len(rows), 'accepted': accepted, 'results': rows}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -400,6 +414,10 @@ def main(argv=None):
     auto_p.add_argument('--timeout', type=int, default=300)
     auto_p.add_argument('--approve', action='store_true')
     auto_p.add_argument('--test', default='true')
+    batch_p = sub.add_parser('batch')
+    batch_p.add_argument('goals', nargs='+')
+    batch_p.add_argument('--timeout', type=int, default=300)
+    batch_p.add_argument('--approve', action='store_true')
     a = parser.parse_args(argv)
 
     if a.action == 'dashboard':
@@ -411,6 +429,9 @@ def main(argv=None):
                          ensure_ascii=False, indent=2))
         return 0
 
+    if a.action == 'batch':
+        print(json.dumps(batch(a.goals, a.timeout, a.approve), ensure_ascii=False, indent=2))
+        return 0
     if a.action == 'auto':
         print(json.dumps(auto(a.goal, a.timeout, a.approve, a.test),
                          ensure_ascii=False, indent=2))

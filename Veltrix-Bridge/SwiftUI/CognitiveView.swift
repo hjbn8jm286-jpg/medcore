@@ -46,11 +46,24 @@ struct CognitiveView: View {
     @ObservedObject var center: Center
     @State private var dash: CogDash?
     @State private var error = ""
+    @State private var goal = ""
+    @State private var autoResult = ""
+    @State private var running = false
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 Text("Cognitive OS").font(.largeTitle.bold())
+                HStack {
+                    TextField("输入目标，如：巡检各节点磁盘和内存", text: $goal)
+                        .textFieldStyle(.roundedBorder)
+                        .onSubmit { Task { await runAuto() } }
+                    Button(running ? "执行中…" : "一键执行") { Task { await runAuto() } }
+                        .disabled(running || goal.trimmingCharacters(in: .whitespaces).isEmpty)
+                }
+                if !autoResult.isEmpty {
+                    Text(autoResult).font(.caption).foregroundStyle(.secondary)
+                }
                 if !error.isEmpty { Text(error).foregroundStyle(.red) }
                 if let d = dash {
                     Text("三 AI（按优先级）").font(.headline)
@@ -115,5 +128,25 @@ struct CognitiveView: View {
                 try? await Task.sleep(nanoseconds: 5_000_000_000)
             }
         }
+    }
+
+    func runAuto() async {
+        let text = goal.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty, !running else { return }
+        running = true
+        autoResult = "执行中，可能需要 1-2 分钟…"
+        let result = await bridgeCall(["auto", text, "--timeout", "180"], executable: "cognitive.py")
+        if let data = result.text.data(using: .utf8),
+           let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any] {
+            let status = value["status"] as? String ?? "unknown"
+            let risk = value["risk"] as? String ?? "?"
+            let steps = (value["steps"] as? [[String: Any]])?
+                .map { ($0["key"] as? String ?? "?") + "@" + ($0["system"] as? String ?? "?") }
+                .joined(separator: ", ") ?? ""
+            autoResult = "状态：\(status)｜风险：\(risk)｜步骤：\(steps)"
+        } else {
+            autoResult = "执行结束（退出码 \(result.code)）"
+        }
+        running = false
     }
 }
