@@ -90,9 +90,21 @@ def autopilot():
     health_state = health()
     reg = services()
     verify = phoenix.verify('daily')
+    try:
+        import cloud
+        cloud_state = cloud.probe('api123')
+    except (ImportError, OSError, ValueError) as exc:
+        cloud_state = {'status': 'unavailable', 'error': str(exc)[:120]}
+    try:
+        import policy
+        ai_state = {ai: policy.tool_allowed(ai, 'desktop_launch')['allowed']
+                    for ai in ('codex', 'deepseek', 'claude')}
+    except (ImportError, OSError, ValueError):
+        ai_state = {}
     return {'health': health_state, 'services': {k: v for k, v in reg['services'].items()},
             'backup_ok': verify.get('ok'), 'backup_files': verify.get('files'),
-            'note': '只读巡检；未启动任何 VM、未改动网络配置'}
+            'cloud': cloud_state, 'ai_gate': ai_state,
+            'note': '只读巡检；Phoenix 备份校验 + Cloud 通道探测 + AI 权限闸门；未启动 VM、未改网络'}
 
 
 def main(argv=None):
