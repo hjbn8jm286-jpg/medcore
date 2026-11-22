@@ -244,13 +244,26 @@ font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;padding:18px;max-width
 h1{font-size:15px;letter-spacing:.18em;color:var(--acc);margin:0 0 14px}
 .card{border:1px solid #1d2733;border-radius:10px;padding:12px 14px;margin-bottom:10px}
 .row{display:flex;justify-content:space-between;padding:5px 0}
-.k{color:var(--dim)}.ok{color:var(--ok)}.bad{color:var(--bad)}.dim{color:var(--dim)}
+.k{color:var(--dim)}
+.tabs{display:flex;gap:8px;margin-bottom:10px}
+.tab{padding:6px 14px;border:1px solid #1d2733;border-radius:8px;cursor:pointer;color:var(--dim)}
+.tab.on{color:var(--acc);border-color:var(--acc)}
+.hide{display:none}
+.entry{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #131a23;cursor:pointer}
+.entry:hover{color:var(--acc)}
+.dir{color:var(--acc)}.ok{color:var(--ok)}.bad{color:var(--bad)}.dim{color:var(--dim)}
 input{width:100%;background:#111823;border:1px solid #1d2733;color:var(--fg);
 padding:10px;border-radius:8px;font:inherit;margin-top:8px}
 pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;margin:8px 0 0}
 </style></head><body>
 <h1>VOS 6.0 · VELTRIX</h1>
+<div class="tabs"><span class="tab on" data-t="dash">状态</span><span class="tab" data-t="files">文件</span></div>
 <div class="card" id="status"><div class="dim">加载中…</div></div>
+<div class="card hide" id="files">
+  <div class="row"><span class="k">路径</span><span id="fpath" class="dim">-</span></div>
+  <div id="flist" class="dim">加载中…</div>
+  <pre id="fview" class="hide"></pre>
+</div>
 <div class="card">
   <div class="k">命令</div>
   <input id="cmd" placeholder="status / cycle / backup / monitor / medcore / help">
@@ -280,8 +293,86 @@ document.getElementById('cmd').addEventListener('keydown',async e=>{
   catch(err){o.textContent='失败: '+err}
   pull();
 });
+let cur=null;
+async function ls(path){
+  const r=await fetch('/api/fs'+(path?'?path='+encodeURIComponent(path):''));
+  const d=await r.json();
+  if(d.error){document.getElementById('flist').textContent=d.error;return}
+  cur=d.path; document.getElementById('fpath').textContent=d.path;
+  document.getElementById('fview').classList.add('hide');
+  const l=document.getElementById('flist'); l.innerHTML='';
+  const up=document.createElement('div'); up.className='entry'; up.innerHTML='<span>..</span>';
+  up.onclick=()=>ls(d.path.replace(/\/[^\/]+$/,'')||d.path); l.appendChild(up);
+  d.entries.forEach(e=>{
+    const row=document.createElement('div'); row.className='entry';
+    row.innerHTML=`<span class="${e.dir?'dir':''}">${e.name}${e.dir?'/':''}</span><span class="dim">${e.dir?'':(e.size+' B')}</span>`;
+    row.onclick=()=>{ if(e.dir) ls(cur+'/'+e.name); else readFile(cur+'/'+e.name); };
+    l.appendChild(row);
+  });
+}
+async function readFile(path){
+  const r=await fetch('/api/file?path='+encodeURIComponent(path));
+  const d=await r.json();
+  const v=document.getElementById('fview');
+  v.textContent=d.error?d.error:(d.text||'').slice(0,6000);
+  v.classList.remove('hide');
+}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+  t.classList.add('on');
+  const show=t.dataset.t==='files';
+  document.getElementById('status').classList.toggle('hide',show);
+  document.getElementById('files').classList.toggle('hide',!show);
+  if(show&&!cur) ls();
+});
 pull();setInterval(pull,10000);
 </script></body></html>"""
+
+
+ALLOWED_ROOTS = [Path.home() / 'Veltrix-Workspace',
+                 Path.home() / 'Documents/ChatGPT/MedCore/Veltrix-Bridge',
+                 Path('/tmp')]
+
+
+def _resolve_safe(path):
+    """只允许访问白名单根目录下的路径，解析 .. 与符号链接后校验。"""
+    try:
+        target = Path(path or str(ALLOWED_ROOTS[0])).expanduser().resolve()
+    except (OSError, RuntimeError):
+        raise ValueError('路径无效')
+    for root in ALLOWED_ROOTS:
+        try:
+            target.relative_to(root.resolve())
+            return target
+        except (ValueError, OSError):
+            continue
+    raise ValueError('越界访问被拒绝：' + str(path))
+
+
+def fs_list(path=None):
+    target = _resolve_safe(path)
+    if not target.is_dir():
+        raise ValueError('不是目录：' + str(target))
+    rows = []
+    for entry in sorted(target.iterdir(), key=lambda p: (not p.is_dir(), p.name.lower()))[:300]:
+        try:
+            size = entry.stat().st_size if entry.is_file() else 0
+        except OSError:
+            size = 0
+        rows.append({'name': entry.name, 'dir': entry.is_dir(), 'size': size})
+    return {'path': str(target), 'roots': [str(r) for r in ALLOWED_ROOTS], 'entries': rows}
+
+
+def fs_read(path, limit=200000):
+    target = _resolve_safe(path)
+    if not target.is_file():
+        raise ValueError('不是文件：' + str(target))
+    if target.stat().st_size > limit:
+        raise ValueError('文件过大（>%d 字节）' % limit)
+    try:
+        return {'path': str(target), 'text': target.read_text(encoding='utf-8', errors='replace')[:limit]}
+    except OSError as exc:
+        raise ValueError(str(exc)[:120])
 
 
 def web(port=8800, hub=None):
@@ -305,6 +396,22 @@ def web(port=8800, hub=None):
             if self.path.startswith('/api/status'):
                 state['snapshot'] = snapshot(hub)
                 self._send(200, json.dumps(state['snapshot'], ensure_ascii=False))
+            elif self.path.startswith('/api/fs'):
+                from urllib.parse import urlparse, parse_qs
+                query = parse_qs(urlparse(self.path).query)
+                try:
+                    self._send(200, json.dumps(fs_list((query.get('path') or [None])[0]),
+                                               ensure_ascii=False))
+                except ValueError as exc:
+                    self._send(400, json.dumps({'error': str(exc)}, ensure_ascii=False))
+            elif self.path.startswith('/api/file'):
+                from urllib.parse import urlparse, parse_qs
+                query = parse_qs(urlparse(self.path).query)
+                try:
+                    self._send(200, json.dumps(fs_read((query.get('path') or [''])[0]),
+                                               ensure_ascii=False))
+                except ValueError as exc:
+                    self._send(400, json.dumps({'error': str(exc)}, ensure_ascii=False))
             elif self.path in ('/', '/index.html'):
                 self._send(200, PAGE, 'text/html; charset=utf-8')
             else:
