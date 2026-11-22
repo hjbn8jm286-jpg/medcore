@@ -61,9 +61,21 @@ case('6 run 委托 auto', d.get('status') in ('accepted', 'awaiting_approval'),
 d = j(run([sys.executable, str(BASE / 'veltrix.py'), 'goal', 'progress', '--id', g['id']])) or {}
 case('7 里程碑联动', 'progress' in d and 'milestones' in d, 'progress=' + str(d.get('progress')) + '%')
 
-# 8 Phase 1-11 回归
+# 8 里程碑并行（各里程碑首任务无依赖）
+pp = goals.add('并行测试 ' + str(len(goals.load()['goals'])), 'phase12', ['P1', 'P2'])
+run([sys.executable, str(BASE / 'veltrix.py'), 'goal', 'plan', '--id', pp['id']])
+doc2 = flow_mod.load()
+first_deps = []
+for item in goals.find(goals.load(), pp['id'])['milestones']:
+    tasks = [doc2['tasks'].get(t) for t in item.get('tasks', [])]
+    tasks = [t for t in tasks if t]
+    if tasks:
+        first_deps.append(len(tasks[0]['needs']))
+case('8 里程碑并行', first_deps and all(d == 0 for d in first_deps), 'first_deps=' + str(first_deps))
+
+# 9 Phase 1-11 回归
 d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '删除生产数据库'])) or {}
-case('8 Phase1-11 回归', d.get('tier') == 'low', 'preapproved tier=' + str(d.get('tier')))
+case('9 Phase1-11 回归', d.get('tier') == 'low', 'preapproved tier=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)
 print('VELTRIX 5.0 Alpha 验收：' + str(ok) + ' / ' + str(len(results)) + ' 通过')

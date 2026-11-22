@@ -26,8 +26,9 @@ def plan_goal(goal_id):
     goal = goals.find(doc_goals, goal_id)
     doc = flow_mod.load()
     created = []
-    previous = None
     for item in goal.get('milestones', []):
+        # 里程碑之间相互独立（可并行）；里程碑内步骤串行
+        previous = None
         parsed = cognitive.parse_goal(item['title'])
         milestones_tasks = []
         for step in parsed['steps']:
