@@ -116,9 +116,16 @@ def run(objective, ai='claude', max_turns=6, timeout=120):
         text = _clean(result['output'])
         payload = _extract_json(text)
         if payload is None:
-            final = text[:3000]
-            turns.append({'turn': turn, 'kind': 'final', 'text': final[:200]})
-            break
+            # 无 JSON：按目标要求重试一次，明确只允许 JSON
+            retry_prompt = prompt + '\n你上一轮没有输出 JSON。请只输出一个 JSON 对象（{"tool": ...} 或 {"final": ...}）。'
+            retry_task = hub.new_adapter_task(ai, retry_prompt, [], mode='read-only', timeout=timeout)
+            retry_result = hub.run_adapter_task(retry_task)
+            if retry_result['status'] == 'completed':
+                payload = _extract_json(_clean(retry_result['output']))
+            if payload is None:
+                final = text[:3000]
+                turns.append({'turn': turn, 'kind': 'final', 'text': final[:200]})
+                break
         if 'final' in payload:
             final = str(payload['final'])[:3000]
             turns.append({'turn': turn, 'kind': 'final', 'text': final[:200]})
