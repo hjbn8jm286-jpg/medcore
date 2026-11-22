@@ -1,0 +1,96 @@
+{
+  "208": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, dove si trova il recesso piriforme?",
+    "options": [
+      "Rinofaringe",
+      "Orofaringe",
+      "Laringofaringe",
+      "Cavità laringea",
+      "Cavità nasale"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 75): Il recesso piriforme si trova nella laringofaringe, ai lati dell’adito laringeo, e non all’interno della cavità laringea.",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/3_%20Laringe.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf"
+    ]
+  },
+  "216": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale elenco comprende le ghiandole digestive?",
+    "options": [
+      "Fegato, pancreas, milza e ghiandole salivari maggiori",
+      "Fegato, pancreas e cistifellea",
+      "Fegato, pancreas e tonsilla palatina",
+      "Fegato, pancreas, milza e piccole ghiandole della parete del tubo digerente",
+      "Fegato, pancreas, ghiandole salivari maggiori e piccole ghiandole della parete del tubo digerente"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 69): Tra le grandi ghiandole digestive rientrano le ghiandole salivari maggiori, il fegato e il pancreas. Le piccole ghiandole sono distribuite nella parete del tubo digerente. La cistifellea accumula la bile, ma non è una ghiandola digestiva.",
+    "references": [
+      "https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2025/544439",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez09_microscopica_gonelli_digerenteparte1.pdf"
+    ]
+  },
+  "218": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale tratto dell’intestino è privo di tenie del colon?",
+    "options": [
+      "Cieco",
+      "Colon trasverso",
+      "Colon discendente",
+      "Colon sigmoideo",
+      "Retto"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 79 e 81): Il cieco e i tratti del colon elencati presentano le tenie. Nel retto non si distinguono le tipiche tenie del colon.",
+    "references": [
+      "https://storage.sea.unife.it/00materiali/Elpmed/lezioni/Neri/DISPENSE%20Intestino%20tenue%20-%20crasso%20-%20vascolarizzazione%20sottomesocolica.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez10_microscopica_gonelli_digerenteparte2.pdf"
+    ]
+  },
+  "221": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale descrizione corrisponde al vestibolo laringeo?",
+    "options": [
+      "Porzione compresa tra l’adito laringeo e il piano della rima vestibolare",
+      "Porzione della cavità laringea al di sotto della rima glottica",
+      "Porzione della cavità laringea al di sotto della rima vestibolare",
+      "Porzione compresa tra la rima vestibolare e la rima glottica",
+      "Porzioni che si estendono lateralmente dalla parte intermedia della cavità laringea"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 92): Il vestibolo laringeo si estende dall’adito laringeo alla rima vestibolare. Tra la rima vestibolare e la rima glottica si trova la parte intermedia della cavità laringea, da cui i ventricoli laringei si estendono lateralmente.",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/3_%20Laringe.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf"
+    ]
+  },
+  "227": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale costa viene incrociata dalla proiezione del margine inferiore del polmone sulla linea ascellare media?",
+    "options": [
+      "Quinta costa",
+      "Sesta costa",
+      "Settima costa",
+      "Ottava costa",
+      "Decima costa"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 96): La proiezione del margine inferiore del polmone incrocia la linea ascellare media all’altezza dell’ottava costa. Sulla stessa linea il limite inferiore della pleura si trova più in basso.",
+    "references": [
+      "https://www.unife.it/medicina/lm.medicina/studiare/minisiti/istologia-ed-anatomia-i/materiale-didattico-anatomia-i/aa-2019-20/gabbia-toracica/polmoni-prima-parte-v_01"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "191": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura è contenuta nella fossa tonsillare, tra gli archi palatoglosso e palatofaringeo della parete laterale dell’orofaringe?",
+    "options": [
+      "Tonsilla linguale",
+      "Tonsilla palatina",
+      "Tonsilla faringea",
+      "Recesso faringeo",
+      "Recesso piriforme"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 75): La fossa tonsillare si trova sulla parete laterale dell’orofaringe, tra l’arco palatoglosso e l’arco palatofaringeo, e contiene la tonsilla palatina.",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/2_%20Laringe.pdf/at_download/file",
+      "https://amslaurea.unibo.it/id/eprint/8252/1/mantovani_lucia_tesi.pdf"
+    ]
+  },
+  "192": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura non transita per l’ilo epatico?",
+    "options": [
+      "Dotti epatici sinistro e destro",
+      "Rami sinistro e destro dell’arteria epatica propria",
+      "Rami sinistro e destro della vena porta epatica",
+      "Vene epatiche",
+      "Nervi e vasi linfatici del fegato"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 82): Nella faccia viscerale del fegato, l’ilo corrisponde al solco trasversale. Vi transitano i dotti epatici e i rami dell’arteria epatica propria e della vena porta; le vene epatiche invece non passano per l’ilo.",
+    "references": [
+      "https://storage.sea.unife.it/00materiali/Elpmed/lezioni/Neri/DISPENSE%20Intestino%20tenue%20-%20crasso%20-%20vascolarizzazione%20sottomesocolica.pdf",
+      "https://etd.adm.unipi.it/theses/available/etd-01092018-221103/unrestricted/LACHIRURGIADELRISPARMIODORGANO.pdf?gathStatIcon=true"
+    ]
+  },
+  "223": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale delle seguenti cartilagini della laringe è pari?",
+    "options": [
+      "Cartilagine cricoide",
+      "Cartilagine epiglottica",
+      "Cartilagine tiroidea",
+      "Cartilagine tracheale",
+      "Cartilagine aritenoidea"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 90–91): Tra le principali cartilagini laringee elencate in questa edizione, le aritenoidee sono due, una per lato; la tiroidea, la cricoide e l’epiglottica sono impari.",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/2_%20Laringe.pdf/at_download/file"
+    ]
+  }
+}

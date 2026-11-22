@@ -1,0 +1,39 @@
+{
+  "edition": "9787524703235",
+  "chapters": 10,
+  "uniqueLabels": 49,
+  "sectionAppearances": 40,
+  "stageOnly": true,
+  "editionDataSHA": "b1009169f01e19f9855a99c19ef58ee7c2427d3d0b2bd7d83f021671817d3f31",
+  "installedBuild": 115,
+  "locales": {
+    "it": {
+      "rows": 49,
+      "holds": [],
+      "priorExplicit": 0,
+      "unrelatedCatalogEntriesPreserved": 0,
+      "baseCatalogSHA": null,
+      "stagedSHA": "2c51384608bbcfe311393485d293cef0da85914487e8b60a9866ccfa276886e1"
+    },
+    "id": {
+      "rows": 49,
+      "holds": [],
+      "priorExplicit": 0,
+      "unrelatedCatalogEntriesPreserved": 0,
+      "baseCatalogSHA": null,
+      "stagedSHA": "68ff16440c2a3e7bca9167b6bd082dbe18a1a25c1377a6c48f9532556c69c5e7"
+    },
+    "ar": {
+      "rows": 46,
+      "holds": [
+        "第三章 藏象",
+        "第四节 奇恒之腑",
+        "第四节 经别、经筋、皮部、别络"
+      ],
+      "priorExplicit": 0,
+      "unrelatedCatalogEntriesPreserved": 231,
+      "baseCatalogSHA": "3abcfff76dc0a1765577de7d56c154a0a575eed96e7b946805f53a256ac2e1d6",
+      "stagedSHA": "1fe684304a4c6932a4d1dd25f688d2174b6ead74fa0360ea412edbba3b56d3ea"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "193": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apa yang terdapat di bagian posterior alur longitudinal kiri hati?",
+    "options": [
+      "Kandung empedu",
+      "Ligamentum venosum",
+      "Vena kava inferior",
+      "Ligamentum teres hepatis",
+      "Ligamentum falciforme hepatis"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 82 edisi elektronik, ISBN 9787524700302): Bagian anterior alur longitudinal kiri hati berisi ligamentum teres hepatis, sedangkan bagian posteriornya berisi ligamentum venosum.",
+    "references": [
+      "https://kedokteran.med.unhas.ac.id/wp-content/uploads/2016/10/RUPTUR-HEPAR.pdf"
+    ]
+  },
+  "195": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, pangkal apendiks biasanya terproyeksi ke titik McBurney. Di manakah letak titik ini?",
+    "options": [
+      "Pada pertemuan sepertiga tengah dan lateral garis yang menghubungkan umbilikus dan spina iliaka anterior superior kanan",
+      "Pada pertemuan sepertiga tengah dan medial garis yang menghubungkan umbilikus dan spina iliaka anterior superior kanan",
+      "Pada pertemuan sepertiga tengah dan sepertiga lateral di sisi kanan garis yang menghubungkan kedua spina iliaka anterior superior",
+      "Pada pertemuan sepertiga tengah dan sepertiga lateral di sisi kanan garis yang menghubungkan kedua tuberkulum iliaka",
+      "Pada titik tengah garis yang menghubungkan umbilikus dan spina iliaka anterior superior kanan"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 80 edisi elektronik, ISBN 9787524700302): Titik McBurney merupakan perkiraan proyeksi pangkal apendiks pada permukaan tubuh. Titik ini berada di pertemuan sepertiga tengah dan lateral garis yang menghubungkan umbilikus dan spina iliaka anterior superior kanan.",
+    "references": [
+      "https://library.med.unhas.ac.id/index.php?bid=1808&fid=1093&p=fstream-pdf",
+      "https://ojs.unud.ac.id/index.php/eum/article/download/94910/51215/"
+    ]
+  },
+  "203": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, bagian awal manakah yang dapat dikenali dengan menggunakan ligamen suspensorium duodenum (ligamentum Treitz) sebagai penanda?",
+    "options": [
+      "Bagian awal duodenum",
+      "Bagian awal jejunum",
+      "Bagian awal ileum",
+      "Awal bagian desendens duodenum",
+      "Tidak ada jawaban yang benar"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 78 edisi elektronik, ISBN 9787524700302): Ligamen suspensorium duodenum menambatkan fleksura duodenojejunal. Fleksura tersebut merupakan penanda anatomis awal jejunum.",
+    "references": [
+      "https://proceedings.ums.ac.id/kedokteran/article/download/5582/4869/10465"
+    ]
+  },
+  "229": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur manakah yang digunakan sebagai penanda orientasi anatomi pada pemeriksaan bronkoskopi?",
+    "options": [
+      "Bifurkasi trakea",
+      "Karina trakea",
+      "Bronkus utama kiri",
+      "Bronkus utama kanan",
+      "Rima glotidis"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 94 edisi elektronik, ISBN 9787524700302): Karina trakea adalah rigi semilunar longitudinal yang menonjol ke atas pada sisi dalam bifurkasi trakea, di antara muara kedua bronkus utama. Karina adalah rigi tersebut, bukan bifurkasi trakea secara keseluruhan.",
+    "references": [
+      "https://kms.kemkes.go.id/contents/1723172791224-4.BukuAjarAnestesiBEDAHTHORAKSDANKARDIOVASKULAR.pdf"
+    ]
+  },
+  "232": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah kartilago laring yang terbesar?",
+    "options": [
+      "Kartilago tiroid",
+      "Kartilago krikoid",
+      "Kartilago aritenoid",
+      "Kartilago epiglotis",
+      "Tidak satu pun dari pilihan di atas"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 90 edisi elektronik, ISBN 9787524700302): Kartilago tiroid adalah kartilago laring terbesar. Kartilago ini terdiri atas dua lamina kartilago yang membentuk dinding anterior dan lateral laring.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714801707_d1eabceed78283b3659b.pdf"
+    ]
+  },
+  "238": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, proyeksi batas bawah pleura pada permukaan tubuh memotong garis midklavikularis pada iga ke berapa?",
+    "options": [
+      "Iga ke-6",
+      "Iga ke-8",
+      "Iga ke-10",
+      "Iga ke-9",
+      "Tidak satu pun dari pilihan di atas"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 97 edisi elektronik, ISBN 9787524700302): Pada garis midklavikularis, batas bawah pleura terproyeksi setinggi iga ke-8, sedangkan tepi bawah paru terproyeksi setinggi iga ke-6.",
+    "references": [
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf",
+      "https://repo.unand.ac.id/15519/1/Penuntun%20KK%20blok%201.3-2510-2018.pdf"
+    ]
+  }
+}

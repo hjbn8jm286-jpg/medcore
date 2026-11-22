@@ -1,0 +1,93 @@
+{
+  "208": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, di manakah letak resesus piriformis?",
+    "options": [
+      "Nasofaring",
+      "Orofaring",
+      "Laringofaring",
+      "Rongga laring",
+      "Rongga hidung"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 75 edisi elektronik, ISBN 9787524700302): Resesus piriformis terletak di laringofaring, di kedua sisi aditus laringis. Resesus ini bukan bagian dari rongga laring.",
+    "references": [
+      "https://journal.unair.ac.id/download-fullpapers-thtkl270846c5fffull.pdf",
+      "https://repository.um-palembang.ac.id/id/eprint/2234/1/SKRIPSI1953-180405918.pdf"
+    ]
+  },
+  "216": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apa saja yang termasuk kelenjar pencernaan?",
+    "options": [
+      "Hati, pankreas, limpa, dan kelenjar saliva mayor",
+      "Hati, pankreas, dan kandung empedu",
+      "Hati, pankreas, dan tonsil palatina",
+      "Hati, pankreas, limpa, dan kelenjar kecil pada dinding saluran pencernaan",
+      "Hati, pankreas, kelenjar saliva mayor, dan kelenjar kecil pada dinding saluran pencernaan"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 69 edisi elektronik, ISBN 9787524700302): Edisi ini membagi kelenjar pencernaan menjadi kelenjar besar dan kecil. Kelenjar saliva mayor, hati, dan pankreas termasuk kelompok besar. Kelenjar kecil terdapat pada dinding saluran pencernaan. Kandung empedu menyimpan empedu dan tidak termasuk kelenjar pencernaan dalam klasifikasi ini.",
+    "references": [
+      "https://simela.poltekkes-smg.ac.id/assets/filelaporan/file_laporan_12-1749786652.pdf"
+    ]
+  },
+  "218": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, bagian usus manakah yang tidak memiliki taenia coli?",
+    "options": [
+      "Sekum",
+      "Kolon transversum",
+      "Kolon desendens",
+      "Kolon sigmoid",
+      "Rektum"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 79 dan 81 edisi elektronik, ISBN 9787524700302): Sekum dan segmen-segmen kolon memiliki taenia coli, sedangkan pada rektum tidak tampak pita longitudinal terpisah yang khas.",
+    "references": [
+      "https://repo-dosen.ulm.ac.id/bitstream/handle/123456789/24143/Buku%20Referensi%20Sistem%20Pencernaan%20-%20Tinjauan%20Anatomi%2C%20Histologi%2C%20Biologi%2C%20Fisiologi%20dan%20Biokimia.pdf?isAllowed=y&sequence=2"
+    ]
+  },
+  "221": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, bagian manakah yang disebut vestibulum laring?",
+    "options": [
+      "Bagian antara aditus laringis dan bidang rima vestibuli",
+      "Bagian rongga laring di bawah rima glotidis",
+      "Bagian rongga laring di bawah rima vestibuli",
+      "Bagian antara rima vestibuli dan rima glotidis",
+      "Perluasan ke lateral dari bagian tengah rongga laring"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 92 edisi elektronik, ISBN 9787524700302): Vestibulum laring membentang dari aditus laringis hingga bidang rima vestibuli. Bagian tengah rongga laring terletak di antara rima vestibuli dan rima glotidis.",
+    "references": [
+      "https://e-journal.unizar.ac.id/index.php/kedokteran/article/download/103/78"
+    ]
+  },
+  "227": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, batas bawah paru memotong garis midaksilaris pada iga ke berapa?",
+    "options": [
+      "Iga ke-5",
+      "Iga ke-6",
+      "Iga ke-7",
+      "Iga ke-8",
+      "Iga ke-10"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 96 edisi elektronik, ISBN 9787524700302): Pada proyeksi permukaan tubuh yang digunakan dalam buku ajar ini, batas bawah paru memotong garis midaksilaris pada iga ke-8. Batas bawah pleura pada garis yang sama terletak lebih rendah.",
+    "references": [
+      "https://repo.unand.ac.id/15519/1/Penuntun%20KK%20blok%201.3-2510-2018.pdf"
+    ]
+  }
+}

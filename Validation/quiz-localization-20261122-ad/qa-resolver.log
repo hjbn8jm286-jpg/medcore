@@ -1,0 +1,13 @@
+Native resolver: 921 rows, 6415 exact field lookups, edition/key/duplicate/fallback gates passed
+N: 72 moved-option controls; 648 exact N negative checks including these moves
+O: 72 moved-option controls; 576 exact O negative checks including these moves
+P: 72 moved-option controls; 576 exact P negative checks including these moves
+Q: 60 moved-option controls; 480 exact Q negative checks including these moves
+R: 60 moved-option controls; 480 exact R negative checks including these moves
+S: 60 moved-option controls; 480 exact S negative checks including these moves
+T: 60 moved-option controls; 540 exact T negative checks including these moves
+U: 42 moved-option controls; 372 exact U negative checks including these moves
+V: 12 moved-option controls; 96 exact V negative checks including these moves
+W: 12 moved-option controls; 96 exact W negative checks including these moves
+X: 12 moved-option controls; 108 exact X negative checks
+Y: 6 moved-option controls; 48 exact Y negative checks

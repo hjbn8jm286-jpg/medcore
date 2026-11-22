@@ -1,0 +1,59 @@
+{
+  "191": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apa yang terdapat di dalam fosa tonsil di antara arkus palatoglosus dan arkus palatofaringeus pada dinding lateral orofaring?",
+    "options": [
+      "Tonsil lingual",
+      "Tonsil palatina",
+      "Tonsil faringeal",
+      "Resesus faringeus",
+      "Resesus piriformis"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 75 edisi elektronik, ISBN 9787524700302): Pada dinding lateral orofaring, fosa tonsil terbentuk di antara arkus palatoglosus dan arkus palatofaringeus. Fosa ini berisi tonsil palatina.",
+    "references": [
+      "https://sipeg.ui.ac.id/ng/arsipsk/20190205-Cat-eae014e5a7c02023c5e713a2fbb61416.pdf",
+      "https://repository.unhas.ac.id/id/eprint/45474/2/C125192008_tesis_29-07-2024%20bab%20I-II%28FILEminimizer%29.pdf"
+    ]
+  },
+  "192": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur manakah yang tidak melewati porta hepatis saat masuk ke atau keluar dari hati?",
+    "options": [
+      "Duktus hepatikus kiri dan kanan",
+      "Cabang kiri dan kanan arteri hepatika propria",
+      "Cabang kiri dan kanan vena porta hepatika",
+      "Vena hepatika",
+      "Saraf dan pembuluh limfatik hati"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 82 edisi elektronik, ISBN 9787524700302): Porta hepatis adalah alur melintang pada permukaan viseral hati. Duktus hepatikus, cabang arteri hepatika propria, dan cabang vena porta hepatika melewati alur ini. Vena hepatika tidak melewatinya.",
+    "references": [
+      "https://pakdosen.unhas.ac.id/storage/dokumen/artikel-1630387249-11%20%20Sistem%20Trauma%20Abodemen.pdf",
+      "https://repository.unej.ac.id/bitstream/handle/123456789/3108/Mochamad%20Faliqul%20Ishbah.pdf?isAllowed=y&sequence=1"
+    ]
+  },
+  "223": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah di antara pilihan berikut yang merupakan kartilago laring berpasangan?",
+    "options": [
+      "Kartilago krikoid",
+      "Kartilago epiglotis",
+      "Kartilago tiroid",
+      "Kartilago trakea",
+      "Kartilago aritenoid"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 90–91 edisi elektronik, ISBN 9787524700302): Di antara kartilago utama laring yang dicantumkan pada edisi ini, kartilago aritenoid terdapat sepasang, masing-masing satu di sisi kiri dan kanan. Kartilago tiroid, krikoid, dan epiglotis masing-masing tidak berpasangan.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714801707_d1eabceed78283b3659b.pdf",
+      "https://jurnal.usk.ac.id/JKS/article/viewFile/3953/3570"
+    ]
+  }
+}

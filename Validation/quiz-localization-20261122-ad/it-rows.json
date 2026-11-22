@@ -1,0 +1,116 @@
+{
+  "205": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, dove sbocca il condotto parotideo?",
+    "options": [
+      "Sulla gengiva palatale del secondo molare superiore",
+      "Sulla gengiva vestibolare del primo molare superiore",
+      "Sulla mucosa della guancia, di fronte al secondo molare superiore",
+      "Sulla mucosa della guancia, di fronte al primo molare superiore",
+      "Nessuna delle precedenti"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 74–75): Il condotto parotideo decorre anteriormente sulla superficie del massetere; al suo margine anteriore piega medialmente, attraversa il muscolo buccinatore e sbocca sulla mucosa della guancia, di fronte al secondo molare superiore, non sulla gengiva.",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/modulo-di-anatomia-speciale/6.%20Cavita%20orale.pdf/at_download/file"
+    ]
+  },
+  "211": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali sono le quattro parti dello stomaco?",
+    "options": [
+      "Parte cardiale, fondo, corpo e grande curvatura",
+      "Parte cardiale, fondo, corpo e piccola curvatura",
+      "Parte cardiale, fondo, corpo e parte pilorica",
+      "Parte cardiale, fondo, corpo e antro pilorico",
+      "Parte pilorica, fondo, corpo e grande curvatura"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 77): Le quattro parti sono la parte cardiale, il fondo, il corpo e la parte pilorica. Le curvature sono margini; l’antro pilorico è una suddivisione della parte pilorica. La parte cardiale è la regione intorno all’orifizio cardiale, non l’orifizio stesso.",
+    "references": [
+      "https://www.unife.it/medicina/lm.medicina/studiare/minisiti/istologia-ed-anatomia-i/materiale-didattico-anatomia-i/aa-2019-20/addome/lezione-28-addome-cavita-peritoneale-intro-organi-sovramesocolici/at_download/file"
+    ]
+  },
+  "225": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale cartilagine forma l’unico anello completo dell’impalcatura laringea?",
+    "options": [
+      "Cartilagine epiglottica",
+      "Cartilagine tiroidea",
+      "Cartilagine aritenoidea",
+      "Cartilagine cricoide",
+      "Cartilagine corniculata"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 90): La cartilagine cricoide forma un anello completo, con un arco anteriore stretto e una lamina posteriore ampia. Le altre cartilagini elencate non formano anelli completi.",
+    "references": [
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/3_%20Laringe.pdf"
+    ]
+  },
+  "264": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura è direttamente adiacente alla base della prostata?",
+    "options": [
+      "Diaframma urogenitale",
+      "Parete posteriore del retto",
+      "Margine laterale della vescichetta seminale",
+      "Apice della vescica urinaria",
+      "Collo della vescica urinaria"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 106): La base della prostata è la sua estremità superiore e larga ed è a contatto con il collo vescicale. L’apice è l’estremità inferiore e stretta, vicina alla struttura che questa edizione chiama diaframma urogenitale. Il retto è a contatto con la faccia posteriore del corpo della prostata.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez08_microscopica_gonelli_genitalemaschile.pdf"
+    ]
+  },
+  "277": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali strutture delimitano l’istmo delle fauci?",
+    "options": [
+      "Ugola",
+      "Tonsilla palatina",
+      "Archi palatoglossi sinistro e destro",
+      "Radice della lingua",
+      "Archi palatofaringei sinistro e destro"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 72 e 75): In questa edizione, i limiti dell’istmo delle fauci sono l’ugola, i due archi palatoglossi e la radice della lingua. La tonsilla palatina si trova nella fossa tonsillare, tra l’arco palatoglosso e quello palatofaringeo.",
+    "references": [
+      "https://storage.sea.unife.it/Medicina21-22/I_sem/MCH1/istologia_ed_anatomia_I/anatomia/MCH1_lez49_neri.pdf",
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/modulo-di-anatomia-speciale/6.%20Cavita%20orale.pdf/at_download/file"
+    ]
+  },
+  "279": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali strutture delimitano l’istmo delle fauci oppure si trovano nella fossa tonsillare della parete laterale dell’orofaringe?",
+    "options": [
+      "Ugola",
+      "Arco palatoglosso",
+      "Recesso faringeo",
+      "Tonsilla palatina",
+      "Recesso piriforme"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 72 e 75): L’ugola e l’arco palatoglosso contribuiscono a delimitare l’istmo delle fauci; la tonsilla palatina si trova nella fossa tonsillare. Il recesso faringeo appartiene alla rinofaringe, mentre il recesso piriforme è nella laringofaringe.",
+    "references": [
+      "https://storage.sea.unife.it/Medicina21-22/I_sem/MCH1/istologia_ed_anatomia_I/anatomia/MCH1_lez49_neri.pdf",
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/3_%20Laringe.pdf"
+    ]
+  }
+}

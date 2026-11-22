@@ -1,0 +1,111 @@
+{
+  "193": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, che cosa è contenuto nella metà posteriore del solco sagittale sinistro del fegato?",
+    "options": [
+      "Cistifellea",
+      "Legamento venoso del fegato",
+      "Vena cava inferiore",
+      "Legamento rotondo del fegato",
+      "Legamento falciforme del fegato"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 82): La metà posteriore del solco sagittale sinistro contiene il legamento venoso; la metà anteriore contiene il legamento rotondo.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-40-fegato-cistifellea-pancreas-mec-lz-girolamo.pdf/%40%40download/file/lez%2040%20fegato%20cistifellea%20pancreas%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "195": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, dove si trova il punto di McBurney, su cui di solito si proietta in superficie la base dell’appendice vermiforme?",
+    "options": [
+      "Alla giunzione tra il terzo medio e il terzo laterale della linea che unisce l’ombelico alla spina iliaca anteriore superiore destra",
+      "Alla giunzione tra il terzo medio e il terzo mediale della linea che unisce l’ombelico alla spina iliaca anteriore superiore destra",
+      "Alla giunzione tra il terzo medio e il terzo laterale destro della linea che unisce le due spine iliache anteriori superiori",
+      "Alla giunzione tra il terzo medio e il terzo laterale destro della linea che unisce i due tubercoli iliaci",
+      "A metà della linea che unisce l’ombelico alla spina iliaca anteriore superiore destra"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 80): Il punto è a un terzo della distanza dalla spina iliaca anteriore superiore destra verso l’ombelico. Si tratta di una proiezione abituale della base dell’appendice, non di una posizione invariabile.",
+    "references": [
+      "https://www.unife.it/sveb/biotecnologie/insegnamenti/minisiti-anni-precedenti/istologia-e-anatomia-1/materiale-didattico/anatomia-1/materiale-didattico-di-supporto/intestino/at_download/file"
+    ]
+  },
+  "203": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale sede si può riconoscere usando come riferimento il legamento sospensore del duodeno (legamento di Treitz)?",
+    "options": [
+      "Inizio del duodeno",
+      "Inizio del digiuno",
+      "Inizio dell’ileo",
+      "Inizio della parte discendente del duodeno",
+      "Nessuna delle precedenti"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 78): Il legamento di Treitz sostiene la flessura duodenodigiunale, dove inizia il digiuno.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-38-intestino-mec-lz-girolamo.pdf/%40%40download/file/lez%2038%20intestino%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "229": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura funge da punto di riferimento anatomico durante la tracheoscopia?",
+    "options": [
+      "Biforcazione della trachea",
+      "Carena tracheale",
+      "Bronco principale sinistro",
+      "Bronco principale destro",
+      "Rima glottica"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 94): La carena tracheale è la cresta che sporge verso l’alto nel lume all’interno della biforcazione. Il termine indica la cresta, non la biforcazione nel suo complesso.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf"
+    ]
+  },
+  "232": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, qual è la cartilagine più grande della laringe?",
+    "options": [
+      "Cartilagine tiroidea",
+      "Cartilagine cricoide",
+      "Cartilagine aritenoidea",
+      "Cartilagine epiglottica",
+      "Nessuna delle precedenti"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 90): La cartilagine tiroidea è la più grande. Le sue due lamine costituiscono le pareti anteriore e laterali dell’impalcatura cartilaginea della laringe.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf",
+      "https://www.unife.it/medicina/logopedia/minisiti/anatomia-umana-e-istologia/anatomia-speciale/3_%20Laringe.pdf"
+    ]
+  },
+  "238": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, a quale costa la proiezione cutanea del limite inferiore della pleura incrocia la linea emiclaveare?",
+    "options": [
+      "Sesta costa",
+      "Ottava costa",
+      "Decima costa",
+      "Nona costa",
+      "Nessuna delle precedenti"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 97): Sulla linea emiclaveare il limite inferiore della pleura corrisponde all’ottava costa, mentre il margine inferiore del polmone corrisponde alla sesta.",
+    "references": [
+      "https://www.unife.it/medicina/lm.medicina/studiare/minisiti/istologia-ed-anatomia-i/materiale-didattico-anatomia-i/aa-2019-20/gabbia-toracica/polmoni-prima-parte-v_01"
+    ]
+  }
+}

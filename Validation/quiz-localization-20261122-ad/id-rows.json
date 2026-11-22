@@ -1,0 +1,119 @@
+{
+  "205": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, di manakah duktus parotis bermuara?",
+    "options": [
+      "Pada gingiva di sisi palatal molar kedua rahang atas",
+      "Pada gingiva di sisi bukal molar pertama rahang atas",
+      "Pada mukosa bukal setinggi molar kedua rahang atas",
+      "Pada mukosa bukal setinggi molar pertama rahang atas",
+      "Tidak satu pun dari pilihan di atas"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 74–75 edisi elektronik, ISBN 9787524700302): Duktus parotis melintas ke depan di permukaan otot masseter. Di tepi anterior otot itu, duktus berbelok ke medial, menembus otot businator, lalu bermuara pada mukosa bukal setinggi molar kedua rahang atas, bukan pada gingiva.",
+    "references": [
+      "https://jokli.fk.unand.ac.id/index.php/jokli/article/download/66/39/158"
+    ]
+  },
+  "211": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pembagian anatomi lambung yang benar?",
+    "options": [
+      "Pars kardiaka, fundus, korpus, dan kurvatura mayor",
+      "Pars kardiaka, fundus, korpus, dan kurvatura minor",
+      "Pars kardiaka, fundus, korpus, dan pars pilorika",
+      "Pars kardiaka, fundus, korpus, dan antrum pilorikum",
+      "Pars pilorika, fundus, korpus, dan kurvatura mayor"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 77 edisi elektronik, ISBN 9787524700302): Lambung terbagi menjadi pars kardiaka, fundus, korpus, dan pars pilorika. Kurvatura mayor dan minor merupakan tepi lambung, sedangkan antrum pilorikum adalah bagian dari pars pilorika.",
+    "references": [
+      "https://repository.unimal.ac.id/3177/1/Sistem%20Digestivus.pdf",
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf"
+    ]
+  },
+  "225": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah satu-satunya kartilago pada kerangka laring yang membentuk cincin utuh?",
+    "options": [
+      "Kartilago epiglotis",
+      "Kartilago tiroid",
+      "Kartilago aritenoid",
+      "Kartilago krikoid",
+      "Kartilago kornikulata"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 90 edisi elektronik, ISBN 9787524700302): Kartilago krikoid merupakan satu-satunya kartilago laring yang berbentuk cincin utuh. Bagian depannya berupa arkus yang rendah dan sempit, sedangkan bagian belakangnya berupa lamina yang tinggi dan lebar.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714801707_d1eabceed78283b3659b.pdf"
+    ]
+  },
+  "264": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur manakah yang berbatasan langsung dengan basis prostat?",
+    "options": [
+      "Diafragma urogenital",
+      "Dinding posterior rektum",
+      "Tepi lateral vesikula seminalis",
+      "Apeks kandung kemih",
+      "Leher kandung kemih"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 106 edisi elektronik, ISBN 9787524700302): Ujung atas prostat yang lebar disebut basis prostat dan berbatasan dengan leher kandung kemih. Ujung bawah yang meruncing berdekatan dengan diafragma urogenital. Permukaan posterior korpus prostatlah yang berbatasan erat dengan rektum.",
+    "references": [
+      "https://kedokteran.med.unhas.ac.id/wp-content/uploads/2016/10/Sistem-urinaius.pdf",
+      "https://library.med.unhas.ac.id/index.php?bid=4934&fid=2195&p=fstream-pdf"
+    ]
+  },
+  "277": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apa saja yang membentuk batas istmus faucium?",
+    "options": [
+      "Uvula",
+      "Tonsil palatina",
+      "Arkus palatoglosus kiri dan kanan",
+      "Akar lidah",
+      "Arkus palatofaringeus kiri dan kanan"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 72 dan 75 edisi elektronik, ISBN 9787524700302): Menurut edisi ini, istmus faucium dibatasi oleh uvula, arkus palatoglosus kiri dan kanan, serta akar lidah. Tonsil palatina terletak di fosa tonsilaris, di antara arkus palatoglosus dan arkus palatofaringeus, dan tidak membentuk batas istmus faucium.",
+    "references": [
+      "https://pskps.ulm.ac.id/wp-content/uploads/2018/10/modul-praktikum-anatomi.pdf",
+      "https://sipeg.ui.ac.id/ng/arsipsk/20190205-Cat-eae014e5a7c02023c5e713a2fbb61416.pdf"
+    ]
+  },
+  "279": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang merupakan struktur pembatas istmus faucium atau struktur yang berada dalam fosa tonsilaris pada dinding lateral orofaring?",
+    "options": [
+      "Uvula",
+      "Arkus palatoglosus",
+      "Resesus faringeus",
+      "Tonsil palatina",
+      "Resesus piriformis"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 72 dan 75 edisi elektronik, ISBN 9787524700302): Dilihat dari rongga mulut ke arah posterior, uvula dan arkus palatoglosus dapat dikenali di istmus faucium. Tonsil palatina berada dalam fosa tonsilaris pada dinding lateral orofaring. Resesus piriformis berada di laringofaring dan resesus faringeus di nasofaring; keduanya tidak terdapat di istmus faucium atau fosa tonsilaris.",
+    "references": [
+      "https://pskps.ulm.ac.id/wp-content/uploads/2018/10/modul-praktikum-anatomi.pdf",
+      "https://sipeg.ui.ac.id/ng/arsipsk/20190205-Cat-eae014e5a7c02023c5e713a2fbb61416.pdf",
+      "https://journal.unair.ac.id/download-fullpapers-thtkl270846c5fffull.pdf"
+    ]
+  }
+}
