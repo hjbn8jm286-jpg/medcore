@@ -95,7 +95,7 @@ def pressure():
     else:
         swap_note = 'swap 已用 %.0f%%' % swap_pct
         if swap_pct > 75:
-            score += 2
+            score += 3
         elif swap_pct > 50:
             score += 1
     if score >= 3:
