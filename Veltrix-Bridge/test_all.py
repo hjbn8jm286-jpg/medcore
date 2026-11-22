@@ -28,6 +28,7 @@ TESTS = [
     ('Phase 11 UI+批量', 'test_phase11.py'),
     ('V5 Alpha 目标管理', 'test_phase12.py'),
     ('V5 RC 门禁与接口', 'test_phase13.py'),
+    ('V5.1 七系统融合', 'test_phase14.py'),
 ]
 
 

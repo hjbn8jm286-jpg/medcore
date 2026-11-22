@@ -8,7 +8,9 @@ CLI：
 """
 import argparse
 import json
+import subprocess
 import sys
+import time
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -67,6 +69,92 @@ def scale(intent='test'):
             'note': '离线节点需在 UTM/Parallels 手动启动（不自动开 VM，避免内存压力）'}
 
 
+UTM_DOCS = Path.home() / 'Library/Containers/com.utmapp.UTM/Data/Documents'
+UTM_NAMES = {
+    'ubuntu': 'Ubuntu Desktop 26.04.1 LTS',
+    'fedora': 'Fedora KDE 45',
+    'opensuse': 'openSUSE Tumbleweed',
+    'arch': 'ArchLinux',
+}
+
+
+def _click_button(label):
+    lines = [
+        'tell application "System Events"',
+        '  tell process "UTM"',
+        '    set w to window 1',
+        '    repeat with t in toolbars of w',
+        '      repeat with c in UI elements of t',
+        '        try',
+        '          if (description of c as text) is "' + label + '" then',
+        '            click c',
+        '            return "clicked"',
+        '          end if',
+        '        end try',
+        '      end repeat',
+        '    end repeat',
+        '    return "not_found"',
+        '  end tell',
+        'end tell',
+    ]
+    script = "\n".join(lines)
+    try:
+        result = subprocess.run(['osascript', '-e', script],
+                                capture_output=True, text=True, timeout=20)
+        return (result.stdout or '').strip()
+    except (OSError, subprocess.SubprocessError):
+        return 'error'
+
+
+def ensure(intent='test'):
+    """按需：挑节点 + 资源闸门 + 离线启动建议。"""
+    import resources
+    picked = pick(intent)
+    gate = resources.gate()
+    result = {'intent': intent, 'picked': picked.get('node'), 'reason': picked.get('reason'),
+              'resource_level': gate['state']['level'], 'allow_start': gate['allow_new_tasks']}
+    if picked.get('node') is None:
+        offline = scale(intent).get('needs_start') or []
+        result['start_candidates'] = offline
+        result['note'] = '无在线可用节点；可考虑启动：' + ','.join(offline)
+    return result
+
+
+def start(node, apply=False):
+    name = UTM_NAMES.get(node)
+    if not name:
+        raise ValueError('未知可启动节点：' + node)
+    utm = UTM_DOCS / (name + '.utm')
+    if not utm.is_dir():
+        raise ValueError('未找到 UTM 包：' + str(utm))
+    if not apply:
+        return {'node': node, 'action': 'start', 'dry_run': True, 'utm': str(utm)}
+    import resources
+    if not resources.gate()['allow_new_tasks']:
+        return {'node': node, 'action': 'start', 'ok': False,
+                'reason': '内存压力 critical，暂不启动'}
+    subprocess.run(['open', str(utm)], capture_output=True)
+    time.sleep(2)
+    clicked = _click_button('运行')
+    return {'node': node, 'action': 'start', 'clicked': clicked, 'ok': clicked == 'clicked'}
+
+
+def stop(node, apply=False, approved=False):
+    name = UTM_NAMES.get(node)
+    if not name:
+        raise ValueError('未知可停止节点：' + node)
+    if apply and not approved:
+        return {'node': node, 'action': 'stop', 'ok': False,
+                'reason': '停止 VM 属变更，需 --approved 明确确认'}
+    if not apply:
+        return {'node': node, 'action': 'stop', 'dry_run': True,
+                'utm': str(UTM_DOCS / (name + '.utm'))}
+    subprocess.run(['open', str(UTM_DOCS / (name + '.utm'))], capture_output=True)
+    time.sleep(2)
+    clicked = _click_button('停止')
+    return {'node': node, 'action': 'stop', 'clicked': clicked, 'ok': clicked == 'clicked'}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -75,6 +163,15 @@ def main(argv=None):
     pick_p.add_argument('--intent', default='diagnose')
     scale_p = sub.add_parser('scale')
     scale_p.add_argument('--intent', default='test')
+    ens = sub.add_parser('ensure')
+    ens.add_argument('--intent', default='test')
+    st = sub.add_parser('start')
+    st.add_argument('--node', required=True)
+    st.add_argument('--apply', action='store_true')
+    sp = sub.add_parser('stop')
+    sp.add_argument('--node', required=True)
+    sp.add_argument('--apply', action='store_true')
+    sp.add_argument('--approved', action='store_true')
     a = parser.parse_args(argv)
     if a.action == 'status':
         print(json.dumps(status(), ensure_ascii=False, indent=2))
@@ -84,6 +181,15 @@ def main(argv=None):
         return 0
     if a.action == 'scale':
         print(json.dumps(scale(a.intent), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'ensure':
+        print(json.dumps(ensure(a.intent), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'start':
+        print(json.dumps(start(a.node, a.apply), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'stop':
+        print(json.dumps(stop(a.node, a.apply, a.approved), ensure_ascii=False, indent=2))
         return 0
 
 
