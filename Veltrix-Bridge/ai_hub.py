@@ -41,6 +41,41 @@ CRED_FILE = Path.home() / '.dsh' / '.credentials.yaml'
 FALLBACK_CHAIN = {'codex': 'deepseek', 'grok': 'deepseek', 'claude': 'deepseek'}
 
 
+PROBE_CACHE = Path.home() / '.dsh' / 'ai-probe.json'
+
+
+def probe_ai(name, timeout=90, cache_minutes=30):
+    """真实能力探测：发一条最小请求，额度耗尽/不可用都如实记录。结果缓存 30 分钟。"""
+    import time as _t
+    cache = {}
+    if PROBE_CACHE.is_file():
+        try:
+            cache = json.loads(PROBE_CACHE.read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            cache = {}
+    entry = cache.get(name)
+    if entry and _t.time() - entry.get('epoch', 0) < cache_minutes * 60:
+        return entry
+    try:
+        task = new_adapter_task(name, '只回复两个字：OK', [], mode='read-only', timeout=timeout)
+        result = run_adapter_task(task)
+        usable = result.get('status') == 'completed'
+        error = ''
+        if not usable:
+            error = (result.get('error') or result.get('status') or '')[:160]
+    except (OSError, ValueError, KeyError) as exc:
+        usable, error = False, str(exc)[:160]
+    entry = {'ai': name, 'usable': usable, 'status': result.get('status') if 'result' in dir() else 'error',
+             'error': error, 'epoch': _t.time()}
+    cache[name] = entry
+    try:
+        PROBE_CACHE.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+        PROBE_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding='utf-8')
+    except OSError:
+        pass
+    return entry
+
+
 def read_credential(ref):
     """env 优先，其次读取 DSH 本地凭据存储；返回 None 表示缺失。仅注入子进程环境，绝不打印。"""
     value = os.environ.get(ref)
@@ -806,6 +841,14 @@ def main():
             elif item['id'] == 'deepseek':
                 item['available'] = Path.home().joinpath('Applications/DeepSeek Harness.app').is_dir()
                 item['running'] = subprocess.run(['pgrep','-f','DeepSeek Harness.app'],stdout=subprocess.DEVNULL).returncode == 0
+            if item['id'] in ('codex', 'deepseek', 'claude'):
+                try:
+                    probe = probe_ai(item['id'])
+                    item['usable'] = probe.get('usable')
+                    item['probe_error'] = (probe.get('error') or '')[:80]
+                except (OSError, ValueError, KeyError) as exc:
+                    item['usable'] = None
+                    item['probe_error'] = str(exc)[:80]
         print(encoded(dict(tasks=tasks,providers=providers)))
         return
     if a.action == 'create':
