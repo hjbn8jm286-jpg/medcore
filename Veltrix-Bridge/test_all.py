@@ -26,6 +26,7 @@ TESTS = [
     ('Phase 9 维护与清理', 'test_phase9.py'),
     ('Phase 10 一键执行', 'test_phase10.py'),
     ('Phase 11 UI+批量', 'test_phase11.py'),
+    ('V5 Alpha 目标管理', 'test_phase12.py'),
 ]
 
 

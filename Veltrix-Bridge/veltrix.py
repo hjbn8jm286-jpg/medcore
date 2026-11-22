@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""VELTRIX 统一入口 —— 长期目标 + 一键执行。
+
+  veltrix.py goal add --title "..." [--milestones "a,b"]
+  veltrix.py goal list
+  veltrix.py goal show --id <id>
+  veltrix.py goal plan --id <id>          # 目标 → Flow 任务树
+  veltrix.py run "目标"                    # 委托 cognitive.auto
+"""
+import argparse
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+sys.path.insert(0, str(BASE))
+import cognitive
+import flow as flow_mod
+import goals
+
+
+def plan_goal(goal_id):
+    """目标 → 任务树：每个里程碑按意图拆步骤，串成 DAG 写入 Flow。"""
+    doc_goals = goals.load()
+    goal = goals.find(doc_goals, goal_id)
+    doc = flow_mod.load()
+    created = []
+    previous = None
+    for item in goal.get('milestones', []):
+        parsed = cognitive.parse_goal(item['title'])
+        milestones_tasks = []
+        for step in parsed['steps']:
+            objective = '[' + goal['title'] + '/' + item['title'] + '] ' + step['objective']
+            task = flow_mod.create(doc, objective,
+                                   needs=[previous] if previous else [], priority=5)
+            created.append({'task': task['id'][:8], 'milestone': item['title'],
+                            'step': step['key'], 'ai': step.get('ai')})
+            milestones_tasks.append(task['id'])
+            previous = task['id']
+        item['tasks'] = milestones_tasks
+    flow_mod.save(doc)
+    goals.save(doc_goals)
+    return {'goal': goal['id'], 'title': goal['title'], 'tasks': created}
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest='action', required=True)
+    goal_p = sub.add_parser('goal')
+    goal_sub = goal_p.add_subparsers(dest='goal_action', required=True)
+    add_p = goal_sub.add_parser('add')
+    add_p.add_argument('--title', required=True)
+    add_p.add_argument('--milestones', default='')
+    goal_sub.add_parser('list')
+    show_p = goal_sub.add_parser('show')
+    show_p.add_argument('--id', required=True)
+    plan_p = goal_sub.add_parser('plan')
+    plan_p.add_argument('--id', required=True)
+    run_p = sub.add_parser('run')
+    run_p.add_argument('goal')
+    run_p.add_argument('--timeout', type=int, default=300)
+    a = parser.parse_args(argv)
+
+    if a.action == 'run':
+        print(json.dumps(cognitive.auto(a.goal, a.timeout), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'goal':
+        if a.goal_action == 'add':
+            items = [m.strip() for m in a.milestones.split(',') if m.strip()]
+            goal = goals.add(a.title, 'veltrix', items)
+            print(json.dumps({'id': goal['id'], 'title': goal['title'],
+                              'milestones': len(goal['milestones'])}, ensure_ascii=False))
+            return 0
+        if a.goal_action == 'list':
+            doc = goals.load()
+            rows = [{'id': g['id'][:8], 'title': g['title'], 'status': g['status'],
+                     'milestones': len(g.get('milestones', []))} for g in doc['goals'].values()]
+            print(json.dumps({'goals': rows}, ensure_ascii=False, indent=2))
+            return 0
+        if a.goal_action == 'show':
+            print(json.dumps(goals.find(goals.load(), a.id), ensure_ascii=False, indent=2))
+            return 0
+        if a.goal_action == 'plan':
+            print(json.dumps(plan_goal(a.id), ensure_ascii=False, indent=2))
+            return 0
+
+
+if __name__ == '__main__':
+    try:
+        raise SystemExit(main())
+    except (OSError, ValueError, KeyError) as exc:
+        print(str(exc), file=sys.stderr)
+        sys.exit(2)
