@@ -279,7 +279,7 @@ struct ReviewSheet: View {
 
 @main struct VeltrixBridgeApp: App {
     @StateObject var center = Center()
-    @State var page = "总览"
+    @State var page = "Cognitive"
     init() {
         if let index = CommandLine.arguments.firstIndex(of:"--self-check") {
             do {
