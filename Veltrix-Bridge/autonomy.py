@@ -44,7 +44,8 @@ def _audit(cycle):
                     encoding='utf-8')
 
 
-def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True):
+def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True, auto=False):
+    """auto=True：无真实异常时只记录监测，不调用 AI（省额度）。"""
     started = time.time()
     run_id = uuid.uuid4().hex[:8]
     trace = {'id': run_id, 'started_at': now(), 'steps': []}
@@ -57,6 +58,14 @@ def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True):
     # 2) Diagnose（真实异常 + 可选模拟）
     planned = ops.plan(simulate)
     offline = planned.get('offline') or []
+    if auto and not offline and not planned.get('tasks'):
+        trace['steps'].append({'step': 'diagnose', 'offline': [], 'rule_tasks': 0,
+                               'skipped': '无真实异常，auto 模式跳过 AI'})
+        trace['elapsed_seconds'] = round(time.time() - started, 1)
+        trace['finished_at'] = now()
+        trace['ok'] = True
+        _audit(trace)
+        return trace
     trace['steps'].append({'step': 'diagnose', 'offline': offline,
                            'rule_tasks': len(planned.get('tasks', []))})
 
@@ -178,10 +187,11 @@ def main(argv=None):
     cy.add_argument('--ai', default='deepseek')
     cy.add_argument('--reviewer', default='claude')
     cy.add_argument('--dry-run', action='store_true')
+    cy.add_argument('--auto', action='store_true')
     sub.add_parser('status')
     a = parser.parse_args(argv)
     if a.action == 'cycle':
-        print(json.dumps(cycle(a.simulate, a.ai, a.reviewer, not a.dry_run),
+        print(json.dumps(cycle(a.simulate, a.ai, a.reviewer, not a.dry_run, getattr(a, 'auto', False)),
                          ensure_ascii=False, indent=2))
         return 0
     if a.action == 'status':
