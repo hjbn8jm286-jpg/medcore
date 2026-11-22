@@ -23,6 +23,22 @@ ROOT = Path.home() / 'Veltrix-Workspace' / 'factory'
 WORKTREE_ROOT = Path.home() / 'Veltrix-Workspace' / 'worktrees'
 
 
+MIN_LINES = 20
+
+
+def _validate(filename, content, existing):
+    """质量校验：拒绝重名、空文件、过短内容（避免 AI 产出无法集成的模块）。"""
+    if filename in existing:
+        return '与现有文件重名（疑似重复造轮子）'
+    body = (content or '').strip()
+    if not body:
+        return '空文件'
+    lines = [line for line in body.splitlines() if line.strip() and not line.strip().startswith('#')]
+    if len(lines) < MIN_LINES:
+        return '有效内容不足 %d 行（实际 %d 行）' % (MIN_LINES, len(lines))
+    return ''
+
+
 def now():
     return datetime.now(timezone.utc).isoformat()
 
@@ -64,16 +80,21 @@ def run(project, spec, timeout=240):
         task = ai_hub.new_adapter_task(ai, prompt, [], mode='read-only', timeout=timeout)
         result = ai_hub.run_adapter_task(task)
         files = factory._extract_files(result.get('output') or '') or {}
-        written = []
+        written, rejected = [], []
+        existing = {path.name for path in target.glob('*.py')}
         for filename, content in files.items():
             if not filename.endswith('.py'):
+                continue
+            problem = _validate(filename, content, existing)
+            if problem:
+                rejected.append({'file': filename, 'reason': problem})
                 continue
             path = worktree / filename
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding='utf-8')
             written.append(filename)
         entry.update({'provider': result.get('provider'), 'status': result.get('status'),
-                      'files': written})
+                      'files': written, 'rejected': rejected})
         test = subprocess.run(['python3', '-m', 'py_compile'] + written, cwd=worktree,
                               capture_output=True, text=True, timeout=120) if written else None
         entry['compile_ok'] = bool(test and test.returncode == 0)
