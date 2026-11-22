@@ -204,7 +204,7 @@ def assign(steps, systems):
 def policy_check(plan):
     """权限策略：九类高风险操作统一拦截；高风险目标全部步骤需明确审批。"""
     categories = policy.check(plan['goal'])
-    if categories['requires_approval']:
+    if categories.get('tier') == 'high':
         plan['steps'] = [{**step, 'requires_approval': True} for step in plan['steps']]
         plan['risk'] = 'high'
     approvals = [s['key'] for s in plan['steps'] if s['requires_approval']]
@@ -213,7 +213,7 @@ def policy_check(plan):
         'auto_allowed': [s['key'] for s in plan['steps'] if s['key'] not in approvals],
         'needs_approval': approvals,
         'risk_categories': categories['categories'],
-        'reason': categories['reason'],
+        'reason': categories.get('reason', '风险等级：' + str(categories.get('tier', 'low'))),
         'note': '九类高风险（删除/系统安全/网络路由/开放端口/系统安装/付费/发布/敏感数据外发/生产环境）不自动执行，需用户明确批准。',
     }
     return plan

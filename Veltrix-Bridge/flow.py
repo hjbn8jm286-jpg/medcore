@@ -180,6 +180,28 @@ def record(doc, task_id, output, status='completed'):
     return task
 
 
+def plan_task(doc, task_id, timeout=300):
+    """低风险端到端：Shield 闸门 → cognitive.py 规划并执行 → Memory 记录。"""
+    verdict = gate(doc, task_id)
+    if not verdict['allowed']:
+        return {'gate': verdict, 'planned': False}
+    task = doc['tasks'][find_task(doc, task_id)]
+    cog = Path(__file__).resolve().parent / 'cognitive.py'
+    plan = subprocess.run([sys.executable, str(cog), 'plan', task['objective']],
+                          capture_output=True, text=True, timeout=120)
+    try:
+        plan_id = json.loads(plan.stdout)['id']
+    except (ValueError, KeyError):
+        record(doc, task_id, (plan.stdout + plan.stderr)[-1500:], 'failed')
+        return {'gate': verdict, 'planned': False, 'error': '规划失败'}
+    result = subprocess.run([sys.executable, str(cog), 'run', '--id', plan_id,
+                             '--timeout', str(timeout)],
+                            capture_output=True, text=True, timeout=timeout + 120)
+    output = (result.stdout + result.stderr)[-1500:]
+    record(doc, task_id, output, 'completed' if result.returncode == 0 else 'failed')
+    return {'gate': verdict, 'planned': True, 'plan': plan_id, 'returncode': result.returncode}
+
+
 def context(doc, task_id):
     """任务恢复上下文：调用 search.py context（符号/文件/记忆）。"""
     task = doc['tasks'][find_task(doc, task_id)]
@@ -248,6 +270,9 @@ def main(argv=None):
     run_p.add_argument('--timeout', type=int, default=120)
     ctx_p = sub.add_parser('context')
     ctx_p.add_argument('--id', required=True)
+    plan_p = sub.add_parser('plan')
+    plan_p.add_argument('--id', required=True)
+    plan_p.add_argument('--timeout', type=int, default=300)
     sub.add_parser('stop')
     a = parser.parse_args(argv)
 
@@ -305,6 +330,13 @@ def main(argv=None):
         save(doc)
         print(json.dumps({'id': task['id'][:8], 'state': task['state']}, ensure_ascii=False))
         return 0
+    if a.action == 'plan':
+        result = plan_task(doc, a.id, a.timeout)
+        save(doc)
+        print(json.dumps({'id': a.id[:8], 'gate': result['gate']['tier'],
+                          'planned': result['planned'], 'plan': result.get('plan'),
+                          'returncode': result.get('returncode')}, ensure_ascii=False))
+        return 0 if result.get('planned') else 1
     if a.action == 'context':
         print(json.dumps(context(doc, a.id), ensure_ascii=False, indent=2))
         return 0
