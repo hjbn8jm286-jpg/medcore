@@ -100,9 +100,14 @@ def launch(name):
         app['pid'] = None
         app['launched_at'] = now()
         save(doc)
+        import time as _t
+        _t.sleep(2)
+        running = _verify_running(app)
+        app['running'] = running
+        save(doc)
         return {'app': app['name'], 'node': app['node'], 'pid': None,
-                'status': 'launched' if result['status'] == 'completed' else 'failed',
-                'detail': (result.get('output') or '')[:200]}
+                'status': 'launched' if (result['status'] == 'completed' and running) else 'failed',
+                'running': running, 'detail': (result.get('output') or '')[:200]}
     wrapper = 'setsid nohup %s > %s 2>&1 < /dev/null & echo $!' % (app['command'], app['log'])
     result = nodes.exec_command(app['node'], wrapper, timeout=20)
     output = (result.get('output') or '').strip().splitlines()
@@ -110,9 +115,28 @@ def launch(name):
     app['pid'] = pid
     app['launched_at'] = now()
     save(doc)
+    running = _verify_running(app)
+    app['running'] = running
+    save(doc)
     return {'app': app['name'], 'node': app['node'], 'pid': pid,
-            'status': 'launched' if result['status'] == 'completed' else 'failed',
-            'log': app['log']}
+            'status': 'launched' if (result['status'] == 'completed' and running) else 'failed',
+            'running': running, 'log': app['log']}
+
+
+def _verify_running(app, timeout=20):
+    """启动后真实检查进程是否存在（避免假阳性）。"""
+    node = app['node']
+    command = app.get('command') or ''
+    if node == 'windows':
+        exe = command.split('\'')[-1].split('/')[-1]
+        if exe.endswith('.exe'):
+            exe = exe[:-4]
+        ps = 'Get-Process "%s" -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty Id' % exe
+        result = nodes.exec_command('windows', ps, timeout=timeout)
+    else:
+        first = command.split()[0] if command.split() else command
+        result = nodes.exec_command(node, 'pgrep -f "%s" | head -1' % first, timeout=timeout)
+    return bool((result.get('output') or '').strip())
 
 
 def status(name):
