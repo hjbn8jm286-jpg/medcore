@@ -231,6 +231,19 @@ def list_projects():
     return {'projects': rows}
 
 
+def vault_list():
+    VAULT.mkdir(parents=True, exist_ok=True, mode=0o700)
+    rows = []
+    for path in sorted(VAULT.glob('*.json'), key=lambda p: p.stat().st_mtime, reverse=True)[:20]:
+        try:
+            data = json.loads(path.read_text(encoding='utf-8'))
+            rows.append({'name': data.get('name'), 'version': data.get('version'),
+                         'commit': (data.get('commit') or '')[:12], 'files': data.get('files')})
+        except (OSError, ValueError):
+            continue
+    return {'releases': rows}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -250,6 +263,7 @@ def main(argv=None):
     arc.add_argument('--name', required=True)
     arc.add_argument('--version', default='0.1.0')
     sub.add_parser('list')
+    sub.add_parser('vault')
     a = parser.parse_args(argv)
     if a.action == 'new':
         print(json.dumps(new(a.name, a.requirement, a.ai), ensure_ascii=False, indent=2))
@@ -269,6 +283,9 @@ def main(argv=None):
         return 0
     if a.action == 'list':
         print(json.dumps(list_projects(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'vault':
+        print(json.dumps(vault_list(), ensure_ascii=False, indent=2))
         return 0
 
 

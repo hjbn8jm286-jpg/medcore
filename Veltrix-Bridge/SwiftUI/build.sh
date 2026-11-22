@@ -3,8 +3,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 app="${VELTRIX_BUILD_ROOT:-$HOME/Veltrix-Workspace/projects/Veltrix-Bridge-Build}/Veltrix Bridge.app"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources/cli"
-xcrun swiftc -swift-version 5 -parse-as-library -O -target arm64-apple-macosx14.0 SwiftUI/VeltrixBridge.swift SwiftUI/AIHub.swift SwiftUI/TriAIView.swift SwiftUI/CognitiveView.swift SwiftUI/Phase1Views.swift SwiftUI/Phase2Views.swift SwiftUI/Phase3Views.swift SwiftUI/Phase7Views.swift SwiftUI/Phase12Views.swift SwiftUI/Phase13Views.swift SwiftUI/Phase14Views.swift -o "$app/Contents/MacOS/VeltrixBridge"
-cp -X bridge goals.py veltrix.py pool.py milestones.py fabric.py buildmatrix.py workspace.py portal.py migrate.py compat.py fusion.py apps.py desktop.py aiops.py clipboard.py center_bridge.py inventory.py ai_hub.py tri_ai.py tri_workflow.py tri_scheduler.py grok_ui.py cognitive.py nodes.py memory.py policy.py hooks.py modules.py evolution.py flow.py search.py cloud.py forge.py resources.py "$app/Contents/Resources/cli/"
+xcrun swiftc -swift-version 5 -parse-as-library -O -target arm64-apple-macosx14.0 SwiftUI/VeltrixBridge.swift SwiftUI/AIHub.swift SwiftUI/TriAIView.swift SwiftUI/CognitiveView.swift SwiftUI/Phase1Views.swift SwiftUI/Phase2Views.swift SwiftUI/Phase3Views.swift SwiftUI/Phase7Views.swift SwiftUI/Phase12Views.swift SwiftUI/Phase13Views.swift SwiftUI/Phase14Views.swift SwiftUI/Phase15Views.swift -o "$app/Contents/MacOS/VeltrixBridge"
+cp -X bridge goals.py veltrix.py pool.py milestones.py fabric.py buildmatrix.py workspace.py portal.py migrate.py compat.py fusion.py apps.py desktop.py aiops.py clipboard.py factory.py repair.py center_bridge.py inventory.py ai_hub.py tri_ai.py tri_workflow.py tri_scheduler.py grok_ui.py cognitive.py nodes.py memory.py policy.py hooks.py modules.py evolution.py flow.py search.py cloud.py forge.py resources.py "$app/Contents/Resources/cli/"
 cat > "$app/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
