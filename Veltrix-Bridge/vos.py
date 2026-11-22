@@ -257,8 +257,22 @@ padding:10px;border-radius:8px;font:inherit;margin-top:8px}
 pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;margin:8px 0 0}
 </style></head><body>
 <h1>VOS 6.0 · VELTRIX</h1>
-<div class="tabs"><span class="tab on" data-t="dash">状态</span><span class="tab" data-t="files">文件</span></div>
+<div class="tabs">
+<span class="tab on" data-t="dash">状态</span>
+<span class="tab" data-t="files">文件</span>
+<span class="tab" data-t="term">终端</span>
+<span class="tab" data-t="apps">应用</span>
+</div>
 <div class="card" id="status"><div class="dim">加载中…</div></div>
+<div class="card hide" id="term">
+  <div class="k">VOS 终端（命令路由到模块，非裸 shell）</div>
+  <input id="tcmd" placeholder="status / cycle / backup / verify / monitor / modules / medcore / factory / help">
+  <pre id="tout"></pre>
+</div>
+<div class="card hide" id="apps">
+  <div class="row"><span class="k">七系统应用</span><span id="acount" class="dim">-</span></div>
+  <div id="alist" class="dim">加载中…</div>
+</div>
 <div class="card hide" id="files">
   <div class="row"><span class="k">路径</span><span id="fpath" class="dim">-</span></div>
   <div id="flist" class="dim">加载中…</div>
@@ -293,6 +307,33 @@ document.getElementById('cmd').addEventListener('keydown',async e=>{
   catch(err){o.textContent='失败: '+err}
   pull();
 });
+document.getElementById('tcmd').addEventListener('keydown',async e=>{
+  if(e.key!=='Enter')return;
+  const cmd=e.target.value.trim(); if(!cmd)return; e.target.value='';
+  const out=document.getElementById('tout'); out.textContent='> '+cmd+'\n执行中…';
+  try{
+    const r=await fetch('/api/command',{method:'POST',body:JSON.stringify({cmd})});
+    const d=await r.json();
+    out.textContent='> '+cmd+'\n'+(typeof d.result==='string'?d.result:JSON.stringify(d.result,null,2)).slice(0,4000);
+  }catch(err){out.textContent='> '+cmd+'\nfailed: '+err}
+});
+async function loadApps(){
+  const r=await fetch('/api/apps'); const d=await r.json();
+  document.getElementById('acount').textContent=(d.count||0)+' 个';
+  const l=document.getElementById('alist'); l.innerHTML='';
+  (d.apps||[]).forEach(a=>{
+    const row=document.createElement('div'); row.className='entry';
+    row.innerHTML=`<span>${a.name}</span><span class="dim">${a.node}</span>`;
+    row.onclick=async()=>{
+      row.style.opacity=.5;
+      const r2=await fetch('/api/launch',{method:'POST',body:JSON.stringify({name:a.name})});
+      const d2=await r2.json();
+      row.querySelector('.dim').textContent=(d2.ok?'✓ ':'✗ ')+(d2.status||d2.reason||d2.error||'');
+      row.style.opacity=1;
+    };
+    l.appendChild(row);
+  });
+}
 let cur=null;
 async function ls(path){
   const r=await fetch('/api/fs'+(path?'?path='+encodeURIComponent(path):''));
@@ -323,7 +364,11 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   const show=t.dataset.t==='files';
   document.getElementById('status').classList.toggle('hide',show);
   document.getElementById('files').classList.toggle('hide',!show);
-  if(show&&!cur) ls();
+  const t=t.dataset.t;
+  document.getElementById('term').classList.toggle('hide',t!=='term');
+  document.getElementById('apps').classList.toggle('hide',t!=='apps');
+  if(t==='files'&&!cur) ls();
+  if(t==='apps'&&!document.getElementById('alist').dataset.done){ loadApps(); document.getElementById('alist').dataset.done='1'; }
 });
 pull();setInterval(pull,10000);
 </script></body></html>"""
@@ -332,6 +377,21 @@ pull();setInterval(pull,10000);
 ALLOWED_ROOTS = [Path.home() / 'Veltrix-Workspace',
                  Path.home() / 'Documents/ChatGPT/MedCore/Veltrix-Bridge',
                  Path('/tmp')]
+
+
+def app_list(limit=200):
+    path = Path.home() / 'Veltrix-Workspace' / 'apps' / 'registry.json'
+    if not path.is_file():
+        return {'count': 0, 'apps': [], 'note': '尚未建立应用注册表'}
+    doc = json.loads(path.read_text(encoding='utf-8'))
+    return {'count': doc.get('count', len(doc.get('apps', []))),
+            'apps': doc.get('apps', [])[:limit]}
+
+
+def app_launch(name, ai='claude'):
+    """经 aiops 权限闸门启动（不是直接调 portal）。"""
+    out = _run('aiops.py', ['launch', '--app', name, '--ai', ai], timeout=90)
+    return out or {'ok': False, 'error': '启动失败或无输出'}
 
 
 def _resolve_safe(path):
@@ -396,6 +456,8 @@ def web(port=8800, hub=None):
             if self.path.startswith('/api/status'):
                 state['snapshot'] = snapshot(hub)
                 self._send(200, json.dumps(state['snapshot'], ensure_ascii=False))
+            elif self.path.startswith('/api/apps'):
+                self._send(200, json.dumps(app_list(), ensure_ascii=False))
             elif self.path.startswith('/api/fs'):
                 from urllib.parse import urlparse, parse_qs
                 query = parse_qs(urlparse(self.path).query)
@@ -418,6 +480,15 @@ def web(port=8800, hub=None):
                 self._send(404, '{"error":"not found"}')
 
         def do_POST(self):
+            if self.path.startswith('/api/launch'):
+                length = int(self.headers.get('Content-Length') or 0)
+                try:
+                    payload = json.loads(self.rfile.read(length) or b'{}')
+                except ValueError:
+                    payload = {}
+                result = app_launch(payload.get('name') or '', payload.get('ai') or 'claude')
+                self._send(200, json.dumps(result, ensure_ascii=False))
+                return
             if not self.path.startswith('/api/command'):
                 self._send(404, '{"error":"not found"}')
                 return
