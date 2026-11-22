@@ -1,0 +1,78 @@
+{
+  "250": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale affermazione sulla prostata è corretta?",
+    "options": [
+      "È la gonade maschile",
+      "La sua base è adiacente al diaframma urogenitale",
+      "Ce n’è una per lato",
+      "Secreta androgeni",
+      "È attraversata dall’uretra e dai dotti eiaculatori"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 106): La prostata è una ghiandola accessoria impari. La base è a contatto con il collo vescicale; adiacente al diaframma urogenitale, come lo denomina questa edizione, è l’apice, non la base. L’uretra prossimale e i dotti eiaculatori attraversano la prostata.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez08_microscopica_gonelli_genitalemaschile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-52-genit-masch-mec-lz-girolamo.pdf/%40%40download/file/lez%2052%20genit%20masch%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "265": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali sono i quattro segmenti della tuba uterina, da mediale a laterale?",
+    "options": [
+      "Parte uterina, ampolla, istmo, infundibolo",
+      "Infundibolo, istmo, ampolla, parte uterina",
+      "Parte uterina, istmo, ampolla, fimbrie della tuba uterina",
+      "Parte uterina, istmo, ampolla, infundibolo",
+      "Istmo, ampolla, infundibolo, fimbrie della tuba uterina"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 110): La sequenza è parte uterina, istmo, ampolla e infundibolo. Le fimbrie sporgono dal margine dell’orifizio dell’infundibolo e non costituiscono un segmento distinto.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "266": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, in quale segmento della tuba uterina viene di solito effettuata la legatura tubarica?",
+    "options": [
+      "Parte uterina",
+      "Istmo della tuba uterina",
+      "Ampolla della tuba uterina",
+      "Infundibolo della tuba uterina",
+      "Fimbrie della tuba uterina"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 110): Questa edizione indica l’istmo, che descrive come breve e stretto, con una parete relativamente spessa. È un quesito di anatomia basato sul manuale, non una raccomandazione di tecnica chirurgica.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "267": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale affermazione sul testicolo è corretta?",
+    "options": [
+      "Si trova nello scroto ed è un organo genitale esterno",
+      "Dal suo margine posteriore entrano o escono vasi sanguigni, nervi e vasi linfatici",
+      "Presenta una faccia anteriore e una posteriore, e un margine superiore e uno inferiore",
+      "È completamente racchiuso nella cavità della tonaca vaginale",
+      "Il suo polo inferiore è collegato al dotto deferente"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 104): Il margine posteriore è il punto di passaggio dei vasi sanguigni, dei nervi e dei vasi linfatici. Questa edizione classifica il testicolo come organo genitale interno, pur situato nello scroto. Sono presenti un margine anteriore e uno posteriore, una faccia mediale e una laterale, e due poli, superiore e inferiore.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez08_microscopica_gonelli_genitalemaschile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-52-genit-masch-mec-lz-girolamo.pdf/%40%40download/file/lez%2052%20genit%20masch%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  }
+}

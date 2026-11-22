@@ -1,0 +1,92 @@
+{
+  "247": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale affermazione sul parenchima renale è errata?",
+    "options": [
+      "Si divide in corticale e midollare renale",
+      "La corticale è superficiale ed è costituita da corpuscoli renali e tubuli renali",
+      "La midollare è situata in profondità ed è costituita da 15–20 piramidi renali",
+      "L’apice della piramide renale è rivolto verso la corticale ed è detto papilla renale",
+      "I prolungamenti della corticale tra le piramidi renali sono detti colonne renali"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 99): La base di ciascuna piramide è rivolta verso la corticale, mentre l’apice è rivolto verso il seno renale. Questa edizione descrive due o tre apici piramidali che si uniscono a formare una papilla renale.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-umana/urinario"
+    ]
+  },
+  "249": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale affermazione sul trigono vescicale è errata?",
+    "options": [
+      "È una sede frequente di tumori vescicali e di tubercolosi vescicale",
+      "È sulla superficie interna del fondo della vescica",
+      "È privo di uno strato sottomucoso",
+      "È l’area triangolare delimitata dai due orifizi ureterali e dall’orifizio uretrale interno",
+      "La mucosa aderisce debolmente alla tonaca muscolare"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 103): Nel trigono la mucosa aderisce saldamente alla tonaca muscolare, non debolmente. Nella terminologia di questa edizione tra i due strati non è interposto tessuto sottomucoso.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-umana/urinario"
+    ]
+  },
+  "252": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, in quale parte della tuba uterina avviene di solito la fecondazione?",
+    "options": [
+      "Infundibolo",
+      "Ampolla",
+      "Istmo",
+      "Parte uterina",
+      "Tutte le precedenti"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 110): La fecondazione avviene di solito nell’ampolla, la parte dilatata della tuba uterina che lateralmente continua nell’infundibolo.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf"
+    ]
+  },
+  "253": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura non è contenuta nel funicolo spermatico?",
+    "options": [
+      "Arteria testicolare",
+      "Plesso venoso pampiniforme",
+      "Nervi",
+      "Dotto eiaculatore",
+      "Vasi linfatici"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 106): Il funicolo spermatico contiene il dotto deferente, vasi sanguigni, nervi e vasi linfatici. Il dotto eiaculatore nasce dall’unione dell’ampolla terminale del dotto deferente con il dotto della vescichetta seminale e attraversa la prostata, non il funicolo.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez08_microscopica_gonelli_genitalemaschile.pdf"
+    ]
+  },
+  "255": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura non fa parte delle vie spermatiche?",
+    "options": [
+      "Epididimo",
+      "Uretra",
+      "Dotto deferente",
+      "Dotto eiaculatore",
+      "Vescichetta seminale"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 104): Questa edizione include nelle vie spermatiche l’epididimo, il dotto deferente, il dotto eiaculatore e l’uretra. La vescichetta seminale è invece classificata come ghiandola accessoria.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez08_microscopica_gonelli_genitalemaschile.pdf"
+    ]
+  }
+}

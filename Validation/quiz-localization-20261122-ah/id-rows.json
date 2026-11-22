@@ -1,0 +1,96 @@
+{
+  "247": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pernyataan yang keliru mengenai parenkim ginjal?",
+    "options": [
+      "Terbagi menjadi korteks dan medula ginjal",
+      "Korteks terletak di bagian superfisial dan terdiri atas korpuskulus renalis serta tubulus ginjal",
+      "Medula terletak lebih dalam dan terdiri atas 15–20 piramida ginjal",
+      "Apeks piramida ginjal mengarah ke korteks dan disebut papila renalis",
+      "Bagian korteks yang memanjang di antara piramida ginjal disebut kolumna renalis"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 99 edisi elektronik, ISBN 9787524700302): Basis piramida ginjal menghadap korteks, sedangkan apeksnya mengarah ke sinus renalis. Menurut edisi ini, dua atau tiga apeks piramida bergabung membentuk satu papila renalis.",
+    "references": [
+      "https://repo.unand.ac.id/49660/1/5.%202022%20Buku%20Uji%20Toksisitas%20Pegagan%20Embun-compressed.pdf"
+    ]
+  },
+  "249": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pernyataan yang keliru mengenai trigonum vesicae?",
+    "options": [
+      "Merupakan lokasi yang sering terkena tumor kandung kemih dan tuberkulosis kandung kemih",
+      "Terletak pada permukaan dalam dasar kandung kemih",
+      "Tidak memiliki lapisan submukosa",
+      "Dibatasi oleh garis yang menghubungkan kedua muara ureter dan muara internal uretra",
+      "Mukosa melekat longgar pada lapisan otot"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 103 edisi elektronik, ISBN 9787524700302): Di trigonum vesicae, mukosa melekat erat pada lapisan otot, bukan longgar. Edisi ini menjelaskan bahwa tidak ada jaringan submukosa di antaranya.",
+    "references": [
+      "https://repository.unhas.ac.id/id/eprint/12534/2/C104216101_tesis_24-12-2021.pdf%201-2.pdf",
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf"
+    ]
+  },
+  "252": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, di bagian manakah pada tuba uterina pembuahan ovum biasanya terjadi?",
+    "options": [
+      "Infundibulum",
+      "Ampula",
+      "Ismus",
+      "Bagian uterina",
+      "Semua pilihan di atas"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 110 edisi elektronik, ISBN 9787524700302): Pembuahan biasanya terjadi di ampula, yaitu bagian tuba uterina yang melebar dan di sisi lateral berlanjut ke infundibulum.",
+    "references": [
+      "https://repository.stikesbcm.ac.id/id/eprint/324/1/Buku%20Ajar%20Asuhan%20Kebidanan%20Pada%20Kehamilan.pdf",
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf"
+    ]
+  },
+  "253": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang tidak terdapat dalam funikulus spermatikus?",
+    "options": [
+      "Arteri testikularis",
+      "Pleksus vena pampiniformis",
+      "Saraf",
+      "Duktus ejakulatorius",
+      "Pembuluh limfatik"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 106 edisi elektronik, ISBN 9787524700302): Funikulus spermatikus berisi duktus deferens, pembuluh darah, saraf, dan pembuluh limfatik. Duktus ejakulatorius melewati prostat dan bukan bagian dari funikulus spermatikus.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf",
+      "https://eprints.uad.ac.id/83697/1/Buku%20Panduan%20Belajar%20Blok%201.6_2023-2024.pdf"
+    ]
+  },
+  "255": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang bukan bagian dari sistem saluran reproduksi pria?",
+    "options": [
+      "Epididimis",
+      "Uretra",
+      "Duktus deferens",
+      "Duktus ejakulatorius",
+      "Vesikula seminalis"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 104 edisi elektronik, ISBN 9787524700302): Edisi ini menggolongkan epididimis, duktus deferens, duktus ejakulatorius, dan uretra sebagai saluran reproduksi pria. Vesikula seminalis termasuk kelenjar aksesori.",
+    "references": [
+      "https://fkeb.delihusada.ac.id/wp-content/uploads/2024/11/FullBook-Fisiologi-Sistem-Reproduksi.pdf",
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf"
+    ]
+  }
+}

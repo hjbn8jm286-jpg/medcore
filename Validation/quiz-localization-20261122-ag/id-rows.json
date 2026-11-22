@@ -1,0 +1,77 @@
+{
+  "250": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pernyataan yang benar mengenai prostat?",
+    "options": [
+      "Merupakan gonad pria",
+      "Basis prostat berbatasan erat dengan diafragma urogenital",
+      "Berpasangan, masing-masing satu di kiri dan kanan",
+      "Menyekresikan androgen",
+      "Dilewati oleh uretra dan duktus ejakulatorius"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 104–106 edisi elektronik, ISBN 9787524700302): Prostat adalah organ padat yang tidak berpasangan. Basis prostat berdekatan dengan leher kandung kemih. Uretra dan duktus ejakulatorius melewati prostat. Gonad pria adalah testis.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf"
+    ]
+  },
+  "265": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, bagaimana urutan keempat bagian tuba uterina dari medial ke lateral?",
+    "options": [
+      "Bagian uterina, ampula, ismus, infundibulum",
+      "Infundibulum, ismus, ampula, bagian uterina",
+      "Bagian uterina, ismus, ampula, fimbria tuba uterina",
+      "Bagian uterina, ismus, ampula, infundibulum",
+      "Ismus, ampula, infundibulum, fimbria tuba uterina"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 110 edisi elektronik, ISBN 9787524700302): Dari medial ke lateral, urutannya ialah bagian uterina, ismus, ampula, dan infundibulum. Fimbria tidak dihitung sebagai bagian kelima.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf",
+      "https://eprints.uad.ac.id/83697/1/Buku%20Panduan%20Belajar%20Blok%201.6_2023-2024.pdf"
+    ]
+  },
+  "266": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, pada bagian tuba uterina manakah ligasi tuba biasanya dilakukan?",
+    "options": [
+      "Bagian uterina",
+      "Ismus tuba uterina",
+      "Ampula tuba uterina",
+      "Infundibulum tuba uterina",
+      "Fimbria tuba uterina"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 110 edisi elektronik, ISBN 9787524700302): Edisi ini menyebutkan bahwa ligasi tuba biasanya dilakukan pada ismus. Bagian ini relatif sempit dan pendek, dengan dinding yang relatif tebal.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf",
+      "https://eprints.uad.ac.id/83697/1/Buku%20Panduan%20Belajar%20Blok%201.6_2023-2024.pdf"
+    ]
+  },
+  "267": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pernyataan yang benar mengenai testis?",
+    "options": [
+      "Terletak di dalam skrotum dan termasuk organ genital eksternal",
+      "Pembuluh darah, saraf, dan pembuluh limfatik keluar masuk melalui tepi posterior",
+      "Memiliki permukaan anterior dan posterior serta tepi superior dan inferior",
+      "Seluruhnya terbungkus di dalam rongga tunika vaginalis testis",
+      "Ujung inferiornya terhubung dengan duktus deferens"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 104 dan 107 edisi elektronik, ISBN 9787524700302): Pembuluh darah, saraf, dan pembuluh limfatik keluar masuk melalui tepi posterior testis. Testis termasuk organ genital internal.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-4-anatomi-sistem-urinaria-dan-sistem-reproduksi1.pdf",
+      "https://eprints.uad.ac.id/83697/1/Buku%20Panduan%20Belajar%20Blok%201.6_2023-2024.pdf"
+    ]
+  }
+}

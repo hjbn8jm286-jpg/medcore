@@ -1,0 +1,95 @@
+{
+  "251": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang dimaksud dengan ismus uteri?",
+    "options": [
+      "Peralihan antara fundus dan korpus uteri",
+      "Peralihan antara korpus dan serviks uteri",
+      "Peralihan antara serviks uteri dan vagina",
+      "Peralihan antara bagian supravaginal dan bagian vaginal serviks uteri",
+      "Lokasi yang lazim digunakan untuk ligasi pada sterilisasi perempuan"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 110 edisi elektronik, ISBN 9787524700302): Ismus uteri adalah bagian sempit pada peralihan antara korpus dan serviks uteri. Struktur ini berbeda dari ismus tuba uterina.",
+    "references": [
+      "https://library.med.unhas.ac.id/index.php?bid=4889&fid=2148&p=fstream-pdf",
+      "https://jtrr.poltekkes-smg.ac.id/wp-content/uploads/2015/05/BAHAN-AJAR-TEKNIK-RADIOGRAFI-4.pdf"
+    ]
+  },
+  "254": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, ligamen manakah yang terutama mempertahankan posisi normal uterus dan mencegah serviks turun?",
+    "options": [
+      "Ligamentum latum uteri",
+      "Ligamentum sakrouterina",
+      "Ligamentum kardinale",
+      "Ligamentum rotundum uteri",
+      "Semua pilihan di atas"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 112 edisi elektronik, ISBN 9787524700302): Ligamentum kardinale menstabilkan serviks dan membantu mencegah prolaps ke bawah. Ini adalah peran utamanya menurut edisi ini, bukan berarti ligamentum kardinale merupakan satu-satunya penopang uterus.",
+    "references": [
+      "https://eprints.uad.ac.id/51150/7/2022.S2.BUKU%20PANDUAN%20ANGKATAN%202021.pdf",
+      "https://ppm.poltekkes-banjarmasin.ac.id/repositori/ISROWIYATUN%20DAIYAH/MODUL%20BAHAN%20AJAR%20OBSTETRI.pdf"
+    ]
+  },
+  "257": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apakah yang terletak di sebelah posterior uterus?",
+    "options": [
+      "Sakrum",
+      "Vagina",
+      "Kolon sigmoid",
+      "Ovarium",
+      "Rektum"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 112 edisi elektronik, ISBN 9787524700302): Uterus terletak di antara kandung kemih di anterior dan rektum di posterior. Rektum adalah struktur di sebelah posterior uterus yang dimaksud dalam edisi ini.",
+    "references": [
+      "https://press.umsida.ac.id/index.php/umsidapress/article/download/978-623-6833-96-4/724/"
+    ]
+  },
+  "258": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang merupakan gonad pria?",
+    "options": [
+      "Prostat",
+      "Kelenjar bulbouretra",
+      "Testis",
+      "Vesikula seminalis",
+      "Epididimis"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 104 edisi elektronik, ISBN 9787524700302): Testis adalah gonad pria. Prostat, kelenjar bulbouretra, dan vesikula seminalis merupakan kelenjar aksesori; epididimis merupakan bagian dari saluran reproduksi.",
+    "references": [
+      "https://perpustakaan.poltekkes-malang.ac.id/assets/file/jurnal/FullBook_Anatomi_Fisiologi_%281%29_compressed.pdf"
+    ]
+  },
+  "259": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, ligamen manakah yang terutama mempertahankan anteversi uterus?",
+    "options": [
+      "Ligamentum rotundum uteri",
+      "Ligamentum latum uteri",
+      "Ligamentum kardinale",
+      "Ligamentum sakrouterina",
+      "Ligamentum suspensorium ovarii"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 109 dan 112 edisi elektronik, ISBN 9787524700302): Menurut pembagian peran dalam edisi ini, ligamentum rotundum uteri terutama mempertahankan anteversi. Ligamentum sakrouterina membantu mempertahankan antefleksi, yang berbeda dari anteversi.",
+    "references": [
+      "https://eprints.uad.ac.id/51150/7/2022.S2.BUKU%20PANDUAN%20ANGKATAN%202021.pdf",
+      "https://ppm.poltekkes-banjarmasin.ac.id/repositori/ISROWIYATUN%20DAIYAH/MODUL%20BAHAN%20AJAR%20OBSTETRI.pdf"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "batch": "AG",
+  "indonesian": 62,
+  "installedBuild": 115,
+  "italian": 62,
+  "new": 8,
+  "priorUnchanged": 982,
+  "questionIDs": [
+    250,
+    265,
+    266,
+    267
+  ],
+  "sha256": "87af674a1a556453371b0dea512fee8a067eb645d0de89571228caa3e6f20488",
+  "signedLocators": 9,
+  "stageOnly": true,
+  "total": 990
+}

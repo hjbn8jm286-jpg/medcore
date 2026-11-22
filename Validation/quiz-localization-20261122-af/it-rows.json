@@ -1,0 +1,191 @@
+{
+  "271": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali affermazioni sul duodeno sono corrette?",
+    "options": [
+      "È lungo circa 25 cm",
+      "Circonda a C la testa del pancreas",
+      "Si divide in parte superiore, discendente, orizzontale e ascendente",
+      "Il tratto della parte superiore vicino al piloro è detto bulbo duodenale",
+      "È collegato alla parete addominale posteriore da un meso per tutta la sua lunghezza"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 78 e 85): Il duodeno è lungo circa 25 cm, forma una C attorno alla testa del pancreas e presenta quattro parti. Il bulbo è nella parte superiore, vicino al piloro. In questa edizione le parti discendente e orizzontale sono extraperitoneali; non è vero che un meso lo colleghi alla parete posteriore per tutta la sua lunghezza.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-38-intestino-mec-lz-girolamo.pdf/%40%40download/file/lez%2038%20intestino%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "272": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali strutture comunicano direttamente con il cieco?",
+    "options": [
+      "Digiuno",
+      "Ileo",
+      "Appendice vermiforme",
+      "Colon ascendente",
+      "Colon discendente"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 80): L’ileo comunica con il cieco attraverso l’orifizio ileocecale, l’appendice vi sbocca e il cieco prosegue superiormente nel colon ascendente. Digiuno e colon discendente non sono in continuità diretta con il cieco.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-38-intestino-mec-lz-girolamo.pdf/%40%40download/file/lez%2038%20intestino%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "276": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali strati costituiscono in genere la parete del tubo digerente?",
+    "options": [
+      "Tonaca mucosa",
+      "Pieghe della mucosa",
+      "Tonaca sottomucosa",
+      "Tonaca muscolare",
+      "Tonaca esterna"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 70): Dall’interno all’esterno: mucosa, sottomucosa, muscolare e tonaca esterna. Quest’ultima è sierosa o avventizia in base al tratto. Le pieghe mucose non costituiscono uno strato a sé.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez09_microscopica_gonelli_digerenteparte1.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-38-intestino-mec-lz-girolamo.pdf/%40%40download/file/lez%2038%20intestino%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "278": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali sono le parti dell’intestino crasso?",
+    "options": [
+      "Colon",
+      "Cieco",
+      "Appendice vermiforme",
+      "Retto",
+      "Canale anale"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 79): Questa edizione distingue cinque parti: cieco, appendice vermiforme, colon, retto e canale anale.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-38-intestino-mec-lz-girolamo.pdf/%40%40download/file/lez%2038%20intestino%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "280": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali parti appartengono alla pleura parietale?",
+    "options": [
+      "Pleura polmonare",
+      "Pleura diaframmatica",
+      "Pleura costale",
+      "Pleura mediastinica",
+      "Cupola pleurica"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 95–96): La pleura parietale comprende la pleura diaframmatica, costale e mediastinica e la cupola pleurica. La pleura polmonare riveste direttamente il polmone ed è viscerale.",
+    "references": [
+      "https://www.unife.it/medicina/lm.medicina/studiare/minisiti/istologia-ed-anatomia-i/materiale-didattico-anatomia-i/aa-2019-20/gabbia-toracica/polmoni-prima-parte-v_01"
+    ]
+  },
+  "281": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali strutture della parete laterale della cavità laringea sono pieghe della mucosa o recessi a estensione laterale?",
+    "options": [
+      "Rima vestibolare",
+      "Rima glottica",
+      "Piega vestibolare",
+      "Piega vocale",
+      "Ventricolo laringeo"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 92): Sulla parete laterale si trovano le pieghe vestibolare e vocale e il ventricolo laringeo, un recesso laterale della porzione intermedia. Le rime vestibolare e glottica sono spazi tra strutture corrispondenti dei due lati.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf"
+    ]
+  },
+  "282": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali affermazioni sulla cavità pleurica sono corrette?",
+    "options": [
+      "È unica",
+      "In condizioni normali vi è una pressione negativa",
+      "Non comunica con la cavità pericardica",
+      "Comunica con il collo attraverso l’apertura superiore del torace",
+      "È delimitata dalla pleura viscerale e dalla pleura parietale"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, pp. 95 e 128): La pleura viscerale e quella parietale si continuano alla radice del polmone e delimitano una cavità chiusa per ciascun lato, normalmente a pressione negativa. Le cavità pleuriche non comunicano con la cavità pericardica.",
+    "references": [
+      "https://www.unife.it/medicina/lm.medicina/studiare/minisiti/istologia-ed-anatomia-i/materiale-didattico-anatomia-i/aa-2019-20/gabbia-toracica/polmoni-prima-parte-v_01"
+    ]
+  },
+  "283": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali sono cartilagini della laringe?",
+    "options": [
+      "Cartilagine tiroidea",
+      "Cartilagine piriforme",
+      "Cartilagine epiglottica",
+      "Cartilagine aritenoidea",
+      "Cartilagine cricoide"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 90): Tra le cartilagini principali della laringe vi sono la tiroidea, la cricoide, l’epiglottica e le aritenoidee. La «cartilagine piriforme» non rientra tra le cartilagini laringee elencate nel manuale.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf"
+    ]
+  },
+  "284": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali strutture fanno parte della radice del polmone?",
+    "options": [
+      "Bronco principale",
+      "Arteria polmonare",
+      "Nervi del polmone",
+      "Vasi linfatici",
+      "Vena porta epatica"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 94): Il bronco principale, l’arteria polmonare, le vene polmonari, i nervi e i vasi linfatici attraversano l’ilo. Avvolti da connettivo e pleura, costituiscono la radice del polmone. La vena porta epatica non ne fa parte.",
+    "references": [
+      "https://www.unife.it/medicina/lm.medicina/studiare/minisiti/istologia-ed-anatomia-i/materiale-didattico-anatomia-i/aa-2019-20/gabbia-toracica/polmoni-prima-parte-v_01",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf"
+    ]
+  }
+}

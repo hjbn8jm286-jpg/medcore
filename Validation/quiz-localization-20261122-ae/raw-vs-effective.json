@@ -1,0 +1,2392 @@
+{
+  "101": {
+    "chapter": {
+      "effective": "第六章 循环系统",
+      "raw": "        循环系统复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "窦房结是心的正常起搏点；兴奋再传给房室结、房室束及其分支。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "心传导系统",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 101,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "心的正常起搏点是？",
+      "raw": "心的正常起博点是()"
+    }
+  },
+  "175": {
+    "chapter": {
+      "effective": "第八章 感觉器",
+      "raw": "        感觉器内分泌复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "耳蜗、前庭、骨半规管是骨迷路的三部分。前庭虽然容纳椭圆囊和球囊，但后两者与蜗管均属于膜迷路。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "骨迷路",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 175,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "178": {
+    "chapter": {
+      "effective": "第八章 感觉器",
+      "raw": "        感觉器内分泌复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "听小骨从外侧到内侧依次为锤骨、砧骨、镫骨。锤骨柄附着在鼓膜内面，镫骨底封闭前庭窗。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "听小骨",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 178,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "191": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "口咽侧壁的腭舌弓、腭咽弓之间形成扁桃体窝，其中容纳腭扁桃体。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "咽",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 191,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "口咽侧壁腭舌弓和腭咽弓之间的扁桃体窝内容纳哪一结构？",
+      "raw": "下列结构位于口咽的是( )"
+    }
+  },
+  "192": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "肝门为脏面的横沟，有肝管、肝固有动脉和肝门静脉分支等出入；肝静脉不通过这里。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "肝",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 192,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "193": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "肝左纵沟前部容纳肝圆韧带，后部容纳静脉韧带。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "肝",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 193,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "195": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "阑尾根部的体表投影称为麦氏点，位于脐与右髂前上棘连线中、外1/3交界处。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "阑尾",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 195,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "阑尾根部通常投影于麦氏点。该点位于何处？",
+      "raw": "急性阑尾炎时,McBurney点有明显压痛,此点位置应在( )"
+    }
+  },
+  "197": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "三项外形标志均见于盲肠和结肠，并非见于整个大肠。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "结肠",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 197,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "199": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "第一狭窄位于咽与食管相续处，平第6颈椎体下缘，距中切牙约15 cm。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "食管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 199,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "200": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 1,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "扁桃体窝位于腭舌弓与腭咽弓之间，内含腭扁桃体。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "腭扁桃体",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 200,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "201": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "咽上起颅底，下于第6颈椎体下缘移行为食管；喉口只是喉咽与喉腔相通的开口。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "咽",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 201,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "202": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "从口腔到十二指肠为上消化道，空肠到肛门为下消化道。十二指肠属于小肠，却不属于下消化道。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "下消化道",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 202,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "203": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "十二指肠悬韧带固定十二指肠空肠曲，后者是空肠起始部的解剖标志。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "十二指肠",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 203,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "204": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "咽峡由腭垂、左和右腭舌弓及舌根共同围成。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "咽",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 204,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "205": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "腮腺管沿咬肌表面前行，至咬肌前缘转向内穿过颊肌，开口在平对上颌第2磨牙的颊黏膜，不开在牙龈。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "腮腺管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 205,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "上颌第2磨牙的腭侧牙龈",
+        "上颌第1磨牙的颊侧牙龈",
+        "平对上颌第二磨牙的颊黏膜处",
+        "平对上颌第一磨牙的颊黏膜处",
+        "以上都不是"
+      ],
+      "raw": [
+        "上颌第二磨牙处",
+        "上颌第一磨牙处",
+        "平对上颌第二磨牙的颊黏膜处",
+        "平对上颌第一磨牙的颊黏膜处",
+        "以上都不是"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "208": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "梨状隐窝在喉咽内，位于喉口的两侧，而非喉腔内。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "梨状隐窝",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 208,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "209": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "肝上界在右锁骨中线处平第5肋；在左锁骨中线处平第5肋间隙，不能混同。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "肝",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 209,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "211": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "胃分贲门部、胃底、胃体、幽门部；胃大弯和小弯是边缘，幽门窦属于幽门部。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "胃",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 211,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "213": {
+    "answer": {
+      "effective": 3,
+      "raw": 4
+    },
+    "answerIndices": {
+      "effective": [
+        3
+      ],
+      "raw": [
+        4
+      ]
+    },
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "第二狭窄与左主支气管交叉，平第4、第5胸椎体之间，距中切牙约25 cm。教材未把主动脉弓末端单列为定位依据。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "食管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 213,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "咽与食管相续处，距中切牙约15 cm",
+        "穿膈的食管裂孔处，距中切牙约40 cm",
+        "与右主支气管交叉，距中切牙约25 cm",
+        "与左主支气管交叉，平第4、第5胸椎体之间，距中切牙约25 cm",
+        "与左主支气管交叉，平第10胸椎体，距中切牙约40 cm"
+      ],
+      "raw": [
+        "与左主支气管相交处",
+        "相当于第四、五胸椎之间椎间盘平面处",
+        "主动脉弓的末端平面处",
+        "距中切牙约25cm处",
+        "以上全对"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "依本版教材，哪组位置与距离都符合食管第二狭窄？",
+      "raw": "食管的第二个狭窄处位于( )"
+    }
+  },
+  "215": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "第三狭窄位于穿膈食管裂孔处，平第10胸椎体，距中切牙约40 cm。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "食管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 215,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "216": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "消化腺分大、小两类。唾液腺、肝和胰是大消化腺，消化管壁内还有小腺体；胆囊贮存胆汁，并非消化腺。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "消化腺",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 216,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "217": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "空肠的环状皱襞高而密；回肠皱襞疏而低，常见集合淋巴滤泡。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "空肠与回肠",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 217,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "218": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "盲肠和各段结肠具有结肠带；直肠没有典型结肠带。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "结肠",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 218,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "221": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "喉前庭是喉口至前庭裂以上的部分；前庭裂和声门裂之间才是喉中间腔。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 221,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "222": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "肺外呼吸道由鼻、咽、喉、气管和主支气管构成；只列前四部分遗漏主支气管。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "呼吸系统组成",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 222,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "呼吸系统由肺和肺外呼吸道两部分构成",
+        "鼻、咽、喉称上呼吸道",
+        "气管及各级支气管称下呼吸道",
+        "肺外呼吸道仅包括鼻、咽、喉和气管，不包括主支气管",
+        "肺由肺内各级支气管及肺泡构成"
+      ],
+      "raw": [
+        "呼吸系统由肺和肺外呼吸道两部分构成",
+        "鼻、咽、喉称上呼吸道",
+        "气管及各级支气管称下呼吸道",
+        "肺外呼吸道包括鼻、咽、喉和气管",
+        "肺由肺内各级支气管及肺泡构成"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "223": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "本版所列主要喉软骨里，杓状软骨左右各一；甲状、环状和会厌软骨各一。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 223,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "225": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "环状软骨是唯一完整的喉软骨环；前方低窄为环状软骨弓，后方高宽为板。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 225,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "226": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "喉室是喉中间腔向两侧突出的隐窝，位于同侧前庭襞与声襞之间。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 226,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "227": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "肺下缘的体表投影与腋中线交于第8肋，胸膜下界在同线上比它更低。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "肺",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 227,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "228": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "肺尖钝圆；肺底为向上凹陷的膈面，与膈肌相贴。“肺底钝圆”把肺尖特征写给了肺底。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "肺的位置与形态",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 228,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "229": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "气管隆嵴是气管杈内面向上凸出的半月形纵嵴，而非单指气管分叉。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "气管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 229,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "230": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "纵隔位于两侧纵隔胸膜之间；下界是膈，肺不属于纵隔内容。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "纵隔",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 230,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "231": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 1,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "鼻中隔前下部的血管丰富而表浅，是教材指出的鼻易出血区。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "鼻中隔",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 231,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "232": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "甲状软骨是最大的喉软骨，由两块软骨板形成，构成喉的前壁与两侧壁。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 232,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "233": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "上颌窦的窦口在中鼻道，位置高于窦底，因而直立时不易引流，不是完全不能引流。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "鼻旁窦",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 233,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "直立位时，哪一鼻旁窦因窦口高于窦底而不易引流？",
+      "raw": "在直立姿势时,不能借助于重力引流的鼻旁窦是( )"
+    }
+  },
+  "235": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 1,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "声门裂位于两声襞及相关杓状软骨基底部之间，是喉腔最狭窄处。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 235,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "237": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "右主支气管粗、短、走行较垂直；左侧细、长、走行较水平，故说左侧更陡直错误。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "气管与主支气管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 237,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "238": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "胸膜下界在锁骨中线平第8肋；肺下缘平第6肋，两者不能混同。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "胸膜",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 238,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "239": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "胸膜腔是壁、脏胸膜围成的左右各一封闭潜在间隙，正常呈负压，内含少量浆液；肺在胸腔内而不在胸膜腔内。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "胸膜",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 239,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "250": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "前列腺为不成对的实质性器官，前列腺底邻接膀胱颈，有尿道和射精管通行。男性生殖腺为睾丸。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "前列腺",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 250,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "为男性生殖腺",
+        "前列腺底紧邻尿生殖膈",
+        "左右各一",
+        "能分泌雄激素",
+        "有尿道和射精管穿过"
+      ],
+      "raw": [
+        "为男性生殖腺",
+        "与膀胱底相邻",
+        "左右各一",
+        "能分泌雄激素",
+        "有尿道和射精管穿过"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "258": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "睾丸是男性生殖腺，前列腺等是附属腺。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "男性生殖腺",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 258,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "262": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "射精管由输精管壶腹末端、精囊排泄管汇成，经前列腺开口于尿道前列腺部。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "射精管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 262,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "263": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "精索连于睾丸上端与腹股沟管腹环，包含输精管等；非由附睾尾起始（输精管由附睾尾续）。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "精索",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 263,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "264": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "前列腺上端宽,称为前列腺底，邻膀胱颈；下端尖，邻尿生殖膈。直肠紧贴的是前列腺体后面。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "前列腺",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 264,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "尿生殖膈",
+        "直肠后壁",
+        "精囊外侧缘",
+        "膀胱尖",
+        "膀胱颈"
+      ],
+      "raw": [
+        "位于膀胱和尿生殖膈之间",
+        "前面与耻骨相邻",
+        "后面与直肠毗邻,故活体通过直肠指诊可触及",
+        "底与精囊腺、输精管壶腹相接触",
+        "上述全部正确"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "根据本版教材，前列腺底直接邻接哪一结构？",
+      "raw": "前列腺的位置与毗邻( )"
+    }
+  },
+  "265": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 1,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "内向外依次为子宫部、峡部、壶腹部、漏斗部；伞不是第五部。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "输卵管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 265,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "266": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "本版教材称输卵管结扎通常在峡部进行；峡部较细、较短且壁较厚。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "输卵管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 266,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "按本版教材，输卵管结扎多在输卵管的哪个部位进行？",
+      "raw": "输卵管结扎术的最佳部位在( )"
+    }
+  },
+  "267": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "后缘有血管、神经、淋巴管出入；睾丸属于内生殖器。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "睾丸",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 267,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "268": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "成年女性膀胱空虚时，子宫通常呈前倾前屈位；膀胱与直肠充盈可影响子宫的位置。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "子宫",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 268,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "成年女性膀胱空虚时，子宫的正常位置通常是？",
+      "raw": "成人子宫的正常位置是( )"
+    }
+  },
+  "269": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "阴茎是男性外生殖器；其余选项目标属于内生殖器。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "男性内生殖器",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 269,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "271": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "十二指肠约25 cm，呈C形包绕胰头，分为上、降、水平、升四部；上部近幽门的一段为十二指肠球。教材将降部和水平部列作腹膜外位，不能说全长都有系膜。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "十二指肠",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 271,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "长约25cm",
+        "呈“C”形包绕胰头",
+        "分为上部、降部、水平部、升部",
+        "上部近幽门的一段称为十二指肠球",
+        "全长均有系膜连于腹后壁"
+      ],
+      "raw": [
+        "长约25cm",
+        "呈“C”形包绕胰头",
+        "分为上部、降部、水平部、升部",
+        "上部左侧至幽门处又称十二指肠球部",
+        "有系膜连于腹后壁"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "下列关于十二指肠的描述，正确的有（　）",
+      "raw": "十二指肠( )"
+    }
+  },
+  "272": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "回肠经回盲口通盲肠；阑尾开口于盲肠，盲肠上续升结肠。空肠和降结肠不与盲肠直接相通。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "盲肠",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 272,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "276": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "消化管壁由内向外通常分为黏膜、黏膜下层、肌层和外膜。黏膜皱襞不是独立的层。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "消化管壁",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 276,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "黏膜",
+        "黏膜皱襞",
+        "黏膜下层",
+        "肌层",
+        "外膜"
+      ],
+      "raw": [
+        "黏膜",
+        "黏膜皱襞",
+        "黏膜下组织",
+        "肌层",
+        "外膜"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "277": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "咽峡由腭垂、左右腭舌弓和舌根围成。腭扁桃体位于腭舌弓与腭咽弓之间的扁桃体窝，不参与咽峡边界。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "咽",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 277,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "278": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "大肠分为盲肠、阑尾、结肠、直肠和肛管五部分，因此五项均选。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "大肠",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 278,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "279": {
+    "chapter": {
+      "effective": "第二章 消化系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "从口腔向后在咽峡处可辨认腭垂和腭舌弓；腭扁桃体位于口咽侧壁的扁桃体窝。梨状隐窝位于喉咽，咽隐窝位于鼻咽，不在咽峡及扁桃体窝。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "舌",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 279,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "下列哪些属于咽峡的边界结构或口咽侧壁扁桃体窝内的结构？（　）",
+      "raw": "患者张口压舌时可观察到的结构有( )"
+    }
+  },
+  "280": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "壁胸膜分膈胸膜、肋胸膜、纵隔胸膜和胸膜顶。肺胸膜紧贴肺表面，是脏胸膜。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "胸膜",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 280,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "281": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "喉腔侧壁有前庭襞、声襞，喉中间腔向两侧突出形成喉室。前庭裂和声门裂是两侧相应结构之间的间隙。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 281,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "前庭裂",
+        "声门裂",
+        "前庭襞",
+        "声襞",
+        "喉室"
+      ],
+      "raw": [
+        "前庭裂",
+        "声门裂",
+        "前庭襞",
+        "声襞",
+        "喉中间腔"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "喉腔侧壁可见下列哪些黏膜皱襞或向侧方突出的隐窝？（　）",
+      "raw": "喉腔侧壁上有( )"
+    }
+  },
+  "282": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "脏、壁胸膜在肺根处相互移行，左右各围成一个封闭的胸膜腔，正常时腔内为负压。心包腔由浆膜心包的两层围成，与胸膜腔不相通。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "胸膜",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 282,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "只有一个",
+        "呈负压",
+        "与心包腔不通",
+        "经胸廓上口与颈部相通",
+        "由脏胸膜和壁胸膜共同围成"
+      ],
+      "raw": [
+        "只有一个",
+        "呈负压",
+        "与心包腔不通",
+        "由脏胸膜围成",
+        "高出锁骨上方2~3cm"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    },
+    "prompt": {
+      "effective": "关于胸膜腔的描述，正确的有（　）",
+      "raw": "胸膜腔( )"
+    }
+  },
+  "283": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "喉的主要软骨包括甲状软骨、环状软骨、会厌软骨和杓状软骨；“梨状软骨”不属于本题所列主要喉软骨。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "喉",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 283,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "284": {
+    "chapter": {
+      "effective": "第三章 呼吸系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "主支气管、肺动脉、肺静脉、神经和淋巴管等进出肺门，被结缔组织和胸膜包绕形成肺根。肝门静脉不属于肺根。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "肺",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 284,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "主支气管",
+        "肺动脉",
+        "肺的神经",
+        "淋巴管",
+        "肝门静脉"
+      ],
+      "raw": [
+        "主支气管",
+        "肺动脉",
+        "肺的神经",
+        "淋巴管",
+        "肺门静脉"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "286": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "A/B/C/D均为精索内容物，E射精管另经前列腺。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "精索",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 286,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "287": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 2,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "四对韧带及盆底肌均参与固定，另有周围结缔组织。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "子宫",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 287,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "288": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 4,
+      "raw": 3
+    },
+    "explanation": {
+      "effective": "A/B/C/D为四部分，伞是漏斗口边缘突起。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "输卵管",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 288,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "289": {
+    "chapter": {
+      "effective": "第五章 生殖系统",
+      "raw": "        内脏学复习     "
+    },
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "explanation": {
+      "effective": "子宫阔韧带连接盆侧壁、盆底并限制子宫侧移；主韧带固定宫颈以防下垂，圆韧带维持前倾，骶韧带协助维持前屈。",
+      "raw": "原文件未提供解析。"
+    },
+    "knowledge": {
+      "effective": "子宫韧带",
+      "raw": "外部复习题"
+    },
+    "localID": {
+      "effective": 289,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "options": {
+      "effective": [
+        "子宫阔韧带从子宫侧缘连到盆侧壁和盆底，其内侧移行为覆盖子宫前、后面的脏腹膜",
+        "子宫圆韧带限制子宫向两侧移位",
+        "子宫主韧带防止子宫向下脱垂",
+        "子宫骶韧带维持子宫前屈位",
+        "盆底肌对子宫有承托和固定作用"
+      ],
+      "raw": [
+        "子宫阔韧带由覆盖子宫前后面的腹膜构成",
+        "子宫圆韧带限制子宫向两侧移位",
+        "子宫主韧带防止子宫向下脱垂",
+        "子宫骶韧带维持子宫前屈位",
+        "盆底肌对子宫有承托和固定作用"
+      ]
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "53": {
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 3,
+      "raw": 5
+    },
+    "explanation": {
+      "effective": "胫骨前肌、拇长伸肌、趾长伸肌同属小腿前群，腓深神经在前群肌之间伴胫前动脉下行；腓骨长肌则属外侧群。",
+      "raw": "小腿前骨筋膜鞘内主要有胫骨前肌、拇长伸肌、趾长伸肌，以及伴行的腓深神经和胫前血管。腓骨长肌位于小腿外侧骨筋膜鞘，使足外翻，不能归入前鞘。辨认前鞘内容，是理解前鞘高压时背屈无力和第一趾蹼感觉障碍的基础。"
+    },
+    "localID": {
+      "effective": 53,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "66": {
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 5,
+      "raw": 1
+    },
+    "explanation": {
+      "effective": "完整关节盘将关节腔分为上、下两部，两部不直接相通。张口时盘与下颌头可一起前滑。结合教材列举的运动关系，可概括为：盘相对颞骨滑动主要在上部，下颌头相对盘转动主要在下部。",
+      "raw": "完整关节盘分隔上下腔：下腔主转动，上腔主滑动；大开口时盘与头共同前移。B错误，上下腔并非通过完整关节盘直接相通。不能把关节盘仅理解为静止垫片。"
+    },
+    "localID": {
+      "effective": 66,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  },
+  "69": {
+    "developmentOnly": {
+      "effective": true,
+      "raw": null
+    },
+    "difficulty": {
+      "effective": 3,
+      "raw": 5
+    },
+    "explanation": {
+      "effective": "肱骨头与肩胛骨关节盂构成肩关节；囊内走肱二头肌长头腱。关节囊薄而松弛，并由肌腱加固；前下方缺少肌腱加固，故多前下脱位。头大盂浅，使肩关节活动范围大。",
+      "raw": "肩关节由肱骨头与关节盂组成，囊内通过肱二头肌长头腱而非短头腱。"
+    },
+    "localID": {
+      "effective": 69,
+      "raw": null
+    },
+    "medicallyReviewed": {
+      "effective": true,
+      "raw": null
+    },
+    "packageNamespace": {
+      "effective": "E1CB0001-0000-4000-8000-000000000001",
+      "raw": null
+    }
+  }
+}

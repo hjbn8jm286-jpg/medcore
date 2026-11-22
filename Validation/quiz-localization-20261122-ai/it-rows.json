@@ -1,0 +1,96 @@
+{
+  "251": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, che cos’è l’istmo dell’utero?",
+    "options": [
+      "La giunzione tra il fondo e il corpo dell’utero",
+      "La giunzione tra il corpo e il collo dell’utero",
+      "La giunzione tra il collo dell’utero e la vagina",
+      "La giunzione tra la parte sopravaginale e la parte vaginale del collo dell’utero",
+      "Una sede abituale di legatura nella sterilizzazione femminile"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 110): L’istmo dell’utero è il tratto ristretto alla giunzione tra il corpo e il collo. È distinto dall’istmo della tuba uterina.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "254": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale legamento contribuisce principalmente a mantenere l’utero in posizione impedendo la discesa del collo uterino?",
+    "options": [
+      "Legamento largo dell’utero",
+      "Legamento uterosacrale",
+      "Legamento cardinale",
+      "Legamento rotondo dell’utero",
+      "Tutte le precedenti"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 112): Il legamento cardinale collega i lati del collo dell’utero alle pareti laterali della pelvi. Il manuale ne indica come funzione principale la stabilizzazione del collo uterino e il contrasto alla sua discesa.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf"
+    ]
+  },
+  "257": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura è indicata come rapporto anatomico posteriore dell’utero?",
+    "options": [
+      "Osso sacro",
+      "Vagina",
+      "Colon sigmoideo",
+      "Ovaio",
+      "Retto"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 112): Il manuale colloca l’utero tra la vescica anteriormente e il retto posteriormente. Il rapporto posteriore indicato dal testo è con il retto, non con il colon sigmoideo.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "258": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale struttura è la gonade maschile?",
+    "options": [
+      "Prostata",
+      "Ghiandola bulbouretrale",
+      "Testicolo",
+      "Vescichetta seminale",
+      "Epididimo"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 104): Il testicolo produce spermatozoi e secerne ormoni sessuali maschili. Prostata, ghiandole bulbouretrali e vescichette seminali sono ghiandole accessorie; l’epididimo fa parte delle vie spermatiche.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez08_microscopica_gonelli_genitalemaschile.pdf"
+    ]
+  },
+  "259": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quale legamento mantiene principalmente l’antiversione dell’utero?",
+    "options": [
+      "Legamento rotondo dell’utero",
+      "Legamento largo dell’utero",
+      "Legamento cardinale",
+      "Legamento uterosacrale",
+      "Legamento sospensore dell’ovaio"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 112): Il manuale attribuisce al legamento rotondo il ruolo principale nel mantenere l’antiversione, cioè l’inclinazione in avanti dell’utero nel suo insieme. L’antiflessione è invece la flessione in avanti del corpo rispetto al collo uterino; in questa edizione il legamento uterosacrale contribuisce a mantenerla.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  }
+}

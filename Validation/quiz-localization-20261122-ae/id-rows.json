@@ -1,0 +1,89 @@
+{
+  "286": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apa saja yang terdapat dalam funikulus spermatikus?",
+    "options": [
+      "Duktus deferens",
+      "Arteri testikularis",
+      "Pleksus pampiniformis",
+      "Saraf dan pembuluh limfatik",
+      "Duktus ejakulatorius"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 106 edisi elektronik, ISBN 9787524700302): Funikulus spermatikus berisi duktus deferens, arteri testikularis, pleksus pampiniformis, serta saraf dan pembuluh limfatik. Duktus ejakulatorius tidak termasuk isinya; saluran itu melewati prostat.",
+    "references": [
+      "https://perpus-utama.poltekkes-malang.ac.id/assets/file/jurnal/FullBook_Anatomi_Fisiologi_%281%29_compressed.pdf",
+      "https://fkeb.delihusada.ac.id/wp-content/uploads/2024/11/FullBook-Fisiologi-Sistem-Reproduksi.pdf"
+    ]
+  },
+  "287": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apa saja yang ikut menyangga dan mempertahankan posisi uterus?",
+    "options": [
+      "Ligamentum latum uteri",
+      "Ligamentum rotundum uteri",
+      "Ligamentum kardinale",
+      "Ligamentum sakrouterina",
+      "Otot dasar panggul"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 112 edisi elektronik, ISBN 9787524700302): Keempat ligamen tersebut terdapat di sisi kiri dan kanan. Semuanya, bersama otot dasar panggul serta jaringan ikat di sekitarnya, ikut mempertahankan posisi uterus.",
+    "references": [
+      "https://eprints.uad.ac.id/51150/7/2022.S2.BUKU%20PANDUAN%20ANGKATAN%202021.pdf"
+    ]
+  },
+  "288": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang termasuk bagian anatomis tuba uterina?",
+    "options": [
+      "Infundibulum tuba uterina",
+      "Ampula tuba uterina",
+      "Ismus tuba uterina",
+      "Bagian uterina tuba uterina",
+      "Fimbria tuba uterina"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 110 edisi elektronik, ISBN 9787524700302): Dalam edisi ini, tuba uterina dibagi menjadi infundibulum, ampula, ismus, dan bagian uterina. Fimbria merupakan tonjolan di tepi muara abdominal infundibulum, bukan bagian tambahan yang berdiri sendiri.",
+    "references": [
+      "https://db-fk.usk.ac.id/fk_lama/assets/file/module-practicum-anatomy-block-4-anatomy-urine-and-reproductive-system1.pdf",
+      "https://skillslab.fk.uns.ac.id/wp-content/uploads/2019/02/smt-2-PEMERIKSAAN-GINEKOLOGI_2019.pdf"
+    ]
+  },
+  "289": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pernyataan yang benar mengenai struktur yang menyangga dan mempertahankan posisi uterus?",
+    "options": [
+      "Ligamentum latum uteri membentang dari tepi lateral uterus ke dinding lateral dan dasar panggul; tepi medialnya berlanjut sebagai peritoneum viseral yang menutupi permukaan anterior dan posterior uterus",
+      "Ligamentum rotundum uteri membatasi pergeseran uterus ke samping",
+      "Ligamentum kardinale membantu mencegah uterus turun",
+      "Ligamentum sakrouterina membantu mempertahankan uterus dalam posisi antefleksi",
+      "Otot dasar panggul menyangga dan membantu mempertahankan posisi uterus"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 112 edisi elektronik, ISBN 9787524700302): Ligamentum latum membentang ke dinding lateral dan dasar panggul serta membatasi pergeseran uterus ke samping. Ligamentum kardinale menahan serviks agar tidak turun; ligamentum rotundum mempertahankan anteversi, sedangkan ligamentum sakrouterina membantu mempertahankan antefleksi.",
+    "references": [
+      "https://eprints.uad.ac.id/51150/7/2022.S2.BUKU%20PANDUAN%20ANGKATAN%202021.pdf"
+    ]
+  }
+}

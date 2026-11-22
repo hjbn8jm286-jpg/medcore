@@ -1,0 +1,197 @@
+{
+  "271": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pernyataan yang benar mengenai duodenum?",
+    "options": [
+      "Panjangnya sekitar 25 cm",
+      "Melengkung seperti huruf C mengitari kaput pankreas",
+      "Terbagi menjadi bagian superior, desendens, horizontal, dan asendens",
+      "Segmen bagian superior yang berdekatan dengan pilorus disebut bulbus duodeni",
+      "Seluruh panjangnya terhubung ke dinding posterior abdomen melalui mesenterium"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 78 dan 85 edisi elektronik, ISBN 9787524700302): Duodenum panjangnya sekitar 25 cm dan melengkung seperti huruf C mengitari kaput pankreas. Keempat bagiannya ialah superior, desendens, horizontal, dan asendens. Segmen bagian superior yang dekat dengan pilorus disebut bulbus duodeni. Edisi ini menggolongkan bagian desendens dan horizontal sebagai bagian ekstraperitoneal, sehingga tidak tepat mengatakan bahwa seluruh duodenum memiliki mesenterium.",
+    "references": [
+      "https://repository.unimal.ac.id/3177/1/Sistem%20Digestivus.pdf",
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf"
+    ]
+  },
+  "272": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah struktur yang berhubungan langsung dengan lumen sekum?",
+    "options": [
+      "Jejunum",
+      "Ileum",
+      "Apendiks vermiformis",
+      "Kolon asendens",
+      "Kolon desendens"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 80 edisi elektronik, ISBN 9787524700302): Ileum bermuara ke sekum melalui ostium ileosekal. Apendiks vermiformis juga bermuara ke sekum, dan sekum berlanjut ke atas menjadi kolon asendens. Jejunum dan kolon desendens tidak berhubungan langsung dengan lumen sekum.",
+    "references": [
+      "https://repository.unimal.ac.id/3177/1/Sistem%20Digestivus.pdf",
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf"
+    ]
+  },
+  "276": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, lapisan apa saja yang umumnya membentuk dinding saluran pencernaan?",
+    "options": [
+      "Mukosa",
+      "Lipatan mukosa",
+      "Submukosa",
+      "Lapisan otot",
+      "Lapisan terluar"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 70 edisi elektronik, ISBN 9787524700302): Dari dalam ke luar, dinding saluran pencernaan umumnya terdiri atas mukosa, submukosa, lapisan otot, dan lapisan terluar. Lapisan terluar berupa serosa atau adventisia, bergantung pada segmennya. Lipatan mukosa bukan lapisan tersendiri.",
+    "references": [
+      "https://repo.htp.ac.id/id/eprint/478/2/MODUL%20M.A%20ILMU%20BIOMEDIK%20DASAR.pdf",
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf"
+    ]
+  },
+  "278": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang termasuk bagian usus besar?",
+    "options": [
+      "Kolon",
+      "Sekum",
+      "Apendiks vermiformis",
+      "Rektum",
+      "Kanalis analis"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 79 edisi elektronik, ISBN 9787524700302): Edisi ini membagi usus besar menjadi lima bagian: sekum, apendiks vermiformis, kolon, rektum, dan kanalis analis.",
+    "references": [
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf",
+      "https://repo-dosen.ulm.ac.id/bitstream/handle/123456789/24143/Buku%20Referensi%20Sistem%20Pencernaan%20-%20Tinjauan%20Anatomi%2C%20Histologi%2C%20Biologi%2C%20Fisiologi%20dan%20Biokimia.pdf?sequence=2"
+    ]
+  },
+  "280": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang termasuk bagian pleura parietal?",
+    "options": [
+      "Pleura yang melapisi permukaan paru",
+      "Pleura diafragmatika",
+      "Pleura kostalis",
+      "Pleura mediastinalis",
+      "Kubah pleura"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 95–96 edisi elektronik, ISBN 9787524700302): Pleura parietal terdiri atas pleura diafragmatika, kostalis, mediastinalis, dan kubah pleura. Pleura yang melekat pada permukaan paru adalah pleura viseral.",
+    "references": [
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf",
+      "https://kedokteran.med.unhas.ac.id/wp-content/uploads/2016/10/STRUKTUR-MORFOLOGI-LOKALISASI-VASKULARISASI-DAN-INNERVASI.pdf"
+    ]
+  },
+  "281": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, apa saja lipatan mukosa atau resesus yang menjorok ke samping pada dinding lateral rongga laring?",
+    "options": [
+      "Rima vestibuli",
+      "Rima glotidis",
+      "Plika vestibularis",
+      "Plika vokalis",
+      "Ventrikel laring"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 92 edisi elektronik, ISBN 9787524700302): Pada dinding lateral terdapat plika vestibularis dan plika vokalis. Bagian tengah rongga laring menjorok ke kedua sisi dan membentuk ventrikel laring. Rima vestibuli dan rima glotidis masing-masing merupakan celah di antara struktur pasangan yang bersesuaian.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714801707_d1eabceed78283b3659b.pdf",
+      "https://e-journal.unizar.ac.id/index.php/kedokteran/article/download/103/78"
+    ]
+  },
+  "282": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah pernyataan yang benar mengenai rongga pleura?",
+    "options": [
+      "Hanya terdapat satu rongga",
+      "Berada dalam tekanan negatif",
+      "Tidak berhubungan dengan rongga perikardium",
+      "Berhubungan dengan leher melalui apertura toraks superior",
+      "Dibatasi oleh pleura viseral dan pleura parietal"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 95 dan 128 edisi elektronik, ISBN 9787524700302): Pleura viseral berlanjut menjadi pleura parietal di akar paru. Keduanya membatasi satu rongga pleura tertutup di tiap sisi, dengan tekanan negatif dalam keadaan normal. Rongga perikardium dibatasi oleh kedua lapisan perikardium serosa dan tidak berhubungan dengan rongga pleura.",
+    "references": [
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf",
+      "https://kedokteran.med.unhas.ac.id/wp-content/uploads/2016/10/STRUKTUR-MORFOLOGI-LOKALISASI-VASKULARISASI-DAN-INNERVASI.pdf"
+    ]
+  },
+  "283": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, manakah yang termasuk kartilago laring?",
+    "options": [
+      "Kartilago tiroid",
+      "Kartilago piriformis",
+      "Kartilago epiglotis",
+      "Kartilago aritenoid",
+      "Kartilago krikoid"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 90 edisi elektronik, ISBN 9787524700302): Kartilago utama laring yang disebutkan mencakup kartilago tiroid, krikoid, epiglotis, dan aritenoid. Sebutan “kartilago piriformis” bukan nama salah satu struktur tersebut.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714801707_d1eabceed78283b3659b.pdf"
+    ]
+  },
+  "284": {
+    "prompt": "Menurut buku ajar berbahasa Tionghoa edisi keenam, struktur apa saja yang menjadi bagian dari akar paru?",
+    "options": [
+      "Bronkus utama",
+      "Arteri pulmonalis",
+      "Saraf paru",
+      "Pembuluh limfatik",
+      "Vena porta hepatika"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Penjelasan tambahan berdasarkan buku ajar berbahasa Tionghoa edisi keenam (hlm. 94 edisi elektronik, ISBN 9787524700302): Bronkus utama, arteri dan vena pulmonalis, saraf, serta pembuluh limfatik masuk atau keluar melalui hilum paru. Struktur ini terbungkus jaringan ikat dan pleura sehingga membentuk akar paru. Vena porta hepatika bukan bagian dari akar paru.",
+    "references": [
+      "https://repository.unair.ac.id/100826/1/GRAYs%20Anatomi-DRAKE.pdf",
+      "https://kedokteran.med.unhas.ac.id/wp-content/uploads/2016/10/STRUKTUR-MORFOLOGI-LOKALISASI-VASKULARISASI-DAN-INNERVASI.pdf"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "286": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali strutture fanno parte del funicolo spermatico?",
+    "options": [
+      "Dotto deferente",
+      "Arteria testicolare",
+      "Plesso venoso pampiniforme",
+      "Nervi e vasi linfatici",
+      "Dotto eiaculatore"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 106): Il funicolo spermatico contiene il dotto deferente, l’arteria testicolare, il plesso venoso pampiniforme, i nervi e i vasi linfatici. Il dotto eiaculatore attraversa invece la prostata.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez08_microscopica_gonelli_genitalemaschile.pdf",
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-52-genit-masch-mec-lz-girolamo.pdf/%40%40download/file/lez%2052%20genit%20masch%20MEC%20LZ%20GIROLAMO.pdf"
+    ]
+  },
+  "287": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali delle seguenti strutture contribuiscono a mantenere l’utero in posizione?",
+    "options": [
+      "Legamento largo dell’utero",
+      "Legamento rotondo dell’utero",
+      "Legamento cardinale",
+      "Legamento uterosacrale",
+      "Muscoli del pavimento pelvico"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 112): Quattro paia di legamenti contribuiscono a mantenere l’utero in posizione: larghi, rotondi, cardinali e uterosacrali. Anche i muscoli del pavimento pelvico e il tessuto connettivo circostante offrono sostegno; i muscoli non costituiscono un quinto paio di legamenti.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf"
+    ]
+  },
+  "288": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali delle seguenti strutture sono segmenti della tuba uterina?",
+    "options": [
+      "Infundibolo della tuba uterina",
+      "Ampolla della tuba uterina",
+      "Istmo della tuba uterina",
+      "Parte uterina della tuba uterina",
+      "Fimbrie della tuba uterina"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 110): I quattro segmenti sono la parte uterina, l’istmo, l’ampolla e l’infundibolo. Le fimbrie sono prolungamenti del margine dell’orifizio dell’infundibolo e non formano un segmento distinto.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf"
+    ]
+  },
+  "289": {
+    "prompt": "Secondo la sesta edizione del manuale cinese di Anatomia umana, quali affermazioni sui mezzi di sostegno dell’utero sono corrette?",
+    "options": [
+      "Il legamento largo si estende dal margine laterale dell’utero alla parete laterale e al pavimento della pelvi; medialmente continua nel peritoneo viscerale che riveste le superfici anteriore e posteriore dell’utero",
+      "Il legamento rotondo limita lo spostamento laterale dell’utero",
+      "Il legamento cardinale impedisce il prolasso dell’utero verso il basso",
+      "Il legamento uterosacrale contribuisce a mantenere l’utero in antiflessione",
+      "I muscoli del pavimento pelvico contribuiscono a sostenere e stabilizzare l’utero"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa (manuale cinese, sesta edizione, p. 112): Medialmente il legamento largo continua nel peritoneo viscerale e limita lo spostamento laterale. Il legamento rotondo contribuisce soprattutto a mantenere l’antiversione. Il legamento cardinale stabilizza la cervice e ne contrasta la discesa; il legamento uterosacrale contribuisce a mantenere l’antiflessione. Anche i muscoli del pavimento pelvico concorrono al sostegno.",
+    "references": [
+      "https://www.uniba.it/it/docenti/girolamo-francesco/attivita-didattica/materiale-didattico/anatomia-1-medicina-e-chirurgia/pdf-delle-lezioni-mec-lz-anatomia-umana-1/lez-54-genit-femm-mec-lz-girolamo.pdf/%40%40download/file/lez%2054%20genit%20femm%20MEC%20LZ%20GIROLAMO.pdf",
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez07_microscopica_gonelli_genitalefemminile.pdf"
+    ]
+  }
+}
