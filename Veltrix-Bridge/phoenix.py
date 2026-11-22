@@ -12,6 +12,7 @@ import argparse
 import hashlib
 import json
 import os
+import subprocess
 import shutil
 import sys
 from datetime import datetime, timezone
@@ -84,6 +85,39 @@ def _previous_manifest(tag):
         except (OSError, ValueError):
             pass
     return {}
+
+
+PRLCTL = '/Applications/Parallels Desktop.app/Contents/MacOS/prlctl'
+UTMCTL = '/Applications/UTM.app/Contents/MacOS/utmctl'
+
+
+def probe_snapshots():
+    """只读探测三平台真实快照能力，不创建任何快照。"""
+    result = {'sampled_at': now()}
+    if os.path.isfile(PRLCTL):
+        listing = subprocess.run([PRLCTL, 'list', '-a'], capture_output=True, text=True, timeout=20)
+        vms = [line.split(None, 3)[-1].strip() for line in (listing.stdout or '').splitlines()[1:] if line.strip()]
+        result['parallels'] = {'cli': PRLCTL, 'usable': listing.returncode == 0,
+                               'snapshot_cmd': 'prlctl snapshot <ID> -n <name>',
+                               'vms': vms[:5]}
+    else:
+        result['parallels'] = {'cli': None, 'usable': False, 'alternative': '未安装 Parallels CLI'}
+    if os.path.isfile(UTMCTL):
+        try:
+            probe = subprocess.run([UTMCTL, 'list'], capture_output=True, text=True, timeout=15)
+            usable = probe.returncode == 0
+            detail = (probe.stdout + probe.stderr)[:160]
+        except (OSError, subprocess.SubprocessError) as exc:
+            usable, detail = False, str(exc)[:160]
+        result['utm'] = {'cli': UTMCTL, 'usable': usable,
+                         'snapshot_cmd': 'utmctl snapshot <subcommand>',
+                         'detail': detail,
+                         'alternative': '隔离验证走 workspace+备份；正式 VM 回滚需用户确认'}
+    else:
+        result['utm'] = {'cli': None, 'usable': False}
+    result['virtualbuddy'] = {'cli': None, 'usable': False,
+                              'alternative': 'VirtualBuddy 无 CLI 快照；用 Backup Vault + APFS 快照'}
+    return result
 
 
 def ping(node, max_attempts=3, backoff=1.0):
@@ -207,6 +241,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
     sub.add_parser('monitor')
+    sub.add_parser('snapshots')
     pg = sub.add_parser('ping')
     pg.add_argument('--node', required=True)
     pg.add_argument('--max', type=int, default=3)
@@ -226,6 +261,9 @@ def main(argv=None):
     a = parser.parse_args(argv)
     if a.action == 'monitor':
         print(json.dumps(monitor(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'snapshots':
+        print(json.dumps(probe_snapshots(), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'ping':
         print(json.dumps(ping(a.node, a.max), ensure_ascii=False, indent=2))
