@@ -149,6 +149,27 @@ def run(lab, test_command='python3 -m py_compile $(git -C . ls-files "*.py")'):
     return lab
 
 
+def handoff(lab_id, target='test'):
+    """候选版本交给 Flow + Shield：部署任务默认进 WAITING_APPROVAL，不自动部署。"""
+    import flow
+    import memory
+    lab = load(lab_id)
+    if lab.get('status') not in ('candidate', 'approved'):
+        raise ValueError('实验室状态不可交接：' + str(lab.get('status')))
+    doc = flow.load()
+    task = flow.create(doc, '部署 Evolution Lab 候选 ' + lab_id[:8] + ' 到 ' + target, priority=9)
+    flow.save(doc)
+    verdict = flow.gate(doc, task['id'])
+    flow.save(doc)
+    state = doc['tasks'][task['id']]['state']
+    diff = str(lab.get('report', {}).get('diff_stat', ''))[:40]
+    memory.add('progress',
+               'Lab ' + lab_id[:8] + ' 候选（diff ' + diff + '）交接部署任务 '
+               + task['id'][:8] + '，闸门 ' + verdict['tier'] + '，状态 ' + state,
+               project='veltrix', source='system')
+    return {'lab': lab_id, 'task': task['id'][:8], 'gate': verdict['tier'], 'state': state}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
@@ -164,6 +185,9 @@ def main(argv=None):
     report_p.add_argument('--id', required=True)
     approve_p = sub.add_parser('approve')
     approve_p.add_argument('--id', required=True)
+    handoff_p = sub.add_parser('handoff')
+    handoff_p.add_argument('--id', required=True)
+    handoff_p.add_argument('--target', default='test')
     a = parser.parse_args(argv)
 
     if a.action == 'create':
@@ -183,6 +207,9 @@ def main(argv=None):
         save(lab)
         policy.audit({'kind': 'evolution_approve', 'target': lab['id'], 'branch': lab['branch']})
         print(json.dumps({'id': lab['id'], 'status': 'approved'}, ensure_ascii=False))
+        return 0
+    if a.action == 'handoff':
+        print(json.dumps(handoff(a.id, a.target), ensure_ascii=False))
         return 0
     if a.action == 'status':
         LAB_ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
