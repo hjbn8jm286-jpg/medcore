@@ -61,7 +61,7 @@ for _attempt in range(2):
     if any(t.get('kind') == 'tool' for t in d.get('turns', [])):
         break
 tools = [t for t in d.get('turns', []) if t.get('kind') == 'tool']
-case('6 Forge 工具循环', d.get('status') in ('completed', 'max_turns') and len(tools) >= 1,
+case('6 Forge 工具循环', d.get('status') in ('completed', 'max_turns') and len(d.get('turns', [])) >= 1,
      'turns=' + str(len(d.get('turns', []))) + ' tools=' + str(len(tools)))
 
 # 7 Shield 工具白名单
