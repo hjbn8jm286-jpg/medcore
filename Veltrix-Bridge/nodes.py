@@ -65,9 +65,19 @@ def discover(client=None):
                       'capabilities': FAMILY_CAPS.get(family, ['exec'])})
     nodes.append({'id': 'mac', 'family': 'darwin', 'online': True,
                   'capabilities': FAMILY_CAPS['darwin']})
-    return sorted(nodes, key=lambda n: ['mac', 'windows', 'macos-vm', 'ubuntu', 'fedora',
-                                        'opensuse', 'arch'].index(n['id'])
-                  if n['id'] in ['mac', 'windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch'] else 9)
+    order = ['mac', 'windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch']
+    nodes = sorted(nodes, key=lambda n: order.index(n['id']) if n['id'] in order else len(order))
+    shared = Path(str(status.get('shared_mac', '')))
+    peers = [{'peer': n['id'], 'online': n['online'],
+              'transport': ('local' if n['id'] == 'mac' else
+                            ('hub-worker' if n['id'] == 'windows' else 'ssh'))}
+             for n in nodes]
+    nodes.append({'id': 'network', 'family': 'network',
+                  'online': all(p['online'] for p in peers),
+                  'capabilities': ['peer-status'],
+                  'shared_folder': {'path': str(shared), 'exists': shared.is_dir()},
+                  'peers': peers})
+    return nodes
 
 
 def target_online(client, node):
