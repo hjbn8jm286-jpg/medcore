@@ -1,0 +1,6 @@
+VOS Native Kernel 0.1
+arch: aarch64
+bss: 00000000400002c0 .. 00000000400002c0
+stack_top: 00000000400402c0
+BOOT_OK
+qemu-system-aarch64: terminating on signal 15 from pid 279637 (timeout)
