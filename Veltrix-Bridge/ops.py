@@ -39,8 +39,9 @@ def _offline_nodes():
 def log_decision(state):
     """记录资源调度决策（仅在 level/并发变化时写一行）。"""
     DECISIONS.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
-    row = {'at': now(), 'level': state.get('level'), 'parallelism': state.get('parallelism'),
-           'reason': state.get('reason')}
+    inner = state.get('state') or state
+    row = {'at': now(), 'level': inner.get('level'), 'parallelism': inner.get('parallelism'),
+           'reason': inner.get('reason'), 'allow_new_tasks': state.get('allow_new_tasks')}
     previous = None
     if DECISIONS.is_file():
         try:
