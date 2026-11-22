@@ -64,6 +64,9 @@ def node_online(node_id):
 
 def register(name, node, command, gui=False):
     doc = load()
+    for key, existing in list(doc['apps'].items()):
+        if existing.get('name') == name:
+            del doc['apps'][key]
     app = {'id': uuid.uuid4().hex, 'name': name, 'node': node, 'command': command,
            'gui': bool(gui), 'created_at': now(), 'pid': None,
            'log': '/tmp/veltrix-app-' + name + '.log'}

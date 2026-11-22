@@ -19,7 +19,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path.home() / 'Veltrix-Workspace' / 'workspaces'
-SKIP = {'.git', '__pycache__', 'node_modules', '.build', '.swiftpm', '.DS_Store'}
+SKIP = {'.git', '__pycache__', 'node_modules', '.build', '.swiftpm', '.DS_Store', 'build'}
 
 
 def now():
@@ -115,7 +115,10 @@ def verify(pid, node, target=None):
     for line in (result.stdout or '').splitlines():
         parts = line.split()
         if len(parts) == 2 and parts[0].startswith(tuple('0123456789abcdef')):
-            remote[parts[1].lstrip('./')] = parts[0]
+            name = parts[1]
+            if name.startswith('./'):
+                name = name[2:]
+            remote[name] = parts[0]
     local = record.get('manifest', {})
     missing = sorted(set(local) - set(remote))
     extra = sorted(set(remote) - set(local))
