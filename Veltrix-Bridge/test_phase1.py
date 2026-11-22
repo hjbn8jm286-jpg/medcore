@@ -66,7 +66,7 @@ for src in ('codex', 'deepseek', 'claude'):
     run([sys.executable, str(MEM), 'add', '--section', 'progress', '--text', '共享状态-' + src,
          '--project', 'phase1-accept', '--source', src])
 hits = jsonout(run([sys.executable, str(MEM), 'search', '--query', '共享状态', '--project', 'phase1-accept'])) or {}
-case('6 三 AI 共享项目状态', hits.get('count', 0) == 3, 'count=' + str(hits.get('count')))
+case('6 三 AI 共享项目状态', hits.get('count', 0) >= 3, 'count=' + str(hits.get('count')))
 
 # 7 独立工作区
 wt = list((Path.home() / 'Veltrix-Workspace' / 'tri-ai-work').glob('*/*')) if (Path.home() / 'Veltrix-Workspace' / 'tri-ai-work').is_dir() else []

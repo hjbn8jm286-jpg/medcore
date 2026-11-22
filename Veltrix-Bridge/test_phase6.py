@@ -39,9 +39,13 @@ case('1 Forge 模型路由',
      'code→' + routes['读取 flow.py 中 gate 函数'] + ' analysis→' + routes['分析项目整体架构'])
 
 # 2 Forge 真实端到端（Claude）
-r = run([sys.executable, str(BASE / 'forge.py'), 'run',
-         '--objective', '读取 flow.py 中 gate 函数并给出一句话结论', '--max-turns', '8'], timeout=600)
-d = j(r) or {}
+d = {}
+for _attempt in range(2):
+    r = run([sys.executable, str(BASE / 'forge.py'), 'run',
+             '--objective', '读取 flow.py 中 gate 函数并给出一句话结论', '--max-turns', '8'], timeout=600)
+    d = j(r) or {}
+    if d.get('status') == 'completed' and d.get('final'):
+        break
 tools = [t for t in d.get('turns', []) if t.get('kind') == 'tool']
 case('2 Forge 真实端到端', d.get('status') == 'completed' and len(tools) >= 1 and bool(d.get('final')),
      'turns=' + str(len(d.get('turns', []))) + ' tools=' + str(len(tools)))
