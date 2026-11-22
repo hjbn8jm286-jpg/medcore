@@ -46,6 +46,9 @@ def snapshot(hub=None):
                 return remote
         except (OSError, ValueError, subprocess.SubprocessError):
             pass
+    feed = read_feed()
+    if feed:
+        return feed
     data = {}
     try:
         status = _run('pool.py', ['status'], timeout=60)
@@ -215,6 +218,9 @@ def main(argv=None):
     if a.action == 'status':
         print(json.dumps(snapshot(a.hub), ensure_ascii=False, indent=2))
         return 0
+    if a.action == 'push-status':
+        print(json.dumps(push_status(), ensure_ascii=False, indent=2))
+        return 0
     if a.action == 'web':
         web(a.port, a.hub)
         return 0
@@ -343,7 +349,7 @@ async function ls(path){
   document.getElementById('fview').classList.add('hide');
   const l=document.getElementById('flist'); l.innerHTML='';
   const up=document.createElement('div'); up.className='entry'; up.innerHTML='<span>..</span>';
-  up.onclick=()=>ls(d.path.replace(/\/[^\/]+$/,'')||d.path); l.appendChild(up);
+  up.onclick=()=>ls(d.path.split('/').slice(0,-1).join('/')||d.path); l.appendChild(up);
   d.entries.forEach(e=>{
     const row=document.createElement('div'); row.className='entry';
     row.innerHTML=`<span class="${e.dir?'dir':''}">${e.name}${e.dir?'/':''}</span><span class="dim">${e.dir?'':(e.size+' B')}</span>`;
@@ -377,6 +383,35 @@ pull();setInterval(pull,10000);
 ALLOWED_ROOTS = [Path.home() / 'Veltrix-Workspace',
                  Path.home() / 'Documents/ChatGPT/MedCore/Veltrix-Bridge',
                  Path('/tmp')]
+
+
+FEED_PATH = '/tmp/vos-status.json'
+
+
+def push_status(nodes=('ubuntu', 'fedora', 'opensuse', 'arch', 'macos-vm')):
+    """Mac 侧：把当前状态写到本地文件，再 scp 到各 VM（VM 无需能连 Mac）。"""
+    doc = snapshot()
+    doc['pushed_at'] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
+    local = Path('/tmp/veltrix-status.json')
+    local.write_text(json.dumps(doc, ensure_ascii=False), encoding='utf-8')
+    results = []
+    for node in nodes:
+        proc = subprocess.run(['scp', '-q', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8',
+                               str(local), node + ':' + FEED_PATH],
+                              capture_output=True, text=True, timeout=40)
+        results.append({'node': node, 'ok': proc.returncode == 0,
+                        'error': (proc.stderr or '')[:80] if proc.returncode else ''})
+    return {'pushed_at': doc['pushed_at'], 'results': results}
+
+
+def read_feed(path=FEED_PATH):
+    target = Path(path)
+    if not target.is_file():
+        return None
+    try:
+        return json.loads(target.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return None
 
 
 def app_list(limit=200):
