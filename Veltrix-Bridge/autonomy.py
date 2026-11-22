@@ -108,12 +108,32 @@ def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True, auto=Fals
             executed.append(entry)
     trace['steps'].append({'step': 'execute', 'results': executed})
 
-    # 6) Verify（真实复检）
-    recheck = ops.plan()
-    still_offline = recheck.get('offline') or []
-    trace['steps'].append({'step': 'verify', 'offline_after': still_offline,
-                           'ok': len(still_offline) == 0 and not planned.get('offline') or (
-                               len(still_offline) < len(planned.get('offline') or []))})
+    # 6) Verify（逐项真实检查，不靠计数）
+    checks = []
+    for node in (planned.get('offline') or []):
+        probe = phoenix.ping(node, 1, 0.2)
+        checks.append({'check': 'node_reachable', 'node': node,
+                       'ok': bool(probe.get('ok')),
+                       'evidence': (probe.get('attempts') or [{}])[0].get('detail', '')[:80]})
+    for entry in executed:
+        checks.append({'check': 'action_result', 'kind': entry.get('kind'),
+                       'node': entry.get('node'), 'ok': bool(entry.get('ok'))})
+    try:
+        backup = phoenix.verify('daily')
+        checks.append({'check': 'backup_integrity', 'ok': bool(backup.get('ok')),
+                       'evidence': {'files': backup.get('files'),
+                                    'corrupt': backup.get('corrupt')[:3]}})
+    except (OSError, ValueError) as exc:
+        checks.append({'check': 'backup_integrity', 'ok': False, 'evidence': str(exc)[:80]})
+    # 有 "node_reachable" 的就以它为准；否则看 backup
+    reachable_checks = [c for c in checks if c['check'] == 'node_reachable']
+    if reachable_checks:
+        verified = all(c['ok'] for c in reachable_checks)
+    else:
+        verified = all(c['ok'] for c in checks)
+    trace['steps'].append({'step': 'verify', 'checks': checks, 'ok': verified,
+                           'detail': '%d 项检查，%d 通过' % (len(checks), sum(1 for c in checks if c['ok']))})
+    still_offline = [c['node'] for c in reachable_checks if not c['ok']]
 
     # 7) Learn（写 Memory + 审计）
     summary = 'cycle %s：%d 个异常，批准 %d，执行 %d，剩余异常 %d' % (
