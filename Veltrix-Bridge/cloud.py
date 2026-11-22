@@ -29,6 +29,8 @@ PROVIDERS = {
     'gemini': {'env': ['GEMINI_API_KEY', 'GOOGLE_API_KEY'], 'kind': 'gemini', 'strength': ['多模态', '长上下文']},
     'api123': {'env': ['ANTHROPIC_BASE_URL'], 'kind': 'relay', 'base': 'https://api123.top',
                'strength': ['中转', 'Claude 兼容']},
+    'api123-2': {'env': ['ANTHROPIC_BASE_URL_2'], 'kind': 'relay-backup',
+                 'strength': ['备用中转', 'Claude 兼容']},
 }
 
 

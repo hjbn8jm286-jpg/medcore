@@ -26,6 +26,7 @@ TOOLS = ('read', 'glob', 'grep', 'search')
 PROMPT = """你是 VELTRIX Forge 执行代理。目标：{objective}
 
 严格遵守：每轮只输出一个 JSON 对象，禁止输出任何解释、推理、markdown 或多余文字。
+**不要重复已执行过的工具调用**；信息足够时立即输出 final，不要拖延。
 示例：
 {{"tool":"grep","args":{{"pattern":"gate"}}}}
 信息足够时：
@@ -72,13 +73,29 @@ def _clean(text):
 
 
 def _extract_json(text):
-    match = re.search(r'\{.*\}', text, re.S)
-    if not match:
-        return None
-    try:
-        return json.loads(match.group(0))
-    except ValueError:
-        return None
+    """提取有效 JSON：扫描所有花括号块，优先取最后一个含 tool/final 的对象（兼容推理文本）。"""
+    blocks = []
+    depth = 0
+    start = None
+    for index, char in enumerate(text or ''):
+        if char == '{':
+            if depth == 0:
+                start = index
+            depth += 1
+        elif char == '}' and depth > 0:
+            depth -= 1
+            if depth == 0 and start is not None:
+                blocks.append(text[start:index + 1])
+                start = None
+    parsed = []
+    for block in blocks:
+        try:
+            obj = json.loads(block)
+        except ValueError:
+            continue
+        if isinstance(obj, dict) and ('tool' in obj or 'final' in obj):
+            parsed.append(obj)
+    return parsed[-1] if parsed else None
 
 
 def run(objective, ai='claude', max_turns=6, timeout=120):

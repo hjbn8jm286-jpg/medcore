@@ -68,6 +68,17 @@ def discover(client=None):
     order = ['mac', 'windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch']
     nodes = sorted(nodes, key=lambda n: order.index(n['id']) if n['id'] in order else len(order))
     shared = Path(str(status.get('shared_mac', '')))
+    shared_probe = {'path': str(shared), 'exists': shared.is_dir(),
+                    'readable': False, 'writable': False}
+    if shared.is_dir():
+        probe = shared / '.veltrix-probe'
+        try:
+            probe.write_text('veltrix', encoding='utf-8')
+            shared_probe['writable'] = True
+            shared_probe['readable'] = probe.read_text(encoding='utf-8') == 'veltrix'
+            probe.unlink()
+        except OSError:
+            pass
     peers = [{'peer': n['id'], 'online': n['online'],
               'transport': ('local' if n['id'] == 'mac' else
                             ('hub-worker' if n['id'] == 'windows' else 'ssh'))}
@@ -75,7 +86,7 @@ def discover(client=None):
     nodes.append({'id': 'network', 'family': 'network',
                   'online': all(p['online'] for p in peers),
                   'capabilities': ['peer-status'],
-                  'shared_folder': {'path': str(shared), 'exists': shared.is_dir()},
+                  'shared_folder': shared_probe,
                   'peers': peers})
     return nodes
 
