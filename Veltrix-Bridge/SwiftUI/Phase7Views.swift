@@ -26,12 +26,29 @@ private struct ResUsage: Decodable {
     let sample: Int
 }
 
+private struct ResUsageDays: Decodable {
+    let by_day: [String: [String: Int]]
+}
+
+private struct ResReleaseItem: Decodable {
+    let item: String
+    let count: Int?
+    let value: String?
+    let hint: String
+}
+
+private struct ResRelease: Decodable {
+    let suggestions: [ResReleaseItem]
+}
+
 private struct ResSnapshot: Decodable {
     let memory: ResState
     let swap: ResSwap
     let disk: ResDisk
     let vms: ResVMs
     let ai_usage: ResUsage
+    let usage_by_day: ResUsageDays
+    let release: ResRelease
 }
 
 struct ResourcesView: View {
@@ -67,6 +84,35 @@ struct ResourcesView: View {
                         HStack {
                             Text(key).frame(width: 90, alignment: .leading)
                             Text(String(s.ai_usage.by_provider[key] ?? 0)).bold()
+                        }
+                    }
+                    Divider()
+                    Text("近 7 天用量（按日）").font(.headline)
+                    ForEach(s.usage_by_day.by_day.keys.sorted(), id: \.self) { day in
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(day).font(.caption).foregroundStyle(.secondary)
+                            ForEach((s.usage_by_day.by_day[day] ?? [:]).keys.sorted(), id: \.self) { provider in
+                                HStack {
+                                    Text(provider).frame(width: 90, alignment: .leading).font(.caption)
+                                    Text(String(s.usage_by_day.by_day[day]?[provider] ?? 0)).font(.caption.bold())
+                                }
+                            }
+                        }
+                    }
+                    Divider()
+                    Text("可释放资源建议").font(.headline)
+                    if s.release.suggestions.isEmpty {
+                        Text("暂无建议").font(.caption).foregroundStyle(.secondary)
+                    } else {
+                        ForEach(Array(s.release.suggestions.enumerated()), id: \.offset) { _, item in
+                            VStack(alignment: .leading, spacing: 2) {
+                                HStack {
+                                    Text(item.item).bold().font(.caption)
+                                    if let count = item.count { Text("×\(count)").font(.caption2) }
+                                    if let value = item.value { Text(value).font(.caption2) }
+                                }
+                                Text(item.hint).font(.caption2).foregroundStyle(.secondary)
+                            }
                         }
                     }
                 }

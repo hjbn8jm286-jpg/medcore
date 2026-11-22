@@ -22,6 +22,7 @@ TESTS = [
     ('Phase 5 通道加固', 'test_phase5.py'),
     ('Phase 6 全系统整合', 'test_phase6.py'),
     ('Phase 7 资源与配额', 'test_phase7.py'),
+    ('Phase 8 配额与调度', 'test_phase8.py'),
 ]
 
 

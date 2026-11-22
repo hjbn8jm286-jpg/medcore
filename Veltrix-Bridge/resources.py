@@ -77,6 +77,51 @@ def ai_usage(limit=500):
     return {'by_provider': counts, 'sample': len([p for p in TASKS.glob('*.json')][:limit]) if TASKS.is_dir() else 0}
 
 
+def usage_by_day(days=7):
+    """按日聚合 AI 调用：{day: {provider: count}}。"""
+    from datetime import datetime, timedelta, timezone
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()[:10]
+    buckets = {}
+    if TASKS.is_dir():
+        for path in TASKS.glob('*.json'):
+            try:
+                data = json.loads(path.read_text(encoding='utf-8'))
+            except (OSError, ValueError):
+                continue
+            stamp = (data.get('finished_at') or data.get('started_at')
+                     or data.get('created_at') or '')[:10]
+            if not stamp or stamp < cutoff:
+                continue
+            provider = data.get('provider') or data.get('requested_provider') or 'unknown'
+            buckets.setdefault(stamp, {})
+            buckets[stamp][provider] = buckets[stamp].get(provider, 0) + 1
+    return {'days': days, 'since': cutoff, 'by_day': dict(sorted(buckets.items()))}
+
+
+def release():
+    """可释放资源建议：清理隔离工作区、旧任务记录，以及 swap 偏高的提示。"""
+    suggestions = []
+    worktree_root = Path.home() / 'Veltrix-Workspace' / 'tri-ai-work'
+    if worktree_root.is_dir():
+        items = [d for d in worktree_root.glob('*/*') if d.is_dir()]
+        if items:
+            suggestions.append({'item': '隔离工作区', 'count': len(items),
+                                'path': str(worktree_root),
+                                'hint': '删除旧的 tri-ai-work 目录可释放磁盘（不影响已提交代码）'})
+    if TASKS.is_dir():
+        files = list(TASKS.glob('*.json'))
+        if len(files) > 200:
+            suggestions.append({'item': '旧任务记录', 'count': len(files),
+                                'path': str(TASKS),
+                                'hint': '保留最近 200 条，其余可归档'})
+    swap_info = swap()
+    if (swap_info.get('used_percent') or 0) > 50:
+        suggestions.append({'item': 'swap 偏高',
+                            'value': str(swap_info.get('used_percent')) + '%',
+                            'hint': '可关闭闲置 VM（UTM 里逐台停止）以释放内存'})
+    return {'suggestions': suggestions, 'count': len(suggestions)}
+
+
 def pressure():
     free = memory_free()
     swap_info = swap()
@@ -117,14 +162,16 @@ def gate():
 
 def snapshot():
     return {'memory': pressure(), 'swap': swap(), 'disk': disk(), 'vms': vms(),
-            'ai_usage': ai_usage()}
+            'ai_usage': ai_usage(), 'usage_by_day': usage_by_day(7), 'release': release()}
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
-    for action in ('pressure', 'gate', 'snapshot', 'usage'):
+    for action in ('pressure', 'gate', 'snapshot', 'usage', 'release'):
         sub.add_parser(action)
+    usage_p = sub.add_parser('usage-days')
+    usage_p.add_argument('--days', type=int, default=7)
     a = parser.parse_args(argv)
     if a.action == 'pressure':
         print(json.dumps(pressure(), ensure_ascii=False, indent=2))
@@ -137,6 +184,12 @@ def main(argv=None):
         return 0
     if a.action == 'usage':
         print(json.dumps(ai_usage(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'usage-days':
+        print(json.dumps(usage_by_day(a.days), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'release':
+        print(json.dumps(release(), ensure_ascii=False, indent=2))
         return 0
 
 

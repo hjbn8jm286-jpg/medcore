@@ -103,6 +103,12 @@ def build_continuity_plan(objective, files, timeout):
 # --------------------------------------------------------------------------- #
 class Scheduler:
     def __init__(self, parallelism=2):
+        # 接入内存压力：swap/free 紧张时自动降并发
+        try:
+            import resources
+            parallelism = min(parallelism, resources.gate()['parallelism'])
+        except (ImportError, OSError, ValueError):
+            pass
         self.parallelism = max(1, min(parallelism, 3))
 
     def run_plan(self, plan, timeout, project=None):
