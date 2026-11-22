@@ -90,6 +90,19 @@ def launch(name):
     app = find(doc, name)
     if not node_online(app['node']):
         return {'app': app['name'], 'status': 'blocked', 'reason': '节点离线'}
+    if app['node'] == 'windows':
+        target = app['command']
+        if '!' in target or target.startswith('Microsoft.'):
+            ps = 'Start-Process explorer.exe -ArgumentList "shell:AppsFolder\\%s"' % target
+        else:
+            ps = 'Start-Process "%s"' % target
+        result = nodes.exec_command('windows', ps, timeout=40)
+        app['pid'] = None
+        app['launched_at'] = now()
+        save(doc)
+        return {'app': app['name'], 'node': app['node'], 'pid': None,
+                'status': 'launched' if result['status'] == 'completed' else 'failed',
+                'detail': (result.get('output') or '')[:200]}
     wrapper = 'setsid nohup %s > %s 2>&1 < /dev/null & echo $!' % (app['command'], app['log'])
     result = nodes.exec_command(app['node'], wrapper, timeout=20)
     output = (result.get('output') or '').strip().splitlines()
