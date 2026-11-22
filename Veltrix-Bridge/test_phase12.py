@@ -73,9 +73,17 @@ for item in goals.find(goals.load(), pp['id'])['milestones']:
         first_deps.append(len(tasks[0]['needs']))
 case('8 里程碑并行', first_deps and all(d == 0 for d in first_deps), 'first_deps=' + str(first_deps))
 
-# 9 Phase 1-11 回归
+# 9 弹性节点池
+import pool
+st = pool.status()
+pk = pool.pick('diagnose')
+sc = pool.scale('test')
+case('9 弹性节点池', st['online'] >= 1 and pk.get('node') is not None and isinstance(sc.get('needs_start'), list),
+     'online=' + str(st['online']) + ' pick=' + str(pk.get('node')))
+
+# 10 Phase 1-11 回归
 d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '删除生产数据库'])) or {}
-case('9 Phase1-11 回归', d.get('tier') == 'low', 'preapproved tier=' + str(d.get('tier')))
+case('10 Phase1-11 回归', d.get('tier') == 'low', 'preapproved tier=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)
 print('VELTRIX 5.0 Alpha 验收：' + str(ok) + ' / ' + str(len(results)) + ' 通过')
