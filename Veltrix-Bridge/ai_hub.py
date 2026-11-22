@@ -51,7 +51,10 @@ def read_credential(ref):
         for line in CRED_FILE.read_text(encoding='utf-8').splitlines():
             match = pattern.match(line)
             if match and match.group(1):
-                return match.group(1)
+                value = match.group(1).strip()
+                if len(value) >= 2 and value[0] == value[-1] and value[0] in ('"', "'"):
+                    value = value[1:-1]
+                return value
     return None
 
 
@@ -287,6 +290,9 @@ class ClaudeAdapter(Provider):
         base = task.get('relay_base') or read_credential('ANTHROPIC_BASE_URL')
         if base:
             env['ANTHROPIC_BASE_URL'] = base
+        model = read_credential('ANTHROPIC_MODEL')
+        if model and '--model' in args:
+            args[args.index('--model') + 1] = model
         return args, env, None
 
 
