@@ -88,10 +88,33 @@ def _remote_hash_cmd():
     return "find . -type f -exec shasum -a 256 {} \\; 2>/dev/null || find . -type f -exec sha256sum {} \\;"
 
 
-def sync(pid, node, target=None):
+def _has_rsync(node):
+    if not shutil.which('rsync'):
+        return False
+    try:
+        result = subprocess.run(['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', node,
+                                 'command -v rsync'], capture_output=True, text=True, timeout=20)
+        return result.returncode == 0 and 'rsync' in (result.stdout or '')
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def sync(pid, node, target=None, mode='auto'):
+    """同步工作区：优先 rsync 增量，失败回退 tar 全量。"""
     record = json.loads(_pid_path(pid).read_text(encoding='utf-8'))
     source = record['path']
     remote_dir = target or ('/tmp/veltrix-ws-' + record['id'][:8])
+    if mode in ('auto', 'rsync') and _has_rsync(node):
+        mk = subprocess.run(['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10', node,
+                             'mkdir -p ' + remote_dir], capture_output=True, text=True, timeout=30)
+        if mk.returncode == 0:
+            rsync = subprocess.run(['rsync', '-az', '--delete',
+                                    '-e', 'ssh -o BatchMode=yes -o ConnectTimeout=10',
+                                    source + '/', node + ':' + remote_dir + '/'],
+                                   capture_output=True, text=True, timeout=600)
+            if rsync.returncode == 0:
+                return {'id': record['id'], 'node': node, 'target': remote_dir,
+                        'status': 'completed', 'mode': 'rsync', 'error': ''}
     archive = subprocess.run(['tar', '-C', source, '-czf', '-',
                               '--exclude=.git', '--exclude=__pycache__', '.'],
                              capture_output=True, timeout=180)
@@ -102,6 +125,7 @@ def sync(pid, node, target=None):
                             input=archive.stdout, capture_output=True, timeout=300)
     return {'id': record['id'], 'node': node, 'target': remote_dir,
             'status': 'completed' if result.returncode == 0 else 'failed',
+            'mode': 'tar',
             'error': result.stderr.decode('utf-8', 'ignore')[-300:] if result.returncode else ''}
 
 

@@ -245,6 +245,20 @@ def approvals(doc):
     return rows
 
 
+def auto_retry(doc, task_id, maximum=3):
+    """按错误分类决定是否自动重试：只有可恢复错误才重试。"""
+    import compat
+    task = doc['tasks'][find_task(doc, task_id)]
+    if task['state'] != 'FAILED':
+        return {'retried': False, 'reason': '非 FAILED 状态'}
+    kind = compat.classify((task.get('output') or '') + '\n' + (task.get('error') or ''), 'failed')
+    retryable = kind in (None, 'other_error')
+    if not retryable:
+        return {'retried': False, 'reason': '不可重试：' + str(kind)}
+    task = retry(doc, task_id, maximum)
+    return {'retried': True, 'kind': kind, 'state': task['state'], 'attempts': task['attempts']}
+
+
 def context(doc, task_id):
     """任务恢复上下文：调用 search.py context（符号/文件/记忆）。"""
     task = doc['tasks'][find_task(doc, task_id)]
@@ -317,6 +331,9 @@ def main(argv=None):
     run_p.add_argument('--rollback')
     run_p.add_argument('--resources-ok', action='store_true')
     run_p.add_argument('--timeout', type=int, default=120)
+    ar = sub.add_parser('auto-retry')
+    ar.add_argument('--id', required=True)
+    ar.add_argument('--max', type=int, default=3)
     ctx_p = sub.add_parser('context')
     ctx_p.add_argument('--id', required=True)
     plan_p = sub.add_parser('plan')
@@ -407,6 +424,11 @@ def main(argv=None):
                           'planned': result['planned'], 'plan': result.get('plan'),
                           'returncode': result.get('returncode')}, ensure_ascii=False))
         return 0 if result.get('planned') else 1
+    if a.action == 'auto-retry':
+        result = auto_retry(doc, a.id, a.max)
+        save(doc)
+        print(json.dumps(result, ensure_ascii=False))
+        return 0
     if a.action == 'context':
         print(json.dumps(context(doc, a.id), ensure_ascii=False, indent=2))
         return 0
