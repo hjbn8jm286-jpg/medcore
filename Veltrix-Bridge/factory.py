@@ -154,6 +154,36 @@ def _run(name, command, nodes_list=None, timeout=180):
     return results
 
 
+def collab(name, requirement, implement_ai='deepseek', review_ai='claude', timeout=240):
+    """三 AI 分工：实现 → 独立审查 → 修复 → 构建测试。记录每个 AI 的真实分工。"""
+    stages = []
+    result = new(name, requirement, implement_ai, timeout)
+    stages.append({'stage': 'implement', 'ai': implement_ai, 'ok': result['ok'],
+                   'provider': result.get('provider'), 'detail': result.get('error') or 'generated'})
+    if not result['ok']:
+        return {'ok': False, 'name': name, 'stages': stages}
+    sources = {path.name: path.read_text(encoding='utf-8')
+               for path in sorted((ROOT / name).glob('*.py'))}
+    review = ai_hub.new_adapter_task(review_ai,
+        '请审查以下 Python 项目源码，指出真实缺陷（不要泛泛而谈）。输出 JSON：'
+        '{"issues": ["..."], "files": {"文件名": "修正后的完整内容"}}；若无问题 files 为空对象。\n'
+        + json.dumps(sources, ensure_ascii=False), [], mode='read-only', timeout=timeout)
+    reviewed = ai_hub.run_adapter_task(review)
+    files = _extract_files(reviewed.get('output') or '')
+    fixed = False
+    if files:
+        for filename, content in files.items():
+            if filename.endswith('.py'):
+                (ROOT / name / filename).write_text(content, encoding='utf-8')
+                fixed = True
+    stages.append({'stage': 'review', 'ai': review_ai, 'ok': reviewed.get('status') == 'completed',
+                   'provider': reviewed.get('provider'), 'fixed': fixed})
+    tested = test(name)
+    stages.append({'stage': 'test', 'passed': tested['passed'], 'total': tested['total']})
+    return {'ok': tested['passed'] == tested['total'], 'name': name, 'stages': stages,
+            'review_excerpt': (reviewed.get('output') or '')[:300]}
+
+
 def build(name):
     rows = _run(name, 'python3 -m py_compile main.py && python3 main.py 3')
     return {'name': name, 'action': 'build',
@@ -211,6 +241,11 @@ def main(argv=None):
     for action in ('build', 'test'):
         p = sub.add_parser(action)
         p.add_argument('--name', required=True)
+    co = sub.add_parser('collab')
+    co.add_argument('--name', required=True)
+    co.add_argument('--requirement', required=True)
+    co.add_argument('--implement-ai', default='deepseek')
+    co.add_argument('--review-ai', default='claude')
     arc = sub.add_parser('archive')
     arc.add_argument('--name', required=True)
     arc.add_argument('--version', default='0.1.0')
@@ -224,6 +259,10 @@ def main(argv=None):
         return 0
     if a.action == 'test':
         print(json.dumps(test(a.name), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'collab':
+        print(json.dumps(collab(a.name, a.requirement, a.implement_ai, a.review_ai),
+                         ensure_ascii=False, indent=2))
         return 0
     if a.action == 'archive':
         print(json.dumps(archive(a.name, a.version), ensure_ascii=False, indent=2))
