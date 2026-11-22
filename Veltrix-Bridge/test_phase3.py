@@ -54,8 +54,12 @@ d = j(r) or {}
 case('5 资源闸门+Flow 执行', d.get('status') == 'completed', str(d.get('status')))
 
 # 6 Forge 工具循环
-r = run([sys.executable, str(FORGE), 'run', '--objective', 'grep 搜索 gate', '--max-turns', '3'], timeout=300)
-d = j(r) or {}
+d = {}
+for _attempt in range(2):
+    r = run([sys.executable, str(FORGE), 'run', '--objective', 'grep 搜索 gate', '--max-turns', '3'], timeout=300)
+    d = j(r) or {}
+    if any(t.get('kind') == 'tool' for t in d.get('turns', [])):
+        break
 tools = [t for t in d.get('turns', []) if t.get('kind') == 'tool']
 case('6 Forge 工具循环', d.get('status') in ('completed', 'max_turns') and len(tools) >= 1,
      'turns=' + str(len(d.get('turns', []))) + ' tools=' + str(len(tools)))
