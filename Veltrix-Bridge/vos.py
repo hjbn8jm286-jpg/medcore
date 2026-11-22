@@ -210,9 +210,13 @@ def main(argv=None):
     parser.add_argument('action', nargs='?', default='run')
     parser.add_argument('--once', action='store_true')
     parser.add_argument('--hub', help='中心节点 ssh 别名（非本机运行时指定，如 mac）')
+    parser.add_argument('--port', type=int, default=8800)
     a = parser.parse_args(argv)
     if a.action == 'status':
         print(json.dumps(snapshot(a.hub), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'web':
+        web(a.port, a.hub)
         return 0
     if a.action == 'run':
         if a.once:
@@ -226,6 +230,103 @@ def main(argv=None):
         return 0
     print('未知动作：' + a.action, file=sys.stderr)
     return 2
+
+
+
+
+PAGE = """<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOS 6.0</title>
+<style>
+:root{--bg:#0b0f14;--fg:#d7e3ee;--dim:#5b6b7a;--ok:#3ddc97;--bad:#ff5c5c;--acc:#4aa8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;padding:18px;max-width:720px;margin:0 auto}
+h1{font-size:15px;letter-spacing:.18em;color:var(--acc);margin:0 0 14px}
+.card{border:1px solid #1d2733;border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;padding:5px 0}
+.k{color:var(--dim)}.ok{color:var(--ok)}.bad{color:var(--bad)}.dim{color:var(--dim)}
+input{width:100%;background:#111823;border:1px solid #1d2733;color:var(--fg);
+padding:10px;border-radius:8px;font:inherit;margin-top:8px}
+pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;margin:8px 0 0}
+</style></head><body>
+<h1>VOS 6.0 · VELTRIX</h1>
+<div class="card" id="status"><div class="dim">加载中…</div></div>
+<div class="card">
+  <div class="k">命令</div>
+  <input id="cmd" placeholder="status / cycle / backup / monitor / medcore / help">
+  <pre id="out"></pre>
+</div>
+<script>
+const s=document.getElementById('status'),o=document.getElementById('out');
+async function pull(){
+  try{
+    const r=await fetch('/api/status');const d=await r.json();
+    const n=d.nodes||{},ai=d.ai||{},b=d.backup||{},a=d.autonomy||{};
+    const dot=(v)=>v===true?'<span class=ok>●</span>':(v===false?'<span class=bad>●</span>':'<span class=dim>●</span>');
+    s.innerHTML=`<div class="row"><span class="k">节点</span><span>${dot(n.online===n.total&&n.online!=null)} ${n.online??'?'} / ${n.total??'?'}</span></div>
+    <div class="row"><span class="k">Codex</span><span>${dot(ai.codex)}</span></div>
+    <div class="row"><span class="k">DeepSeek</span><span>${dot(ai.deepseek)}</span></div>
+    <div class="row"><span class="k">Claude</span><span>${dot(ai.claude)}</span></div>
+    <div class="row"><span class="k">备份</span><span>${b.ok?'<span class=ok>✓</span> '+(b.files??'')+' 文件':'<span class=bad>✗</span>'}</span></div>
+    <div class="row"><span class="k">闭环</span><span>${a.cycles??'?'} 轮</span></div>`;
+  }catch(e){s.innerHTML='<div class="bad">无法连接</div>'}
+}
+document.getElementById('cmd').addEventListener('keydown',async e=>{
+  if(e.key!=='Enter')return;
+  const cmd=e.target.value.trim();if(!cmd)return;e.target.value='';
+  o.textContent='执行 '+cmd+' …';
+  try{const r=await fetch('/api/command',{method:'POST',body:JSON.stringify({cmd})});
+  const d=await r.json();o.textContent=JSON.stringify(d.result||d,null,2).slice(0,3000);}
+  catch(err){o.textContent='失败: '+err}
+  pull();
+});
+pull();setInterval(pull,10000);
+</script></body></html>"""
+
+
+def web(port=8800, hub=None):
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+    import threading
+    state = {'snapshot': snapshot(hub)}
+
+    class Handler(BaseHTTPRequestHandler):
+        def log_message(self, *args):
+            pass
+
+        def _send(self, code, body, ctype='application/json; charset=utf-8'):
+            data = body.encode('utf-8')
+            self.send_response(code)
+            self.send_header('Content-Type', ctype)
+            self.send_header('Content-Length', str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+
+        def do_GET(self):
+            if self.path.startswith('/api/status'):
+                state['snapshot'] = snapshot(hub)
+                self._send(200, json.dumps(state['snapshot'], ensure_ascii=False))
+            elif self.path in ('/', '/index.html'):
+                self._send(200, PAGE, 'text/html; charset=utf-8')
+            else:
+                self._send(404, '{"error":"not found"}')
+
+        def do_POST(self):
+            if not self.path.startswith('/api/command'):
+                self._send(404, '{"error":"not found"}')
+                return
+            length = int(self.headers.get('Content-Length') or 0)
+            try:
+                payload = json.loads(self.rfile.read(length) or b'{}')
+                cmd = payload.get('cmd') or ''
+            except ValueError:
+                cmd = ''
+            result, _ = command(cmd)
+            self._send(200, json.dumps({'cmd': cmd, 'result': result}, ensure_ascii=False))
+
+    server = HTTPServer(('127.0.0.1', port), Handler)
+    print('VOS web -> http://127.0.0.1:%d' % port)
+    threading.Timer(1.0, lambda: None).start()
+    server.serve_forever()
 
 
 if __name__ == '__main__':
