@@ -19,6 +19,7 @@ import nodes
 import phoenix
 
 STORE = Path.home() / 'Veltrix-Workspace' / 'ops'
+DECISIONS = Path.home() / 'Veltrix-Workspace' / 'logs' / 'resources-decisions.jsonl'
 NODES = ('mac', 'windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
 
 
@@ -35,11 +36,35 @@ def _offline_nodes():
     return offline
 
 
+def log_decision(state):
+    """记录资源调度决策（仅在 level/并发变化时写一行）。"""
+    DECISIONS.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+    row = {'at': now(), 'level': state.get('level'), 'parallelism': state.get('parallelism'),
+           'reason': state.get('reason')}
+    previous = None
+    if DECISIONS.is_file():
+        try:
+            lines = DECISIONS.read_text(encoding='utf-8').strip().splitlines()
+            if lines:
+                previous = json.loads(lines[-1])
+        except (OSError, ValueError):
+            previous = None
+    if previous and previous.get('level') == row['level'] and \
+            previous.get('parallelism') == row['parallelism']:
+        return {'logged': False, 'note': '无变化'}
+    with DECISIONS.open('a', encoding='utf-8') as handle:
+        handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+    return {'logged': True, 'row': row}
+
+
 def plan(simulate=None):
     """只读监测，产出维护任务清单；每项标注风险等级。"""
     tasks = []
     try:
         health = phoenix.monitor()
+        res = health.get('resources') or {}
+        if res:
+            log_decision(res)
     except (OSError, ValueError) as exc:
         health = {'error': str(exc)[:120]}
     offline = _offline_nodes()
@@ -106,6 +131,32 @@ def ai_plan(ai='claude', timeout=120):
     return {'provider': result.get('provider'), 'status': result.get('status'),
             'accepted': accepted, 'rejected': rejected,
             'rule_tasks': snapshot['tasks'], 'offline': snapshot['offline']}
+
+
+def watch(interval=20, duration=180):
+    """事件驱动：按间隔检测状态变化，只在变化时记录（不做高频全量轮询）。"""
+    import time as _t
+    events = []
+    previous = None
+    deadline = _t.time() + duration
+    while _t.time() < deadline:
+        try:
+            state = phoenix.monitor()
+            current = tuple(sorted(n['node'] for n in state.get('nodes', {}).get('nodes', [])
+                                   if not n.get('online', True))) if isinstance(
+                state.get('nodes'), dict) else None
+            if current is None:
+                current = tuple(phoenix.monitor().get('offline', []))
+        except (OSError, ValueError):
+            current = ('error',)
+        if previous is not None and current != previous:
+            event = {'at': now(), 'kind': 'state_change', 'from': list(previous), 'to': list(current)}
+            events.append(event)
+            _record({**event, 'ok': True, 'evidence': 'watch'})
+        previous = current
+        _t.sleep(interval)
+    return {'duration': duration, 'interval': interval, 'events': events,
+            'note': '只在状态变化时记录，未变化不写日志'}
 
 
 def _record(entry):
@@ -177,6 +228,9 @@ def main(argv=None):
     ru.add_argument('--apply', action='store_true')
     ru.add_argument('--simulate')
     ru.add_argument('--ai', action='store_true')
+    w = sub.add_parser('watch')
+    w.add_argument('--interval', type=int, default=20)
+    w.add_argument('--duration', type=int, default=180)
     pl = sub.add_parser('ai-plan')
     pl.add_argument('--ai', default='claude')
     pl = sub.add_parser('plan2')
@@ -185,6 +239,9 @@ def main(argv=None):
     a = parser.parse_args(argv)
     if a.action == 'plan':
         print(json.dumps(plan(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'watch':
+        print(json.dumps(watch(a.interval, a.duration), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'ai-plan':
         print(json.dumps(ai_plan(a.ai), ensure_ascii=False, indent=2))
