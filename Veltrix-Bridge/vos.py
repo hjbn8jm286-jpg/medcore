@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""VOS Shell —— VELTRIX 的操作系统外壳（终端 UI，零依赖，可在任意 Linux/macOS 运行）。
+
+  vos                 # 启动面板
+  vos --once          # 只渲染一次（测试用）
+  vos status          # 纯文本状态
+
+设计：这是「认知层」的入口，不是内核。显示七系统、三 AI、任务、备份的真实状态，
+按 `:` 进入命令模式，命令会被路由到对应的 Python 模块。
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+PY = sys.executable or 'python3'
+NODES = ('mac', 'windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
+
+# ANSI
+def c(code, text):
+    return '\033[%sm%s\033[0m' % (code, text)
+
+
+def _run(script, args, timeout=120):
+    try:
+        result = subprocess.run([PY, str(BASE / script)] + args,
+                                capture_output=True, text=True, timeout=timeout)
+        return json.loads(result.stdout or '{}')
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return {}
+
+
+def snapshot(hub=None):
+    """拉取四块真实状态；hub 指定时从中心节点（Mac）取，保证跨设备一致。"""
+    if hub:
+        try:
+            result = subprocess.run(['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', hub,
+                                     '%s %s status' % (PY, str(BASE / 'vos.py'))],
+                                    capture_output=True, text=True, timeout=60)
+            remote = json.loads(result.stdout or '{}')
+            if remote:
+                return remote
+        except (OSError, ValueError, subprocess.SubprocessError):
+            pass
+    data = {}
+    try:
+        status = _run('pool.py', ['status'], timeout=60)
+        data['nodes'] = {'online': status.get('online'), 'total': status.get('total')}
+    except Exception:
+        data['nodes'] = {}
+    try:
+        probe = Path.home() / '.dsh' / 'ai-probe.json'
+        cache = json.loads(probe.read_text(encoding='utf-8')) if probe.is_file() else {}
+        data['ai'] = {name: cache.get(name, {}).get('usable') for name in ('codex', 'deepseek', 'claude')}
+    except Exception:
+        data['ai'] = {}
+    try:
+        verify = _run('phoenix.py', ['verify', '--tag', 'daily'], timeout=60)
+        data['backup'] = {'ok': verify.get('ok'), 'files': verify.get('files')}
+    except Exception:
+        data['backup'] = {}
+    try:
+        cycles = _run('autonomy.py', ['status'], timeout=30)
+        data['autonomy'] = {'cycles': cycles.get('cycles')}
+    except Exception:
+        data['autonomy'] = {}
+    return data
+
+
+def render(data, width=72):
+    lines = []
+    title = ' VOS 6.0 · VELTRIX Cognitive OS '
+    lines.append(c('1;36', '╔' + '═' * (width - 2) + '╗'))
+    lines.append(c('1;36', '║') + c('1;37', title.center(width - 2)) + c('1;36', '║'))
+    lines.append(c('1;36', '╠' + '═' * (width - 2) + '╣'))
+
+    nodes = data.get('nodes') or {}
+    online, total = nodes.get('online'), nodes.get('total')
+    if online is None:
+        node_line = ' 节点   ?'
+    else:
+        mark = c('32', '●') if online == total else c('33', '◐')
+        node_line = ' 节点   %s %s / %s 在线' % (mark, online, total)
+    lines.append(_row(node_line, width))
+
+    ai = data.get('ai') or {}
+    parts = []
+    for name in ('codex', 'deepseek', 'claude'):
+        usable = ai.get(name)
+        if usable is True:
+            parts.append(c('32', name + ' ✓'))
+        elif usable is False:
+            parts.append(c('31', name + ' ✗'))
+        else:
+            parts.append(c('90', name + ' ?'))
+    lines.append(_row(' 三 AI  ' + '   '.join(parts), width))
+
+    backup = data.get('backup') or {}
+    if backup.get('ok') is True:
+        b_line = ' 备份   %s %s 文件' % (c('32', '✓'), backup.get('files'))
+    elif backup.get('ok') is False:
+        b_line = ' 备份   %s 校验失败' % c('31', '✗')
+    else:
+        b_line = ' 备份   ' + c('90', '未知')
+    lines.append(_row(b_line, width))
+
+    auto = data.get('autonomy') or {}
+    lines.append(_row(' 闭环   %s 轮已完成' % c('36', str(auto.get('cycles', '?'))), width))
+
+    lines.append(c('1;36', '╠' + '═' * (width - 2) + '╣'))
+    lines.append(_row(c('90', ' : 命令   q 退出   r 刷新'), width))
+    lines.append(c('1;36', '╚' + '═' * (width - 2) + '╝'))
+    return '\n'.join(lines)
+
+
+def _row(text, width):
+    # 粗略按可见宽度补齐（忽略 ANSI 序列）
+    import re
+    visible = re.sub(r'\033\[[0-9;]*m', '', text)
+    pad = max(0, width - 2 - len(visible))
+    return c('1;36', '║') + text + ' ' * pad + c('1;36', '║')
+
+
+def command(line):
+    """命令路由：用户输入 -> 对应模块。返回 (输出, 是否退出)。"""
+    parts = line.strip().split()
+    if not parts:
+        return '', False
+    cmd = parts[0].lower()
+    if cmd in ('q', 'quit', 'exit'):
+        return '', True
+    routes = {
+        'status': ('pool.py', ['status']),
+        'cycle': ('autonomy.py', ['cycle', '--auto']),
+        'backup': ('phoenix.py', ['backup', '--tag', 'daily']),
+        'verify': ('phoenix.py', ['verify', '--tag', 'daily']),
+        'monitor': ('phoenix.py', ['monitor']),
+        'modules': ('modules.py', ['list']),
+        'medcore': ('medcore.py', ['stats']),
+        'help': (None, None),
+    }
+    if cmd == 'help':
+        return ('命令: status / cycle / backup / verify / monitor / modules / medcore / q', False)
+    if cmd not in routes:
+        return ('未知命令: ' + cmd + '（输入 help 看列表）', False)
+    script, args = routes[cmd]
+    out = _run(script, args, timeout=240)
+    if not out:
+        return ('命令执行失败或无输出', False)
+    text = json.dumps(out, ensure_ascii=False, indent=2)
+    return (text[:1400], False)
+
+
+def interactive():
+    import curses
+    def loop(stdscr):
+        curses.curs_set(0)
+        stdscr.nodelay(True)
+        data = snapshot()
+        buf = ''
+        message = ''
+        last = 0
+        while True:
+            stdscr.erase()
+            height, width = stdscr.getmaxyx()
+            art = render(data, min(width - 1, 72))
+            for index, line in enumerate(art.splitlines()):
+                if index < height - 4:
+                    stdscr.addstr(index, 0, line[:width - 1])
+            prompt = 'vos> ' + buf
+            stdscr.addstr(height - 2, 0, prompt[:width - 1])
+            if message:
+                stdscr.addstr(height - 1, 0, message.splitlines()[0][:width - 1])
+            stdscr.refresh()
+            key = stdscr.getch()
+            if key == -1:
+                time.sleep(0.05)
+                if time.time() - last > 15:
+                    data = snapshot()
+                    last = time.time()
+                continue
+            if key in (ord('q'), 27):
+                break
+            if key == ord('r'):
+                data = snapshot()
+                message = '已刷新'
+                continue
+            if key in (curses.KEY_ENTER, 10, 13):
+                if buf.strip():
+                    message, quit_now = command(buf)
+                    buf = ''
+                    if quit_now:
+                        break
+                    data = snapshot()
+                continue
+            if key in (curses.KEY_BACKSPACE, 127, 8):
+                buf = buf[:-1]
+                continue
+            if 32 <= key <= 126:
+                buf += chr(key)
+    curses.wrapper(loop)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('action', nargs='?', default='run')
+    parser.add_argument('--once', action='store_true')
+    parser.add_argument('--hub', help='中心节点 ssh 别名（非本机运行时指定，如 mac）')
+    a = parser.parse_args(argv)
+    if a.action == 'status':
+        print(json.dumps(snapshot(a.hub), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'run':
+        if a.once:
+            print(render(snapshot(a.hub)))
+            return 0
+        try:
+            interactive()
+        except Exception as exc:
+            print('交互模式失败：%s（回退到单次渲染）' % exc, file=sys.stderr)
+            print(render(snapshot(a.hub)))
+        return 0
+    print('未知动作：' + a.action, file=sys.stderr)
+    return 2
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
