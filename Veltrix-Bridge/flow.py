@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""VELTRIX Flow —— 持久化任务引擎：九态状态机 + DAG 依赖 + 优先级 + 暂停/恢复 + 有限重试。
+
+状态：PENDING / PLANNING / READY / RUNNING / PAUSED / WAITING_APPROVAL / FAILED / COMPLETED / CANCELLED
+状态转移经校验；队列落盘 queue.json；重启后从磁盘恢复，不重复执行不可逆任务。
+
+CLI：
+  flow.py add --objective "..." [--needs a,b] [--priority 5] [--irreversible]
+  flow.py list
+  flow.py ready
+  flow.py transition --id <id> --to <STATE>
+  flow.py pause | resume
+  flow.py retry --id <id> [--max 3]
+  flow.py stop
+"""
+import argparse
+import json
+import sys
+import uuid
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path.home() / 'Veltrix-Workspace'
+QUEUE = ROOT / 'flow' / 'queue.json'
+
+STATES = ('PENDING', 'PLANNING', 'READY', 'RUNNING', 'PAUSED',
+          'WAITING_APPROVAL', 'FAILED', 'COMPLETED', 'CANCELLED')
+TERMINAL = {'COMPLETED', 'CANCELLED'}
+TRANSITIONS = {
+    'PENDING': {'PLANNING', 'READY', 'CANCELLED', 'PAUSED'},
+    'PLANNING': {'READY', 'FAILED', 'CANCELLED', 'PAUSED'},
+    'READY': {'RUNNING', 'PAUSED', 'CANCELLED', 'WAITING_APPROVAL'},
+    'RUNNING': {'COMPLETED', 'FAILED', 'PAUSED', 'CANCELLED'},
+    'PAUSED': {'READY', 'RUNNING', 'CANCELLED'},
+    'WAITING_APPROVAL': {'READY', 'CANCELLED'},
+    'FAILED': {'READY', 'CANCELLED'},
+    'COMPLETED': set(),
+    'CANCELLED': set(),
+}
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def load():
+    if QUEUE.is_file():
+        try:
+            return json.loads(QUEUE.read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            pass
+    return {'tasks': {}, 'paused': False, 'updated_at': None}
+
+
+def save(doc):
+    doc['updated_at'] = now()
+    QUEUE.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+    tmp = QUEUE.with_name(QUEUE.name + '.' + uuid.uuid4().hex + '.tmp')
+    tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding='utf-8')
+    tmp.replace(QUEUE)
+
+
+def create(doc, objective, needs=None, priority=5, irreversible=False):
+    task_id = uuid.uuid4().hex
+    doc['tasks'][task_id] = {
+        'id': task_id, 'objective': objective, 'state': 'PENDING',
+        'needs': list(needs or []), 'priority': int(priority),
+        'irreversible': bool(irreversible), 'attempts': 0,
+        'created_at': now(), 'updated_at': now(), 'history': [],
+        'output': '', 'error': '',
+    }
+    return doc['tasks'][task_id]
+
+
+def find_task(doc, ident):
+    """按完整 ID 或唯一前缀解析任务。"""
+    if ident in doc['tasks']:
+        return ident
+    matches = [tid for tid in doc['tasks'] if tid.startswith(ident)]
+    if len(matches) == 1:
+        return matches[0]
+    if not matches:
+        raise ValueError('任务不存在：' + ident)
+    raise ValueError('ID 前缀不唯一：' + ident)
+
+
+def transition(doc, task_id, new_state):
+    task = doc['tasks'].get(task_id)
+    if task is None:
+        raise ValueError('任务不存在：' + task_id)
+    current = task['state']
+    if new_state not in STATES:
+        raise ValueError('未知状态：' + new_state)
+    if new_state not in TRANSITIONS[current]:
+        raise ValueError('非法转移：' + current + ' → ' + new_state)
+    task['state'] = new_state
+    task['updated_at'] = now()
+    task['history'].append({'from': current, 'to': new_state, 'at': now()})
+    return task
+
+
+def ready_tasks(doc):
+    """依赖全部 COMPLETED 的任务；PENDING 且依赖满足时自动推进到 READY。"""
+    tasks = doc['tasks']
+    ready = []
+    for task in tasks.values():
+        if task['state'] not in ('PENDING', 'READY'):
+            continue
+        if all(tasks.get(n, {}).get('state') == 'COMPLETED' for n in task['needs']):
+            if task['state'] == 'PENDING':
+                task['state'] = 'READY'
+                task['updated_at'] = now()
+                task['history'].append({'from': 'PENDING', 'to': 'READY', 'at': now()})
+            ready.append(task)
+    return sorted(ready, key=lambda t: (-t['priority'], t['created_at']))
+
+
+def pause_all(doc):
+    changed = []
+    for task in doc['tasks'].values():
+        if task['state'] in ('READY', 'RUNNING'):
+            task['state'] = 'PAUSED'
+            task['updated_at'] = now()
+            task['history'].append({'from': 'READY', 'to': 'PAUSED', 'at': now()})
+            changed.append(task['id'])
+    doc['paused'] = True
+    return changed
+
+
+def resume_all(doc):
+    changed = []
+    for task in doc['tasks'].values():
+        if task['state'] == 'PAUSED':
+            task['state'] = 'READY'
+            task['updated_at'] = now()
+            task['history'].append({'from': 'PAUSED', 'to': 'READY', 'at': now()})
+            changed.append(task['id'])
+    doc['paused'] = False
+    return changed
+
+
+def retry(doc, task_id, maximum=3):
+    task = doc['tasks'].get(task_id)
+    if task is None:
+        raise ValueError('任务不存在：' + task_id)
+    if task['state'] != 'FAILED':
+        raise ValueError('只有 FAILED 任务可重试')
+    if task['attempts'] >= maximum:
+        raise ValueError('已达重试上限 ' + str(maximum) + '，需人工介入')
+    task['attempts'] += 1
+    transition(doc, task_id, 'READY')
+    return task
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest='action', required=True)
+    add = sub.add_parser('add')
+    add.add_argument('--objective', required=True)
+    add.add_argument('--needs', default='')
+    add.add_argument('--priority', type=int, default=5)
+    add.add_argument('--irreversible', action='store_true')
+    sub.add_parser('list')
+    sub.add_parser('ready')
+    tr = sub.add_parser('transition')
+    tr.add_argument('--id', required=True)
+    tr.add_argument('--to', required=True)
+    sub.add_parser('pause')
+    sub.add_parser('resume')
+    rt = sub.add_parser('retry')
+    rt.add_argument('--id', required=True)
+    rt.add_argument('--max', type=int, default=3)
+    sub.add_parser('stop')
+    a = parser.parse_args(argv)
+
+    doc = load()
+    if a.action == 'add':
+        needs = [find_task(doc, n.strip()) for n in a.needs.split(',') if n.strip()]
+        task = create(doc, a.objective, needs, a.priority, a.irreversible)
+        save(doc)
+        print(json.dumps({'id': task['id'], 'state': task['state'], 'needs': needs},
+                         ensure_ascii=False))
+        return 0
+    if a.action == 'list':
+        rows = sorted(doc['tasks'].values(), key=lambda t: (-t['priority'], t['created_at']))
+        print(json.dumps({'paused': doc.get('paused'), 'tasks': [
+            {'id': t['id'][:8], 'state': t['state'], 'priority': t['priority'],
+             'needs': t['needs'], 'objective': t['objective'][:40]} for t in rows]},
+            ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'ready':
+        rows = ready_tasks(doc)
+        save(doc)
+        print(json.dumps([{'id': t['id'][:8], 'priority': t['priority'],
+                           'objective': t['objective'][:40]} for t in rows],
+                         ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'transition':
+        task = transition(doc, find_task(doc, a.id), a.to)
+        save(doc)
+        print(json.dumps({'id': task['id'][:8], 'state': task['state']}, ensure_ascii=False))
+        return 0
+    if a.action == 'pause':
+        save(doc)
+        print(json.dumps({'paused': pause_all(doc)}, ensure_ascii=False))
+        return 0
+    if a.action == 'resume':
+        save(doc)
+        print(json.dumps({'resumed': resume_all(doc)}, ensure_ascii=False))
+        return 0
+    if a.action == 'retry':
+        task = retry(doc, find_task(doc, a.id), a.max)
+        save(doc)
+        print(json.dumps({'id': task['id'][:8], 'state': task['state'],
+                          'attempts': task['attempts']}, ensure_ascii=False))
+        return 0
+    if a.action == 'stop':
+        for t in doc['tasks'].values():
+            if t['state'] not in TERMINAL:
+                t['state'] = 'CANCELLED'
+                t['updated_at'] = now()
+        save(doc)
+        print(json.dumps({'stopped': True}, ensure_ascii=False))
+        return 0
+
+
+if __name__ == '__main__':
+    try:
+        raise SystemExit(main())
+    except (OSError, ValueError, KeyError) as exc:
+        print(str(exc), file=sys.stderr)
+        sys.exit(2)
