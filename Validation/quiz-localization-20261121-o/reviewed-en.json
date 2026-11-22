@@ -1,0 +1,115 @@
+{
+  "193": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what lies in the posterior half of the left sagittal fissure of the liver?",
+    "options": [
+      "Gallbladder",
+      "Ligamentum venosum",
+      "Inferior vena cava",
+      "Round ligament of the liver",
+      "Falciform ligament of the liver"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 82): The posterior half contains the ligamentum venosum; the anterior half contains the round ligament of the liver.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/liver_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "195": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where is McBurney’s point, the usual surface projection of the base of the appendix?",
+    "options": [
+      "At the junction of the middle and lateral thirds of the line from the umbilicus to the right anterior superior iliac spine",
+      "At the junction of the middle and medial thirds of the line from the umbilicus to the right anterior superior iliac spine",
+      "At the junction of the middle and right lateral thirds of the line joining the two anterior superior iliac spines",
+      "At the junction of the middle and right lateral thirds of the line joining the two iliac tubercles",
+      "At the midpoint of the line from the umbilicus to the right anterior superior iliac spine"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 80): This edition places McBurney’s point one-third of the way from the right anterior superior iliac spine toward the umbilicus. It is the usual surface projection, not an invariant location.",
+    "references": [
+      "https://biblat.unam.mx/hevila/Colombiamedica/2013/vol44/no3/12.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "203": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what can the suspensory ligament of the duodenum (ligament of Treitz) serve as a landmark for?",
+    "options": [
+      "Beginning of the duodenum",
+      "Beginning of the jejunum",
+      "Beginning of the ileum",
+      "Beginning of the descending part of the duodenum",
+      "None of the above"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 78): The ligament of Treitz supports the duodenojejunal flexure, which marks the beginning of the jejunum.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/gastrointestinal_system/duodenum_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "229": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structure serves as a landmark at tracheoscopy?",
+    "options": [
+      "Bifurcation of the trachea",
+      "Tracheal carina",
+      "Left main bronchus",
+      "Right main bronchus",
+      "Rima glottidis"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 94): The carina is the ridge projecting upward inside the tracheal bifurcation, not the bifurcation as a whole.",
+    "references": [
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "232": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which is the largest laryngeal cartilage?",
+    "options": [
+      "Thyroid cartilage",
+      "Cricoid cartilage",
+      "Arytenoid cartilage",
+      "Epiglottic cartilage",
+      "None of the above"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 90): The thyroid cartilage is the largest. Its two laminae form the anterior and lateral walls of the laryngeal framework.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "238": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, at which rib does the surface projection of the lower border of the pleura cross the midclavicular line?",
+    "options": [
+      "Sixth rib",
+      "Eighth rib",
+      "Tenth rib",
+      "Ninth rib",
+      "None of the above"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 97): The lower pleural border crosses the midclavicular line at the eighth rib; the lower lung border crosses at the sixth.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/thorax_wall_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  }
+}

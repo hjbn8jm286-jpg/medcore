@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:366",
+    "effectiveContentHash": "df550431a301915cbddeb119ad3bacf2961ce0bec40c5048ae145d19d117c065",
+    "level": 3,
+    "reason": "将吞咽后耳闷缓解与鼓室通气平衡联系，从结构功能定位咽鼓管。",
+    "confidence": "high",
+    "basis": "解剖6版鼓室与咽鼓管段；B唯一，病例中的压力变化有实际作用。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:377",
+    "effectiveContentHash": "e9ca50eb41a395fa26ae649b562792fe7657e4afed2e5497e6d11fc97381b522",
+    "level": 2,
+    "reason": "逐项区分该眼动脉分支的起源、四支、终动脉性质，以及非其供区。",
+    "confidence": "high",
+    "basis": "解剖6版第169页，完整ABC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:897",
+    "effectiveContentHash": "c77bf213d3695e15af99171e7fd50d304ac7225ebafcde2aafa37428a2b3fd33",
+    "level": 1,
+    "reason": "直接回忆纤维膜前角膜、后巩膜。",
+    "confidence": "high",
+    "basis": "解剖6版眼球纤维膜段，两处名称不互换。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:367",
+    "effectiveContentHash": "a79b28bbb2b9647aca518e5e3a576c2b985a5a9b1ead801b5f843e42de4d92a7",
+    "level": 3,
+    "reason": "以已知损伤定位辨认毛细胞将机械刺激转为感觉信号，不套用中耳传导解释。",
+    "confidence": "high",
+    "basis": "解剖6版第175页螺旋器及声波传导；只需一个损伤环节推断，非多步鉴别。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:821",
+    "effectiveContentHash": "71ccdab769d449d47710b7ba63d56485fdc34482b5c12ba9214f279fb35c96dd",
+    "level": 2,
+    "reason": "把瞳孔确定为虹膜中央开口，并在眼前节中核对角膜、晶状体的前后关系。",
+    "confidence": "high",
+    "basis": "解剖6版眼球壁分层段；完整ABE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:898",
+    "effectiveContentHash": "78b2b547e4dde9c2a084000665d9698ed86029164560db1feb877339fb03ff3a",
+    "level": 1,
+    "reason": "把环形肌束与括约肌、放射肌束与开大肌直接配对。",
+    "confidence": "high",
+    "basis": "解剖6版虹膜段；填空并未要求推导反射。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:375",
+    "effectiveContentHash": "fa071619b1b9d3bdc47c6c7a1937bc67a4d24aa3ed598afb0884d299ffeed869",
+    "level": 1,
+    "reason": "回忆耳垂无弹性软骨这一与耳郭大部的直接区别。",
+    "confidence": "high",
+    "basis": "解剖6版耳郭段；不因解析有临床例而提高题级。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:822",
+    "effectiveContentHash": "40ac0fa6c740f4a613774cf2aab0ffea167c24bcb68ab45d5c49713bb5c333a7",
+    "level": 2,
+    "reason": "核对正常晶状体构造、连接和混浊术语，并区分看近时变凸而非变薄。",
+    "confidence": "high",
+    "basis": "解剖6版晶状体、屈光调节段；完整BCDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:899",
+    "effectiveContentHash": "a99aeeb3eb0298cc2b1e7a0473b8216205c1d63388dcb81c619dc8ff0f2f442b",
+    "level": 1,
+    "reason": "直接列出视杆和视锥。",
+    "confidence": "high",
+    "basis": "解剖6版视网膜视部；两名并列，当前自评不限制次序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:497",
+    "effectiveContentHash": "c11302b951c241651dc8aec7a931cec5838e6d5600d75e8d953fc3b9e13abb8d",
+    "level": 3,
+    "reason": "把占位的视神经管定位转为对同管结构的受累预测，区分邻近眶上裂。",
+    "confidence": "high",
+    "basis": "解剖6版眶及眼血管段，D；一步解剖定位，无需其他病因鉴别。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:823",
+    "effectiveContentHash": "871bc8306cc253ee7881e856f879e6c0e555cc10b96a5b9267210d32dcc478ea",
+    "level": 2,
+    "reason": "辨别结膜三个实体分部，排除由其围成的囊和邻近的睑板。",
+    "confidence": "high",
+    "basis": "解剖6版结膜段；ABC完整。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:623",
+    "effectiveContentHash": "0c95f34fa60408b6847460065cfe91fb964cdf6711fd08e385122e334e79071a",
+    "level": 1,
+    "reason": "直接回忆教材所述色素层与神经层之间可发生分离。",
+    "confidence": "high",
+    "basis": "解剖6版视网膜段；题面明定教材范围。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:827",
+    "effectiveContentHash": "e4955edb803cc0219f1f4fa516c60f4ceeeac48b72c1b8995d4dba4a716fb07b",
+    "level": 2,
+    "reason": "区分骨迷路三部与膜迷路的球囊、椭圆囊。",
+    "confidence": "high",
+    "basis": "解剖6版内耳骨及膜迷路段，BDE；耳蜗不能误排为蜗管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:624",
+    "effectiveContentHash": "45b256402e66dbeb6795ebc0b1ac94964f5448ce05191d806afcc57f1f37b5c3",
+    "level": 1,
+    "reason": "直接回忆外耳与中耳以鼓膜分界。",
+    "confidence": "high",
+    "basis": "解剖6版外耳、鼓膜段；C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:893",
+    "effectiveContentHash": "7bd5356cf67846c63084dd0a416db723357457068ece66b7af8138b6fd1a90d5",
+    "level": 2,
+    "reason": "辨析眼球内膜、视部两层和感光层，并核对黄斑及中央凹的位置和功能。",
+    "confidence": "high",
+    "basis": "解剖6版视网膜段，ADE；只需对同一结构的常规关系辨析。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:625",
+    "effectiveContentHash": "d32f82a2c118aac1e93067667ea0926a1fcc626d813610fd3acdfa0ba7c876f5",
+    "level": 1,
+    "reason": "直接辨认教材成人耳郭牵拉方向；不要求从新图独立反推。",
+    "confidence": "high",
+    "basis": "解剖6版第171页外耳道；题为教材检查动作识别。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:894",
+    "effectiveContentHash": "b945c33e2d42b95a0ee4f30b43cceaccc9b31696f760a84fba9225c0a994a930",
+    "level": 2,
+    "reason": "区分房水、晶状体、玻璃体三种内容物与眼球壁的角膜、睫状体。",
+    "confidence": "high",
+    "basis": "解剖6版眼球壁与内容物段；ACD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:627",
+    "effectiveContentHash": "e28fb4ee775692db06b72a61bc5b268d74c434f3d1618103f2003a06c4a4ea35",
+    "level": 2,
+    "reason": "辨清虹膜后、晶状体前的后房界限，排除晶状体后方玻璃体腔。",
+    "confidence": "high",
+    "basis": "解剖6版眼房段；图误标由文字已经充分描述，答案仅需固定的边界关系。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:895",
+    "effectiveContentHash": "55a12da368d4840496bb1edbb52d72fd2894fc12ab890a91acfc8cf8d60b93b6",
+    "level": 2,
+    "reason": "按指定版将调节减弱与睫状肌变化和晶状体硬化相配，区别混浊、脱离。",
+    "confidence": "high",
+    "basis": "解剖6版第166页老花眼段，AB；教材限定不外推为现代临床唯一机制。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:628",
+    "effectiveContentHash": "5868068356e4e0afeb257a67c18bce46225c204d0ad6336e5a7001d310b2da76",
+    "level": 1,
+    "reason": "直接回忆睑板腺导管开在睑缘。",
+    "confidence": "high",
+    "basis": "解剖6版眼睑段，B。"
+  }
+]

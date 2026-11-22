@@ -1,0 +1,170 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:331",
+    "effectiveContentHash": "0cefb4c7dc7b65e49b90854da61629fb6ebf41636d674b67d75a62286344d81d",
+    "level": 2,
+    "reason": "以左静脉角前接纳的三个左侧干对比经右淋巴导管的右支气管纵隔干。",
+    "confidence": "high",
+    "basis": "第152页胸导管、右淋巴导管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:861",
+    "effectiveContentHash": "85094ac20a38efb7306556347137d8d06053b681bb94810ceb2c28b32db011cd",
+    "level": 2,
+    "reason": "区分两结的解剖位置，再确认房室束进入室间隔和Purkinje网传至心室肌。",
+    "confidence": "high",
+    "basis": "第127–128页心的传导系统，选ADE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:343",
+    "effectiveContentHash": "02eddf95b49d02b47f1887982b65fe76944c27907ba077ad4fd19eaec62a0fc0",
+    "level": 1,
+    "reason": "直接记住左肾上腺静脉注入左肾静脉，右侧已由题干给定。",
+    "confidence": "high",
+    "basis": "第148页下腔静脉系肾上腺静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:862",
+    "effectiveContentHash": "fe4346dbe8fc6ebcbe0197465705c46f5f1e0d5d698700f3eb4851a2f5705906",
+    "level": 2,
+    "reason": "分清心大、中、小静脉的沟和伴行动脉，找出各误配。",
+    "confidence": "high",
+    "basis": "第六版心的静脉；冠状窦三主要属支，ABDE为错项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:523",
+    "effectiveContentHash": "a93e1b6289bb56ce6db275eecaf38b5b87487870899d1894abbb89eb9a606ad6",
+    "level": 1,
+    "reason": "由经脾胃韧带到胃底的直接描述认出胃短动脉。",
+    "confidence": "high",
+    "basis": "第六版腹腔干之脾动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:863",
+    "effectiveContentHash": "bbb08c80bf0b25bf8a5a3a70a23360183281775b1edbf61f38256a12e6348dea",
+    "level": 2,
+    "reason": "辨别主动脉段、降主动脉分界及弓分支的右至左顺序。",
+    "confidence": "high",
+    "basis": "第130–131页主动脉分部、主动脉弓和降主动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:568",
+    "effectiveContentHash": "d46cfba0ac69619f32579d927b84e253dff86ca3cbfd4fda9ce2fc1ec5daf917",
+    "level": 1,
+    "reason": "按教材经典联系直接识别左睾丸静脉以直角入左肾静脉；不需要从体征独立诊断。",
+    "confidence": "high",
+    "basis": "第147–148页睾丸静脉；解析保留只是解剖因素之一。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:864",
+    "effectiveContentHash": "c11931640d1e7915f2df08f12a4770f70980f05fc7e262843a6e678273d1417a",
+    "level": 2,
+    "reason": "区分颈总动脉的左右起点、主要分支与窦/小球的刺激类型。",
+    "confidence": "high",
+    "basis": "第六版颈总动脉及其分叉，BCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:577",
+    "effectiveContentHash": "5f8e97a539cecf35fdffc1138c091365626149aa60b0fce70d07883e751b443f",
+    "level": 1,
+    "reason": "直接回忆右卵巢静脉注入下腔静脉。",
+    "confidence": "high",
+    "basis": "第148页卵巢静脉注入方式与睾丸静脉相同。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:865",
+    "effectiveContentHash": "b98d55f86196684fbaa9fd4a44f396da5392a1cc50ed6d3b4bf59c9da2dc1ba2",
+    "level": 2,
+    "reason": "核对第一肋内外缘、背阔肌下缘两处移行及肱深/拇主要动脉起源。",
+    "confidence": "high",
+    "basis": "第132–134页上肢动脉，选ACDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:588",
+    "effectiveContentHash": "490d3b016b5aed3e11284ff8ce2bb2472c2936b33955cc253fa91807c72b3950",
+    "level": 1,
+    "reason": "按指定版典型模式直接回忆后室间支来自右冠状动脉。",
+    "confidence": "high",
+    "basis": "第六版心的动脉；不泛化至冠脉变异。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:866",
+    "effectiveContentHash": "f465080eb111dd333456bf433bd02063d4c93c9ba0094d2eafbe8746c73d86ab",
+    "level": 2,
+    "reason": "辨别上、下肠系膜动脉的相似结肠分支名称，完整选ACD。",
+    "confidence": "high",
+    "basis": "第六版腹主动脉脏支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:589",
+    "effectiveContentHash": "56cbac14cb50eb79e5b0b893dcaa7386cb9341dd5f3083ea6c5adcc7019d9838",
+    "level": 1,
+    "reason": "直接识别教材所列肠系膜上动脉的供区。",
+    "confidence": "high",
+    "basis": "第六版肠系膜上动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:867",
+    "effectiveContentHash": "215f86188e3e1cc23f8fe2003dad47a2b7974a3bcbcd32685aad543d3e14c91a",
+    "level": 2,
+    "reason": "按胃大小弯、方向与起源区分相似胃支，选C、E。",
+    "confidence": "high",
+    "basis": "第六版腹腔干之脾动脉、胃左及肝总动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:590",
+    "effectiveContentHash": "60011610a51401b21d6df4e51f0c914c154957367625b12cc2e530a7c6913898",
+    "level": 1,
+    "reason": "由常用腕部桡侧摸脉点直接定位选C。",
+    "confidence": "medium",
+    "basis": "第六版桡动脉段更精确称桡骨茎突内上方、桡侧腕屈肌腱的桡侧；C为相容的概略位置。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:868",
+    "effectiveContentHash": "efa1e38dfd33800398e77dfc338fb3d5dda6368db84bfe9e98b60aa71649967d",
+    "level": 2,
+    "reason": "必须分清从髂外经股、腘到胫前后分支的接续，以及胫前与胫后的足部去向。",
+    "confidence": "high",
+    "basis": "第六版下肢动脉，选BCDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:591",
+    "effectiveContentHash": "d1bd483f93ab87c3c12b619e66e78ada360539f948a6cf918f483fc2258cf159",
+    "level": 1,
+    "reason": "直接回忆左右髂总静脉会为下腔静脉。",
+    "confidence": "high",
+    "basis": "第六版下腔静脉主干。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:969",
+    "effectiveContentHash": "8187e4e2b7f394faf1204413ef0aeba3600edab1e5ab41a442475f861f64cc91",
+    "level": 2,
+    "reason": "对比胸导管的裂孔、末端侧别及其收集区域并核对起点、大小。",
+    "confidence": "high",
+    "basis": "第152页胸导管；A的左上半部由解析明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:592",
+    "effectiveContentHash": "c5f2bb36d0800bc095ede29e1b2f9fd71a51c9055cdfb27cbeb31e4671a10576",
+    "level": 1,
+    "reason": "直接将动脉导管遗迹与其典型两端配对；唯一正确项可由遗迹名称识别。",
+    "confidence": "high",
+    "basis": "第六版肺循环动脉，动脉韧带。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:970",
+    "effectiveContentHash": "5dae8d5091e93fad148e836a6d60872705c62d10ebacd7c7b40009923bd79ae5",
+    "level": 2,
+    "reason": "区分第9～11肋对应范围与第10肋长轴，同时筛选脾的质地、脾门和正常体查关系。",
+    "confidence": "high",
+    "basis": "第157–158页脾，选ACDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:593",
+    "effectiveContentHash": "400aabb73fac7f7e1ff1b1ea238f64bd39e58a4ba5721126a640410148f68a1c",
+    "level": 1,
+    "reason": "从部位和定义直接识别脾门。",
+    "confidence": "high",
+    "basis": "第157页脾的两面及脾门。"
+  }
+]

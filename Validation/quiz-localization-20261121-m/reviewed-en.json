@@ -1,0 +1,110 @@
+{
+  "280": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following are parts of the parietal pleura?",
+    "options": [
+      "Pulmonary pleura",
+      "Diaphragmatic pleura",
+      "Costal pleura",
+      "Mediastinal pleura",
+      "Pleural cupula"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 95–96): The parietal pleura has diaphragmatic, costal, mediastinal, and cervical parts, the last called the pleural cupula. The pulmonary pleura covers the lung surface and is visceral, not parietal.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "281": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following are mucosal folds or laterally projecting recesses of the laryngeal cavity's lateral wall?",
+    "options": [
+      "Rima vestibuli",
+      "Rima glottidis",
+      "Vestibular fold",
+      "Vocal fold",
+      "Laryngeal ventricle"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 92): The vestibular and vocal folds are on the lateral wall. The laryngeal ventricle is a lateral recess between these folds. The rima vestibuli and rima glottidis are openings between the corresponding right and left folds, not lateral folds or recesses.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ]
+  },
+  "282": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statements about the pleural cavity are correct?",
+    "options": [
+      "There is only one pleural cavity",
+      "Its pressure is negative under normal conditions",
+      "It does not communicate with the pericardial cavity",
+      "It communicates with the neck through the superior thoracic aperture",
+      "It is bounded by the visceral and parietal pleurae"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 95, 128): The visceral and parietal pleurae bound two separate closed spaces, one on each side. The pressure is normally negative relative to atmospheric pressure and varies with respiration. The pleural cavities do not communicate with the pericardial cavity. It is the thoracic cavity, not the pleural cavity, that this edition describes as continuous with the neck through the superior thoracic aperture.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ]
+  },
+  "283": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following are cartilages of the larynx?",
+    "options": [
+      "Thyroid cartilage",
+      "Piriform cartilage",
+      "Epiglottic cartilage",
+      "Arytenoid cartilage",
+      "Cricoid cartilage"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 90): This edition lists the thyroid, cricoid, epiglottic, and arytenoid cartilages as the main laryngeal cartilages. Piriform cartilage is not a laryngeal cartilage; it should not be confused with the piriform recess.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "284": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following structures form part of the root of the lung?",
+    "options": [
+      "Main bronchus",
+      "Pulmonary artery",
+      "Nerves of the lung",
+      "Lymphatic vessels",
+      "Hepatic portal vein"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 94): The main bronchus, pulmonary artery, pulmonary veins, nerves, and lymphatic vessels pass through the lung hilum. Bundled with connective tissue and pleura, they form the lung root. The hepatic portal vein is not part of it.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

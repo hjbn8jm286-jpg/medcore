@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:10",
+    "effectiveContentHash": "c6c4af129c76faf4a693dc1f4811f470a3cab826d0f6ceeaf03b4ca8263f5833",
+    "level": 4,
+    "reason": "先用里热体征排除真寒，再以四肢厥冷为假寒而药性正合其假象，区别同样用寒药的正治与反治。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184–185页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:25",
+    "effectiveContentHash": "e975d8d57e6bf0dc1d835306d6e78e84a319a06f666666b82880c9492b2066c5",
+    "level": 1,
+    "reason": "回忆固定定义与明确评分点：探求病因病机、认清本质并针对根本治疗。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文183页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:271",
+    "effectiveContentHash": "f7ffa8cd1b3f7b7614b4c3beb470ae7970a5f07d8248c9ffbf3a73a04e58657d",
+    "level": 1,
+    "reason": "补全教材原句的两种法则与书上列序；不需运用。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文185–186页；题干两空并列，若为自动判分应容许交换同义次序"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:454",
+    "effectiveContentHash": "2defa40f0edb080a47513c4ba3414c30c196356cec87ab0db552e46668535434",
+    "level": 2,
+    "reason": "按因人制宜的分类辨别人的年龄、性别、体质和习惯，排除劳逸损伤病因。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文193页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:469",
+    "effectiveContentHash": "566df408c3fbec59e19eeaa7d06cf4c5b4e34644cd787eed5a190f31ddd4a737",
+    "level": 1,
+    "reason": "六种气失调与补、疏、升、降、固、开为直接提取的固定配对。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文191页；自评参考六对全列"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:434",
+    "effectiveContentHash": "d49c439fc4b530dcbd9ff507baaf7472e1d4a60a76daf53abd1536fe53099df3",
+    "level": 1,
+    "reason": "教材史实直接再认《黄帝内经》，不要求考据其历史先后。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文180页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:275",
+    "effectiveContentHash": "618050ff1769091daa17fb3ef0f1fbfec12b4247005f9482db731b49cdf02eb5",
+    "level": 1,
+    "reason": "回忆塞因塞用的定义及适用边界真虚假实。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184–185页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:455",
+    "effectiveContentHash": "a3f99313d70afbf890f5ee1a444c541308abb9af7486c9db3a18009030755860",
+    "level": 2,
+    "reason": "辨析补阳的同义表述与阴阳互济，排除治阴偏盛实寒的温散阴寒。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文187–188页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:562",
+    "effectiveContentHash": "209a2f53fb4d007171e4f0653ae099396fba0f0e078705f63d0306e7b891173d",
+    "level": 2,
+    "reason": "用相生关系组织虚补母、实泻子和已列五种治法，不需在病例中推导；全列是明示评分点。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文32、189页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:435",
+    "effectiveContentHash": "580ddc96facd73f45e9082e91c431e61f13a2639d2c8a2a2a59ee83dfccb4e6c",
+    "level": 2,
+    "reason": "区别教材单列的基本治则和调理脏腑框架内的具体做法。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文183、189页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:465",
+    "effectiveContentHash": "35bcdcd6782bdf14280b5847194e9115654c84791aa69084a1755f62503bf45d",
+    "level": 1,
+    "reason": "直接回忆治法定义，指出其受治则指导、属于具体方式。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文183页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:456",
+    "effectiveContentHash": "5b8231d744e9842658e223293ba1289b3ee8010aea2893226be9afede602df66",
+    "level": 2,
+    "reason": "以补不足与损有余划分类别，识别本版将回阳救阴列于调补而非清泻。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文187–188页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:436",
+    "effectiveContentHash": "5b458f190672b34a3b1a23b81f5adb2000a91cbbc19a1008f0b3d887b5f5ee85",
+    "level": 2,
+    "reason": "按标本的几组相对关系辨认病因与症状被颠倒的选项。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文185页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:466",
+    "effectiveContentHash": "563ba1f6897ee46c017e2f0ac207722406079418a059da3ad0767799563eee52",
+    "level": 1,
+    "reason": "回忆反治顺从证候假象的定义，治疗所针对仍为本质。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:457",
+    "effectiveContentHash": "aea6c44c393045dc04f8d43c0818a09e4167c689375137b47d2ca96c2d144bcb",
+    "level": 3,
+    "reason": "将从治所需的表象与病机不一致原则应用于多个并列短情境，排除未给出假象的肺虚多汗。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184–185页；各选项分别一层归因，无跨病例依赖"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:437",
+    "effectiveContentHash": "72fa3c9bf6953ac31a75d98a1fc6e1ba1095bc74ba498260a4498315cca956dc",
+    "level": 3,
+    "reason": "用标证急重且妨碍本病治疗的具体线索应用急则治标。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文185–186页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:467",
+    "effectiveContentHash": "a76e0ec281763601f66b436ef0edebf9cb639e364be0febc8cd5a9a581fac014",
+    "level": 1,
+    "reason": "直接回忆阴不足、相对阳亢见虚热，原则为滋阴抑阳。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文187–188页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:458",
+    "effectiveContentHash": "e478d6731ccdfcaef4c39e28ec6c440c8970b3f64f013579a8bf8df65fca031e",
+    "level": 2,
+    "reason": "按教材层级区分基本治则和统领治则的总指导思想。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文183页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:438",
+    "effectiveContentHash": "6d7e73bd151c6c08a15d14d51ccf8b9dea7f1c1168fb71bfade9d2458b372bad",
+    "level": 2,
+    "reason": "病性与表现同为热已明确，只辨别该正治关系与相邻原则。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:468",
+    "effectiveContentHash": "57ed85316c203b2f650248c306c5da16fe4bd99b6200f7905aea3ab38720c771",
+    "level": 1,
+    "reason": "直接回忆阳不足、相对阴盛见虚寒，原则为扶阳抑阴。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文187–188页"
+  }
+]

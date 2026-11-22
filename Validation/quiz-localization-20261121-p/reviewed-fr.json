@@ -1,0 +1,110 @@
+{
+  "101": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel est le site normal d’initiation du rythme cardiaque ?",
+    "options": [
+      "Nœud sinusal",
+      "Nœud atrioventriculaire",
+      "Faisceau atrioventriculaire",
+      "Branches gauche et droite du faisceau",
+      "Réseau de fibres de Purkinje"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 127 de l’édition électronique, ISBN 9787524700302) : Le nœud sinusal initie normalement le rythme cardiaque. L’excitation est ensuite transmise au nœud atrioventriculaire, au faisceau atrioventriculaire et à ses branches.",
+    "references": [
+      "https://cardiologie.uness.fr/portail/Dysfonction_sinusale_/_bloc_sino-atrial"
+    ]
+  },
+  "175": {
+    "prompt": "D’après la 6e édition chinoise du manuel, laquelle des structures suivantes appartient au labyrinthe osseux ?",
+    "options": [
+      "Conduit cochléaire",
+      "Canal de réunion",
+      "Saccule",
+      "Vestibule",
+      "Utricule"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 173–174 de l’édition électronique, ISBN 9787524700302) : La cochlée, le vestibule et les canaux semi-circulaires osseux forment le labyrinthe osseux. L’utricule et le saccule se trouvent dans le vestibule mais font partie du labyrinthe membraneux, comme le conduit cochléaire.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=vestibule"
+    ]
+  },
+  "178": {
+    "prompt": "D’après la 6e édition chinoise du manuel, dans quel ordre les osselets de l’ouïe sont-ils reliés, du côté latéral vers le côté médial ?",
+    "options": [
+      "Étrier → marteau → enclume",
+      "Étrier → enclume → marteau",
+      "Marteau → enclume → étrier",
+      "Enclume → étrier → marteau",
+      "Enclume → marteau → étrier"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 172 de l’édition électronique, ISBN 9787524700302) : De dehors en dedans se succèdent le marteau, l’enclume et l’étrier. Le manche du marteau est fixé à la face interne de la membrane tympanique ; la base de l’étrier ferme la fenêtre du vestibule.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=osselets"
+    ]
+  },
+  "191": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle structure occupe la fosse tonsillaire entre les arcs palatoglosse et palatopharyngien, sur la paroi latérale de l’oropharynx ?",
+    "options": [
+      "Tonsille linguale",
+      "Tonsille palatine",
+      "Tonsille pharyngienne",
+      "Récessus pharyngien",
+      "Récessus piriforme"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 75 de l’édition électronique, ISBN 9787524700302) : Entre les arcs palatoglosse et palatopharyngien, la paroi latérale de l’oropharynx présente une fosse tonsillaire qui contient la tonsille palatine.",
+    "references": [
+      "https://pepite-depot.univ-lille.fr/LIBRE/Th_Chirdent/2017/2017LIL2C058.pdf"
+    ]
+  },
+  "192": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures ne passent pas par le hile du foie ?",
+    "options": [
+      "Conduits hépatiques gauche et droit",
+      "Branches gauche et droite de l’artère hépatique propre",
+      "Branches gauche et droite de la veine porte hépatique",
+      "Veines hépatiques",
+      "Nerfs et vaisseaux lymphatiques du foie"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 82 de l’édition électronique, ISBN 9787524700302) : Le hile est le sillon transversal de la face viscérale du foie. Les conduits hépatiques, les branches de l’artère hépatique propre et celles de la veine porte hépatique y passent, contrairement aux veines hépatiques.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/semiologie/enseignement/esemio2/site/html/9.html"
+    ]
+  },
+  "223": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel cartilage laryngé est pair ?",
+    "options": [
+      "Cartilage cricoïde",
+      "Cartilage épiglottique",
+      "Cartilage thyroïde",
+      "Cartilage trachéal",
+      "Cartilage aryténoïde"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 90–91 de l’édition électronique, ISBN 9787524700302) : Parmi les principaux cartilages du larynx décrits dans cette édition, les cartilages aryténoïdes sont au nombre de deux, un de chaque côté. Les cartilages thyroïde, cricoïde et épiglottique sont impairs.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  }
+}

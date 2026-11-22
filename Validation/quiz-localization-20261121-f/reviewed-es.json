@@ -1,0 +1,33 @@
+{
+  "247": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el parénquima renal es incorrecta?",
+    "options": [
+      "Se divide en corteza renal y médula renal.",
+      "La corteza es superficial y está constituida por corpúsculos renales y túbulos renales.",
+      "La médula es profunda y está formada por 15–20 pirámides renales.",
+      "El vértice de la pirámide renal se orienta hacia la corteza y se denomina papila renal.",
+      "Las prolongaciones de la corteza entre las pirámides se denominan columnas renales."
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, edición electrónica, p. 99): La base de cada pirámide renal mira hacia la corteza; el vértice se orienta hacia el seno renal. Esta edición describe la unión de dos o tres vértices de pirámides para formar una papila renal.",
+    "references": [
+      "https://saluddigital.facmed.unam.mx/microscopio/imagen_11.php",
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2018/abril/0773582/0773582.pdf"
+    ],
+    "answer": 3
+  },
+  "249": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el trígono vesical es incorrecta?",
+    "options": [
+      "Es una localización frecuente de tumores y de tuberculosis de la vejiga.",
+      "Se encuentra en la cara interna de la base de la vejiga.",
+      "Carece de capa submucosa.",
+      "Es la región triangular delimitada por los dos orificios ureterales y el orificio uretral interno.",
+      "La mucosa está unida de forma laxa a la capa muscular."
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, edición electrónica, p. 103): En el trígono, la mucosa está firmemente unida a la capa muscular. Según la nomenclatura de esta edición, no hay tejido submucoso interpuesto.",
+    "references": [
+      "https://bct.facmed.unam.mx/wp-content/uploads/2018/08/NOTAS-DE-HISTOLOGIA-2017.pdf"
+    ],
+    "answer": 4
+  }
+}

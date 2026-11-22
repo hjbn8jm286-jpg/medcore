@@ -1,0 +1,413 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:193",
+    "effectiveContentHash": "5218424ac6ed7829b54f24a9fde37d397650d1e5680210c1af9e678518615649",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "肝左纵沟前部容纳肝圆韧带，后部容纳静脉韧带。",
+    "kind": "单选",
+    "knowledge": "肝",
+    "localID": 193,
+    "medicallyReviewed": true,
+    "options": [
+      "胆囊",
+      "静脉韧带",
+      "下腔静脉",
+      "肝圆韧带",
+      "肝镰状韧带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肝脏左纵沟的后半部内有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 4",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:201",
+    "effectiveContentHash": "34ef9a2ddb48ac1e369976320a05a1f18cb9a21f957cbffcfe937ba7d5db208b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽上起颅底，下于第6颈椎体下缘移行为食管；喉口只是喉咽与喉腔相通的开口。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 201,
+    "medicallyReviewed": true,
+    "options": [
+      "上起颅底,下至喉口",
+      "咽的前壁是不完整的",
+      "咽分为鼻咽、口咽和喉咽三部分",
+      "咽经喉和气管相通",
+      "咽是空气和食物的共同通道"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "有关咽的描述,哪个是错误的( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 12",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:215",
+    "effectiveContentHash": "be09d22e3e3d03f73c8e26f986b8b44415eb0efbba989f681a8a6ecbb0df6a68",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "第三狭窄位于穿膈食管裂孔处，平第10胸椎体，距中切牙约40 cm。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 215,
+    "medicallyReviewed": true,
+    "options": [
+      "中切牙25cm",
+      "中切牙40cm",
+      "咽峡40cm",
+      "中切牙45cm",
+      "咽峡45cm"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管的第三个狭窄距( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 26",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:224",
+    "effectiveContentHash": "4c47587f5b4c1fad5c075012f833a8878e696844923fffaf265dd7d9dd6b200d",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "喉中间腔介于前庭裂与声门裂之间，向两侧突出的隐窝才是喉室；声门裂以下为声门下腔，其黏膜下组织疏松、易发生水肿。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 224,
+    "medicallyReviewed": true,
+    "options": [
+      "又称喉室",
+      "以前庭裂与声门下腔分界",
+      "指声门裂以下的喉腔",
+      "位于前庭裂和声门裂之间",
+      "此部黏膜下组织比较疏松,炎症时易引起水肿"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "对于喉中间腔正确的描述是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 35",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:230",
+    "effectiveContentHash": "4c378b8b38b2e677e9ca4351351692896ee12d8c0914bac0bd94872ff0e2c85e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "纵隔位于两侧纵隔胸膜之间；下界是膈，肺不属于纵隔内容。",
+    "kind": "单选",
+    "knowledge": "纵隔",
+    "localID": 230,
+    "medicallyReviewed": true,
+    "options": [
+      "位于腹膜腔内",
+      "下界是腹内筋膜",
+      "容纳心、肺",
+      "两侧界是纵隔胸膜",
+      "两侧界是胸内筋膜"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "对纵隔的描述,哪项正确 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 41",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:236",
+    "effectiveContentHash": "5f6ff816b2389b3b9343350678d422cea371f93d17afd2db6b005da1cdb4c4d0",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "会厌在吞咽时关闭喉口，有助于防止食物误入喉腔。",
+    "kind": "单选",
+    "knowledge": "气管",
+    "localID": 236,
+    "medicallyReviewed": true,
+    "options": [
+      "喉口",
+      "舌根",
+      "会厌",
+      "前庭裂",
+      "声门裂"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "防止食物落入气管的结构是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 47",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:123",
+    "effectiveContentHash": "cc8b02bcb4429c07489ba5e4b6e5e06d0daee718226f4c6a26efdeca43998739",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于本章复习）：五液对应为心汗、肝泪、脾涎、肺涕、肾唾。肾主水虽涉及尿液生成和排泄，但尿不属于五液归属中的肾液。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 123,
+    "medicallyReviewed": false,
+    "options": [
+      "心在液为汗",
+      "肝在液为泪",
+      "脾在液为涎",
+      "肺在液为涕",
+      "肾在液为尿"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列说法错误的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第29页（习题册印刷页码），第三章 藏象·单选45",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:501",
+    "effectiveContentHash": "9053ad45612d35d1d303445623a00645d7d802aa499459ae000007f4b80ba750",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "教材称心为君主之官，生理功能是主血脉、藏神，特性有主通明、心火宜降。肺主治节，不属心。",
+    "kind": "多选",
+    "knowledge": "第二节 五脏",
+    "localID": 501,
+    "medicallyReviewed": false,
+    "options": [
+      "心主血脉",
+      "心藏神",
+      "君主之官",
+      "心主通明",
+      "心主治节"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列关于心藏象的表述，正确的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第35题（习题书第136页）；教材ISBN 9787524703235 本版电子正文第45–46页 · 第二节 五脏",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:132",
+    "effectiveContentHash": "322e043c42ec9afbad26fde34e3de1b227403408e477ab53158998fac9e389b3",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于本章复习）：“水火互济”定位到心肾：传统模型以心火下济、肾水上济说明二者相互制约、相互资助。它区别于脾肾先后天互资。",
+    "kind": "单选",
+    "knowledge": "第五节 脏腑之间的关系",
+    "localID": 132,
+    "medicallyReviewed": false,
+    "options": [
+      "心与肺",
+      "心与肾",
+      "肾与肝",
+      "脾与肾",
+      "心与肝"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "脏与脏之间主要表现为阴阳水火互济互制关系的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第31页（习题册印刷页码），第三章 藏象·单选54",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:255",
+    "effectiveContentHash": "1b1806f5e53e3603a1fdd49793d2b8937925cad64640eec89e184ebe1611ea5e",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "五脏重在藏精气，表现为“满而不能实”；六腑重在传化水谷，表现为“实而不能满”。后两组用词不可互换。E 并非五脏共同特征。",
+    "kind": "单选",
+    "knowledge": "第一节 概述",
+    "localID": 255,
+    "medicallyReviewed": false,
+    "options": [
+      "传化物而不藏，故实而不能满",
+      "藏精气而不泻，故满而不能实",
+      "藏精气而不泻，故实而不能满",
+      "传化物而不藏，故满而不能实",
+      "受盛化物，泌别清浊"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "《素问·五脏别论》论五脏的生理特点是",
+    "sourceReference": "用户供题，第三章 藏象（原第8题）；教材依据：本版电子正文第45页·脏腑的分类和生理特点",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:475",
+    "effectiveContentHash": "8958082ce117db793176dc1774f537b7c060577b150bdb224839922a484efa52",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "肺居上焦，通过宣发、肃降参与津液输布、排泄和通调水道，教材据此称肺为水之上源。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 475,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "心",
+      "脾",
+      "肺",
+      "肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "属“水之上源”的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第6题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第50页 · 第二节 五脏",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:524",
+    "effectiveContentHash": "1d6487d7d0e75573dfc7c8146ff0a573394eef8e9c441348db19c0708ef61cf7",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "藏象理论以「治节出焉」概括肺的调节作用。 教材依据：第48页，治节出焉。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 524,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "脾",
+      "心",
+      "肾",
+      "肺"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "具有“主治节”生理功能的脏腑是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第6题（习题册第143页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第48页：治节出焉",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:343",
+    "effectiveContentHash": "02eddf95b49d02b47f1887982b65fe76944c27907ba077ad4fd19eaec62a0fc0",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "左肾上腺静脉汇入左肾静脉，再经左肾静脉注入下腔静脉。这与右侧直接入下腔静脉的方式不对称。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 343,
+    "medicallyReviewed": false,
+    "options": [
+      "下腔静脉",
+      "左肾静脉",
+      "肝门静脉",
+      "脾静脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "与右侧直接汇入下腔静脉不同，左侧肾上腺静脉在回流途中通常先汇入哪一条血管？",
+    "sourceReference": "原题号 AN-1748；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:588",
+    "effectiveContentHash": "490d3b016b5aed3e11284ff8ce2bb2472c2936b33955cc253fa91807c72b3950",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "按本书描述的典型分支，右冠状动脉发出后室间支。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 588,
+    "medicallyReviewed": false,
+    "options": [
+      "左冠状动脉",
+      "右冠状动脉",
+      "左、右冠状动脉各直接发出一条"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本教材所述典型分支，后室间支起自哪一条冠状动脉？",
+    "sourceReference": "原题号 AN-0929；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:592",
+    "effectiveContentHash": "c5f2bb36d0800bc095ede29e1b2f9fd71a51c9055cdfb27cbeb31e4671a10576",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "动脉韧带是胎儿时期动脉导管闭锁后的遗迹，连于肺动脉干分叉处稍左侧与主动脉弓下缘。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 592,
+    "medicallyReviewed": false,
+    "options": [
+      "动脉导管遗迹，连于肺动脉干分叉处稍左侧与主动脉弓下缘",
+      "卵圆孔遗迹，连于两心室之间"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "动脉韧带是哪一胚胎结构的遗迹，连于何处？",
+    "sourceReference": "原题号 AN-0949；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

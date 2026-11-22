@@ -1,0 +1,88 @@
+{
+  "271": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais afirmações sobre o duodeno estão corretas?",
+    "options": [
+      "Mede cerca de 25 cm",
+      "Forma um C ao redor da cabeça do pâncreas",
+      "Divide-se nas partes superior, descendente, horizontal e ascendente",
+      "O segmento da parte superior próximo ao piloro é chamado de bulbo duodenal",
+      "É ligado à parede posterior do abdome por um mesentério em toda a sua extensão"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 78 e 85 da edição eletrônica, ISBN 9787524700302): O duodeno mede cerca de 25 cm, forma um C ao redor da cabeça do pâncreas e tem quatro partes. O bulbo é o segmento da parte superior próximo ao piloro. O manual classifica as partes descendente e horizontal como extraperitoneais: não há mesentério ao longo de todo o duodeno.",
+    "references": [
+      "https://nucleos.uepb.edu.br/neas/digestorio/",
+      "https://portais.univasf.edu.br/noticias/professor-da-univasf-lanca-e-book-de-anatomia-humana-basica/copy2_of_ebook_Anatomia_Humana_Sistematica_Basica.pdf"
+    ]
+  },
+  "272": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas se comunicam diretamente com o ceco?",
+    "options": [
+      "Jejuno",
+      "Íleo",
+      "Apêndice vermiforme",
+      "Cólon ascendente",
+      "Cólon descendente"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 80 da edição eletrônica, ISBN 9787524700302): O íleo desemboca no ceco pelo óstio ileocecal; o apêndice vermiforme se abre no ceco, e o ceco continua diretamente no cólon ascendente. Nem o jejuno nem o cólon descendente se comunicam diretamente com o ceco.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-digestorio/",
+      "https://portais.univasf.edu.br/noticias/professor-da-univasf-lanca-e-book-de-anatomia-humana-basica/copy2_of_ebook_Anatomia_Humana_Sistematica_Basica.pdf"
+    ]
+  },
+  "276": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais camadas geralmente compõem a parede do tubo digestório?",
+    "options": [
+      "Mucosa",
+      "Pregas da mucosa",
+      "Submucosa",
+      "Camada muscular",
+      "Túnica externa"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 70 da edição eletrônica, ISBN 9787524700302): De dentro para fora, distinguem-se a mucosa, a submucosa, a camada muscular e a túnica externa, que pode corresponder à serosa ou à adventícia conforme a região. As pregas da mucosa não constituem uma camada à parte.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-digestorio/"
+    ]
+  },
+  "278": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas são consideradas partes distintas do intestino grosso?",
+    "options": [
+      "Cólon",
+      "Ceco",
+      "Apêndice vermiforme",
+      "Reto",
+      "Canal anal"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 79 da edição eletrônica, ISBN 9787524700302): Nesta edição, o intestino grosso é dividido em cinco partes distintas: ceco, apêndice vermiforme, cólon, reto e canal anal. Assim, as cinco alternativas estão corretas.",
+    "references": [
+      "https://portais.univasf.edu.br/noticias/professor-da-univasf-lanca-e-book-de-anatomia-humana-basica/copy2_of_ebook_Anatomia_Humana_Sistematica_Basica.pdf"
+    ]
+  }
+}

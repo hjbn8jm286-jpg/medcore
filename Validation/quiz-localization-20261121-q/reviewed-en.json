@@ -1,0 +1,97 @@
+{
+  "208": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where is the piriform recess located?",
+    "options": [
+      "Nasopharynx",
+      "Oropharynx",
+      "Laryngopharynx",
+      "Laryngeal cavity",
+      "Nasal cavity"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 75): The piriform recess lies in the laryngopharynx, beside the laryngeal inlet, not within the laryngeal cavity.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "216": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following lists the digestive glands?",
+    "options": [
+      "Liver, pancreas, spleen, and major salivary glands",
+      "Liver, pancreas, and gallbladder",
+      "Liver, pancreas, and palatine tonsil",
+      "Liver, pancreas, spleen, and small glands in the wall of the digestive tract",
+      "Liver, pancreas, major salivary glands, and small glands in the wall of the digestive tract"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 69): The major digestive glands include the major salivary glands, liver, and pancreas. Small glands also occur in the wall of the digestive tract. The gallbladder stores bile and is not a digestive gland.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "218": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following parts of the intestine does not have taeniae coli?",
+    "options": [
+      "Cecum",
+      "Transverse colon",
+      "Descending colon",
+      "Sigmoid colon",
+      "Rectum"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 79, 81): The cecum and the named parts of the colon have taeniae coli. In the rectum these discrete bands are absent.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "221": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following describes the laryngeal vestibule?",
+    "options": [
+      "The part between the laryngeal inlet and the level of the rima vestibuli",
+      "The part of the laryngeal cavity below the rima glottidis",
+      "The part of the laryngeal cavity below the rima vestibuli",
+      "The part between the rima vestibuli and the rima glottidis",
+      "The parts extending laterally from the middle portion of the laryngeal cavity"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 92): The laryngeal vestibule extends from the laryngeal inlet to the rima vestibuli. The space between the rima vestibuli and the rima glottidis is the middle portion of the laryngeal cavity, with the laryngeal ventricles projecting laterally.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "227": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, at which rib does the inferior border of the lung cross the midaxillary line?",
+    "options": [
+      "Fifth rib",
+      "Sixth rib",
+      "Seventh rib",
+      "Eighth rib",
+      "Tenth rib"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 96): The surface projection of the inferior border of the lung crosses the midaxillary line at the eighth rib. The lower border of the pleura is farther down on the same line.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/thorax_wall_ans.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "250": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur la prostate est correct ?",
+    "options": [
+      "C’est la gonade masculine",
+      "La base de la prostate est au contact du diaphragme urogénital",
+      "Il y a une prostate de chaque côté",
+      "Elle sécrète des androgènes",
+      "Elle est traversée par l’urètre et les canaux éjaculateurs"
+    ],
+    "answer": 4,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 106 de l’édition électronique, ISBN 9787524700302) : La prostate est un organe impair traversé par l’urètre et les canaux éjaculateurs. Sa base est au contact du col de la vessie, tandis que son apex est au contact du diaphragme urogénital. La gonade masculine est le testicule.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie7/site/html/2.html"
+    ]
+  },
+  "265": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles sont les quatre parties de la trompe utérine, de la plus médiale à la plus latérale ?",
+    "options": [
+      "Partie utérine, ampoule, isthme, pavillon",
+      "Pavillon, isthme, ampoule, partie utérine",
+      "Partie utérine, isthme, ampoule, franges tubaires",
+      "Partie utérine, isthme, ampoule, pavillon",
+      "Isthme, ampoule, pavillon, franges tubaires"
+    ],
+    "answer": 3,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 110 de l’édition électronique, ISBN 9787524700302) : La partie utérine est suivie de l’isthme, de l’ampoule puis du pavillon. Les franges bordent l’orifice abdominal du pavillon et ne constituent pas une partie distincte.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie_8/site/html/2.html"
+    ]
+  },
+  "266": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle partie de la trompe utérine est décrite comme le site habituel de la ligature tubaire ?",
+    "options": [
+      "Partie utérine",
+      "Isthme de la trompe utérine",
+      "Ampoule de la trompe utérine",
+      "Pavillon de la trompe utérine",
+      "Franges tubaires"
+    ],
+    "answer": 1,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 110 de l’édition électronique, ISBN 9787524700302) : Le manuel situe habituellement la ligature tubaire au niveau de l’isthme, le segment court et étroit à paroi relativement épaisse.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie_8/site/html/2.html"
+    ]
+  },
+  "267": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé décrit correctement le testicule ?",
+    "options": [
+      "Il se trouve dans le scrotum et fait partie des organes génitaux externes",
+      "Des vaisseaux sanguins, des nerfs et des vaisseaux lymphatiques entrent ou sortent par son bord postérieur",
+      "Il présente des faces antérieure et postérieure ainsi que des bords supérieur et inférieur",
+      "Il est entièrement enveloppé dans la cavité de la tunique vaginale du testicule",
+      "Son extrémité inférieure est reliée au canal déférent"
+    ],
+    "answer": 1,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 104 de l’édition électronique, ISBN 9787524700302) : Les vaisseaux sanguins, les nerfs et les vaisseaux lymphatiques passent par le bord postérieur. Bien que situé dans le scrotum, le testicule est classé parmi les organes génitaux internes.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie7/site/html/2.html"
+    ]
+  }
+}

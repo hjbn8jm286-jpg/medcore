@@ -1,0 +1,126 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "201": {
+      "answerIndices": [
+        0
+      ],
+      "evidence": [
+        {
+          "anchor": "1. 鼻咽 nasopharynx　位于鼻腔的后方，向前借鼻后孔与鼻腔相通，为颅底至软腭后缘之间的一段。在其两侧壁上，下鼻甲后方约1cm处有咽鼓管咽口，空气可由此口经咽鼓管进入中耳鼓室。该口的前、上、",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "b5a6f96f70b4e731faf73ebdbc4c8ea63574c88083fc86da567c6a221fe6271d"
+        },
+        {
+          "anchor": "2. 口咽 oropharynx　位于口腔的后方，上接鼻咽，下通喉咽，向前借咽峡与口腔相通，为软腭后缘与会厌上缘之间的一段。在其侧壁上，腭舌弓与腭咽弓之间有一凹窝，称为扁桃体窝，窝内容纳腭扁桃体。腭扁",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "b1d55c15a1bcc3c22f314917a94412e5c56a2cab68847c2fbabd3ed5c1f221c7"
+        },
+        {
+          "anchor": "3. 喉咽 laryngopharynx　位于喉的后方，为会厌上缘至第6颈椎体下缘之间的一段，向前经喉口通喉腔，向下续于食管。在喉口两侧与咽侧壁之间各有一个深窝，称为梨状隐窝，是异物易滞留的部位。",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "3e752f1232232926e81343e23bc54ac3ed3a1b7a689322cc1569f30e6e92cd23"
+        }
+      ],
+      "key": "A",
+      "qa": "A is false: upper endpoint is skull base, but lower endpoint continues as the oesophagus at inferior border of C6, not the laryngeal inlet. D is a mediated continuity through larynx, not a direct connection. B/C/E supported in p75 opening text.",
+      "supplementalEvidence": [
+        {
+          "anchor": "咽 pharynx 为消化管上端膨大的部分，是消化和呼吸的共同通道。咽为前后略扁的漏斗形肌性管道，全长约12cm。咽位于第1～6颈椎体前方，上起自颅底，下至第6颈椎体下缘高度移行为食管。咽的前壁不完整",
+          "edition": "9787524700302",
+          "page": 75,
+          "paragraphHash": "b6ec5295365093357b797dae792b5fa4ad47148ae6b46f81e28420bb53c12306"
+        }
+      ]
+    },
+    "215": {
+      "answerIndices": [
+        1
+      ],
+      "evidence": [
+        {
+          "anchor": "3. 第三狭窄　位于食管穿过膈肌的食管裂孔处，平第10胸椎体，距中切牙约40cm。",
+          "edition": "9787524700302",
+          "page": 76,
+          "paragraphHash": "9e6a4807cdaffd059fa1c5214e4c2754590776386945eaa15d58f11f735680b7"
+        }
+      ],
+      "key": "B",
+      "qa": "B alone matches approximate 40 cm measured from central incisors for third constriction at oesophageal hiatus near T10. A is second constriction; D has wrong distance; C/E use a wrong baseline. No absolute clinical distance."
+    },
+    "222": {
+      "answerIndices": [
+        3
+      ],
+      "evidence": [
+        {
+          "anchor": "呼吸系统 respiratory system 由肺外呼吸道和肺组成（图3-1）。肺外呼吸道包括鼻、咽、喉、气管和主支气管。肺由肺内各级支气管、肺泡等构成。呼吸道是气体进出的通道，包括肺外呼吸道和肺内",
+          "edition": "9787524700302",
+          "page": 88,
+          "paragraphHash": "fa9e3f9e885dfde1fe9b99de48bb392e5abdbe49b91fc7ddfb68c36544b6839e"
+        }
+      ],
+      "key": "D",
+      "qa": "D alone is false: extrapulmonary airways include main bronchi along with nose, pharynx, larynx, trachea. Upper/lower airway division is distinct; E states pulmonary components without a claim of exhaustiveness. Preserve nonexhaustive meaning and explicit sixth-edition scope."
+    },
+    "53": {
+      "answerIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "evidence": [
+        {
+          "anchor": "图1-61　小腿中部横切面（示筋膜）",
+          "edition": "9787524700302",
+          "page": 39,
+          "paragraphHash": "e1a52480cd616a4a95b162f73b7040f2eb461583ddc2c586c943aa6b8a48812e"
+        },
+        {
+          "anchor": "1）胫骨前肌 tibialis anterior　起自胫骨上端外侧面，止于内侧楔骨和第1跖骨底。作用：伸踝关节（背屈）和使足内翻。",
+          "edition": "9787524700302",
+          "page": 53,
+          "paragraphHash": "57dc20c223f5c30163648cf61fed11e090af1ac71e9faab940359da3674b8606"
+        },
+        {
+          "anchor": "3）趾长伸肌 extensor digitorum longus　起自胫、腓骨上端和小腿骨间膜前面，向下分为4个腱，分别止于第2～5趾的中节、远节趾骨底背面。作用：伸第2～5趾和伸踝关节。",
+          "edition": "9787524700302",
+          "page": 53,
+          "paragraphHash": "3689aa238c229b129acbbd4c43bae5db6623c43f279ce3c39fb46544e56c2961"
+        },
+        {
+          "anchor": "（2）外侧群（图1-82）　有腓骨长肌和腓骨短肌，均位于腓骨外侧。",
+          "edition": "9787524700302",
+          "page": 53,
+          "paragraphHash": "65c9073fce021ea9211a260e89690d65030af94246ab05f30baa5d5e6a9e754e"
+        },
+        {
+          "anchor": "（3）胫前动脉 anterior tibial artery　为腘动脉的终支之一，穿小腿骨间膜上端的裂孔至小腿前面，在小腿前群肌之间下行，至踝关节前方移行为足背动脉 dorsal artery of ",
+          "edition": "9787524700302",
+          "page": 140,
+          "paragraphHash": "3917ca83f5d846231e3e5cb202ec5d9c0a15fbb2e19d86c5297298c7167c512f"
+        },
+        {
+          "anchor": "②腓深神经 deep peroneal nerve：在小腿前群肌之间伴胫前动脉下行，沿途发出肌支支配小腿前群肌和足背肌（图9-28）；终支为皮支，分布于第1、第2趾相对缘的皮肤。",
+          "edition": "9787524700302",
+          "page": 196,
+          "paragraphHash": "79c49259cf96d956c3b676c93de1c33336dc5ad8cfa40dceb0b2ad7556cb413a"
+        }
+      ],
+      "key": "ABCE",
+      "qa": "The anterior crural fascial compartment contains tibialis anterior, extensor hallucis longus (hallux, not thumb), extensor digitorum longus and deep fibular nerve. D fibularis longus lies in the lateral compartment. Need full four-choice selection.",
+      "supplementalEvidence": [
+        {
+          "anchor": "2）𧿹长伸肌 extensor hallucis longus　位于胫骨前肌与趾长伸肌之间。该肌起自胫、腓骨上端和小腿骨间膜前面，止于𧿹趾远节趾骨底背面。作用：伸𧿹趾和伸踝关节。",
+          "edition": "9787524700302",
+          "page": 53,
+          "paragraphHash": "04a913f16a95582f09996a556f798108b3fa5ebba3b88f1bad6a5929b011181f"
+        }
+      ]
+    }
+  }
+}

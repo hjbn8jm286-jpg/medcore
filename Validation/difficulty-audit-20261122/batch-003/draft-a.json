@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:249",
+    "effectiveContentHash": "d85a08de50191d0d25b34f45bbcf3cf0573f7d756abccf1acca3b0408b2769c1",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把三处膨大（前列腺部、尿道球部、舟状窝）与膜部及外口的狭窄分开，必须选全。",
+    "basis": "男性尿道形态，完整键 ABC 与解释相符。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:250",
+    "effectiveContentHash": "ae28820f2b33869f7fb8d28d4ddb42bfd4b00dd3a045aff08a2550426898c01e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "在三处狭窄中直接回忆外口最窄；不是以可扩张性推断。",
+    "basis": "男性尿道最狭窄处，键 E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:259",
+    "effectiveContentHash": "ac525772e6976f7e5175283414c699b676a12de4215b7a3b16c1c7d6134f75f9",
+    "level": 2,
+    "confidence": "high",
+    "reason": "同一交叉关系中区分前上和后下，输精管从输尿管末端前上方越过，故错。",
+    "basis": "输精管盆部原文明确前上方。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:262",
+    "effectiveContentHash": "bc60394e3f882078afdcda8c46c20f9f371112f26e1cb959aa250ee7c3222c0a",
+    "level": 1,
+    "confidence": "high",
+    "reason": "两个互不依赖的直接配伍：头体尾属附睾，射精管由精囊排泄管合成。",
+    "basis": "附睾和输精管小节，完整文本键 B、D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:264",
+    "effectiveContentHash": "1bd672ff04a564c77c3ab5730d93671d5a9f91b60f5f169085669cd74f5ba4b7",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接定义阴道穹的两侧界面及四个分部；后穹较深是补注。",
+    "basis": "阴道形态，定义和说明相容。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:265",
+    "effectiveContentHash": "b9ea64eb5f6fcf8453da763f3eb3de8534e70f4edafa25faf23ad4065cfefb0c",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按连续生精与排泄通道复述到尿道；不误把精囊或前列腺的腺管列进精子原通路。",
+    "basis": "睾丸、附睾、输精管等原文支持顺序；参考答案完整但无逐点规则。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:267",
+    "effectiveContentHash": "254556637a511ff0fd2e655778ac0d24ab3172f9d9efb6d40399c04870161dc2",
+    "level": null,
+    "confidence": "hold",
+    "reason": "要求解释倾屈与支持的关系，参考答案只泛称骶韧带限制移位，漏掉维持前屈的核心对应；不宜按不完整的论述键定级。",
+    "basis": "第六版第112页明确骶韧带牵引宫颈向后上并协同圆韧带维持前屈；阔韧带还限制侧移。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:281",
+    "effectiveContentHash": "9907a5e2b9fd0aef145f5a8288ac83019bbe73618acfa071a47e73aa98c28324",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接补出女性狭义会阴后端地标肛门。",
+    "basis": "会阴定义；解释的分娩提示不参与解题。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:277",
+    "effectiveContentHash": "1b4c1448f1764fb9591ee9acdda7698c47bf4e19621e753125b66c881dbbd936",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较前庭与膀胱或男性尿道的开口归属，选女性尿道外口及阴道口。",
+    "basis": "女性外生殖器图及女性尿道；解析另提未进选项的前庭大腺。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:260",
+    "effectiveContentHash": "9fc99b8b27da7cb6a23e09522ca765aeb7855831d1e718082c4ea0dc7cdb5d0a",
+    "level": 2,
+    "confidence": "high",
+    "reason": "增生只提供情境，把前列腺定位到其包绕段即可，不需诊断或推断进展。",
+    "basis": "前列腺及男性尿道结构；键 C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:280",
+    "effectiveContentHash": "09f4b047377430c8dd7b33010ca9e976436ceb6fcb5f3afc4598151157d8a402",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认教材所记坐骨肛门窝是肛周脓肿易发部位。",
+    "basis": "第六版坐骨肛门窝段明列；不要求处置推理。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:263",
+    "effectiveContentHash": "62ad2cff9d79c4dfe45497674b26bf8112d09d273605efc11cd7e80ecbecc9ec",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "依卵巢血管的入盆通路与圆韧带至腹股沟管的走向分别配伍。",
+    "basis": "第六版卵巢悬韧带为卵巢动静脉出入通路，圆韧带行经腹股沟管；阔韧带泛含血管，下轮可把第1问限定为卵巢血管入盆通路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:552",
+    "effectiveContentHash": "9b9810604bf5610883dab176974d085b7a4264ed736705c6d4f2c77b81405c32",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以位置、凹向及相对恒定区分耻骨下弯与可拉直的前弯。",
+    "basis": "男性尿道原文用凸向下后方；参考键凹向前上方等价。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:266",
+    "effectiveContentHash": "f4997d2fb312ffae23d23e0a69af6949194ed8f652b12459b13b55349be7346d",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆子宫底、体、颈并列出峡及宫颈两分部，位置顺序无额外推理。",
+    "basis": "子宫外形，完整形态参考答案明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:268",
+    "effectiveContentHash": "837500debf821719a46945ace958bbddac09942229d3600c07db891a1b9dd26e",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "把生精和储熟、输送、分泌分别归属，区分精子通路与前列腺分泌入尿道。",
+    "basis": "睾丸、附睾和前列腺结构功能；参考答案有可识别完整点，但无逐点权重。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:284",
+    "effectiveContentHash": "bf74a827b7d5fbbbd59b07fad136f99e0abd28ac565904484ad98224238dae38",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接辨认唯一不成对的男性附属生殖腺是前列腺。",
+    "basis": "男性附属腺分类；另两类成对。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:291",
+    "effectiveContentHash": "63d3bb91f0b8dca7799f6c4b77f9f315b9011688f5458f94492e724ccbd42ac2",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分两类海绵体、前后两端膨大、尿道及背深静脉所在层次，选全 ABC。",
+    "basis": "阴茎构造和横切图，D/E 对照关系与解释一致。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:261",
+    "effectiveContentHash": "6c226977e18260c13088c273f0fb6e662463794cbb433055c5c778ce0fbe5d71",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按子宫部—峡—壶腹—漏斗排顺序取壶腹邻部；妊娠是背景不是临床推理。",
+    "basis": "输卵管分部；键 D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:283",
+    "effectiveContentHash": "8d49026a39da35c2919d136636a1b7efedc7bd88f3cb6acf95844377b5227d42",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较精索的起止与输精管完整路线，识别盆段脱离精索，故全程判断错误。",
+    "basis": "输精管分段与精索定义均直证。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:295",
+    "effectiveContentHash": "5f00e6e8816e0c57f4ba9594b1b43666d8fd0d005a9d59c80ccbfe4da74f22ab",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对应不同腹壁组织层的延续：外斜肌腱膜为外筋膜，内斜肌及腹横肌下部为提睾肌。",
+    "basis": "第六版阴囊被膜及腹肌正文明确两来源；完整文本键 A、B。"
+  }
+]

@@ -1,0 +1,398 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:4",
+    "effectiveContentHash": "9ad2bf6d967ca666f33572ec62b3250416cc408310389780de45857bd53d6978",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "晶状体混浊并影响视力称白内障；近视和远视分别是成像在视网膜前或后的屈光问题。",
+    "kind": "单选",
+    "knowledge": "晶状体",
+    "localID": 4,
+    "medicallyReviewed": true,
+    "options": [
+      "白内障",
+      "青光眼",
+      "斜视",
+      "色盲",
+      "视网膜剥离"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "以下眼疾,与晶状体病变关系最为密切的是()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 4",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:12",
+    "effectiveContentHash": "1696521b1393689b3656c31721ce8895481773255e87de967556cf3b50dd9c32",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "房水由睫状体产生，充满眼房。巩膜静脉窦参与回流，不是产生房水的部位。",
+    "kind": "单选",
+    "knowledge": "房水",
+    "localID": 12,
+    "medicallyReviewed": true,
+    "options": [
+      "虹膜",
+      "晶状体",
+      "睫状体",
+      "玻璃体",
+      "巩膜静脉窦"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "房水产生于 ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 12",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:491",
+    "effectiveContentHash": "25865a2a903f733adadff778cb73dcbd0b371126c46741d1dbfc8d3088b8404c",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "教材以阴气不足、不能制阳、阳相对偏盛解释阴偏衰的虚热。本病例所列盗汗、五心烦热、舌红少苔、脉细数等共同指向虚热而非实热。",
+    "kind": "单选",
+    "knowledge": "第二节 基本病机",
+    "localID": 491,
+    "medicallyReviewed": false,
+    "options": [
+      "阳气偏盛",
+      "阴气偏盛",
+      "阴气偏衰",
+      "阳气偏衰",
+      "阴盛格阳"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "患者，男，21岁。低热反复发作月余，现低热，五心烦热，骨蒸潮热，消瘦，盗汗，舌红少苔，脉细数。考虑病机是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第24题（习题书第135页）；教材ISBN 9787524703235 本版电子正文第163页 · 第二节 基本病机",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:786",
+    "effectiveContentHash": "6ccf84320aef57663c691226450238f3e65741ba7d8735bea2261a39889b304a",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": false,
+    "explanation": "前列腺为不成对的实质性器官，位于膀胱与尿生殖膈之间，包绕尿道起始部。精囊排泄管与输精管壶腹末端先汇合成射精管，由射精管穿过前列腺实质。",
+    "kind": "单选",
+    "knowledge": "第二节 男性生殖系统",
+    "localID": 786,
+    "medicallyReviewed": false,
+    "options": [
+      "为不成对的实质性器官",
+      "位于膀胱和尿生殖膈之间",
+      "有男性尿道穿过",
+      "有射精管穿过",
+      "有精囊排泄管穿过"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于前列腺的描述，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第1882行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:258",
+    "effectiveContentHash": "0109bb03021382fb7e512dd3e3f9ebc32b8f0850913aeacdf5da0463b24559c9",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "睾丸是男性生殖腺，前列腺等是附属腺。",
+    "kind": "单选",
+    "knowledge": "男性生殖腺",
+    "localID": 258,
+    "medicallyReviewed": true,
+    "options": [
+      "前列腺",
+      "尿道球腺",
+      "睾丸",
+      "精囊",
+      "附睾"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "男性生殖腺为( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 69",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:267",
+    "effectiveContentHash": "e3de042f89c15fcdd6fe176b01515c2708dddcbfe6d15e1b0170d44253e25369",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "后缘有血管、神经、淋巴管出入；睾丸属于内生殖器。",
+    "kind": "单选",
+    "knowledge": "睾丸",
+    "localID": 267,
+    "medicallyReviewed": true,
+    "options": [
+      "位于阴囊内,属外生殖器",
+      "后缘有血管、神经、淋巴管出入",
+      "由前、后面和上、下缘",
+      "完全被包裹在睾丸鞘膜腔内",
+      "下端连于输精管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "正确描述睾丸的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 78",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:740",
+    "effectiveContentHash": "de94989e16a406c6406e133074b00a227e0ddfda885805b7754587421f0047d4",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "本题考查的是肝外胆道的组成。肝外胆道包括胆囊和输胆管道，输胆管道又包括肝左管、肝右管、肝总管、胆囊管及胆总管。胆汁由肝细胞分泌，未进食时经肝管、胆囊管进入胆囊储存和浓缩，进食后胆囊内胆汁经胆囊管、胆总管、肝胰壶腹、十二指肠大乳头进入十二指肠。",
+    "kind": "单选",
+    "knowledge": "第三节 消化腺",
+    "localID": 740,
+    "medicallyReviewed": false,
+    "options": [
+      "胆囊有产生、贮存和浓缩胆汁的功能",
+      "胆汁经肝管、肝总管、胆囊管排入十二指肠",
+      "胆汁由胆囊产生，经胆囊管、胆总管排入十二指肠",
+      "胆汁经胆囊管、肝管、胰管、胆总管排入十二指肠",
+      "胆囊内胆汁经胆囊管、胆总管、肝胰壶腹、十二指肠大乳头进入十二指肠"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于胆汁的产生及排出途经的说法，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第537行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:833",
+    "effectiveContentHash": "41c0255ee63fc36a21534c4deea9a5dca48b13c29bf3f442631c932f829414ca",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "直肠横襞是直肠壶腹内由环行肌和黏膜形成的半月形皱襞，可作镜下定位参考。会阴曲凸向前，骶曲凸向后。壶腹为直肠下段的膨大。教材所列女性直肠前方的邻近器官包括子宫和阴道。",
+    "kind": "单选",
+    "knowledge": "第二节 消化管",
+    "localID": 833,
+    "medicallyReviewed": false,
+    "options": [
+      "直肠横襞为直肠镜检的标志",
+      "会阴曲与脊柱骶曲的突向一致",
+      "直肠横襞为环形皱襞",
+      "直肠上段肠腔膨大称直肠壶腹",
+      "直肠前方在女性仅与卵巢相邻"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于直肠的描述，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第257行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:270",
+    "effectiveContentHash": "ba45ebe672413ff1da9e7a43e79d9d95d70d929bd9724f3957f44fdf84aeff7b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "结肠的外形可见结肠带、结肠袋及肠脂垂，这三项有助于与直肠区分。系膜及集合淋巴滤泡不是这里所考的三项外形标志。",
+    "kind": "多选",
+    "knowledge": "直肠、结肠",
+    "localID": 270,
+    "medicallyReviewed": true,
+    "options": [
+      "结肠带",
+      "系膜",
+      "结肠袋",
+      "肠脂垂",
+      "有无集合淋巴滤泡"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "结肠区别于直肠的结构特点主要有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 1",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:27",
+    "effectiveContentHash": "ef1cf8ecacc4a824837b0fb5fe07dc83293b020d60f54b5d13434618b26b7e1e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺尖与胸膜顶突入颈根，穿刺时需注意。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 27,
+    "medicallyReviewed": true,
+    "options": [
+      "高出锁骨内侧份和第一肋以上达颈根部",
+      "只停留在胸廓上口平面以下",
+      "不超过第2肋间隙下缘"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺尖向上突入的范围通常是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺 · AN-0576 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:40",
+    "effectiveContentHash": "28ca7e874c72b2a16c3b60528d15732b4654170ce587384289c0f2ccde51179e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "膈面凹，右肺下方邻肝，左肺下方邻肝、胃和脾等。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 40,
+    "medicallyReviewed": true,
+    "options": [
+      "前列腺",
+      "硬腭",
+      "甲状腺",
+      "膈"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺的下面（膈面）与哪一结构相邻？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺 · AN-0577 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:50",
+    "effectiveContentHash": "ca7dcf2f15a3240f4d6a66e0ed33b2d99e9a7269e1c898c2dadab79a1486010d",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "气管隆嵴是气管镜定位左右主支气管的重要标志，偏向左侧。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 50,
+    "medicallyReviewed": true,
+    "options": [
+      "肺韧带",
+      "气管隆嵴",
+      "会厌",
+      "声带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "气管权的腔内嵴状隆起称为？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-0562 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:103",
+    "effectiveContentHash": "13be871d76762286239a971f960d9f4043b76e390b0bed66e59d43d15609a1f0",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "髋关节；股骨头；髋臼；股骨头韧带；髋臼唇",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "比较主要关节的囊内韧带和关节唇。",
+    "kind": "填空",
+    "knowledge": "第三节 关节学",
+    "localID": 103,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "人体既有囊内韧带又有关节唇的关节是____，该关节由____和____组成，囊内韧带名称为____，关节唇称为____。",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第25、26页。",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:89",
+    "effectiveContentHash": "9cebb1fa1673b92006de83f507f53683bf6dd51ab8a21d392b48164ca7a6e7b6",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "股骨头韧带为囊内韧带；囊外主要有髂股、坐股与耻股韧带。",
+    "kind": "多选",
+    "knowledge": "第三节 关节学",
+    "localID": 89,
+    "medicallyReviewed": false,
+    "options": [
+      "股骨头韧带",
+      "髌韧带",
+      "髂股韧带",
+      "腓侧副韧带",
+      "坐股韧带"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列韧带属于髋关节的是（　）",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第23页。",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:148",
+    "effectiveContentHash": "fbfe1782e304837a6d9d20eddd716fd637a7703c25777e230839bf7e5e73d2a4",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "定点；动点",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "定点和动点以运动时相对固定或移动为参照。",
+    "kind": "填空",
+    "knowledge": "第四节 肌学",
+    "localID": 148,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "骨骼肌收缩时，在相对固定骨上的附着点叫____，在移动骨上的附着点叫____。",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第35页。",
+    "textbook": "人体解剖学"
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:272",
+    "effectiveContentHash": "50e8981617a66ee9d4ff6289c7bd0e8bc531b94e92a9442d475e5b94d02f2016",
+    "level": 1,
+    "reason": "直接复述辨证的标准定义：四诊资料、综合分析、确立证。",
+    "confidence": "high",
+    "basis": "参考答案与教材辨证论治概念，未要求据新症状确定某证。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:470",
+    "effectiveContentHash": "80bd0a8bd04386c812bbc0be5cf9a146252625ef0be5cba38301f287484b010a",
+    "level": 2,
+    "reason": "辨认一天内的病情盛衰，而非季节变化、正常生理或防治；题干使用教材现成例句。",
+    "confidence": "high",
+    "basis": "E；本版第8页昼夜时辰与人体疾病逐字见「旦慧昼安，夕加夜甚」。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:492",
+    "effectiveContentHash": "8709773129cd6bee3f86e48c3f96e441ea833320bd9394d70402b4781ab3d3b7",
+    "level": 1,
+    "reason": "直接匹配滋阴派代表朱丹溪；仅一小问。",
+    "confidence": "high",
+    "basis": "文字键D；绪论金元医家段，朱震亨即朱丹溪。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:497",
+    "effectiveContentHash": "5dfc64c14b9905d9d4e631237265e0b14193ca728edb2e07f5191821f747ef0d",
+    "level": 2,
+    "reason": "按病名和观察到的体征作类别辨析，须选全感冒、胸痹、痢疾。",
+    "confidence": "high",
+    "basis": "ABE；病、证、症区分，舌红和苔黄是体征。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:574",
+    "effectiveContentHash": "920cd3fdf052360c335bbbfa61db91e9fef05dec566b5555382f7118041f601c",
+    "level": 1,
+    "reason": "直接填写理论体系的两个固定特点。",
+    "confidence": "high",
+    "basis": "第6页整体观念及辨证论治；两个空非相互推导。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:510",
+    "effectiveContentHash": "12ee39997ea9b2576bd6a7e09e2b618b9660d10e73f747326b635d30d509865d",
+    "level": 1,
+    "reason": "直接复述证是疾病一定阶段病机本质的概括。",
+    "confidence": "high",
+    "basis": "参考答点病因、病位、病性、病势属同一个定义。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:519",
+    "effectiveContentHash": "f1c0cde5c6a614ef046882ff35130d7773a2f533b7dabaf6a36d204d383f20bc",
+    "level": 1,
+    "reason": "直接将教材重要主张与医家对应。",
+    "confidence": "high",
+    "basis": "A；第4页张从正「病由邪生」。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:547",
+    "effectiveContentHash": "87a5eed69e6a5c8409aaec3ffae1700d79fa1de7623378af2be16cb3e302d161",
+    "level": 1,
+    "reason": "直接识别绪论所列的同一学派成员；无需比较医家的理论。",
+    "confidence": "high",
+    "basis": "BCD；本版近代段还列朱沛文，不在选项中。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:558",
+    "effectiveContentHash": "668b260da93b4bb1445f3be23dd3379e2c94a4f2380aeed889b5fbf10eaa89b1",
+    "level": 1,
+    "reason": "复述一个定义的两个层次：人体整体以及人体与环境统一。",
+    "confidence": "high",
+    "basis": "第6页整体观念；不要求举例或分开解释自然与社会。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:520",
+    "effectiveContentHash": "e33bd160e84b1fc87d2b029610c17dc1cdeaf232217f1d5439aae441807c08d4",
+    "level": 1,
+    "reason": "直接再认教材标为第一部脉学专著的《脉经》。",
+    "confidence": "high",
+    "basis": "E；第3页原文明确「第一部脉学专著」，不是靠一般史学推断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:570",
+    "effectiveContentHash": "86c8147f4cc11575be98ac1bb984707afcbaee656481cd2ca57edf06fd5f8372",
+    "level": 1,
+    "reason": "直接列出术语在本版的三个并列方面；熟悉教材目录即可。",
+    "confidence": "medium",
+    "basis": "ABC；D可归到形神整体性，E非同级分类。若按邻近类别排除可视为L2，但不是必走路径。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:560",
+    "effectiveContentHash": "ab1dbbaf08027240e59631da7b50f4e281399cf0976320adc375f63baa1a2670",
+    "level": 1,
+    "reason": "直接复述由临床表现反推病因这一术语。",
+    "confidence": "high",
+    "basis": "第134页；不要求针对个案开展辨证。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:567",
+    "effectiveContentHash": "290bf51b28cc3a9abbb487745075ce7ee545db2baad905d21af2518254a3fcac",
+    "level": 2,
+    "reason": "用阶段性病机概括区别于病名和单项症状/体征。",
+    "confidence": "high",
+    "basis": "C；心脉痹阻为证；单一分类关系。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:571",
+    "effectiveContentHash": "804e6311e92ae1d096bc184bdd270057f7c0134f9ee9c3699d798281371a85ea",
+    "level": 2,
+    "reason": "将季节、昼夜影响到生理、病理与防治的不同实例归入同一整体观类别。",
+    "confidence": "medium",
+    "basis": "ABCDE；第7–8页直接支持类别及B/C/E，第25页养生明确D；A具体口诀未在绪论逐字出现但题目以所述变化作分类，不考口诀校订。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:568",
+    "effectiveContentHash": "66e0c569c660282d459594ab57defbe04069e0fa5aa788d153762f08465a7503",
+    "level": null,
+    "reason": "题干断言「首次提出」；本版仅明确该书的分类为后来理论的确立奠定基础，不能据此替代史学先后断言。",
+    "confidence": "hold",
+    "basis": "绪论《神农本草经》原文为「为……确立奠定了基础」，解析把它改成确立；如改成奠基属L1。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:572",
+    "effectiveContentHash": "b34b01fc1e2b0ce4ecb58581b56ac429064d686afadda7374b1dbb71669b7561",
+    "level": 2,
+    "reason": "区分可造成同病不同证的时间、地域、阶段、体质与并非辨证依据的医生习惯。",
+    "confidence": "high",
+    "basis": "ABCE；不是说这些变化必然使治法不同，原解析以不同证为前提。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:569",
+    "effectiveContentHash": "1fbc552d4a14097e061c0d45d3e469c433fe5b863c47ab0eb365b817a797bca3",
+    "level": 1,
+    "reason": "直接对应专著与其理论创立的固定史实，不需运用辨证规则。",
+    "confidence": "high",
+    "basis": "D；本版吴瑭条明确《温病条辨》创立温热病三焦辨证。"
+  }
+]

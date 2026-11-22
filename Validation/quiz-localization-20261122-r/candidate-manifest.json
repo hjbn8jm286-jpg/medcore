@@ -1,0 +1,41 @@
+{
+  "batch": "R",
+  "stageOnly": true,
+  "candidate": "ReviewedQuizLocalizations.candidate.json",
+  "sha256": "dfc04918155d3fe3eee7709f277dc83f1de4ceb7622f0d8eeb0fa2e4a20d1569",
+  "baseQSHA256": "b03ec5bbc35c28d39821f41c4ba25dd2327802e6f95e9e43df9b27c56b6f9e72",
+  "unchangedQItems": 646,
+  "newItems": 60,
+  "totalItems": 706,
+  "questionIDs": [
+    197,
+    199,
+    202,
+    209,
+    226,
+    230
+  ],
+  "exactNativeLocators": 8,
+  "cumulativeTestRows": 671,
+  "cumulativeExactFieldLookups": 4665,
+  "rNegativeChecks": 480,
+  "rMovedOptionsChecks": 60,
+  "qaLogSHA256": "754b379f984e348cd093acf610dbcf0ae241529dbc9d84dd84355a75a7b0d093",
+  "inputSHA256": {
+    "native-locators.json": "0095b20f497fb66f0f93cd8e0c4e4134046fa9e4febfe1a4c0208047a7462621",
+    "native-rows.json": "42a6d9230c71be252b3367d7ee1851fe8c379f2d2267b3c52f6f3c85652a0d48",
+    "raw-vs-effective-batch.json": "b89873f9c000719a5c4ec89238bb2826723b48a77a2f3f10f608ecc8c4d57726",
+    "reviewed-ar.json": "32309c583c96aa9f4b1c4c66410713f6f4d04cc01be2d640159abdc5e140762d",
+    "reviewed-de.json": "ef601d920a43f73fec171b38fbdf728f3924fd15d8ae4f7f7b5aeff38bfaf9f3",
+    "reviewed-en.json": "220f428f55be818999094b14008ec7565d229302b0a687b1b546fe11b9a68973",
+    "reviewed-es.json": "ef9fba76beb2fb02ad7071326e2aeb270a0c16c226237830cc0cf94212be66c0",
+    "reviewed-fr.json": "2d1082be518899ad88acdf73488f6175ff2940fcf699a7f82e200e712e27fb0f",
+    "reviewed-ja.json": "df38d0453aa5f8528fa8991a15319eb8b42ee2131873bc95ea415085410bc413",
+    "reviewed-ko.json": "c20cf81b8659abea5097559fcc5f052e5fc4708892c742ca7aaa2a2e346a6501",
+    "reviewed-pt.json": "5867637df6fc10df616857711d222112bc4ce080ff0aa607e59aa5fec3e270e7",
+    "reviewed-ru.json": "fe258d9167115900a52f5af38c6bb7250b0a75765ae4b9251ceb34dd04bde915",
+    "reviewed-zh-Hant.json": "30b1eb7d55244aaa1348a428353b526ca3f20811efc3df1ff7c470912b08eee9",
+    "source-fixture.json": "ffbd385b4323fe20089b72ad6e44a79bad46af5a43631cf4d2300f8e939ef674",
+    "source-review.json": "d0f7234ddfc93b12206057dd248cae4d36d3ad1535fb5123a3c6964872643075"
+  }
+}

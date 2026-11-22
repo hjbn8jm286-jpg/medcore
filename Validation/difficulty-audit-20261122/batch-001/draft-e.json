@@ -1,0 +1,130 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:5",
+    "effectiveContentHash": "99d74ebf3c6633ed179752e8db45777a5019ec3537b2abc28301818815278bd5",
+    "level": 3,
+    "reason": "在外伤失血在先、随后出现脱证的病例中应用气血关系，排除气不摄血的反向因果。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文169页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:24",
+    "effectiveContentHash": "2f5a07f7f368a0d9d1c70e3b8306ad025507ac3a9f035ef2083ec7c31deae3a8",
+    "level": 1,
+    "reason": "直接回忆病机是疾病发生、发展与变化的机理；显式评分点只有这一概念。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文153页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:556",
+    "effectiveContentHash": "77bd8e6d07fa6aae9220ee12ee5a83e5d95d6340bbbdb688f7db9f244aff6bdb",
+    "level": 1,
+    "reason": "原句双空记忆，须保留“正气不足”的不足二字。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:403",
+    "effectiveContentHash": "d23179a1ff82adf791f8a01c7147a97d7381e0fc5a1f11c4b3e772ae1be43310",
+    "level": 1,
+    "reason": "直接认出所列五类皆是复发诱因；第六类环境变化未列为选项，不影响全部五项为真。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文159页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:432",
+    "effectiveContentHash": "85aa3bdb28bed34e1c6d1c34b21361a1388df7c49d0dc2ff92ee2b6e66f080e6",
+    "level": null,
+    "reason": "题干宽泛，参考答案要求虚实错杂、真假与转化，解析却要求虚实各自的成因和表现，未见评分点划清得满分范围。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文159–163页；内容存在但评分边界不清"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:349",
+    "effectiveContentHash": "988d0b51e1e17617052e9a293a9e4501163d8a3943f49b7674df3d8bd19e4138",
+    "level": 1,
+    "reason": "直接认出发病内因是正气不足。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:274",
+    "effectiveContentHash": "b0281b7a2d53810da5f9b74c5fbee279a102443a9d1fbcd7b616401871a6db37",
+    "level": 1,
+    "reason": "回忆定义的三个固定组成：偏盛或偏衰至极、相互排斥、寒热真假。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文164页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:404",
+    "effectiveContentHash": "dcdd492d9074087e4721977f3cad1e63184bc83cf7bc6c97961e50fa374f8f42",
+    "level": 1,
+    "reason": "逐项再认教材列举的五类发病形式，无额外辨析或应用。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文157–159页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:433",
+    "effectiveContentHash": "dee19d34e83026835922a0267d0fe794c96300a342c80fa7570874bcdd44bdde",
+    "level": 2,
+    "reason": "在津液不足同一框架内比较津、液的亏耗与代表性表现，并说明脱液必兼伤津的单向关系。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文168页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:350",
+    "effectiveContentHash": "f26bcce4ff6ea834ff6a730474e206ed85deaf7eb3d9bfd25d0fa4d9a0ca73ce",
+    "level": 1,
+    "reason": "直接回忆邪气是发病的重要条件并选其侵害一项。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154–155页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:429",
+    "effectiveContentHash": "ae85cfb57934c72dae84d592a323845e36ee1e9c30e6326567ae0cc4001b7362",
+    "level": 1,
+    "reason": "直接回忆正气的定义与其固定能力清单；解析明确四类能力是答题要点。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:405",
+    "effectiveContentHash": "1e0226aeba91c3e11cc2b9b11bba52f528b91b27325627f53372590955c0d52f",
+    "level": 2,
+    "reason": "用教材分类区分环境因素与情志，工作与生活合列不妨碍两项分别都成立。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文156页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:351",
+    "effectiveContentHash": "43d308aa398fbdf5592c02fc18cffa24e1f2642c85481d5202ae8dcc513daf80",
+    "level": 2,
+    "reason": "区别发病所需单方因素与最终决定发病与否的邪正相搏关系。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154页总述；题源定位为156页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:430",
+    "effectiveContentHash": "4b37e523038ad4cca7a82f90493cba4d0b74a1b7a479157de5d44c38a485f1db",
+    "level": 1,
+    "reason": "回忆邪气定义并举教材式例子，三组例子不需独立推导。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文155页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:406",
+    "effectiveContentHash": "ea854802744c882623783641ad85022d0ec67d3dc59dcaba108c1a4b84a2fcd0",
+    "level": 2,
+    "reason": "依是否具有致病性辨别所列各项；正常情志活动不等于情志内伤。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文155页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:352",
+    "effectiveContentHash": "f67faa5bb6cb896ce33925e9b4ff66bc2973e41abcee5021f3eb20145f2df3a5",
+    "level": 2,
+    "reason": "按正气作用条目区分防御、祛邪、修复与调节，排除非本段分类项“营养”。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154页"
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "193": {
+    "prompt": "依邵水金《人體解剖學》第六版，肝臟左縱溝的後半部內有哪個構造？",
+    "options": [
+      "膽囊",
+      "靜脈韌帶",
+      "下腔靜脈",
+      "肝圓韌帶",
+      "肝鐮狀韌帶"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 82 頁：肝左縱溝的前部容納肝圓韌帶，後部容納靜脈韌帶。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Liver.html"
+    ]
+  },
+  "195": {
+    "prompt": "依邵水金《人體解剖學》第六版，闌尾根部的體表投影通常在麥氏點。麥氏點位於何處？",
+    "options": [
+      "肚臍與右髂前上棘連線的中 1/3 與外 1/3 交界處",
+      "肚臍與右髂前上棘連線的中 1/3 與內 1/3 交界處",
+      "兩側髂前上棘連線右側的中 1/3 與外 1/3 交界處",
+      "兩側髂結節連線右側的中 1/3 與外 1/3 交界處",
+      "肚臍與右髂前上棘連線的中點"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "電子教材第 80 頁：麥氏點是闌尾根部通常的體表投影，位於肚臍與右髂前上棘連線上，中 1/3 與靠近右髂前上棘的外 1/3 交界處。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/SMAIMA.html"
+    ]
+  },
+  "203": {
+    "prompt": "依邵水金《人體解剖學》第六版，十二指腸懸韌帶（屈氏韌帶，Treitz ligament）可用於辨認哪個部位？",
+    "options": [
+      "十二指腸的起始處",
+      "空腸的起始處",
+      "迴腸的起始處",
+      "十二指腸降部的起始處",
+      "以上皆非"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 78 頁：此韌帶固定十二指腸空腸曲，後者是空腸起始處的解剖標誌。",
+    "references": [
+      "https://web1.cmu.edu.tw/courseinfo/Home/Course_outline?mCos_Class=A&mCos_id=22000903&mSmtr=1131"
+    ]
+  },
+  "229": {
+    "prompt": "依邵水金《人體解剖學》第六版，氣管鏡檢查時，哪個構造可作為定位標誌？",
+    "options": [
+      "氣管分叉",
+      "氣管隆突",
+      "左主支氣管",
+      "右主支氣管",
+      "聲門裂"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 94 頁：氣管隆突是氣管分叉內面向上突起的半月形縱嵴，不泛指氣管分叉本身。",
+    "references": [
+      "https://thesis.lib.ncku.edu.tw/thesis/detail/d9a42d2622fd3cfdb274a8b4dca867a7/?seq=3"
+    ]
+  },
+  "232": {
+    "prompt": "依邵水金《人體解剖學》第六版，最大的喉軟骨是哪一個？",
+    "options": [
+      "甲狀軟骨",
+      "環狀軟骨",
+      "杓狀軟骨",
+      "會厭軟骨",
+      "以上皆非"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "電子教材第 90 頁：甲狀軟骨是最大的喉軟骨，由兩塊軟骨板構成，形成喉的前壁及兩側壁。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "238": {
+    "prompt": "依邵水金《人體解剖學》第六版，在鎖骨中線上，胸膜下界的體表投影與哪一根肋骨相交？",
+    "options": [
+      "第 6 肋",
+      "第 8 肋",
+      "第 10 肋",
+      "第 9 肋",
+      "以上皆非"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 97 頁：在鎖骨中線上，胸膜下界平對第 8 肋，肺下緣則平對第 6 肋，兩者不同。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/PPP.html"
+    ]
+  }
+}

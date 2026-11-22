@@ -1,0 +1,106 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:35",
+    "effectiveContentHash": "1944ed73bf1a9dd09367bf1e223d8fed6ce3f31d65855cb7268d4e0a161aff2d",
+    "level": 1,
+    "reason": "直接复述象思维定义中的观察基础、类推方式与认识对象。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文35–36页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:51",
+    "effectiveContentHash": "ecb466176b4acaa69c16a12e255fc6f8459d784e4b6cd0c3dcb87c7dc18e850c",
+    "level": 2,
+    "reason": "对照三种方法的区别：观察直观形象、由外象抽象内在、取象比类；明示评分点未要求独立新例。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文35–36页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:60",
+    "effectiveContentHash": "3effbcf2d4256b8cfca8ff34b6982ddcfc81e1798b4cbc4d8a57021211a7a2c2",
+    "level": null,
+    "reason": "“结合……举例”可读为三个维度均应以例说明，参考唯一显式例只覆盖整体宏观和形神，评分第五项未说明天人是否也须举例。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文36–39页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:66",
+    "effectiveContentHash": "158a8dcf372ff885fb3a4fdf93c4434f124b14f7318a4a46bc09531ef42c037b",
+    "level": 1,
+    "reason": "“司外揣内”是教材意象思维条目直接列出的术语。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文36页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:72",
+    "effectiveContentHash": "9e8bab644b50bc161ce1801f3a61b2c745a30a70c6e7a16a0704c23dd9660af8",
+    "level": 2,
+    "reason": "辨别系统思维的三个内容与变易思维的恒动、动静两项。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文36–40页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:36",
+    "effectiveContentHash": "6ccc33b73fb0050428924094032f3520f12e4e61794cb776566184dac3d7fa9e",
+    "level": 1,
+    "reason": "直接回忆形承载神和形神相统一的定义。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文38–39页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:52",
+    "effectiveContentHash": "eac3851c9217b09aaa8f618c7340862c0df31e452c12c07c8393b796f700dc3d",
+    "level": 2,
+    "reason": "说明恒动、相对静与动态中和的已学关系；中和是正文目标而非第三个独立标题。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文39–41页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:61",
+    "effectiveContentHash": "83eeed4c9a99f06333cb54aea68468a0ccb8cee2572ee7428d4dcc64833b1c3a",
+    "level": 2,
+    "reason": "按三种相应关系整理天人合一内容，再说明其生理病理、诊疗和养生意义；不需处理新病例。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文37–38页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:180",
+    "effectiveContentHash": "be0fc87f8faa576f4d0d749bccebb86593e7436811093cbd9189262bcfdd13fe",
+    "level": 1,
+    "reason": "抓住“主要采用”直取形象思维的观察法。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文35页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:183",
+    "effectiveContentHash": "033d292290f3f8fc01bab3680b2123014e7b49d395ad16d554b30d2f10d4f3cb",
+    "level": 2,
+    "reason": "按整体联系的判据辨认各学说的系统性；题问“体现”，并非把三门哲学基础列作本节子目。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文绪论、36–39页；哲学三项属跨章例示"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:37",
+    "effectiveContentHash": "c706158bbaa686cf18a96d0169d2ff1f8e44a5cf42bb833d7eb3e7eb4af53e12",
+    "level": 1,
+    "reason": "直接回忆天、地、人本于一气、同构同律并相参相应。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文37–38页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:181",
+    "effectiveContentHash": "06337a75fcdf2122eabb088159522f203a2a166ab42820bf16d586d0d6433ef4",
+    "level": 1,
+    "reason": "河流湖泽与十二经、奇经对应是教材应象思维下的原例，直接再认即可。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文36页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:182",
+    "effectiveContentHash": "a9ebb3086af17aa92e1371a9bd1d8710adf2178da3ac7d9f2e290c4218e673c9",
+    "level": 1,
+    "reason": "引文为教材动静相召的原例，选其上位类型变易思维，不需新情境推理。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文40页"
+  }
+]

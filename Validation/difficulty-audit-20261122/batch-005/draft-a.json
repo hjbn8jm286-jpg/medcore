@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:257",
+    "effectiveContentHash": "02fa0eaaa47ebca7f821e690362ba1c94fe91b01f27c0b2ea1a1564b0fc7b9b4",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆女性膀胱与子宫之间陷凹的名称，不需要重建盆腔空间。",
+    "basis": "腹膜反折条目，键 B；直肠子宫在后，直肠膀胱属男性。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:527",
+    "effectiveContentHash": "457de69fe26d25c6d2947636859f189c6d1641b461ddbdbe9bc4a1bcb194d85b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "从胰尾经胰体至胰头，与大乳头、小乳头开口分别配对；选全主、副管各特征。",
+    "basis": "胰管条目，完整键 ACD；副胰管的存在本有变异。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:529",
+    "effectiveContentHash": "278a889dd88aff0c7da62a71857f89d8acc3340c313fda2a61257989ea97ccbc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分系膜根与整个系膜，描述固定线的起点、向右下走向与终点。",
+    "basis": "第六版系膜段明列左侧第2腰椎处至右骶髂关节前方。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:732",
+    "effectiveContentHash": "76c5b79d733897d01a9b46edf21a83feea788c294d565d5e16922185c107c71e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按形成组织区别环行肌增厚的幽门括约肌与黏膜皱襞的幽门瓣，两空有固定顺序。",
+    "basis": "第六版胃壁段双重证据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:736",
+    "effectiveContentHash": "adde5a37ba072e172a305eb16013440a498c03f1b447fa457c6e58fde657e896",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "将胃的壁弯口、四分部及幽门亚部和体表区/椎体定位归类描述，不需将其用于新情境。",
+    "basis": "第六版胃的位置及形态；参考答明确，但解析额外展开未逐项标权重。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:515",
+    "effectiveContentHash": "de0ff7b5830b987b4fb493a7e8551a20ae8661ff7d43ca590c698c74b3e1f006",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出下颌下腺导管开口为舌下阜。",
+    "basis": "口腔唾液腺条目；键 B，不因舌下腺大管也可在那里开口而多解。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:717",
+    "effectiveContentHash": "11d10addefa1908301ac6aa0707c396df148acf64772db913f1dc77a2c99dd84",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按九分区的上、中、下三层分类，选两侧季肋和正中的腹上区，区别于脐区等。",
+    "basis": "腹部分区表嵌入完整，键 BC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:733",
+    "effectiveContentHash": "40a068c01909d0fa5d40a9213601a3be322ad1fbdca86a20e82e7dfdc25c3d19",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以回盲口上下缘、半月皱襞和双向控制这组特征界定回盲瓣。",
+    "basis": "盲肠段逐项支持，且解析列明完整评分点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:744",
+    "effectiveContentHash": "1cbedc8f599552ba852843c7cb2a653f8a3ee0d326db896ae72d4aa815704fa8",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分肝主体占右季肋、腹上，而小部分越至左季肋。",
+    "basis": "第六版肝位置段直证；两空分别问主体/少部。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:737",
+    "effectiveContentHash": "9a79b3697ae8a08c6e28b9e9defd9ba683f5b4ad75d2769c372cf84b07ef2c51",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "沿 C 形从幽门到空肠曲说明四部走向及降部乳头和悬韧带，不要求临床推导。",
+    "basis": "第六版十二指肠分部，水平部平 L3、升部至 L2 左侧，参考答案明确而无逐项评分权重。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:516",
+    "effectiveContentHash": "442d32bb0afd1a8313432effeb34ac6b8f1e06294046cf4e666dabf45bd262b9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆胆囊底投影是右锁骨中线与右肋弓交点，没有给新图待推。",
+    "basis": "第六版胆囊段直证，键 A；右腹直肌外侧缘为并列教材定位法。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:727",
+    "effectiveContentHash": "5a4abfa67d47bfad2d68525b91fdbd73cc8aa23263acb964349cedd4d02b3063",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分鼻咽、口咽、喉咽结构，选全咽鼓管咽口、圆枕和咽隐窝。",
+    "basis": "咽分部条目，键 ABC 并具有口咽与喉咽的相竞争对照。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:734",
+    "effectiveContentHash": "b3caae66ab9186630f273360ef13403634f370197624ced532d900fd3a9a1872",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以肛柱下端和肛瓣边缘组合定位锯齿状环线，并判它在本版为何种边界。",
+    "basis": "第六版肛管条目支持皮肤和黏膜分界；完整定义评分点明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:745",
+    "effectiveContentHash": "a9d8d6fa7d421a5b3acac07aedd29cce77987e2631e1779bd2e26fdcc9714399",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆肝总管与胆囊管汇成胆总管，两者交换空序不改变医学答案。",
+    "basis": "第六版输胆管道段，键完整；解析只指原习题简答第2题而不自足。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:738",
+    "effectiveContentHash": "9ddf2078de3b0553ca7d554fe7b67e6ef46549a387896101458fcf5f780c0ed8",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按整个大肠、结肠分段及盲肠/结肠外形三种层级列出，并区分阑尾根部是三带汇合。",
+    "basis": "第六版大肠分部、结肠特点；参考答案具体无逐项加权。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:519",
+    "effectiveContentHash": "9a0ee8d00bcd6c27756c336e8ae3b14e5e51adebed1b76882eb29f0893118566",
+    "level": 2,
+    "confidence": "high",
+    "reason": "牙列咬合限定实际连通的边缘通路，区分最后磨牙后缘与咽峡等其他开口。",
+    "basis": "口腔分部原文恰好描述咬合条件，键 C；不是新情境。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:728",
+    "effectiveContentHash": "877f651d11ec3042593bf3e0d4acefca05d7a9660c1041a8c411522a32782dbc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按直接连通与经咽鼓管的间接连通一起筛选；鼓室也须选，全键 ABCDE。",
+    "basis": "第六版咽分部、交通，直接与间接的边界明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:746",
+    "effectiveContentHash": "fa0a9f4ad745d2e204c2100141704273a219552b064c71ffd7fb5d4df3efb44b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "结合哪两管汇合、汇合所在肠壁及总管膨大与出口关系，界定壶腹而非乳头。",
+    "basis": "第六版输胆管道段，解析提供组成、位置与形态的评分点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:903",
+    "effectiveContentHash": "f8f9a98f3fc986e4fe0b44cefdf7acf8567c40091cce5d3fc20eac54d246447e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "先按上下顺位匹配咽的三段，再把每段与鼻后孔、咽峡或喉口配对；六空不是独立任意顺序。",
+    "basis": "本版咽分部明确喉口通喉腔，完整文本键。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:748",
+    "effectiveContentHash": "c1a63acd0ff96d16b17806d1b617244ba4875a45913da6eda864ce89c7a243cc",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "用包含关系区分腹腔与腹膜腔，脏器不在腹膜潜在间隙内，并区分两性交通情况，不必分析病理新例。",
+    "basis": "本版腹膜段直证潜在间隙及两性；参考答案具体，未设置逐点权重。"
+  }
+]

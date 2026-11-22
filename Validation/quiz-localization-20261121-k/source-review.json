@@ -1,0 +1,139 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "286": {
+      "key": "ABCD",
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": [
+        {
+          "page": 106,
+          "anchor": "精索 spermatic cord 是连于睾丸上端与腹股沟管腹环之间的一对柔软的圆索状结构，其内主要有输精管、睾丸动脉、蔓状静脉丛、神经和淋巴管等结构。精索表面包有三层被膜，从内向外依次为精索内筋膜、",
+          "paragraphHash": "a5359af7396d27610b57469bbc6afe75950eb0f72e432abddfa5d95369207b1c"
+        },
+        {
+          "page": 106,
+          "anchor": "射精管 ejaculatory duct",
+          "paragraphHash": "ce3df162555787dcc94bc01eeeb0ef61f4d1c0b1616ac88d9decabeb76a3fea0"
+        }
+      ],
+      "qa": "A vas deferens, B testicular artery, C pampiniform plexus, D both nerves and lymphatic vessels are contents; E ejaculatory duct crosses prostate instead. Do not confuse vas and ejaculatory duct."
+    },
+    "287": {
+      "key": "ABCDE",
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 112,
+          "anchor": "4. 子宫的固定装置　子宫的正常位置主要依靠下列4对韧带维持。另外，盆底肌和周围的结缔组织对维持子宫正常位置也起重要作用。如果这些固定装置薄弱或受到损伤，可导致子宫位置的异常。",
+          "paragraphHash": "0f2f8d356c1021439ef07bec1c00176b66b2f2c106eafd8a07587d4356295d09"
+        },
+        {
+          "page": 112,
+          "anchor": "（1）子宫阔韧带　为连于子宫侧缘与盆侧壁及盆底之间的双层腹膜皱襞，略呈冠状位。其内侧缘连于子宫，并移行为子宫前、后面的脏腹膜；外侧缘和下缘移行为盆侧壁和盆底的腹膜；上缘游离，包裹输卵管，其外侧端移行为",
+          "paragraphHash": "1ff36592941738064b5c96e1d5d7d83f4a7ea28a72522d6c87d6d9e6841699c1"
+        },
+        {
+          "page": 112,
+          "anchor": "（2）子宫圆韧带　由平滑肌和结缔组织构成，呈圆索状。起自子宫角的前下方，在子宫阔韧带前后两层之间下行向前外侧，穿经腹股沟管，止于阴阜和大阴唇前部的皮下。主要功能是维持子宫的前倾位（图5-12）。",
+          "paragraphHash": "ff548779f8c26630f46ce6ec71914fa3e96f9ac443cee9562bce44fdeb428d43"
+        },
+        {
+          "page": 112,
+          "anchor": "（3）子宫主韧带　由平滑肌和结缔组织构成，位于子宫阔韧带的基底部，连于子宫颈两侧与盆腔侧壁之间。主要作用是固定子宫颈，防止子宫向下脱垂（图5-13）。",
+          "paragraphHash": "891481b01c47aec66e5849c16c06cf4e2c4ea2392ec71fbf84c465881e0a912f"
+        },
+        {
+          "page": 112,
+          "anchor": "（4）子宫骶韧带　由平滑肌和结缔组织构成，起自子宫颈后面，向后绕过直肠，止于骶骨前面。此韧带有牵引子宫颈向后上的作用，与子宫圆韧带协同，维持子宫的前屈位（图5-13）。",
+          "paragraphHash": "7ee2c7f3408aab69b19f0c0a2c17b65fc49f45e9c7fff12bd84a283ce221df70"
+        }
+      ],
+      "qa": "All five correct. A broad, B round, C cardinal, D uterosacral are the four paired ligaments; E pelvic floor muscles contribute support and stabilization with nearby connective tissue. Do not rewrite as a question identifying only formal ligaments or primary fixation structures. Scope to the sixth edition."
+    },
+    "288": {
+      "key": "ABCD",
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": [
+        {
+          "page": 110,
+          "anchor": "输卵管 uterine tube 为一对细长弯曲的肌性管道，长10～14cm，连于子宫底两侧和卵巢上端之间，包裹于子宫阔韧带上缘内。外侧端游离，以输卵管腹腔口开口于腹膜腔；内侧端以输卵管子宫口开口于子",
+          "paragraphHash": "27e5f30c627b5b1bb85bd8fc46358e3238d9a0f8f2d0c422263b00e279636f14"
+        },
+        {
+          "page": 110,
+          "anchor": "1. 子宫部 uterine part　为位于子宫壁内的一段，直径最细，约1mm，内侧端以输卵管子宫口通子宫腔，外侧续于峡部。",
+          "paragraphHash": "59b50bbd5fe2b0f8c2e5632f536f838d239cb2ff7421f67b4430af9ee4833b6a"
+        },
+        {
+          "page": 110,
+          "anchor": "2. 峡部 isthmus of uterine tube　短而狭窄，壁较厚，血管较少，水平向外侧移行为壶腹部。输卵管结扎术多在此部进行。",
+          "paragraphHash": "25df5d00f43b81c2784374ea40b51d87e18ac89458b521fa1735b2d2589f12ee"
+        },
+        {
+          "page": 110,
+          "anchor": "3. 壶腹部 ampulla of uterine tube　管腔逐步膨大，血供丰富，行程弯曲，约占输卵管全长的2/3，向外侧移行为漏斗部。此部通常是卵子与精子结合形成受精卵的部位。若受精卵未能移入子",
+          "paragraphHash": "7ba9689eb1b66e7aef78e408951f988b09a6a4bb313fd4bff7dc6fd9341dd614"
+        },
+        {
+          "page": 110,
+          "anchor": "4. 漏斗部 infundibulum of uterine tube　为输卵管的外侧端，管腔扩大成漏斗状，覆盖于卵巢后缘及内侧面。漏斗部末端中央有输卵管腹腔口，与腹膜腔相通。输卵管腹腔口的边缘有许多",
+          "paragraphHash": "392616c6c419b8267c9bf85f7300e971d30c8a281f351eb4c75d4a692313b7e3"
+        }
+      ],
+      "qa": "A infundibulum, B ampulla, C isthmus, D uterine part are divisions; E fimbriae are fingerlike projections at the edge of the abdominal opening, not another division; do not swap option order for anatomical order."
+    },
+    "289": {
+      "key": "ACDE",
+      "answerIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 112,
+          "anchor": "4. 子宫的固定装置　子宫的正常位置主要依靠下列4对韧带维持。另外，盆底肌和周围的结缔组织对维持子宫正常位置也起重要作用。如果这些固定装置薄弱或受到损伤，可导致子宫位置的异常。",
+          "paragraphHash": "0f2f8d356c1021439ef07bec1c00176b66b2f2c106eafd8a07587d4356295d09"
+        },
+        {
+          "page": 112,
+          "anchor": "（1）子宫阔韧带　为连于子宫侧缘与盆侧壁及盆底之间的双层腹膜皱襞，略呈冠状位。其内侧缘连于子宫，并移行为子宫前、后面的脏腹膜；外侧缘和下缘移行为盆侧壁和盆底的腹膜；上缘游离，包裹输卵管，其外侧端移行为",
+          "paragraphHash": "1ff36592941738064b5c96e1d5d7d83f4a7ea28a72522d6c87d6d9e6841699c1"
+        },
+        {
+          "page": 112,
+          "anchor": "（2）子宫圆韧带　由平滑肌和结缔组织构成，呈圆索状。起自子宫角的前下方，在子宫阔韧带前后两层之间下行向前外侧，穿经腹股沟管，止于阴阜和大阴唇前部的皮下。主要功能是维持子宫的前倾位（图5-12）。",
+          "paragraphHash": "ff548779f8c26630f46ce6ec71914fa3e96f9ac443cee9562bce44fdeb428d43"
+        },
+        {
+          "page": 112,
+          "anchor": "（3）子宫主韧带　由平滑肌和结缔组织构成，位于子宫阔韧带的基底部，连于子宫颈两侧与盆腔侧壁之间。主要作用是固定子宫颈，防止子宫向下脱垂（图5-13）。",
+          "paragraphHash": "891481b01c47aec66e5849c16c06cf4e2c4ea2392ec71fbf84c465881e0a912f"
+        },
+        {
+          "page": 112,
+          "anchor": "（4）子宫骶韧带　由平滑肌和结缔组织构成，起自子宫颈后面，向后绕过直肠，止于骶骨前面。此韧带有牵引子宫颈向后上的作用，与子宫圆韧带协同，维持子宫的前屈位（图5-13）。",
+          "paragraphHash": "7ee2c7f3408aab69b19f0c0a2c17b65fc49f45e9c7fff12bd84a283ce221df70"
+        }
+      ],
+      "qa": "A medial edge continues as visceral peritoneum covering anterior/posterior uterine surfaces; B is false (broad limits lateral displacement, round mainly maintains anteversion); C cardinal helps prevent downward prolapse; D uterosacral helps maintain anteflexion, not acting alone or anteversion; E pelvic floor muscles support and stabilize. Preserve sixth-edition scope and whole option A."
+    }
+  }
+}

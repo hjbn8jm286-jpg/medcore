@@ -1,0 +1,6 @@
+PASS real textbook bytes 571945 pages 244 import + page map seconds 0.015563011169433594 search + readback seconds 0.010246992111206055 matches 1872
+PASS account switch preserves each reader position
+Reader tools: search ordering/multiple hits/empty query and isolated per-edition resume / evidence-return bookmark preservation passed
+Reader viewport: zoom bounds and two-axis pan clamp passed; no GUI or real data
+Chapter navigation: unique actual heading only; missing/ambiguous never page1
+Textbook original: 20 synthetic checks passed; no real textbook or Store read

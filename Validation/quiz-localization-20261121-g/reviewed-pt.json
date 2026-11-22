@@ -1,0 +1,50 @@
+{
+  "252": {
+    "prompt": "Segundo a 6ª edição chinesa do livro-texto, em que parte da tuba uterina o ovócito é habitualmente fecundado?",
+    "options": [
+      "Infundíbulo da tuba uterina",
+      "Ampola da tuba uterina",
+      "Istmo da tuba uterina",
+      "Parte uterina da tuba",
+      "Todas as alternativas anteriores"
+    ],
+    "answer": 1,
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 110 da edição eletrônica, ISBN 9787524700302): a ampola é a parte dilatada da tuba uterina e se continua lateralmente com o infundíbulo. O livro a descreve como o local habitual da fecundação.",
+    "references": [
+      "https://teses.usp.br/teses/disponiveis/5/5139/tde-19032007-104232/publico/FabioRobertoCabar.pdf",
+      "https://mol.icb.usp.br/index.php/20-24-aparelho-reprodutor-feminino/"
+    ]
+  },
+  "253": {
+    "prompt": "Segundo a 6ª edição chinesa do livro-texto, qual destas estruturas não faz parte do conteúdo do funículo espermático?",
+    "options": [
+      "Artéria testicular",
+      "Plexo pampiniforme",
+      "Nervos",
+      "Ducto ejaculatório",
+      "Vasos linfáticos"
+    ],
+    "answer": 3,
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 106 da edição eletrônica, ISBN 9787524700302): o funículo espermático contém, entre outras estruturas, o ducto deferente, a artéria testicular, o plexo pampiniforme, nervos e vasos linfáticos. O ducto ejaculatório não integra o funículo e não deve ser confundido com o ducto deferente.",
+    "references": [
+      "https://midia.atp.usp.br/plc/plc0024/impressos/plc0024_01.pdf",
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  },
+  "255": {
+    "prompt": "Segundo a classificação da 6ª edição chinesa do livro-texto, qual destas estruturas não integra as vias de transporte dos espermatozoides?",
+    "options": [
+      "Epidídimo",
+      "Uretra",
+      "Ducto deferente",
+      "Ducto ejaculatório",
+      "Glândula seminal"
+    ],
+    "answer": 4,
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 104 da edição eletrônica, ISBN 9787524700302): o livro inclui o epidídimo, o ducto deferente, o ducto ejaculatório e a uretra nas vias de transporte dos espermatozoides. A glândula seminal é classificada como glândula acessória, e não como parte dessas vias.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf",
+      "https://midia.atp.usp.br/plc/plc0024/impressos/plc0024_01.pdf"
+    ]
+  }
+}

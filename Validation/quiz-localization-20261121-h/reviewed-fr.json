@@ -1,0 +1,63 @@
+{
+  "251": {
+    "prompt": "D’après la 6e édition chinoise du manuel, à quoi correspond l’isthme de l’utérus ?",
+    "options": [
+      "À la jonction entre le fond et le corps de l’utérus",
+      "À la jonction entre le corps et le col de l’utérus",
+      "À la jonction entre le col de l’utérus et le vagin",
+      "À la jonction entre les portions supravaginale et vaginale du col de l’utérus",
+      "Au site habituel de ligature lors d’une stérilisation féminine"
+    ],
+    "answer": 1,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 110 de l’édition électronique, ISBN 9787524700302) : l’isthme de l’utérus est la zone légèrement rétrécie à la jonction du corps et du col. Il ne faut pas le confondre avec l’isthme de la trompe utérine, où le manuel situe habituellement la ligature tubaire.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie_8/site/html/2.html"
+    ]
+  },
+  "254": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel ligament joue le rôle principal dans la fixation du col de l’utérus et la prévention de sa descente ?",
+    "options": [
+      "Ligament large de l’utérus",
+      "Ligament utérosacré",
+      "Ligament cardinal",
+      "Ligament rond de l’utérus",
+      "Tous les ligaments ci-dessus"
+    ],
+    "answer": 2,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 112 de l’édition électronique, ISBN 9787524700302) : le ligament cardinal relie les côtés du col de l’utérus aux parois latérales du pelvis. Le manuel lui attribue principalement la fixation du col et la prévention de la descente de l’utérus.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/mae/SGF/SGF-Campus/cours-uterusgravide.pdf"
+    ]
+  },
+  "257": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle structure est décrit comme le rapport anatomique postérieur de l’utérus ?",
+    "options": [
+      "Sacrum",
+      "Vagin",
+      "Côlon sigmoïde",
+      "Ovaire",
+      "Rectum"
+    ],
+    "answer": 4,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 112 de l’édition électronique, ISBN 9787524700302) : l’utérus se situe entre la vessie, en avant, et le rectum, en arrière. C’est le rectum que ce passage désigne comme son rapport postérieur.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie_8/site/html/2.html"
+    ]
+  },
+  "259": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel ligament a pour rôle principal de maintenir l’antéversion de l’utérus ?",
+    "options": [
+      "Ligament rond de l’utérus",
+      "Ligament large de l’utérus",
+      "Ligament cardinal",
+      "Ligament utérosacré",
+      "Ligament suspenseur de l’ovaire"
+    ],
+    "answer": 0,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 112 de l’édition électronique, ISBN 9787524700302) : le ligament rond maintient principalement l’antéversion, c’est-à-dire l’inclinaison en avant de l’ensemble de l’utérus par rapport au vagin. L’antéflexion désigne la flexion du corps utérin vers l’avant par rapport au col ; le ligament utérosacré contribue à son maintien avec le ligament rond.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/gynecologie-et-obstetrique/diuecho/poly/5300faq1.html",
+      "https://archives.uness.fr/sites/umvf/media/ressMereEnfant/CAN/Libreville2012/videocours/3-01-Libreville2012-Nayama_html5/media/pdf/3.01M-Nayama.pdf"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "200": {
+    "prompt": "依邵水金《人體解剖學》第六版，顎扁桃腺位於何處？",
+    "options": [
+      "顎舌弓前方",
+      "咽隱窩內",
+      "耳咽管隆凸上方",
+      "顎咽弓後方",
+      "顎舌弓與顎咽弓之間"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "電子教材第 75 頁：顎扁桃腺位於顎舌弓與顎咽弓之間的扁桃腺窩。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Tongue%20Muscles.html"
+    ]
+  },
+  "204": {
+    "prompt": "依邵水金《人體解剖學》第六版，咽峽是口腔與咽的交界，由下列哪一組構造圍成？",
+    "options": [
+      "懸雍垂、兩側顎舌弓及顎咽弓",
+      "懸雍垂、兩側顎舌弓及舌根",
+      "兩側顎咽弓、懸雍垂及舌根",
+      "兩側顎舌弓、顎咽弓及舌根",
+      "顎帆及舌根"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 72 頁：咽峽由懸雍垂、左與右顎舌弓及舌根共同圍成。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Tongue%20Muscles.html"
+    ]
+  },
+  "231": {
+    "prompt": "依邵水金《人體解剖學》第六版，鼻出血最常出現於何處？",
+    "options": [
+      "鼻腔頂部",
+      "鼻中隔前下部",
+      "鼻中隔上部",
+      "鼻腔外側壁上部",
+      "鼻腔外側壁下部"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 89 頁：鼻中隔前下部的血管豐富且位置表淺，是本版教材所述的鼻出血好發區。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Nasal%20Cavity.html"
+    ]
+  },
+  "233": {
+    "prompt": "依邵水金《人體解剖學》第六版，直立時，哪一個鼻旁竇因開口高於竇底而不易引流？",
+    "options": [
+      "額竇",
+      "蝶竇",
+      "上頷竇",
+      "前組篩竇",
+      "後組篩竇"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "電子教材第 22 頁：上頷竇開口在中鼻道，位置高於竇底，因此直立時不易引流，但並非完全無法引流。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Nasal%20Cavity.html"
+    ]
+  },
+  "235": {
+    "prompt": "依邵水金《人體解剖學》第六版，喉腔最狹窄的位置在哪裡？",
+    "options": [
+      "喉口",
+      "前庭裂",
+      "聲門裂",
+      "喉前庭",
+      "聲門下腔"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "電子教材第 92 頁：聲門裂位於兩側聲襞及相應的杓狀軟骨基底部之間，是喉腔最狹窄的部位。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "239": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列對胸膜腔的敘述，何者不正確？",
+    "options": [
+      "由壁層胸膜與臟層胸膜圍成",
+      "是封閉的間隙",
+      "腔內壓力比大氣壓低",
+      "腔內有肺和少量漿液",
+      "左、右各一個，彼此不相通"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 95 頁：壁層與臟層胸膜在左、右兩側各圍成一個封閉的潛在間隙。正常時腔內壓低於大氣壓，內有少量漿液；肺位於胸腔內，不在胸膜腔內。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/PPP.html"
+    ]
+  }
+}

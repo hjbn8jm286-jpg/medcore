@@ -1,0 +1,14 @@
+{
+  "key": "B",
+  "answerIndices": [
+    1
+  ],
+  "evidence": [
+    {
+      "page": 78,
+      "anchor": "1. 上部 superior part　长约5cm，在第1腰椎体右侧，起自幽门，水平向右后方，至肝门下方、胆囊颈后下方急转向下，移行为降部。上部近幽门的一段肠管，肠壁较薄，管腔大，黏膜面光滑，无环状皱",
+      "paragraphHash": "d8e1aae001d6a2b5a04254c5b8953910f267afd66bbed6196c5e1bde3f5c79d8"
+    }
+  ],
+  "qa": "Bulb is proximal superior part near pylorus; A ascending, D descending and E horizontal divisions are distinct. C inferior part is a directional distractor, not normally an additional division; avoid using an alternate name for the horizontal part without preserving both choices."
+}

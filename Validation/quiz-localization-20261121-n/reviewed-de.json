@@ -1,0 +1,118 @@
+{
+  "205": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo mündet der Ausführungsgang der Ohrspeicheldrüse?",
+    "options": [
+      "Am palatinalen Zahnfleisch des zweiten oberen Molaren",
+      "Am bukkalen Zahnfleisch des ersten oberen Molaren",
+      "In der Wangenschleimhaut gegenüber dem zweiten oberen Molaren",
+      "In der Wangenschleimhaut gegenüber dem ersten oberen Molaren",
+      "Keine der genannten Stellen"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 74 und 75: Der Ductus parotideus zieht über den M. masseter nach vorn, biegt an dessen Vorderrand nach medial ab und durchdringt den M. buccinator. Er mündet in der Wangenschleimhaut gegenüber dem zweiten oberen Molaren, nicht im Zahnfleisch.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/kopf/KopfSensibel04.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "211": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: In welche Abschnitte gliedert sich der Magen?",
+    "options": [
+      "Kardia, Fundus, Magenkörper und große Kurvatur",
+      "Kardia, Fundus, Magenkörper und kleine Kurvatur",
+      "Kardia, Fundus, Magenkörper und Pylorusabschnitt",
+      "Kardia, Fundus, Magenkörper und Antrum pyloricum",
+      "Pylorusabschnitt, Fundus, Magenkörper und große Kurvatur"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 77: Die Abschnitte sind Kardia, Fundus, Magenkörper und Pylorusabschnitt. Die große und die kleine Kurvatur sind Ränder; das Antrum pyloricum ist Teil des Pylorusabschnitts.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "225": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welcher Knorpel bildet den einzigen vollständigen Knorpelring des Kehlkopfs?",
+    "options": [
+      "Kehldeckelknorpel",
+      "Schildknorpel",
+      "Stellknorpel",
+      "Ringknorpel",
+      "Hörnchenknorpel"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 90: Der Ringknorpel bildet den einzigen vollständigen Kehlkopfknorpelring. Vorn liegt der niedrige, schmale Ringknorpelbogen, hinten die hohe, breite Ringknorpelplatte.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "264": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: An welche Struktur grenzt die Prostatabasis unmittelbar?",
+    "options": [
+      "Diaphragma urogenitale",
+      "Hinterwand des Rektums",
+      "Seitlicher Rand der Samenblase",
+      "Harnblasenspitze",
+      "Harnblasenhals"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 106: Das breite obere Ende, die Prostatabasis, grenzt an den Harnblasenhals. Das spitze untere Ende grenzt an das Diaphragma urogenitale. Dem Rektum liegt die Rückfläche des Prostatakörpers an.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus07.html"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "277": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Strukturen begrenzen die Schlundenge (Isthmus faucium)?",
+    "options": [
+      "Gaumenzäpfchen",
+      "Gaumenmandel",
+      "Rechter und linker Gaumenzungenbogen",
+      "Zungenwurzel",
+      "Rechter und linker Gaumenrachenbogen"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 72 und 75: Das Gaumenzäpfchen, die beiden Gaumenzungenbögen und die Zungenwurzel begrenzen die Schlundenge. Die Gaumenmandel liegt in der Fossa tonsillaris zwischen Gaumenzungen- und Gaumenrachenbogen und gehört nicht zur Begrenzung.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/kopf/Mund10.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/kopf/SubLingual02.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ]
+  },
+  "279": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche der folgenden Strukturen begrenzen die Schlundenge (Isthmus faucium) oder liegen in der Fossa tonsillaris an der Seitenwand des Oropharynx?",
+    "options": [
+      "Gaumenzäpfchen",
+      "Gaumenzungenbogen",
+      "Recessus pharyngeus",
+      "Gaumenmandel",
+      "Recessus piriformis"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 72 und 75: Beim Blick aus der Mundhöhle nach hinten sind Gaumenzäpfchen und Gaumenzungenbogen an der Schlundenge erkennbar. Die Gaumenmandel liegt in der Fossa tonsillaris an der Seitenwand des Oropharynx. Der Recessus piriformis liegt im Laryngopharynx, der Recessus pharyngeus im Nasopharynx.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsPharynx08.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/kopf/SubLingual02.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:309",
+    "effectiveContentHash": "3942508bdba870a797c2945531ea8d7f1d1149aa235faec7bf8ebea7db012fe2",
+    "level": 1,
+    "reason": "直接从左室至左房定位左房室口，认出二尖瓣及其装置；其余选项不在该通路。",
+    "confidence": "high",
+    "basis": "左房室瓣、腱索和乳头肌共同防脱垂反流；B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:327",
+    "effectiveContentHash": "0f7c6d16dde55be61b16120d8e54f2ce924a264645e1fdb0ebc7b183752866d0",
+    "level": 2,
+    "reason": "用胃小弯、胃大弯的两组吻合区分同属胃供血但不构成弓的胃短动脉。",
+    "confidence": "high",
+    "basis": "胃左/右与胃网膜左/右分别成弓；ABDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:813",
+    "effectiveContentHash": "53d4e884f441aad46f25fa10d206f8cb278dda6c206deeab383f7eeab4a4b199",
+    "level": 1,
+    "reason": "回忆下颌下淋巴结的一个固定下游结群。",
+    "confidence": "high",
+    "basis": "颈外侧深淋巴结。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:873",
+    "effectiveContentHash": "37a85b5ec5117caa0d1555038bcc2e442692f069cd34d0a5ec3d75ddcc93b912",
+    "level": 2,
+    "reason": "对照两冠状动脉的典型主要分支及总体供区；要求熟悉映射，不是遇变异后定位。",
+    "confidence": "medium",
+    "basis": "明确按本版典型描述；总供区不能分配给每条终支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:878",
+    "effectiveContentHash": "abea3d240ce7c5a9dabdccdb7b5b5637cdd183207d3f10b11ccedad27451e3b7",
+    "level": 4,
+    "reason": "要独立确定头静脉至上腔静脉的回流及腹主动脉至阑尾动脉的分支链，并首次在给定两端之间贯通肺循环。",
+    "confidence": "medium",
+    "basis": "完整模型允许腋或锁骨下静脉入口；阑尾动脉经肠系膜上、回结肠动脉。无竞争预测，未升L5。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:965",
+    "effectiveContentHash": "4a67b622dd59603255226480cbfe8ce0824ec1d2e78234bc8542d7a099a84381",
+    "level": 1,
+    "reason": "直接复述卵圆窝定义所含的部位、形态与胚胎来源。",
+    "confidence": "high",
+    "basis": "房间隔右侧面下部浅窝，卵圆孔闭合遗迹。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:85",
+    "effectiveContentHash": "cf792a151a58a61d6a8c84320bb4264bf525bfa2f6c04c217ffc4592fa74c843",
+    "level": 1,
+    "reason": "直接判断已学事实，不需分析淋巴器官功能或相对体积数据。",
+    "confidence": "high",
+    "basis": "教材称脾为人体最大淋巴器官；正确，左季肋区属附加信息。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:310",
+    "effectiveContentHash": "2faf543b0c6e9c68c70cc6b4d7a3848d5a14ef095c86b3724029930fd3088810",
+    "level": 1,
+    "reason": "直接认出主动脉口的同名瓣膜。",
+    "confidence": "high",
+    "basis": "C；三个半月瓣即主动脉瓣组成。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:328",
+    "effectiveContentHash": "c9ea7291f3d3de1489fefbc9fa47046b36e383a8af58f89269b155c8eab09124",
+    "level": 2,
+    "reason": "识别注入奇静脉系的系统分属，排除虽有吻合联系但属另一主干的肝门静脉。",
+    "confidence": "medium",
+    "basis": "ABDE；常注入不表示食管静脉全部都走该系。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:814",
+    "effectiveContentHash": "ad0181bc62628e659f8f1fcd5de3a2319b426b4eca05f0deddbfcf52eee38cab",
+    "level": 1,
+    "reason": "直接回忆腹股沟深淋巴结流向哪组结。",
+    "confidence": "high",
+    "basis": "髂外淋巴结。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:874",
+    "effectiveContentHash": "decadca6830cacb6038811d94f7fbf98014264f5b2fdc91d797b8297ef17a2c1",
+    "level": 2,
+    "reason": "完成固定三大分支及其各自属支供区映射，区别直接分支与下级动脉供血。",
+    "confidence": "high",
+    "basis": "胃左、肝总和脾动脉；模型明确相关属支，题意为主要供区。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:879",
+    "effectiveContentHash": "6791bb93b0e939118199059d63d9e2e878b875b0b9ddffde001d2b3eb87ceb10",
+    "level": 4,
+    "reason": "分别重建尺侧浅静脉回流与腹腔干至胆囊动脉的分支，再贯通右心、肺循环和左心；仅记通用循环不能完成。",
+    "confidence": "medium",
+    "basis": "贵要静脉可入肱/腋静脉；胆囊动脉为本版典型肝固有动脉右支分支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:966",
+    "effectiveContentHash": "a7bdd3431e8bf5b1aed40e5a478e238fbc640f8160f7da561a15af3678fa20d6",
+    "level": 1,
+    "reason": "直接复述题目已规定的部位、形态和化学感受功能三点；未要求在图上辨认或分析反射。",
+    "confidence": "medium",
+    "basis": "颈动脉叉后方扁椭圆小体；感受血液气体变化，区别颈动脉窦的压力感受。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:311",
+    "effectiveContentHash": "8a75e849c853acb3aa3cc76d7152d90216ab7aa96ae18e4f83a2c868f28dbf26",
+    "level": 1,
+    "reason": "直接回忆三条不成对脏支的固定排序。",
+    "confidence": "high",
+    "basis": "C；腹腔干、肠系膜上、肠系膜下动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:330",
+    "effectiveContentHash": "7e1603266632a7730f077dbb1c36a178f642f70d1d82fc6a01b5367d97fbe0de",
+    "level": 2,
+    "reason": "将三条同侧淋巴干归入右淋巴导管，以肠、腰干流入胸导管方向为系统性区别。",
+    "confidence": "medium",
+    "basis": "ABC；典型汇合已明确，不以个体变异替代。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:869",
+    "effectiveContentHash": "d2c32d2f79b6d2c7c3b7d3819b8645e9e59e4a5c0340f86b06b457d714720f5f",
+    "level": 1,
+    "reason": "直接识别两隔各分隔相应的已知左右心腔。",
+    "confidence": "high",
+    "basis": "房间隔两房，室间隔两室；每组内左右次序可换。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:875",
+    "effectiveContentHash": "f20992b8995e7480b4ed81d2883a9602463b084928e1d28b4bc1b84cc8fba6d4",
+    "level": 2,
+    "reason": "按三条固定不成对脏支对应熟悉的主要供区，有近端共享但不要求推断病变。",
+    "confidence": "medium",
+    "basis": "腹腔干、肠系膜上和肠系膜下；模型的范围为主要而非绝对边界。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:880",
+    "effectiveContentHash": "a9b188cd66803eb37773f942338214ada68e04c0e7f3ca17bccfaf4ec52df339",
+    "level": 4,
+    "reason": "依据具体起点独立重建大隐静脉至下腔静脉的通路，依据终点确定主动脉至肾动脉路线，再接入肺循环。",
+    "confidence": "medium",
+    "basis": "教材典型大隐→股静脉、肾动脉起自腹主动脉；非背一段已有血管定义。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:973",
+    "effectiveContentHash": "0606b77d42e5c2c89f213da029bf33b6b2962517e9b8bc236a494a5c157ca351",
+    "level": 1,
+    "reason": "直接复述乳糜池的定义性位置、组成及上续结构。",
+    "confidence": "high",
+    "basis": "典型L1椎体前方；双腰干加肠干，向上续胸导管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:312",
+    "effectiveContentHash": "245aec578a34a4dae162b39f600a22be58581d504cb2d2ba2ee22f60c4356574",
+    "level": 1,
+    "reason": "直接回忆股动脉的上游延续关系。",
+    "confidence": "high",
+    "basis": "A；腹股沟韧带附近定位非必答。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:583",
+    "effectiveContentHash": "67ed789bdf6466270b3d0fbd119d1ee71dc5b27cb597774c44c14d79ad46d773",
+    "level": 2,
+    "reason": "将子宫动脉的起点、位置和分布作熟悉的成组辨析；无手术病例需实际定位。",
+    "confidence": "high",
+    "basis": "ABCD；起自髂内而非髂外，教材典型跨输尿管关系。"
+  }
+]

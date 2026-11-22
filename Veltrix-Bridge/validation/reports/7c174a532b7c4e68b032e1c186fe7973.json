@@ -1,0 +1,7 @@
+{
+  "action": "send",
+  "codes": {
+    "ubuntu": 255,
+    "fedora": 255
+  }
+}

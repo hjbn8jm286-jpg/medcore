@@ -1,0 +1,7 @@
+request HTTP 000, TLS 0, 20.006601s
+system proxy request HTTP 204, TLS 0, 3.591663s
+email/code HTTP 200
+logout HTTP 204
+email/password HTTP 200
+logout HTTP 204
+PASS recipient-provided OTP, password establishment, logout, password login returning same account and distinct session, second logout. No tokens or password recorded.

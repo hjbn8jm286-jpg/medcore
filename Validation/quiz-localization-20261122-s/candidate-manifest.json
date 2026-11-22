@@ -1,0 +1,42 @@
+{
+  "batch": "S",
+  "stageOnly": true,
+  "candidate": "ReviewedQuizLocalizations.candidate.json",
+  "sha256": "4468f1c42d1d0841cf94a7b21c2caa44b521cf9e60716489e12b473be0c13615",
+  "baseRSHA256": "dfc04918155d3fe3eee7709f277dc83f1de4ceb7622f0d8eeb0fa2e4a20d1569",
+  "unchangedRItems": 706,
+  "newItems": 60,
+  "totalItems": 766,
+  "questionIDs": [
+    200,
+    204,
+    231,
+    233,
+    235,
+    239
+  ],
+  "exactNativeLocators": 6,
+  "cumulativeTestRows": 731,
+  "cumulativeExactFieldLookups": 5085,
+  "sNegativeChecks": 480,
+  "sMovedOptionsChecks": 60,
+  "qaLogSHA256": "a8707363bdafc788613ef0049abbe41a93ad3e0a153fb53ddc0e894fee861dd6",
+  "inputSHA256": {
+    "native-locators.json": "a0ce18475749fc1744305ec989fd0546811826ac125b59ee742be8992631bd23",
+    "native-rows.json": "6b26d83941baab2823e526f036d23f30a458b9c425d5149a5ed5dc261a00ca71",
+    "native-rows.lock.json": "36a6e49b8239f01f085761f338023baeb4e9c2d9cfac8977ae303656c73cc10f",
+    "raw-vs-effective-batch.json": "ae6b1ef9f4d2fb75bcb192b1e9cebc4a2eeb59af227b6d9281811c29f6deeb68",
+    "reviewed-ar.json": "69a757a1a669bc46e5e98815a3dca5dd66b859577e5033b35500d88dd5c4c8cd",
+    "reviewed-de.json": "88c7adc240ff28df05e95effec297d201d6d5f5c48ea0828aa6aaf63421e9f9b",
+    "reviewed-en.json": "5c190562d47a1576a257ded253829886850a11b682e78a43d5becfe9409dd3b9",
+    "reviewed-es.json": "e5fb428081b4433d2beeb3d440bdd98bcb2af7e4fa20cb5c47d638448b915974",
+    "reviewed-fr.json": "58ad198976685331d2522ca35792623ac85b072008af0fe2520d61a200414387",
+    "reviewed-ja.json": "7b26265824918fb6e1d4d28058cf11180866d6022167c65ab9f220a9f65e8ab8",
+    "reviewed-ko.json": "3a000d7f0171e1aefddaa493cfbba9c34c0ac0220347c1b654689e6e699167ec",
+    "reviewed-pt.json": "a7a1a27bc8a7de8ef047c68031a258187bfd0be7a3d442179d1a3e1f73463fad",
+    "reviewed-ru.json": "376e5a01b5610629ee895bad6565c77c544c76bffa3555bd17c5eec0a569143d",
+    "reviewed-zh-Hant.json": "2f4cc3efc01a7bba5d18062d04ca1864fb9b1072f3fcce12c25a175ab75b38d2",
+    "source-fixture.json": "938abe46eabe80f468f60c81af1d1c4138d4ccb744cfa80150bb8acf0579a679",
+    "source-review.json": "488031b8690e9bc0c30e0daa7158f05bd3a1fd9d1f635c2b0c00a0383851d0b2"
+  }
+}

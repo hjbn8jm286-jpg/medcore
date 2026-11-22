@@ -1,0 +1,1 @@
+PASS local release Gunicorn: OTP sign-in, incorrect password and authenticated logout. Four canaries absent from captured stdout and stderr. Production mail and proxy logs unavailable.

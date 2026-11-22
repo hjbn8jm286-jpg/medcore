@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:193",
+    "effectiveContentHash": "5218424ac6ed7829b54f24a9fde37d397650d1e5680210c1af9e678518615649",
+    "level": 1,
+    "reason": "直接回忆肝左纵沟后部容纳静脉韧带",
+    "confidence": "high",
+    "basis": "肝的形态"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:201",
+    "effectiveContentHash": "34ef9a2ddb48ac1e369976320a05a1f18cb9a21f957cbffcfe937ba7d5db208b",
+    "level": 2,
+    "reason": "区分咽的下界与喉咽通向喉的开口",
+    "confidence": "high",
+    "basis": "咽的形态"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:215",
+    "effectiveContentHash": "be09d22e3e3d03f73c8e26f986b8b44415eb0efbba989f681a8a6ecbb0df6a68",
+    "level": 1,
+    "reason": "直接回忆第三狭窄约距中切牙40 cm",
+    "confidence": "high",
+    "basis": "食管第76页"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:224",
+    "effectiveContentHash": "4c47587f5b4c1fad5c075012f833a8878e696844923fffaf265dd7d9dd6b200d",
+    "level": 2,
+    "reason": "区分喉中间腔、两侧喉室隐窝与声门下腔",
+    "confidence": "high",
+    "basis": "喉腔"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:230",
+    "effectiveContentHash": "4c378b8b38b2e677e9ca4351351692896ee12d8c0914bac0bd94872ff0e2c85e",
+    "level": 2,
+    "reason": "辨别纵隔胸膜作为边界而非胸内筋膜及肺",
+    "confidence": "high",
+    "basis": "纵隔"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:236",
+    "effectiveContentHash": "5f6ff816b2389b3b9343350678d422cea371f93d17afd2db6b005da1cdb4c4d0",
+    "level": 1,
+    "reason": "直接再认会厌在吞咽中防止误入的作用；并非唯一保护机制",
+    "confidence": "high",
+    "basis": "喉的形态"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:123",
+    "effectiveContentHash": "cc8b02bcb4429c07489ba5e4b6e5e06d0daee718226f4c6a26efdeca43998739",
+    "level": 2,
+    "reason": "区分五液中的肾唾与肾主水涉及尿液的不同分类",
+    "confidence": "high",
+    "basis": "藏象五液"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:501",
+    "effectiveContentHash": "9053ad45612d35d1d303445623a00645d7d802aa499459ae000007f4b80ba750",
+    "level": 2,
+    "reason": "辨认心藏象的功能、称谓、特性，排除属于肺的治节",
+    "confidence": "high",
+    "basis": "心与肺的藏象"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:132",
+    "effectiveContentHash": "322e043c42ec9afbad26fde34e3de1b227403408e477ab53158998fac9e389b3",
+    "level": 1,
+    "reason": "直接回忆心肾水火互济的配对",
+    "confidence": "high",
+    "basis": "心与肾"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:255",
+    "effectiveContentHash": "1b1806f5e53e3603a1fdd49793d2b8937925cad64640eec89e184ebe1611ea5e",
+    "level": 2,
+    "reason": "辨别五脏藏精气与六腑传化的满实关系及交叉组合",
+    "confidence": "high",
+    "basis": "藏象脏腑比较"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:475",
+    "effectiveContentHash": "8958082ce117db793176dc1774f537b7c060577b150bdb224839922a484efa52",
+    "level": 1,
+    "reason": "直接回忆肺为水之上源",
+    "confidence": "high",
+    "basis": "肺主行水"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:524",
+    "effectiveContentHash": "1d6487d7d0e75573dfc7c8146ff0a573394eef8e9c441348db19c0708ef61cf7",
+    "level": 1,
+    "reason": "直接回忆治节出焉所对应的肺；不将主治节误作本版单列功能标题",
+    "confidence": "high",
+    "basis": "中医48页"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:343",
+    "effectiveContentHash": "02eddf95b49d02b47f1887982b65fe76944c27907ba077ad4fd19eaec62a0fc0",
+    "level": 1,
+    "reason": "直接回忆左肾上腺静脉通常先入左肾静脉",
+    "confidence": "high",
+    "basis": "下腔静脉系"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:588",
+    "effectiveContentHash": "490d3b016b5aed3e11284ff8ce2bb2472c2936b33955cc253fa91807c72b3950",
+    "level": 1,
+    "reason": "直接回忆本版典型右冠状动脉分出后室间支",
+    "confidence": "high",
+    "basis": "冠状动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:592",
+    "effectiveContentHash": "c5f2bb36d0800bc095ede29e1b2f9fd71a51c9055cdfb27cbeb31e4671a10576",
+    "level": 1,
+    "reason": "直接再认动脉导管遗迹及固定的两端附着",
+    "confidence": "high",
+    "basis": "肺动脉干与大动脉"
+  }
+]

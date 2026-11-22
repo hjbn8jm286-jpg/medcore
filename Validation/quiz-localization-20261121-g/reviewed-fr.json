@@ -1,0 +1,49 @@
+{
+  "252": {
+    "prompt": "D’après la 6e édition chinoise du manuel, dans quelle partie de la trompe utérine l’ovocyte est-il habituellement fécondé ?",
+    "options": [
+      "Pavillon de la trompe utérine",
+      "Ampoule de la trompe utérine",
+      "Isthme de la trompe utérine",
+      "Partie utérine de la trompe",
+      "Toutes les réponses ci-dessus"
+    ],
+    "answer": 1,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 110 de l’édition électronique, ISBN 9787524700302) : l’ampoule est la portion dilatée de la trompe utérine, qui se prolonge latéralement par le pavillon. Le manuel la décrit comme le lieu habituel de la fécondation.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/histologie-et-embryologie-medicales/enseignement/embryo_2/site/html/2_3.html",
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie_8/site/html/2.html"
+    ]
+  },
+  "253": {
+    "prompt": "D’après la 6e édition chinoise du manuel, laquelle de ces structures ne fait pas partie du contenu du cordon spermatique ?",
+    "options": [
+      "Artère testiculaire",
+      "Plexus pampiniforme",
+      "Nerfs",
+      "Canal éjaculateur",
+      "Vaisseaux lymphatiques"
+    ],
+    "answer": 3,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 106 de l’édition électronique, ISBN 9787524700302) : le cordon spermatique contient notamment le canal déférent, l’artère testiculaire, le plexus pampiniforme, des nerfs et des vaisseaux lymphatiques. Le canal éjaculateur n’en fait pas partie ; il faut le distinguer du canal déférent.",
+    "references": [
+      "https://www.urofrance.org/fileadmin/documents2/data/PU/1992/PU-1992-00020031/TEXF-PU-1992-00020031.PDF",
+      "https://archives.uness.fr/sites/campus-unf3s-2014/anatomie-pathologique/enseignement/anapath_35/site/html/1.html"
+    ]
+  },
+  "255": {
+    "prompt": "D’après la classification de la 6e édition chinoise du manuel, laquelle de ces structures ne fait pas partie des voies de transport des spermatozoïdes ?",
+    "options": [
+      "Épididyme",
+      "Urètre",
+      "Canal déférent",
+      "Canal éjaculateur",
+      "Vésicule séminale"
+    ],
+    "answer": 4,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 104 de l’édition électronique, ISBN 9787524700302) : le manuel inclut l’épididyme, le canal déférent, le canal éjaculateur et l’urètre dans les voies de transport des spermatozoïdes. Il classe la vésicule séminale parmi les glandes annexes, et non dans ces voies.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/histologie-et-embryologie-medicales/enseignement/embryo_1/site/html/2.html"
+    ]
+  }
+}

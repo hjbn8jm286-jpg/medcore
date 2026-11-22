@@ -1,0 +1,152 @@
+[
+  {
+    "answerIndices": [
+      0
+    ],
+    "developmentOnly": true,
+    "options": [
+      "窦房结",
+      "房室结",
+      "房室束",
+      "左、右束支",
+      "Purkinje纤维网"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 101,
+    "medicallyReviewed": true,
+    "chapter": "第六章 循环系统",
+    "prompt": "心的正常起搏点是？",
+    "explanation": "窦房结是心的正常起搏点；兴奋再传给房室结、房室束及其分支。",
+    "answer": 0,
+    "difficulty": 3,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "循环系统复习（选择题）.doc /         循环系统复习（选择题）      / 一、单选题 （共50题，77.5分） / 原题号 1",
+    "knowledge": "心传导系统"
+  },
+  {
+    "answerIndices": [
+      3
+    ],
+    "developmentOnly": true,
+    "options": [
+      "蜗管",
+      "连合管",
+      "球囊",
+      "前庭",
+      "椭圆囊"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 175,
+    "medicallyReviewed": true,
+    "chapter": "第八章 感觉器",
+    "prompt": "以下结构中,属于骨迷路的是()",
+    "explanation": "耳蜗、前庭、骨半规管是骨迷路的三部分。前庭虽然容纳椭圆囊和球囊，但后两者与蜗管均属于膜迷路。",
+    "answer": 3,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc /         感觉器内分泌复习（选择题）      / 一、单选题 （共20题，83.6分） / 原题号 10",
+    "knowledge": "骨迷路"
+  },
+  {
+    "answerIndices": [
+      2
+    ],
+    "developmentOnly": true,
+    "options": [
+      "镫骨→锤骨→砧骨",
+      "镫骨→砧骨→锤骨",
+      "锤骨→砧骨→镫骨",
+      "砧骨→镫骨→锤骨",
+      "砧骨→锤骨→镫骨"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 178,
+    "medicallyReviewed": true,
+    "chapter": "第八章 感觉器",
+    "prompt": "听小骨的连接自外向内为( )",
+    "explanation": "听小骨从外侧到内侧依次为锤骨、砧骨、镫骨。锤骨柄附着在鼓膜内面，镫骨底封闭前庭窗。",
+    "answer": 2,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc /         感觉器内分泌复习（选择题）      / 一、单选题 （共20题，83.6分） / 原题号 13",
+    "knowledge": "听小骨"
+  },
+  {
+    "answerIndices": [
+      1
+    ],
+    "developmentOnly": true,
+    "options": [
+      "舌扁桃体",
+      "腭扁桃体",
+      "咽扁桃体",
+      "咽隐窝",
+      "梨状隐窝"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 191,
+    "medicallyReviewed": true,
+    "chapter": "第二章 消化系统",
+    "prompt": "口咽侧壁腭舌弓和腭咽弓之间的扁桃体窝内容纳哪一结构？",
+    "explanation": "口咽侧壁的腭舌弓、腭咽弓之间形成扁桃体窝，其中容纳腭扁桃体。",
+    "answer": 1,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 2",
+    "knowledge": "咽"
+  },
+  {
+    "answerIndices": [
+      3
+    ],
+    "developmentOnly": true,
+    "options": [
+      "肝左、右管",
+      "肝固有动脉的左、右支",
+      "肝门静脉左、右支",
+      "肝静脉",
+      "肝的神经和淋巴管"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 192,
+    "medicallyReviewed": true,
+    "chapter": "第二章 消化系统",
+    "prompt": "不经肝门出入的结构是( )",
+    "explanation": "肝门为脏面的横沟，有肝管、肝固有动脉和肝门静脉分支等出入；肝静脉不通过这里。",
+    "answer": 3,
+    "difficulty": 3,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 3",
+    "knowledge": "肝"
+  },
+  {
+    "answerIndices": [
+      4
+    ],
+    "developmentOnly": true,
+    "options": [
+      "环状软骨",
+      "会厌软骨",
+      "甲状软骨",
+      "气管软骨",
+      "杓状软骨"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 223,
+    "medicallyReviewed": true,
+    "chapter": "第三章 呼吸系统",
+    "prompt": "成对的喉软骨是( )",
+    "explanation": "本版所列主要喉软骨里，杓状软骨左右各一；甲状、环状和会厌软骨各一。",
+    "answer": 4,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 34",
+    "knowledge": "喉"
+  }
+]

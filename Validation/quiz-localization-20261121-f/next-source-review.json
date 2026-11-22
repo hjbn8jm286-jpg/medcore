@@ -1,0 +1,43 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "252": {
+      "key": "B",
+      "evidence": [
+        {
+          "page": 110,
+          "anchor": "此部通常是卵子与精子结合形成受精卵的部位",
+          "paragraphHash": "7ba9689eb1b66e7aef78e408951f988b09a6a4bb313fd4bff7dc6fd9341dd614"
+        }
+      ],
+      "qa": "壶腹为通常受精部位；A漏斗、C峡、D子宫部都是同管不同段，E以上均是错误。保留一般（usually），勿加入异位妊娠临床旁枝。"
+    },
+    "253": {
+      "key": "D",
+      "evidence": [
+        {
+          "page": 106,
+          "anchor": "精索 spermatic cord 是连于",
+          "paragraphHash": "a5359af7396d27610b57469bbc6afe75950eb0f72e432abddfa5d95369207b1c"
+        },
+        {
+          "page": 106,
+          "anchor": "射精管 ejaculatory duct",
+          "paragraphHash": "ce3df162555787dcc94bc01eeeb0ef61f4d1c0b1616ac88d9decabeb76a3fea0"
+        }
+      ],
+      "qa": "精索原文列睾丸动脉、蔓状静脉丛、神经、淋巴管，全部为真包含，射精管在盆部由输精管壶腹末端和精囊排泄管会合，经前列腺，不是精索内容物。保留负问，射精管不得译成输精管。"
+    },
+    "255": {
+      "key": "E",
+      "evidence": [
+        {
+          "page": 104,
+          "anchor": "生殖管道（输精管道）包括附睾、输精管、射精管和尿道",
+          "paragraphHash": "04aedecbb19d4deef16d198dd1fe23519227a1d627c534380f2fbd6bcfbad50a"
+        }
+      ],
+      "qa": "第六版分类逐一明确列A附睾、B尿道、C输精管、D射精管，E精囊腺为附属腺。应显示版次限定：教材在这里将整体附睾与尿道都列为输精管道；不要暗中改成附睾管，也不要将输精管道译成仅指输精管自身。"
+    }
+  }
+}

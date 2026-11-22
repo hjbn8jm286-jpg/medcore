@@ -1,0 +1,82 @@
+{
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:531": {
+    "level": 2,
+    "reason": "两处弯曲的方向要联系教材里的熟悉镜检意义；无新情境。",
+    "review": "Independent blind re-read of full model answer."
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:532": {
+    "level": 1,
+    "reason": "复述腹膜的固定功能清单，不要求推演腹水等临床情境。",
+    "review": "Independent peer confirmed required scope."
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:719": {
+    "level": 1,
+    "reason": "直接回忆定义的两个端点；中点关系对称，两空互换在解剖上等价。",
+    "review": "Blind second read; B114 fill-in uses model answers and self-review."
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:735": {
+    "level": 2,
+    "reason": "比较三对腺体的位置与腺管开口；过时题号影响解析，但不影响自足的参考答案。",
+    "review": "Independent peer distinguished sublingual duct outlets."
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:240": {
+    "level": 2,
+    "reason": "解释已讲授的胸廓、膈、胸膜负压及润滑机制，不处理新条件或竞争机制。",
+    "review": "Independent peer checks exact 6e taught mechanism; not legacy local ID 240 from a different package."
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:245": {
+    "level": 1,
+    "reason": "肾乳头到体外是现成的固定路径，不要求从新阻塞定位或推演。",
+    "review": "Independent peer criterion aligned to calibration route recall."
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:252": {
+    "level": 1,
+    "reason": "按明确参考答案复述定义、三部和三处狭窄，不需推导。",
+    "review": "Independent peer confirms complete model despite unspecific mark weights."
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:777": {
+    "level": 1,
+    "reason": "题干给定上下轴，只复述该轴的三项顺序，不需换算前后轴。",
+    "review": "Independent 6e p. 99 check."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:290": {
+    "level": null,
+    "reason": "教材寒性收引可使气机收敛，宽泛题干下 A 与原键 E 都有依据。",
+    "review": "Two readers checked 6e pp. 136–137."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:292": {
+    "level": null,
+    "reason": "B 是最直接的凝滞阻滞机制，但教材亦明列 C 所涉伤阳到冷痛的链条；题干未限定最直接，暂缓。",
+    "review": "Independent peer specifically found competing C in 6e p. 136; A describes closed pores rather than vascular pain."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:294": {
+    "level": 2,
+    "reason": "以直中脏腑和客于肌表的熟悉边界区分中寒与伤寒。",
+    "review": "Root reviewed full options and model."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:329": {
+    "level": 2,
+    "reason": "典型伤津特征支持燥、暑、火热；风邪开泄可能汗出，不等于教材将易伤津列为其典型特征。",
+    "review": "Dispersed blind peer and independent checks of 6e pp. 136–138."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:332": {
+    "level": 1,
+    "reason": "按教材风邪四项标准清单全选，不因多选本身升难。",
+    "review": "Root checked complete answer set."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:348": {
+    "level": 2,
+    "reason": "比较两类熟悉阳邪的共同伤津耗气及季节、挟湿等差异，无新病例。",
+    "review": "Root re-read model and core scope."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:543": {
+    "level": 1,
+    "reason": "回忆手阳明入下齿，配伍参考答案 A。",
+    "review": "B114 source confirms matching uses reference text/self-review, not numeric single choice."
+  },
+  "E1CB0039-0000-4000-8000-000000000001:544": {
+    "level": 1,
+    "reason": "回忆手太阴入寸口，配伍参考答案 C。",
+    "review": "Exact reference and B114 subjective path."
+  }
+}

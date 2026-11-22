@@ -1,0 +1,2838 @@
+{
+  "started": "2026-11-21T13:07:49.788Z",
+  "origin": "http://127.0.0.1:51840",
+  "engines": {
+    "chromium": {
+      "version": "143.0.7499.4",
+      "download": {
+        "filename": "MedCore-0.2.93-110-universal.tar.xz",
+        "bytes": 19414896,
+        "sha256": "441a1cb531ad27221af2e28b9bfa14f6a0fdab43ce8ac0f3fe7ec5752b1a9636"
+      }
+    },
+    "firefox": {
+      "version": "144.0.2",
+      "download": {
+        "filename": "MedCore-0.2.93-110-universal.tar.xz",
+        "bytes": 19414896,
+        "sha256": "441a1cb531ad27221af2e28b9bfa14f6a0fdab43ce8ac0f3fe7ec5752b1a9636"
+      }
+    },
+    "webkit": {
+      "version": "26.0",
+      "download": {
+        "filename": "MedCore-0.2.93-110-universal.tar.xz",
+        "bytes": 19414896,
+        "sha256": "441a1cb531ad27221af2e28b9bfa14f6a0fdab43ce8ac0f3fe7ec5752b1a9636"
+      }
+    }
+  },
+  "pages": [
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "desktop-light",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "phone-dark",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(11, 18, 32)",
+      "errors": [],
+      "accessibility": {
+        "violations": [],
+        "manualReview": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "profile": "tablet-light",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "desktop-light",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "phone-dark",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "profile": "tablet-light",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "desktop-light",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "phone-dark",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(11, 18, 32)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/",
+      "status": 200,
+      "title": "医学学习工作台 · MedCore",
+      "heading": "学医学，让知识相连。",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/features",
+      "status": 200,
+      "title": "功能总览 · MedCore",
+      "heading": "功能总览",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/textbooks",
+      "status": 200,
+      "title": "教材与知识点 · MedCore",
+      "heading": "教材与知识点",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/practice",
+      "status": 200,
+      "title": "题库与练习 · MedCore",
+      "heading": "题库与练习",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/ai",
+      "status": 200,
+      "title": "AI 学习辅助 · MedCore",
+      "heading": "AI 学习辅助",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/download",
+      "status": 200,
+      "title": "下载中心 · MedCore",
+      "heading": "下载中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/changelog",
+      "status": 200,
+      "title": "更新记录 · MedCore",
+      "heading": "更新记录",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/roadmap",
+      "status": 200,
+      "title": "产品路线图 · MedCore",
+      "heading": "产品路线图",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/help",
+      "status": 200,
+      "title": "帮助中心 · MedCore",
+      "heading": "帮助中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/account",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/privacy",
+      "status": 200,
+      "title": "隐私政策 · MedCore",
+      "heading": "隐私政策",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/terms",
+      "status": 200,
+      "title": "服务条款 · MedCore",
+      "heading": "服务条款",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/zh/admin",
+      "status": 200,
+      "title": "账户中心 · MedCore",
+      "heading": "账户中心",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/",
+      "status": 200,
+      "title": "Medical learning workspace · MedCore",
+      "heading": "Learn Medicine.Connect Knowledge.",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/features",
+      "status": 200,
+      "title": "Features · MedCore",
+      "heading": "Features",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/textbooks",
+      "status": 200,
+      "title": "Textbooks & knowledge · MedCore",
+      "heading": "Textbooks & knowledge",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/practice",
+      "status": 200,
+      "title": "Questions & practice · MedCore",
+      "heading": "Questions & practice",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/ai",
+      "status": 200,
+      "title": "AI study assistant · MedCore",
+      "heading": "AI study assistant",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/download",
+      "status": 200,
+      "title": "Downloads · MedCore",
+      "heading": "Downloads",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/changelog",
+      "status": 200,
+      "title": "Release notes · MedCore",
+      "heading": "Release notes",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/roadmap",
+      "status": 200,
+      "title": "Roadmap · MedCore",
+      "heading": "Roadmap",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/help",
+      "status": 200,
+      "title": "Help center · MedCore",
+      "heading": "Help center",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/account",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/privacy",
+      "status": 200,
+      "title": "Privacy · MedCore",
+      "heading": "Privacy",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/terms",
+      "status": 200,
+      "title": "Terms · MedCore",
+      "heading": "Terms",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "profile": "tablet-light",
+      "route": "/en/admin",
+      "status": 200,
+      "title": "Account · MedCore",
+      "heading": "Account",
+      "background": "rgb(251, 252, 253)",
+      "errors": []
+    }
+  ],
+  "flows": [
+    {
+      "engine": "chromium",
+      "name": "keyboard access",
+      "result": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "English to Chinese on download page",
+      "result": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "homepage to download",
+      "result": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "anonymous installer download and SHA-256",
+      "result": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "320px reflow on detail pages",
+      "result": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "mobile navigation to an AI feature",
+      "result": "pass"
+    },
+    {
+      "engine": "chromium",
+      "name": "persistent manual appearance",
+      "result": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "keyboard access",
+      "result": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "English to Chinese on download page",
+      "result": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "homepage to download",
+      "result": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "anonymous installer download and SHA-256",
+      "result": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "320px reflow on detail pages",
+      "result": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "mobile navigation to an AI feature",
+      "result": "pass"
+    },
+    {
+      "engine": "firefox",
+      "name": "persistent manual appearance",
+      "result": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "keyboard access",
+      "result": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "English to Chinese on download page",
+      "result": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "homepage to download",
+      "result": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "anonymous installer download and SHA-256",
+      "result": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "320px reflow on detail pages",
+      "result": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "mobile navigation to an AI feature",
+      "result": "pass"
+    },
+    {
+      "engine": "webkit",
+      "name": "persistent manual appearance",
+      "result": "pass"
+    }
+  ],
+  "failures": [],
+  "labHome": [
+    {
+      "lcp": 140,
+      "cls": 0.0001373488136574074,
+      "ttfb": 5.300000000745058,
+      "load": 62.69999999925494,
+      "bytes": 391434
+    },
+    {
+      "lcp": 172,
+      "cls": 0,
+      "ttfb": 5.199999999254942,
+      "load": 37.80000000074506,
+      "bytes": 391434
+    },
+    {
+      "lcp": 156,
+      "cls": 0,
+      "ttfb": 7.600000001490116,
+      "load": 41,
+      "bytes": 391434
+    }
+  ],
+  "labMobileHome": [
+    {
+      "lcp": 760,
+      "cls": 0.03484269998323321,
+      "ttfb": 11.300000000745058,
+      "load": 809.5,
+      "bytes": 391434
+    },
+    {
+      "lcp": 760,
+      "cls": 0.03484269998323321,
+      "ttfb": 9.800000000745058,
+      "load": 818.5,
+      "bytes": 391434
+    },
+    {
+      "lcp": 684,
+      "cls": 0,
+      "ttfb": 4.399999998509884,
+      "load": 801.1000000014901,
+      "bytes": 391434
+    }
+  ]
+}

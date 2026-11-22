@@ -1,0 +1,115 @@
+{
+  "241": {
+    "prompt": "依《人體解剖學》第六版的描述，下列哪一構造不通過腎門？",
+    "options": [
+      "輸尿管",
+      "腎動脈",
+      "腎靜脈",
+      "神經",
+      "淋巴管"
+    ],
+    "explanation": "依《人體解剖學》第六版補充解析（電子版第99頁，ISBN 9787524700302）：腎動脈、腎靜脈、神經、淋巴管和腎盂通過腎門。依本版描述，腎盂離開腎門後逐漸變細，接續為輸尿管。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Kidney.html",
+      "https://fms.hsc.edu.tw/sysdata/doc/4/46ee4c1c81ead277/pdf.pdf"
+    ],
+    "answer": 0
+  },
+  "242": {
+    "prompt": "下列哪一構造不屬於腎竇的內容物？",
+    "options": [
+      "小腎盞",
+      "大腎盞",
+      "腎盂",
+      "腎柱",
+      "脂肪組織"
+    ],
+    "explanation": "依《人體解剖學》第六版補充解析（電子版第99頁，ISBN 9787524700302）：腎竇內有大腎盞、小腎盞、腎盂及脂肪等。腎柱是伸入相鄰腎錐之間的腎皮質，不是腎竇的內容物。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Kidney.html",
+      "https://www.cgu.edu.tw/pathology/ServerFile/GetByKindEditor/0bfc36b6-bc50-4fc9-9afd-5a1aecf53906?subjectId=14506",
+      "https://web1.cmu.edu.tw/courseinfo/Home/Course_outline?mCos_Class=A&mCos_id=22000747&mSmtr=1151"
+    ],
+    "answer": 3
+  },
+  "243": {
+    "prompt": "包覆腎臟的構造，由貼近腎臟表面至最外層依序為何？",
+    "options": [
+      "腎筋膜、纖維囊、脂肪囊",
+      "纖維囊、脂肪囊、腎筋膜",
+      "腎筋膜、脂肪囊、纖維囊",
+      "脂肪囊、纖維囊、腎筋膜",
+      "脂肪囊、腎筋膜、纖維囊"
+    ],
+    "explanation": "依《人體解剖學》第六版補充解析（電子版第100頁，ISBN 9787524700302）：緊貼腎臟表面的是纖維囊，外側依序是脂肪囊與腎筋膜。",
+    "references": [
+      "https://fms.hsc.edu.tw/sysdata/doc/4/46ee4c1c81ead277/pdf.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "244": {
+    "prompt": "依《人體解剖學》第六版的描述，輸尿管第二處狹窄位於何處？",
+    "options": [
+      "與髂血管交叉處",
+      "與腹主動脈交叉處",
+      "與輸精管交叉處（男性）",
+      "斜穿膀胱壁處",
+      "與子宮動脈交叉處（女性）"
+    ],
+    "explanation": "依《人體解剖學》第六版補充解析（電子版第102頁，ISBN 9787524700302）：第二處狹窄位於小骨盆入口、輸尿管跨越髂血管之處。輸尿管斜穿膀胱壁處則是本版所列的第三處狹窄。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/External%20iliac%20artery.html"
+    ],
+    "answer": 0
+  },
+  "245": {
+    "prompt": "膀胱三角位於何處？",
+    "options": [
+      "尿道內口與膀胱底之間",
+      "輸尿管間襞與膀胱尖之間",
+      "尿道內口與膀胱尖之間",
+      "尿道內口與兩側輸尿管開口之間",
+      "尿道內口周圍的三角形區域"
+    ],
+    "explanation": "依《人體解剖學》第六版補充解析（電子版第103頁，ISBN 9787524700302）：膀胱三角位於膀胱底內面，以兩側輸尿管開口和尿道內口為三個頂點。僅說位於尿道內口周圍，並未指出完整範圍。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Urethra-Male.html",
+      "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=106&code=100030&q=1&s=0501&t=Q",
+      "https://fms.hsc.edu.tw/sysdata/doc/4/46ee4c1c81ead277/pdf.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "246": {
+    "prompt": "依《人體解剖學》第六版所述的典型位置，左側輸尿管在小骨盆入口處從何處跨越？",
+    "options": [
+      "左總髂動脈末段的後方",
+      "左外髂動脈的起始部",
+      "左內髂動脈的起始部",
+      "左總髂動脈末段的前方",
+      "左內髂動脈末段的前方"
+    ],
+    "explanation": "依《人體解剖學》第六版補充解析（電子版第101頁，ISBN 9787524700302）：本版所述的典型走行是左側輸尿管在小骨盆入口跨過左總髂動脈末段的前方；右側則跨過右外髂動脈起始部的前方。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/External%20iliac%20artery.html",
+      "https://www.nhi.gov.tw/ch/dl-80737-2243d326b3504507995f8c35c93b85ff-1.pdf"
+    ],
+    "answer": 3
+  },
+  "248": {
+    "prompt": "依《人體解剖學》第六版的描述，下列關於腎臟形態的敘述何者錯誤？",
+    "options": [
+      "腎臟是外形似蠶豆的實質性器官",
+      "腎臟內側緣的凹陷是腎門",
+      "腎門是腎臟的血管、淋巴管、神經和腎盂出入的部位",
+      "右側腎蒂比左側長",
+      "出入腎門的構造由結締組織包束，稱為腎蒂"
+    ],
+    "explanation": "依《人體解剖學》第六版補充解析（電子版第99頁，ISBN 9787524700302）：本版記載右側腎蒂比左側短，因此「右側腎蒂比左側長」是錯誤敘述。腎蒂指由結締組織包成一束的腎門出入構造，不單指腎動脈或腎靜脈。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Kidney.html"
+    ],
+    "answer": 3
+  }
+}

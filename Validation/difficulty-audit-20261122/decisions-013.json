@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:919",
+    "effectiveContentHash": "66caae3fe83d4b3aa1d924a4dc7733aad37e2d567612baf3a89ed530fca8c5fe",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分肺与胸膜腔、肺的膈面和纵隔面、心切迹侧别，再确认肺尖高于锁骨。",
+    "basis": "第六版肺的外形直接给锁骨内侧段上方 2–3 cm，键 C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:282",
+    "effectiveContentHash": "5fa2390fce97c6241e3a598802b7e2fea7be457372a9a4289d839d40fb6d3570",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用左右两腔、脏壁胸膜围成及与心包腔分隔来辨析，选全 BCE。",
+    "basis": "第六版胸膜及胸膜腔，负压按正常状态。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:923",
+    "effectiveContentHash": "3ffb781f20acceb0aa4e471771206ad1ed378376c521b7a855643b4df783eb4d",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆本版肩胛线的胸膜下界为第十一肋。",
+    "basis": "第六版胸膜体表投影明列第11肋，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "既定地标对应，不需要沿多条线定位。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:283",
+    "effectiveContentHash": "2dfc50c7d2b2adc9090acd057da5cdecf15491a5fe5c38114cec4dbbdabd2e4a",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接选出甲状、会厌、杓状与环状四种，排除不存在的梨状软骨。",
+    "basis": "第六版喉软骨，ACDE；不把梨状隐窝混入。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:924",
+    "effectiveContentHash": "7a425b2a4971b91f3ea8fee9a06a80888d55a8ec0dc9a925042e176fcfa5d9c3",
+    "level": 2,
+    "confidence": "high",
+    "reason": "根据上下纵隔和下纵隔三分辨食管可向下经后纵隔，而非心包与上部大静脉。",
+    "basis": "第六版纵隔分部及内容，E。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:284",
+    "effectiveContentHash": "225c7d852d02642c31105b656d368efe3dfc5adc7964d831d6ed0687d844ddc4",
+    "level": 2,
+    "confidence": "high",
+    "reason": "依进出肺门的成组结构认主支气管、肺动脉、神经和淋巴管，排除肝门静脉。",
+    "basis": "第六版肺门肺根定义，ABCD；肺静脉没有单列为选项。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:4",
+    "effectiveContentHash": "e994d561124944134cefd2d0fed4f1f1fd978d1839b2dd1233af885ebb728960",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把标准肺裂图谱应用到无标签标本；水平裂只能定右侧，判断标记叶在其下及斜裂之上才能定右中叶。",
+    "basis": "第六版肺裂分叶和右肺图；C。两条线索都用于同一空间定位，不另推第二机制。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:1",
+    "effectiveContentHash": "d8b00b69319de5438718ade85e6b3703d64d93d328a41ac9b441d017ac905fc3",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆右肺的常见段数为10。",
+    "basis": "支气管肺段条目，D；左肺数属解析补充。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:2",
+    "effectiveContentHash": "ac9b6ac87c6bb8601607892ad75521a05deec5ccfbe3faa78ecc8c87695e9a8b",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆蝶窦开口于蝶筛隐窝。",
+    "basis": "鼻旁窦开口表和鼻腔定位，B。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:5",
+    "effectiveContentHash": "1502b32c1ee9ae3ec532a5ddb7844cad57b0057a924821b8da78198c40569ee9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认覆盖肺尖、上出胸廓上口的壁胸膜部分为胸膜顶。",
+    "basis": "第六版壁胸膜分部，B；本版写“锁骨内侧段”而解析写内侧1/3，非作答要求。",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:8",
+    "effectiveContentHash": "4bf90cd6d2520aabb7029139e718f7e4f36e072a990a517054a9de17027bafd2",
+    "level": 1,
+    "confidence": "high",
+    "reason": "两反折结构直接对应专名肋膈隐窝。",
+    "basis": "第六版肋膈隐窝来源，D。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:11",
+    "effectiveContentHash": "3a8f2e84a2864c7c0ea9a5905a97ab426a1158292322431fcb69c66e58647b05",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "从鼻中隔前下部这一既定位置辨认易出血区专名。",
+    "basis": "第六版明确其位置与常见出血事实，利特尔区为常用同义命名，本版此段未写人名或逐项动脉。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "教材证实部位；术名另外见 AAO-HNS 临床指南解剖图。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:12",
+    "effectiveContentHash": "2058fc86895ee0cafdf69919cd04e6e387d8819e65f3425275d2b2af83e11614",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "认出筛窦与眶之间是筛骨纸样板。",
+    "basis": "第六版筛骨及鼻冠状切面确认筛窦、眶毗邻；纸样板是该薄眶板标准称呼，临床后果为补充。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "配套教材骨学位置及独立断层／标本解剖 corroboration: https://pubmed.ncbi.nlm.nih.gov/33072475/ 。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:13",
+    "effectiveContentHash": "d686a22bbee5030ba07204726dbc787390010d1a5e2e9a48b1854d9168c2be0e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆额窦开于中鼻道。",
+    "basis": "第六版鼻旁窦通路，A。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:14",
+    "effectiveContentHash": "a9a31485068a42d0e394141e8e2a8da72f37ba27ac267e422f15dba5c9667730",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆胸导管向左跨越约在第五胸椎体高度。",
+    "basis": "第六版胸导管明确第5胸椎体高度；B 的第4、5胸椎是近似区间，题干“大约”且无竞争项。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "本版胸导管段明示；现B较宽但涵盖所问大约水平，别将胸骨角当作所依精确层面。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:15",
+    "effectiveContentHash": "024e3b25f0c79a2a74e9dcfe9e73aa1e741074f1fdf9eb4d0ce768ce3807a904",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接把鼻泪管开口定位到下鼻道前部。",
+    "basis": "第六版固有鼻腔明文，D。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:17",
+    "effectiveContentHash": "1325d0fb16711a851eda4471e2066e7cc4c339c78841aca8e86b8c9537c7d332",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆临床上呼吸道三项鼻、咽、喉。",
+    "basis": "第六版呼吸系统总述，B。",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:18",
+    "effectiveContentHash": "e8fd6a68eba03f0df229917998011a3b897a69fd9becd891c9c698c76771023d",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接辨认肺根胸膜套向下的双层延伸所成肺韧带。",
+    "basis": "第六版肺根胸膜移行及肺内侧面图标肺韧带；键 C，解析中具体内容物不是作答条件。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "图示定位与肺根处胸膜返折相容；不以解析附加的组织内容作为难度来源。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:19",
+    "effectiveContentHash": "8d9dea24ced9d14e3232c69935a65346f688b4e931f8d22c60118c197c1e588f",
+    "level": 3,
+    "confidence": "high",
+    "reason": "将左右胸膜腔互不连通用于单侧气胸的即时影响，解释为何并非两侧同样压缩。",
+    "basis": "第六版两胸膜腔各自封闭，A；限定直接初期影响。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:21",
+    "effectiveContentHash": "9804e36b853c5eb084f097609b907dfe5dbe36425ce15884ad5c0ade689d10a7",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用段支气管为形态中心、各自供血与多行段间的静脉来区别肺段。",
+    "basis": "支气管肺段段落，C。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:629",
+    "effectiveContentHash": "b666b502ac309763e29accdc0d8bd7055f4046a25410a6437c8b39a26985aa98",
+    "level": 1,
+    "reason": "直接回忆泪点位于上、下泪乳头中央。",
+    "confidence": "high",
+    "basis": "第六版眼副器泪器。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:896",
+    "effectiveContentHash": "45a24092c25b1f1858bd6bb6802a171558fad7d65c4d39c9baec93c6d5f0b296",
+    "level": 2,
+    "reason": "区分视网膜中央动脉的上一级血管、另支与视神经盘小动脉，选AB。",
+    "confidence": "high",
+    "basis": "第六版眼的血管图8-8及视网膜中央动脉分支正文。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:630",
+    "effectiveContentHash": "84b1d17311aa9610bddb2c5107218091b775a5f27da6f6fd07a0af2335ed1c73",
+    "level": 1,
+    "reason": "耳镜只是引入语，直接回忆光锥为前下。",
+    "confidence": "high",
+    "basis": "第六版外耳鼓膜。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:902",
+    "effectiveContentHash": "2bf9ca4e43b2b396d0f059d9a298384c26f074983c8cb53c1c106380c98fe2cc",
+    "level": 2,
+    "reason": "按骨迷路/膜迷路区分三骨半规管与椭圆囊、球囊。",
+    "confidence": "high",
+    "basis": "第六版骨迷路、膜迷路。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:631",
+    "effectiveContentHash": "3ec178608b729b906ad898bc4605a6dfe0ae11d17bb60876c014a99a9ce09199",
+    "level": 1,
+    "reason": "由上方小而松软直接再认松弛部。",
+    "confidence": "high",
+    "basis": "第六版鼓膜构造。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:977",
+    "effectiveContentHash": "19d71d84f2de3bb01c72615a77cd28e634f295a7688a088bc061a6d0b61ec223",
+    "level": 3,
+    "reason": "分别把同一颈动脉窦放入刺激性质及来源的分类，判定两个称呼兼容。",
+    "confidence": "medium",
+    "basis": "第六版感觉器分类（体内压力归内感受器）及脉管颈动脉窦/小球。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": true,
+    "review": "两分类应用于题面分歧，一项具体分类任务，而非另有两个未知解剖机制。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:632",
+    "effectiveContentHash": "61f393e1d906840889522f50045e345cb9acf34b66bdafcb169a810ad38ca6a6",
+    "level": 1,
+    "reason": "教材直接记忆检查婴儿耳郭牵向后下方，不需从形状推导。",
+    "confidence": "high",
+    "basis": "第六版外耳道明确后下（婴儿）与后上（成人）。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:21",
+    "effectiveContentHash": "5c75289f56699a46cbb620eedc2cc8ab7b809e0223dad836d538defe95e3ad75",
+    "level": 2,
+    "reason": "区分实际有感受细胞的内耳构造与作为容纳部位的迷路结构，选BDE。",
+    "confidence": "high",
+    "basis": "第六版螺旋器、椭圆囊斑、壶腹嵴及骨迷路。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:636",
+    "effectiveContentHash": "869d69d6f0aa336bc8af74193ac64cdf7b9822da8091a39bf7db4a296da482fa",
+    "level": 1,
+    "reason": "直接回忆三个骨半规管所在平面近乎正交。",
+    "confidence": "high",
+    "basis": "第六版骨半规管及其中膜半规管。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:22",
+    "effectiveContentHash": "79c0b05759b6ab024a3b6a14435ac8b931200c3cd61c9916dc7c77daff6927e5",
+    "level": 2,
+    "reason": "按骨/膜迷路组别及其中感受结构层次筛选BCD。",
+    "confidence": "high",
+    "basis": "第六版内耳膜迷路各组成及所在结构。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:713",
+    "effectiveContentHash": "e0dca5329036b8ea20694423f42a24ae6bdc8f8f9f0e89509f79daa75368b78b",
+    "level": 1,
+    "reason": "以鼓室颈静脉壁的固定毗邻直接选颈内静脉。",
+    "confidence": "high",
+    "basis": "第六版鼓室下壁，薄骨板隔颈内静脉起始部。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:23",
+    "effectiveContentHash": "2a7c1728a329735cf974afa73e24b7ae12877009a2a3f211fdd4c7570b59322a",
+    "level": 2,
+    "reason": "须区别覆盖眼表的眼副器和构成眼球壁纤维膜的角膜、巩膜。",
+    "confidence": "high",
+    "basis": "第六版眼副器与纤维膜段。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:820",
+    "effectiveContentHash": "76a9313e97850c174b15152fd2774b9bb8f97410b92dfade34299c311f2a9c98",
+    "level": 1,
+    "reason": "按上睑提肌直接功能即可排除它参与运动眼球。",
+    "confidence": "high",
+    "basis": "第六版眼外肌，上睑提肌提上睑。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:24",
+    "effectiveContentHash": "17d5caeef062f2f5425af163556fa50d4c1dd04f719fc256b0a1f59a59ee1cf5",
+    "level": 2,
+    "reason": "按眼球壁三层归类近似结构，排除结膜。",
+    "confidence": "high",
+    "basis": "第六版眼球壁及结膜。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:889",
+    "effectiveContentHash": "64af13b300fbfb71153bb762480ef6c591e5f14682ec98af0e99b7ef8acfc624",
+    "level": 2,
+    "reason": "按题面限定的部位及刺激来源将皮肤痛觉末梢归外感受器，不把别的分类标准混入。",
+    "confidence": "high",
+    "basis": "第六版感觉器概述，皮肤感觉、游离神经末梢。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:891",
+    "effectiveContentHash": "7f93dd1657673b7bb3a7e6e62d6c17a290390c5024dfd9f99c27b2e5f5463bc6",
+    "level": 1,
+    "reason": "直接识别角膜有感觉神经末梢，故C错误。",
+    "confidence": "high",
+    "basis": "第六版角膜。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:892",
+    "effectiveContentHash": "2d2c8eb9e9abe67a7956e3d94b7a9c9629b30be3e9e8ddc55f6179dd2ff067e0",
+    "level": 2,
+    "reason": "按房水正常流路区分必经的孔、房、角、窦与仅相邻的角膜。",
+    "confidence": "high",
+    "basis": "第六版房水生成及循环。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:979",
+    "effectiveContentHash": "17145fcc13be3335d74f7433e96500b661ce9f4f559e4034824743d45501f4a9",
+    "level": 2,
+    "reason": "用透明屈光与乳白、坚韧的相反特征区分角膜和巩膜。",
+    "confidence": "medium",
+    "basis": "第六版眼球纤维膜。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      3
+    ],
+    "adjudicated": true,
+    "review": "标本提示近乎教材描述；正确项复述已知保护关系，不需重建新投射或推理。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:982",
+    "effectiveContentHash": "37a3f9f2cacdc417ded2f1ca1ae5b3cf34800f3fa7d457888e216a872d70faf5",
+    "level": 2,
+    "reason": "还原熟悉的鼓膜、听骨链、前庭窗与蜗窗关系。",
+    "confidence": "medium",
+    "basis": "第六版鼓室内外侧壁、听骨链及正常声波传导。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "可以直接认出整条正常传振关系及两个封闭物，无须另行推出内耳液体运动。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:1",
+    "effectiveContentHash": "1600956670aee9a2d38500f864a91977f285963c11dbafc34b7cc9998e978535",
+    "level": 1,
+    "reason": "教材直接回忆下斜肌使瞳孔转向上外。",
+    "confidence": "high",
+    "basis": "第六版运动眼球的肌，明确下斜肌与上斜肌方向差别。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:549",
+    "effectiveContentHash": "175a408a47c65ff71985caee9fa4378c434da45695bf4054a8bb6d5210677e77",
+    "level": 1,
+    "reason": "直接回忆男性尿道膜部最短。",
+    "confidence": "high",
+    "basis": "解剖6版109页男性尿道，A。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:855",
+    "effectiveContentHash": "62e5c4697ae7550682c6634392431bd2aa1270ad2651b1678ecd3797a3acdba3",
+    "level": 2,
+    "reason": "核对肌性管道、功能、伸展性和阴道穹，区分下口和尿道外口。",
+    "confidence": "high",
+    "basis": "解剖6版113页附近阴道段，ABCD。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:567",
+    "effectiveContentHash": "fd3c7041d0ac243d9540eea579423267ba0c933e04f469e2c73cb5691fc50a9f",
+    "level": 1,
+    "reason": "直接回忆阴囊中隔划分两腔，各容相应侧睾丸、附睾。",
+    "confidence": "high",
+    "basis": "解剖6版107页阴囊，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:948",
+    "effectiveContentHash": "cbe12329a5ee6cebf0276655ace3411467ad34ac53e0f0df2773d339edbecfc1",
+    "level": 2,
+    "reason": "辨别卵巢两面两端朝向与总体形态、位置。",
+    "confidence": "high",
+    "basis": "解剖6版110页卵巢段，ABDE；C内外颠倒。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:569",
+    "effectiveContentHash": "c330764abc0e48e17274090d834e5ffbd1541b63deff436ece59bb49f97fdb68",
+    "level": 1,
+    "reason": "由病名直接识别鞘膜两层之间的积液空间，未要求影像定位。",
+    "confidence": "high",
+    "basis": "解剖6版107页睾丸鞘膜；B，病例描述不增加推断。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:949",
+    "effectiveContentHash": "09b611988a95dcb3da644f80307d657437243a0ede26577f54752593b8201bd2",
+    "level": 2,
+    "reason": "对照阔韧带、输卵管两端及壶腹的教材位置和长度比例。",
+    "confidence": "high",
+    "basis": "解剖6版110页输卵管，BCDE；A将阔韧带替成主韧带。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:570",
+    "effectiveContentHash": "0a6a8ee7cf39d60b817c01fcb31a6154b2ae21de4f5d7d641053f21d3270adfa",
+    "level": 1,
+    "reason": "直接回忆正常植入部位为子宫内膜。",
+    "confidence": "high",
+    "basis": "解剖6版104页女性生殖功能，A。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:68",
+    "effectiveContentHash": "306a849f9a8caf4e5ed16f4819f78cff33347a6120c3eb48c44d11f7fbbb3219",
+    "level": 2,
+    "reason": "沿教材固定交通路径区分外界与腹膜腔、伞及排卵后行程，辨认通路所产生的潜在传播关系。",
+    "confidence": "high",
+    "basis": "解剖6版84、104、110页；ABDE，E是由明确外通所得的空间关系，而非疾病诊断。",
+    "officialBefore": 4,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:573",
+    "effectiveContentHash": "2e317b070ee3ddd288db97f264f219b3fd9fdadadf1804799315240f99198f69",
+    "level": 1,
+    "reason": "直接回忆睾丸未降入阴囊的教材名称。",
+    "confidence": "high",
+    "basis": "解剖6版105页附近睾丸及下降段，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:286",
+    "effectiveContentHash": "e6ced356adec4ca9edbda60f5ab4081a1aba973902641f0f7d010731a0d10ab5",
+    "level": 2,
+    "reason": "辨认精索内容，排除位于前列腺的射精管。",
+    "confidence": "high",
+    "basis": "解剖6版106页精索内容，ABCD。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:574",
+    "effectiveContentHash": "6af97b405d674feb197d305276874882a6780286008955e1e30a1252bc1bab8a",
+    "level": 1,
+    "reason": "直接回忆三部中海绵体部最长。",
+    "confidence": "high",
+    "basis": "解剖6版109页男性尿道，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:287",
+    "effectiveContentHash": "3d8c121efdf6e356b0f3f7a40689266bd66d163b3a737e6069fc3d657459ec28",
+    "level": 1,
+    "reason": "回忆四对韧带及盆底肌的固定装置清单。",
+    "confidence": "high",
+    "basis": "解剖6版112页子宫固定段，ABCDE；不靠全选猜测，也不要求辨每条韧带作用。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:575",
+    "effectiveContentHash": "091dd7156c0af654190fc979245b7917263fe5de27e2c616e5e9ef7d97e23d2d",
+    "level": 1,
+    "reason": "直接识记睾丸后缘为血管、神经和淋巴的出入处。",
+    "confidence": "high",
+    "basis": "解剖6版105页睾丸形态，D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:576",
+    "effectiveContentHash": "2551acfff9cd1276fd1ff6a3e36a42a141c0876e496a1b32c900c1dc9c196bfc",
+    "level": 1,
+    "reason": "直接回忆子宫骶韧带止于骶骨前面。",
+    "confidence": "high",
+    "basis": "解剖6版112页子宫固定，B；路径已在题干给出。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:578",
+    "effectiveContentHash": "44e9aec64f5307f8fd8ad0b71980b6139501914e43bb8b423efaa75ebd62719f",
+    "level": 1,
+    "reason": "直接选择该版所列正常体表水平。",
+    "confidence": "high",
+    "basis": "解剖6版114页乳房位置，B；教材还列第5肋，题选无此项，不推广为绝对坐标。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:580",
+    "effectiveContentHash": "e37ece45292be45dd10ef61554ac9af42f61d695eef435b747e05ad9a1f17787",
+    "level": 1,
+    "reason": "由阴茎头腹侧中线及连接对象认出包皮系带。",
+    "confidence": "high",
+    "basis": "解剖6版108页附近阴茎段，B；无需结构推理。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:581",
+    "effectiveContentHash": "51e976d110d8a388f87dc0e88a1aefd78ee4559cd6c25335a04b356a33079827",
+    "level": 2,
+    "reason": "将教材明述的经典酒窝征与乳房悬韧带缩短牵拉联系。",
+    "confidence": "high",
+    "basis": "解剖6版115页直接举该体征；B，不是独立鉴别一例未定性肿块。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:708",
+    "effectiveContentHash": "6c34c7953870e5205111b1ecf17e4864206030d3141c3ff6f4c67692cc9bacc2",
+    "level": 1,
+    "reason": "按本版固定腺体位置与导管开口识别前庭大腺。",
+    "confidence": "medium",
+    "basis": "解剖6版114页附近女性外生殖器，B；只是教材定位辨析。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "题面是直接复述解剖描述，不是未知病变鉴别。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:782",
+    "effectiveContentHash": "7952a1a40155296e005cfdbcc2b257712d76f7a9d4fac13282e41c319832f93f",
+    "level": 2,
+    "reason": "区分白膜坚韧而少弹性和其位置、致密组织与后缘增厚形成纵隔。",
+    "confidence": "high",
+    "basis": "解剖6版105页白膜，C为唯一错项。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:783",
+    "effectiveContentHash": "3c9ccbfc30634a391fb2cf4a104b50d65bc52bbb102d4d6fd6840f727963d97c",
+    "level": 1,
+    "reason": "直接识记生精小管之间的间质细胞分泌雄激素。",
+    "confidence": "high",
+    "basis": "解剖6版105页睾丸结构，E。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:112",
+    "effectiveContentHash": "b81421ad32b07525e71ef1259f8e478245c56df1c5f264c1d522f99889fe3ca4",
+    "level": 1,
+    "reason": "喜笑不休与心气实的固定对应可直接再认，不从病人真诊断推理。",
+    "confidence": "high",
+    "basis": "本版七情段引《灵枢·本神》，与心在志为喜段相符",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:155",
+    "effectiveContentHash": "9f581a36ac4451ac7a9b9c63312c77fa8bc1719fc1073c7c3d7b58024e715e9d",
+    "level": 2,
+    "reason": "辨析中气下陷的升举不足表现，选择久泻脱肛与胃下垂。",
+    "confidence": "high",
+    "basis": "本版脾主升及第167页气陷",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:113",
+    "effectiveContentHash": "d6bbe0e74c00802036c2c643a23eeb2f48b2fb18b69d38acde699535a5028bfe",
+    "level": 1,
+    "reason": "内脏下垂直接对应脾气虚、升举无力的教材固定链。",
+    "confidence": "high",
+    "basis": "本版脾主升及第167页中气下陷",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:156",
+    "effectiveContentHash": "80cb060930931e58d7b522114034bc8848dada2c5a2fea2406c8a710331821f5",
+    "level": 1,
+    "reason": "肾开窍于耳及二阴是直接固定配属。",
+    "confidence": "high",
+    "basis": "本版肾在窍为耳及二阴",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:114",
+    "effectiveContentHash": "1a9a2b9eb73b6d8f8e4cf468620ce06a91eee76af86d057920721460b7a4668d",
+    "level": 1,
+    "reason": "情志抑郁直接对应肝气郁结的代表表现，较肝气亢逆更符合。",
+    "confidence": "high",
+    "basis": "本版肝主疏泄·调畅情志",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:157",
+    "effectiveContentHash": "364610e66a7968775203994bbf9d6bad7a6c805c817bdf7022f1eb1b1bf3cae9",
+    "level": 2,
+    "reason": "完整作答需在不同类别配属中区分口、唇与他脏之志、液、体。",
+    "confidence": "high",
+    "basis": "本版脾系统配属",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:115",
+    "effectiveContentHash": "2c349e6ed73a40690c7cfd388356b24d1fc03f9cdc176a588a49560837d8742b",
+    "level": 2,
+    "reason": "题问二便共同所系，区分肾的总调节与膀胱、大肠分司。",
+    "confidence": "high",
+    "basis": "本版肾主水、肾在窍为二阴，以及第64–65页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:158",
+    "effectiveContentHash": "469c212821bbaca1a950261ee533a86e3e9290d8df509fa2d1addb92c42e9fe3",
+    "level": 2,
+    "reason": "区分膀胱直接贮尿排尿与肾气化生尿液；膀胱参与调节排尿不等于另列蒸化尿液的直接功能。",
+    "confidence": "high",
+    "basis": "本版第65页膀胱贮藏及排泄尿液",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:116",
+    "effectiveContentHash": "e7ae4fd242501ae8ee376f5b9f19cf01ab73afeb60b18dd840a59625434843dc",
+    "level": 1,
+    "reason": "精化气、气分阴阳是一个原文固定模式，不需分支推理。",
+    "confidence": "high",
+    "basis": "本版各脏精气阴阳理论及肾藏精",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:159",
+    "effectiveContentHash": "8de1d576984af7b0fb06194e3cc08fdc654a099c5d407dc2d425ee43b631f93d",
+    "level": null,
+    "reason": "暂缓：现键含两胁窜痛，原文明确把该词列在肝气失于条达的表述内，未证成它是肝气上逆的主要表现。",
+    "confidence": "hold",
+    "basis": "本版肝主疏泄段明确列出A–D，另见气逆",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "对照肝生理特性与气逆段，头胀、目赤和严重动血均支持；不要把较广疏泄不畅临床表现并入狭窄提问。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:117",
+    "effectiveContentHash": "625a813aa731831ed3b2f717cc0cbcb3f497c0d7c194d3086b4a80bad89a9bf0",
+    "level": 1,
+    "reason": "直接复认肾阴为五脏之阴的根本。",
+    "confidence": "high",
+    "basis": "本版肾阴肾阳及脏腑阴阳",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:160",
+    "effectiveContentHash": "75917cf46099e64d07c3975fa371d91b3a86742444ccd59d5e5feb1ef03780c7",
+    "level": 2,
+    "reason": "辨别实性胆火上扰及肾精不充两种听觉障碍关联。",
+    "confidence": "medium",
+    "basis": "本版肾在窍为耳、足少阳胆经循行、肝胆同司疏泄",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "终审查到经络诊断段明确胆火上扰可致暴鸣／暴聋，藏象耳窍段明列肾精不足与耳聋。保留键 AD；勿称所有肝火必然耳聋。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:118",
+    "effectiveContentHash": "268a3e06333260a25837bdfb33dc798319b4f0cf8ec5e0f0efbe26ac864ed310",
+    "level": 2,
+    "reason": "基本复现肝气虚而疏泄不及的教材组合；题问上位病机，抑郁太息和胁虚闷比仅凭眩晕脉细推肝血亏虚贴切。",
+    "confidence": "high",
+    "basis": "本版肝失疏泄三个方面，尤肝气虚弱段",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:161",
+    "effectiveContentHash": "5f787d406a1f84cd1a6944d4899513dfad7a6bed94d04f768a07f6a6be71f08f",
+    "level": null,
+    "reason": "暂缓：心阳过亢的特定证候与一般阳亢、心阴不足的表现被混用，其中脉数缺直接评分依据。",
+    "confidence": "hold",
+    "basis": "本版第46页心主通明，第72–73页心肾水火关系为旁证",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "本版心主通明段未给当前整组表现，泛阳偏胜不能单独坐实心脏限定。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:119",
+    "effectiveContentHash": "4d72e4796d27609183f5c170461d3aef1e4d3ed791ab3361ae8baef1d4da3f0f",
+    "level": 1,
+    "reason": "直接复认教材引述的传统称谓。",
+    "confidence": "high",
+    "basis": "本版肝主疏泄引《四圣心源·六气解》",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:162",
+    "effectiveContentHash": "6d3ee16e5e0e21a51422d47f8a1018a42aec37106a44007e8fe0780704ea94f0",
+    "level": null,
+    "reason": "暂缓：胃火题现有选项组合不能由本版对应段明确锁定。",
+    "confidence": "hold",
+    "basis": "本版第63–64页胃及脾在窍为口、足阳明胃经循行",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "牙龈红肿可由胃肠积热对应，口臭也见食积化热；需标明习题册口径或补完整同版证据。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:120",
+    "effectiveContentHash": "4bdf49197f6a325fa8bbb92cf765123f653bfa4f2e77582ba02568959a9f7d84",
+    "level": 1,
+    "reason": "直接再认肾为五脏阴阳之根，不另分相似脏腑功能。",
+    "confidence": "high",
+    "basis": "本版五脏·肾及肾精与肾气",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:262",
+    "effectiveContentHash": "dffaa3a892f4fc70a87a4c59b1a7b4743e6967ea5c6a457d7eb1f365b2e28124",
+    "level": 2,
+    "reason": "分清三项宣发与两项肃降，完整键需要运动方向和作用归类。",
+    "confidence": "high",
+    "basis": "本版五脏·肺宣发与肃降",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:121",
+    "effectiveContentHash": "5b272676025527531100924329b7cfce73cee4d38cc3e79dfa465394b2607e64",
+    "level": 1,
+    "reason": "天癸的直接化生条件为肾中精气充盛，直接再认。",
+    "confidence": "high",
+    "basis": "本版五脏·肾藏精、主生殖",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:263",
+    "effectiveContentHash": "d605c3b0dc0df6894cce14db08dbda866d8352854580a4ce30b96f5d21e85fbf",
+    "level": 2,
+    "reason": "按脾主运化两个方面与统血分类，排除肝藏血及疏泄特点。",
+    "confidence": "high",
+    "basis": "本版脾主运化、统血；肝藏血、疏泄",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:383",
+    "effectiveContentHash": "0c76b02dcd06eff39c7d8ba049da79f6981586c95471f93fc1f3c99d4688339a",
+    "level": 1,
+    "reason": "直接再认教材所列气滞常见脏腑组。",
+    "confidence": "high",
+    "basis": "D；肺、肝、脾、胃。 教材核对：本版电子正文第166页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:384",
+    "effectiveContentHash": "d50ef757e2194cf57cfe7ff267ae011504e5cfca7f51aa6f9c19e95188b7b71d",
+    "level": 1,
+    "reason": "直接再认教材所列气逆常见脏腑组。",
+    "confidence": "high",
+    "basis": "D；肺、胃、肝，升降功能为附机理。 教材核对：本版电子正文第166页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:385",
+    "effectiveContentHash": "bbb32afca3c5bf7262401a99ce8b46134762465bc870344b2481751dec9de936",
+    "level": 1,
+    "reason": "从教材固定分型直接将上气不足归入气陷。",
+    "confidence": "high",
+    "basis": "C；上气不足与中气下陷是本题所据气陷变化。 教材核对：本版电子正文第167页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:386",
+    "effectiveContentHash": "bd238930654bed3ae4259cdcc58fc8ed4f6df6a82b9f9787039d2155beb28643",
+    "level": 1,
+    "reason": "直接回忆以心、肝血虚最常见的教材组合。",
+    "confidence": "high",
+    "basis": "A；其余非本节典型组合。 教材核对：本版电子正文第167页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:387",
+    "effectiveContentHash": "2e6517f053530d4074379c6d12c7f5bb71a0c8bfefe88f4ea7f8d3250fab8acd",
+    "level": 2,
+    "reason": "用失养与瘀滞的常见表型对照，从其余失养组中排除肌肤甲错、面色黧黑。",
+    "confidence": "high",
+    "basis": "E；说明典型归属，不据某一症候诊断实际个体。 教材核对：本版电子正文第167页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:388",
+    "effectiveContentHash": "2a62d9a369e8681f7e06c2a465f8dd207e1590a552a69e69ae25848ecc94117a",
+    "level": 2,
+    "reason": "区分典型肝失疏泄导致气滞和其他脏腑的气机/血运关联。",
+    "confidence": "high",
+    "basis": "A；本章以肝疏泄与藏血说明。 教材核对：本版电子正文第169页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:389",
+    "effectiveContentHash": "ebb4f036da85b9eda10262a1bccca21ab382a32fbb48d07efd4ea0549dd11a32",
+    "level": null,
+    "reason": "暂缓：只问与气虚血瘀密切相关，心气不足是教材常见例，但不能凭宽泛措辞排除肺。",
+    "confidence": "hold",
+    "basis": "B 是题解侧重的心气虚血运失推；不等同主教材排除其他脏腑。建议加心主血脉的限定线索后重评。 教材核对：本版电子正文第169页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "气血关系段以心气推动解释正文，另在血液运行段明确肺气不足宣降失司也可致瘀；需直接限定推动血行的核心脏腑。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:390",
+    "effectiveContentHash": "409c0b4d10d1d65cb0c5c639a1f938d2e1cae9f73c0c41d1faef67222a19f73c",
+    "level": 2,
+    "reason": "辨析常见出血机制与血寒为主的瘀阻机制；一般性比较有明确限度。",
+    "confidence": "high",
+    "basis": "E；不等于寒凝成瘀后绝不会继发出血。 教材核对：本版电子正文第168页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:391",
+    "effectiveContentHash": "a69e37a59d4ceadc094603d61d4c7cb51ff80ee8f5fbcfd07a5910d5fa58a4e8",
+    "level": 2,
+    "reason": "识别气血关系失常的标准病机分类，辨认气虚血热不是此处的标准条目。",
+    "confidence": "high",
+    "basis": "D；若个体同时出现气虚、血热，不造成分类题多解。 教材核对：本版电子正文第169–170页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:392",
+    "effectiveContentHash": "1a02580779fcb046bf468a9a6e6e4b958ff5965beff735ff3262ea37b7083410",
+    "level": 2,
+    "reason": "分辨化生不足、实热耗津和津液丢失，与气滞引起的停聚。",
+    "confidence": "medium",
+    "basis": "E；不外推气滞不可能间接影响津液生成或输布。 教材核对：本版电子正文第168页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "根据精气血津液病机章节的分组，问常规病因而非所有可能间接影响。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:393",
+    "effectiveContentHash": "5059c978cd156c2a4c1a23089f527fd990cdd2f35b75572ec541ba7e9ce5f998",
+    "level": 2,
+    "reason": "认清从津液亏损到脉失濡润、血行涩滞的方向，排除瘀先津停以及津亏后其他病机。",
+    "confidence": "high",
+    "basis": "E；并非津液不足仅影响血液化生。 教材核对：本版电子正文第170页·第二节 基本病机。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:394",
+    "effectiveContentHash": "d172b4917699e324b7accc3b8ec915107b48ff34e21bc03facfce5626b31d1f6",
+    "level": 1,
+    "reason": "直接确认内生五邪所属教材章节与理论类别。",
+    "confidence": "high",
+    "basis": "C，病机；不是外感六淫病因。 教材核对：本版电子正文第170页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:395",
+    "effectiveContentHash": "a51e80eb0b219d7c14f51bc23db845d7efbd198cb8b85ec8dc173ab79e350a7c",
+    "level": 1,
+    "reason": "认出指定典籍对内风机制的固定概括。",
+    "confidence": "medium",
+    "basis": "B；引用归属依题库所据教材，不另将该措辞归作现代病理。 教材核对：本版电子正文第170–171页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "没有新病例供鉴别。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:396",
+    "effectiveContentHash": "54a266a770663972cfe2223b01a9c0a346e696b27f3678ed60c0258468e8d358",
+    "level": null,
+    "reason": "暂缓：肢麻及筋肉跳动不是区分血虚生风和肝阳化风的充分线索。",
+    "confidence": "hold",
+    "basis": "B 为题解所给血虚生风，但题解添加生血不足、失血、久病等题干没有的病史；应补教材直接线索。 教材核对：本版电子正文第171页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "第171–172页支持血虚键也给另一常见类的相近表现；解释中加入的失血或气血虚线索不在题面。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:397",
+    "effectiveContentHash": "72255cbe2310cd93284e10feaf5466cce358ca552d113fc7d8272133380746e7",
+    "level": 2,
+    "reason": "在所给诱因中识别热病后期阴津严重亏失这一典型来源。",
+    "confidence": "medium",
+    "basis": "D；E“水不涵木，浮阳不潜”描述病机，未说明先行病因；题干宜改问本版典型发病背景。 教材核对：本版电子正文第171页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "将本教材病因与“水不涵木”等病机表述作区分。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:398",
+    "effectiveContentHash": "4f1253c8369db4710aef27896e3ae97ca1c363917a8f1395622102967f1352d2",
+    "level": 2,
+    "reason": "区分内生虚寒的典型清稀、寒冷线索与津耗内燥。",
+    "confidence": "high",
+    "basis": "C；内寒也可能兼其他病机，但题目只识别标准表型。 教材核对：本版电子正文第171–172页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:399",
+    "effectiveContentHash": "9d12336996ca6113fbb9f704cd1ef59f708fb7d0ecfe9a815b3e636ad3f7f9f6",
+    "level": 1,
+    "reason": "运化水湿主要责脾的典型教材关联可直接召回。",
+    "confidence": "high",
+    "basis": "C；肺肾也涉及水液代谢，不影响“主要”。 教材核对：本版电子正文第172页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:400",
+    "effectiveContentHash": "445755e651796ce1540ecc1cad8344171c0672d464f7f81453d758c39220c93d",
+    "level": 1,
+    "reason": "回忆内外燥共同易累及肺。",
+    "confidence": "medium",
+    "basis": "D；未给待判断的病例。 教材核对：本版电子正文第172页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": true,
+    "review": "肺并非内燥唯一器官，题干和备选仍有唯一键。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:401",
+    "effectiveContentHash": "c99ebcafb1c0186b6de55fec458d36177df2efbf9bee8c2adc54612b8089ca79",
+    "level": 2,
+    "reason": "将内生火热的阳盛、郁结、五志和阴虚成因与外热内陷区分。",
+    "confidence": "high",
+    "basis": "D；热陷心包在此按外感热病传变。 教材核对：本版电子正文第173页·第三节 内生五邪。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:402",
+    "effectiveContentHash": "424dbf8f33cdb51fcf4345286a02585222be51d102c04e9a788609d544d6f895",
+    "level": 2,
+    "reason": "在总括表里传变与外感各辨证体系的具体分类之间作区分。",
+    "confidence": "medium",
+    "basis": "D；题解以表入里为主及相反方向说明。 教材核对：本版电子正文第174、176页·第四节 疾病传变。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "理解基本框架与例子的层级，不推演病人下一阶段。"
+  }
+]

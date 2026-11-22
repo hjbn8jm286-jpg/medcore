@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:189",
+    "effectiveContentHash": "40eb994cb7cedf8457acac396bd65d24e362dae2b9ccc82ffcd0bc2274643bfc",
+    "level": 1,
+    "reason": "直接识别教材原句所指卫气。",
+    "confidence": "high",
+    "basis": "中基卫气“生成与分布”引用《素问·痹论》。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:199",
+    "effectiveContentHash": "7cd2e84efed2f4411ed4dfe37f5e6d6872063267e8e1292daaaf4547b9fa6415",
+    "level": 2,
+    "reason": "须区分密切相关的全部所列脏与最主要三脏，纳入肝的疏泄、排除心，选ACDE。",
+    "confidence": "high",
+    "basis": "中基津液输布第87–88页列脾肺肾肝三焦。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:190",
+    "effectiveContentHash": "f70f9ef03db06f1fda8ec3a3b6c489f1ed44474ef087a78e5a4cea52d62732c2",
+    "level": 2,
+    "reason": "用体表布散、渗入血脉及滋润作用区分津与液，选D。",
+    "confidence": "high",
+    "basis": "中基津液基本概念，津液性状、分布与功能对照。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:200",
+    "effectiveContentHash": "4144e3481453f379145b95be9798bc20a91b97b97947e0fe0a42d4b69be6ce3e",
+    "level": 2,
+    "reason": "按气对血的生、行、摄关系辨析并排除近义干扰，选ACE。",
+    "confidence": "high",
+    "basis": "中基气与血关系“气为血之帅”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:191",
+    "effectiveContentHash": "ab6dc37833cc1187e7c19a331627d0d537d3a18730536b26e3b9b597873a4997",
+    "level": 1,
+    "reason": "原句在教材直接用于气随津脱，无须从新病例推导。",
+    "confidence": "high",
+    "basis": "中基津液失常段直接引“吐下之余，定无完气”说明气随津脱。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:201",
+    "effectiveContentHash": "2a1682529db8f92cf4210c04d4a67ef11b2578e1f589e229f33be9a9cc8f3c0c",
+    "level": 2,
+    "reason": "按生成来源分类，区别先天、后天与贮藏或用途类型，选AD。",
+    "confidence": "high",
+    "basis": "中基人体之精的生成；父母生殖之精转化为子代先天之精，非并列第三类。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:192",
+    "effectiveContentHash": "989d24c41c92bf848d7e69804541b4652be42e965e6b17c31da69ce4c3620fe4",
+    "level": 2,
+    "reason": "将两条互逆的汗血格言归入血与津液相互资生关系，选D。",
+    "confidence": "high",
+    "basis": "中基血与津液关系“血能化津”“津能生血”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:499",
+    "effectiveContentHash": "e898a95946ae29ea8529a72b91bbb13b1dc5753e39ad156399e3ddc054bd8425",
+    "level": 2,
+    "reason": "识别同一组精的生理功能并排除卫气的脉外调控，选ABCD。",
+    "confidence": "high",
+    "basis": "中基人体之精的功能及卫气。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:473",
+    "effectiveContentHash": "5723d61d917c2d99ea84289526019ba46ac3e7c371ad216ca9531009f63cd73a",
+    "level": 1,
+    "reason": "由“贯心脉行气血”直接再认宗气。",
+    "confidence": "high",
+    "basis": "中基宗气的分布与生理功能。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:500",
+    "effectiveContentHash": "0a332bf4a7f17cbb0868867e7d9f02e4c93f91155ff2e83750d61850c8ed4729",
+    "level": 2,
+    "reason": "按津液的主要分布对照把血脉排到津一侧，液选ABCE。",
+    "confidence": "high",
+    "basis": "中基津液基本概念，液主要灌注骨节、脏腑、脑、髓。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:474",
+    "effectiveContentHash": "fa23437796a596f5ec27c44d03b8e4b09ef8c3cedbde8b241beefda228f08023",
+    "level": 2,
+    "reason": "分清关系方向，原句问津液为何能带走气，而非命名病理或气反过来作用于津液。",
+    "confidence": "high",
+    "basis": "中基津能载气及津液失常；二者在书中明确联结。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:549",
+    "effectiveContentHash": "e35014f492b9d9e0f8adca882723c61b2e45f2a53c090dc1fcc91d6064e9aa61",
+    "level": 2,
+    "reason": "识别卫气三组功能，排除营气化血及其他类别，选BDE。",
+    "confidence": "high",
+    "basis": "中基第84页卫气的生理功能。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:525",
+    "effectiveContentHash": "48cc42461bfd74c925428813bc15fe1bafe85f88b0cec0274245682c6f90f646",
+    "level": 1,
+    "reason": "由教材同列的化血、营养直接回忆营气；不是病例推导。",
+    "confidence": "high",
+    "basis": "中基第83–84页营气的生理功能。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:42",
+    "effectiveContentHash": "8ded2f66796011602ff381491f2b89770031a03d85d65a1ce0d45183617ab973",
+    "level": null,
+    "reason": "图9-45能核到垂体下动脉及神经垂体标注，但现有文字未锁住起自颈内动脉和主要供血两项完整前提。",
+    "confidence": "hold",
+    "basis": "解剖第205–206页图9-45与垂体门脉段部分支持；未找到确切起源/分布正文。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:44",
+    "effectiveContentHash": "3a29574844ae0ded383db1c4cfb07c1596f8d25d0039d4faaf6eae7d31e8f85f",
+    "level": null,
+    "reason": "垂体前叶激素名可核，但无法从该版激素清单核定远侧部嗜碱与嗜酸细胞的分泌归属。",
+    "confidence": "hold",
+    "basis": "解剖第161–162页垂体；未见按嗜碱/嗜酸细胞的组织学分类。"
+  }
+]

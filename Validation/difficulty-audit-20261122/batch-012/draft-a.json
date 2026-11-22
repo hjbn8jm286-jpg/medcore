@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:59",
+    "effectiveContentHash": "0cba59f9ecca96ad14001f1e9722b69708587b8f69e7d5af5e1411d30741fda8",
+    "level": 2,
+    "confidence": "high",
+    "reason": "分别按有无滑膜腔及主要分布区区分连结形式；不能说直接连结以四肢为居多。",
+    "basis": "本版关节学总论，B；前臂骨间膜是四肢的直接连结个例。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:79",
+    "effectiveContentHash": "23d37dc756f4b7a049d246706040c3a5d0dcddb50930d0aacf25e02d30b9dd62",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按关节基本组成与附加结构归类，关节盘、唇、半月与韧带均属辅助。",
+    "basis": "关节基本和辅助结构，BCDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:97",
+    "effectiveContentHash": "8681a79c745818115baa18fe46a1aca7f767a22811280a896b5944044f9e19e9",
+    "level": 2,
+    "confidence": "high",
+    "reason": "先按连结材料定软骨连结，再说明相邻椎体及纤维环外围、髓核中央的组织关系。",
+    "basis": "第六版椎间盘结构，答案顺序明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:60",
+    "effectiveContentHash": "e1ca1b48f87279679676e217fe99963ffa38ba39106cf2c3e5acc001885093bc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "关节头、窝是关节面的具体形态，囊腔也是基本结构，盘例外。",
+    "basis": "关节结构 C；区别名词层次。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:80",
+    "effectiveContentHash": "00185bd304350cd7c9fcbaba41816111d9851130ca6a4a44eb36759f6d317d3b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨纤维环、髓核位置与轻微活动，再判外伤可突出，不把椎间盘归入关节盘。",
+    "basis": "第六版椎间盘段及突出条件，ABE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:98",
+    "effectiveContentHash": "9989b081cc177db1c2f14eaab788769c092c7cc96f2aead0bbbc5a63f2a17cb9",
+    "level": 2,
+    "confidence": "high",
+    "reason": "根据椎体后方其实是椎管前壁及椎弓板间后壁关系配对后纵、黄韧带。",
+    "basis": "第六版第26页分别显式标前壁/后壁。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:61",
+    "effectiveContentHash": "75e1c601d2b4b56d5a38885d01893a1a03f2b80e34329353bdd253bbeb295dc3",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分真正密闭潜在腔与开放空间，同时辨负压、滑液与滑膜边界。",
+    "basis": "关节腔正文 E；A 的关节面是被关节软骨覆盖的一侧。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:81",
+    "effectiveContentHash": "591463755036ee7c0580170c09f562565fca2b708bfc073c6df3dd668a74e721",
+    "level": 2,
+    "confidence": "high",
+    "reason": "将跨多个椎骨纵行的棘上、前纵、后纵，与连接相邻的黄和棘间区别。",
+    "basis": "第六版脊柱韧带段，BCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:99",
+    "effectiveContentHash": "8f43ae875646414010df685a890ef553db06550fa21de0548403343e440e49d3",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "先按上下排颈胸腰骶，再按前后凸向拆两组。",
+    "basis": "第六版第27页整体观；后两组内部未要求次序，程序判分未测。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:62",
+    "effectiveContentHash": "9bb9cf52c81a766b018f40637e9c0d59a2a52b8fdfcf96a0ac2b1bf18d5b61c3",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出椎间盘在相邻椎体之间。",
+    "basis": "第六版椎骨连结，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:82",
+    "effectiveContentHash": "183e8ccc4a680e7f380d71e0eb4bbf191ef66e3251b31d28b5f87965ab48025e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以凸向把四生理曲度分组，完整选择颈曲、腰曲。",
+    "basis": "第六版第27页脊柱整体观，AC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:100",
+    "effectiveContentHash": "87976fbc51c5e3dc11ae68267da94c254e16e686978e9d0ab218b7cd65bca960",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "将肱骨头和盂、周缘盂唇、囊内肌腱、上方喙肩韧带按空间归位。",
+    "basis": "第六版肩关节结构；头与盂两空本身无指定相对顺序；囊内不等于滑膜腔内。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:63",
+    "effectiveContentHash": "4bf8cd4bb0f9435ed376e62a256770da752f54fa4fe3774f2485fb41cc8608aa",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆黄韧带连接相邻椎弓板。",
+    "basis": "第六版第26页，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:83",
+    "effectiveContentHash": "82fa41b62c7beca87ad957e397c9e641b8df46326dbd941afb64f3ed1ea8af1d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按胸廓上口边界选全第一胸椎、第一对肋与胸骨柄上缘，不能错到第2或胸骨角。",
+    "basis": "胸廓整体观，ACD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:101",
+    "effectiveContentHash": "758e31aa59894158a4036e8e5a301f0aed449c18a40e1731824ee112f78499f1",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "把共囊三个关节、两侧副韧带和绕桡骨头的环状韧带按各自结构关系列出。",
+    "basis": "肘关节条目；前三项、两侧韧带分别无顺序要求，程序判分未测。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:64",
+    "effectiveContentHash": "b1d83cca2e7271a5bc70d2d2456a592ef1e3e4281ad8b97c38a9d9537678e065",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨整体观察面与脊柱功能；侧面曲度，后面不直接观察深处椎体，屈伸旋转及环转可行。",
+    "basis": "第六版第27–28页及图1-39正侧/后面，明确支持 E 的环转，B 唯一错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:84",
+    "effectiveContentHash": "b32aa59fa431be812f7cdb698d636aad478660eb41395c4399a0a19316bbf9a0",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较肩关节面、唇、囊及运动，避免把囊内肌腱当韧带。",
+    "basis": "第六版肩关节，ABDE；喙肩韧带位于囊上。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:102",
+    "effectiveContentHash": "1c901a92ae5116c30ce0359e8c44d97ad7b82e0c3ca8a1af2f63b827eeba4b9f",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆骨盆由骶骨、尾骨、左右髋骨连接。",
+    "basis": "骨盆组成，题面未限定三空次序，程序判分未测。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:65",
+    "effectiveContentHash": "029f6d7d5a4c95b4d611764082c291c9cd00f02bb4934ef751ea53da5904dffd",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分胸廓组成、上下口、两肋弓角与肋间隙；胸壁在体表覆盖部分肝不等于肝在胸腔。",
+    "basis": "第六版第28页胸廓条目，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:85",
+    "effectiveContentHash": "aee5cfbdafac5c055244fe0f6d49d3f65f81850cf1af0af7a9b0b514ee3b4f33",
+    "level": 2,
+    "confidence": "high",
+    "reason": "在多关节间区分加深关节窝的关节唇与盘/半月板等，选肩和髋。",
+    "basis": "肩关节盂唇及髋臼唇，AC。"
+  }
+]

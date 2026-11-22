@@ -1,0 +1,90 @@
+{
+  "271": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmaciones sobre el duodeno son correctas?",
+    "options": [
+      "Mide unos 25 cm de longitud",
+      "Rodea la cabeza del páncreas formando una C",
+      "Se divide en porciones superior, descendente, horizontal y ascendente",
+      "El segmento de la porción superior próximo al píloro se llama bulbo duodenal",
+      "Un mesenterio fija toda su longitud a la pared abdominal posterior"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 78 y 85): El duodeno mide unos 25 cm, rodea en forma de C la cabeza del páncreas y tiene cuatro porciones. El bulbo duodenal es el segmento de la porción superior próximo al píloro. Esta edición clasifica las porciones descendente y horizontal como extraperitoneales, por lo que no hay mesenterio en toda su longitud.",
+    "references": [
+      "https://www.zaragoza.unam.mx/wp-content/2022/Licenciaturas/Medico_Cirujano/Manuales/Manual_Histologia_Tomo_1_2025.pdf",
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2022/enero/0821756/0821756.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "272": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras se comunican directamente con el ciego?",
+    "options": [
+      "Yeyuno",
+      "Íleon",
+      "Apéndice vermiforme",
+      "Colon ascendente",
+      "Colon descendente"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 80): El íleon terminal desemboca en el ciego por el orificio ileocecal; el apéndice también desemboca en el ciego, y el ciego se continúa por arriba con el colon ascendente. Ni el yeyuno ni el colon descendente se comunican directamente con él.",
+    "references": [
+      "https://www.zaragoza.unam.mx/wp-content/2022/Licenciaturas/Medico_Cirujano/Manuales/Manual_Histologia_Tomo_1_2025.pdf",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ]
+  },
+  "276": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles de las siguientes son capas habituales de la pared del tubo digestivo?",
+    "options": [
+      "Mucosa",
+      "Pliegues de la mucosa",
+      "Submucosa",
+      "Capa muscular",
+      "Capa externa"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 70): De dentro hacia fuera, las capas habituales son la mucosa, la submucosa, la capa muscular y la capa externa. Según el segmento, la capa externa es serosa o adventicia. Los pliegues de la mucosa no constituyen una capa independiente.",
+    "references": [
+      "https://www.zaragoza.unam.mx/wp-content/2022/Licenciaturas/Medico_Cirujano/Manuales/Manual_Histologia_Tomo_1_2025.pdf",
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2022/enero/0821756/0821756.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "278": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras se enumeran como partes del intestino grueso?",
+    "options": [
+      "Colon",
+      "Ciego",
+      "Apéndice vermiforme",
+      "Recto",
+      "Conducto anal"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 79): Esta edición enumera cinco partes por separado: ciego, apéndice vermiforme, colon, recto y conducto anal.",
+    "references": [
+      "https://www.zaragoza.unam.mx/wp-content/2022/Licenciaturas/Medico_Cirujano/Manuales/Manual_Histologia_Tomo_1_2025.pdf",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

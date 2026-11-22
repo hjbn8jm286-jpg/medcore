@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:557",
+    "effectiveContentHash": "91b0a19394ce71d5e553a20591e1cb165846c8fe507b6b525a143378fb8cd7cf",
+    "level": 1,
+    "reason": "直接识记每侧约7–8个小盏和2–3个大盏。",
+    "confidence": "high",
+    "basis": "解剖6版第99页肾的结构；区分每肾总数与每个大盏的汇合数。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:848",
+    "effectiveContentHash": "dfe8e6f7e3d2bbb88fcd5b5d734189a2a6c3100250b76d47421fbf0c1a253c3a",
+    "level": 2,
+    "reason": "结合女尿道结构与感染关系，区别横纹肌括约肌和全为平滑肌的说法。",
+    "confidence": "high",
+    "basis": "解剖6版第103页女性尿道，ABCD全键。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:558",
+    "effectiveContentHash": "7c3a82ec1dc0c01365c5106072979f5be2bc3003029abc50c3af7ed0dd9eb966",
+    "level": 1,
+    "reason": "直接回忆肾锥体底朝皮质、尖朝肾窦。",
+    "confidence": "high",
+    "basis": "解剖6版第99页肾实质段，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:932",
+    "effectiveContentHash": "3ff654ea05ee69947a32d3c381854824cbbe7616f46fd0f6c2bab13a9b60a263",
+    "level": 2,
+    "reason": "用左肾两端为参照，区分右肾略低，完整选左肾上、下水平。",
+    "confidence": "high",
+    "basis": "解剖6版第100页肾位置，AC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:559",
+    "effectiveContentHash": "1baa6d996676729306766d1fa30789f491f8aff097838e3adc9ebb373348583e",
+    "level": 1,
+    "reason": "直接认出输尿管腹部沿腰大肌前面。",
+    "confidence": "high",
+    "basis": "解剖6版第101页输尿管的位置，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:933",
+    "effectiveContentHash": "4051458856853acafa10bde55b5bd723a868d14f343b6adbf939746d02c3b97d",
+    "level": 2,
+    "reason": "辨别髓质的锥体和乳头，与皮质结构、肾窦内肾小盏分开。",
+    "confidence": "high",
+    "basis": "解剖6版第99页肾实质，AE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:560",
+    "effectiveContentHash": "251a8f945667974206808a45c39b810ef2bdb6e7416ae67bdf1035a8bf8e5631",
+    "level": 1,
+    "reason": "认出教材给出的输尿管一般管径。",
+    "confidence": "medium",
+    "basis": "解剖6版第101页一般管径0.5～1.0 cm；这是该版的教学取值，不代表全程恒定或临床测量定值，建议保留版次限定。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:934",
+    "effectiveContentHash": "edcf99095fd3271e05bc2bb4f5d27972962843389f8681c109a48d5959b2bfc7",
+    "level": 2,
+    "reason": "辨认四项固定因素，并排除用邻近腹膜虚构独立固定系膜。",
+    "confidence": "high",
+    "basis": "解剖6版第100–101页肾的固定，ABCE，题干已限定教材。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:561",
+    "effectiveContentHash": "58eed832bbb1f74ec03eac219f6121657916835c2309b14ee07569911f17044c",
+    "level": 1,
+    "reason": "回忆教材列出的男性膀胱底后三种邻接结构；勿换成膀胱颈。",
+    "confidence": "high",
+    "basis": "解剖6版第102页膀胱位置与毗邻，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:940",
+    "effectiveContentHash": "16a3d67fcb532fb4333904834b6594a69be35ad671512145275aa80a0c050b95",
+    "level": 2,
+    "reason": "辨别盆部下段的交叉方向及此后通向膀胱底的走向。",
+    "confidence": "high",
+    "basis": "解剖6版第101–102页输尿管位置，BE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:562",
+    "effectiveContentHash": "b2b8aa3d8665a4d8b33816e48c85f88b3694326bc51904a8ae28eb5146e2d21e",
+    "level": 1,
+    "reason": "直接回忆女性膀胱后邻子宫与阴道。",
+    "confidence": "high",
+    "basis": "解剖6版第102页膀胱位置，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:941",
+    "effectiveContentHash": "6c7ca6f2288e8eedfa7d0b50112b24294756bd64701d4ef776a2d4e5f886696e",
+    "level": 2,
+    "reason": "沿教材固定的充盈位置关系，对照膀胱尖、腹膜反折和腹前壁。",
+    "confidence": "high",
+    "basis": "解剖6版第102页膀胱的位置，ABD；没有从新病例反推。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:563",
+    "effectiveContentHash": "2b15a564fd3d5dddd8831ab959f520656f42fa2150a4583a7e3546eea83447b6",
+    "level": 1,
+    "reason": "记住右肾前内侧与十二指肠降部的直接毗邻。",
+    "confidence": "high",
+    "basis": "解剖6版第100页肾的毗邻，亦见第78页降部；手术措辞不要求操作或额外推演。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:942",
+    "effectiveContentHash": "862f97933b4ed5d806076749c5310938ecf2c78c96cec64ae7caa84f084048b5",
+    "level": 2,
+    "reason": "把缺少黏膜下组织与紧贴肌层、恒平滑的性质联系起来，并核对位置及教材病变列举。",
+    "confidence": "high",
+    "basis": "解剖6版第103页膀胱三角，ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:564",
+    "effectiveContentHash": "6d1a6eb5012508697d1316eb4909e75b66a22b6c0e35508c46332b994d56db13",
+    "level": 3,
+    "reason": "用观察到的肾周局限、未进入腹腔，解释为腹膜后位置及周围被膜的空间分隔。",
+    "confidence": "high",
+    "basis": "解剖6版第100–101页肾位置和被膜；仅解释题给影像，不推出所有血肿均局限。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:285",
+    "effectiveContentHash": "645a0555f25f8fbd29f1d0e34ca3d114af94c1d069b879a358224005afc40c0b",
+    "level": null,
+    "reason": "“后面毗邻”没有限定膀胱底或直接毗邻，混合输精管末端与输尿管末端在底角的关系；缺解析说明排除E。",
+    "confidence": "hold",
+    "basis": "解剖6版第102页男性膀胱底列精囊、输精管壶腹和直肠，另段明确末端输尿管穿入膀胱底外上角。当前原题键ABD，须先限定所问的教材毗邻清单，勿自动定级。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:579",
+    "effectiveContentHash": "ab5749c7eb6b242c245af782b58385d03234b5c164f66301f7438abaa6b26de0",
+    "level": 1,
+    "reason": "直接回忆阴道前庭的尿道外口位于阴道口前。",
+    "confidence": "high",
+    "basis": "解剖6版第103页女性尿道，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:780",
+    "effectiveContentHash": "0d9346dc130f11f443065bbfc5a1883755958466ec451e8a5760b7c2b5f13ff6",
+    "level": 2,
+    "reason": "按尖、底、体、颈的定义辨别错误的膀胱体边界，确认输尿管在底部穿入。",
+    "confidence": "high",
+    "basis": "解剖6版第102页膀胱形态和输尿管壁内段，C错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:781",
+    "effectiveContentHash": "518dba71c1fc5e0b180a61a0115614008c256fdc60a1db2b5175bedded9397ff",
+    "level": 2,
+    "reason": "核对女性尿道起止与走向，区分邻阴道前壁与错误的直肠。",
+    "confidence": "high",
+    "basis": "解剖6版第103页女性尿道，B错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:845",
+    "effectiveContentHash": "ff46acca5dc77b8ce894a06e300653510975f252e06a9045d8dc93c19a2e2acb",
+    "level": 2,
+    "reason": "区分储尿功能与膀胱分部、充盈前后位置和形态的错误说法。",
+    "confidence": "high",
+    "basis": "解剖6版第102页膀胱形态与位置，A唯一。"
+  }
+]

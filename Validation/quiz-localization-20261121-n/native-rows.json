@@ -1,0 +1,156 @@
+[
+  {
+    "developmentOnly": true,
+    "prompt": "腮腺管开口于( )",
+    "explanation": "腮腺管沿咬肌表面前行，至咬肌前缘转向内穿过颊肌，开口在平对上颌第2磨牙的颊黏膜，不开在牙龈。",
+    "chapter": "第二章 消化系统",
+    "options": [
+      "上颌第2磨牙的腭侧牙龈",
+      "上颌第1磨牙的颊侧牙龈",
+      "平对上颌第二磨牙的颊黏膜处",
+      "平对上颌第一磨牙的颊黏膜处",
+      "以上都不是"
+    ],
+    "knowledge": "腮腺管",
+    "difficulty": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 16",
+    "answer": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 205,
+    "answerIndices": [
+      2
+    ],
+    "kind": "单选"
+  },
+  {
+    "developmentOnly": true,
+    "prompt": "胃的分部是( )",
+    "explanation": "胃分贲门部、胃底、胃体、幽门部；胃大弯和小弯是边缘，幽门窦属于幽门部。",
+    "chapter": "第二章 消化系统",
+    "options": [
+      "贲门部、胃底、胃体和胃大弯",
+      "贲门部、胃底、胃体和胃小弯",
+      "贲门部、胃底、胃体和幽门部",
+      "贲门部、胃底、胃体和幽门窦",
+      "幽门部、胃底、胃体和胃大弯"
+    ],
+    "knowledge": "胃",
+    "difficulty": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 22",
+    "answer": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 211,
+    "answerIndices": [
+      2
+    ],
+    "kind": "单选"
+  },
+  {
+    "developmentOnly": true,
+    "prompt": "喉软骨支架中,唯一完整的软骨环是( )",
+    "explanation": "环状软骨是唯一完整的喉软骨环；前方低窄为环状软骨弓，后方高宽为板。",
+    "chapter": "第三章 呼吸系统",
+    "options": [
+      "会厌软骨",
+      "甲状软骨",
+      "杓状软骨",
+      "环状软骨",
+      "小角状软骨"
+    ],
+    "knowledge": "喉",
+    "difficulty": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 36",
+    "answer": 3,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 225,
+    "answerIndices": [
+      3
+    ],
+    "kind": "单选"
+  },
+  {
+    "developmentOnly": true,
+    "prompt": "根据本版教材，前列腺底直接邻接哪一结构？",
+    "explanation": "前列腺上端宽,称为前列腺底，邻膀胱颈；下端尖，邻尿生殖膈。直肠紧贴的是前列腺体后面。",
+    "chapter": "第五章 生殖系统",
+    "options": [
+      "尿生殖膈",
+      "直肠后壁",
+      "精囊外侧缘",
+      "膀胱尖",
+      "膀胱颈"
+    ],
+    "knowledge": "前列腺",
+    "difficulty": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 75",
+    "answer": 4,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 264,
+    "answerIndices": [
+      4
+    ],
+    "kind": "单选"
+  },
+  {
+    "developmentOnly": true,
+    "prompt": "参与组成咽峡的有( )",
+    "explanation": "咽峡由腭垂、左右腭舌弓和舌根围成。腭扁桃体位于腭舌弓与腭咽弓之间的扁桃体窝，不参与咽峡边界。",
+    "chapter": "第二章 消化系统",
+    "options": [
+      "腭垂",
+      "腭扁桃体",
+      "左、右腭舌弓",
+      "舌根",
+      "左、右腭咽弓"
+    ],
+    "knowledge": "咽",
+    "difficulty": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 8",
+    "answer": 0,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 277,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "kind": "多选"
+  },
+  {
+    "developmentOnly": true,
+    "prompt": "下列哪些属于咽峡的边界结构或口咽侧壁扁桃体窝内的结构？（　）",
+    "explanation": "从口腔向后在咽峡处可辨认腭垂和腭舌弓；腭扁桃体位于口咽侧壁的扁桃体窝。梨状隐窝位于喉咽，咽隐窝位于鼻咽，不在咽峡及扁桃体窝。",
+    "chapter": "第二章 消化系统",
+    "options": [
+      "腭垂",
+      "腭舌弓",
+      "咽隐窝",
+      "腭扁桃体",
+      "梨状隐窝"
+    ],
+    "knowledge": "舌",
+    "difficulty": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 10",
+    "answer": 0,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 279,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "kind": "多选"
+  }
+]

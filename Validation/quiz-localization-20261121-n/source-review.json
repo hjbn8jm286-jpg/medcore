@@ -1,0 +1,118 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "205": {
+      "key": "C",
+      "answerIndices": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 74,
+          "anchor": "1. 腮腺 parotid gland　是最大的一对大唾液腺，位于耳郭的前下方。腮腺管由腮腺的前缘穿出，在颧弓下一横指处紧贴咬肌表面前行，至咬肌前缘处转向内，穿过颊肌，开口于平对上颌第2磨牙的",
+          "paragraphHash": "90a0e64f7547ff1439690785eb0ea96d129c443ba02602356fe9b5c09c0878cc"
+        },
+        {
+          "page": 75,
+          "anchor": "〔承第74页〕\n颊黏膜上。小儿麻疹早期可在腮腺管开口周围出现灰白色的斑点。",
+          "paragraphHash": "068aa0bf0b6183722b6eeb44accfe81adec4b9bd9940fea3b1060a24c8a1c376"
+        }
+      ],
+      "qa": "C buccal mucosa opposite the maxillary second molar. A and B are gingiva (and B first molar); D opposite the first molar; E cannot be selected."
+    },
+    "211": {
+      "key": "C",
+      "answerIndices": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 77,
+          "anchor": "2. 胃的分部　胃可分为四部分（图2-11）。靠近贲门的部分称为贲门部。贲门平面以上，向左上方膨出的部分称为胃底，临床上称为胃穹窿；胃的中间大部分称为胃体；在角切迹至幽门之间的部分称为幽门部。幽门部在",
+          "paragraphHash": "e54b86d1bdd45a4b9503478342b57922462f0943d265244b175367c0275f3465"
+        }
+      ],
+      "qa": "C cardia, fundus, body, pyloric part. The two curvatures are borders, not divisions; the pyloric antrum is a subdivision of the pyloric part, not one of the four parts. Distinguish cardial part from cardial orifice."
+    },
+    "225": {
+      "key": "D",
+      "answerIndices": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 90,
+          "anchor": "（2）环状软骨 cricoid cartilage　位于甲状软骨下方，构成喉的底座。环状软骨前部低窄呈弓形，称为环状软骨弓；后部高宽呈板状，称为环状软骨板。环状软骨是喉软骨中唯一完整的软骨环，对保持呼",
+          "paragraphHash": "cc7a34e935f5534805bb6be039c0ea6d3f19819e7d6c620077922fde7c10e231"
+        }
+      ],
+      "qa": "D cricoid. The qualifier is the cartilaginous framework of the larynx. A epiglottic, B thyroid, C arytenoid and E corniculate cartilages are not complete rings. E is a genuine laryngeal cartilage, not a fabricated distractor."
+    },
+    "264": {
+      "key": "E",
+      "answerIndices": [
+        4
+      ],
+      "evidence": [
+        {
+          "page": 106,
+          "anchor": "前列腺 prostate 为不成对的实质性器官，位于膀胱与尿生殖膈之间，包绕尿道起始部，形似前后稍扁的栗子（图5-4）。前列腺上端宽大，称为前列腺底，邻接膀胱颈；下端尖细，称为前列腺尖，邻接尿生殖膈。",
+          "paragraphHash": "ff77dde4a18d161e4e31fcf57d1768b7ba7acbe09285d215a1dc6cf9ba2f35d8"
+        }
+      ],
+      "qa": "E neck of bladder, not bladder apex. Preserve corrected direct adjacency wording and edition scope; A is near prostatic apex, not base, B rectal posterior wall is not what the posterior aspect of prostate body adjoins; C not the named relation. Do not restore the former broad all-correct prompt."
+    },
+    "277": {
+      "key": "ACD",
+      "answerIndices": [
+        0,
+        2,
+        3
+      ],
+      "evidence": [
+        {
+          "page": 72,
+          "anchor": "（5）咽峡 isthmus of fauces　是口腔与咽腔的分界线，由腭垂、左右腭舌弓和舌根共同围成（图2-4）。",
+          "paragraphHash": "72fbc769ed6f58be52165df2e9dbf486e3ef68202316013841f32b1415c1dfe2"
+        },
+        {
+          "page": 75,
+          "anchor": "2. 口咽 oropharynx　位于口腔的后方，上接鼻咽，下通喉咽，向前借咽峡与口腔相通，为软腭后缘与会厌上缘之间的一段。在其侧壁上，腭舌弓与腭咽弓之间有一凹窝，称为扁桃体窝，窝内容纳腭扁桃体。腭扁",
+          "paragraphHash": "b1d55c15a1bcc3c22f314917a94412e5c56a2cab68847c2fbabd3ed5c1f221c7"
+        }
+      ],
+      "qa": "A,C,D boundaries of isthmus of fauces in this edition: uvula, both palatoglossal arches, root of the tongue. B palatine tonsil belongs to tonsillar fossa and E palatopharyngeal arches do not constitute this edition’s isthmus perimeter. Must retain root versus generic tongue and arch names."
+    },
+    "279": {
+      "key": "ABD",
+      "answerIndices": [
+        0,
+        1,
+        3
+      ],
+      "evidence": [
+        {
+          "page": 72,
+          "anchor": "（5）咽峡 isthmus of fauces　是口腔与咽腔的分界线，由腭垂、左右腭舌弓和舌根共同围成（图2-4）。",
+          "paragraphHash": "72fbc769ed6f58be52165df2e9dbf486e3ef68202316013841f32b1415c1dfe2"
+        },
+        {
+          "page": 75,
+          "anchor": "2. 口咽 oropharynx　位于口腔的后方，上接鼻咽，下通喉咽，向前借咽峡与口腔相通，为软腭后缘与会厌上缘之间的一段。在其侧壁上，腭舌弓与腭咽弓之间有一凹窝，称为扁桃体窝，窝内容纳腭扁桃体。腭扁",
+          "paragraphHash": "b1d55c15a1bcc3c22f314917a94412e5c56a2cab68847c2fbabd3ed5c1f221c7"
+        },
+        {
+          "page": 75,
+          "anchor": "3. 喉咽 laryngopharynx　位于喉的后方，为会厌上缘至第6颈椎体下缘之间的一段，向前经喉口通喉腔，向下续于食管。在喉口两侧与咽侧壁之间各有一个深窝，称为梨状隐窝，是异物易滞留的部位。",
+          "paragraphHash": "3e752f1232232926e81343e23bc54ac3ed3a1b7a689322cc1569f30e6e92cd23"
+        },
+        {
+          "page": 75,
+          "anchor": "1. 鼻咽 nasopharynx　位于鼻腔的后方，向前借鼻后孔与鼻腔相通，为颅底至软腭后缘之间的一段。在其两侧壁上，下鼻甲后方约1cm处有咽鼓管咽口，空气可由此口经咽鼓管进入中耳鼓室。该口的前、上、",
+          "paragraphHash": "b5a6f96f70b4e731faf73ebdbc4c8ea63574c88083fc86da567c6a221fe6271d"
+        }
+      ],
+      "qa": "A,B satisfy the first disjunct (isthmus boundary) and D the second (contents of tonsillar fossa in lateral oropharyngeal wall). C nasopharyngeal pharyngeal recess and E piriform recess in laryngopharynx do not satisfy either. Preserve disjunctive corrected source and do not name tonsil in the stem."
+    }
+  }
+}

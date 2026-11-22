@@ -1,0 +1,12 @@
+Approved public images: manifest and all four PDF hashes verified
+[0/1] Planning build
+Building for debugging...
+[0/3] Write swift-version--1AB21518FC5DEDBE.txt
+[2/4] Emitting module MedCoreCore
+[3/5] Emitting module MedCore
+Build of product 'MedCore' complete! (3.29s)
+Approved public images: manifest and all four PDF hashes verified
+Skipping container-migration.plist for QA so the production sandbox is not imported.
+/private/tmp/medcore-p0-package.oGAFEW/MedCore.app: replacing existing signature
+/private/tmp/medcore-p0-package.oGAFEW/MedCore.app/Contents/Info.plist: OK
+Built /private/tmp/medcore-p0-package.oGAFEW/MedCore.app

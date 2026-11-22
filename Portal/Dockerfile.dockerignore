@@ -1,0 +1,10 @@
+**
+!Portal/
+!Portal/assets/
+!Portal/assets/**
+!Portal/templates/
+!Portal/templates/**
+!Portal/app.py
+!Portal/content.py
+!Server/
+!Server/requirements.lock

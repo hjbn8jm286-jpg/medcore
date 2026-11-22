@@ -1,0 +1,110 @@
+{
+  "197": {
+    "prompt": "依邵水金《人體解剖學》第六版，結腸帶、結腸袋和腸脂垂見於何處？",
+    "options": [
+      "整段大腸",
+      "直腸",
+      "闌尾",
+      "迴腸",
+      "結腸和盲腸"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "電子教材第 79 頁：三種外形特徵均見於盲腸和結腸，並非整段大腸都有。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/SMAIMA.html"
+    ]
+  },
+  "199": {
+    "prompt": "依邵水金《人體解剖學》第六版，食道第一處狹窄距離中門齒約多遠？",
+    "options": [
+      "5 公分",
+      "8 公分",
+      "12 公分",
+      "15 公分",
+      "18 公分"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 76 頁：第一處狹窄位於咽與食道交界處，約與第 6 頸椎椎體下緣同高，距中門齒約 15 公分。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Omentum.html"
+    ]
+  },
+  "202": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列何者不屬於下消化道？",
+    "options": [
+      "十二指腸",
+      "空腸",
+      "迴腸",
+      "盲腸",
+      "結腸"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "電子教材第 69 頁：本版將口腔至十二指腸歸為上消化道，空腸至肛門為下消化道。十二指腸雖屬小腸，但依此分類不屬於下消化道。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/SMAIMA.html"
+    ]
+  },
+  "209": {
+    "prompt": "依邵水金《人體解剖學》第六版，肝臟上界在右鎖骨中線與哪一部位同高？",
+    "options": [
+      "第 4 肋間隙",
+      "第 5 肋間隙",
+      "第 4 肋骨",
+      "第 5 肋骨",
+      "第 6 肋骨"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 83 頁：右鎖骨中線上的肝上界與第 5 肋骨同高；左鎖骨中線上則與第 5 肋間隙同高，不能混淆。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Liver.html"
+    ]
+  },
+  "226": {
+    "prompt": "依邵水金《人體解剖學》第六版，喉室位於何處？",
+    "options": [
+      "兩側前庭襞之間",
+      "兩側聲襞之間",
+      "喉前庭內",
+      "聲門下腔內",
+      "前庭襞與聲襞之間，位於喉中間腔的外側"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "電子教材第 92 頁：喉室是喉中間腔向兩側突出的隱窩，位於同側的前庭襞與聲襞之間。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "230": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列關於縱隔的敘述，何者正確？",
+    "options": [
+      "位於腹膜腔內",
+      "下界是腹內筋膜",
+      "容納心臟與肺",
+      "兩側以縱隔胸膜為界",
+      "兩側以胸內筋膜為界"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 97 頁：縱隔位於兩側縱隔胸膜之間，下界是橫膈。肺不屬於縱隔內容。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/PPP.html"
+    ]
+  }
+}

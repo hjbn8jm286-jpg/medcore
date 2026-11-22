@@ -1,0 +1,83 @@
+test_code_only_registration_reuses_verified_account (test_account.LoginTest.test_code_only_registration_reuses_verified_account) ... ok
+test_mailboxes_and_replay (test_account.LoginTest.test_mailboxes_and_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.280s
+
+OK
+test_authorization_rotation_and_scope (test_announcements.AnnouncementTest.test_authorization_rotation_and_scope) ... ok
+test_provider_request_contract (test_announcements.AnnouncementTest.test_provider_request_contract) ... ok
+test_retry_unsubscribe_and_invalidation (test_announcements.AnnouncementTest.test_retry_unsubscribe_and_invalidation) ... ok
+test_stale_invalidation_preserves_renewal (test_announcements.AnnouncementTest.test_stale_invalidation_preserves_renewal) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.064s
+
+OK
+test_review_and_public_packages (test_community.CommunityTest.test_review_and_public_packages) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.019s
+
+OK
+test_apple_session_link_keeps_apple_and_sync_owner (test_google_auth.GoogleTest.test_apple_session_link_keeps_apple_and_sync_owner) ... ok
+test_code_replay_across_flows (test_google_auth.GoogleTest.test_code_replay_across_flows) ... ok
+test_concurrent_completion_exchanges_only_once (test_google_auth.GoogleTest.test_concurrent_completion_exchanges_only_once) ... ok
+test_disabled_by_default_and_malformed_json (test_google_auth.GoogleTest.test_disabled_by_default_and_malformed_json) ... ok
+test_expired_flow_and_client_rotation (test_google_auth.GoogleTest.test_expired_flow_and_client_rotation) ... ok
+test_hostile_completions_are_client_errors (test_google_auth.GoogleTest.test_hostile_completions_are_client_errors) ... ok
+test_invalid_signature_and_algorithm_and_missing_claims (test_google_auth.GoogleTest.test_invalid_signature_and_algorithm_and_missing_claims) ... ok
+test_link_requires_same_live_session_and_mode (test_google_auth.GoogleTest.test_link_requires_same_live_session_and_mode) ... ok
+test_provider_failure_closed (test_google_auth.GoogleTest.test_provider_failure_closed) ... ok
+test_rate_limits (test_google_auth.GoogleTest.test_rate_limits) ... ok
+test_redirect_rejections (test_google_auth.GoogleTest.test_redirect_rejections) ... ok
+test_revocation_during_exchange (test_google_auth.GoogleTest.test_revocation_during_exchange) ... ok
+test_same_email_never_links_and_explicit_link_preserves_account (test_google_auth.GoogleTest.test_same_email_never_links_and_explicit_link_preserves_account) ... ok
+test_signed_claim_rejections (test_google_auth.GoogleTest.test_signed_claim_rejections) ... ok
+test_state_and_pkce_rejection_consumes_flow (test_google_auth.GoogleTest.test_state_and_pkce_rejection_consumes_flow) ... ok
+test_success_uses_current_sessions_sync_and_logout (test_google_auth.GoogleTest.test_success_uses_current_sessions_sync_and_logout) ... ok
+test_token_transport_contract_and_size_limit (test_google_auth.GoogleTest.test_token_transport_contract_and_size_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.295s
+
+OK
+test_invalid_domain_secret_storage_and_plain_smtp (test_preflight.PreflightTest.test_invalid_domain_secret_storage_and_plain_smtp) ... ok
+test_local_or_placeholder_domains_rejected (test_preflight.PreflightTest.test_local_or_placeholder_domains_rejected) ... ok
+test_missing_production_inputs_fail_closed (test_preflight.PreflightTest.test_missing_production_inputs_fail_closed) ... ok
+test_offline_shape_checks_only (test_preflight.PreflightTest.test_offline_shape_checks_only) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+test_duplicate_entity_and_unknown_type (test_private_sync.PrivateSyncTest.test_duplicate_entity_and_unknown_type) ... ok
+test_partial_success_conflict_and_ack (test_private_sync.PrivateSyncTest.test_partial_success_conflict_and_ack) ... ok
+test_push_ack_idempotent_conflict_and_isolation (test_private_sync.PrivateSyncTest.test_push_ack_idempotent_conflict_and_isolation) ... ok
+test_requires_session_and_device (test_private_sync.PrivateSyncTest.test_requires_session_and_device) ... ok
+test_tombstone_and_pull_cursor (test_private_sync.PrivateSyncTest.test_tombstone_and_pull_cursor) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.492s
+
+OK
+test_implicit_tls_and_message (test_smtp_delivery.SMTPDeliveryTest.test_implicit_tls_and_message) ... ok
+test_mounted_secret_no_env_dual_source (test_smtp_delivery.SMTPDeliveryTest.test_mounted_secret_no_env_dual_source) ... ok
+test_plaintext_and_header_injection_rejected (test_smtp_delivery.SMTPDeliveryTest.test_plaintext_and_header_injection_rejected) ... ok
+test_starttls_precedes_auth (test_smtp_delivery.SMTPDeliveryTest.test_starttls_precedes_auth) ... ok
+test_tls_failure_never_authenticates (test_smtp_delivery.SMTPDeliveryTest.test_tls_failure_never_authenticates) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.028s
+
+OK
+test_concurrent_writers_and_receipt_retries (test_sync_hardening.HardeningTest.test_concurrent_writers_and_receipt_retries) ... ok
+test_historical_receipt_and_monotonic_account_sequence (test_sync_hardening.HardeningTest.test_historical_receipt_and_monotonic_account_sequence) ... ok
+test_hostile_inputs_are_client_errors (test_sync_hardening.HardeningTest.test_hostile_inputs_are_client_errors) ... ok
+test_oversized_conflict_batch_rolls_back_new_writes (test_sync_hardening.HardeningTest.test_oversized_conflict_batch_rolls_back_new_writes) ... ok
+test_pull_byte_bounded_and_exactly_once_pagination (test_sync_hardening.HardeningTest.test_pull_byte_bounded_and_exactly_once_pagination) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.323s
+
+OK

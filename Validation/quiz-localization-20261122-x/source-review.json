@@ -1,0 +1,162 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "213": {
+      "answerIndices": [
+        3
+      ],
+      "evidence": [
+        {
+          "anchor": "2. 第二狭窄　位于食管与左主支气管交叉处，平第4、第5胸椎体之间，距中切牙约25cm。",
+          "edition": "9787524700302",
+          "page": 76,
+          "paragraphHash": "228fd2f25df0126ca587fd22e4f029697fb2af33844997710f3b999c026aa7a2"
+        }
+      ],
+      "key": "D",
+      "qa": "D alone matches left main bronchus + between T4 and T5 vertebral bodies + about 25 cm from central incisors. A first and B third constriction; C wrong side; E mixes second crossing with third level and distance. Preserve edition scope; not an exhaustive clinical depiction."
+    },
+    "217": {
+      "answerIndices": [
+        1
+      ],
+      "evidence": [
+        {
+          "anchor": "空肠 jejunum 和回肠 ileum 位于腹腔的中部和下部，周围被大肠所环抱，两者之间无明显界限。空肠于第2腰椎体左侧起自十二指肠空肠曲，约占空、回肠全长的近侧2/5，主要占据腹腔的左上部（左腹外",
+          "edition": "9787524700302",
+          "page": 78,
+          "paragraphHash": "ece4ba12a217f11eb387995f08362c21d41e1100088488becbe24b411c3e74cd"
+        },
+        {
+          "anchor": "空、回肠在结构上不完全一致，但变化是逐渐发生的。一般来说，空肠管径较粗，管壁较厚，血管较丰富，颜色较红润，黏膜环状皱襞密而高，黏膜内有许多散在的孤立淋巴滤泡；而回肠管径较细，管壁较薄，血管较少，颜色较",
+          "edition": "9787524700302",
+          "page": 79,
+          "paragraphHash": "7a6186232555b974904e6d60d249bed0c2d0dd129edee0e7048e147b893a4a9b"
+        }
+      ],
+      "key": "B",
+      "qa": "B alone incorrect: circular folds higher/closer in jejunum, lower/sparser in ileum. A/C match textbook comparative structure and solitary lymphoid follicles; D/E are the textbook regional predominances, not exclusivity."
+    },
+    "228": {
+      "answerIndices": [
+        2
+      ],
+      "evidence": [
+        {
+          "anchor": "两肺的外形不同，因右肺下方有肝，且心脏偏向左侧，故右肺宽而短，左肺狭而长。肺呈圆锥体，具有一尖、一底、两面和三缘。",
+          "edition": "9787524700302",
+          "page": 94,
+          "paragraphHash": "8b51baecefd09cc1bd6844062ceb89a92f5fd4d0a6aa944409b667765530a7ee"
+        },
+        {
+          "anchor": "1. 肺尖 apex of lung　钝圆，经胸廓上口向上突至颈根部，高出锁骨内侧段上方2～3cm。在锁骨上方进针时，要避免刺伤肺尖造成气胸。",
+          "edition": "9787524700302",
+          "page": 94,
+          "paragraphHash": "3b88e3d2b4a21a6087eae8872564bfc1c8a177e8ea872709f483d6616345a1f1"
+        },
+        {
+          "anchor": "4. 三缘　肺前缘锐薄，右肺前缘近于垂直，左肺前缘下半由于心脏的影响有一明显缺如，称为心切迹。切迹下方有突起，称为左肺小舌。后缘圆钝，贴于脊柱的两旁。下缘较锐薄，伸向膈肌与胸壁之间。",
+          "edition": "9787524700302",
+          "page": 94,
+          "paragraphHash": "75ad08c7e0b2bd4af81ac60711928e5522ae3c755b9f1e92e9d96063b9c39938"
+        }
+      ],
+      "key": "C",
+      "qa": "C alone incorrect: concave diaphragmatic base, not blunt and rounded like apex. A through E otherwise p94: position lateral to mediastinum, apex projection 2–3 cm above medial clavicle, left cardiac notch on lower half of anterior margin, right wider/shorter vs left. Supplemental lung-base p94 exact anchor.",
+      "supplementalEvidence": [
+        {
+          "anchor": "2. 肺底 base of lung　向上方凹陷，与膈肌相贴，又称膈面。",
+          "edition": "9787524700302",
+          "page": 94,
+          "paragraphHash": "2a972682c263ea0a82dddb6a10ae245b5c0331e34ff19e20504e59c13cdece10"
+        }
+      ]
+    },
+    "237": {
+      "answerIndices": [
+        1
+      ],
+      "evidence": [
+        {
+          "anchor": "气管和主支气管是连接喉和肺之间的管道，由“C”形的软骨环以及连接各软骨环的结缔组织和平滑肌构成，管腔内面衬以黏膜。其后壁缺少软骨，被平滑肌和结缔组织构成的膜壁所封闭（图3-11）。",
+          "edition": "9787524700302",
+          "page": 93,
+          "paragraphHash": "9265dedb9109e48fdbe383ac7295af6a11c6342ec99da1e22103a11ff7fc6e46"
+        },
+        {
+          "anchor": "〔承第93页〕\n软骨，向下至第4胸椎体下缘平面（相当于胸骨角平面）分为左、右主支气管，分叉处称为气管杈。气管杈内面形成一个向上凸出的半月形纵嵴，称为气管隆嵴，略偏向左侧，是支气管镜检查的定位标志。气管",
+          "edition": "9787524700302",
+          "page": 94,
+          "paragraphHash": "f790901e9ac8574ef6aa9f5cf573c751bf23eda3008c8c38decdb8a3942a7588"
+        },
+        {
+          "anchor": "主支气管 principal bronchus 位于气管杈与肺门之间，左右各一，分别称为左主支气管和右主支气管。左主支气管细长，走向较水平；右主支气管短粗，走向较垂直。此外，由于气管隆嵴略偏向左侧、右",
+          "edition": "9787524700302",
+          "page": 94,
+          "paragraphHash": "65a6d3827b0e7c82a2db90854530b894d64ca31de52d252fc18112e0ee094ebd"
+        }
+      ],
+      "key": "B",
+      "qa": "B alone incorrect: left main bronchus longer, narrower, more horizontal, right shorter/wider/steeper. C/D open C-shaped cartilage with connective tissue and smooth muscle closing posterior wall; E oesophagus posterior and thyroid at upper sides; scope to this edition."
+    },
+    "66": {
+      "answerIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "anchor": "（2）特点　覆盖关节面的软骨是纤维软骨。关节囊松弛，上方附着于关节结节和下颌窝的周缘，向下附着于下颌头下方。关节囊前部薄，后部厚，外侧有外侧韧带加强。关节腔内有关节盘，其周缘与关节囊相连，将关节腔分为",
+          "edition": "9787524700302",
+          "page": 37,
+          "paragraphHash": "06e02e12920dd169c09ad2dfe55101aa5a10e4e9a319cc98c608cc11cc30c6af"
+        },
+        {
+          "anchor": "（3）运动　颞下颌关节的运动与咀嚼、语言和表情等功能有关，须左右同时运动，属联合关节，能做开口、闭口、前进、后退和侧方运动。张口时，下颌头和关节盘一起滑到关节结节的下方。当张〔续第38页〕",
+          "edition": "9787524700302",
+          "page": 37,
+          "paragraphHash": "e04fe6aa3a30dccf3c96628de4d2661805285e9b1a016868cda27be14518de24"
+        },
+        {
+          "anchor": "〔承第37页〕口过大、过猛时，若关节囊又松弛，下颌头向前滑到关节结节的前方而不能退回关节窝，则造成颞下颌关节前脱位。闭口时，下颌头和关节盘一起滑回关节窝。前进和后退运动是下颌头和关节盘一起对下颌窝做前",
+          "edition": "9787524700302",
+          "page": 38,
+          "paragraphHash": "47f14b4cb4cdd35b0ad326eedbd8ce31c2d333c49d37dbf8df20be1410020381"
+        }
+      ],
+      "key": "ACDE",
+      "qa": "Intact disc separates the two compartments (A; B wrong), disc and mandibular head move anteriorly together in wide opening (C). D/E summarize location by relational mechanics of disc/temporal bone vs head/disc on pp37–38, principally not exclusively."
+    },
+    "69": {
+      "answerIndices": [
+        0,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "anchor": "1）组成　由肱骨的肱骨头和肩胛骨的关节盂构成。",
+          "edition": "9787524700302",
+          "page": 29,
+          "paragraphHash": "60c8ff8a35649973377a93854102bf530150b4c058a11a60d9cd6187f382a088"
+        },
+        {
+          "anchor": "2）特点　肱骨头大，关节盂浅而小。在关节盂的周缘有纤维软骨构成的盂唇加深关节窝，仍仅能容纳1/4～1/3的肱骨头。因此，肩关节可做各种较大幅度的运动。肩关节囊薄而松弛，囊内有肱二头肌长头腱通过。肩关节",
+          "edition": "9787524700302",
+          "page": 29,
+          "paragraphHash": "fba93b2fe2935b4356c5512afc4b2a38e537b0852b172c9470b7dde52567b179"
+        },
+        {
+          "anchor": "3）运动　肩关节为人体运动最灵活的关节，可做屈、伸、收、展、旋内、旋外及环转运动。",
+          "edition": "9787524700302",
+          "page": 29,
+          "paragraphHash": "113fd3fa4e7a89410faf121bb4a49d67d42888377643ff6235166e78d2ac779b"
+        }
+      ],
+      "key": "ADE",
+      "qa": "A: head against scapular glenoid. B wrong: long-head tendon, not short head. C wrong: thin lax capsule reinforced by tendons. D: inferoanterior aspect poorly reinforced with common anteroinferior dislocation. E: highly mobile."
+    }
+  }
+}

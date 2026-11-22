@@ -1,0 +1,23 @@
+[0/1] Planning build
+Building for debugging...
+[0/3] Write swift-version--1AB21518FC5DEDBE.txt
+[2/4] Emitting module MedCoreCore
+[2/5] Write sources
+[4/9] Compiling MedCore ResourceLibraryView.swift
+[5/9] Emitting module MedCore
+[6/9] Compiling MedCore KnowledgeView.swift
+[7/9] Compiling MedCore ResourceFavoriteButton.swift
+[8/12] Compiling MedCore ChapterResourceSelectionView.swift
+[9/12] Compiling MedCore MedCoreApp.swift
+[10/12] Compiling MedCore StudyView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+[10/13] Write Objects.LinkFileList
+[11/13] Linking MedCore
+[12/13] Applying MedCore
+Build of product 'MedCore' complete! (9.46s)

@@ -1,0 +1,91 @@
+{
+  "286": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras forman parte del cordón espermático?",
+    "options": [
+      "Conducto deferente",
+      "Arteria testicular",
+      "Plexo venoso pampiniforme",
+      "Nervios y vasos linfáticos",
+      "Conducto eyaculador"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 106): El cordón espermático contiene el conducto deferente, la arteria testicular, el plexo venoso pampiniforme, nervios y vasos linfáticos. El conducto eyaculador, en cambio, atraviesa la próstata.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://saluddigital.facmed.unam.mx/microscopio/imagen_35.php"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "287": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles de las siguientes estructuras contribuyen a mantener el útero en su posición?",
+    "options": [
+      "Ligamento ancho del útero",
+      "Ligamento redondo del útero",
+      "Ligamento cardinal",
+      "Ligamento uterosacro",
+      "Músculos del suelo pélvico"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 112): Cuatro pares de ligamentos contribuyen a mantener el útero en su posición: los anchos, redondos, cardinales y uterosacros. También proporcionan soporte los músculos del suelo pélvico y el tejido conjuntivo circundante; esos músculos no constituyen un quinto ligamento.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "288": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles de las siguientes estructuras son porciones de la tuba uterina?",
+    "options": [
+      "Infundíbulo de la tuba uterina",
+      "Ampolla de la tuba uterina",
+      "Istmo de la tuba uterina",
+      "Porción uterina de la tuba uterina",
+      "Fimbrias de la tuba uterina"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 110): Las cuatro porciones son la uterina, el istmo, la ampolla y el infundíbulo. Las fimbrias son prolongaciones en el borde del orificio del infundíbulo, no una porción independiente.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "289": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmaciones sobre el soporte del útero son correctas?",
+    "options": [
+      "El ligamento ancho se extiende desde el borde lateral del útero hasta la pared lateral y el suelo de la pelvis; medialmente se continúa con el peritoneo visceral que recubre las caras anterior y posterior del útero",
+      "El ligamento redondo limita el desplazamiento lateral del útero",
+      "El ligamento cardinal evita el descenso del útero",
+      "El ligamento uterosacro ayuda a mantener la anteflexión del útero",
+      "Los músculos del suelo pélvico contribuyen al sostén y la fijación del útero"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 112): El ligamento ancho se continúa medialmente con el peritoneo visceral y limita el desplazamiento lateral. El ligamento redondo mantiene principalmente la anteversión. El cardinal fija el cuello uterino y se opone al descenso; el uterosacro ayuda a mantener la anteflexión. Los músculos del suelo pélvico también contribuyen a mantener el útero en su posición.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  }
+}

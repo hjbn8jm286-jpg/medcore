@@ -1,0 +1,568 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:739",
+    "effectiveContentHash": "c4081cb8e4032809edcca1c95d0abbd0f0ea2087f147df796af9a0f323f0396e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "本题考查的是肝脏面的形态结构，可借助简表（表12）帮助记忆。\n【表格或图示】表12　肝脏面的形态结构\n左纵沟｜前部为肝圆韧带，后部为静脉韧带\n右纵沟｜前部为胆囊窝，后部为下腔静脉\n横沟（肝门）｜肝左管、肝右管、肝固有动脉、门静脉、神经和淋巴管",
+    "kind": "单选",
+    "knowledge": "第三节 消化腺",
+    "localID": 739,
+    "medicallyReviewed": false,
+    "options": [
+      "肝圆韧带",
+      "静脉韧带",
+      "胆囊",
+      "下腔静脉",
+      "门静脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "位于肝右侧纵沟后部内的结构是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第509行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:64",
+    "effectiveContentHash": "d301ff03381208eb75677aa38ef379a8677fcc77adb7e2797666376433619072",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "腹膜移行形成网膜、系膜、韧带和陷凹等。",
+    "kind": "多选",
+    "knowledge": "腹膜",
+    "localID": 64,
+    "medicallyReviewed": true,
+    "options": [
+      "骨髓腔",
+      "网膜",
+      "韧带",
+      "系膜",
+      "关节囊"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腹膜形成的结构可包括？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 腹膜 · AN-0496 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:740",
+    "effectiveContentHash": "de94989e16a406c6406e133074b00a227e0ddfda885805b7754587421f0047d4",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "本题考查的是肝外胆道的组成。肝外胆道包括胆囊和输胆管道，输胆管道又包括肝左管、肝右管、肝总管、胆囊管及胆总管。胆汁由肝细胞分泌，未进食时经肝管、胆囊管进入胆囊储存和浓缩，进食后胆囊内胆汁经胆囊管、胆总管、肝胰壶腹、十二指肠大乳头进入十二指肠。",
+    "kind": "单选",
+    "knowledge": "第三节 消化腺",
+    "localID": 740,
+    "medicallyReviewed": false,
+    "options": [
+      "胆囊有产生、贮存和浓缩胆汁的功能",
+      "胆汁经肝管、肝总管、胆囊管排入十二指肠",
+      "胆汁由胆囊产生，经胆囊管、胆总管排入十二指肠",
+      "胆汁经胆囊管、肝管、胰管、胆总管排入十二指肠",
+      "胆囊内胆汁经胆囊管、胆总管、肝胰壶腹、十二指肠大乳头进入十二指肠"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于胆汁的产生及排出途经的说法，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第537行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:65",
+    "effectiveContentHash": "e64faf3283720e9c5e8b7e458299114cf08f22f26b51c3096b42741da8eff4cd",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "齿状线是重要的分界标志，肠腔本身是连续的。",
+    "kind": "多选",
+    "knowledge": "消化管",
+    "localID": 65,
+    "medicallyReviewed": true,
+    "options": [
+      "黏膜/皮肤性质不同",
+      "肠腔在此完全中断、互不相通",
+      "静脉和淋巴回流途径不同",
+      "神经支配不同"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "齿状线以上与以下在结构与交通上的差别包括？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 消化管 · AN-0489 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:741",
+    "effectiveContentHash": "9b3b55fc8430fc5c6b2d7099dd10f99f02b3b18e0b7d78bce1b7ead1082b3b90",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "胰头被十二指肠包绕。肝是最大的消化腺，也是胆汁的生成器官；胰外分泌部分泌胰液，内分泌部可分泌胰岛素等激素。胰主要横位于胃后方，题中所列右季肋区与腹上区是肝的主要区域。",
+    "kind": "单选",
+    "knowledge": "第三节 消化腺",
+    "localID": 741,
+    "medicallyReviewed": false,
+    "options": [
+      "为最大的消化腺",
+      "有分泌胆汁的功能",
+      "只有分泌胰液的功能",
+      "主要位于右季肋区和腹上区",
+      "胰头被十二指肠包绕"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于胰的叙述，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第546行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:70",
+    "effectiveContentHash": "bb1f80d351afc2f8be9ede7ceffd03737facb927511bbb92ade7567df10aa648",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "网膜孔是网膜囊通向大腹膜腔的唯一通道，其前、后、上、下壁分别是肝十二指肠韧带、下腔静脉、肝尾状叶和十二指肠上部，与胸膜腔并不相通。",
+    "kind": "多选",
+    "knowledge": "腹膜",
+    "localID": 70,
+    "medicallyReviewed": true,
+    "options": [
+      "前方为肝十二指肠韧带",
+      "后方为覆盖下腔静脉的腹膜",
+      "上方为肝尾状叶",
+      "下方为十二指肠上部",
+      "外侧直接开放于胸膜腔"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "网膜孔的境界通常包括？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 腹膜 · AN-1664 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:747",
+    "effectiveContentHash": "3aa7d6bbfddb5c5a1e8a568b0cc88aa77e7b3cd9edc964915f141c431473cdeb",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "系膜指将肠管连于腹后壁的双层腹膜结构，包括肠系膜、阑尾系膜、横结肠系膜和乙状结肠系膜。降结肠没有系膜，故选C。",
+    "kind": "单选",
+    "knowledge": "第四节 腹膜",
+    "localID": 747,
+    "medicallyReviewed": false,
+    "options": [
+      "回肠",
+      "阑尾",
+      "降结肠",
+      "乙状结肠",
+      "横结肠"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材所列的常见系膜，下列哪一段肠管不具有其相应系膜（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第647行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:71",
+    "effectiveContentHash": "5767b438a7073f397de0100572b1502e5e527615d9ce5dc6611bf5a5b8ff15c6",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "胰大部分为腹膜后位，胰尾抵达脾门。",
+    "kind": "多选",
+    "knowledge": "消化腺",
+    "localID": 71,
+    "medicallyReviewed": true,
+    "options": [
+      "可分头、颈、体、尾",
+      "胰尾远离脾门",
+      "胰头与十二指肠关系密切",
+      "胰完全位于腹膜腔内而有独立完整系膜（作为典型）",
+      "有外分泌和内分泌部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于胰的描述，正确的有？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 消化腺 · AN-0492 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:832",
+    "effectiveContentHash": "a6988c8fea11fd666f78a7db9393b39c6e3740c0c8cf564e8d679ddc2a7b0d75",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "B错误。舌背的界沟将舌分成前2/3的舌体和后1/3的舌根。下颌下腺管开口于舌下阜；舌下腺大管可与其汇合，也可单独开口于舌下阜。舌下襞由舌下阜向后外侧延伸。",
+    "kind": "单选",
+    "knowledge": "第二节 消化管",
+    "localID": 832,
+    "medicallyReviewed": false,
+    "options": [
+      "舌分为上、下两面",
+      "舌背的前1/3 称舌体、后2/3称舌根",
+      "下颌下腺管开口于舌下阜，舌下腺大管也可在舌下阜开口",
+      "舌下襞自舌下阜向后外侧延伸",
+      "舌以骨骼肌为基础，表面被覆黏膜"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列有关舌形态的说法，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第108行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:72",
+    "effectiveContentHash": "efbc8117e461ff9eb154d9776a69cf5861835f606a4ab7e91425bafcb32880c3",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "小网膜由上述两韧带构成；肝圆韧带位于镰状韧带游离缘。",
+    "kind": "多选",
+    "knowledge": "腹膜",
+    "localID": 72,
+    "medicallyReviewed": true,
+    "options": [
+      "胃结肠韧带",
+      "脾肾韧带",
+      "肝圆韧带作为小网膜本体",
+      "肝胃韧带",
+      "肝十二指肠韧带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "小网膜包括？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 腹膜 · AN-0493 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:833",
+    "effectiveContentHash": "41c0255ee63fc36a21534c4deea9a5dca48b13c29bf3f442631c932f829414ca",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "直肠横襞是直肠壶腹内由环行肌和黏膜形成的半月形皱襞，可作镜下定位参考。会阴曲凸向前，骶曲凸向后。壶腹为直肠下段的膨大。教材所列女性直肠前方的邻近器官包括子宫和阴道。",
+    "kind": "单选",
+    "knowledge": "第二节 消化管",
+    "localID": 833,
+    "medicallyReviewed": false,
+    "options": [
+      "直肠横襞为直肠镜检的标志",
+      "会阴曲与脊柱骶曲的突向一致",
+      "直肠横襞为环形皱襞",
+      "直肠上段肠腔膨大称直肠壶腹",
+      "直肠前方在女性仅与卵巢相邻"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于直肠的描述，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第257行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:73",
+    "effectiveContentHash": "248cad19ff2a36ff99cd0920a7297fc60ab657b750be159efd416b1b621c165b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "三处狭窄是异物易停留和化学烧伤较重的部位。",
+    "kind": "多选",
+    "knowledge": "消化管",
+    "localID": 73,
+    "medicallyReviewed": true,
+    "options": [
+      "与左主支气管交叉处",
+      "在回盲瓣水平",
+      "与右肾门交叉处",
+      "穿膈处",
+      "起始处"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管生理性狭窄的位置包括？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 消化管 · AN-0497 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:835",
+    "effectiveContentHash": "347ab014c28c321854a20e5d3d7f62792b8ea76c2b31a09af922856733327a78",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "本版列出左锁骨中线与第5肋间隙交点，而不是第8肋间隙。肝下界自右腋中线处沿右肋弓下缘行走，并在右第8、第9肋软骨结合处离开肋弓，经剑突下3～5 cm向左上。小儿肝下缘可低于右肋弓下缘2～3 cm。",
+    "kind": "单选",
+    "knowledge": "第三节 消化腺",
+    "localID": 835,
+    "medicallyReviewed": false,
+    "options": [
+      "肝上界平右锁骨中线与第5肋交点",
+      "肝上界平左锁骨中线与第8肋间隙交点",
+      "肝下界右侧有一段沿右肋弓下缘",
+      "前正中线附近的肝下界可位于剑突下3～5 cm",
+      "小儿肝下缘可低于右肋弓下缘2～3 cm"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，下列关于肝的体表投影，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第522行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:74",
+    "effectiveContentHash": "175964132dd35e6852f363c95b694203a5d8eca078229618ec15de157961a04f",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽肌分为咽缩肌和咽提肌，主要由迷走神经咽支（咽丛）支配，而非舌下神经。吞咽时缩肌由上向下依次收缩，推动食团进入食管。",
+    "kind": "多选",
+    "knowledge": "消化管",
+    "localID": 74,
+    "medicallyReviewed": true,
+    "options": [
+      "咽缩肌分为上、中、下三对",
+      "咽提肌收缩可使咽腔缩短并上提",
+      "咽肌全部由舌下神经支配",
+      "吞咽时咽缩肌自上而下依次收缩",
+      "腭咽肌属于咽提肌之列"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于咽壁肌肉，叙述正确的有？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 消化管 · AN-1658 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:3",
+    "effectiveContentHash": "897870922aca8d14ee30bdfb77aff42c8de3d5a58a16dbb175a4cb047cea8495",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": false,
+    "explanation": "阑尾尖端的位置和朝向可以变化，三条结肠带却都汇集到阑尾根部。回肠末端只能帮助辨认回盲区。",
+    "kind": "单选",
+    "knowledge": "消化管、盲肠与阑尾、结肠带",
+    "localID": 3,
+    "medicallyReviewed": false,
+    "options": [
+      "回肠末端进入盲肠的位置",
+      "盲肠轮廓的最低点",
+      "距阑尾尖端最近的一处结肠袋",
+      "盲肠表面三条结肠带的汇合处"
+    ],
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "prompt": "在两具标本上，一具的阑尾尖端朝向盆腔，另一具的阑尾尖端藏在盲肠后方。保留盲肠原位，想在两具标本上都准确标出阑尾根部，以下哪项依据最可靠？",
+    "sourceReference": "原图 7372",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:75",
+    "effectiveContentHash": "790fd9c736b7dee8805f15ad056843cca8cea8fce7d7083254668e96e37709da",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽自上而下分为三部，向下续食管。",
+    "kind": "多选",
+    "knowledge": "消化管",
+    "localID": 75,
+    "medicallyReviewed": true,
+    "options": [
+      "鼻咽",
+      "口咽",
+      "喉腔",
+      "鼻旁窦",
+      "喉咽"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "咽的分部包括？",
+    "sourceReference": "卷01.docx / 第二章 消化系统 / 消化管 · AN-0483 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:190",
+    "effectiveContentHash": "8593dcfd46e175a365c84407da36be2c2faec0d3e77d1ebf8b7dbf95e9f7ceab",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "十二指肠上部靠近幽门的一段较薄，腔较宽、黏膜光滑，称十二指肠球。",
+    "kind": "单选",
+    "knowledge": "十二指肠",
+    "localID": 190,
+    "medicallyReviewed": true,
+    "options": [
+      "十二指肠升部",
+      "十二指肠上部",
+      "十二指肠下部",
+      "十二指肠降部",
+      "十二指肠水平部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "十二指肠球位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 1",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:270",
+    "effectiveContentHash": "ba45ebe672413ff1da9e7a43e79d9d95d70d929bd9724f3957f44fdf84aeff7b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "结肠的外形可见结肠带、结肠袋及肠脂垂，这三项有助于与直肠区分。系膜及集合淋巴滤泡不是这里所考的三项外形标志。",
+    "kind": "多选",
+    "knowledge": "直肠、结肠",
+    "localID": 270,
+    "medicallyReviewed": true,
+    "options": [
+      "结肠带",
+      "系膜",
+      "结肠袋",
+      "肠脂垂",
+      "有无集合淋巴滤泡"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "结肠区别于直肠的结构特点主要有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 1",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:191",
+    "effectiveContentHash": "a94d6ff1458a652b11e222ffd7706ade913a613f308075fbabf4a6c58183bee1",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "口咽侧壁的腭舌弓、腭咽弓之间形成扁桃体窝，其中容纳腭扁桃体。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 191,
+    "medicallyReviewed": true,
+    "options": [
+      "舌扁桃体",
+      "腭扁桃体",
+      "咽扁桃体",
+      "咽隐窝",
+      "梨状隐窝"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "口咽侧壁腭舌弓和腭咽弓之间的扁桃体窝内容纳哪一结构？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 2",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:272",
+    "effectiveContentHash": "ed428330d90d96031286319abd5c4c8e0bb9822458bda7b34ecda596d2914b2c",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "回肠经回盲口通盲肠；阑尾开口于盲肠，盲肠上续升结肠。空肠和降结肠不与盲肠直接相通。",
+    "kind": "多选",
+    "knowledge": "盲肠",
+    "localID": 272,
+    "medicallyReviewed": true,
+    "options": [
+      "空肠",
+      "回肠",
+      "阑尾",
+      "升结肠",
+      "降结肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "与盲肠直接连通的有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 3",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

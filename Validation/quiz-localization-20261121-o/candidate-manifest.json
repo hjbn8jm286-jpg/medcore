@@ -1,0 +1,24 @@
+{
+  "batch": "O",
+  "stageOnly": true,
+  "candidate": "ReviewedQuizLocalizations.candidate.json",
+  "sha256": "469c01ff6f91e35872f6f1d71e6449290b938016028170a755bdebfc0e31e702",
+  "baseNSHA256": "014fc74ed639d66f3e572a9a4951503237293dd40eb65f541105b8593e612c5e",
+  "priorItemsUnchanged": 476,
+  "newItems": 60,
+  "totalItems": 536,
+  "questionIDs": [
+    193,
+    195,
+    203,
+    229,
+    232,
+    238
+  ],
+  "exactNativeLocators": 8,
+  "cumulativeTestRows": 501,
+  "cumulativeExactFieldLookups": 3475,
+  "oNegativeChecks": 480,
+  "oMovedOptionsChecks": 60,
+  "qaLogSHA256": "9db90eee9503649b13f201889793b2c6ef2719fa2d15f1cda1ef42cbacefcf11"
+}

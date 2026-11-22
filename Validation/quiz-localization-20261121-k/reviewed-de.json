@@ -1,0 +1,91 @@
+{
+  "286": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Strukturen gehören zum Samenstrang?",
+    "options": [
+      "Samenleiter",
+      "Hodenarterie",
+      "Plexus pampiniformis",
+      "Nerven und Lymphgefäße",
+      "Ductus ejaculatorius"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 106: Samenleiter, Hodenarterie, Plexus pampiniformis, Nerven und Lymphgefäße gehören zum Samenstrang. Der Ductus ejaculatorius verläuft dagegen durch die Prostata und gehört nicht zum Samenstrang.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Genital/genital_m_09.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus07.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "287": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Strukturen tragen zur Fixierung der Gebärmutter bei?",
+    "options": [
+      "Ligamentum latum uteri",
+      "Ligamentum teres uteri",
+      "Ligamentum cardinale uteri",
+      "Ligamentum sacrouterinum",
+      "Beckenbodenmuskulatur"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 112: Die vier Bandpaare und die Beckenbodenmuskulatur tragen zur Fixierung der Gebärmutter bei. Auch das umgebende Bindegewebe wirkt mit. Die Beckenbodenmuskulatur ist eine stützende Struktur und kein fünftes Bandpaar.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus07.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "288": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Strukturen sind Abschnitte des Eileiters?",
+    "options": [
+      "Infundibulum des Eileiters",
+      "Ampulle des Eileiters",
+      "Isthmus des Eileiters",
+      "Pars uterina des Eileiters",
+      "Eileiterfimbrien"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, elektronische S. 110: Infundibulum, Ampulle, Isthmus und Pars uterina bilden die vier Abschnitte. Die Fimbrien sind Fortsätze am Rand der Trichteröffnung, kein eigener Abschnitt.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus09.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "289": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussagen sind richtig?",
+    "options": [
+      "Das Ligamentum latum uteri reicht vom seitlichen Gebärmutterrand zur seitlichen Beckenwand und zum Beckenboden; nach medial geht es in das viszerale Peritoneum über, das Vorder- und Rückseite der Gebärmutter bedeckt",
+      "Das Ligamentum teres uteri begrenzt die seitliche Verlagerung der Gebärmutter",
+      "Das Ligamentum cardinale uteri verhindert ein Absinken der Gebärmutter",
+      "Das Ligamentum sacrouterinum hält die Gebärmutter in Anteflexion",
+      "Die Beckenbodenmuskulatur stützt und fixiert die Gebärmutter"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 112: Das Ligamentum latum uteri verbindet den seitlichen Gebärmutterrand mit seitlicher Beckenwand und Beckenboden, begrenzt die seitliche Verlagerung und geht nach medial in das viszerale Peritoneum der Vorder- und Rückseite über. Das Ligamentum cardinale uteri fixiert den Gebärmutterhals und verhindert ein Absinken. Das Ligamentum teres uteri erhält die Anteversion; das Ligamentum sacrouterinum unterstützt die Anteflexion. Die Beckenbodenmuskulatur stützt und fixiert die Gebärmutter.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus04.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus07.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  }
+}

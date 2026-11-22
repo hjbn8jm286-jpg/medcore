@@ -1,0 +1,28 @@
+{
+  "247":{
+    "prompt":"D’après la 6e édition chinoise du manuel, quelle affirmation sur le parenchyme rénal est fausse ?",
+    "options":[
+      "Il comprend deux parties : le cortex rénal et la médulla rénale.",
+      "Le cortex est superficiel et comporte des corpuscules rénaux et des tubules rénaux.",
+      "La médulla est profonde et se compose de 15 à 20 pyramides rénales.",
+      "Le sommet des pyramides rénales est dirigé vers le cortex et porte le nom de papille rénale.",
+      "Les prolongements du cortex entre les pyramides sont appelés colonnes rénales."
+    ],
+    "explanation":"Explication complémentaire d’après la 6e édition chinoise du manuel (p. 99 de l’édition électronique, ISBN 9787524700302) : la base des pyramides est tournée vers le cortex, tandis que leur sommet se dirige vers le sinus rénal. Le manuel décrit aussi les colonnes rénales comme du cortex qui s’étend entre les pyramides. C’est donc l’orientation indiquée en D qui est erronée.",
+    "references":["https://moodle.univ-lyon1.fr/pluginfile.php/3145499/mod_folder/content/0/Poly_briancon_marjollet_rein_chap3_2026-2027.pdf","https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/histologie-et-embryologie-medicales/enseignement/histologie6/site/html/1.html"],
+    "answer":3
+  },
+  "249":{
+    "prompt":"D’après la description du trigone vésical dans la 6e édition chinoise du manuel, quelle affirmation est fausse ?",
+    "options":[
+      "C’est un siège de prédilection des tumeurs de la vessie et de la tuberculose vésicale.",
+      "Il se situe sur la face interne du fond de la vessie.",
+      "Il est dépourvu de sous-muqueuse.",
+      "Il est délimité par les lignes qui relient les deux orifices urétéraux et l’orifice interne de l’urètre.",
+      "La muqueuse n’est que lâchement unie à la couche musculaire."
+    ],
+    "explanation":"Explication complémentaire d’après la 6e édition chinoise du manuel (p. 103 de l’édition électronique, ISBN 9787524700302) : dans le trigone, la muqueuse adhère directement et étroitement à la couche musculaire, sans sous-muqueuse interposée. Elle reste donc lisse, que la vessie soit vide ou pleine. Le manuel cite aussi les tumeurs de la vessie et la tuberculose vésicale parmi les affections qui siègent préférentiellement dans cette région ; l’item porte sur cette description, et non sur une généralisation clinique.",
+    "references":["https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/histologie-et-embryologie-medicales/enseignement/embryo_13/site/html/2_5.html","https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p21/chaffanjon_philippe_p21.pdf"],
+    "answer":4
+  }
+}

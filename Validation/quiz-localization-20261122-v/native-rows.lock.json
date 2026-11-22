@@ -1,0 +1,152 @@
+[
+  {
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 1,
+    "explanation": "扁桃体窝位于腭舌弓与腭咽弓之间，内含腭扁桃体。",
+    "kind": "单选",
+    "knowledge": "腭扁桃体",
+    "localID": 200,
+    "medicallyReviewed": true,
+    "options": [
+      "腭舌弓的前方",
+      "咽隐窝之内",
+      "咽鼓管圆枕的上方",
+      "腭咽弓的后方",
+      "腭舌弓、腭咽弓之间"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腭扁桃体位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 11",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "咽峡由腭垂、左和右腭舌弓及舌根共同围成。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 204,
+    "medicallyReviewed": true,
+    "options": [
+      "腭垂、两侧腭舌弓和腭咽弓",
+      "腭垂、两侧腭舌弓和舌根",
+      "两侧腭咽弓、腭垂和舌根",
+      "两侧腭舌弓、腭咽弓和舌根",
+      "腭帆和舌根"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "咽峡是口腔与咽的分界处,它由下列结构围成 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 15",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "difficulty": 1,
+    "explanation": "鼻中隔前下部的血管丰富而表浅，是教材指出的鼻易出血区。",
+    "kind": "单选",
+    "knowledge": "鼻中隔",
+    "localID": 231,
+    "medicallyReviewed": true,
+    "options": [
+      "鼻腔顶部",
+      "鼻中隔前下部",
+      "鼻中隔上部",
+      "鼻腔外侧壁上部",
+      "鼻腔外侧壁下部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "鼻出血的好发部位在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 42",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "上颌窦的窦口在中鼻道，位置高于窦底，因而直立时不易引流，不是完全不能引流。",
+    "kind": "单选",
+    "knowledge": "鼻旁窦",
+    "localID": 233,
+    "medicallyReviewed": true,
+    "options": [
+      "额窦",
+      "蝶窦",
+      "上颌窦",
+      "筛窦前组",
+      "筛窦后组"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "直立位时，哪一鼻旁窦因窦口高于窦底而不易引流？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 44",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "difficulty": 1,
+    "explanation": "声门裂位于两声襞及相关杓状软骨基底部之间，是喉腔最狭窄处。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 235,
+    "medicallyReviewed": true,
+    "options": [
+      "喉口",
+      "前庭裂",
+      "声门裂",
+      "喉前庭",
+      "声门下腔"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉腔中最狭窄的部位是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 46",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "胸膜腔是壁、脏胸膜围成的左右各一封闭潜在间隙，正常呈负压，内含少量浆液；肺在胸腔内而不在胸膜腔内。",
+    "kind": "单选",
+    "knowledge": "胸膜",
+    "localID": 239,
+    "medicallyReviewed": true,
+    "options": [
+      "由壁、脏胸膜围成",
+      "是封闭的腔隙",
+      "腔内较大气压力低",
+      "腔内有肺及少量浆液",
+      "有左、右两腔,互不相通"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列关于胸膜腔的描述,不正确的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 50",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

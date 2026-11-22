@@ -1,0 +1,569 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:353",
+    "effectiveContentHash": "450881fd25732701de98e64d48a727883d39b639b02e0a14910eecbcfc4b0690",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "邪气是各种致病因素的总称，既可外来亦可由内而生；疠气、六淫都是下位概念。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 353,
+    "medicallyReviewed": false,
+    "options": [
+      "疠气",
+      "邪气",
+      "六淫",
+      "虚邪",
+      "正邪"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "各种致病因素又可称为（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第91页（习题册）第5题；教材核对：本版电子正文第155页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:407",
+    "effectiveContentHash": "caf64a7007f0d85b2cc0045a973f7de5baa89fab464fac25253975ad41904712",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "本题限定邪气侵害机体造成的直接损害，教材举功能失常、形质损害和体质改变。邪气与正气相争影响发病，邪气性质可影响病性，二者不是本问并列的直接损害。",
+    "kind": "多选",
+    "knowledge": "第一节 发病",
+    "localID": 407,
+    "medicallyReviewed": false,
+    "options": [
+      "功能失常",
+      "形质损害",
+      "决定发病",
+      "影响病性",
+      "改变体质"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "本版“邪气的作用”中，侵害机体造成的直接损害主要表现为哪些方面？",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第103页（习题册）第5题；教材核对：本版电子正文第155页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:431",
+    "effectiveContentHash": "8ed03b64ed9c7676a9a5897e39fabc595cc5e47db92813499875db9fc9cb338b",
+    "subject": "中医基础理论",
+    "answer": -1,
+    "answerText": "内生“五邪”是指在疾病过程中，由于脏腑阴阳失调和气血津液等生理功能失常产生内风、内寒、内湿、内燥、内火的病机变化。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "要回答内生原因、五种内容及其属于病机；内生不等同外感六淫。",
+    "kind": "名词解释",
+    "knowledge": "第三节 内生五邪",
+    "localID": 431,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "内生“五邪”",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第110页（习题册）第4题；教材核对：本版电子正文第170页·第三节 内生五邪。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:354",
+    "effectiveContentHash": "eab1faa65bb6a96f9a2c366ddd10b399842234ca3720387f8d4049197a32f088",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "四个作用类别为抵御外邪、祛邪、修复调节及维持脏腑经络功能协调。调节汗孔开合不是该段单列类别，不等于与防御无关。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 354,
+    "medicallyReviewed": false,
+    "options": [
+      "抵御外邪的入侵",
+      "祛除病邪",
+      "调节汗孔开合",
+      "修复调节能力",
+      "维持脏腑经络功能的协调"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列哪项不是本版第七章“正气”小节单独列举的作用类别？",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第91页（习题册）第6题；教材核对：本版电子正文第154页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:408",
+    "effectiveContentHash": "c7a3e78f6501a2edc671400e499c13d83b360022a7c76277d74c6ea3bc1ddf5c",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "体质影响发病倾向、对病邪的易感性及证候类型与从化。病位、病情并非该段列出的并列项目，体质也不能决定外界病邪种类。",
+    "kind": "多选",
+    "knowledge": "第一节 发病",
+    "localID": 408,
+    "medicallyReviewed": false,
+    "options": [
+      "影响发病倾向",
+      "对病邪的易感性",
+      "影响证候类型",
+      "影响病位病情",
+      "决定外界病邪的种类"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "体质因素对发病的影响表现为（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第103页（习题册）第6题；教材核对：本版电子正文第157页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:512",
+    "effectiveContentHash": "d99eb7d881c240ce6d0ccf45af3a83873efe39e3b31a0195dd5ee3701a364d6e",
+    "subject": "中医基础理论",
+    "answer": -1,
+    "answerText": "以邪实为主，又兼有正气虚损的病机变化。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "区分邪实为主、正虚为次。",
+    "kind": "名词解释",
+    "knowledge": "第二节 基本病机",
+    "localID": 512,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "实中夹虚",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第49题（习题书第136页）；教材ISBN 9787524703235 本版电子正文第160页 · 第二节 基本病机",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:355",
+    "effectiveContentHash": "5e110b6bfb2de30d26dd9bc2667cbbc368e3ff054d545a8c936d701c78e2cc36",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "本节列举功能紊乱、阴阳失调、组织损伤、体质改变等。自愈能力下降不是该段单独归类的侵害作用。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 355,
+    "medicallyReviewed": false,
+    "options": [
+      "导致阴阳失调",
+      "导致脏腑功能紊乱",
+      "损伤皮肉筋骨",
+      "导致自愈能力下降",
+      "改变体质类型"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列哪项不属于本版“邪气的作用”所列举的侵害表现？",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第91页（习题册）第7题；教材核对：本版电子正文第155页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:409",
+    "effectiveContentHash": "fd11829c00e37c91b89ffa56b6a4699e6947c17d464591067aca07d9e596f078",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "正虚可感邪或生邪，正气强弱影响发病证候性质；修复祛邪、协调脏腑是防御或协调方面。",
+    "kind": "多选",
+    "knowledge": "第一节 发病",
+    "localID": 409,
+    "medicallyReviewed": false,
+    "options": [
+      "正虚感邪",
+      "修复祛邪",
+      "协调脏腑",
+      "正虚生邪",
+      "决定证候性质"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "正气在发病中的作用表现为（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第103/104页（习题册）第8题；教材核对：本版电子正文第154–155页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:356",
+    "effectiveContentHash": "62cd3e2700fe0ca19037c1bdbb29a3af5c8f14170311c5f51e1ea4531f93b5fb",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "感邪即发强调起病迅速；原析把长期思虑所致的情志内伤归入徐发。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 356,
+    "medicallyReviewed": false,
+    "options": [
+      "感邪较盛",
+      "情志剧变",
+      "思虑过度",
+      "毒物所伤",
+      "急性外伤"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列哪项不属于感邪即发（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第92页（习题册）第8题；教材核对：本版电子正文第157页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:410",
+    "effectiveContentHash": "b1c8d903b106eb10a7af408e1b4c63dc9cbdb4e79c16b7f9e4b23824441bb422",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "某些疠气或新感外邪较盛时可骤然发病；情志剧变、毒物、外伤也可引起即时病变。新感外邪并不必然立即发病。",
+    "kind": "多选",
+    "knowledge": "第一节 发病",
+    "localID": 410,
+    "medicallyReviewed": false,
+    "options": [
+      "感受某些发病急骤的疠气",
+      "情志剧变",
+      "毒物所伤",
+      "新感外邪且邪气较盛",
+      "外伤"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "感邪即发多见于（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第104页（习题册）第9题；教材核对：本版电子正文第157页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:357",
+    "effectiveContentHash": "7dda5636c69ec02051e6b37136b3ff2c915408a0d1a4394821c926183c70e2ef",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "古文例子着眼于受邪和发病有一段间隔，体现伏而后发而非即发。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 357,
+    "medicallyReviewed": false,
+    "options": [
+      "感邪即发",
+      "徐发",
+      "伏而后发",
+      "复发",
+      "继发"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "《素问·生气通天论》说：“冬伤于寒，春必温病。”此发病类型属于（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第92页（习题册）第9题；教材核对：本版电子正文第158页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:411",
+    "effectiveContentHash": "3e6e23785bd86c5275fc863298a103b2793ecf3224d63ea98178ab51ad597cda",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "复发以余邪未尽、正气未复和诱因为三个方面。劳倦、饮食不当等可以成为诱因的例子，不与这三方面并列。",
+    "kind": "多选",
+    "knowledge": "第一节 发病",
+    "localID": 411,
+    "medicallyReviewed": false,
+    "options": [
+      "余邪未尽",
+      "用药不当",
+      "过度劳累",
+      "正气未复",
+      "诱因作用"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "引起复发的机制是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第104页（习题册）第10题；教材核对：本版电子正文第158页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:358",
+    "effectiveContentHash": "80618fea5ccfd222a9db40cd3bcb7b92874ff21b196bf3bf1230568d14fca102",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "原析重在体质影响对特定病邪的易感及证候表现，不能只从病邪种类解释。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 358,
+    "medicallyReviewed": false,
+    "options": [
+      "情志因素",
+      "体质因素",
+      "邪气种类",
+      "地域因素",
+      "正气强弱"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "决定对某种病邪的易感性，与下列哪项关系最为密切（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第92页（习题册）第10题；教材核对：本版电子正文第157页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:412",
+    "effectiveContentHash": "4a1442263014e679b1d16dd65e8f5ec99704fd3915f0358d0d9ccf494690dba1",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "A/B/D是复发类型；C为合病，E为并病。",
+    "kind": "多选",
+    "knowledge": "第一节 发病",
+    "localID": 412,
+    "medicallyReviewed": false,
+    "options": [
+      "疾病少愈即复发",
+      "休止与复发交替",
+      "两经同时受邪",
+      "急发与缓解交替",
+      "一证未了又见另一证"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "复发的主要类型为（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第104页（习题册）第11题；教材核对：本版电子正文第158–159页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:359",
+    "effectiveContentHash": "0e6a7bc713dad979c2ac490a53556bbabbb12a27dd9e0ad5ced56c8f3f873713",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "在原有病证未愈的基础上，又出现与前病相关的新病证，符合继发；不能只依据病程长短判为徐发。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 359,
+    "medicallyReviewed": false,
+    "options": [
+      "感邪即发",
+      "复发",
+      "继发",
+      "徐发",
+      "伏而后发"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "肝气郁结迁延未愈，继而在其基础上新形成与之相关的癥积。按教材该发病类型是？",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第92页（习题册）第12题；教材核对：本版电子正文第158页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:413",
+    "effectiveContentHash": "f10dcea0217f2c81aeec64e1f02c72286544b3b50270d574c9d6a5cd7e9d4a29",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "邪正斗争说明发生、虚实变化和转归，并非阴阳转化或格拒的专属说明。",
+    "kind": "多选",
+    "knowledge": "第二节 基本病机",
+    "localID": 413,
+    "medicallyReviewed": false,
+    "options": [
+      "阴阳转化的机制",
+      "转归预后的机制",
+      "虚实变化的机制",
+      "疾病发生的机制",
+      "阴阳格拒的机制"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "邪正盛衰可以说明疾病（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第104/105页（习题册）第13题；教材核对：本版电子正文第160页·第二节 基本病机。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:360",
+    "effectiveContentHash": "72ad3a677998062b3c4bcf99e7d4f73cfb994fc81a2a1159fefc78afb0309787",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "病情刚有好转但余邪未尽，恢复期受饮食等因素触发再现，属于少愈即复发。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 360,
+    "medicallyReviewed": false,
+    "options": [
+      "疾病少愈即复发",
+      "休止与复发交替",
+      "过时而发病",
+      "急发与缓解交替",
+      "重感外邪致复发"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "外感疾病的恢复期，若因饮食不慎致疾病复发者，此复发的类型为（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第93页（习题册）第13题；教材核对：本版电子正文第158页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:414",
+    "effectiveContentHash": "2b544b38ed41a593efa10be43054f38a2e87bf130899982df5ae9e154cbc67e4",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "阴不足，凉润与宁静下降，阴不制阳可导致相对偏盛、虚热和虚性兴奋。",
+    "kind": "多选",
+    "knowledge": "第二节 基本病机",
+    "localID": 414,
+    "medicallyReviewed": false,
+    "options": [
+      "阴气不足",
+      "凉润、宁静功能减退",
+      "阳气相对亢盛",
+      "虚热证",
+      "功能虚性亢奋"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列属于阴偏衰病机特点的有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第105页（习题册）第17题；教材核对：本版电子正文第163页·第二节 基本病机。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:361",
+    "effectiveContentHash": "40f87910055d2dc9e69702236d00cc568df8efd405ee9fd69990cc9f950f44e1",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "原析将体质和精神状态的影响落在正气的盛衰，而非先天禀赋或病邪的性质本身。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 361,
+    "medicallyReviewed": false,
+    "options": [
+      "正气盛衰",
+      "禀赋强弱",
+      "感邪性质",
+      "感邪轻重",
+      "受邪部位"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "体质因素与精神状态主要能影响人体的（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第93页（习题册）第14题；教材核对：本版电子正文第156–157页·第一节 发病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:415",
+    "effectiveContentHash": "001489063a5f951e75e6463ecaffd077a0c56b96124f40bcd8b12d773a22c664",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "液失可致阳脱，亦可因正气虚衰、长期耗散或阴阳互损；寒湿伤表主要影响卫阳。",
+    "kind": "多选",
+    "knowledge": "第二节 基本病机",
+    "localID": 415,
+    "medicallyReviewed": false,
+    "options": [
+      "过用汗法或汗出过多",
+      "邪盛正衰，正不敌邪",
+      "亡阴",
+      "寒湿伤表",
+      "慢性消耗疾病，长期大量耗散阳气"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "形成亡阳的因素有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第105/106页（习题册）第18题；教材核对：本版电子正文第165页·第二节 基本病机。",
+    "textbook": "中医基础理论"
+  }
+]

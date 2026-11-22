@@ -1,0 +1,77 @@
+{
+  "53": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures se trouvent dans la loge antérieure de la jambe ?",
+    "options": [
+      "Muscle tibial antérieur",
+      "Muscle long extenseur de l’hallux",
+      "Muscle long extenseur des orteils",
+      "Muscle long fibulaire",
+      "Nerf fibulaire profond"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 39, 53, 140 et 196 de l’édition électronique, ISBN 9787524700302) : Les muscles tibial antérieur, long extenseur de l’hallux et long extenseur des orteils appartiennent à la loge antérieure. Le nerf fibulaire profond y descend avec l’artère tibiale antérieure. Le muscle long fibulaire appartient à la loge latérale.",
+    "references": [
+      "https://academie-medecine.fr/le-dictionnaire/index.php?q=nerf+fibulaire+profond"
+    ]
+  },
+  "201": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur le pharynx est inexact ?",
+    "options": [
+      "Il s’étend de la base du crâne à l’aditus laryngé",
+      "Sa paroi antérieure est incomplète",
+      "Il se divise en nasopharynx, oropharynx et laryngopharynx",
+      "Il communique avec la trachée par l’intermédiaire du larynx",
+      "Il constitue un passage commun pour l’air et les aliments"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 75 de l’édition électronique, ISBN 9787524700302) : Le pharynx s’étend de la base du crâne jusqu’au niveau du bord inférieur du corps de C6, où il se poursuit par l’œsophage. L’aditus laryngé n’est que l’ouverture qui relie le laryngopharynx à la cavité du larynx.",
+    "references": [
+      "https://pepite-depot.univ-lille.fr/LIBRE/Th_Chirdent/2017/2017LIL2C058.pdf"
+    ]
+  },
+  "215": {
+    "prompt": "D’après la 6e édition chinoise du manuel, à quelle distance se trouve le troisième rétrécissement de l’œsophage ?",
+    "options": [
+      "À 25 cm des incisives centrales",
+      "À 40 cm des incisives centrales",
+      "À 40 cm de l’isthme du gosier",
+      "À 45 cm des incisives centrales",
+      "À 45 cm de l’isthme du gosier"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 76 de l’édition électronique, ISBN 9787524700302) : Le troisième rétrécissement correspond au passage dans le hiatus œsophagien du diaphragme, au niveau du corps de T10, à environ 40 cm des incisives centrales.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "222": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur l’appareil respiratoire est inexact ?",
+    "options": [
+      "L’appareil respiratoire comprend les poumons et les voies respiratoires extrapulmonaires",
+      "Le nez, le pharynx et le larynx constituent les voies respiratoires supérieures",
+      "La trachée et les bronches de tous ordres constituent les voies respiratoires inférieures",
+      "Les voies respiratoires extrapulmonaires comprennent seulement le nez, le pharynx, le larynx et la trachée, sans les bronches principales",
+      "Parmi les structures qui composent les poumons figurent les bronches intrapulmonaires de tous ordres et les alvéoles pulmonaires"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 88 de l’édition électronique, ISBN 9787524700302) : Selon la classification du manuel, les voies respiratoires extrapulmonaires comprennent le nez, le pharynx, le larynx, la trachée et les bronches principales. La liste qui ne retient que les quatre premières structures est donc incomplète.",
+    "references": [
+      "https://anatomie-fmpm.uca.ma/wp-content/uploads/2020/08/POUMONS-ET-PLEVRES.pdf"
+    ]
+  }
+}

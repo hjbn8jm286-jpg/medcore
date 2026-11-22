@@ -1,0 +1,468 @@
+{
+  "258": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "睾丸是男性生殖腺，前列腺等是附属腺。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "男性生殖腺"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 258
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "262": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "射精管由输精管壶腹末端、精囊排泄管汇成，经前列腺开口于尿道前列腺部。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "射精管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 262
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "263": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "精索连于睾丸上端与腹股沟管腹环，包含输精管等；非由附睾尾起始（输精管由附睾尾续）。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "精索"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 263
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "268": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "成年女性膀胱空虚时，子宫通常呈前倾前屈位；膀胱与直肠充盈可影响子宫的位置。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "子宫"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 268
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    },
+    "prompt": {
+      "raw": "成人子宫的正常位置是( )",
+      "effective": "成年女性膀胱空虚时，子宫的正常位置通常是？"
+    }
+  },
+  "269": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "阴茎是男性外生殖器；其余选项目标属于内生殖器。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "男性内生殖器"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 269
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "266": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "本版教材称输卵管结扎通常在峡部进行；峡部较细、较短且壁较厚。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "输卵管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 266
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    },
+    "prompt": {
+      "raw": "输卵管结扎术的最佳部位在( )",
+      "effective": "按本版教材，输卵管结扎多在输卵管的哪个部位进行？"
+    }
+  },
+  "250": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "前列腺为不成对的实质性器官，前列腺底邻接膀胱颈，有尿道和射精管通行。男性生殖腺为睾丸。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "前列腺"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 250
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "options": {
+      "raw": [
+        "为男性生殖腺",
+        "与膀胱底相邻",
+        "左右各一",
+        "能分泌雄激素",
+        "有尿道和射精管穿过"
+      ],
+      "effective": [
+        "为男性生殖腺",
+        "前列腺底紧邻尿生殖膈",
+        "左右各一",
+        "能分泌雄激素",
+        "有尿道和射精管穿过"
+      ]
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "265": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 1
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "内向外依次为子宫部、峡部、壶腹部、漏斗部；伞不是第五部。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "输卵管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 265
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "267": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "后缘有血管、神经、淋巴管出入；睾丸属于内生殖器。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "睾丸"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 267
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "286": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "A/B/C/D均为精索内容物，E射精管另经前列腺。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "精索"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 286
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "287": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "四对韧带及盆底肌均参与固定，另有周围结缔组织。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "子宫"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 287
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "288": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 4
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "A/B/C/D为四部分，伞是漏斗口边缘突起。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "输卵管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 288
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "289": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "子宫阔韧带连接盆侧壁、盆底并限制子宫侧移；主韧带固定宫颈以防下垂，圆韧带维持前倾，骶韧带协助维持前屈。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "子宫韧带"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 289
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "options": {
+      "raw": [
+        "子宫阔韧带由覆盖子宫前后面的腹膜构成",
+        "子宫圆韧带限制子宫向两侧移位",
+        "子宫主韧带防止子宫向下脱垂",
+        "子宫骶韧带维持子宫前屈位",
+        "盆底肌对子宫有承托和固定作用"
+      ],
+      "effective": [
+        "子宫阔韧带从子宫侧缘连到盆侧壁和盆底，其内侧移行为覆盖子宫前、后面的脏腹膜",
+        "子宫圆韧带限制子宫向两侧移位",
+        "子宫主韧带防止子宫向下脱垂",
+        "子宫骶韧带维持子宫前屈位",
+        "盆底肌对子宫有承托和固定作用"
+      ]
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  }
+}

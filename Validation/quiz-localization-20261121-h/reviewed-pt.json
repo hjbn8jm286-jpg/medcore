@@ -1,0 +1,64 @@
+{
+  "251": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, a que corresponde o istmo do útero?",
+    "options": [
+      "À junção entre o fundo e o corpo do útero",
+      "À junção entre o corpo e o colo do útero",
+      "À junção entre o colo do útero e a vagina",
+      "À junção entre as porções supravaginal e vaginal do colo do útero",
+      "Ao local habitual de ligadura na esterilização feminina"
+    ],
+    "answer": 1,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 110 da edição eletrônica, ISBN 9787524700302): o istmo do útero é a região ligeiramente estreitada na junção do corpo com o colo. Não deve ser confundido com o istmo da tuba uterina, onde o manual situa habitualmente a ligadura tubária.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  },
+  "254": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual é o principal ligamento que fixa o colo do útero e impede seu descenso?",
+    "options": [
+      "Ligamento largo do útero",
+      "Ligamento uterossacro",
+      "Ligamento cardinal",
+      "Ligamento redondo do útero",
+      "Todos os ligamentos acima"
+    ],
+    "answer": 2,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 112 da edição eletrônica, ISBN 9787524700302): o ligamento cardinal liga as laterais do colo do útero às paredes laterais da pelve. O manual atribui a ele, principalmente, a fixação do colo e a prevenção da descida do útero.",
+    "references": [
+      "https://portal.unila.edu.br/institutos/ilacvn/processo_464520252_compressed.pdf"
+    ]
+  },
+  "257": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual estrutura é descrito como a relação anatômica posterior do útero?",
+    "options": [
+      "Sacro",
+      "Vagina",
+      "Cólon sigmoide",
+      "Ovário",
+      "Reto"
+    ],
+    "answer": 4,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 112 da edição eletrônica, ISBN 9787524700302): o útero fica entre a bexiga, à frente, e o reto, atrás. O trecho identifica o reto como a relação posterior do útero.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf",
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-digestorio/"
+    ]
+  },
+  "259": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual ligamento tem como principal função manter a anteversão do útero?",
+    "options": [
+      "Ligamento redondo do útero",
+      "Ligamento largo do útero",
+      "Ligamento cardinal",
+      "Ligamento uterossacro",
+      "Ligamento suspensor do ovário"
+    ],
+    "answer": 0,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 112 da edição eletrônica, ISBN 9787524700302): o ligamento redondo mantém principalmente a anteversão, ou seja, a inclinação de todo o útero para a frente em relação à vagina. A anteflexão é a flexão do corpo uterino para a frente em relação ao colo; o ligamento uterossacro ajuda a mantê-la em conjunto com o ligamento redondo.",
+    "references": [
+      "https://portal.unila.edu.br/institutos/ilacvn/processo_464520252_compressed.pdf",
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  }
+}

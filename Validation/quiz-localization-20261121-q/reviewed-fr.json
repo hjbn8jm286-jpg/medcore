@@ -1,0 +1,92 @@
+{
+  "208": {
+    "prompt": "D’après la 6e édition chinoise du manuel, où se situe le récessus piriforme ?",
+    "options": [
+      "Nasopharynx",
+      "Oropharynx",
+      "Laryngopharynx",
+      "Cavité laryngée",
+      "Cavité nasale"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 75 de l’édition électronique, ISBN 9787524700302) : Le récessus piriforme se trouve dans le laryngopharynx, de part et d’autre de l’entrée du larynx, et non dans la cavité laryngée.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "216": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures font partie des glandes digestives ?",
+    "options": [
+      "Foie, pancréas, rate et glandes salivaires majeures",
+      "Foie, pancréas et vésicule biliaire",
+      "Foie, pancréas et tonsille palatine",
+      "Foie, pancréas, rate et petites glandes de la paroi du tube digestif",
+      "Foie, pancréas, glandes salivaires majeures et petites glandes de la paroi du tube digestif"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 69 de l’édition électronique, ISBN 9787524700302) : Les glandes digestives comprennent les grandes glandes (glandes salivaires majeures, foie et pancréas) et les petites glandes de la paroi du tube digestif. La vésicule biliaire stocke la bile ; ce n’est pas une glande digestive.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "218": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel segment intestinal est dépourvu de bandelettes coliques ?",
+    "options": [
+      "Cæcum",
+      "Côlon transverse",
+      "Côlon descendant",
+      "Côlon sigmoïde",
+      "Rectum"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 79 et 81 de l’édition électronique, ISBN 9787524700302) : Le cæcum et les différents segments du côlon possèdent des bandelettes coliques (tænias). Le rectum ne présente pas de bandelettes coliques typiques.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "221": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle est la définition du vestibule du larynx ?",
+    "options": [
+      "Partie comprise entre l’aditus laryngé et le plan de la fente vestibulaire",
+      "Partie de la cavité laryngée située sous la fente glottique",
+      "Partie de la cavité laryngée située sous la fente vestibulaire",
+      "Partie comprise entre la fente vestibulaire et la fente glottique",
+      "Partie formée par les prolongements latéraux de l’étage moyen de la cavité laryngée"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 92 de l’édition électronique, ISBN 9787524700302) : Le vestibule s’étend de l’aditus laryngé jusqu’au plan de la fente vestibulaire. La région comprise entre les fentes vestibulaire et glottique correspond à l’étage moyen de la cavité laryngée.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?page=2&q=canalicule+du+vestibule"
+    ]
+  },
+  "227": {
+    "prompt": "D’après la 6e édition chinoise du manuel, à quelle côte la limite inférieure du poumon croise-t-elle la ligne axillaire moyenne ?",
+    "options": [
+      "5e côte",
+      "6e côte",
+      "7e côte",
+      "8e côte",
+      "10e côte"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 96 de l’édition électronique, ISBN 9787524700302) : La projection de la limite inférieure du poumon croise la ligne axillaire moyenne au niveau de la 8e côte. Sur cette même ligne, la limite inférieure de la plèvre se trouve plus bas.",
+    "references": [
+      "https://anatomie-fmpm.uca.ma/wp-content/uploads/2020/08/POUMONS-ET-PLEVRES.pdf"
+    ]
+  }
+}

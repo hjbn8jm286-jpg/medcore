@@ -1,0 +1,143 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "fixture": [
+    {
+      "difficulty": 3,
+      "prompt": "关于肾实质的描述,错误的是( )",
+      "textbook": "人体解剖学 · 第一节 运动系统",
+      "kind": "单选",
+      "chapter": "        内脏学复习     ",
+      "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 58",
+      "knowledge": "外部复习题",
+      "answerIndices": [
+        3
+      ],
+      "options": [
+        "分为肾皮质和肾髓质两部分",
+        "皮质位于浅层,由肾小体和肾小管构成",
+        "髓质位于深部,由15~20个肾锥体组成",
+        "肾锥体的尖朝向皮质,称为肾乳头",
+        "皮质伸入肾锥体之间的称为肾柱"
+      ],
+      "answer": 3,
+      "explanation": "原文件未提供解析。",
+      "localID": 247,
+      "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+      "developmentOnly": false,
+      "medicallyReviewed": false
+    },
+    {
+      "difficulty": 3,
+      "prompt": "关于膀胱三角的描述,错误的是( )",
+      "textbook": "人体解剖学 · 第一节 运动系统",
+      "kind": "单选",
+      "chapter": "        内脏学复习     ",
+      "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 60",
+      "knowledge": "外部复习题",
+      "answerIndices": [
+        4
+      ],
+      "options": [
+        "是膀胱肿瘤、结核好发部位",
+        "在膀胱底的内面",
+        "缺少黏膜下层",
+        "位于两输尿管口与尿道内口连线之间",
+        "黏膜与肌层疏松相连"
+      ],
+      "answer": 4,
+      "explanation": "原文件未提供解析。",
+      "localID": 249,
+      "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+      "developmentOnly": false,
+      "medicallyReviewed": false
+    },
+    {
+      "difficulty": 3,
+      "prompt": "男性膀胱后面毗邻的器官有( )",
+      "textbook": "人体解剖学 · 第一节 运动系统",
+      "kind": "多选",
+      "chapter": "        内脏学复习     ",
+      "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 16",
+      "knowledge": "外部复习题",
+      "answerIndices": [
+        0,
+        1,
+        3
+      ],
+      "options": [
+        "输精管末端",
+        "精囊腺",
+        "前列腺",
+        "直肠",
+        "输尿管"
+      ],
+      "answer": 0,
+      "explanation": "原文件未提供解析。",
+      "localID": 285,
+      "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+      "developmentOnly": false,
+      "medicallyReviewed": false
+    }
+  ],
+  "decisions": {
+    "247": {
+      "status": "ready",
+      "originalExplanationMissing": true,
+      "visibleScope": "按邵水金《人体解剖学》第六版",
+      "evidence": [
+        {
+          "page": 99,
+          "anchor": "肾锥体的底朝向皮质，尖端伸向肾窦",
+          "paragraphHash": "982a21f9a97a0be1d2a6e33d2848bfbf405eafca548b3b9cc737581ffb77b015"
+        }
+      ],
+      "cautions": [
+        "保留求错误项；D不改成正确方向，不增补提示性限定。",
+        "C的15～20是所用教材数值；B原说由肾小体、肾小管构成，解析按教材写主要由。",
+        "解析不写每一锥体尖端即一个乳头；本版2～3个锥体尖端合成1个乳头。"
+      ]
+    },
+    "249": {
+      "status": "ready",
+      "originalExplanationMissing": true,
+      "visibleScope": "按邵水金《人体解剖学》第六版",
+      "evidence": [
+        {
+          "page": 103,
+          "anchor": "此区缺少黏膜下组织，黏膜直接与肌层紧密结合",
+          "paragraphHash": "c0bfc8befd0f4b568df751cc14d4a41e7e8db650e43ea589a05e2c049827af2c"
+        }
+      ],
+      "cautions": [
+        "保留求错误项；E必须仍为松散连接。",
+        "A教材客观陈述该区域为肿瘤及结核好发部位，应归因教材，不作现代临床发病率或诊疗承诺，也不额外在选项加入炎症。",
+        "B用膀胱底的内面，不译为膀胱底部/下部；C按原题使用黏膜下层（教材为黏膜下组织）；D忠实保留两输尿管口与尿道内口构成三角区域的范围，不把连线写成单线，也不要提前透露E。"
+      ]
+    },
+    "285": {
+      "status": "hold",
+      "originalExplanationMissing": true,
+      "evidence": [
+        {
+          "page": 102,
+          "anchor": "膀胱底后方，男性有精囊、输精管壶腹和直肠",
+          "paragraphHash": "42caba8d703fc3cf401cc61f36fa961071dcff7411e3d6dadff9bc5a7139beef"
+        },
+        {
+          "page": 101,
+          "anchor": "男性输尿管沿骨盆",
+          "paragraphHash": "863cf152d37f1243f52890b88b1860860ba44858f5f66c2911484263e452d3ee"
+        },
+        {
+          "page": 106,
+          "anchor": "经输尿管末端前上方至膀胱底的后面",
+          "paragraphHash": "21e370b7a282c8da98d323e295c7fb0a1915ab405ce7752e538814fe36124052"
+        }
+      ],
+      "cautions": [
+        "A原为输精管末端，教材精确为壶腹；C在膀胱颈下方；A/B/D符合p102列项。",
+        "E末端经底部进入，因此泛指后面毗邻不完全排除E，不能认定原键明确无歧义。题源应先明确「按本版列举，不包括穿入壁的结构」，或调整E选项。"
+      ]
+    }
+  }
+}

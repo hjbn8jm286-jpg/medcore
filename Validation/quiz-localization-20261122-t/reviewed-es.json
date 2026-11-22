@@ -1,0 +1,121 @@
+{
+  "66": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmaciones sobre los compartimentos y movimientos de la articulación temporomandibular son correctas cuando su disco articular está intacto?",
+    "options": [
+      "El disco articular divide la cavidad articular en un compartimento superior y otro inferior",
+      "El disco articular intacto mantiene los dos compartimentos en comunicación directa en todo momento",
+      "Al abrir mucho la boca, el disco articular y la cabeza de la mandíbula pueden deslizarse juntos hacia delante",
+      "El compartimento superior permite principalmente el deslizamiento entre el disco articular y el hueso temporal",
+      "El compartimento inferior permite principalmente la rotación entre la cabeza de la mandíbula y el disco articular"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 37–38): El disco intacto separa los dos compartimentos, que no se comunican directamente. El disco y la cabeza mandibular pueden deslizarse juntos hacia delante al abrir mucho la boca. El deslizamiento respecto al temporal se produce principalmente por encima del disco, y la rotación de la cabeza mandibular respecto al disco, principalmente por debajo.",
+    "references": [
+      "https://anatomy.facmed.unam.mx/wp-content/uploads/2021/08/Lista-de-estructuras-a-identificar-Anatom%C3%ADa-UT1-2022-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "69": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmaciones sobre la articulación del hombro son correctas?",
+    "options": [
+      "Está formada por la cabeza del húmero y la cavidad glenoidea de la escápula",
+      "El tendón de la cabeza corta del bíceps braquial pasa por dentro de la cápsula articular",
+      "La cápsula articular es gruesa y resistente y no está reforzada por fibras tendinosas",
+      "La luxación anteroinferior es la más frecuente",
+      "Es una de las articulaciones más móviles del cuerpo humano"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 29): La cabeza humeral se articula con la cavidad glenoidea. La cápsula es delgada y laxa, y está reforzada por tendones. Por dentro de la cápsula pasa el tendón de la cabeza larga del bíceps, no el de la corta. La cavidad poco profunda y la cabeza grande permiten gran movilidad. El menor refuerzo anteroinferior favorece la luxación en esa dirección.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2021/01/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-UT2-2021-0-1.pdf",
+      "https://anatomy.ttuhscep.edu/musculoskeletal_system/joints_upper.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ]
+  },
+  "213": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué combinación de ubicación y distancia corresponde al segundo estrechamiento del esófago?",
+    "options": [
+      "En la unión faringoesofágica, a unos 15 cm de los incisivos centrales",
+      "En el hiato esofágico del diafragma, a unos 40 cm de los incisivos centrales",
+      "En el cruce con el bronquio principal derecho, a unos 25 cm de los incisivos centrales",
+      "En el cruce con el bronquio principal izquierdo, a la altura del espacio entre los cuerpos de la cuarta y quinta vértebras torácicas, a unos 25 cm de los incisivos centrales",
+      "En el cruce con el bronquio principal izquierdo, a la altura del cuerpo de la décima vértebra torácica, a unos 40 cm de los incisivos centrales"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 76): Esta edición sitúa el segundo estrechamiento en el cruce con el bronquio principal izquierdo, entre los cuerpos vertebrales de T4 y T5 y a unos 25 cm de los incisivos centrales.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/01/Perfil-de-referencia-Anatomi%CC%81a-Bloque-4-2025-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "217": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el yeyuno y el íleon es incorrecta?",
+    "options": [
+      "El yeyuno tiene mayor calibre y una pared más gruesa",
+      "Los pliegues circulares de la mucosa ileal son altos y están muy juntos",
+      "En la mucosa del yeyuno hay folículos linfoides solitarios dispersos",
+      "El íleon se localiza principalmente en las regiones umbilical e inguinal derecha",
+      "El yeyuno se localiza principalmente en las regiones lateral izquierda del abdomen y umbilical"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 78–79): Los pliegues circulares son altos y están muy juntos en el yeyuno; en el íleon son más bajos y están más separados. En el íleon son frecuentes los folículos linfoides agregados.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/01/Perfil-de-referencia-Anatomi%CC%81a-Bloque-4-2025-0.pdf",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "228": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre los pulmones es incorrecta?",
+    "options": [
+      "Los pulmones se sitúan a ambos lados del mediastino",
+      "El vértice pulmonar sobresale 2–3 cm por encima del segmento medial de la clavícula",
+      "La base pulmonar es roma y redondeada y está en contacto con el diafragma",
+      "La mitad inferior del borde anterior del pulmón izquierdo presenta una incisura cardíaca",
+      "El pulmón derecho es más ancho y corto, y el izquierdo, más estrecho y largo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 94): La parte roma y redondeada es el vértice, no la base. La base pulmonar es la cara diafragmática cóncava y está en contacto con el diafragma.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf",
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/sup_med_tables.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "237": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre la tráquea y los bronquios principales es incorrecta?",
+    "options": [
+      "El bronquio principal derecho es más ancho y corto",
+      "El bronquio principal izquierdo es más vertical",
+      "La pared posterior de la tráquea carece de cartílago traqueal y está formada por tejido conjuntivo y músculo liso",
+      "Los cartílagos traqueales en forma de C sostienen la tráquea",
+      "El esófago está detrás de la tráquea y la glándula tiroides se sitúa a ambos lados de su porción superior"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 93–94): El bronquio principal derecho es más ancho, más corto y más vertical; el izquierdo es más estrecho, más largo y más horizontal.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf",
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/sup_med_tables.html"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  }
+}

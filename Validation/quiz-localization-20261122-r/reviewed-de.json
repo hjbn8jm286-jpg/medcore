@@ -1,0 +1,114 @@
+{
+  "197": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo kommen Tänien, Haustren und Appendices epiploicae vor?",
+    "options": [
+      "Auf der gesamten Länge des Dickdarms",
+      "Im Rektum",
+      "In der Appendix vermiformis",
+      "Im Ileum",
+      "Im Kolon und im Zäkum"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 79: Die drei äußeren Merkmale kommen gemeinsam im Zäkum und im Kolon vor, nicht in sämtlichen Abschnitten des Dickdarms.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/UntbauchUebersicht04.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "199": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wie weit ist die erste Ösophagusenge von den mittleren Schneidezähnen entfernt?",
+    "options": [
+      "5 cm",
+      "8 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 76: Die erste Engstelle liegt am Übergang vom Pharynx zum Ösophagus auf Höhe des Unterrands des sechsten Halswirbelkörpers, etwa 15 cm von den mittleren Schneidezähnen entfernt.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "202": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welches Organ gehört nach der Einteilung des Lehrbuchs nicht zum unteren Verdauungstrakt?",
+    "options": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Zäkum",
+      "Kolon"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 69: In dieser Einteilung reicht der obere Verdauungstrakt von der Mundhöhle bis zum Ende des Duodenums, der untere vom Jejunum bis zum Anus. Das Duodenum gehört also zum Dünndarm, aber hier nicht zum unteren Verdauungstrakt.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "209": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Auf welcher Höhe liegt die obere Lebergrenze in der rechten Medioklavikularlinie?",
+    "options": [
+      "4. Interkostalraum",
+      "5. Interkostalraum",
+      "4. Rippe",
+      "5. Rippe",
+      "6. Rippe"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 83: Nach dieser Auflage liegt die obere Lebergrenze in der rechten Medioklavikularlinie auf Höhe der 5. Rippe. In der linken Medioklavikularlinie liegt sie dagegen im 5. Interkostalraum.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxLinien01.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "226": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo liegt der Ventriculus laryngis?",
+    "options": [
+      "Zwischen den beiden Taschenfalten",
+      "Zwischen den beiden Stimmfalten",
+      "Im Kehlkopfvorhof",
+      "In der infraglottischen Höhle",
+      "Zwischen Taschenfalte und Stimmfalte, im seitlichen Teil des mittleren Abschnitts der Kehlkopfhöhle"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 92: Der Ventriculus laryngis ist eine seitliche Aussackung des mittleren Abschnitts der Kehlkopfhöhle. Er liegt zwischen Taschenfalte und Stimmfalte derselben Seite.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "230": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussage über das Mediastinum ist richtig?",
+    "options": [
+      "Es liegt in der Peritonealhöhle",
+      "Die Fascia endoabdominalis begrenzt es nach unten",
+      "Es enthält Herz und Lungen",
+      "Es wird beidseits von der Mediastinalpleura begrenzt",
+      "Es wird beidseits von der Fascia endothoracica begrenzt"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 97: Das Mediastinum liegt zwischen rechter und linker Mediastinalpleura. Nach unten begrenzt es das Zwerchfell; die Lungen zählen nicht zum Inhalt des Mediastinums.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxLunge01.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+# Reviewed question localization candidate — follow-up
+Staged only. The installed app, public database, grading keys, and the production resource remain unchanged. This candidate supersedes the earlier same-day candidate for a future authorized build; it retains all 46 earlier rows, adds 4 Arabic rows and totals 50 rows.
+
+- Exact Classic Anatomy question IDs 241, 244, 246, 248. All four Arabic stems explicitly say to answer according to the sixth edition of Human Anatomy. This is a visible scope cue, not a hint to the answer. The original option order and keys A/A/D/D are preserved.
+- Verified 5 unique existing paragraph targets in the locally pinned textbook: 99 (two anchors) / 102 (electronic page) / 101 / 99, respectively, including full paragraph hashes. New explanations are explicitly labeled as supplemental, since the source has no explanation.
+- Sources in the new rows are Arabic terminology references; only local sixth edition text supports the specific key, laterality, and relative length. No claim of universal laterality, renal pedicle length, or a clinical distribution of stones.
+- Run `python3 stage.py` and `python3 run-resolver-check.py` in this folder with the original app resource, previous stage, and public data intact. Actual Swift resolver: 15 candidate-addition rows and 73 exact field lookups with wrong edition, wrong key, duplicate and Simplified Chinese gates. This is not signed-bundle or GUI coverage.
+- Deploy only the candidate resource, never the review inputs or public fixture. Follow previous stage release steps, including confirming the rendered Arabic edition cue before answering and localized rationale after answering, inspecting RTL and verifying actual linked locations.

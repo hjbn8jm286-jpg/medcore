@@ -1,0 +1,66 @@
+{
+  "251": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Was ist der Isthmus uteri?",
+    "options": [
+      "Übergang vom Gebärmutterfundus zum Gebärmutterkörper",
+      "Übergang vom Gebärmutterkörper zum Gebärmutterhals",
+      "Übergang vom Gebärmutterhals zur Scheide",
+      "Übergang vom supravaginalen zum vaginalen Abschnitt des Gebärmutterhalses",
+      "Häufige Unterbindungsstelle bei der operativen Sterilisation der Frau"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, elektronische S. 110: Der Isthmus uteri ist der etwas engere Übergang zwischen Gebärmutterkörper und Gebärmutterhals. Er ist nicht mit dem Isthmus des Eileiters zu verwechseln.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/BeckenWeiblGefaesse03.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus09.html"
+    ],
+    "answer": 1
+  },
+  "254": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welches Band ist hauptsächlich dafür zuständig, die normale Lage der Gebärmutter zu erhalten und ein Absinken des Gebärmutterhalses zu verhindern?",
+    "options": [
+      "Ligamentum latum uteri",
+      "Ligamentum sacrouterinum",
+      "Ligamentum cardinale uteri",
+      "Ligamentum teres uteri",
+      "Alle genannten Bänder"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, elektronische S. 112: Das Ligamentum cardinale uteri fixiert den Gebärmutterhals und verhindert dessen Absinken.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/BeckenWeiblGefaesse01.html"
+    ],
+    "answer": 2
+  },
+  "257": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Struktur grenzt an die Rückseite der Gebärmutter?",
+    "options": [
+      "Kreuzbein",
+      "Scheide",
+      "Colon sigmoideum",
+      "Eierstock",
+      "Rektum"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, elektronische S. 112: Die Gebärmutter liegt zwischen Harnblase und Rektum. An ihrer Rückseite grenzt sie an das Rektum.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus07.html"
+    ],
+    "answer": 4
+  },
+  "259": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welches Band hält die Gebärmutter hauptsächlich in Anteversion?",
+    "options": [
+      "Ligamentum teres uteri",
+      "Ligamentum latum uteri",
+      "Ligamentum cardinale uteri",
+      "Ligamentum sacrouterinum",
+      "Ligamentum suspensorium ovarii"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, elektronische S. 112: Das Ligamentum teres uteri erhält hauptsächlich die Anteversion. Das Ligamentum sacrouterinum trägt vor allem zur Erhaltung der Anteflexion bei. Die Anteflexion betrifft die Beugung des Gebärmutterkörpers gegenüber dem Gebärmutterhals und ist von der Anteversion zu unterscheiden.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus04.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus06.html"
+    ],
+    "answer": 0
+  }
+}

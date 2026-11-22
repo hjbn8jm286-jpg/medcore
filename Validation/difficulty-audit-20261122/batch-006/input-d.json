@@ -1,0 +1,384 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:279",
+    "effectiveContentHash": "693ff1c9625ebb080c84c3bc57a9b02bd79cce838dc5355cb100f94af43a0a05",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "体质是个体的身心特性，兼顾形态、生理功能和心理；不是仅指形体或遗传。",
+    "kind": "单选",
+    "knowledge": "第一节 体质的概念与构成要素",
+    "localID": 279,
+    "medicallyReviewed": false,
+    "options": [
+      "身体素质",
+      "心理素质",
+      "身心特性",
+      "遗传特质",
+      "形态结构"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "体质是指人体的",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第66页（习题册）原第1题；本版电子教材第122页·第一节 体质的概念与构成要素。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:287",
+    "effectiveContentHash": "320c15b30e99c72a423def9495ddcb903f999b07310464d5228573a581d566e9",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "饮食、劳逸、情志和地理环境均可后天影响体质。性别虽有先天基础，后天环境仍可进一步影响个体体质。",
+    "kind": "多选",
+    "knowledge": "第二节 体质的生理学基础与形成因素",
+    "localID": 287,
+    "medicallyReviewed": false,
+    "options": [
+      "性别",
+      "饮食",
+      "劳逸",
+      "情志",
+      "地理"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "影响体质形成的后天因素有",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第68页（习题册）原第1题；本版电子教材第126、127页·第二节 体质的生理学基础与形成因素。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:511",
+    "effectiveContentHash": "e5de0bdf5c57130c4d364e15f916d8db62cf2f9b92d9abf98ff537853c3c0286",
+    "subject": "中医基础理论",
+    "answer": -1,
+    "answerText": "在先天禀赋和后天获得的基础上所形成的形态结构、生理功能和心理状态方面相对稳定的个体化特征。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "2个来源因素，3个构成维度。",
+    "kind": "名词解释",
+    "knowledge": "第一节 体质的概念与构成要素",
+    "localID": 511,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "体质",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第48题（习题书第136页）；教材ISBN 9787524703235 本版电子正文第122页 · 第一节 体质的概念与构成要素",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:555",
+    "effectiveContentHash": "eeba8ba399d96584e214caa53e1de737b7518f810dc5633314e2a208ed74a290",
+    "subject": "中医基础理论",
+    "answer": -1,
+    "answerText": "形态结构；生理功能",
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "与题干已给出的心理特征合为三项。 教材依据：第122页，体质的构成。",
+    "kind": "填空",
+    "knowledge": "第一节 体质的概念与构成要素",
+    "localID": 555,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "体质的构成要素包括____、____和心理特征。",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第43题（习题册第145页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第122页：体质的构成",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:280",
+    "effectiveContentHash": "1b166c462008eea9c42ef266418ced9b49fb97d312e00270f487bdf68464e13f",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "阴阳平和质功能较为协调，自身调节和适应能力较强。偏阳质表现为兴奋、好动、偏热；偏阴质表现为抑制、喜静、偏寒。",
+    "kind": "单选",
+    "knowledge": "第三节 体质的分类",
+    "localID": 280,
+    "medicallyReviewed": false,
+    "options": [
+      "肥胖质",
+      "偏阳质",
+      "偏阴质",
+      "阴阳平和质",
+      "瘦小质"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "健康人的理想体质类型应是",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第66页（习题册）原第2题；本版电子教材第127、128页·第三节 体质的分类。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:288",
+    "effectiveContentHash": "e03cea38817b768f877dd2c8768d1ed9845bf83c88eff190745b24c2bd4f8870",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "偏阴质在性格和活动方面常见内向、喜静、少动。",
+    "kind": "多选",
+    "knowledge": "第三节 体质的分类",
+    "localID": 288,
+    "medicallyReviewed": false,
+    "options": [
+      "形体偏瘦",
+      "性格内向",
+      "喜静少动",
+      "急躁易怒",
+      "精力旺盛"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列属于“偏阴质”特征的有",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第69页（习题册）原第4题；本版电子教材第128页·第三节 体质的分类。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:281",
+    "effectiveContentHash": "478655cb2a50dd685c3fea93fbc1f52c857600763c7b097184bd4a8a48edcdb1",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "长期偏嗜肥甘厚味，容易助湿生痰，促成痰湿体质。",
+    "kind": "单选",
+    "knowledge": "第二节 体质的生理学基础与形成因素",
+    "localID": 281,
+    "medicallyReviewed": false,
+    "options": [
+      "火旺体质",
+      "痰湿体质",
+      "气虚体质",
+      "肝郁体质",
+      "血瘀体质"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "嗜食肥甘厚味，易形成",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第66页（习题册）原第3题；本版电子教材第126页·第二节 体质的生理学基础与形成因素。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:289",
+    "effectiveContentHash": "7aee9f445642ecba71e483400902c029878fd1ff55e72302f6ce5197ed97daf2",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "阴虚之体宜甘润生津，忌肥腻厚味及辛辣燥烈。",
+    "kind": "多选",
+    "knowledge": "第四节 体质学说的应用",
+    "localID": 289,
+    "medicallyReviewed": false,
+    "options": [
+      "肥甘之品",
+      "辛辣之品",
+      "甘润生津之品",
+      "燥热之品",
+      "苦寒之品"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "阴虚之体养生时应慎用",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第69页（习题册）原第5题；本版电子教材第132页·第四节 体质学说的应用。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:282",
+    "effectiveContentHash": "3e8340f4fd5bd3a1bc1757ae49253035010115a1551d0d2a44cc4e85a23c6e7e",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "先天禀赋构成体质基础，使体质具有相对稳定性；后天因素仍可使体质产生动态变化。",
+    "kind": "单选",
+    "knowledge": "第一节 体质的概念与构成要素",
+    "localID": 282,
+    "medicallyReviewed": false,
+    "options": [
+      "可变性",
+      "连续性",
+      "复杂性",
+      "普遍性",
+      "稳定性"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "先天禀赋决定着体质的相对",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第67页（习题册）原第4题；本版电子教材第123、125页·第一节 体质的概念与构成要素。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:283",
+    "effectiveContentHash": "ce8d10c4422707a9f8283440f67f9b7501e31492f82dea4578aefc939c488a4e",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "本节引朱丹溪之说，概括肥人多湿、瘦人多火。",
+    "kind": "单选",
+    "knowledge": "第一节 体质的概念与构成要素",
+    "localID": 283,
+    "medicallyReviewed": false,
+    "options": [
+      "肥人多火",
+      "肥人多郁",
+      "肥人多寒",
+      "肥人多湿",
+      "肥人多热"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "朱丹溪提出体型与发病的观点是",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第67页（习题册）原第6题；本版电子教材第123页·第一节 体质的概念与构成要素。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:284",
+    "effectiveContentHash": "89b9bf6c02801e21e630032b9ffe3ca0946612bc0df70f28dcf4ef421393ad17",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "教材概括先天遗传性、形神一体性、相对稳定性、动态可变性，并指出可据体质预测某些疾病倾向。",
+    "kind": "单选",
+    "knowledge": "第一节 体质的概念与构成要素",
+    "localID": 284,
+    "medicallyReviewed": false,
+    "options": [
+      "先天遗传性",
+      "形神一体性",
+      "相对稳定性",
+      "不可预测性",
+      "动态可变性"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列哪项不属于体质的特点",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第67页（习题册）原第7题；本版电子教材第123、122、130页·第一节 体质的概念与构成要素。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:285",
+    "effectiveContentHash": "ca14c3c1a7e4a6c3e2fb61938343bff3e26965d77113858269206e7d6d0633bb",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "教材将小儿概括为稚阴稚阳，气血脏腑尚未充足。",
+    "kind": "单选",
+    "knowledge": "第二节 体质的生理学基础与形成因素",
+    "localID": 285,
+    "medicallyReviewed": false,
+    "options": [
+      "气血郁滞",
+      "代谢缓慢",
+      "稚阴稚阳",
+      "脏腑衰退",
+      "阴阳失调"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "小儿的体质特点是",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第67页（习题册）原第8题；本版电子教材第126页·第二节 体质的生理学基础与形成因素。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:286",
+    "effectiveContentHash": "9b6bc2dc636e58302d3aac4a34a726eef9cfc801e836036b10b8f95ee73f9ff0",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "素体津亏、血虚者，感邪后容易从燥化。原题“血耗”对应教材所说“血虚”。",
+    "kind": "单选",
+    "knowledge": "第四节 体质学说的应用",
+    "localID": 286,
+    "medicallyReviewed": false,
+    "options": [
+      "寒化",
+      "实化",
+      "虚化",
+      "湿化",
+      "燥化"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "素体津亏血耗者，易致邪从",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第68页（习题册）原第10题；本版电子教材第131页·第四节 体质学说的应用。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:528",
+    "effectiveContentHash": "d82cdbc750280911bc9694ca934e68f0827fc6cf3aca9aaa844ee2c4c5a39412",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第六章 体质",
+    "developmentOnly": false,
+    "explanation": "长期偏嗜辛辣可化火灼津；教材所用完整术语为阴虚火旺体质。",
+    "kind": "单选",
+    "knowledge": "第二节 体质的生理学基础与形成因素",
+    "localID": 528,
+    "medicallyReviewed": false,
+    "options": [
+      "阴虚火旺体质",
+      "痰湿体质",
+      "心气虚体质",
+      "脾气虚体质",
+      "肝郁体质"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "按本版教材，长期偏嗜辛辣食物，易形成哪种体质？",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第13题（习题册第143页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第126页：火旺体质",
+    "textbook": "中医基础理论"
+  }
+]

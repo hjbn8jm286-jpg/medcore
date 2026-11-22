@@ -1,0 +1,106 @@
+{
+  "280": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais partes pertencem à pleura parietal?",
+    "options": [
+      "Pleura pulmonar",
+      "Pleura diafragmática",
+      "Pleura costal",
+      "Pleura mediastinal",
+      "Cúpula da pleura"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 95–96 da edição eletrônica, ISBN 9787524700302): A pleura parietal compreende as partes diafragmática, costal e mediastinal e a cúpula da pleura. A pleura pulmonar reveste diretamente o pulmão: é a pleura visceral.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/"
+    ]
+  },
+  "281": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais pregas mucosas ou recessos laterais são encontrados na parede lateral da cavidade laríngea?",
+    "options": [
+      "Rima do vestíbulo",
+      "Rima da glote",
+      "Prega vestibular",
+      "Prega vocal",
+      "Ventrículo da laringe"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 92 da edição eletrônica, ISBN 9787524700302): As pregas vestibular e vocal são pregas mucosas da parede lateral. O ventrículo da laringe é o recesso lateral entre essas pregas. As rimas do vestíbulo e da glote são espaços entre estruturas correspondentes dos lados direito e esquerdo, não recessos laterais.",
+    "references": [
+      "https://arquivos.sistemas.ufj.edu.br/arquivos/2023086015b5af20518122da9be46e261/Anatomia_na_pratica_-_reduzida_anatoII.pdf"
+    ]
+  },
+  "282": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais afirmações sobre a cavidade pleural estão corretas?",
+    "options": [
+      "Existe apenas uma",
+      "A pressão em seu interior é normalmente negativa",
+      "Não se comunica com a cavidade pericárdica",
+      "Comunica-se com o pescoço pela abertura superior do tórax",
+      "É delimitada pelas pleuras visceral e parietal"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 95 e 128 da edição eletrônica, ISBN 9787524700302): Cada pulmão é envolvido por uma cavidade pleural fechada, onde os dois folhetos se continuam na raiz pulmonar. Em condições fisiológicas habituais, a pressão é negativa. A cavidade pericárdica é distinta e não se comunica com as cavidades pleurais.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/"
+    ]
+  },
+  "283": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais cartilagens pertencem à laringe?",
+    "options": [
+      "Cartilagem tireóidea",
+      "Cartilagem piriforme",
+      "Cartilagem epiglótica",
+      "Cartilagem aritenoide",
+      "Cartilagem cricóidea"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 90 da edição eletrônica, ISBN 9787524700302): As principais cartilagens descritas incluem a tireóidea, a cricóidea, a epiglótica e as aritenoides. “Cartilagem piriforme” não designa uma cartilagem laríngea.",
+    "references": [
+      "https://arquivos.sistemas.ufj.edu.br/arquivos/2023086015b5af20518122da9be46e261/Anatomia_na_pratica_-_reduzida_anatoII.pdf"
+    ]
+  },
+  "284": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas compõem a raiz do pulmão?",
+    "options": [
+      "Brônquio principal",
+      "Artéria pulmonar",
+      "Nervos do pulmão",
+      "Vasos linfáticos",
+      "Veia porta hepática"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 94 da edição eletrônica, ISBN 9787524700302): O brônquio principal, a artéria e as veias pulmonares, os nervos e os vasos linfáticos passam pelo hilo pulmonar. O tecido conjuntivo e a pleura envolvem essas estruturas para formar a raiz do pulmão. A veia porta hepática não faz parte da raiz.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/",
+      "https://www.unifal-mg.edu.br/histologiainterativa/figado/"
+    ]
+  }
+}

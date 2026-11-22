@@ -1,0 +1,30 @@
+{
+  "251": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 자궁잘룩(자궁협부)은 어느 부위인가?",
+    "options": ["자궁바닥과 자궁몸통이 이어지는 부위", "자궁몸통과 자궁목이 이어지는 부위", "자궁목과 질이 이어지는 부위", "자궁목의 질위부분과 질부분이 이어지는 부위", "여성 영구 피임 수술에서 일반적으로 결찰하는 부위"],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 110쪽, ISBN 9787524700302): 자궁잘룩은 자궁몸통과 자궁목이 이어지는 곳의 좁은 부분이다. 자궁관의 일부인 자궁관잘룩과는 다르다.",
+    "references": ["https://www.kmle.co.kr/search.php?Search=uterus", "https://m.kmle.co.kr/search.php?Search=isthmus+uteri"],
+    "answer": 1
+  },
+  "254": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 자궁을 정상 위치에 유지하고 자궁목이 아래로 내려오는 것을 막는 주된 인대는 무엇인가?",
+    "options": ["자궁광인대", "자궁천골인대", "기인대", "자궁원인대", "위의 모든 인대"],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 112쪽, ISBN 9787524700302): 기인대는 자궁광인대의 바닥에 있고, 자궁목의 양쪽과 골반의 가쪽 벽을 잇는다. 자궁목을 고정하여 자궁이 아래로 탈출하는 것을 막는다.",
+    "references": ["https://synapse.koreamed.org/upload/synapsedata/pdfdata/2021kjog/kjog-55-559.pdf", "https://m.kmle.co.kr/search.php?Search=round+ligament+of+uterus"],
+    "answer": 2
+  },
+  "257": {
+    "prompt": "중국어 교재 『인체해부학』 제6판의 위치 관계 설명에 따르면, 자궁 뒤쪽에 인접한 구조는 무엇인가?",
+    "options": ["엉치뼈", "질", "구불결장", "난소", "직장"],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 112쪽, ISBN 9787524700302): 자궁은 골반안의 중앙에서 방광과 직장 사이에 있으며, 뒤쪽은 직장에 인접한다. 질은 자궁의 아래쪽에, 난소는 양쪽에 위치한다.",
+    "references": ["https://cuh.chungbuk.ac.kr/client/board/view.asp?db=health&sidx=267"],
+    "answer": 4
+  },
+  "259": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 자궁의 전경(anteversion)을 유지하는 주된 인대는 무엇인가?",
+    "options": ["자궁원인대", "자궁광인대", "기인대", "자궁천골인대", "난소걸이인대"],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 112쪽, ISBN 9787524700302): 자궁원인대는 자궁 전체가 앞으로 기우는 전경을 유지하는 데 주로 관여한다. 전굴(anteflexion)은 자궁몸통이 자궁목에 대해 앞으로 굽는 것을 뜻한다. 이 교재에서는 자궁천골인대가 자궁원인대와 함께 전굴을 유지한다고 설명한다.",
+    "references": ["https://contents2.kocw.or.kr/KOCW/document/2016/jesus/imshinil281/15.pdf", "https://synapse.koreamed.org/upload/synapsedata/pdfdata/2021kjog/kjog-55-559.pdf", "https://m.kmle.co.kr/search.php?Search=round+ligament+of+uterus", "https://m.kmle.co.kr/search.php?Search=suspensory+ligament+of+the+ovary"],
+    "answer": 0
+  }
+}

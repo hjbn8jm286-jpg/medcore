@@ -1,0 +1,110 @@
+{
+  "200": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, onde fica a tonsila palatina?",
+    "options": [
+      "À frente do arco palatoglosso",
+      "No recesso faríngeo",
+      "Acima do toro tubário",
+      "Atrás do arco palatofaríngeo",
+      "Entre o arco palatoglosso e o arco palatofaríngeo"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 75 da edição eletrônica, ISBN 9787524700302): A fossa tonsilar fica entre esses dois arcos e contém a tonsila palatina.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023195200724a2383271c003445e2339/Aula_8_sist_digestorio.pdf"
+    ]
+  },
+  "204": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, o istmo das fauces marca a transição da cavidade oral para a faringe. Quais estruturas o delimitam?",
+    "options": [
+      "Úvula, arcos palatoglossos e arcos palatofaríngeos de ambos os lados",
+      "Úvula, arcos palatoglossos direito e esquerdo e raiz da língua",
+      "Arcos palatofaríngeos direito e esquerdo, úvula e raiz da língua",
+      "Arcos palatoglossos e arcos palatofaríngeos de ambos os lados e raiz da língua",
+      "Palato mole e raiz da língua"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 72 da edição eletrônica, ISBN 9787524700302): A úvula, os dois arcos palatoglossos e a raiz da língua delimitam o istmo das fauces.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023195200724a2383271c003445e2339/Aula_8_sist_digestorio.pdf"
+    ]
+  },
+  "231": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual região é um local frequente de epistaxe?",
+    "options": [
+      "Teto da cavidade nasal",
+      "Parte anteroinferior do septo nasal",
+      "Parte superior do septo nasal",
+      "Parte superior da parede lateral da cavidade nasal",
+      "Parte inferior da parede lateral da cavidade nasal"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 89 da edição eletrônica, ISBN 9787524700302): Os vasos são numerosos e superficiais na parte anteroinferior do septo nasal. O manual identifica essa região como propensa a sangramentos.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "233": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, na posição ereta, qual seio paranasal tem drenagem dificultada porque seu óstio fica acima do assoalho?",
+    "options": [
+      "Seio frontal",
+      "Seio esfenoidal",
+      "Seio maxilar",
+      "Células etmoidais anteriores",
+      "Células etmoidais posteriores"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 22 da edição eletrônica, ISBN 9787524700302): O óstio do seio maxilar se abre no meato nasal médio, acima do assoalho do seio. Na posição ereta, essa disposição dificulta, mas não impede completamente, a drenagem.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "235": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual é a parte mais estreita da cavidade laríngea?",
+    "options": [
+      "Ádito da laringe",
+      "Rima do vestíbulo",
+      "Rima da glote",
+      "Vestíbulo da laringe",
+      "Cavidade infraglótica"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 92 da edição eletrônica, ISBN 9787524700302): A rima da glote é a parte mais estreita. Fica entre as duas pregas vocais e as porções basais correspondentes das cartilagens aritenoides.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "239": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre a cavidade pleural está incorreta?",
+    "options": [
+      "É delimitada pelas pleuras parietal e visceral",
+      "É um espaço fechado",
+      "A pressão interna é menor que a pressão atmosférica",
+      "Contém um pulmão e pequena quantidade de líquido seroso",
+      "As cavidades direita e esquerda não se comunicam"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 95 da edição eletrônica, ISBN 9787524700302): De cada lado, a cavidade pleural é um espaço potencial fechado entre os dois folhetos pleurais. A pressão é normalmente negativa em relação à atmosférica. Ela contém pequena quantidade de líquido seroso, não o pulmão, que está na cavidade torácica.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/"
+    ]
+  }
+}

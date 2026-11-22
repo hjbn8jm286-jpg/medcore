@@ -1,0 +1,82 @@
+{
+  "53": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, struktur mana saja yang berada di kompartemen fasia anterior tungkai bawah?",
+    "options": [
+      "Otot tibialis anterior",
+      "Otot ekstensor hallucis longus",
+      "Otot ekstensor digitorum longus",
+      "Otot fibularis longus",
+      "Saraf fibular dalam (deep fibular nerve)"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 39, 53, 140, dan 196): Otot tibialis anterior, ekstensor hallucis longus, dan ekstensor digitorum longus berada di kompartemen anterior. Saraf fibular dalam (nervus fibularis profundus) turun di antara otot kelompok anterior bersama arteri tibialis anterior. Otot fibularis longus berada di kompartemen lateral.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+      "https://eprints.uny.ac.id/63837/1/fulltext_muhammad%20fahrudin_17603141008.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "201": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan yang keliru tentang faring?",
+    "options": [
+      "Faring membentang dari dasar tengkorak hingga pintu masuk laring (laryngeal inlet)",
+      "Dinding anterior faring tidak utuh",
+      "Faring terbagi menjadi nasofaring, orofaring, dan laringofaring",
+      "Faring terhubung dengan trakea melalui laring",
+      "Faring merupakan jalur yang dilalui udara dan makanan"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 75): Faring membentang dari dasar tengkorak hingga tepi bawah korpus vertebra servikal keenam (C6), lalu berlanjut sebagai esofagus. Pintu masuk laring menghubungkan laringofaring dengan rongga laring, bukan menandai batas bawah faring.",
+    "references": [
+      "https://jurnal.fk.unand.ac.id/index.php/jka/article/download/103/98",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "215": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, berapa jarak ke penyempitan ketiga esofagus, dan dari titik mana jarak itu diukur?",
+    "options": [
+      "25 cm dari gigi seri tengah",
+      "40 cm dari gigi seri tengah",
+      "40 cm dari istmus faucium",
+      "45 cm dari gigi seri tengah",
+      "45 cm dari istmus faucium"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 76): Penyempitan ketiga terdapat pada hiatus esofagus di diafragma, setinggi korpus vertebra torakal kesepuluh (T10). Buku ini menyebut jaraknya sekitar 40 cm dari gigi seri tengah.",
+    "references": [
+      "https://jurnal.fk.unand.ac.id/index.php/jka/article/download/103/98",
+      "https://repository.ubt.ac.id/repository/UBT25-03-2024-123046.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "222": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan yang keliru tentang sistem pernapasan?",
+    "options": [
+      "Sistem pernapasan terdiri atas paru-paru dan saluran pernapasan ekstrapulmonal",
+      "Hidung, faring, dan laring disebut saluran pernapasan atas",
+      "Trakea dan semua tingkat percabangan bronkus disebut saluran pernapasan bawah",
+      "Saluran pernapasan ekstrapulmonal hanya mencakup hidung, faring, laring, dan trakea, tidak termasuk bronkus utama",
+      "Paru-paru tersusun atas cabang-cabang bronkus intrapulmonal dan alveoli"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 88): Dalam edisi ini, saluran pernapasan ekstrapulmonal mencakup hidung, faring, laring, trakea, dan bronkus utama. Daftar yang berhenti pada trakea mengabaikan bronkus utama.",
+    "references": [
+      "https://eprints.undip.ac.id/42541/1/BAB_I-III.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,405 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:596",
+    "effectiveContentHash": "87323d91187afac28bcdad275c9518fbb4a1b70f9f0067834cf74a2ccbf16ee7",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "左冠状动脉的前室间支走行于前室间沟，分支分布于左心室前壁和室间隔前部等区域。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 596,
+    "medicallyReviewed": false,
+    "options": [
+      "左冠状动脉旋支",
+      "左冠状动脉前室间支",
+      "右冠状动脉后室间支"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "主要分布于左心室前壁和室间隔前部的冠状动脉分支是？",
+    "sourceReference": "原题号 AN-0959；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:602",
+    "effectiveContentHash": "6435157afd0a7a92af9356a043927bf762c4e5f6a8c791621a888cf6bc13fbe5",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "头静脉沿臂外侧上行，经三角肌胸大肌间沟，穿过深筋膜注入腋静脉或锁骨下静脉。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 602,
+    "medicallyReviewed": false,
+    "options": [
+      "肱二头肌内侧沟，注入贵要静脉",
+      "腘窝中线，注入腘静脉",
+      "三角肌胸大肌间沟，注入腋静脉或锁骨下静脉",
+      "腹股沟韧带深面，注入股静脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "头静脉在臂部上行时，行经哪一条肌间沟，并通常注入哪条静脉？",
+    "sourceReference": "原题号 AN-1861；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:59",
+    "effectiveContentHash": "dd7e4832aedf4533b79e558931950bbc8b2f704f4338d523bde4f2d432810bae",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "多选",
+    "knowledge": "冠状动脉",
+    "localID": 59,
+    "medicallyReviewed": true,
+    "options": [
+      "左心房",
+      "左心室",
+      "室间隔前2/3",
+      "右心室前壁的一部分",
+      "心尖"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "左冠状动脉的供血范围有()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 二、多选题 （共15题，22.5分） / 原题号 9",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:608",
+    "effectiveContentHash": "cc2cab7cc45e356bc76a10d8725ad1c4bd8ae0c74e79eded53931d206cbd6f0c",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "腓动脉由胫后动脉起始部稍下方发出，沿腓骨内侧下行，分布于腓骨和邻近肌。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 608,
+    "medicallyReviewed": false,
+    "options": [
+      "腘动脉",
+      "胫前动脉",
+      "胫后动脉",
+      "股深动脉",
+      "足背动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "沿腓骨内侧下行并分布于腓骨和邻近肌的腓动脉，直接起自哪条动脉？",
+    "sourceReference": "原题号 AN-2784；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:614",
+    "effectiveContentHash": "838085652cd1d10962158950be6ab81177e2bc1b94371a38bd81fda793792370",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "甲状腺上动脉起自颈外动脉，甲状腺下动脉起自甲状颈干，两支均分布于甲状腺。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 614,
+    "medicallyReviewed": false,
+    "options": [
+      "肠系膜上动脉",
+      "子宫动脉作为恒定主供",
+      "甲状腺上动脉（颈外动脉）和甲状腺下动脉（甲状颈干）"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "甲状腺的血液供应主要来自？",
+    "sourceReference": "原题号 AN-1064；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:799",
+    "effectiveContentHash": "9561760016e67554f67cd0011c98cda5725e12b3c00c8e509a166002997a0b24",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "椎动脉起自锁骨下动脉，穿第6～1颈椎横突孔，再经枕骨大孔入颅。经颈动脉管入颅的是颈内动脉。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 799,
+    "medicallyReviewed": false,
+    "options": [
+      "是颈外动脉的分支",
+      "是颈内动脉的分支",
+      "依次穿过7个颈椎的横突孔",
+      "经枕骨大孔入颅",
+      "分支营养视器"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于椎动脉的说法，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2452行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:460",
+    "effectiveContentHash": "7d6fd248a7735d13d7acac660f562a2da7ce0745b1d7494c86632fab58692b95",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "舌下神经经舌下神经管出颅，支配舌内肌及颏舌肌、舌骨舌肌、茎突舌肌等大部分舌外肌。一侧核下瘫时患侧舌肌瘫痪并萎缩，伸舌偏向患侧。故 D、B、C 正确。舌下神经核主要接受对侧皮质核束支配，核上瘫时对侧舌肌无力，伸舌偏向病灶对侧，并非“绝不偏斜”，A 错误。舌前 2/3 味觉由面神经鼓索管理，E 错误。",
+    "kind": "多选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 460,
+    "medicallyReviewed": false,
+    "options": [
+      "主要接受双侧皮质核束的同等支配，故核上瘫绝不出现伸舌偏斜",
+      "支配舌内肌和颏舌肌等大部分舌外肌",
+      "一侧核下损伤时，伸舌舌尖偏向患侧",
+      "经舌下神经管出颅",
+      "管理舌前 2/3 的味觉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于舌下神经，下列正确的有？",
+    "sourceReference": "原题号 AN-2331；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:706",
+    "effectiveContentHash": "04654dd9db303a34ad79a601bb97d1045bb20e4feca238a0cc17db561fe793e6",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "神经胶质细胞不传递神经冲动，不能取代神经元；具有支持、营养、保护和修复等作用，某些类型可形成髓鞘。",
+    "kind": "判断",
+    "knowledge": "第一节 概述",
+    "localID": 706,
+    "medicallyReviewed": false,
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "神经胶质细胞能够产生动作电位，并取代神经元完成冲动传导。",
+    "sourceReference": "原题号 AN-2436；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:478",
+    "effectiveContentHash": "94fcea7608d18c7efbd498f04ecd3dd4c42021b03866450cd24bc22a6a82edda",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "腓总神经分为腓浅神经和腓深神经，A 正确。运动方面，腓深神经进入前骨筋膜鞘支配小腿前群肌，腓浅神经进入外侧骨筋膜鞘支配腓骨长、短肌，B、C 正确。感觉方面刚好与 D、E 相反：足背大部分皮肤由腓浅神经管理，第 1、2 趾相对缘（第 1 趾蹼）才由腓深神经管理，所以 D、E 都错误。分清这两条神经的肌支和皮支，才能把“不能背屈但能外翻”或“不能外翻但能背屈”的病例准确定位。",
+    "kind": "多选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 478,
+    "medicallyReviewed": false,
+    "options": [
+      "二者都是腓总神经的终末分支",
+      "腓深神经支配小腿前群肌（胫骨前肌、趾长伸肌、踇长伸肌等）",
+      "腓浅神经支配小腿外侧群肌（腓骨长、短肌）",
+      "第 1、2 趾相对缘的皮肤感觉由腓浅神经管理",
+      "足背大部分皮肤感觉由腓深神经管理"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于腓浅神经和腓深神经，叙述正确的有？",
+    "sourceReference": "原题号 AN-2419；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:645",
+    "effectiveContentHash": "7861295142b0084139cae996ae847c3666ab54d40da4ac719a83be7fbf606259",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：D；第2小问：C",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 D：展神经（外展神经）支配外直肌。第2小问 C：三叉神经是混合性脑神经，其运动纤维支配咀嚼肌。",
+    "kind": "配伍",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 645,
+    "medicallyReviewed": false,
+    "options": [
+      "动眼神经",
+      "滑车神经",
+      "三叉神经",
+      "展神经（外展神经）",
+      "面神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 支配外直肌\n(2) 面部主要一般感觉神经",
+    "sourceReference": "原题号 AN-0304；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:416",
+    "effectiveContentHash": "3ebe79e207317e342bccd3544c1b8ba68d5bff9e749fe1c9b0821956734e246d",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第四脑室位于脑桥、延髓与小脑之间，其底呈菱形，故称菱形窝，上有正中沟、界沟和诸多神经核团形成的隆起。",
+    "kind": "单选",
+    "knowledge": "第七节 脑室和脑脊液",
+    "localID": 416,
+    "medicallyReviewed": false,
+    "options": [
+      "终池",
+      "菱形窝",
+      "垂体窝",
+      "嗅丝"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "第四脑室的底通常称为？",
+    "sourceReference": "原题号 AN-1876；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:693",
+    "effectiveContentHash": "fdf7007b62710ab9ba2a00f48cb5e7b72c14c597768b06dba2f97ba219cdecbd",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：B；第2小问：C",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 B：滑车神经在中脑背面下丘下方出脑。第2小问 C：展神经在延髓脑桥沟近中线处出脑。",
+    "kind": "配伍",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 693,
+    "medicallyReviewed": false,
+    "options": [
+      "中脑脚间窝",
+      "中脑下丘下方的背面",
+      "延髓脑桥沟近中线处",
+      "延髓脑桥沟外侧部",
+      "延髓锥体与橄榄之间的前外侧沟（橄榄前沟）"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 滑车神经自脑干出脑的部位是？\n(2) 展神经自脑干出脑的部位是？",
+    "sourceReference": "原题号 AN-2336；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:149",
+    "effectiveContentHash": "0e8f0fd8c7e86e082d25fedcef50315049e037fedbfd65343dd75ec2a29d7936",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "竖脊肌；仰头",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "竖脊肌在脊柱两侧，两侧收缩可后伸脊柱并仰头。",
+    "kind": "填空",
+    "knowledge": "第四节 肌学",
+    "localID": 149,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "背部最长、最大的骨骼肌是____，位于脊柱两侧的沟内，两侧收缩可使脊柱后伸和____。",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第36页。",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:132",
+    "effectiveContentHash": "34d9350501ad1bd1a4b132d8ac76893e5943aa8048124b2d1d7adbd06b966389",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "按所在的身体部位分组；阔肌是形态分类。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 132,
+    "medicallyReviewed": false,
+    "options": [
+      "躯干肌",
+      "阔肌",
+      "头颈肌",
+      "上肢肌",
+      "下肢肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "全身的骨骼肌按照位置分为（　）",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第33页。",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:154",
+    "effectiveContentHash": "7da5ce728b3bfa97fbe5eff06ef5574a59a0959413f370878e20045841e0db70",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "屈肘；使已旋前的前臂旋后；屈肩",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "教材区别肱二头肌的屈肘、旋后与长头协助屈肩。",
+    "kind": "填空",
+    "knowledge": "第四节 肌学",
+    "localID": 154,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肱二头肌的作用包括____和____；长头还能协助____。",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第36页；按对应教材校正表述。本版教材电子第48页。",
+    "textbook": "人体解剖学"
+  }
+]

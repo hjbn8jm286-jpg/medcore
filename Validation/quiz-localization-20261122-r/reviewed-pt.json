@@ -1,0 +1,110 @@
+{
+  "197": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, onde se encontram, em conjunto, as tênias do cólon, os haustros e os apêndices omentais?",
+    "options": [
+      "Em toda a extensão do intestino grosso",
+      "No reto",
+      "No apêndice vermiforme",
+      "No íleo",
+      "No cólon e no ceco"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 79 da edição eletrônica, ISBN 9787524700302): O ceco e o cólon apresentam essas três características externas. Elas não estão presentes em toda a extensão do intestino grosso.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/liac/Sistema%20Digesto%CC%81rio.pdf"
+    ]
+  },
+  "199": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, a que distância dos incisivos centrais fica o primeiro estreitamento do esôfago?",
+    "options": [
+      "5 cm",
+      "8 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 76 da edição eletrônica, ISBN 9787524700302): O primeiro estreitamento fica na junção da faringe com o esôfago, ao nível da margem inferior do corpo da sexta vértebra cervical, a cerca de 15 cm dos incisivos centrais.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/liac/Sistema%20Digesto%CC%81rio.pdf"
+    ]
+  },
+  "202": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual órgão não faz parte do trato digestório inferior?",
+    "options": [
+      "Duodeno",
+      "Jejuno",
+      "Íleo",
+      "Ceco",
+      "Cólon"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 69 da edição eletrônica, ISBN 9787524700302): Nesta classificação, o trato digestório superior vai da cavidade oral ao duodeno, e o inferior, do jejuno ao ânus. O duodeno integra o intestino delgado, mas não o trato digestório inferior.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/liac/Sistema%20Digesto%CC%81rio.pdf"
+    ]
+  },
+  "209": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, a qual referência corresponde o limite superior do fígado na linha medioclavicular direita?",
+    "options": [
+      "4º espaço intercostal",
+      "5º espaço intercostal",
+      "4ª costela",
+      "5ª costela",
+      "6ª costela"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 83 da edição eletrônica, ISBN 9787524700302): Na linha medioclavicular direita, o limite superior do fígado corresponde à 5ª costela. Na linha medioclavicular esquerda, corresponde ao 5º espaço intercostal.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/estruturas-anexas-do-sistema-digestorio/"
+    ]
+  },
+  "226": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, onde fica o ventrículo da laringe?",
+    "options": [
+      "Entre as duas pregas vestibulares",
+      "Entre as duas pregas vocais",
+      "No vestíbulo da laringe",
+      "Na cavidade infraglótica",
+      "Entre a prega vestibular e a prega vocal, na parte lateral da região média da cavidade laríngea"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 92 da edição eletrônica, ISBN 9787524700302): O ventrículo é um recesso lateral da região média da cavidade laríngea. Fica entre a prega vestibular e a prega vocal do mesmo lado.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "230": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre o mediastino está correta?",
+    "options": [
+      "Situa-se na cavidade peritoneal",
+      "Seu limite inferior é a fáscia endoabdominal",
+      "Contém o coração e os pulmões",
+      "Seus limites laterais são as pleuras mediastinais",
+      "Seus limites laterais são a fáscia endotorácica"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 97 da edição eletrônica, ISBN 9787524700302): O mediastino fica entre as duas pleuras mediastinais. É limitado inferiormente pelo diafragma e não contém os pulmões.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "editionID": "9787524700302",
+  "questionPackageID": "E1CB0001-0000-4000-8000-000000000001",
+  "language": "ar",
+  "status": "review_candidates_with_per_item_gates_not_integrated",
+  "questions": {
+    "241": {
+      "promptAr": "أيٌّ من التراكيب الآتية لا يمرّ عبر نقير الكلية؟",
+      "optionsAr": [
+        "الحالب",
+        "الشريان الكلوي",
+        "الوريد الكلوي",
+        "الأعصاب",
+        "الأوعية اللمفية"
+      ],
+      "lockedAnswerIndex": 0,
+      "proposedTextbookBasedRationaleAr": "شرح إضافي بحسب الطبعة السادسة، ص. 99: يذكر الكتاب الحويضة الكلوية، لا الحالب، ضمن التراكيب التي تمرّ عبر نقير الكلية، ويصف استمرار الحويضة في الحالب بعد خروجها من النقير. لذا فالإجابة المقصودة في هذه الطبعة هي الحالب.",
+      "reviewStatus": "hold_unless_exact_edition_scope_visible_before_answer",
+      "references": [
+        "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf",
+        "https://arab-ency.com.sy/details/15455",
+        "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pelvis+renal"
+      ]
+    },
+    "244": {
+      "promptAr": "أين يقع التضيّق الثاني للحالب؟",
+      "optionsAr": [
+        "عند عبوره الأوعية الحرقفية",
+        "عند تقاطعه مع الأبهر البطني",
+        "عند تقاطعه مع الأسهر (عند الذكور)",
+        "حيث يعبر جدار المثانة عبورًا مائلًا",
+        "عند تقاطعه مع الشريان الرحمي (عند الإناث)"
+      ],
+      "lockedAnswerIndex": 0,
+      "proposedTextbookBasedRationaleAr": "شرح إضافي بحسب الطبعة السادسة، ص. 102 من النسخة الإلكترونية: عند مدخل الحوض الصغير، يعبر الحالب الأوعية الحرقفية؛ ويسمّي الكتاب هذا الموضع التضيّق الأوسط. أمّا عبور جدار المثانة فيوافق التضيّق السفلي في تقسيمه. ولا يدلّ هذا التقسيم بحدّ ذاته على شيوع انحشار الحصيات في موضع بعينه.",
+      "reviewStatus": "release_candidate_with_edition_visible_keep_folio_inferred_in_evidence",
+      "references": [
+        "https://arab-ency.com.sy/details/15455",
+        "https://www.urofrance.org/wp-content/uploads/2023/06/Tumeurs-urotheliales.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8096766/"
+      ]
+    },
+    "246": {
+      "promptAr": "عند مدخل الحوض الصغير، أين يمرّ الحالب الأيسر؟",
+      "optionsAr": [
+        "خلف النهاية البعيدة للشريان الحرقفي المشترك الأيسر",
+        "عند منشأ الشريان الحرقفي الخارجي الأيسر",
+        "عند منشأ الشريان الحرقفي الداخلي الأيسر",
+        "أمام النهاية البعيدة للشريان الحرقفي المشترك الأيسر",
+        "أمام النهاية البعيدة للشريان الحرقفي الداخلي الأيسر"
+      ],
+      "lockedAnswerIndex": 3,
+      "proposedTextbookBasedRationaleAr": "شرح إضافي بحسب الطبعة السادسة، ص. 101: يمرّ الحالب الأيسر أمام النهاية البعيدة للشريان الحرقفي المشترك الأيسر في الوصف الوارد في الكتاب. ويقابل ذلك مرور الحالب الأيمن أمام منشأ الشريان الحرقفي الخارجي الأيمن.",
+      "reviewStatus": "release_candidate_with_edition_visible",
+      "references": [
+        "https://bu.edu.eg/portal/uploads/discussed_thesis/10794095/10794095_A.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8096766/"
+      ]
+    },
+    "248": {
+      "promptAr": "أيٌّ من العبارات الآتية عن شكل الكلية وبنيتها الظاهرة غير صحيحة؟",
+      "optionsAr": [
+        "هي عضو مصمت يشبه حبة الفول في شكله",
+        "التقعّر في الحافة الإنسية للكلية هو نقيرها",
+        "نقير الكلية موضع مرور الأوعية الدموية الكلوية والأوعية اللمفية والأعصاب والحويضة الكلوية",
+        "السويقة الكلوية اليمنى أطول من اليسرى",
+        "تُحاط التراكيب المارّة عبر نقير الكلية بنسيج ضام، وتشكّل معًا السويقة الكلوية"
+      ],
+      "lockedAnswerIndex": 3,
+      "proposedTextbookBasedRationaleAr": "شرح إضافي بحسب الطبعة السادسة، ص. 99: يذكر الكتاب أن السويقة الكلوية اليمنى أقصر من اليسرى، لا أطول. ويُقصد بالسويقة هنا حزمة التراكيب المارّة عبر نقير الكلية، التي يحيط بها نسيج ضام.",
+      "reviewStatus": "release_candidate_edition_attribution_required_do_not_substitute_vein_or_artery",
+      "references": [
+        "https://wd.fmpm.uca.ma/biblio/theses/annee-htm/FT/2021/these28-21.pdf",
+        "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf",
+        "https://arab-ency.com.sy/details/15455"
+      ]
+    }
+  }
+}

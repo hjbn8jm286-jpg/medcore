@@ -1,0 +1,110 @@
+{
+  "193": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, o que está contido na metade posterior do sulco sagital esquerdo do fígado?",
+    "options": [
+      "Vesícula biliar",
+      "Ligamento venoso",
+      "Veia cava inferior",
+      "Ligamento redondo do fígado",
+      "Ligamento falciforme do fígado"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 82 da edição eletrônica, ISBN 9787524700302): A metade posterior do sulco sagital esquerdo contém o ligamento venoso. A metade anterior contém o ligamento redondo do fígado.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/estruturas-anexas-do-sistema-digestorio/"
+    ]
+  },
+  "195": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, a base do apêndice costuma se projetar no ponto de McBurney. Onde fica esse ponto?",
+    "options": [
+      "Na junção entre os terços médio e lateral da linha entre o umbigo e a espinha ilíaca anterossuperior direita",
+      "Na junção entre os terços médio e medial da linha entre o umbigo e a espinha ilíaca anterossuperior direita",
+      "Na junção entre os terços médio e lateral, à direita, da linha entre as duas espinhas ilíacas anterossuperiores",
+      "Na junção entre os terços médio e lateral, à direita, da linha entre os dois tubérculos ilíacos",
+      "No ponto médio da linha entre o umbigo e a espinha ilíaca anterossuperior direita"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 80 da edição eletrônica, ISBN 9787524700302): O ponto de McBurney é o marco de superfície habitual da base do apêndice. Fica na junção entre os terços médio e lateral da linha que une o umbigo à espinha ilíaca anterossuperior direita.",
+    "references": [
+      "https://site-prod.uffs.edu.br/uffs/conteudo/editora/3067-Fundamentos_de_Cirurgia_Basica-PDF.pdf"
+    ]
+  },
+  "203": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, o ligamento suspensor do duodeno (ligamento de Treitz) serve de referência anatômica para o início de qual estrutura?",
+    "options": [
+      "Duodeno",
+      "Jejuno",
+      "Íleo",
+      "Parte descendente do duodeno",
+      "Nenhuma das alternativas anteriores"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 78 da edição eletrônica, ISBN 9787524700302): O ligamento suspensor fixa a flexura duodenojejunal, marco anatômico do início do jejuno.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023255202d47023852104bec729e89fc/Aula_8_sist_digestorio.pdf"
+    ]
+  },
+  "229": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual estrutura serve de referência para orientação na endoscopia da traqueia?",
+    "options": [
+      "Bifurcação da traqueia",
+      "Carina da traqueia",
+      "Brônquio principal esquerdo",
+      "Brônquio principal direito",
+      "Rima da glote"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 94 da edição eletrônica, ISBN 9787524700302): A carina é uma crista longitudinal em forma de meia-lua que se projeta superiormente no interior da bifurcação da traqueia. Portanto, não designa a bifurcação como um todo.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/"
+    ]
+  },
+  "232": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual é a maior cartilagem da laringe?",
+    "options": [
+      "Cartilagem tireóidea",
+      "Cartilagem cricóidea",
+      "Cartilagem aritenoide",
+      "Cartilagem epiglótica",
+      "Nenhuma das alternativas anteriores"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 90 da edição eletrônica, ISBN 9787524700302): A cartilagem tireóidea, a maior da laringe, tem duas lâminas que formam as paredes anterior e laterais da laringe.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "238": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, em qual costela a projeção do limite inferior da pleura cruza a linha medioclavicular?",
+    "options": [
+      "6ª costela",
+      "8ª costela",
+      "10ª costela",
+      "9ª costela",
+      "Nenhuma das alternativas anteriores"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 97 da edição eletrônica, ISBN 9787524700302): Na linha medioclavicular, o limite inferior da pleura se projeta ao nível da 8ª costela, enquanto a margem inferior do pulmão se projeta ao nível da 6ª costela.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/"
+    ]
+  }
+}

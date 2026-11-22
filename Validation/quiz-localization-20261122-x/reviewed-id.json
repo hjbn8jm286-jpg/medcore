@@ -1,0 +1,125 @@
+{
+  "66": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, jika diskus artikularis sendi temporomandibular utuh, manakah pernyataan yang benar tentang kompartemen atas dan bawah serta gerakannya?",
+    "options": [
+      "Diskus artikularis membagi rongga sendi menjadi kompartemen atas dan bawah",
+      "Diskus artikularis yang utuh membuat kompartemen atas dan bawah selalu berhubungan langsung",
+      "Saat mulut dibuka lebar, diskus artikularis dan kepala mandibula dapat bergeser ke depan bersama-sama",
+      "Pada kompartemen atas, gerakan utamanya adalah pergeseran antara diskus artikularis dan tulang temporal",
+      "Pada kompartemen bawah, gerakan utamanya adalah rotasi antara kepala mandibula dan diskus artikularis"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 37–38): Diskus yang utuh memisahkan dua kompartemen yang tidak berhubungan langsung. Saat mulut dibuka lebar, diskus dan kepala mandibula dapat bergeser ke depan bersama-sama. Pergeseran diskus terhadap tulang temporal terutama terjadi di atas diskus, sedangkan rotasi kepala mandibula terhadap diskus terutama terjadi di bawahnya.",
+    "references": [
+      "https://jurnal.unpad.ac.id/pjdrs/article/viewFile/31413/17223",
+      "https://ugm.ac.id/id/berita/284-pengukuhan-prof-haryo-dipoyono-permukaan-artikular-yang-tidak-rata-timbulkan-bunyi-klicking/",
+      "https://repositori.respati.ac.id/dokumen/R-00001242.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "69": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan yang benar tentang sendi bahu?",
+    "options": [
+      "Sendi bahu dibentuk oleh kepala humerus dan kavitas glenoidalis skapula",
+      "Tendon kepala pendek otot biseps brakii melintas di dalam kapsul sendi",
+      "Kapsul sendi tebal dan kuat, serta tidak diperkuat oleh serabut tendon",
+      "Dislokasi paling sering terjadi ke arah anteroinferior",
+      "Sendi bahu merupakan salah satu sendi dengan rentang gerak terbesar pada tubuh manusia"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 29): Kepala humerus bersendi dengan kavitas glenoidalis yang dangkal. Kapsulnya tipis dan longgar serta diperkuat oleh tendon. Tendon kepala panjang otot biseps brakii, bukan tendon kepala pendek, melintas di dalam kapsul. Penguatan di sisi anteroinferior yang lebih lemah membuat dislokasi ke arah itu lebih sering terjadi. Kepala humerus yang besar dan kavitas glenoidalis yang dangkal memungkinkan rentang gerak yang luas.",
+    "references": [
+      "https://journal.universitaspahlawan.ac.id/index.php/ners/article/download/54764/33566/197280",
+      "https://repositori.respati.ac.id/dokumen/R-00001242.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ]
+  },
+  "213": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pasangan lokasi dan jarak yang sesuai dengan penyempitan kedua esofagus?",
+    "options": [
+      "Pada peralihan faring ke esofagus, sekitar 15 cm dari gigi insisivus sentral",
+      "Pada hiatus esofagus di diafragma, sekitar 40 cm dari gigi insisivus sentral",
+      "Pada persilangan dengan bronkus utama kanan, sekitar 25 cm dari gigi insisivus sentral",
+      "Pada persilangan dengan bronkus utama kiri, setinggi sela korpus vertebra torakal T4 dan T5, sekitar 25 cm dari gigi insisivus sentral",
+      "Pada persilangan dengan bronkus utama kiri, setinggi korpus vertebra torakal T10, sekitar 40 cm dari gigi insisivus sentral"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 76): Edisi ini menempatkan penyempitan kedua pada persilangan esofagus dengan bronkus utama kiri, setinggi sela korpus vertebra torakal T4 dan T5, sekitar 25 cm dari gigi insisivus sentral. Ujung arkus aorta tidak dicantumkan sebagai penanda tersendiri.",
+    "references": [
+      "https://ilmukesehatanthtkl.usk.ac.id/assets-x/document/download/1714803334_518948d7c7bef8ea1839.pdf",
+      "https://repo.uds.ac.id/id/eprint/2730/2/Modul%20Anatomi%20Tubuh%20Manusia.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "217": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan berikut yang salah?",
+    "options": [
+      "Diameter jejunum lebih besar dan dindingnya lebih tebal",
+      "Plika sirkuler mukosa ileum tinggi dan tersusun rapat",
+      "Pada mukosa jejunum terdapat folikel limfoid soliter yang tersebar",
+      "Ileum terutama terletak di regio umbilikalis dan regio inguinalis kanan",
+      "Jejunum terutama terletak di regio lateral kiri abdomen dan regio umbilikalis"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 78–79): Plika sirkuler pada jejunum tinggi dan tersusun rapat. Pada ileum lipatannya lebih rendah dan lebih renggang; folikel limfoid berkelompok juga lazim ditemukan.",
+    "references": [
+      "https://pakdosen.unhas.ac.id/storage/dokumen/artikel-1630387249-11%20%20Sistem%20Trauma%20Abodemen.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "228": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan berikut yang salah?",
+    "options": [
+      "Paru-paru terletak di kedua sisi mediastinum",
+      "Apeks paru mencapai 2–3 cm di atas bagian medial klavikula",
+      "Basis paru berbentuk tumpul dan membulat, serta bersentuhan dengan diafragma",
+      "Pada separuh bawah tepi anterior paru kiri terdapat takik jantung",
+      "Paru kanan lebih lebar dan lebih pendek, sedangkan paru kiri lebih sempit dan lebih panjang"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 94): Bagian yang tumpul dan membulat adalah apeks, bukan basis. Basis paru merupakan permukaan paru yang menghadap diafragma (diaphragmatic surface), cekung ke atas dan bersentuhan dengan diafragma.",
+    "references": [
+      "https://reposister.almaata.ac.id/6418/1/DIKTAT%20KEPERAWATAN%20BIOSCIENCE_Sistem%20Respirasi.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "237": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan berikut yang salah?",
+    "options": [
+      "Bronkus utama kanan lebih lebar dan lebih pendek",
+      "Bronkus utama kiri berarah lebih vertikal",
+      "Dinding posterior trakea tidak memiliki tulang rawan trakea dan tersusun atas jaringan ikat serta otot polos",
+      "Trakea ditopang oleh tulang rawan trakea berbentuk huruf C",
+      "Esofagus berada di belakang trakea, sedangkan kelenjar tiroid berada di kedua sisi bagian atas trakea"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 93–94): Bronkus utama kanan lebih lebar, lebih pendek, dan berarah lebih vertikal. Bronkus utama kiri lebih sempit, lebih panjang, dan berarah lebih horizontal.",
+    "references": [
+      "https://repo.uds.ac.id/id/eprint/2730/2/Modul%20Anatomi%20Tubuh%20Manusia.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  }
+}

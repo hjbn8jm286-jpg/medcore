@@ -1,0 +1,64 @@
+{
+  "250": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre a próstata está correta?",
+    "options": [
+      "É a gônada masculina",
+      "A base da próstata está em contato com o diafragma urogenital",
+      "Há uma próstata de cada lado",
+      "Secreta andrógenos",
+      "É atravessada pela uretra e pelos ductos ejaculatórios"
+    ],
+    "answer": 4,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 106 da edição eletrônica, ISBN 9787524700302): A próstata é um órgão ímpar, atravessado pela uretra e pelos ductos ejaculatórios. A base está em contato com o colo da bexiga, enquanto o ápice está em contato com o diafragma urogenital. A gônada masculina é o testículo.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf",
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas.pdf"
+    ]
+  },
+  "265": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais são as quatro partes da tuba uterina, da mais medial à mais lateral?",
+    "options": [
+      "Parte uterina, ampola, istmo e infundíbulo",
+      "Infundíbulo, istmo, ampola e parte uterina",
+      "Parte uterina, istmo, ampola e fímbrias tubárias",
+      "Parte uterina, istmo, ampola e infundíbulo",
+      "Istmo, ampola, infundíbulo e fímbrias tubárias"
+    ],
+    "answer": 3,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 110 da edição eletrônica, ISBN 9787524700302): A parte uterina é seguida pelo istmo, pela ampola e pelo infundíbulo. As fímbrias margeiam o óstio abdominal do infundíbulo e não constituem uma parte distinta.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  },
+  "266": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual parte da tuba uterina é descrita como o local habitual da ligadura tubária?",
+    "options": [
+      "Parte uterina",
+      "Istmo da tuba uterina",
+      "Ampola da tuba uterina",
+      "Infundíbulo da tuba uterina",
+      "Fímbrias tubárias"
+    ],
+    "answer": 1,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 110 da edição eletrônica, ISBN 9787524700302): O manual situa habitualmente a ligadura tubária no istmo, segmento curto e estreito de parede relativamente espessa.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  },
+  "267": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação descreve corretamente o testículo?",
+    "options": [
+      "Situa-se no escroto e faz parte dos órgãos genitais externos",
+      "Vasos sanguíneos, nervos e vasos linfáticos entram ou saem pela sua margem posterior",
+      "Apresenta faces anterior e posterior e margens superior e inferior",
+      "Está totalmente envolvido pela cavidade da túnica vaginal do testículo",
+      "Sua extremidade inferior está ligada ao ducto deferente"
+    ],
+    "answer": 1,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 104 da edição eletrônica, ISBN 9787524700302): Os vasos sanguíneos, os nervos e os vasos linfáticos passam pela margem posterior. Embora esteja no escroto, o testículo é classificado entre os órgãos genitais internos.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf",
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas.pdf"
+    ]
+  }
+}

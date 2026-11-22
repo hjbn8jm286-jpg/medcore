@@ -1,0 +1,114 @@
+{
+  "241": {
+    "prompt": "D’après la 6e édition du manuel, laquelle de ces structures ne passe pas par le hile du rein ?",
+    "options": [
+      "Uretère",
+      "Artère rénale",
+      "Veine rénale",
+      "Nerfs",
+      "Vaisseaux lymphatiques"
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Parmi les structures qui franchissent le hile, le manuel nomme les vaisseaux rénaux, les nerfs, les vaisseaux lymphatiques et le pelvis rénal. Il décrit ce dernier comme se rétrécissant après le hile et se poursuivant par l’uretère. La réponse attendue distingue donc le pelvis rénal (bassinet) de l’uretère, suivant la description de cette édition.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pelvis+r%C3%A9nal"
+    ],
+    "answer": 0
+  },
+  "242": {
+    "prompt": "Laquelle de ces structures ne se trouve pas dans le sinus rénal ?",
+    "options": [
+      "Calice rénal mineur",
+      "Calice rénal majeur",
+      "Pelvis rénal",
+      "Colonne rénale",
+      "Tissu adipeux"
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Le sinus rénal contient notamment les calices mineurs et majeurs, le pelvis rénal, des vaisseaux rénaux et du tissu adipeux. Les colonnes rénales sont des prolongements du cortex entre les pyramides, et non des éléments du contenu du sinus.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein"
+    ],
+    "answer": 3
+  },
+  "243": {
+    "prompt": "Dans quel ordre se succèdent les enveloppes du rein, de la plus profonde à la plus superficielle ?",
+    "options": [
+      "Fascia rénal, capsule fibreuse, capsule adipeuse",
+      "Capsule fibreuse, capsule adipeuse, fascia rénal",
+      "Fascia rénal, capsule adipeuse, capsule fibreuse",
+      "Capsule adipeuse, capsule fibreuse, fascia rénal",
+      "Capsule adipeuse, fascia rénal, capsule fibreuse"
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 100 de la version électronique). La capsule fibreuse est directement appliquée à la surface du rein. Elle est entourée par la capsule adipeuse, elle-même située en dedans du fascia rénal.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein",
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=capsule+adipeuse+p%C3%A9rir%C3%A9nale"
+    ],
+    "answer": 1
+  },
+  "244": {
+    "prompt": "Dans le découpage anatomique de la 6e édition du manuel, où se trouve le deuxième rétrécissement de l’uretère ?",
+    "options": [
+      "Au croisement des vaisseaux iliaques",
+      "Au croisement de l’aorte abdominale",
+      "Au croisement du conduit déférent (chez l’homme)",
+      "Lors de son passage oblique à travers la paroi vésicale",
+      "Au croisement de l’artère utérine (chez la femme)"
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 102 de la version électronique). Le manuel situe le rétrécissement moyen au croisement des vaisseaux iliaques, à l’entrée du petit bassin. Il situe le rétrécissement inférieur dans la paroi vésicale.",
+    "references": [
+      "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf",
+      "https://www.urofrance.org/wp-content/uploads/2023/06/Tumeurs-urotheliales.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8096766/"
+    ],
+    "answer": 0
+  },
+  "245": {
+    "prompt": "Où se situe le trigone vésical ?",
+    "options": [
+      "Entre l’orifice interne de l’urètre et le fond de la vessie",
+      "Entre le pli interurétérique et l’apex de la vessie",
+      "Entre l’orifice interne de l’urètre et l’apex de la vessie",
+      "Entre l’orifice interne de l’urètre et les deux orifices urétéraux",
+      "Dans la zone triangulaire qui entoure l’orifice interne de l’urètre"
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 103). Le trigone est une région de la face interne du fond de la vessie. Ses trois sommets sont les deux orifices urétéraux et l’orifice interne de l’urètre. Le pli interurétérique relie les deux orifices urétéraux. L’orifice interne de l’urètre, à lui seul, ne suffit pas à définir les limites du trigone.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=trigone+v%C3%A9sical",
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pli+interur%C3%A9t%C3%A9rique"
+    ],
+    "answer": 3
+  },
+  "246": {
+    "prompt": "D’après la 6e édition du manuel, à l’entrée du petit bassin, où passe l’uretère gauche ?",
+    "options": [
+      "En arrière de la portion terminale de l’artère iliaque commune gauche",
+      "En croisant l’origine de l’artère iliaque externe gauche",
+      "En croisant l’origine de l’artère iliaque interne gauche",
+      "En avant de la portion terminale de l’artère iliaque commune gauche",
+      "En avant de la portion terminale de l’artère iliaque interne gauche"
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 101). Dans la description du manuel, l’uretère gauche passe en avant de la portion terminale de l’artère iliaque commune gauche. À droite, le manuel le fait passer en avant de l’origine de l’artère iliaque externe droite.",
+    "references": [
+      "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf"
+    ],
+    "answer": 3
+  },
+  "248": {
+    "prompt": "D’après la 6e édition du manuel, laquelle de ces affirmations sur la morphologie du rein est fausse ?",
+    "options": [
+      "C’est un organe plein, en forme de fève",
+      "L’échancrure du bord médial correspond au hile du rein",
+      "Le hile du rein livre passage aux vaisseaux sanguins rénaux, aux vaisseaux lymphatiques, aux nerfs et au pelvis rénal",
+      "Le pédicule rénal droit est plus long que le gauche",
+      "Les structures qui franchissent le hile du rein sont engainées dans du tissu conjonctif et constituent ensemble le pédicule rénal"
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Le manuel décrit le pédicule rénal droit comme plus court que le gauche. Dans ce contexte, le pédicule désigne l’ensemble des structures qui franchissent le hile, réunies dans une enveloppe conjonctive ; il ne désigne pas une artère ou une veine prise isolément.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein"
+    ],
+    "answer": 3
+  }
+}

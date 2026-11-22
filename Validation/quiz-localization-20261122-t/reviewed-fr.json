@@ -1,0 +1,115 @@
+{
+  "66": {
+    "prompt": "D’après la 6e édition chinoise du manuel, lorsque le disque de l’articulation temporomandibulaire est intact, quels énoncés sur les deux compartiments et leurs mouvements sont exacts ?",
+    "options": [
+      "Le disque articulaire divise la cavité articulaire en compartiments supérieur et inférieur",
+      "Le disque intact laisse en permanence les deux compartiments communiquer directement",
+      "Lors d’une large ouverture de la bouche, le disque et la tête de la mandibule peuvent glisser ensemble vers l’avant",
+      "Le compartiment supérieur permet surtout le glissement du disque sur l’os temporal",
+      "Le compartiment inférieur permet surtout la rotation de la tête de la mandibule par rapport au disque"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 37–38 de l’édition électronique, ISBN 9787524700302) : Le disque intact sépare les deux compartiments sans communication directe. Le disque et la tête mandibulaire peuvent avancer ensemble à l’ouverture de la bouche. Le glissement du disque par rapport à l’os temporal prédomine dans le compartiment supérieur et la rotation de la tête mandibulaire par rapport au disque dans le compartiment inférieur.",
+    "references": [
+      "https://pepite-depot.univ-lille.fr/LIBRE/Th_Chirdent/2022/2022ULILC008.pdf"
+    ]
+  },
+  "69": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quels énoncés sur l’articulation de l’épaule sont exacts ?",
+    "options": [
+      "Elle unit la tête de l’humérus à la cavité glénoïdale de la scapula",
+      "Le tendon du chef court du biceps brachial passe à l’intérieur de la capsule articulaire",
+      "La capsule est épaisse et résistante, sans renfort par des fibres tendineuses",
+      "Les luxations antéro-inférieures sont les plus fréquentes",
+      "C’est l’une des articulations les plus mobiles du corps humain"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 29 de l’édition électronique, ISBN 9787524700302) : La tête humérale s’articule avec la cavité glénoïdale. Dans la capsule passe le tendon du chef long du biceps brachial. La capsule est mince, lâche et renforcée par des tendons, sauf en avant et en bas, ce qui explique les luxations souvent antéro-inférieures. La tête volumineuse et la cavité peu profonde permettent une grande amplitude.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=ligament+gl%C3%A9no-hum%C3%A9ral+sup%C3%A9rieur"
+    ]
+  },
+  "213": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé décrit correctement à la fois le site du deuxième rétrécissement de l’œsophage et sa distance aux incisives centrales ?",
+    "options": [
+      "Jonction du pharynx et de l’œsophage, à environ 15 cm des incisives centrales",
+      "Passage dans le hiatus œsophagien du diaphragme, à environ 40 cm des incisives centrales",
+      "Croisement de la bronche principale droite, à environ 25 cm des incisives centrales",
+      "Croisement de la bronche principale gauche, entre les corps des vertèbres T4 et T5, à environ 25 cm des incisives centrales",
+      "Croisement de la bronche principale gauche, au niveau du corps de T10, à environ 40 cm des incisives centrales"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 76 de l’édition électronique, ISBN 9787524700302) : Le deuxième rétrécissement se trouve au croisement de la bronche principale gauche, entre les corps des vertèbres T4 et T5, à environ 25 cm des incisives centrales. Cette édition ne retient pas séparément l’extrémité de l’arc aortique comme repère.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "217": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur le jéjunum et l’iléon est inexact ?",
+    "options": [
+      "Le jéjunum a un plus grand calibre et une paroi plus épaisse",
+      "Les plis circulaires de la muqueuse iléale sont hauts et serrés",
+      "La muqueuse du jéjunum contient des follicules lymphoïdes isolés et dispersés",
+      "L’iléon se trouve principalement dans la région ombilicale et la région inguinale droite",
+      "Le jéjunum se trouve principalement dans la région latérale gauche de l’abdomen et la région ombilicale"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 78–79 de l’édition électronique, ISBN 9787524700302) : Les plis circulaires sont hauts et serrés dans le jéjunum. Ceux de l’iléon sont plus bas et plus espacés ; on y trouve fréquemment des follicules lymphoïdes agrégés.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "228": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur les poumons est inexact ?",
+    "options": [
+      "Les poumons sont situés de part et d’autre du médiastin",
+      "L’apex du poumon dépasse de 2 à 3 cm le segment médial de la clavicule",
+      "La base du poumon est arrondie et au contact du diaphragme",
+      "La moitié inférieure du bord antérieur du poumon gauche présente l’incisure cardiaque",
+      "Le poumon droit est large et court, tandis que le gauche est étroit et long"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 94 de l’édition électronique, ISBN 9787524700302) : L’apex du poumon est arrondi. Sa base correspond à la face diaphragmatique, concave vers le haut et au contact du diaphragme. C’est donc à tort que l’énoncé décrit la base comme arrondie.",
+    "references": [
+      "https://anatomie-fmpm.uca.ma/wp-content/uploads/2020/08/POUMONS-ET-PLEVRES.pdf"
+    ]
+  },
+  "237": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur la trachée et les bronches principales est inexact ?",
+    "options": [
+      "La bronche principale droite est plus large et plus courte",
+      "La bronche principale gauche est plus verticale",
+      "La paroi postérieure de la trachée est dépourvue de cartilage trachéal et est constituée de tissu conjonctif et de muscle lisse",
+      "Les cartilages trachéaux en forme de C soutiennent la trachée",
+      "L’œsophage est en arrière de la trachée et la thyroïde se trouve de part et d’autre de sa partie supérieure"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 93–94 de l’édition électronique, ISBN 9787524700302) : La bronche principale droite est plus large, plus courte et plus verticale. La gauche est plus étroite, plus longue et plus horizontale. Il est donc inexact de dire que la bronche gauche est plus verticale.",
+    "references": [
+      "https://anatomie-fmpm.uca.ma/wp-content/uploads/2020/08/POUMONS-ET-PLEVRES.pdf"
+    ]
+  }
+}

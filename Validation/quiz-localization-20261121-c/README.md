@@ -1,0 +1,7 @@
+# Reviewed quiz candidate: French and German
+Staging only; does not install or publish. Current installed reviewed resource and production source resource remain unchanged. This candidate keeps all 50 rows from the preceding checkpoint and appends French and German for seven exact anatomy public questions: 241–246 and 248. Option order, grading keys and question identities are unchanged.
+
+- Verified nine paragraph anchors by full hash against the exact local sixth edition. Edition-specific stems explicitly display the scope before answering, and new rationales are marked supplemental. Q244 page 102 means the electronic page. Q245 explains that the urethral orifice alone does not define the trigone. Q246 preserves the terminal segment in both options A and E.
+- French native terminology comes from the Académie nationale de médecine and UNESS university teaching; German native terminology comes from the publisher's anatomy text, Anatomische Gesellschaft terminology, and university anatomy sources. The original Chinese edition determines the keys, not the terminology sources.
+- `python3 stage.py fr de` and `python3 run-resolver-check.py`: 29 post-baseline rows and 171 fields resolved; wrong edition/key, duplicate rows and Simplified Chinese refusal tested. Not a signed app build or GUI test.
+- Only the candidate JSON can ship after explicit authorization and isolated signed-bundle checks, including native display, answer states and the actual textbook navigation.

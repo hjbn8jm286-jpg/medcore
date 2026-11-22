@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:607",
+    "effectiveContentHash": "057e12dd97e1b1ea6b02c7d634c8f223080d310ff59e5653f3a47323e5d1f697",
+    "level": 1,
+    "reason": "直接回忆颈动脉结节为第6颈椎横突前结节。",
+    "confidence": "high",
+    "basis": "解剖6版颈总动脉段及颈椎标志，B。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:61",
+    "effectiveContentHash": "d24084f508cbe7c34558e7af7d67e346a2aa992261218fe534a5a500cbae4953",
+    "level": 2,
+    "reason": "区分直接关瓣与腱索协助约束瓣叶的机制，排除卵圆窝和冠状窦。",
+    "confidence": "high",
+    "basis": "解剖6版第123–125页瓣膜复合体及动脉瓣，完整ACD；腱索参与而非独立阀门。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:608",
+    "effectiveContentHash": "cc2cab7cc45e356bc76a10d8725ad1c4bd8ae0c74e79eded53931d206cbd6f0c",
+    "level": 1,
+    "reason": "直接识记腓动脉的母支是胫后动脉。",
+    "confidence": "high",
+    "basis": "解剖6版下肢动脉腓动脉段，C。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:62",
+    "effectiveContentHash": "a1d158b11282d42e09d662fb802f4f7a4819b15ab937b97fc3c26ce6fff0cf0f",
+    "level": 2,
+    "reason": "区分胸导管末端接受的左颈与左锁骨下干、经乳糜池汇入的肠干与右腰干，排除右颈干。",
+    "confidence": "high",
+    "basis": "解剖6版第152页胸导管及乳糜池，ACDE；“收集”不限直接末端汇入口。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:609",
+    "effectiveContentHash": "bed6d6aa7c7d38f04e7359917346c9da1160bd091e9ddfcfefe7c066ea367101",
+    "level": 1,
+    "reason": "回忆睾丸动脉直接发自腹主动脉。",
+    "confidence": "high",
+    "basis": "解剖6版腹主动脉成对脏支段，C；不是邻近肾动脉的一支。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:63",
+    "effectiveContentHash": "54ccd70f91441735b57aa3a60bb17982f13ffaa2fa92b2493fcebaefa92e18f9",
+    "level": 2,
+    "reason": "区分胸导管收集的双下肢、盆腹和左胸，与不在范围的右上肢。",
+    "confidence": "high",
+    "basis": "解剖6版第152页胸导管，ABCE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:610",
+    "effectiveContentHash": "0a4ce4b9fbc351c74f0151ced45ee481eabb9c4586542591d9fddf58fa458828",
+    "level": 1,
+    "reason": "直接回忆冠状窦口位于下腔静脉口与右房室口之间。",
+    "confidence": "high",
+    "basis": "解剖6版第123页右心房段，B。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:64",
+    "effectiveContentHash": "2fc37332941a4a6bb67783e45a09c700e41791ec7b85aa0d159938519916c690",
+    "level": 2,
+    "reason": "对照颈外动脉四支和甲状颈干来源的甲状腺下动脉。",
+    "confidence": "high",
+    "basis": "解剖6版颈外动脉及锁骨下动脉段，ACDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:611",
+    "effectiveContentHash": "68315d076add2effefc172f45d06f794330c78f94b02a6b97fb2aaba2cbbf14c",
+    "level": 3,
+    "reason": "将已知的膜部修补位置和房室传导异常映射到正经过此段的房室束。",
+    "confidence": "high",
+    "basis": "解剖6版第128页房室束，B；单一解剖定位关系，不推断并发症处置。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:65",
+    "effectiveContentHash": "7a3916a9139444684ef994f118827c5dfe9e3d8f71135ec34cb6f7b91c9f9ad4",
+    "level": 2,
+    "reason": "区分腹主动脉成对脏支与不成对肠系膜动脉。",
+    "confidence": "high",
+    "basis": "解剖6版腹主动脉脏支段，ABC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:614",
+    "effectiveContentHash": "838085652cd1d10962158950be6ab81177e2bc1b94371a38bd81fda793792370",
+    "level": 1,
+    "reason": "直接回忆甲状腺主要由上、下甲状腺动脉供血。",
+    "confidence": "high",
+    "basis": "解剖6版甲状腺血管及颈部动脉段，C。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:8",
+    "effectiveContentHash": "05d8a19e1aca3b0333a079ae691b838293885a1be28dcfb77aab962d1472b4a8",
+    "level": 3,
+    "reason": "把典型胸导管引流区域规则转用到左前臂、右足背和左右头颈标记任务。",
+    "confidence": "high",
+    "basis": "解剖6版第152页胸导管，ACE；文字给全区域，不依赖缺图。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:792",
+    "effectiveContentHash": "9be4271363e096ef4b7f5033354702bafadf5f9505318f0f3de2943ae72e67d4",
+    "level": 2,
+    "reason": "区分两循环并行连接的关系和肺循环始终点、交换功能。",
+    "confidence": "high",
+    "basis": "解剖6版第120页体肺循环，B为唯一错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:795",
+    "effectiveContentHash": "161868ab32c564950a2b12f0f1ff2b6b595fe44e1db0213ca40777d861da8105",
+    "level": 2,
+    "reason": "辨明冠状沟、前后室间沟以及左右房间分界，确认前室间沟所在面和右侧延伸。",
+    "confidence": "high",
+    "basis": "解剖6版第122页心表面四条沟，A；D/E都错写左侧。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:796",
+    "effectiveContentHash": "1e038271e80299ca1fa370debeb61d33ed008cccb156849638a63600100733e0",
+    "level": 1,
+    "reason": "直接识别右心室出口为肺动脉口。",
+    "confidence": "high",
+    "basis": "解剖6版第124页右心室，B；右房室口是入口。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:797",
+    "effectiveContentHash": "f9b760a9ae3e158ea621abf75657f23ffdaa0be4ad80106283a319b8f71d9577",
+    "level": 2,
+    "reason": "按心室舒张、动脉向心室逆流方向，区分两动脉瓣与房室瓣。",
+    "confidence": "high",
+    "basis": "解剖6版第124–125页肺动脉瓣和主动脉瓣，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:798",
+    "effectiveContentHash": "82330a8bf7992be2eda84bd61402a3a85b576b779ec8d731ca92a30419588b33",
+    "level": 1,
+    "reason": "直接按既定顺序回忆窦房结、房室结、房室束、左右束支及末梢网。",
+    "confidence": "high",
+    "basis": "解剖6版第127–128页心传导系统，A；不需按病变定位反推。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:799",
+    "effectiveContentHash": "9561760016e67554f67cd0011c98cda5725e12b3c00c8e509a166002997a0b24",
+    "level": 2,
+    "reason": "区分椎动脉起源、横突孔范围、入颅孔及供区，只有枕骨大孔叙述正确。",
+    "confidence": "high",
+    "basis": "解剖6版锁骨下动脉椎动脉段，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:800",
+    "effectiveContentHash": "83b209c508e06d43e8d3557063b87cae2c6b5e90cee8ce6512e51411e6ca94bc",
+    "level": 1,
+    "reason": "直接识记胃网膜右动脉的直接母支为胃十二指肠动脉。",
+    "confidence": "high",
+    "basis": "解剖6版第137页，C；肝总动脉与腹腔干是更上游。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:801",
+    "effectiveContentHash": "a569a4e301bd6d5a259670b08edf9ced5e6bb91928dcfa42dda88bc868d13459",
+    "level": 1,
+    "reason": "直接回忆颈外静脉注入锁骨下静脉。",
+    "confidence": "high",
+    "basis": "解剖6版颈外静脉段，C；按教材正常描述。"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:923",
+    "effectiveContentHash": "3ffb781f20acceb0aa4e471771206ad1ed378376c521b7a855643b4df783eb4d",
+    "level": 1,
+    "reason": "直接回忆肩胛线胸膜下界第11肋",
+    "confidence": "high",
+    "basis": "胸膜体表投影"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:8",
+    "effectiveContentHash": "4bf90cd6d2520aabb7029139e718f7e4f36e072a990a517054a9de17027bafd2",
+    "level": 1,
+    "reason": "直接回忆肋胸膜与膈胸膜返折形成肋膈隐窝",
+    "confidence": "high",
+    "basis": "胸膜隐窝"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:18",
+    "effectiveContentHash": "e8fd6a68eba03f0df229917998011a3b897a69fd9becd891c9c698c76771023d",
+    "level": 1,
+    "reason": "直接辨认肺根下胸膜续接所成肺韧带；严格描述是肺根胸膜套向下的双层延伸",
+    "confidence": "medium",
+    "basis": "肺与胸膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:630",
+    "effectiveContentHash": "84b1d17311aa9610bddb2c5107218091b775a5f27da6f6fd07a0af2335ed1c73",
+    "level": 1,
+    "reason": "耳镜是背景，直接回忆光锥在前下",
+    "confidence": "high",
+    "basis": "鼓膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:713",
+    "effectiveContentHash": "e0dca5329036b8ea20694423f42a24ae6bdc8f8f9f0e89509f79daa75368b78b",
+    "level": 1,
+    "reason": "直接回忆颈静脉壁与颈内静脉起始部的固定毗邻",
+    "confidence": "high",
+    "basis": "鼓室壁"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:979",
+    "effectiveContentHash": "17145fcc13be3335d74f7433e96500b661ce9f4f559e4034824743d45501f4a9",
+    "level": 3,
+    "reason": "把标本透明屈光及乳白坚韧的属性用于识别眼外壁，并认定巩膜保护作用",
+    "confidence": "high",
+    "basis": "眼球纤维膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:567",
+    "effectiveContentHash": "fd3c7041d0ac243d9540eea579423267ba0c933e04f469e2c73cb5691fc50a9f",
+    "level": 1,
+    "reason": "直接回忆阴囊两腔各容同侧睾丸和附睾",
+    "confidence": "high",
+    "basis": "阴囊"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:574",
+    "effectiveContentHash": "6af97b405d674feb197d305276874882a6780286008955e1e30a1252bc1bab8a",
+    "level": 1,
+    "reason": "直接回忆三部中海绵体部最长",
+    "confidence": "high",
+    "basis": "男性尿道"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:708",
+    "effectiveContentHash": "6c34c7953870e5205111b1ecf17e4864206030d3141c3ff6f4c67692cc9bacc2",
+    "level": 1,
+    "reason": "直接再认前庭大腺原文位置和开口",
+    "confidence": "high",
+    "basis": "女性外生殖器"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:113",
+    "effectiveContentHash": "d6bbe0e74c00802036c2c643a23eeb2f48b2fb18b69d38acde699535a5028bfe",
+    "level": 1,
+    "reason": "回忆内脏下垂与脾虚升举乏力的原文联系",
+    "confidence": "high",
+    "basis": "脾的生理特性"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:117",
+    "effectiveContentHash": "625a813aa731831ed3b2f717cc0cbcb3f497c0d7c194d3086b4a80bad89a9bf0",
+    "level": 1,
+    "reason": "直接回忆肾阴为一身阴液之本",
+    "confidence": "high",
+    "basis": "肾阴"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:262",
+    "effectiveContentHash": "dffaa3a892f4fc70a87a4c59b1a7b4743e6967ea5c6a457d7eb1f365b2e28124",
+    "level": 2,
+    "reason": "区分宣发向上向外与肃降向内向下各表现",
+    "confidence": "high",
+    "basis": "肺生理功能"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:385",
+    "effectiveContentHash": "bbb32afca3c5bf7262401a99ce8b46134762465bc870344b2481751dec9de936",
+    "level": 1,
+    "reason": "直接回忆上气不足属气陷",
+    "confidence": "high",
+    "basis": "气陷"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:393",
+    "effectiveContentHash": "5059c978cd156c2a4c1a23089f527fd990cdd2f35b75572ec541ba7e9ce5f998",
+    "level": 2,
+    "reason": "辨别先津亏后脉失濡润的方向并排除反向机制",
+    "confidence": "high",
+    "basis": "津液与血关系失调"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:400",
+    "effectiveContentHash": "445755e651796ce1540ecc1cad8344171c0672d464f7f81453d758c39220c93d",
+    "level": 1,
+    "reason": "回忆外燥与内燥的共同易见部位；内燥还见胃肠，不表示独有",
+    "confidence": "high",
+    "basis": "内生五邪内燥及外燥"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "252": {
+    "prompt": "依邵水金《人體解剖學》第六版，卵子通常在輸卵管的哪一部位受精？",
+    "options": [
+      "漏斗部",
+      "壺腹部",
+      "峽部",
+      "子宮部",
+      "以上皆是"
+    ],
+    "answer": 1,
+    "explanation": "依第六版電子教材第 110 頁補充：壺腹部是輸卵管較寬的一段，也是卵子通常受精的部位。漏斗部、峽部和子宮部則是輸卵管的其他分部。",
+    "references": [
+      "https://dict.revised.moe.edu.tw/dictView.jsp?ID=133034&la=0&powerMode=0"
+    ]
+  },
+  "253": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列哪一構造不在精索內？",
+    "options": [
+      "睪丸動脈",
+      "蔓狀靜脈叢",
+      "神經",
+      "射精管",
+      "淋巴管"
+    ],
+    "answer": 3,
+    "explanation": "依第六版電子教材第 106 頁補充：精索內有睪丸動脈、蔓狀靜脈叢、神經和淋巴管等。射精管由輸精管壺腹末端與精囊的排泄管會合形成，穿過攝護腺，並不位於精索內。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Inguinal-male.html",
+      "https://dict.revised.moe.edu.tw/dictView.jsp?ID=129535&la=0&powerMode=0"
+    ]
+  },
+  "255": {
+    "prompt": "依邵水金《人體解剖學》第六版的分類，下列何者不屬於輸精管道？",
+    "options": [
+      "副睪",
+      "尿道",
+      "輸精管",
+      "射精管",
+      "精囊"
+    ],
+    "answer": 4,
+    "explanation": "依第六版電子教材第 104 頁補充：本版把副睪、輸精管、射精管和尿道列為輸精管道。精囊屬於附屬生殖腺，經排泄管分泌液體，本身並不列入輸精管道。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Inguinal-male.html",
+      "https://campusfms.nou.edu.tw/share/pdfDownload?key=1773006955817142439&mediaId=9308"
+    ]
+  }
+}

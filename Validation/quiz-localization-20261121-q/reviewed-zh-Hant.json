@@ -1,0 +1,92 @@
+{
+  "208": {
+    "prompt": "依邵水金《人體解剖學》第六版，梨狀隱窩位於何處？",
+    "options": [
+      "鼻咽",
+      "口咽",
+      "喉咽",
+      "喉腔",
+      "鼻腔"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "電子教材第 75 頁：梨狀隱窩位於喉咽內、喉口兩側，而非喉腔內。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "216": {
+    "prompt": "依邵水金《人體解剖學》第六版，消化腺包括下列哪一組？",
+    "options": [
+      "肝臟、胰臟、脾臟及大唾液腺",
+      "肝臟、胰臟及膽囊",
+      "肝臟、胰臟及顎扁桃腺",
+      "肝臟、胰臟、脾臟及消化管壁內的小腺體",
+      "肝臟、胰臟、大唾液腺及消化管壁內的小腺體"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "電子教材第 69 頁：大唾液腺、肝臟和胰臟屬於大消化腺；消化管壁內另有小腺體。膽囊儲存膽汁，並不是消化腺。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Liver.html"
+    ]
+  },
+  "218": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列哪段腸管沒有結腸帶？",
+    "options": [
+      "盲腸",
+      "橫結腸",
+      "降結腸",
+      "乙狀結腸",
+      "直腸"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "電子教材第 79、81 頁：盲腸和各段結腸具有結腸帶；直腸沒有分立的典型結腸帶。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/SMAIMA.html"
+    ]
+  },
+  "221": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列何者是喉前庭？",
+    "options": [
+      "從喉口到前庭裂平面之間的部分",
+      "聲門裂以下的喉腔部分",
+      "前庭裂以下的喉腔部分",
+      "前庭裂與聲門裂之間的部分",
+      "喉中間腔向兩側延伸的部分"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "電子教材第 92 頁：喉前庭自喉口延伸至前庭裂。前庭裂與聲門裂之間是喉中間腔。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "227": {
+    "prompt": "依邵水金《人體解剖學》第六版，肺下界在腋中線與哪一根肋骨相交？",
+    "options": [
+      "第 5 肋",
+      "第 6 肋",
+      "第 7 肋",
+      "第 8 肋",
+      "第 10 肋"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 96 頁：肺下緣的體表投影在腋中線與第 8 肋相交；胸膜下界在同一條線上的位置更低。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/PPP.html"
+    ]
+  }
+}

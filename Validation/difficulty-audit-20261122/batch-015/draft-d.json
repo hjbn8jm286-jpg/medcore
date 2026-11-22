@@ -1,0 +1,146 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:135",
+    "effectiveContentHash": "f0f5dd11efc5a18b61bbf0727a6a84b07845c9f8ecc7c068644348f63f7def67",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把肝升肺降合并理解为调节气机；选主要联系而非否认其他协作。",
+    "basis": "第六版脏腑关系之肝与肺，A。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:254",
+    "effectiveContentHash": "a7f6847293af9d3fc57c5872d1366b05f0d8e060e210acc231277f76cdc34cbf",
+    "level": 2,
+    "confidence": "high",
+    "reason": "核对五脏系统配属，最短路径以五液排除其余四组、再确认 A 各项。",
+    "basis": "第六版五脏系统配属，A。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:255",
+    "effectiveContentHash": "1b1806f5e53e3603a1fdd49793d2b8937925cad64640eec89e184ebe1611ea5e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对照五脏藏精气与六腑传化物，并辨满与实的固定述语不互置。",
+    "basis": "藏象总论引用五脏别论，B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:256",
+    "effectiveContentHash": "bc44438794a528d233b2fa5ef1d7499479bbe622861bb6cf952a3bcebbf2873e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出心的生理特性是主通明、心火宜降，别项属其他脏。",
+    "basis": "心的生理特性，C；见第六版心主通明等。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:257",
+    "effectiveContentHash": "bdc2d4826a9a75711086a8921ce53a1c4fcae6f11f9448e38ba67b487ea64a04",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按肺气向上、外布散与向下、内肃清区分，卫气和腠理是宣发示例。",
+    "basis": "第六版肺宣发肃降，C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:258",
+    "effectiveContentHash": "f2abdb68a99336f11e014c77ec27c7c7c3efdc7c05c6ef60668589c46b81ee30",
+    "level": 2,
+    "confidence": "high",
+    "reason": "将脾运化水谷形成精微与气血化生相连，区别升清和统血。",
+    "basis": "第六版脾主运化水谷，B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:259",
+    "effectiveContentHash": "f893f3cb1625ed45fdd587434609169d7e248c4bca4ffb730b8ad68caf8fc4af",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分疏泄基本作用调畅气机与其促进血行、运化、生殖等派生作用。",
+    "basis": "第六版肝主疏泄，C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:260",
+    "effectiveContentHash": "24493691a55c1f95688eb8ca581a24363ca5eb5314dd69fce26a84e1a0e46cb1",
+    "level": 2,
+    "confidence": "high",
+    "reason": "从先天之精及其生长发育、生殖效应解释称号，不把肾的其他功能作为主要依据。",
+    "basis": "第六版肾藏精，B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:261",
+    "effectiveContentHash": "9ef369eea05100d328cb40cc4c36b2913c44cfa5736b5f192cfa826eb2ab866c",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨能藏精汁又能排泄助消化的两种属性，只有胆跨两类。",
+    "basis": "第六版六腑、奇恒之腑分类，C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:475",
+    "effectiveContentHash": "8958082ce117db793176dc1774f537b7c060577b150bdb224839922a484efa52",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出水之上源称肺；宣肃行水是解释而非额外作答任务。",
+    "basis": "第六版肺为水之上源直证，D。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:476",
+    "effectiveContentHash": "8a532ae111c7aff622396b198276dbb7c5a0215c191259a08cd6da0e2f36579b",
+    "level": 1,
+    "confidence": "high",
+    "reason": "脾在液为涎是一个直接配属，勿与肾唾混淆。",
+    "basis": "第六版脾在液，C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:477",
+    "effectiveContentHash": "b425d7d70e044c5cff7df2a83156ec791a0340f9466d12ee9f9d2edf393796a8",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆先天之本为肾，不需在新情境推理。",
+    "basis": "第六版肾为先天之本明文，E。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:478",
+    "effectiveContentHash": "4fd8be3a57aed7d92fd8d36e961c9c011e3c1bfeeecd0606a9ddfbbd23f97051",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆中焦如沤，不能错配上焦如雾和下焦如渎。",
+    "basis": "第六版三焦条目引灵枢本篇，B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:479",
+    "effectiveContentHash": "1ab9960f9ce5f685f2ccf7521a62a3921c1d9a25b8f7fab5a7ebc2bc713e4d7e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接对应肝主藏血，而非心主血脉或脾统血。",
+    "basis": "第六版肝藏血，A。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:523",
+    "effectiveContentHash": "9ebd3d9ba37430fb60c0caa2964c6be12244fca379cb5d238bc0b38b65cce51a",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接把藏神归心；其余功能分别属于其他脏。",
+    "basis": "第六版心主藏神，C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:524",
+    "effectiveContentHash": "1d6487d7d0e75573dfc7c8146ff0a573394eef8e9c441348db19c0708ef61cf7",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆肺主治节。",
+    "basis": "第六版肺生理作用与治节出焉，E。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:526",
+    "effectiveContentHash": "0ec3da5d087db74a3ea4964381e4db3de6627b423b69443a1c0c0520513ef357",
+    "level": null,
+    "confidence": "hold",
+    "reason": "同一段既说发赖精血以养，也说头发色泽疏密反映肾精、肾气盛衰；仅问荣枯与何物质盛衰有关，A、C 均得本版支持。",
+    "basis": "第六版第61页肾其华在发；宜限制为毛发直接濡养的物质才锁定 C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:538",
+    "effectiveContentHash": "903039931d6295bdbc1188b35fed9d57e56582ddd24c01aee0a9d60a28ea78e6",
+    "level": null,
+    "confidence": "hold",
+    "reason": "教材严格区分肝气郁结而疏泄失职与肝气虚弱而疏泄不及。工作不顺、情志郁闷、胁痛、脉弦偏前者，缺脉弱/乏力等区分后者线索。",
+    "basis": "第六版肝主疏泄的三种失常；应补合题干的肝气郁结选项或更换线索，不能只用排除法强认 A。"
+  }
+]

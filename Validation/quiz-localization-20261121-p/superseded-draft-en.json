@@ -1,0 +1,97 @@
+{
+  "103": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the coronary arteries is correct?",
+    "options": [
+      "They supply blood to the heart itself",
+      "They arise from the beginning of the pulmonary trunk",
+      "They run in the anterior and posterior interventricular sulci",
+      "There is only one coronary artery",
+      "They supply only the walls of the left and right ventricles"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 128): The right and left coronary arteries arise from the aortic root and supply the heart wall. Their interventricular branches run in the corresponding sulci; this course does not describe both main coronary arteries.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/heart_tables.html",
+      "https://anatomy.ttuhscep.edu/anatomytables/arteries_alpha.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "116": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structure marks the boundary between the atria and ventricles on the surface of the heart?",
+    "options": [
+      "Anterior interventricular sulcus",
+      "Posterior interventricular sulcus",
+      "Coronary sulcus",
+      "Interventricular septum",
+      "Crista terminalis"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 122): The coronary sulcus marks the boundary between the atria and ventricles. The anterior and posterior interventricular sulci mark the boundary between the ventricles on the surface of the heart.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/heart_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "119": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which arteries form the superficial palmar arch?",
+    "options": [
+      "Terminal branch of the ulnar artery and terminal branch of the radial artery",
+      "Terminal branch of the ulnar artery and superficial palmar branch of the radial artery",
+      "Terminal branch of the radial artery and superficial palmar branch of the ulnar artery",
+      "Terminal branch of the radial artery and deep palmar branch of the ulnar artery",
+      "Superficial palmar branch of the ulnar artery and superficial palmar branch of the radial artery"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 135): In the arrangement described by this edition, the terminal branch of the ulnar artery joins the superficial palmar branch of the radial artery. The terminal branch of the radial artery and deep palmar branch of the ulnar artery form the corresponding deep arch.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/anatomytables/arteries_alpha.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "128": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures are within the distribution of the inferior mesenteric artery?",
+    "options": [
+      "Duodenum and pancreas",
+      "Jejunum and ileum",
+      "Appendix, cecum, and ascending colon",
+      "Ascending colon, transverse colon, and sigmoid colon",
+      "Descending colon, sigmoid colon, and upper rectum"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 138): Branches of the inferior mesenteric artery supply the descending colon, sigmoid colon and upper rectum, among the structures listed.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/anatomytables/arteries_alpha.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "130": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where is the venous angle located?",
+    "options": [
+      "At the junction of the internal and external jugular veins",
+      "At the junction of the left and right brachiocephalic veins",
+      "At the junction of the subclavian vein and the internal jugular vein",
+      "Where the external jugular vein drains into the subclavian vein",
+      "Where the azygos vein drains into the superior vena cava"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 143): The internal jugular and subclavian veins on the same side join to form the brachiocephalic vein. Their junction is the venous angle.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/heart_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  }
+}

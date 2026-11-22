@@ -1,0 +1,116 @@
+{
+  "200": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where is the palatine tonsil located?",
+    "options": [
+      "Anterior to the palatoglossal arch",
+      "Within the pharyngeal recess",
+      "Superior to the torus tubarius",
+      "Posterior to the palatopharyngeal arch",
+      "Between the palatoglossal and palatopharyngeal arches"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 75): The palatine tonsil occupies the tonsillar fossa between the palatoglossal and palatopharyngeal arches.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "204": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures bound the isthmus of the fauces, the boundary between the oral cavity and pharynx?",
+    "options": [
+      "Uvula, both palatoglossal arches, and the palatopharyngeal arch",
+      "Uvula, both palatoglossal arches, and the root of the tongue",
+      "Both palatopharyngeal arches, uvula, and the root of the tongue",
+      "Both palatoglossal arches, the palatopharyngeal arch, and the root of the tongue",
+      "Soft palate and the root of the tongue"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 72): The textbook specifies the uvula, the left and right palatoglossal arches, and the root of the tongue.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "231": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which is a common site of nosebleeds?",
+    "options": [
+      "Roof of the nasal cavity",
+      "Anteroinferior part of the nasal septum",
+      "Superior part of the nasal septum",
+      "Upper part of the lateral wall of the nasal cavity",
+      "Lower part of the lateral wall of the nasal cavity"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 89): The anteroinferior part of the septum has a rich, superficial blood supply, making it a common site of nosebleeds.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/nervous_system/ear_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "233": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which paranasal sinus drains less readily when upright because its opening is higher than its floor?",
+    "options": [
+      "Frontal sinus",
+      "Sphenoidal sinus",
+      "Maxillary sinus",
+      "Anterior ethmoidal air cells",
+      "Posterior ethmoidal air cells"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 22): The maxillary sinus opens into the middle nasal meatus. Its opening is higher than its floor, so it drains less readily when upright; that does not mean it cannot drain.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/sorethroat_ans.html",
+      "https://anatomy.ttuhscep.edu/nervous_system/ear_tables.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "235": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which is the narrowest part of the laryngeal cavity?",
+    "options": [
+      "Laryngeal inlet",
+      "Rima vestibuli",
+      "Rima glottidis",
+      "Laryngeal vestibule",
+      "Infraglottic cavity"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 92): The rima glottidis is the opening between the vocal folds and the bases of the arytenoid cartilages. The textbook identifies it as the narrowest part of the laryngeal cavity.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "239": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the pleural cavity is incorrect?",
+    "options": [
+      "It is bounded by the parietal and visceral pleurae",
+      "It is a closed space",
+      "Its pressure is below atmospheric pressure",
+      "It contains a lung and a small amount of serous fluid",
+      "There are separate left and right cavities that do not communicate"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 95): Each pleural cavity is a closed potential space between the pleural layers. It normally has negative pressure and contains a small amount of serous fluid. The lung is in the thoracic cavity, not within the pleural cavity.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

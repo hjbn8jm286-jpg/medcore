@@ -1,0 +1,38 @@
+{
+  "native": {
+    "medicallyReviewed": true,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "answer": 1,
+    "localID": 266,
+    "knowledge": "输卵管",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "chapter": "第五章 生殖系统",
+    "difficulty": 2,
+    "developmentOnly": true,
+    "explanation": "本版教材称输卵管结扎通常在峡部进行；峡部较细、较短且壁较厚。",
+    "kind": "单选",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 77",
+    "answerIndices": [
+      1
+    ],
+    "prompt": "按本版教材，输卵管结扎多在输卵管的哪个部位进行？",
+    "options": [
+      "子宫部",
+      "输卵管峡部",
+      "输卵管壶腹部",
+      "输卵管漏斗部",
+      "输卵管伞"
+    ]
+  },
+  "review": {
+    "key": "B",
+    "evidence": [
+      {
+        "page": 110,
+        "anchor": "2. 峡部 isthmus of uterine tube　短而狭窄，壁较厚，血管较少，水平向外侧移行为壶腹部。输卵管结扎术多在此部进行。",
+        "paragraphHash": "25df5d00f43b81c2784374ea40b51d87e18ac89458b521fa1735b2d2589f12ee"
+      }
+    ],
+    "qa": "B峡部。当前题已由“最佳”修为“按本版教材，多在”，保留限定，不可译为推荐或操作指引；A/C/D为其他分部，E伞是漏斗腹腔口边缘突起而非一段。"
+  }
+}

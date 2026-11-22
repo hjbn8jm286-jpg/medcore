@@ -1,0 +1,43 @@
+{
+  "batch": "U",
+  "stageOnly": true,
+  "candidate": "ReviewedQuizLocalizations.candidate.json",
+  "sha256": "e2c77df6290281ea5204e50306e004e529d2a7154f92de4f81f59e251f0e8f6c",
+  "baseTSHA256": "b43f7738b916cf46392677556306f735905d5708ab9c44e7eefd4601cf58bbc6",
+  "unchangedTItems": 826,
+  "newItems": 48,
+  "totalItems": 874,
+  "questionIDs": [
+    53,
+    201,
+    215,
+    222
+  ],
+  "exactNativeLocators": 11,
+  "supplementalExactParagraphs": 2,
+  "cumulativeTestRows": 839,
+  "cumulativeExactFieldLookups": 5841,
+  "uNegativeChecks": 420,
+  "uMovedOptionsChecks": 48,
+  "qaLogSHA256": "d08d90ffd614113da2d2ad51b404170e25823809fdfc2e9280782938b13ef434",
+  "inputSHA256": {
+    "native-locators.json": "366a8c3c3002c41def9c8593fb6f0ab239553f2e731f8a6f10f27e245912e76b",
+    "native-rows.json": "bd52f223cda717477e5147caec3ee13a69d4fd619dd1ba9b9ec8f4dad0576f4e",
+    "native-rows.lock.json": "af40cdb26f942727e0151e2d5891f273a0c159d4c46683085ffd695a9ddd051e",
+    "raw-vs-effective-batch.json": "8780aa5dcd0c277e0d07742d7bdbfb19acb43b573a9b44a01c92a2b49b7052d2",
+    "reviewed-ar.json": "d10784bdca5184c3efc20fb6029c799aca150e35a658045af3c63edc6900962d",
+    "reviewed-de.json": "3fd6aa5b837586d04380b44d118f2d86a0e44eae89c62c83d9c7a8cf11dba2fd",
+    "reviewed-en.json": "966ebec8464d8dc6ff19cab1e37ad33b6ef28d42f8594c4fc95c32e93543203c",
+    "reviewed-es.json": "9fcfaad75960d7cdb62a91f40811305e9e1119d5130b54a51fb28698da4f84d0",
+    "reviewed-fr.json": "d5ccc733cf2cd8e062fe1893ceafbe12f8390546ea297566669461d57149143f",
+    "reviewed-id.json": "2c90b425db7e04b4a11809f0f0da641d38b89de5da25f378dc6812bdd5bb6a9c",
+    "reviewed-it.json": "362fe7e3f65f999a473db842ce48431e9725e1dc8055a5b09f3b2fa7de2b0e60",
+    "reviewed-ja.json": "2d665a3e5e8a50621ab9ece3b49c587324a842c6c59d93b2b041721306ea766d",
+    "reviewed-ko.json": "2483f65f7cd8024867acd59200dfdeaf5e737237fc10cc5adef460a52cac4e3c",
+    "reviewed-pt.json": "ea4a8b8f7655cee7190f3417fd0631471e0d838432c8e4eb69dce65b1406f367",
+    "reviewed-ru.json": "4168b1f89c3dadd52b858e5f691e42215e8733e0b286478694d817febf13010e",
+    "reviewed-zh-Hant.json": "19efb7a94d0fcd05e46d95904d30218a176b1067b1592c8fed6fb37751d5898c",
+    "source-fixture.json": "e914b0522f29f5b7af17ed2ff546dea8e13ed9e803c1bf50ebb82501741f1b6b",
+    "source-review.json": "89ecccf776a10575418dddebf983e6888c5acb074510aed37d274002ce42bb18"
+  }
+}

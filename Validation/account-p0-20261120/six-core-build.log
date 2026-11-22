@@ -1,0 +1,25 @@
+[0/1] Planning build
+Building for debugging...
+[0/4] Write swift-version--1AB21518FC5DEDBE.txt
+[2/5] Emitting module MedCoreCore
+[3/17] Compiling MedCoreChecks GoogleOAuthChecks.swift
+[4/17] Compiling MedCoreChecks KnowledgeChecks.swift
+[5/17] Compiling MedCoreChecks MaterialQuizChecks.swift
+[6/17] Compiling MedCoreChecks MedicalReviewCases.swift
+[7/17] Compiling MedCoreChecks MistakeStreakChecks.swift
+[8/22] Emitting module MedCoreChecks
+[9/22] Compiling MedCoreChecks AccountIntegrationChecks.swift
+[10/22] Compiling MedCoreChecks AnswerValidationChecks.swift
+[11/22] Compiling MedCoreChecks BrowseChecks.swift
+[12/22] Compiling MedCoreChecks ContributionChecks.swift
+[13/22] Compiling MedCoreChecks CoreChecks.swift
+[14/22] Compiling MedCoreChecks ExamParserChecks.swift
+[15/22] Compiling MedCoreChecks PackageChecks.swift
+[16/22] Compiling MedCoreChecks PersonalBackupChecks.swift
+[17/22] Compiling MedCoreChecks ReviewImportChecks.swift
+[18/22] Compiling MedCoreChecks ServiceChecks.swift
+[19/22] Compiling MedCoreChecks SyncChecks.swift
+[19/22] Write Objects.LinkFileList
+[20/22] Linking MedCoreChecks
+[21/22] Applying MedCoreChecks
+Build of product 'MedCoreChecks' complete! (2.04s)

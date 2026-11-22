@@ -1,0 +1,438 @@
+[
+  {
+    "answer": -1,
+    "answerText": "同一种疾病，由于发病时间、地域、疾病阶段或类型及患者体质等不同而表现为不同的证，因而治疗有异。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "绪论",
+    "developmentOnly": false,
+    "difficulty": 2,
+    "explanation": "关键是同一病、证不同、治法不同；异病同治恰是病名不同而病机、证相近。",
+    "kind": "名词解释",
+    "knowledge": "二、中医学理论体系的主要特点",
+    "localID": 573,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "同病异治",
+    "sourceReference": "用户提供《中医基础理论核心考点与习题》绪论，原题序号D1，习题册第5页 IMG_8103.jpg；李可建、战丽彬《中医基础理论》第六版电子正文第11页。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "answer": -1,
+    "answerText": "不同的疾病在发展变化过程中出现大致相同的病机和证候，因而采用相同的治法和方药。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "绪论",
+    "developmentOnly": false,
+    "difficulty": 2,
+    "explanation": "判断的关键是当前病机、证候是否大致相同，而不是病名是否相同。与之相对，同病异治是同一种病在不同阶段或不同个体呈现不同的证，因而治疗不同。",
+    "kind": "名词解释",
+    "knowledge": "二、中医学理论体系的主要特点",
+    "localID": 575,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "异病同治",
+    "sourceReference": "用户指定名词解释；概念见用户供图《中医基础理论核心考点与习题》第2页重点第12条。教材依据：李可建、战丽彬版电子正文第11页·同病异治与异病同治。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "difficulty": 3,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 242,
+    "medicallyReviewed": false,
+    "options": [
+      "肾小盏",
+      "肾大盏",
+      "肾盂",
+      "肾柱",
+      "脂肪组织"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肾窦内结构不包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 53",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "difficulty": 3,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 243,
+    "medicallyReviewed": false,
+    "options": [
+      "肾筋膜、纤维囊、脂肪囊",
+      "纤维囊、脂肪囊、肾筋膜",
+      "肾筋膜、脂肪囊、纤维囊",
+      "脂肪囊、纤维囊、肾筋膜",
+      "脂肪囊、肾筋膜、纤维囊"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肾被膜由内向外依次为 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 54",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "difficulty": 3,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 245,
+    "medicallyReviewed": false,
+    "options": [
+      "尿道内口与膀胱底之间",
+      "输尿管间襞与膀胱尖之间",
+      "尿道内口与膀胱尖之间",
+      "尿道内口与两输尿管口之间",
+      "尿道内口周围的三角形区域"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "膀胱三角的位置在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 56",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "difficulty": 3,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 241,
+    "medicallyReviewed": false,
+    "options": [
+      "输尿管",
+      "肾动脉",
+      "肾静脉",
+      "神经",
+      "淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不通过肾门的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 52",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "difficulty": 3,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 244,
+    "medicallyReviewed": false,
+    "options": [
+      "与髂血管交叉处",
+      "与腹主动脉交叉处",
+      "与输精管相交处(男性)",
+      "斜穿膀胱壁处",
+      "与子宫动脉交叉处(女性)"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输尿管第二个狭窄位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 55",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "difficulty": 3,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 246,
+    "medicallyReviewed": false,
+    "options": [
+      "左髂总动脉的末端后面",
+      "左髂外动脉的起始部",
+      "左髂内动脉的起始部",
+      "左髂总动脉的末端前面",
+      "左髂内动脉的末端前面"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "在小骨盆入口处左输尿管越过( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 57",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "difficulty": 3,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 248,
+    "medicallyReviewed": false,
+    "options": [
+      "形似蚕豆的实质性器官",
+      "内侧缘凹陷为肾门",
+      "肾门是肾血管、淋巴管、神经和肾盂出入的部位",
+      "右侧肾蒂较左侧长",
+      "出入肾门的结构由结缔组织包被称为肾蒂"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于肾形态的描述,错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 59",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第四章 泌尿系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "肾锥体底朝向皮质，尖朝向肾窦；2～3个尖端合成1个肾乳头。",
+    "kind": "单选",
+    "knowledge": "肾",
+    "localID": 247,
+    "medicallyReviewed": true,
+    "options": [
+      "分为肾皮质和肾髓质两部分",
+      "皮质位于浅层,由肾小体和肾小管构成",
+      "髓质位于深部,由15~20个肾锥体组成",
+      "肾锥体的尖朝向皮质,称为肾乳头",
+      "皮质伸入肾锥体之间的称为肾柱"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于肾实质的描述,错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 58",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第四章 泌尿系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "膀胱三角黏膜和肌层是紧密连接，而非疏松连接。",
+    "kind": "单选",
+    "knowledge": "膀胱",
+    "localID": 249,
+    "medicallyReviewed": true,
+    "options": [
+      "是膀胱肿瘤、结核好发部位",
+      "在膀胱底的内面",
+      "缺少黏膜下层",
+      "位于两输尿管口与尿道内口连线之间",
+      "黏膜与肌层疏松相连"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于膀胱三角的描述,错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 60",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "通常受精在输卵管壶腹部。",
+    "kind": "单选",
+    "knowledge": "输卵管",
+    "localID": 252,
+    "medicallyReviewed": true,
+    "options": [
+      "漏斗部",
+      "壶腹部",
+      "峡部",
+      "子宫部",
+      "以上均是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输卵管内卵子受精的部位一般在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 63",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "精索可有输精管与血管、神经等；射精管不是精索内容。",
+    "kind": "单选",
+    "knowledge": "精索",
+    "localID": 253,
+    "medicallyReviewed": true,
+    "options": [
+      "睾丸动脉",
+      "蔓状静脉丛",
+      "神经",
+      "射精管",
+      "淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "精索内不含有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 64",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "输精管道为附睾、输精管、射精管、尿道；精囊是附属腺。",
+    "kind": "单选",
+    "knowledge": "输精管",
+    "localID": 255,
+    "medicallyReviewed": true,
+    "options": [
+      "附睾",
+      "尿道",
+      "输精管",
+      "射精管",
+      "精囊腺"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输精管道不包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 66",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "子宫峡为子宫体、颈连接部的较狭细部分，区别于输卵管峡。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 251,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫底与子宫体的连接处",
+      "子宫体与子宫颈的连接处",
+      "子宫颈与阴道的连接处",
+      "子宫颈阴道上部与阴道部连接处",
+      "女性节育手术的常用结扎部位"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "子宫峡是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 62",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "子宫主韧带固定子宫颈、防止向下脱垂。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 254,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫阔韧带",
+      "子宫骶韧带",
+      "子宫主韧带",
+      "子宫圆韧带",
+      "以上全是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "维持子宫正常位置,防止子宫颈向下脱垂的主要韧带( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 65",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "difficulty": 1,
+    "explanation": "子宫位于膀胱与直肠之间，后方邻直肠。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 257,
+    "medicallyReviewed": true,
+    "options": [
+      "骶骨",
+      "阴道",
+      "乙状结肠",
+      "卵巢",
+      "直肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "子宫后面邻( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 68",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "子宫圆韧带主要维持前倾；骶韧带主要协同维持前屈。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 259,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫圆韧带",
+      "子宫阔韧带",
+      "子宫主韧带",
+      "子宫骶韧带",
+      "卵巢悬韧带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "维持子宫前倾的主要韧带是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 70",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

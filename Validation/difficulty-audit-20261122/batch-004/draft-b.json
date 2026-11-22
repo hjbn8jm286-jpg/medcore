@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:299",
+    "effectiveContentHash": "0bd30c831168674bae492d54a8bdcc50d6248f47253e3df7b14fe3f7553aace7",
+    "level": 2,
+    "reason": "由食管下段定位教材既定的门腔静脉吻合，认出门静脉与上腔静脉系统；不必推断陌生侧支。",
+    "confidence": "medium",
+    "basis": "C；胃左静脉与食管丛、奇静脉之间为固定联系，本版肝门静脉吻合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:301",
+    "effectiveContentHash": "56d18e42b62cc6ab95c8fce4c36e0acdc3a44df00d9f5fa27cededb52b06c109",
+    "level": 1,
+    "reason": "直接复述腹腔干固定三大分支，包括胃左、脾和肝总动脉。",
+    "confidence": "high",
+    "basis": "ABC；两干扰项明显属于另一分支类别，无需区分走行或分布。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:586",
+    "effectiveContentHash": "97ff47cf0806642bb7766eb29b39d9ffe9f5ed97d1d813506a100b100cb6bec0",
+    "level": 1,
+    "reason": "根据肘窝常用浅静脉这一熟悉用途直接填名称。",
+    "confidence": "high",
+    "basis": "肘正中静脉；不要求实施穿刺，教材上肢浅静脉段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:599",
+    "effectiveContentHash": "4560267e86b90a973d83a757902a1bba5e7799b7a35202188e5a6290976497e0",
+    "level": 2,
+    "reason": "按既定四段把主分支匹配到各段，并区分胸壁支和腹部成对/不成对脏支；无新场景推演。",
+    "confidence": "high",
+    "basis": "参考答案明确各段及代表性分支；是分类纲要，不因论述体例升到L4。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:709",
+    "effectiveContentHash": "0298e916b26b0480558c66d356966bb60f401fa783a4777afd055f48888e5f96",
+    "level": 2,
+    "reason": "说明教材已固定的危险三角范围及其面静脉交通方向；无陌生病例或竞争路径待比较。",
+    "confidence": "high",
+    "basis": "教材面静脉条目明确鼻根与两口角、缺乏静脉瓣及内眦—眼静脉—海绵窦交通。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:710",
+    "effectiveContentHash": "9bc8163b50c67df83d9e6a14f43d10a7883974ea152cbbbcf7faa0a840fe97c6",
+    "level": 2,
+    "reason": "按腹部成对与不成对脏器的相近区域区别腰干和肠干；两条线索把淋巴干的管辖范围作定向划分。",
+    "confidence": "medium",
+    "basis": "配伍文字键A/B；教材淋巴干段，两小问互不依赖，不构成L3。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:794",
+    "effectiveContentHash": "320569cf3b1252f552afa16fe5d658d7cc0e3d9d49470d22b5d96ef4de0a68f3",
+    "level": 1,
+    "reason": "直接复述心、动脉、毛细血管、静脉及其运输作用的定义。",
+    "confidence": "high",
+    "basis": "一个概念的标准构成；无需解释单个器官的功能机制。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:83",
+    "effectiveContentHash": "5f88a70defc80b6fac1ebf22e70ae78cc335c627a17414f8fb13a757b4c5105e",
+    "level": 1,
+    "reason": "辨认给定浅静脉经过踝的位置为错误；知道大隐内踝前即可。",
+    "confidence": "high",
+    "basis": "B；教材大隐静脉与小隐静脉的走行，解析进一步对照。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:307",
+    "effectiveContentHash": "5fb5096001a52cb7c1c85213b9227db9571cb37d84a92e6bed3bbc0d381a6cd6",
+    "level": 1,
+    "reason": "直接识别分隔两心房的结构是房间隔。",
+    "confidence": "high",
+    "basis": "D；卵圆窝为解析补充。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:302",
+    "effectiveContentHash": "36b1aae953c755d844ba513a14a81dc7811d73ad6249cf339eb8ed06c621f9db",
+    "level": 1,
+    "reason": "直接再认淋巴系统的三类构成，其他两项并非同类结构。",
+    "confidence": "high",
+    "basis": "BDE；淋巴管道、器官、组织是一个完整定义列举。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:622",
+    "effectiveContentHash": "e19e386ceb99cc31834678e19f12cf59b20a305d8f4bd3b0169f91273e5646bc",
+    "level": 1,
+    "reason": "按已学发源部位直接填腹主动脉。",
+    "confidence": "high",
+    "basis": "肾上腺中动脉段；题中「多」与典型范围一致。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:811",
+    "effectiveContentHash": "6ec84e2b1541f88b69fa80807e966d7a58b30308c4337e95a8b8b231ca51ec27",
+    "level": 3,
+    "reason": "按题给起点和终点，把下肢静脉回流方向接到右心及肺动脉，追踪血栓到肺。",
+    "confidence": "medium",
+    "basis": "参考主要通路完整，不要求写瓣膜或所有分支；不是新发机制的鉴别。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:810",
+    "effectiveContentHash": "d2d36be04b6239f6eb9db2f47d6cfc822025f08fa554075ddad16b4f7b242f85",
+    "level": 2,
+    "reason": "将胰十二指肠上/下动脉及脾动脉胰支分别与来源和供应区对应。",
+    "confidence": "high",
+    "basis": "固定来源及分布；题面未给闭塞等新信息。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:809",
+    "effectiveContentHash": "4ce74b3a47351969fba186305603a87da029e9c9b50a57dc27ac95b64f6bef32",
+    "level": 1,
+    "reason": "复述颈动脉窦的常规定义（部位和压力感受）。",
+    "confidence": "high",
+    "basis": "参考答案同教材；小球化学感受为解析辨析，非另一个必答。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:84",
+    "effectiveContentHash": "f0d99fe409fb4f266103326e7e30cc2e170736691b0255e617c62df400dc9a38",
+    "level": 1,
+    "reason": "直接用肺动脉正常携低氧血这一反例否定「所有」。",
+    "confidence": "high",
+    "basis": "B；动脉以离心方向定义，题面无新场景。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:308",
+    "effectiveContentHash": "fa7a334f1d267aa2f5b4d8e8dc79ef4b3bf6e9d1b18d842ab751e8df34e93c10",
+    "level": 1,
+    "reason": "直接再认室间隔缺损好发膜部。",
+    "confidence": "high",
+    "basis": "A；教材房间隔和室间隔原文，其他两项不构成合理竞争。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:319",
+    "effectiveContentHash": "7634476d5f37a3adb6df6f39f6b1854570ba80457319b3a7fea86a110c19e97a",
+    "level": 2,
+    "reason": "按身体区域区分可向腋淋巴结回流的来源，需选全乳房、外侧胸壁、上肢。",
+    "confidence": "high",
+    "basis": "ACE；腋淋巴结收集范围并非单一记忆对象。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:808",
+    "effectiveContentHash": "51861d0ddc5fe23ec5705d85d1020383df8a12f4de456fb98f0edcc709f44eb0",
+    "level": 2,
+    "reason": "沿同一静脉的上端、下端及汇合角配齐三项，核心是连通关系的方向与位置。",
+    "confidence": "medium",
+    "basis": "教材颈内静脉及静脉角；若将单一固定三空视为记忆，L1也是边界值。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:877",
+    "effectiveContentHash": "a529f10b4cc4d3205e3f60770e7633ea581aa978ee8e76246e0d0891e7745373",
+    "level": 4,
+    "reason": "从回流受阻这一共同条件出发，逐处分辨门侧与腔侧吻合段，并区分扩张与破裂才出血，两类联系缺一不能完整回答。",
+    "confidence": "medium",
+    "basis": "教材直肠与脐周途径和曲张破裂条件均直证；未要求在竞争病因间作多步鉴别，不达L5。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:872",
+    "effectiveContentHash": "f25a26433a0d318fc611286ddeaf6358b39d8b8e4c7601a806c023c3f26e9d77",
+    "level": 2,
+    "reason": "将四个心腔的入口、出口及代表性内部结构按房室方向分类匹配。",
+    "confidence": "high",
+    "basis": "四腔既定解剖；不要求从瓣膜故障或患者征象去推导。"
+  }
+]

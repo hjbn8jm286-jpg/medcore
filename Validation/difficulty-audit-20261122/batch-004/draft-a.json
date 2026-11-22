@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:14",
+    "effectiveContentHash": "afc1976d9dd9b2d4ac6fff8350d12b5213712ce01a7e5184706ed4f494687104",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分生长板骺软骨和覆盖关节面的关节软骨；其余选项为骨基本构造。",
+    "basis": "骨的构造；单选标量B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:30",
+    "effectiveContentHash": "d2866b7ac15fb90a12b10336a4c3dc953e2ed9d096ccaaddb9e30df8474e2482",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以骨组织构造区分板障、椎体内部与长骨骨干及骨端外层，排除关节软骨。",
+    "basis": "骨松质分布；键BC，按主要组织层判断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:45",
+    "effectiveContentHash": "3267e4213c4b378d79ed2ec0c1a91249e02cac9aa8f17c677584f5b2fd0dd930",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆成人躯干骨按数量对应椎骨、胸骨和肋。",
+    "basis": "躯干骨总述；完整三空。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:108",
+    "effectiveContentHash": "9f91e57d2aa1caa0567026bd3274a75673cf9db69752d61a63e70471d3edaec2",
+    "level": 1,
+    "confidence": "high",
+    "reason": "回忆定义所需骶尾骨和双侧髋骨及其连结，作用是同组直记。",
+    "basis": "骨盆组成和作用条目；参考定义完整。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:109",
+    "effectiveContentHash": "60272bc7bbbddb4a9463ae6a793b66913d732c4244429ead79b9f7f173f7570d",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "题目只要求列名，逐项回忆七种韧带，不要求解释部位和功能。",
+    "basis": "椎骨的韧带连结七条原文直证；无逐点分值。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:78",
+    "effectiveContentHash": "8f85615f7dec6386f782ccd3ee054aaaa7b863dcdced00cbdc73a17badf34bcb",
+    "level": 1,
+    "confidence": "high",
+    "reason": "两条独立肌肉动作对应：伸膝股四头肌，足背屈胫骨前肌。",
+    "basis": "肌学中相关动作；完整配伍C/D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:15",
+    "effectiveContentHash": "60ddc57d5c5d38fdb020b796806d2db75bbfcf807518926238f9f3c18ac0c5c9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "题面限定教材举例，仅回忆列出的髂嵴；不要把终身有红髓的任一骨都算教材举例。",
+    "basis": "第六版骨髓段区分含红髓骨与髂嵴、胸骨举例；标量D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:31",
+    "effectiveContentHash": "4495adb3c93ec0fadbd42955cf1f679ea0bda8a0a67bce2ae22daf71e643861b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分骨密质、骨松质和骨髓的构造及功能；造血是红骨髓而非骨松质本身。",
+    "basis": "骨构造与骨髓段；键ADE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:46",
+    "effectiveContentHash": "97567f9e3c7bdb0535efac703fa18e29d40f80138cb46caab76ece0d95572ab9",
+    "level": 2,
+    "confidence": "high",
+    "reason": "分别按形态和位置为椎骨归类，再分辨椎体与椎弓的前后布局。",
+    "basis": "总论不规则骨例及躯干骨椎骨形态；完整四空。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:176",
+    "effectiveContentHash": "91b30a464f805d03488e584745a0cf762f7ac96475fe336c1a99fb1ed92dce2e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用相邻椎骨的同侧上下切迹与同一椎骨围成的椎孔相区分。",
+    "basis": "椎骨结构条目；定义和解析均支持。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:110",
+    "effectiveContentHash": "e0c8991395317ffce81f69f795b4957a67862844f306b1d95f2667b018240092",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "将肩的关节面、薄松囊及周围稳定结构、各种运动按三类归位，无独立临床推导。",
+    "basis": "肩关节特点正文直接覆盖；参考答案充分，无逐点权重；囊内不等于滑膜腔内。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:79",
+    "effectiveContentHash": "e8564664e43424c6d0888c4d93fa9b14ba8c317771f5bdf15bd28ebe512b6b23",
+    "level": 1,
+    "confidence": "high",
+    "reason": "两个独立的识记对应：齿突就是枢椎标志、无椎体环形就是寰椎。",
+    "basis": "寰椎/枢椎形态，完整B/A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:16",
+    "effectiveContentHash": "0353299a311168c5a64a9f87154d236b76ef58503f3d5357eb852af4244691ca",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把第六版幼儿椎骨32～33代入题设躯干骨总量，双侧12对肋换算为24再加胸骨1。",
+    "basis": "第9页计数原文，题设排除幼龄胸骨分别计数；标量C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:32",
+    "effectiveContentHash": "294b6668bf986ba51328981d5d4e53c045a9ab247338fb92da333a405a00c7b9",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分骨按位置与按形态的两种分类，排除长骨，须选全四类。",
+    "basis": "骨学总论位置分类；键ABDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:47",
+    "effectiveContentHash": "db3e76714c2728d5bd2df5075bb3a60be52b059928e150e9063557e27015cc1d",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接对应肱骨体后沟为桡神经沟、内上髁后沟为尺神经沟。",
+    "basis": "肱骨形态描述，完整两空。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:178",
+    "effectiveContentHash": "cf72c594aa7c9b722283c591e21cb26e9df9b154fa6a36c621bafd12c98d4337",
+    "level": 1,
+    "confidence": "high",
+    "reason": "回忆肌腱定义，包括与肌腹相比不收缩及作为附着结构。",
+    "basis": "肌学总论；解释与韧带有区分但题干未要求比较。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:111",
+    "effectiveContentHash": "7ca978a8260b9c12a69b5fa6064dd9d7c0020f74397fa0703b6ef8ca5e0e19da",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "以共囊三关节理解屈伸和旋转归属，旋前后还需要桡尺远侧共同参与。",
+    "basis": "第六版第30～31页组成、运动；参考答案具体无逐点权重。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:80",
+    "effectiveContentHash": "9d289a8ed5984a1ea8c068edd3ee6eaf0cba8e0770dbb25f22fd7bc3f6c5a651",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分膜内成骨和软骨内成骨，将颅盖顶骨、长骨肱骨分别归入。",
+    "basis": "骨发生分类；完整A/B；其余并非本版正常成骨类别。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:17",
+    "effectiveContentHash": "2fe16ed0cccadbd49e3c73b2c51549bc43125575ecb12f79679fb21992614765",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区别椎体+椎弓围成椎孔与相邻椎切迹围成椎间孔；单选B。",
+    "basis": "椎骨结构条目；标量B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:33",
+    "effectiveContentHash": "ca36ff9e288958d196d5636ae984c7829b36a70dde4f0f2397d7407e552761d0",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按成对与单个划分典型椎骨七突起，选横突及上下关节突，排除单一棘突。",
+    "basis": "典型椎骨形态；键ABC。"
+  }
+]

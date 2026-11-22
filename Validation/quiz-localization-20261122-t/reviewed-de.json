@@ -1,0 +1,121 @@
+{
+  "66": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussagen zu den beiden Kammern und den Bewegungen im Kiefergelenk bei intaktem Discus articularis sind richtig?",
+    "options": [
+      "Der Discus articularis teilt die Gelenkhöhle in eine obere und eine untere Kammer",
+      "Bei intaktem Discus articularis stehen die obere und die untere Kammer stets in direkter Verbindung",
+      "Bei weiter Mundöffnung können der Discus articularis und der Unterkieferkopf gemeinsam nach vorn gleiten",
+      "Die obere Kammer ermöglicht vor allem die Gleitbewegung des Discus articularis gegenüber dem Schläfenbein",
+      "Die untere Kammer ermöglicht vor allem die Drehung des Unterkieferkopfes gegenüber dem Discus articularis"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 37–38: Der intakte Discus articularis trennt beide Kammern; sie stehen nicht direkt miteinander in Verbindung. Beim Öffnen des Mundes können Discus und Unterkieferkopf gemeinsam nach vorn gleiten. Aus den im Lehrbuch beschriebenen Bewegungsbeziehungen folgt: Oben gleitet vor allem der Discus gegenüber dem Schläfenbein, unten dreht sich vor allem der Unterkieferkopf gegenüber dem Discus.",
+    "references": [
+      "https://edoc.ub.uni-muenchen.de/7792/1/Svejda_Michaela.pdf",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "69": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussagen zum Schultergelenk sind richtig?",
+    "options": [
+      "Es wird vom Humeruskopf und der Gelenkpfanne des Schulterblatts gebildet",
+      "Innerhalb der Gelenkkapsel verläuft die Sehne des kurzen Bizepskopfs",
+      "Die Gelenkkapsel ist dick und widerstandsfähig und wird nicht durch Sehnenfasern verstärkt",
+      "Anteroinferiore Luxationen sind am häufigsten",
+      "Es gehört zu den beweglichsten Gelenken des menschlichen Körpers"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 29: Der Humeruskopf und die Gelenkpfanne des Schulterblatts bilden das Schultergelenk. Innerhalb der Kapsel verläuft die Sehne des langen Bizepskopfs. Die Kapsel ist dünn und locker und wird durch Sehnen verstärkt. Anteroinferior fehlt die Verstärkung durch Sehnen; daher luxiert das Gelenk am häufigsten nach vorn unten. Der große Kopf und die flache Pfanne ermöglichen einen großen Bewegungsumfang.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Bewegungsapparat/bewapp_HTML/schulter/schulGlehr08.htm",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ]
+  },
+  "213": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Kombination aus Lage und Abstand trifft auf die zweite Ösophagusenge zu?",
+    "options": [
+      "Am Übergang vom Rachen zum Ösophagus, etwa 15 cm von den mittleren Schneidezähnen entfernt",
+      "Am Hiatus oesophageus des Zwerchfells, etwa 40 cm von den mittleren Schneidezähnen entfernt",
+      "An der Kreuzung mit dem rechten Hauptbronchus, etwa 25 cm von den mittleren Schneidezähnen entfernt",
+      "An der Kreuzung mit dem linken Hauptbronchus auf Höhe zwischen dem vierten und fünften Brustwirbelkörper, etwa 25 cm von den mittleren Schneidezähnen entfernt",
+      "An der Kreuzung mit dem linken Hauptbronchus auf Höhe des zehnten Brustwirbelkörpers, etwa 40 cm von den mittleren Schneidezähnen entfernt"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 76: Die zweite Enge liegt an der Kreuzung mit dem linken Hauptbronchus, zwischen den Wirbelkörpern von Th4 und Th5 und etwa 25 cm von den mittleren Schneidezähnen entfernt. Das Ende des Aortenbogens nennt diese Auflage nicht als eigenen Orientierungspunkt.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxOrgane09.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "217": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche der folgenden Aussagen ist falsch?",
+    "options": [
+      "Das Jejunum hat einen größeren Durchmesser und eine dickere Wand",
+      "Die Ringfalten der Ileumschleimhaut sind hoch und stehen dicht",
+      "In der Jejunumschleimhaut liegen verstreute solitäre Lymphfollikel",
+      "Das Ileum liegt vorwiegend in der Nabelregion und der rechten Leistenregion",
+      "Das Jejunum liegt vorwiegend in der linken seitlichen Bauchregion und der Nabelregion"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 78–79: Die Ringfalten stehen im Jejunum dicht und sind hoch; im Ileum stehen sie weiter auseinander und sind niedriger. Im Ileum finden sich häufig aggregierte Lymphfollikel.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Verdauung/magendarm_10_41.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "228": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche der folgenden Aussagen ist falsch?",
+    "options": [
+      "Die Lungen liegen beiderseits des Mediastinums",
+      "Die Lungenspitze ragt 2–3 cm über den medialen Abschnitt der Clavicula hinaus",
+      "Die Lungenbasis ist stumpf gerundet und liegt dem Zwerchfell an",
+      "Die untere Hälfte des Vorderrands der linken Lunge weist eine Herzkerbe auf",
+      "Die rechte Lunge ist breiter und kürzer, die linke schmaler und länger"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 94: Die Lungenspitze ist stumpf gerundet. Die Lungenbasis ist die nach oben konkave Zwerchfellfläche und liegt dem Zwerchfell an. Die Aussage, die Lungenbasis sei stumpf gerundet, schreibt ihr ein Merkmal der Lungenspitze zu.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxHilum01.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "237": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche der folgenden Aussagen ist falsch?",
+    "options": [
+      "Der rechte Hauptbronchus ist weiter und kürzer",
+      "Der linke Hauptbronchus verläuft steiler",
+      "Die Tracheahinterwand enthält keinen Trachealknorpel und besteht aus Bindegewebe und glatter Muskulatur",
+      "Die Trachea wird durch C-förmige Trachealknorpel gestützt",
+      "Hinter der Trachea liegt der Ösophagus; seitlich an ihrem oberen Abschnitt liegt beidseits die Schilddrüse"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 93–94: Der rechte Hauptbronchus ist weiter und kürzer und verläuft steiler. Links ist er enger und länger und verläuft eher horizontal. Daher ist die Aussage, links verlaufe er steiler, falsch.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxHilum01.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  }
+}

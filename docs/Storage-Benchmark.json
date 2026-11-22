@@ -1,0 +1,34 @@
+{
+  "rows": 1000000,
+  "chapter_count": 10,
+  "rows_per_chapter": 100000,
+  "database_bytes": 344014848,
+  "build_seconds": 22.21,
+  "page_1000_queries": {
+    "p50_ms": 0.054,
+    "p95_ms": 0.262,
+    "max_ms": 0.513
+  },
+  "filter_1000_queries": {
+    "p50_ms": 0.247,
+    "p95_ms": 0.594,
+    "max_ms": 2.61
+  },
+  "page_plan": [
+    [
+      4,
+      0,
+      196,
+      "SEARCH questions USING INTEGER PRIMARY KEY (rowid>?)"
+    ]
+  ],
+  "filter_plan": [
+    [
+      5,
+      0,
+      49,
+      "SEARCH questions USING INDEX scope_page (chapter=? AND kind=? AND difficulty=? AND id>?)"
+    ]
+  ],
+  "limits": "Warm local SQLite baseline only; excludes UI, package validation, network, full-text search and paper generation."
+}

@@ -1,0 +1,23 @@
+{
+  "252": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 난자는 보통 자궁관의 어느 부위에서 수정되는가?",
+    "options": ["자궁관깔때기", "자궁관팽대", "자궁관잘룩", "자궁관의 자궁부분", "위의 모든 부위"],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 110쪽, ISBN 9787524700302): 자궁관팽대는 자궁관의 내강이 넓어진 부분으로 가쪽에서 자궁관깔때기로 이어진다. 난자와 정자가 결합하는 부위는 보통 자궁관팽대이다.",
+    "references": ["https://m.kmle.co.kr/search.php?Search=uterine+tubes", "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1013441&ty=B"],
+    "answer": 1
+  },
+  "253": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 다음 중 정삭에 포함되지 않는 구조는 무엇인가?",
+    "options": ["고환동맥", "덩굴정맥얼기", "신경", "사정관", "림프관"],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 106쪽, ISBN 9787524700302): 정삭에는 정관, 고환동맥, 덩굴정맥얼기, 신경, 림프관 등이 들어 있다. 사정관은 정관 팽대부의 끝과 정낭의 배출관이 합쳐져 형성되며 전립선을 통과한다. 정삭에 포함되는 정관과는 다른 구조이다.",
+    "references": ["https://contents.kocw.or.kr/KOCW/document/2015/chungnam/kimdongwoon/1.pdf", "https://www.gachon.ac.kr/bbs/healthcare/829/65683/download.do"],
+    "answer": 3
+  },
+  "255": {
+    "prompt": "중국어 교재 『인체해부학』 제6판의 분류에 따르면, 남성의 생식관(정자가 지나가는 통로)에 포함되지 않는 것은 무엇인가?",
+    "options": ["부고환", "요도", "정관", "사정관", "정낭"],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 104쪽, ISBN 9787524700302): 이 교재는 부고환, 정관, 사정관, 요도를 남성 생식관에 포함한다. 정낭은 전립선, 망울요도샘과 함께 부속샘으로 분류한다.",
+    "references": ["https://www.gachon.ac.kr/bbs/healthcare/829/65683/download.do", "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1013441&ty=B"],
+    "answer": 4
+  }
+}

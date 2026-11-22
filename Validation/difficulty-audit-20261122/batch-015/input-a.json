@@ -1,0 +1,746 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:192",
+    "effectiveContentHash": "91d9cd76382f542557a9724fa658437be23673fe4caab90712f0050c6faf0d3d",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "肝门为脏面的横沟，有肝管、肝固有动脉和肝门静脉分支等出入；肝静脉不通过这里。",
+    "kind": "单选",
+    "knowledge": "肝",
+    "localID": 192,
+    "medicallyReviewed": true,
+    "options": [
+      "肝左、右管",
+      "肝固有动脉的左、右支",
+      "肝门静脉左、右支",
+      "肝静脉",
+      "肝的神经和淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不经肝门出入的结构是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 3",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:273",
+    "effectiveContentHash": "bfb8308c5575f615c7831154fb90c52992032d2ed0abf308e793007af8bf64d8",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "多选",
+    "knowledge": "肝",
+    "localID": 273,
+    "medicallyReviewed": true,
+    "options": [
+      "肝总管",
+      "肝固有动脉",
+      "肝左、右管",
+      "肝静脉",
+      "肝门静脉"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "进出肝门的结构有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 4",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:193",
+    "effectiveContentHash": "5218424ac6ed7829b54f24a9fde37d397650d1e5680210c1af9e678518615649",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "肝左纵沟前部容纳肝圆韧带，后部容纳静脉韧带。",
+    "kind": "单选",
+    "knowledge": "肝",
+    "localID": 193,
+    "medicallyReviewed": true,
+    "options": [
+      "胆囊",
+      "静脉韧带",
+      "下腔静脉",
+      "肝圆韧带",
+      "肝镰状韧带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肝脏左纵沟的后半部内有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 4",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:274",
+    "effectiveContentHash": "bf393d4e9a053cf2807eadc3ccca55fedcee518b3cb5346f0b755fa123c9ce7e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "多选",
+    "knowledge": "胃",
+    "localID": 274,
+    "medicallyReviewed": true,
+    "options": [
+      "胃底",
+      "胃体",
+      "幽门管",
+      "幽门窦",
+      "贲门部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "属于胃分部的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 5",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:194",
+    "effectiveContentHash": "012a55abebf1a325680bae2a958c9fd41c83a7438154cf344eda8fc1c962492a",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "食管第二狭窄为食管与左主支气管交叉处，平第4、5胸椎体之间，距中切牙约25 cm。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 194,
+    "medicallyReviewed": true,
+    "options": [
+      "起始处",
+      "穿膈处",
+      "与左主支气管交叉处",
+      "与右主支气管交叉处",
+      "与胃相接处"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管的第二个狭窄位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 5",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:275",
+    "effectiveContentHash": "a1a6cf87c00f749219612f88a3bd8ff85db75e4d16cf8c8600b2401f3ecd803c",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "多选",
+    "knowledge": "肝",
+    "localID": 275,
+    "medicallyReviewed": true,
+    "options": [
+      "胆囊",
+      "上腔静脉",
+      "静脉韧带",
+      "肝静脉",
+      "下腔静脉"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "参与构成肝脏“H”形沟的结构有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 6",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:196",
+    "effectiveContentHash": "e900a772d8c87e0079e029279d0fefe49c3759a070fc8fd5630dfdf94e7a307e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "小肠自幽门至盲肠，包括十二指肠、空肠和回肠。结肠带、结肠袋、肠脂垂是盲肠和结肠的外形特征。",
+    "kind": "单选",
+    "knowledge": "小肠",
+    "localID": 196,
+    "medicallyReviewed": true,
+    "options": [
+      "上端起自胃的幽门",
+      "包括十二指肠、空肠、回肠三部分",
+      "有肠脂垂、结肠带、结肠袋",
+      "多属于腹膜内位器官",
+      "管壁由黏膜、黏膜下组织、肌组织和外膜四层构成"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于小肠的说法,何者不对?( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 7",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:276",
+    "effectiveContentHash": "05338e093eadb59d4974ccd3759da1b287c07fae4fc0ab350b83a4c3af41a4b7",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "消化管壁由内向外通常分为黏膜、黏膜下层、肌层和外膜。黏膜皱襞不是独立的层。",
+    "kind": "多选",
+    "knowledge": "消化管壁",
+    "localID": 276,
+    "medicallyReviewed": true,
+    "options": [
+      "黏膜",
+      "黏膜皱襞",
+      "黏膜下层",
+      "肌层",
+      "外膜"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "消化管壁的构造一般包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 7",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:197",
+    "effectiveContentHash": "ab22f80f2abcacf8b152885afdbbf8bb4ba01c7ba0fc49930ebe7c889d418cfa",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "三项外形标志均见于盲肠和结肠，并非见于整个大肠。",
+    "kind": "单选",
+    "knowledge": "结肠",
+    "localID": 197,
+    "medicallyReviewed": true,
+    "options": [
+      "大肠全长",
+      "直肠",
+      "阑尾",
+      "回肠",
+      "结肠和盲肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "结肠带、结肠袋、肠脂垂存在于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 8",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:277",
+    "effectiveContentHash": "47c3d90b135a2361d7cb05706ef9f20e54551cb195456e1e3d2eb399a9b018ce",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽峡由腭垂、左右腭舌弓和舌根围成。腭扁桃体位于腭舌弓与腭咽弓之间的扁桃体窝，不参与咽峡边界。",
+    "kind": "多选",
+    "knowledge": "咽",
+    "localID": 277,
+    "medicallyReviewed": true,
+    "options": [
+      "腭垂",
+      "腭扁桃体",
+      "左、右腭舌弓",
+      "舌根",
+      "左、右腭咽弓"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "参与组成咽峡的有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 8",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:198",
+    "effectiveContentHash": "06a13ea151c1849209f091fa01dc93d43eb957df4afe04d1166e7dd322605b4d",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "腹膜腔",
+    "localID": 198,
+    "medicallyReviewed": true,
+    "options": [
+      "有利于呼吸",
+      "有利于肠蠕动",
+      "有利于腹膜吸收",
+      "有利于伤口愈合",
+      "减缓腹膜对有害物质的吸收"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腹部炎症或手术后病人取半卧位的主要原因是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 9",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:278",
+    "effectiveContentHash": "0451b35fde5f2261819164d501643d24d4e9efef10213e3cc18505f87bbbf551",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "大肠分为盲肠、阑尾、结肠、直肠和肛管五部分，因此五项均选。",
+    "kind": "多选",
+    "knowledge": "大肠",
+    "localID": 278,
+    "medicallyReviewed": true,
+    "options": [
+      "结肠",
+      "盲肠",
+      "阑尾",
+      "直肠",
+      "肛管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "大肠的分部是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 9",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:200",
+    "effectiveContentHash": "5b0c3830c5b49c2b2b688ba90f5e4a155a0f761dc038da7ba0cd61ab12a1d866",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "扁桃体窝位于腭舌弓与腭咽弓之间，内含腭扁桃体。",
+    "kind": "单选",
+    "knowledge": "腭扁桃体",
+    "localID": 200,
+    "medicallyReviewed": true,
+    "options": [
+      "腭舌弓的前方",
+      "咽隐窝之内",
+      "咽鼓管圆枕的上方",
+      "腭咽弓的后方",
+      "腭舌弓、腭咽弓之间"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腭扁桃体位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 11",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:201",
+    "effectiveContentHash": "34ef9a2ddb48ac1e369976320a05a1f18cb9a21f957cbffcfe937ba7d5db208b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽上起颅底，下于第6颈椎体下缘移行为食管；喉口只是喉咽与喉腔相通的开口。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 201,
+    "medicallyReviewed": true,
+    "options": [
+      "上起颅底,下至喉口",
+      "咽的前壁是不完整的",
+      "咽分为鼻咽、口咽和喉咽三部分",
+      "咽经喉和气管相通",
+      "咽是空气和食物的共同通道"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "有关咽的描述,哪个是错误的( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 12",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:203",
+    "effectiveContentHash": "448aeb0b6a5dee91efd9fb0edac0a85f16d9372fc2a355f73a65ba944a50d9c5",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "十二指肠悬韧带固定十二指肠空肠曲，后者是空肠起始部的解剖标志。",
+    "kind": "单选",
+    "knowledge": "十二指肠",
+    "localID": 203,
+    "medicallyReviewed": true,
+    "options": [
+      "十二指肠起始部的标志",
+      "空肠起始的标志",
+      "回肠起始的标志",
+      "十二指肠降部起始的标志",
+      "以上都不对"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "十二指肠悬韧带(Treitz韧带) 可作为( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 14",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:204",
+    "effectiveContentHash": "e861aa3c417ad7f1f5448e026e19b0ef9f9cebbe6593f16fce080510b3f3e4c6",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽峡由腭垂、左和右腭舌弓及舌根共同围成。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 204,
+    "medicallyReviewed": true,
+    "options": [
+      "腭垂、两侧腭舌弓和腭咽弓",
+      "腭垂、两侧腭舌弓和舌根",
+      "两侧腭咽弓、腭垂和舌根",
+      "两侧腭舌弓、腭咽弓和舌根",
+      "腭帆和舌根"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "咽峡是口腔与咽的分界处,它由下列结构围成 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 15",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:205",
+    "effectiveContentHash": "2e843966130c0a6e743942db01721031d2b7c490942d4bffe795debf3ecaf43e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "腮腺管沿咬肌表面前行，至咬肌前缘转向内穿过颊肌，开口在平对上颌第2磨牙的颊黏膜，不开在牙龈。",
+    "kind": "单选",
+    "knowledge": "腮腺管",
+    "localID": 205,
+    "medicallyReviewed": true,
+    "options": [
+      "上颌第2磨牙的腭侧牙龈",
+      "上颌第1磨牙的颊侧牙龈",
+      "平对上颌第二磨牙的颊黏膜处",
+      "平对上颌第一磨牙的颊黏膜处",
+      "以上都不是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腮腺管开口于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 16",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:206",
+    "effectiveContentHash": "a51cc00cdc670f20e72837faa5768c97fa8b0320848c5ddf7b0ebd8313742719",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "胆总管和胰管常在十二指肠降部壁内汇合为肝胰壶腹，共开口于十二指肠大乳头。",
+    "kind": "单选",
+    "knowledge": "胰",
+    "localID": 206,
+    "medicallyReviewed": true,
+    "options": [
+      "十二指肠上部",
+      "十二指肠水平部",
+      "十二指肠小乳头",
+      "十二指肠大乳头",
+      "十二指肠升部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "胆总管与胰管共同开口在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 17",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:207",
+    "effectiveContentHash": "f17281ab2dab456ad61fec12ccbf741b482734b2591d8568b2de4998a38daf47",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽峡是口腔与咽之间的界线，不是咽与喉的分界；喉咽经喉口与喉腔相通。",
+    "kind": "单选",
+    "knowledge": "口腔",
+    "localID": 207,
+    "medicallyReviewed": true,
+    "options": [
+      "口唇由皮肤、口轮匝肌及黏膜等构成",
+      "咽峡是咽与喉的分界线",
+      "牙弓以内的腔隙称为固有口腔",
+      "每个牙都分为牙冠、牙颈和牙根三部分",
+      "乳牙共20颗"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列叙述错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 18",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:208",
+    "effectiveContentHash": "c961ee94260ec391bc487293befee4af6d051d7ac7336dcd08a4995593aa11d4",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "梨状隐窝在喉咽内，位于喉口的两侧，而非喉腔内。",
+    "kind": "单选",
+    "knowledge": "梨状隐窝",
+    "localID": 208,
+    "medicallyReviewed": true,
+    "options": [
+      "鼻咽",
+      "口咽",
+      "喉咽",
+      "喉腔",
+      "鼻腔"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "梨状隐窝位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 19",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:210",
+    "effectiveContentHash": "4ed7591b3d387e65327b2494863563a7ac8078ab6bd4f75f3a18b75e2b7bea5e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "三处狭窄分别在咽与食管相续处、与左主支气管交叉处、穿膈食管裂孔处；距中切牙约15、25、40 cm。第三处约平第10胸椎体。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 210,
+    "medicallyReviewed": true,
+    "options": [
+      "第一狭窄距中切牙约25cm处,右主支气管跨越食管处,平第10胸椎处",
+      "第一狭窄距中切牙约15cm处,左主支气管跨越食管处,平第12胸椎处",
+      "第一狭窄距中切牙约25cm处,左主支气管跨越食管处,平第10胸椎处",
+      "第一狭窄距中切牙约15cm处,左主支气管跨越食管处,平第10胸椎体处",
+      "第一狭窄距中切牙约15cm处,右主支气管跨越食管处,平第12胸椎处"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管全长主要有三处狭窄,分别在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 21",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:211",
+    "effectiveContentHash": "3395dd08e2bd3858d21384ef8489adff480063d08305c52bfee59a5d0d2ec4ed",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "胃分贲门部、胃底、胃体、幽门部；胃大弯和小弯是边缘，幽门窦属于幽门部。",
+    "kind": "单选",
+    "knowledge": "胃",
+    "localID": 211,
+    "medicallyReviewed": true,
+    "options": [
+      "贲门部、胃底、胃体和胃大弯",
+      "贲门部、胃底、胃体和胃小弯",
+      "贲门部、胃底、胃体和幽门部",
+      "贲门部、胃底、胃体和幽门窦",
+      "幽门部、胃底、胃体和胃大弯"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "胃的分部是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 22",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:212",
+    "effectiveContentHash": "c488543f4e1adb426d45c5373494600423d4318d3dd5bdb0065b1e1ed0fc952e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽自上而下分鼻咽、口咽和喉咽；咽峡沟通口腔与口咽，咽在第6颈椎下缘高度续食管。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 212,
+    "medicallyReviewed": true,
+    "options": [
+      "上借咽峡通口腔",
+      "下平第6颈椎上缘接食管",
+      "分为鼻咽、口咽和喉咽",
+      "后壁与咽鼓管圆枕之间有咽鼓管咽口",
+      "腭咽弓的后方有扁桃体窝"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于咽的描述,正确的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 23",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:214",
+    "effectiveContentHash": "b1151f3a9399c3ed4bfcf9a5c833872bfddd4c4263dc523cb86cd8ceb649bf12",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "味蕾",
+    "localID": 214,
+    "medicallyReviewed": true,
+    "options": [
+      "菌状乳头",
+      "轮廓乳头",
+      "丝状乳头",
+      "叶状乳头",
+      "软腭黏膜"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不含味蕾的结构是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 25",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:215",
+    "effectiveContentHash": "be09d22e3e3d03f73c8e26f986b8b44415eb0efbba989f681a8a6ecbb0df6a68",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "第三狭窄位于穿膈食管裂孔处，平第10胸椎体，距中切牙约40 cm。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 215,
+    "medicallyReviewed": true,
+    "options": [
+      "中切牙25cm",
+      "中切牙40cm",
+      "咽峡40cm",
+      "中切牙45cm",
+      "咽峡45cm"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管的第三个狭窄距( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 26",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:216",
+    "effectiveContentHash": "dd21e954c77c799b3bb9e44e374412b034b2d0e052be25e5a1544315e214b7f3",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "消化腺分大、小两类。唾液腺、肝和胰是大消化腺，消化管壁内还有小腺体；胆囊贮存胆汁，并非消化腺。",
+    "kind": "单选",
+    "knowledge": "消化腺",
+    "localID": 216,
+    "medicallyReviewed": true,
+    "options": [
+      "肝、胰、脾、大唾液腺",
+      "肝、胰、胆囊",
+      "肝、胰、腭扁桃体",
+      "肝、胰、脾、消化管壁内的小腺体",
+      "肝、胰、大唾液腺、消化管壁内的小腺体"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "消化腺包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 27",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:218",
+    "effectiveContentHash": "42353916a584996ad4e8c45c5fef39fdb8397e5a785217e559397ab05e48f412",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "盲肠和各段结肠具有结肠带；直肠没有典型结肠带。",
+    "kind": "单选",
+    "knowledge": "结肠",
+    "localID": 218,
+    "medicallyReviewed": true,
+    "options": [
+      "盲肠",
+      "横结肠",
+      "降结肠",
+      "乙状结肠",
+      "直肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "没有结肠带的肠管是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 29",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

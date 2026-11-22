@@ -1,0 +1,569 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:607",
+    "effectiveContentHash": "057e12dd97e1b1ea6b02c7d634c8f223080d310ff59e5653f3a47323e5d1f697",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "第6颈椎横突前结节称颈动脉结节，与颈总动脉关系密切。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 607,
+    "medicallyReviewed": false,
+    "options": [
+      "第 2 颈椎横突",
+      "第 6 颈椎横突前结节（颈动脉结节）",
+      "舌骨大角",
+      "甲状软骨板",
+      "第 1 肋"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "教材所述颈总动脉与哪一颈椎横突前结节关系密切？",
+    "sourceReference": "原题号 AN-2781；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:61",
+    "effectiveContentHash": "d24084f508cbe7c34558e7af7d67e346a2aa992261218fe534a5a500cbae4953",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "三尖瓣、腱索和主动脉瓣参与防止逆流，卵圆窝与冠状窦不承担控制正常血流方向的作用。",
+    "kind": "多选",
+    "knowledge": "心",
+    "localID": 61,
+    "medicallyReviewed": true,
+    "options": [
+      "三尖瓣",
+      "卵圆窝",
+      "腱索",
+      "主动脉瓣",
+      "冠状窦"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "保证心脏血液按一个方向流动的结构是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 二、多选题 （共15题，22.5分） / 原题号 11",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:608",
+    "effectiveContentHash": "cc2cab7cc45e356bc76a10d8725ad1c4bd8ae0c74e79eded53931d206cbd6f0c",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "腓动脉由胫后动脉起始部稍下方发出，沿腓骨内侧下行，分布于腓骨和邻近肌。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 608,
+    "medicallyReviewed": false,
+    "options": [
+      "腘动脉",
+      "胫前动脉",
+      "胫后动脉",
+      "股深动脉",
+      "足背动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "沿腓骨内侧下行并分布于腓骨和邻近肌的腓动脉，直接起自哪条动脉？",
+    "sourceReference": "原题号 AN-2784；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:62",
+    "effectiveContentHash": "a1d158b11282d42e09d662fb802f4f7a4819b15ab937b97fc3c26ce6fff0cf0f",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "右腰干和肠干经乳糜池汇入胸导管，左颈干与左锁骨下干可在胸导管末端汇入；右颈干属于右侧淋巴通路。",
+    "kind": "多选",
+    "knowledge": "胸导管",
+    "localID": 62,
+    "medicallyReviewed": true,
+    "options": [
+      "左颈干",
+      "右颈干",
+      "左锁骨下干",
+      "肠干",
+      "右腰干"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "胸导管收集的淋巴干包括()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 二、多选题 （共15题，22.5分） / 原题号 12",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:609",
+    "effectiveContentHash": "bed6d6aa7c7d38f04e7359917346c9da1160bd091e9ddfcfefe7c066ea367101",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "睾丸动脉起自腹主动脉前壁，位置约在肾动脉起始部稍下方。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 609,
+    "medicallyReviewed": false,
+    "options": [
+      "髂内动脉",
+      "髂外动脉",
+      "腹主动脉",
+      "肾动脉",
+      "肠系膜下动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "睾丸动脉直接起自哪条动脉？",
+    "sourceReference": "原题号 AN-2785；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:63",
+    "effectiveContentHash": "54ccd70f91441735b57aa3a60bb17982f13ffaa2fa92b2493fcebaefa92e18f9",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "胸导管收纳双侧下肢、盆部、腹部以及左半身上部的淋巴，所列右上肢不在其中。",
+    "kind": "多选",
+    "knowledge": "胸导管",
+    "localID": 63,
+    "medicallyReviewed": true,
+    "options": [
+      "下肢",
+      "盆部",
+      "腹部",
+      "右上肢",
+      "左胸部"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "胸导管收纳淋巴的范围包括()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 二、多选题 （共15题，22.5分） / 原题号 13",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:610",
+    "effectiveContentHash": "0a4ce4b9fbc351c74f0151ced45ee481eabb9c4586542591d9fddf58fa458828",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "冠状窦口位于右心房内，下腔静脉口与右房室口之间。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 610,
+    "medicallyReviewed": false,
+    "options": [
+      "上腔静脉口与右心耳之间",
+      "下腔静脉口与右房室口之间",
+      "卵圆窝中央",
+      "右心耳内",
+      "三尖瓣隔侧尖上"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "冠状窦在右心房的开口位置是？",
+    "sourceReference": "原题号 AN-2790；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:64",
+    "effectiveContentHash": "2fc37332941a4a6bb67783e45a09c700e41791ec7b85aa0d159938519916c690",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "甲状腺上、舌、面和上颌动脉属颈外动脉；甲状腺下动脉通常来自甲状颈干。",
+    "kind": "多选",
+    "knowledge": "动脉",
+    "localID": 64,
+    "medicallyReviewed": true,
+    "options": [
+      "甲状腺上动脉",
+      "甲状腺下动脉",
+      "面动脉",
+      "舌动脉",
+      "上颌动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "颈外动脉的分支包括()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 二、多选题 （共15题，22.5分） / 原题号 14",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:611",
+    "effectiveContentHash": "68315d076add2effefc172f45d06f794330c78f94b02a6b97fb2aaba2cbbf14c",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "房室束由房室结发出，进入室间隔膜部，在肌部上缘分为左、右束支。结合手术部位与题设传导异常，最符合房室束受累。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 611,
+    "medicallyReviewed": false,
+    "options": [
+      "窦房结",
+      "房室束（希氏束）",
+      "左束支前分支",
+      "心大静脉",
+      "右冠状动脉主干"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患儿修补室间隔膜部缺损后出现完全性房室传导阻滞。根据传导系统的走行，哪一结构最可能受累？",
+    "sourceReference": "原题号 AN-2807；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:65",
+    "effectiveContentHash": "7a3916a9139444684ef994f118827c5dfe9e3d8f71135ec34cb6f7b91c9f9ad4",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "腹主动脉的成对脏支包括肾动脉、肾上腺中动脉和睾丸（卵巢）动脉；肠系膜上、下动脉是不成对脏支。",
+    "kind": "多选",
+    "knowledge": "主动脉",
+    "localID": 65,
+    "medicallyReviewed": true,
+    "options": [
+      "肾动脉",
+      "肾上腺中动脉",
+      "睾丸动脉",
+      "肠系膜上动脉",
+      "肠系膜下动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "腹主动脉成对的脏支有()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 二、多选题 （共15题，22.5分） / 原题号 15",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:614",
+    "effectiveContentHash": "838085652cd1d10962158950be6ab81177e2bc1b94371a38bd81fda793792370",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "甲状腺上动脉起自颈外动脉，甲状腺下动脉起自甲状颈干，两支均分布于甲状腺。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 614,
+    "medicallyReviewed": false,
+    "options": [
+      "肠系膜上动脉",
+      "子宫动脉作为恒定主供",
+      "甲状腺上动脉（颈外动脉）和甲状腺下动脉（甲状颈干）"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "甲状腺的血液供应主要来自？",
+    "sourceReference": "原题号 AN-1064；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:8",
+    "effectiveContentHash": "05d8a19e1aca3b0333a079ae691b838293885a1be28dcfb77aab962d1472b4a8",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "左上肢、左侧头颈部以及双下肢的淋巴通常经胸导管回流。最容易漏掉的是右足背：左右下肢都属于胸导管的引流范围。右手背和右侧头颈部属于右淋巴导管的典型引流范围。",
+    "kind": "多选",
+    "knowledge": "淋巴系统、胸导管的引流范围",
+    "localID": 8,
+    "medicallyReviewed": false,
+    "options": [
+      "左前臂",
+      "右手背",
+      "右足背",
+      "右侧头颈部",
+      "左侧头颈部"
+    ],
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "prompt": "在典型淋巴回流示意图上，要求把最终经胸导管汇入静脉的区域涂成蓝色。下列哪些区域应涂蓝？选出全部正确项。",
+    "sourceReference": "原图 7408，图 6-52",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:792",
+    "effectiveContentHash": "9be4271363e096ef4b7f5033354702bafadf5f9505318f0f3de2943ae72e67d4",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "体循环和肺循环同步进行，并无肺循环先于体循环的顺序。肺循环由右心室开始，血液经肺泡毛细血管交换气体，最终由肺静脉回到左心房。",
+    "kind": "单选",
+    "knowledge": "第一节 概述",
+    "localID": 792,
+    "medicallyReviewed": false,
+    "options": [
+      "肺循环的终点位于左心房",
+      "肺循环始于体循环之先",
+      "肺循环的主要功能是使静脉血转变为动脉血",
+      "肺循环又称小循环",
+      "血液在肺泡毛细血管内进行气体交换"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于肺循环的说法，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2267行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:795",
+    "effectiveContentHash": "161868ab32c564950a2b12f0f1ff2b6b595fe44e1db0213ca40777d861da8105",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "前室间沟位于胸肋面，从冠状沟向心尖右侧延伸，标示左、右心室在心表面的分界。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 795,
+    "medicallyReviewed": false,
+    "options": [
+      "是左、右心室在心表面的分界线",
+      "是左、右心房在心表面的分界线",
+      "是心房和心室在心表面的分界线",
+      "是心膈面自冠状沟延续至心尖左侧的浅沟",
+      "是心胸肋面自冠状沟延续至心尖左侧的浅沟"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于前室间沟的说法，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2325行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:796",
+    "effectiveContentHash": "1e038271e80299ca1fa370debeb61d33ed008cccb156849638a63600100733e0",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "右心室流出道为动脉圆锥，其上端的肺动脉口是右心室的出口；主动脉口是左心室的出口。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 796,
+    "medicallyReviewed": false,
+    "options": [
+      "主动脉口",
+      "肺动脉口",
+      "左房室口",
+      "右房室口",
+      "冠状窦口"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "右心室的出口是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2370行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:797",
+    "effectiveContentHash": "f9b760a9ae3e158ea621abf75657f23ffdaa0be4ad80106283a319b8f71d9577",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "心室舒张时，肺动脉瓣和主动脉瓣关闭，防止动脉内的血液倒流入相应心室。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 797,
+    "medicallyReviewed": false,
+    "options": [
+      "二尖瓣、三尖瓣",
+      "肺动脉瓣、三尖瓣",
+      "主动脉瓣、二尖瓣",
+      "肺动脉瓣、主动脉瓣",
+      "肺动脉瓣、二尖瓣"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "心室舒张时，防止动脉内的血液逆流入心室的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2397行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:798",
+    "effectiveContentHash": "82330a8bf7992be2eda84bd61402a3a85b576b779ec8d731ca92a30419588b33",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "正常冲动由窦房结发出，经房室结、房室束、左和右束支、浦肯野纤维网传至心室肌。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 798,
+    "medicallyReviewed": false,
+    "options": [
+      "窦房结→房室结→房室束→左右束支→浦肯野纤维网",
+      "房室结→窦房结→房室束→左右束支→浦肯野纤维网",
+      "窦房结→房室束→房室结→左右束支→浦肯野纤维网",
+      "房室结→房室束→窦房结→左右束支→浦肯野纤维网",
+      "以上都不对"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "心脏自动节律性兴奋的正常传导路径为（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2416行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:799",
+    "effectiveContentHash": "9561760016e67554f67cd0011c98cda5725e12b3c00c8e509a166002997a0b24",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "椎动脉起自锁骨下动脉，穿第6～1颈椎横突孔，再经枕骨大孔入颅。经颈动脉管入颅的是颈内动脉。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 799,
+    "medicallyReviewed": false,
+    "options": [
+      "是颈外动脉的分支",
+      "是颈内动脉的分支",
+      "依次穿过7个颈椎的横突孔",
+      "经枕骨大孔入颅",
+      "分支营养视器"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于椎动脉的说法，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2452行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:800",
+    "effectiveContentHash": "83b209c508e06d43e8d3557063b87cae2c6b5e90cee8ce6512e51411e6ca94bc",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "胃十二指肠动脉分为胃网膜右动脉和胰十二指肠上动脉。胃网膜右动脉沿胃大弯走行。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 800,
+    "medicallyReviewed": false,
+    "options": [
+      "腹腔干",
+      "肝总动脉",
+      "胃十二指肠动脉",
+      "脾动脉",
+      "胰十二指肠上动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "胃网膜右动脉起自（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2489行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:801",
+    "effectiveContentHash": "a569a4e301bd6d5a259670b08edf9ced5e6bb91928dcfa42dda88bc868d13459",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "教材所述颈外静脉越过胸锁乳突肌表面下行后注入锁骨下静脉。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 801,
+    "medicallyReviewed": false,
+    "options": [
+      "颈内静脉",
+      "头臂静脉",
+      "锁骨下静脉",
+      "颈总静脉",
+      "下腔静脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "颈外静脉注入（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2535行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

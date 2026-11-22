@@ -1,0 +1,50 @@
+{
+  "252": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿en qué parte de la trompa uterina suele producirse la fecundación?",
+    "options": [
+      "Infundíbulo",
+      "Ampolla",
+      "Istmo",
+      "Porción uterina",
+      "Todas las anteriores"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 110): La fecundación suele producirse en la ampolla, la porción ensanchada de la trompa uterina que continúa lateralmente con el infundíbulo.",
+    "references": [
+      "https://portalacademico.cch.unam.mx/biologia1/gametogenesis/sistema-reproductor",
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2019/abril/0787478/0787478.pdf"
+    ],
+    "answer": 1
+  },
+  "253": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de estas estructuras no se encuentra en el cordón espermático?",
+    "options": [
+      "Arteria testicular",
+      "Plexo venoso pampiniforme",
+      "Nervios",
+      "Conducto eyaculador",
+      "Vasos linfáticos"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 106): El cordón contiene el conducto deferente, vasos sanguíneos, nervios y vasos linfáticos. El conducto eyaculador se forma al unirse el extremo de la ampolla del deferente con el conducto de la vesícula seminal y atraviesa la próstata, no el cordón.",
+    "references": [
+      "https://portalacademico.cch.unam.mx/biologia1/gametogenesis/sistema-reproductor",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "255": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de estas estructuras no forma parte de las vías espermáticas?",
+    "options": [
+      "Epidídimo",
+      "Uretra",
+      "Conducto deferente",
+      "Conducto eyaculador",
+      "Vesícula seminal"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 104): Las vías espermáticas incluyen el epidídimo, el conducto deferente, el conducto eyaculador y la uretra. La vesícula seminal pertenece al grupo de las glándulas accesorias.",
+    "references": [
+      "https://portalacademico.cch.unam.mx/biologia1/gametogenesis/sistema-reproductor",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 4
+  }
+}

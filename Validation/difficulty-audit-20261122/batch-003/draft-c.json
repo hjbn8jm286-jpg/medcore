@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:333",
+    "effectiveContentHash": "b0ad8238f0520ff4bdf85339fc417bfa0af00929355305d85cc0562fb91b8b3d",
+    "level": 1,
+    "reason": "逐条回忆垂体的两大分部各自包含哪些分段；文字键 B/A。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 162：腺垂体和神经垂体分部"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:334",
+    "effectiveContentHash": "a72a0f40e7ffc5a36f9b744f987782097b6f1646c17c8d3e90d12a9e6b012998",
+    "level": 1,
+    "reason": "知道肾上腺是独立腺体即可判断，不涉及结构定位推断。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 159、161：独立腺体及与肾的位置关系"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:335",
+    "effectiveContentHash": "b8fb5116dfd7df5c8d030a2eb4a9b12db4c6913c5acdb416a4f9e4f590744974",
+    "level": 1,
+    "reason": "分别列甲状腺形态与位置，均为直接教材描述。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 160：两侧叶、峡及与喉和气管毗邻"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:336",
+    "effectiveContentHash": "5d9ddf124338da411ab6c2860dd454b998d607bae316617b4225aac95c4c4a6e",
+    "level": 1,
+    "reason": "成年肢端肥大与生长激素过多是一条直接关联，题干已给病名。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 162：骨骼发育成熟后生长激素过多"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:339",
+    "effectiveContentHash": "c32de97d32b8328e01dc9c69769983ac30231b497c445bf946d4306f3d87e94a",
+    "level": 2,
+    "reason": "辨析腺垂体分泌、神经垂体储放和肾上腺皮质分泌的不同来源。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 161–162：肾上腺皮质与垂体激素"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:620",
+    "effectiveContentHash": "c89f0ddcaefe041c7558ef4c19a77c1d5d1e6081bb50c034bb57ce61db97c3a3",
+    "level": 1,
+    "reason": "直接复述靶器官与特定激素反应的定义。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 159：激素经循环到达特定靶器官发挥作用"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:816",
+    "effectiveContentHash": "59a89167d9cb69ea2147f0a28b35d0d7d150239b94c73161090e0fedddc38b1a",
+    "level": 1,
+    "reason": "直接填写系统组成的两类结构。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 159：内分泌腺和内分泌组织组成系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:337",
+    "effectiveContentHash": "ada524849d0de0901a545b08ff55a50e1342f6396f9dfeb6b0b39686d59d5706",
+    "level": 1,
+    "reason": "两项分别按常见毗邻再认识别器官，文字键 B/C。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 160–161：甲状旁腺与肾上腺位置"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:617",
+    "effectiveContentHash": "ff01fca02eba9406299e623241a94ff84a56c2e3956e6e2bbab1e78b770ec60a",
+    "level": 1,
+    "reason": "只需再认甲状腺可随吞咽活动；不要求解释原因。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 160：借结缔组织与韧带连喉及气管软骨"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:341",
+    "effectiveContentHash": "d93be6833f1d71c6c37bef6860dc101fb505ae568a9747121e2c751d21242a19",
+    "level": 1,
+    "reason": "回忆垂体窝、漏斗联系以及腺垂体/神经垂体两大部。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 162：垂体外形、位置和分部"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:342",
+    "effectiveContentHash": "38ac417d04844dfa048b9e5f04125aab65d41eed01987e5774597b6cb63e0960",
+    "level": 1,
+    "reason": "直接回忆发育期生长激素不足影响身高和生长。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 162：幼儿期激素不足导致生长障碍"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:344",
+    "effectiveContentHash": "12ebda2c2ad23978bd5e45e5f246775a738314e7cc03329be60d4c95280deaf9",
+    "level": 2,
+    "reason": "区分独立内分泌腺、兼具内分泌功能的性腺及典型外分泌腺。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版 159：列独立内分泌腺、睾丸间质细胞及卵巢卵泡/黄体；74：腮腺属大唾液腺。E括号只是辅助区分，不将其当成所有分子功能的绝对断言"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:817",
+    "effectiveContentHash": "e14a0e260b29422355fbd40ae2076a7bf39c6c0c9399a246dcc3676ad4b83f32",
+    "level": 1,
+    "reason": "直接给出无排泄管且形态独立的概念定义。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 159：独立存在、肉眼可见且无排泄管"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:86",
+    "effectiveContentHash": "27f8513b6f66220794457b563538de2d989179784f5571ea1b652b41929d0d3b",
+    "level": null,
+    "reason": "填空的候选答案仅是直接事实，但固定第六版未检得滤泡旁细胞或降钙素条目，不能按该教材确认题项及释义。",
+    "confidence": "hold",
+    "basis": "《人体解剖学》第6版电子版 160甲状腺段只概述甲状腺激素；整份固定正文未检索到相应细胞或激素名。需补该版可靠对应依据或明确经授权补充来源"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:338",
+    "effectiveContentHash": "8ef3e040b685b6c36b9ffd6d6c006594f4ebf046a2866ec0a8e6464778b573ae",
+    "level": 2,
+    "reason": "按相同分泌端区分两个靶腺与两个促激素的配对，文字键 A/B。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版 162：腺垂体分泌两类促激素；靶腺指向与命名对应"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:621",
+    "effectiveContentHash": "945ddef10b7b3489e5f79ad99cac8e3c0659e8ebf352593b4605fd60c65f09e6",
+    "level": 1,
+    "reason": "直接回忆锥状叶有时出现，并非恒定。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 160：有时由甲状腺峡向上伸出"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:888",
+    "effectiveContentHash": "3cdb633d683f7ecff11fac2dee957dd9939a7bbc8dc8736aa4c354d95d43877c",
+    "level": 1,
+    "reason": "用位置、形态、功能三栏逐个回忆已明确列名的六器官；是多项独立事实，没有要求关系整合。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版 159–162：六种内分泌腺及各自章节。答案虽长但未要求因果或鉴别"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:594",
+    "effectiveContentHash": "23192424b56a43ea7a9d785e5f295a73401ef68e965d429564a96f144131b376",
+    "level": 1,
+    "reason": "直接再认胸腺的主要位置。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 162：胸腺位于上纵隔前部"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:815",
+    "effectiveContentHash": "1abbee3104bf3e19f883d8112088cfb574caf0fc7019b58ef108e606304ced10",
+    "level": 2,
+    "reason": "根据各腺体的位置辨析颅腔边界，识别垂体、松果体并排除颈、纵隔和腹部结构。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版 159–162：六种腺体位置，以垂体和松果体在颅腔"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:818",
+    "effectiveContentHash": "3a049f59cf639277b3903813335a59aa3238add7553f43026c75a55c18a2c263",
+    "level": 1,
+    "reason": "直接定义散在其他器官内的内分泌细胞团。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版 159：内分泌组织定义与胰岛细胞等示例"
+  }
+]

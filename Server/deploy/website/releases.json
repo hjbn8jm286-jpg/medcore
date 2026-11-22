@@ -1,0 +1,13 @@
+[
+  {
+    "version": "0.2.93",
+    "build": 110,
+    "published": "2026-11-21",
+    "architectures": "universal",
+    "format": "tar.xz",
+    "minimum_macos": "14.0",
+    "sha256": "441a1cb531ad27221af2e28b9bfa14f6a0fdab43ce8ac0f3fe7ec5752b1a9636",
+    "notes": "Mac 版已通过 Apple 公证，支持邮箱验证码登录和使用 Apple 账号登录。",
+    "notes_en": "Apple-notarized Mac release with email verification code sign-in and Sign in with Apple."
+  }
+]

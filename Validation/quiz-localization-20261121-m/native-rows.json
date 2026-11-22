@@ -1,0 +1,140 @@
+[
+  {
+    "explanation": "壁胸膜分膈胸膜、肋胸膜、纵隔胸膜和胸膜顶。肺胸膜紧贴肺表面，是脏胸膜。",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "肺胸膜",
+      "膈胸膜",
+      "肋胸膜",
+      "纵隔胸膜",
+      "胸膜顶"
+    ],
+    "localID": 280,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 11",
+    "medicallyReviewed": true,
+    "answer": 1,
+    "difficulty": 3,
+    "prompt": "壁胸膜包括( )",
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "chapter": "第三章 呼吸系统",
+    "knowledge": "胸膜",
+    "kind": "多选",
+    "developmentOnly": true
+  },
+  {
+    "developmentOnly": true,
+    "knowledge": "喉",
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "answer": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 12",
+    "kind": "多选",
+    "options": [
+      "前庭裂",
+      "声门裂",
+      "前庭襞",
+      "声襞",
+      "喉室"
+    ],
+    "medicallyReviewed": true,
+    "chapter": "第三章 呼吸系统",
+    "localID": 281,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "prompt": "喉腔侧壁可见下列哪些黏膜皱襞或向侧方突出的隐窝？（　）",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "explanation": "喉腔侧壁有前庭襞、声襞，喉中间腔向两侧突出形成喉室。前庭裂和声门裂是两侧相应结构之间的间隙。"
+  },
+  {
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "knowledge": "胸膜",
+    "chapter": "第三章 呼吸系统",
+    "medicallyReviewed": true,
+    "options": [
+      "只有一个",
+      "呈负压",
+      "与心包腔不通",
+      "经胸廓上口与颈部相通",
+      "由脏胸膜和壁胸膜共同围成"
+    ],
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 13",
+    "kind": "多选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 282,
+    "answer": 1,
+    "explanation": "脏、壁胸膜在肺根处相互移行，左右各围成一个封闭的胸膜腔，正常时腔内为负压。心包腔由浆膜心包的两层围成，与胸膜腔不相通。",
+    "developmentOnly": true,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于胸膜腔的描述，正确的有（　）",
+    "difficulty": 2
+  },
+  {
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "answer": 0,
+    "kind": "多选",
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "difficulty": 3,
+    "knowledge": "喉",
+    "developmentOnly": true,
+    "prompt": "喉的软骨包括( )",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "explanation": "喉的主要软骨包括甲状软骨、环状软骨、会厌软骨和杓状软骨；“梨状软骨”不属于本题所列主要喉软骨。",
+    "chapter": "第三章 呼吸系统",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 14",
+    "medicallyReviewed": true,
+    "localID": 283,
+    "options": [
+      "甲状软骨",
+      "梨状软骨",
+      "会厌软骨",
+      "杓状软骨",
+      "环状软骨"
+    ]
+  },
+  {
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "answer": 0,
+    "kind": "多选",
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "difficulty": 3,
+    "knowledge": "肺",
+    "developmentOnly": true,
+    "prompt": "构成肺根的结构有 ( )",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "explanation": "主支气管、肺动脉、肺静脉、神经和淋巴管等进出肺门，被结缔组织和胸膜包绕形成肺根。肝门静脉不属于肺根。",
+    "chapter": "第三章 呼吸系统",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 15",
+    "medicallyReviewed": true,
+    "localID": 284,
+    "options": [
+      "主支气管",
+      "肺动脉",
+      "肺的神经",
+      "淋巴管",
+      "肝门静脉"
+    ]
+  }
+]

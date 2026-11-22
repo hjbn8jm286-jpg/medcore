@@ -1,0 +1,115 @@
+{
+  "241": {
+    "prompt": "Según la 6.ª edición del manual, ¿cuál de las siguientes estructuras no atraviesa el hilio renal?",
+    "options": [
+      "Uréter",
+      "Arteria renal",
+      "Vena renal",
+      "Nervios",
+      "Vasos linfáticos"
+    ],
+    "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). El manual incluye entre las estructuras que pasan por el hilio los vasos renales, los nervios, los vasos linfáticos y la pelvis renal. Describe que la pelvis se estrecha después de salir del hilio y se continúa con el uréter. Esa distinción es la que exige la pregunta.",
+    "references": [
+      "https://dtme.ranm.es/dtm/ver.php?id=111779",
+      "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf"
+    ],
+    "answer": 0
+  },
+  "242": {
+    "prompt": "¿Cuál de las siguientes estructuras no se encuentra en el seno renal?",
+    "options": [
+      "Cáliz renal menor",
+      "Cáliz renal mayor",
+      "Pelvis renal",
+      "Columna renal",
+      "Tejido adiposo"
+    ],
+    "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). En el seno renal se encuentran los cálices menores y mayores, la pelvis renal, vasos renales y tejido adiposo. Las columnas renales son prolongaciones de la corteza entre las pirámides renales y no forman parte del contenido del seno.",
+    "references": [
+      "https://dtme.ranm.es/dtm/ver.php?id=43716",
+      "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+    ],
+    "answer": 3
+  },
+  "243": {
+    "prompt": "¿En qué orden se disponen las cubiertas del riñón, de dentro afuera?",
+    "options": [
+      "Fascia renal, cápsula fibrosa, cápsula adiposa",
+      "Cápsula fibrosa, cápsula adiposa, fascia renal",
+      "Fascia renal, cápsula adiposa, cápsula fibrosa",
+      "Cápsula adiposa, cápsula fibrosa, fascia renal",
+      "Cápsula adiposa, fascia renal, cápsula fibrosa"
+    ],
+    "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 100 de la versión electrónica). La cápsula fibrosa recubre directamente la superficie del riñón. Por fuera de ella se encuentra la cápsula adiposa, rodeada a su vez por la fascia renal.",
+    "references": [
+      "https://dtme.ranm.es/dtm/ver.php?id=883446",
+      "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+    ],
+    "answer": 1
+  },
+  "244": {
+    "prompt": "Según la clasificación anatómica de la 6.ª edición del manual, ¿dónde se encuentra el segundo estrechamiento del uréter?",
+    "options": [
+      "En el cruce con los vasos ilíacos",
+      "En el cruce con la aorta abdominal",
+      "En el cruce con el conducto deferente (en el varón)",
+      "En su paso oblicuo por la pared vesical",
+      "En el cruce con la arteria uterina (en la mujer)"
+    ],
+    "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 102 de la versión electrónica). El manual sitúa el estrechamiento medio en el cruce con los vasos ilíacos, a la entrada de la pelvis menor. En esa clasificación, el estrechamiento inferior se encuentra dentro de la pared vesical.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf",
+      "https://alianza.bunam.unam.mx/cch/caracteristicas-anatomofisiologicas-del-sistema-urogenital-masculino/"
+    ],
+    "answer": 0
+  },
+  "245": {
+    "prompt": "¿Dónde se encuentra el trígono vesical?",
+    "options": [
+      "Entre el orificio interno de la uretra y el fondo de la vejiga",
+      "Entre el pliegue interuretérico y el vértice de la vejiga",
+      "Entre el orificio interno de la uretra y el vértice de la vejiga",
+      "Entre el orificio interno de la uretra y los dos orificios ureterales",
+      "En la región triangular que rodea el orificio interno de la uretra"
+    ],
+    "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 103). El trígono ocupa una región de la cara interna del fondo de la vejiga. Tiene tres vértices: los dos orificios ureterales y el orificio interno de la uretra. Los dos orificios ureterales están unidos por el pliegue interuretérico. El orificio uretral interno por sí solo no basta para delimitar el trígono.",
+    "references": [
+      "https://dtme.ranm.es/dtm/ver.php?id=242361",
+      "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf",
+      "https://biblioteca.galileo.edu/xmlui/bitstream/handle/123456789/1018/2019-T-lf-029_chavez_corado_marelin_sugeidi.pdf?sequence=1"
+    ],
+    "answer": 3
+  },
+  "246": {
+    "prompt": "Según la 6.ª edición del manual, ¿por dónde pasa el uréter izquierdo a la entrada de la pelvis menor?",
+    "options": [
+      "Por detrás del segmento terminal de la arteria ilíaca común izquierda",
+      "A la altura del origen de la arteria ilíaca externa izquierda",
+      "A la altura del origen de la arteria ilíaca interna izquierda",
+      "Por delante del segmento terminal de la arteria ilíaca común izquierda",
+      "Por delante del segmento terminal de la arteria ilíaca interna izquierda"
+    ],
+    "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 101). El manual describe que el uréter izquierdo pasa por delante del segmento terminal de la arteria ilíaca común izquierda. En el lado derecho, describe el paso del uréter por delante del origen de la arteria ilíaca externa derecha.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2018-2019/listasEstructurasIdentificar4.pdf",
+      "https://tesiunamdocumentos.dgb.unam.mx/pmig2018/0037249/0037249.pdf"
+    ],
+    "answer": 3
+  },
+  "248": {
+    "prompt": "Según la 6.ª edición del manual, ¿cuál de las siguientes afirmaciones sobre la morfología del riñón es incorrecta?",
+    "options": [
+      "Es un órgano macizo con forma de haba",
+      "La escotadura del borde medial corresponde al hilio renal",
+      "Por el hilio renal pasan los vasos sanguíneos renales, los vasos linfáticos, los nervios y la pelvis renal",
+      "El pedículo renal derecho es más largo que el izquierdo",
+      "Las estructuras que atraviesan el hilio renal están envueltas en tejido conjuntivo y forman en conjunto el pedículo renal"
+    ],
+    "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). Según el manual, el pedículo renal derecho es más corto que el izquierdo. En este contexto, el pedículo es el conjunto de estructuras que atraviesan el hilio y que están rodeadas por tejido conjuntivo; el término no se refiere a una arteria o vena por separado.",
+    "references": [
+      "https://dtme.ranm.es/dtm/ver.php?id=111779",
+      "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+    ],
+    "answer": 3
+  }
+}

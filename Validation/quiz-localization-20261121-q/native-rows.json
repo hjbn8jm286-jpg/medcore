@@ -1,0 +1,127 @@
+[
+  {
+    "answerIndices": [
+      2
+    ],
+    "developmentOnly": true,
+    "options": [
+      "鼻咽",
+      "口咽",
+      "喉咽",
+      "喉腔",
+      "鼻腔"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 208,
+    "medicallyReviewed": true,
+    "chapter": "第二章 消化系统",
+    "prompt": "梨状隐窝位于( )",
+    "explanation": "梨状隐窝在喉咽内，位于喉口的两侧，而非喉腔内。",
+    "answer": 2,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 19",
+    "knowledge": "梨状隐窝"
+  },
+  {
+    "answerIndices": [
+      4
+    ],
+    "developmentOnly": true,
+    "options": [
+      "肝、胰、脾、大唾液腺",
+      "肝、胰、胆囊",
+      "肝、胰、腭扁桃体",
+      "肝、胰、脾、消化管壁内的小腺体",
+      "肝、胰、大唾液腺、消化管壁内的小腺体"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 216,
+    "medicallyReviewed": true,
+    "chapter": "第二章 消化系统",
+    "prompt": "消化腺包括( )",
+    "explanation": "消化腺分大、小两类。唾液腺、肝和胰是大消化腺，消化管壁内还有小腺体；胆囊贮存胆汁，并非消化腺。",
+    "answer": 4,
+    "difficulty": 3,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 27",
+    "knowledge": "消化腺"
+  },
+  {
+    "answerIndices": [
+      4
+    ],
+    "developmentOnly": true,
+    "options": [
+      "盲肠",
+      "横结肠",
+      "降结肠",
+      "乙状结肠",
+      "直肠"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 218,
+    "medicallyReviewed": true,
+    "chapter": "第二章 消化系统",
+    "prompt": "没有结肠带的肠管是( )",
+    "explanation": "盲肠和各段结肠具有结肠带；直肠没有典型结肠带。",
+    "answer": 4,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 29",
+    "knowledge": "结肠"
+  },
+  {
+    "answerIndices": [
+      0
+    ],
+    "developmentOnly": true,
+    "options": [
+      "喉口至前庭裂平面之间的部分",
+      "声门裂以下的喉腔部分",
+      "前庭裂以下的喉腔部分",
+      "前庭裂与声门裂之间的部分",
+      "喉中间腔向两侧延伸的部分"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 221,
+    "medicallyReviewed": true,
+    "chapter": "第三章 呼吸系统",
+    "prompt": "喉前庭是指( )",
+    "explanation": "喉前庭是喉口至前庭裂以上的部分；前庭裂和声门裂之间才是喉中间腔。",
+    "answer": 0,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 32",
+    "knowledge": "喉"
+  },
+  {
+    "answerIndices": [
+      3
+    ],
+    "developmentOnly": true,
+    "options": [
+      "第5肋",
+      "第6肋",
+      "第7肋",
+      "第8肋",
+      "第10肋"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 227,
+    "medicallyReviewed": true,
+    "chapter": "第三章 呼吸系统",
+    "prompt": "肺下界在腋中线相交于( )",
+    "explanation": "肺下缘的体表投影与腋中线交于第8肋，胸膜下界在同线上比它更低。",
+    "answer": 3,
+    "difficulty": 2,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 38",
+    "knowledge": "肺"
+  }
+]

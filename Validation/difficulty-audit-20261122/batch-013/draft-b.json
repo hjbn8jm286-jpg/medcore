@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:629",
+    "effectiveContentHash": "b666b502ac309763e29accdc0d8bd7055f4046a25410a6437c8b39a26985aa98",
+    "level": 1,
+    "reason": "直接回忆泪点位于上、下泪乳头中央。",
+    "confidence": "high",
+    "basis": "第六版眼副器泪器。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:896",
+    "effectiveContentHash": "45a24092c25b1f1858bd6bb6802a171558fad7d65c4d39c9baec93c6d5f0b296",
+    "level": 2,
+    "reason": "区分视网膜中央动脉的上一级血管、另支与视神经盘小动脉，选AB。",
+    "confidence": "high",
+    "basis": "第六版眼的血管图8-8及视网膜中央动脉分支正文。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:630",
+    "effectiveContentHash": "84b1d17311aa9610bddb2c5107218091b775a5f27da6f6fd07a0af2335ed1c73",
+    "level": 1,
+    "reason": "耳镜只是引入语，直接回忆光锥为前下。",
+    "confidence": "high",
+    "basis": "第六版外耳鼓膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:902",
+    "effectiveContentHash": "2bf9ca4e43b2b396d0f059d9a298384c26f074983c8cb53c1c106380c98fe2cc",
+    "level": 2,
+    "reason": "按骨迷路/膜迷路区分三骨半规管与椭圆囊、球囊。",
+    "confidence": "high",
+    "basis": "第六版骨迷路、膜迷路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:631",
+    "effectiveContentHash": "3ec178608b729b906ad898bc4605a6dfe0ae11d17bb60876c014a99a9ce09199",
+    "level": 1,
+    "reason": "由上方小而松软直接再认松弛部。",
+    "confidence": "high",
+    "basis": "第六版鼓膜构造。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:977",
+    "effectiveContentHash": "19d71d84f2de3bb01c72615a77cd28e634f295a7688a088bc061a6d0b61ec223",
+    "level": 3,
+    "reason": "将同一颈动脉窦应用于两种分类标准，说明C、D可以同时成立，不把名称看作互斥。",
+    "confidence": "medium",
+    "basis": "第六版感觉器分类（体内压力归内感受器）及脉管颈动脉窦/小球。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:632",
+    "effectiveContentHash": "61f393e1d906840889522f50045e345cb9acf34b66bdafcb169a810ad38ca6a6",
+    "level": 1,
+    "reason": "教材直接记忆检查婴儿耳郭牵向后下方，不需从形状推导。",
+    "confidence": "high",
+    "basis": "第六版外耳道明确后下（婴儿）与后上（成人）。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:21",
+    "effectiveContentHash": "5c75289f56699a46cbb620eedc2cc8ab7b809e0223dad836d538defe95e3ad75",
+    "level": 2,
+    "reason": "区分实际有感受细胞的内耳构造与作为容纳部位的迷路结构，选BDE。",
+    "confidence": "high",
+    "basis": "第六版螺旋器、椭圆囊斑、壶腹嵴及骨迷路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:636",
+    "effectiveContentHash": "869d69d6f0aa336bc8af74193ac64cdf7b9822da8091a39bf7db4a296da482fa",
+    "level": 1,
+    "reason": "直接回忆三个骨半规管所在平面近乎正交。",
+    "confidence": "high",
+    "basis": "第六版骨半规管及其中膜半规管。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:22",
+    "effectiveContentHash": "79c0b05759b6ab024a3b6a14435ac8b931200c3cd61c9916dc7c77daff6927e5",
+    "level": 2,
+    "reason": "按骨/膜迷路组别及其中感受结构层次筛选BCD。",
+    "confidence": "high",
+    "basis": "第六版内耳膜迷路各组成及所在结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:713",
+    "effectiveContentHash": "e0dca5329036b8ea20694423f42a24ae6bdc8f8f9f0e89509f79daa75368b78b",
+    "level": 1,
+    "reason": "以鼓室颈静脉壁的固定毗邻直接选颈内静脉。",
+    "confidence": "high",
+    "basis": "第六版鼓室下壁，薄骨板隔颈内静脉起始部。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:23",
+    "effectiveContentHash": "2a7c1728a329735cf974afa73e24b7ae12877009a2a3f211fdd4c7570b59322a",
+    "level": 2,
+    "reason": "须区别覆盖眼表的眼副器和构成眼球壁纤维膜的角膜、巩膜。",
+    "confidence": "high",
+    "basis": "第六版眼副器与纤维膜段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:820",
+    "effectiveContentHash": "76a9313e97850c174b15152fd2774b9bb8f97410b92dfade34299c311f2a9c98",
+    "level": 1,
+    "reason": "按上睑提肌直接功能即可排除它参与运动眼球。",
+    "confidence": "high",
+    "basis": "第六版眼外肌，上睑提肌提上睑。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:24",
+    "effectiveContentHash": "17d5caeef062f2f5425af163556fa50d4c1dd04f719fc256b0a1f59a59ee1cf5",
+    "level": 2,
+    "reason": "按眼球壁三层归类近似结构，排除结膜。",
+    "confidence": "high",
+    "basis": "第六版眼球壁及结膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:889",
+    "effectiveContentHash": "64af13b300fbfb71153bb762480ef6c591e5f14682ec98af0e99b7ef8acfc624",
+    "level": 2,
+    "reason": "按题面限定的部位及刺激来源将皮肤痛觉末梢归外感受器，不把别的分类标准混入。",
+    "confidence": "high",
+    "basis": "第六版感觉器概述，皮肤感觉、游离神经末梢。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:891",
+    "effectiveContentHash": "7f93dd1657673b7bb3a7e6e62d6c17a290390c5024dfd9f99c27b2e5f5463bc6",
+    "level": 1,
+    "reason": "直接识别角膜有感觉神经末梢，故C错误。",
+    "confidence": "high",
+    "basis": "第六版角膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:892",
+    "effectiveContentHash": "2d2c8eb9e9abe67a7956e3d94b7a9c9629b30be3e9e8ddc55f6179dd2ff067e0",
+    "level": 2,
+    "reason": "按房水正常流路区分必经的孔、房、角、窦与仅相邻的角膜。",
+    "confidence": "high",
+    "basis": "第六版房水生成及循环。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:979",
+    "effectiveContentHash": "17145fcc13be3335d74f7433e96500b661ce9f4f559e4034824743d45501f4a9",
+    "level": 2,
+    "reason": "两片形态即教材近原文的角膜和巩膜对照；按外壁属性排除非纤维膜结构。",
+    "confidence": "high",
+    "basis": "第六版眼球纤维膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:982",
+    "effectiveContentHash": "37a3f9f2cacdc417ded2f1ca1ae5b3cf34800f3fa7d457888e216a872d70faf5",
+    "level": 2,
+    "reason": "比较两窗的封闭物并识别正常听骨链传振；选择题可据该熟悉结构关系排除其余，不必完整推导内耳液体运动。",
+    "confidence": "medium",
+    "basis": "第六版鼓室内外侧壁、听骨链及正常声波传导。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:1",
+    "effectiveContentHash": "1600956670aee9a2d38500f864a91977f285963c11dbafc34b7cc9998e978535",
+    "level": 1,
+    "reason": "教材直接回忆下斜肌使瞳孔转向上外。",
+    "confidence": "high",
+    "basis": "第六版运动眼球的肌，明确下斜肌与上斜肌方向差别。"
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "200": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde se encuentra la amígdala palatina?",
+    "options": [
+      "Por delante del arco palatogloso",
+      "Dentro del receso faríngeo",
+      "Por encima del rodete tubárico",
+      "Por detrás del arco palatofaríngeo",
+      "Entre los arcos palatogloso y palatofaríngeo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 75): La amígdala palatina ocupa la fosa tonsilar situada entre los arcos palatogloso y palatofaríngeo.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2009/enero/0637716/0637716_A1.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "204": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras delimitan el istmo de las fauces, límite entre la cavidad oral y la faringe?",
+    "options": [
+      "Úvula, ambos arcos palatoglosos y arco palatofaríngeo",
+      "Úvula, ambos arcos palatoglosos y raíz de la lengua",
+      "Ambos arcos palatofaríngeos, úvula y raíz de la lengua",
+      "Ambos arcos palatoglosos, arco palatofaríngeo y raíz de la lengua",
+      "Velo del paladar y raíz de la lengua"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 72): El manual especifica la úvula, los arcos palatoglosos izquierdo y derecho, y la raíz de la lengua.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2009/enero/0637716/0637716_A1.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "231": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál es un sitio frecuente de epistaxis?",
+    "options": [
+      "Techo de la cavidad nasal",
+      "Porción anteroinferior del tabique nasal",
+      "Porción superior del tabique nasal",
+      "Parte superior de la pared lateral de la cavidad nasal",
+      "Parte inferior de la pared lateral de la cavidad nasal"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 89): La porción anteroinferior del tabique nasal tiene una vascularización abundante y superficial, por lo que es un lugar frecuente de epistaxis.",
+    "references": [
+      "https://www.zaragoza.unam.mx/wp-content/Portal2015/publicaciones/libros/csociales/Semiologia-elect.pdf",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/08/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-Bloque-1-2026-0.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "233": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué seno paranasal drena con menor facilidad en posición erguida porque su orificio se encuentra por encima de su piso?",
+    "options": [
+      "Seno frontal",
+      "Seno esfenoidal",
+      "Seno maxilar",
+      "Celdillas etmoidales anteriores",
+      "Celdillas etmoidales posteriores"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 22): El seno maxilar desemboca en el meato nasal medio. Como su orificio queda por encima de su piso, el drenaje es menos fácil en posición erguida, pero no es imposible.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/08/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-Bloque-1-2026-0.pdf",
+      "https://anatomy.ttuhscep.edu/schemes/sorethroat_ans.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "235": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál es la parte más estrecha de la cavidad laríngea?",
+    "options": [
+      "Entrada de la laringe",
+      "Hendidura vestibular",
+      "Hendidura glótica",
+      "Vestíbulo laríngeo",
+      "Cavidad infraglótica"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 92): La hendidura glótica es el espacio entre los pliegues vocales y las bases de los cartílagos aritenoides. El manual la describe como la parte más estrecha de la cavidad laríngea.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/08/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-Bloque-1-2026-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "239": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre la cavidad pleural es incorrecta?",
+    "options": [
+      "Está delimitada por las pleuras parietal y visceral",
+      "Es un espacio cerrado",
+      "Su presión es menor que la atmosférica",
+      "Contiene un pulmón y una pequeña cantidad de líquido seroso",
+      "Hay dos cavidades, izquierda y derecha, que no se comunican"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 95): Cada cavidad pleural es un espacio potencial cerrado entre las hojas pleurales. En condiciones normales tiene presión negativa y contiene una pequeña cantidad de líquido seroso. El pulmón está en la cavidad torácica, no dentro de la cavidad pleural.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

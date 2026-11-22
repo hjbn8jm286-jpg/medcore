@@ -1,0 +1,110 @@
+{
+  "197": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, dove si trovano insieme le tenie del colon, le haustra e le appendici epiploiche?",
+    "options": [
+      "Per tutta la lunghezza dell’intestino crasso",
+      "Nel retto",
+      "Nell’appendice vermiforme",
+      "Nell’ileo",
+      "Nel colon e nel cieco"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 79 dell’edizione elettronica, ISBN 9787524700302): Il cieco e il colon presentano tutte e tre queste caratteristiche esterne, che non si ritrovano lungo tutto l’intestino crasso.",
+    "references": [
+      "https://www.unife.it/sveb/biotecnologie/insegnamenti/minisiti-anni-precedenti/istologia-e-anatomia-1/materiale-didattico/anatomia-1/materiale-didattico-di-supporto/intestino/at_download/file"
+    ]
+  },
+  "199": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, a quale distanza dagli incisivi centrali si trova il primo restringimento dell’esofago?",
+    "options": [
+      "5 cm",
+      "8 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 76 dell’edizione elettronica, ISBN 9787524700302): Il primo restringimento si trova alla giunzione tra faringe ed esofago, a livello del margine inferiore del corpo della sesta vertebra cervicale, a circa 15 cm dagli incisivi centrali.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-umana/digerente-1/at_download/file"
+    ]
+  },
+  "202": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale organo non fa parte del tratto digerente inferiore?",
+    "options": [
+      "Duodeno",
+      "Digiuno",
+      "Ileo",
+      "Cieco",
+      "Colon"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 69 dell’edizione elettronica, ISBN 9787524700302): In questa classificazione il tratto digerente superiore si estende dalla cavità orale al duodeno, quello inferiore dal digiuno all’ano. Il duodeno appartiene all’intestino tenue, ma non al tratto digerente inferiore.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-umana/digerente-1/at_download/file"
+    ]
+  },
+  "209": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, a quale riferimento anatomico corrisponde il limite superiore del fegato sulla linea emiclaveare destra?",
+    "options": [
+      "4º spazio intercostale",
+      "5º spazio intercostale",
+      "4ª costa",
+      "5ª costa",
+      "6ª costa"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 83 dell’edizione elettronica, ISBN 9787524700302): Sulla linea emiclaveare destra il limite superiore del fegato corrisponde alla quinta costa; sulla linea emiclaveare sinistra corrisponde al quinto spazio intercostale.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-umana/digerente-1/at_download/file"
+    ]
+  },
+  "226": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, dove si trova il ventricolo laringeo?",
+    "options": [
+      "Tra le due pieghe vestibolari",
+      "Tra le due pieghe vocali",
+      "Nel vestibolo laringeo",
+      "Nella cavità infraglottica",
+      "Tra la piega vestibolare e la piega vocale, nella parte laterale del piano medio della cavità laringea"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 92 dell’edizione elettronica, ISBN 9787524700302): Il ventricolo laringeo è un recesso laterale del piano medio della cavità laringea. Si trova tra la piega vestibolare e la piega vocale dello stesso lato.",
+    "references": [
+      "https://www.unife.it/medicina/radiologiamedica/insegnamenti/anatomia-istologia-e-genetica-umana-nelle-scienze-radiologiche/modulo-di-anatomia-umana-di-base/5_respiratorio/at_download/file"
+    ]
+  },
+  "230": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale affermazione sul mediastino è corretta?",
+    "options": [
+      "Si trova nella cavità peritoneale",
+      "Il suo limite inferiore è la fascia endoaddominale",
+      "Contiene il cuore e i polmoni",
+      "È delimitato lateralmente dalle pleure mediastiniche",
+      "È delimitato lateralmente dalla fascia endotoracica"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 97 dell’edizione elettronica, ISBN 9787524700302): Il mediastino è compreso tra le due pleure mediastiniche. È delimitato inferiormente dal diaframma e non contiene i polmoni.",
+    "references": [
+      "https://www.unife.it/medicina/radiologiamedica/insegnamenti/anatomia-istologia-e-genetica-umana-nelle-scienze-radiologiche/modulo-di-anatomia-umana-di-base/5_respiratorio/at_download/file"
+    ]
+  }
+}

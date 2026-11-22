@@ -1,0 +1,120 @@
+{
+  "205": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where does the parotid duct open?",
+    "options": [
+      "On the palatal gingiva of the maxillary second molar",
+      "On the buccal gingiva of the maxillary first molar",
+      "On the buccal mucosa opposite the maxillary second molar",
+      "On the buccal mucosa opposite the maxillary first molar",
+      "None of the above"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 74–75): The parotid duct passes through the buccinator and opens on the buccal mucosa opposite the maxillary second molar, not on the gingiva.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/swallowing_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "211": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what are the four parts of the stomach?",
+    "options": [
+      "Cardial part, fundus, body, and greater curvature",
+      "Cardial part, fundus, body, and lesser curvature",
+      "Cardial part, fundus, body, and pyloric part",
+      "Cardial part, fundus, body, and pyloric antrum",
+      "Pyloric part, fundus, body, and greater curvature"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 77): The four parts are the cardial part, fundus, body, and pyloric part. The curvatures are borders; the pyloric antrum is a subdivision of the pyloric part. The cardial part is the region around the cardial orifice, not the orifice itself.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "225": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which is the only complete cartilaginous ring in the framework of the larynx?",
+    "options": [
+      "Epiglottic cartilage",
+      "Thyroid cartilage",
+      "Arytenoid cartilage",
+      "Cricoid cartilage",
+      "Corniculate cartilage"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 90): The cricoid cartilage forms a complete ring, with a narrow anterior arch and a broad posterior lamina. The other listed cartilages do not form complete rings.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "264": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structure lies directly adjacent to the base of the prostate?",
+    "options": [
+      "Urogenital diaphragm",
+      "Posterior wall of the rectum",
+      "Lateral border of the seminal vesicle",
+      "Apex of the urinary bladder",
+      "Neck of the urinary bladder"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 106): The base of the prostate is its broad superior end and lies against the bladder neck. The apex is the narrow inferior end, next to the structure this edition calls the urogenital diaphragm.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "277": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures form the boundaries of the isthmus of the fauces?",
+    "options": [
+      "Uvula",
+      "Palatine tonsil",
+      "Left and right palatoglossal arches",
+      "Root of the tongue",
+      "Left and right palatopharyngeal arches"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 72, 75): In this edition, the uvula, the two palatoglossal arches and the root of the tongue bound the isthmus of the fauces. The palatine tonsil lies in the tonsillar fossa between the palatoglossal and palatopharyngeal arches.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/swallowing_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ]
+  },
+  "279": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures either bound the isthmus of the fauces or lie in the tonsillar fossa of the lateral oropharyngeal wall?",
+    "options": [
+      "Uvula",
+      "Palatoglossal arch",
+      "Pharyngeal recess",
+      "Palatine tonsil",
+      "Piriform recess"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 72, 75): The uvula and the palatoglossal arch are among the boundaries of the isthmus of the fauces. The palatine tonsil lies in the tonsillar fossa. The pharyngeal recess belongs to the nasopharynx and the piriform recess to the laryngopharynx.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/swallowing_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ]
+  }
+}

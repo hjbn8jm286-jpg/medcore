@@ -1,0 +1,121 @@
+{
+  "66": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, when the articular disc of the temporomandibular joint is intact, which statements about its upper and lower compartments and their movements are correct?",
+    "options": [
+      "The articular disc divides the joint cavity into upper and lower compartments",
+      "The intact articular disc keeps the upper and lower compartments in direct communication at all times",
+      "When the mouth opens wide, the articular disc and mandibular head can glide forward together",
+      "The upper compartment primarily allows gliding between the disc and temporal bone",
+      "The lower compartment primarily allows rotation between the mandibular head and the disc"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 37–38): An intact disc separates two compartments that do not directly communicate. The disc and mandibular head can glide forward together during wide opening. Gliding relative to the temporal bone occurs primarily above the disc and rotation of the mandibular head relative to the disc primarily below it.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/swallowing_ans.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "69": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statements about the shoulder joint are correct?",
+    "options": [
+      "It is formed by the head of the humerus and the glenoid cavity of the scapula",
+      "The tendon of the short head of the biceps brachii passes within the joint capsule",
+      "The joint capsule is thick and tough and has no reinforcement by tendon fibers",
+      "Anteroinferior dislocation is the most common pattern",
+      "It is one of the most mobile joints in the human body"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 29): The humeral head articulates with the glenoid cavity. The joint capsule is thin and lax, reinforced by tendons; the long-head biceps tendon, not the short-head tendon, passes within the capsule. The shallow glenoid and large humeral head allow wide movement. Relatively weak anteroinferior reinforcement favors dislocation in that direction.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/musculoskeletal_system/joints_upper.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ]
+  },
+  "213": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which combination of location and distance matches the second esophageal constriction?",
+    "options": [
+      "At the pharyngoesophageal junction, approximately 15 cm from the central incisors",
+      "At the esophageal hiatus in the diaphragm, approximately 40 cm from the central incisors",
+      "Where it crosses the right main bronchus, approximately 25 cm from the central incisors",
+      "Where it crosses the left main bronchus, at the level between the fourth and fifth thoracic vertebral bodies, approximately 25 cm from the central incisors",
+      "Where it crosses the left main bronchus, at the level of the tenth thoracic vertebral body, approximately 40 cm from the central incisors"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 76): This edition locates the second constriction where the esophagus crosses the left main bronchus, between the T4 and T5 vertebral bodies and approximately 25 cm from the central incisors.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/swallowing_ans.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "217": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the jejunum and ileum is incorrect?",
+    "options": [
+      "The jejunum has a wider lumen and a thicker wall",
+      "The circular folds of the ileal mucosa are tall and closely spaced",
+      "Solitary lymphoid follicles are scattered in the jejunal mucosa",
+      "The ileum is located mainly in the umbilical and right inguinal regions",
+      "The jejunum is located mainly in the left lateral abdominal and umbilical regions"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 78–79): The circular folds are tall and closely spaced in the jejunum but lower and more widely spaced in the ileum. Aggregated lymphoid follicles are common in the ileum.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "228": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the lungs is incorrect?",
+    "options": [
+      "The lungs are located on either side of the mediastinum",
+      "The lung apex projects 2–3 cm above the medial part of the clavicle",
+      "The lung base is blunt and rounded and lies against the diaphragm",
+      "The lower half of the anterior border of the left lung has a cardiac notch",
+      "The right lung is wider and shorter, and the left lung is narrower and longer"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 94): The blunt, rounded part is the apex, not the base. The lung base is the concave diaphragmatic surface and lies against the diaphragm.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/sup_med_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "237": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the trachea and main bronchi is incorrect?",
+    "options": [
+      "The right main bronchus is wider and shorter",
+      "The left main bronchus is more vertical",
+      "The posterior wall of the trachea lacks tracheal cartilage and consists of connective tissue and smooth muscle",
+      "C-shaped tracheal cartilages support the trachea",
+      "The esophagus lies behind the trachea, and the thyroid gland flanks its upper part"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 93–94): The right main bronchus is wider, shorter and more vertical; the left main bronchus is narrower, longer and more horizontal.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/sup_med_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "batch": "P",
+  "stageOnly": true,
+  "sha256": "09b62815bf6d908bb9619dd08f0baf5e727e1aa2e98ced7e0d2b3488bca7951b",
+  "baseOSHA256": "469c01ff6f91e35872f6f1d71e6449290b938016028170a755bdebfc0e31e702",
+  "unchangedOItems": 536,
+  "newItems": 60,
+  "totalItems": 596,
+  "questionIDs": [
+    101,
+    175,
+    178,
+    191,
+    192,
+    223
+  ],
+  "exactNativeLocators": 8,
+  "cumulativeTestRows": 561,
+  "cumulativeExactFieldLookups": 3895,
+  "pNegativeChecks": 480,
+  "pMovedOptionsChecks": 60,
+  "qaLogSHA256": "11f4de601ead97b51081dfe8da63f0376d36f2283c3bd2c09acfb6589b668839"
+}

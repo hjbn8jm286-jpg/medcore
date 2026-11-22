@@ -1,0 +1,4 @@
+v1/auth/email/password/reset/request OPTIONS 200
+v1/account/export OPTIONS 200
+v1/account/delete OPTIONS 200
+v1/private-sync/capabilities OPTIONS 200

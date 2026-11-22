@@ -1,0 +1,2221 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:573",
+    "answer": -1,
+    "answerText": "同一种疾病，由于发病时间、地域、疾病阶段或类型及患者体质等不同而表现为不同的证，因而治疗有异。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "绪论",
+    "developmentOnly": false,
+    "explanation": "关键是同一病、证不同、治法不同；异病同治恰是病名不同而病机、证相近。",
+    "kind": "名词解释",
+    "knowledge": "二、中医学理论体系的主要特点",
+    "localID": 573,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "同病异治",
+    "sourceReference": "用户提供《中医基础理论核心考点与习题》绪论，原题序号D1，习题册第5页 IMG_8103.jpg；李可建、战丽彬《中医基础理论》第六版电子正文第11页。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:575",
+    "answer": -1,
+    "answerText": "不同的疾病在发展变化过程中出现大致相同的病机和证候，因而采用相同的治法和方药。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "绪论",
+    "developmentOnly": false,
+    "explanation": "判断的关键是当前病机、证候是否大致相同，而不是病名是否相同。与之相对，同病异治是同一种病在不同阶段或不同个体呈现不同的证，因而治疗不同。",
+    "kind": "名词解释",
+    "knowledge": "二、中医学理论体系的主要特点",
+    "localID": 575,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "异病同治",
+    "sourceReference": "用户指定名词解释；概念见用户供图《中医基础理论核心考点与习题》第2页重点第12条。教材依据：李可建、战丽彬版电子正文第11页·同病异治与异病同治。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:242",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 242,
+    "medicallyReviewed": false,
+    "options": [
+      "肾小盏",
+      "肾大盏",
+      "肾盂",
+      "肾柱",
+      "脂肪组织"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肾窦内结构不包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 53",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:243",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 243,
+    "medicallyReviewed": false,
+    "options": [
+      "肾筋膜、纤维囊、脂肪囊",
+      "纤维囊、脂肪囊、肾筋膜",
+      "肾筋膜、脂肪囊、纤维囊",
+      "脂肪囊、纤维囊、肾筋膜",
+      "脂肪囊、肾筋膜、纤维囊"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肾被膜由内向外依次为 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 54",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:245",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 245,
+    "medicallyReviewed": false,
+    "options": [
+      "尿道内口与膀胱底之间",
+      "输尿管间襞与膀胱尖之间",
+      "尿道内口与膀胱尖之间",
+      "尿道内口与两输尿管口之间",
+      "尿道内口周围的三角形区域"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "膀胱三角的位置在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 56",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:241",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 241,
+    "medicallyReviewed": false,
+    "options": [
+      "输尿管",
+      "肾动脉",
+      "肾静脉",
+      "神经",
+      "淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不通过肾门的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 52",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:244",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 244,
+    "medicallyReviewed": false,
+    "options": [
+      "与髂血管交叉处",
+      "与腹主动脉交叉处",
+      "与输精管相交处(男性)",
+      "斜穿膀胱壁处",
+      "与子宫动脉交叉处(女性)"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输尿管第二个狭窄位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 55",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:246",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 246,
+    "medicallyReviewed": false,
+    "options": [
+      "左髂总动脉的末端后面",
+      "左髂外动脉的起始部",
+      "左髂内动脉的起始部",
+      "左髂总动脉的末端前面",
+      "左髂内动脉的末端前面"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "在小骨盆入口处左输尿管越过( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 57",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:248",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "        内脏学复习     ",
+    "developmentOnly": false,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "外部复习题",
+    "localID": 248,
+    "medicallyReviewed": false,
+    "options": [
+      "形似蚕豆的实质性器官",
+      "内侧缘凹陷为肾门",
+      "肾门是肾血管、淋巴管、神经和肾盂出入的部位",
+      "右侧肾蒂较左侧长",
+      "出入肾门的结构由结缔组织包被称为肾蒂"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于肾形态的描述,错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 59",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:247",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第四章 泌尿系统",
+    "developmentOnly": true,
+    "explanation": "肾锥体底朝向皮质，尖朝向肾窦；2～3个尖端合成1个肾乳头。",
+    "kind": "单选",
+    "knowledge": "肾",
+    "localID": 247,
+    "medicallyReviewed": true,
+    "options": [
+      "分为肾皮质和肾髓质两部分",
+      "皮质位于浅层,由肾小体和肾小管构成",
+      "髓质位于深部,由15~20个肾锥体组成",
+      "肾锥体的尖朝向皮质,称为肾乳头",
+      "皮质伸入肾锥体之间的称为肾柱"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于肾实质的描述,错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 58",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:249",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第四章 泌尿系统",
+    "developmentOnly": true,
+    "explanation": "膀胱三角黏膜和肌层是紧密连接，而非疏松连接。",
+    "kind": "单选",
+    "knowledge": "膀胱",
+    "localID": 249,
+    "medicallyReviewed": true,
+    "options": [
+      "是膀胱肿瘤、结核好发部位",
+      "在膀胱底的内面",
+      "缺少黏膜下层",
+      "位于两输尿管口与尿道内口连线之间",
+      "黏膜与肌层疏松相连"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于膀胱三角的描述,错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 60",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:252",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "通常受精在输卵管壶腹部。",
+    "kind": "单选",
+    "knowledge": "输卵管",
+    "localID": 252,
+    "medicallyReviewed": true,
+    "options": [
+      "漏斗部",
+      "壶腹部",
+      "峡部",
+      "子宫部",
+      "以上均是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输卵管内卵子受精的部位一般在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 63",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:253",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "精索可有输精管与血管、神经等；射精管不是精索内容。",
+    "kind": "单选",
+    "knowledge": "精索",
+    "localID": 253,
+    "medicallyReviewed": true,
+    "options": [
+      "睾丸动脉",
+      "蔓状静脉丛",
+      "神经",
+      "射精管",
+      "淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "精索内不含有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 64",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:255",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "输精管道为附睾、输精管、射精管、尿道；精囊是附属腺。",
+    "kind": "单选",
+    "knowledge": "输精管",
+    "localID": 255,
+    "medicallyReviewed": true,
+    "options": [
+      "附睾",
+      "尿道",
+      "输精管",
+      "射精管",
+      "精囊腺"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输精管道不包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 66",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:251",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫峡为子宫体、颈连接部的较狭细部分，区别于输卵管峡。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 251,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫底与子宫体的连接处",
+      "子宫体与子宫颈的连接处",
+      "子宫颈与阴道的连接处",
+      "子宫颈阴道上部与阴道部连接处",
+      "女性节育手术的常用结扎部位"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "子宫峡是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 62",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:254",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫主韧带固定子宫颈、防止向下脱垂。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 254,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫阔韧带",
+      "子宫骶韧带",
+      "子宫主韧带",
+      "子宫圆韧带",
+      "以上全是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "维持子宫正常位置,防止子宫颈向下脱垂的主要韧带( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 65",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:257",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫位于膀胱与直肠之间，后方邻直肠。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 257,
+    "medicallyReviewed": true,
+    "options": [
+      "骶骨",
+      "阴道",
+      "乙状结肠",
+      "卵巢",
+      "直肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "子宫后面邻( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 68",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:259",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫圆韧带主要维持前倾；骶韧带主要协同维持前屈。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 259,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫圆韧带",
+      "子宫阔韧带",
+      "子宫主韧带",
+      "子宫骶韧带",
+      "卵巢悬韧带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "维持子宫前倾的主要韧带是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 70",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:258",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "睾丸是男性生殖腺，前列腺等是附属腺。",
+    "kind": "单选",
+    "knowledge": "男性生殖腺",
+    "localID": 258,
+    "medicallyReviewed": true,
+    "options": [
+      "前列腺",
+      "尿道球腺",
+      "睾丸",
+      "精囊",
+      "附睾"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "男性生殖腺为( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 69",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:262",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "射精管由输精管壶腹末端、精囊排泄管汇成，经前列腺开口于尿道前列腺部。",
+    "kind": "单选",
+    "knowledge": "射精管",
+    "localID": 262,
+    "medicallyReviewed": true,
+    "options": [
+      "尿道前列腺部",
+      "精囊腺",
+      "尿道膜部",
+      "尿道海绵体部",
+      "膀胱底部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "射精管开口于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 73",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:263",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "精索连于睾丸上端与腹股沟管腹环，包含输精管等；非由附睾尾起始（输精管由附睾尾续）。",
+    "kind": "单选",
+    "knowledge": "精索",
+    "localID": 263,
+    "medicallyReviewed": true,
+    "options": [
+      "起于附睾尾",
+      "穿过腹股沟管",
+      "内有射精管",
+      "上端连于膀胱底",
+      "全长可分为四部分"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列关于精索的描述,正确的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 74",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:268",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "成年女性膀胱空虚时，子宫通常呈前倾前屈位；膀胱与直肠充盈可影响子宫的位置。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 268,
+    "medicallyReviewed": true,
+    "options": [
+      "直位",
+      "前倾后屈位",
+      "前倾前屈位",
+      "后倾前屈位",
+      "后倾后屈位"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "成年女性膀胱空虚时，子宫的正常位置通常是？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 79",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:269",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "阴茎是男性外生殖器；其余选项目标属于内生殖器。",
+    "kind": "单选",
+    "knowledge": "男性内生殖器",
+    "localID": 269,
+    "medicallyReviewed": true,
+    "options": [
+      "阴茎",
+      "前列腺",
+      "睾丸",
+      "附睾",
+      "输精管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不属男性内生殖器的器官是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 80",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:250",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "前列腺为不成对的实质性器官，前列腺底邻接膀胱颈，有尿道和射精管通行。男性生殖腺为睾丸。",
+    "kind": "单选",
+    "knowledge": "前列腺",
+    "localID": 250,
+    "medicallyReviewed": true,
+    "options": [
+      "为男性生殖腺",
+      "前列腺底紧邻尿生殖膈",
+      "左右各一",
+      "能分泌雄激素",
+      "有尿道和射精管穿过"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "有关前列腺的说法何者正确?( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 61",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:265",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "内向外依次为子宫部、峡部、壶腹部、漏斗部；伞不是第五部。",
+    "kind": "单选",
+    "knowledge": "输卵管",
+    "localID": 265,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫部,壶腹部、峡部、漏斗部",
+      "漏斗部、峡部、壶腹部、子宫部",
+      "子宫部、峡部、壶腹部、输卵管伞",
+      "子宫部、峡部、壶腹部、漏斗部",
+      "峡部、壶腹部、漏斗部、输卵管伞"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输卵管全程由内侧向外侧分为四部,即( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 76",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:266",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "本版教材称输卵管结扎通常在峡部进行；峡部较细、较短且壁较厚。",
+    "kind": "单选",
+    "knowledge": "输卵管",
+    "localID": 266,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫部",
+      "输卵管峡部",
+      "输卵管壶腹部",
+      "输卵管漏斗部",
+      "输卵管伞"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "按本版教材，输卵管结扎多在输卵管的哪个部位进行？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 77",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:267",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "后缘有血管、神经、淋巴管出入；睾丸属于内生殖器。",
+    "kind": "单选",
+    "knowledge": "睾丸",
+    "localID": 267,
+    "medicallyReviewed": true,
+    "options": [
+      "位于阴囊内,属外生殖器",
+      "后缘有血管、神经、淋巴管出入",
+      "由前、后面和上、下缘",
+      "完全被包裹在睾丸鞘膜腔内",
+      "下端连于输精管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "正确描述睾丸的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 78",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:286",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "A/B/C/D均为精索内容物，E射精管另经前列腺。",
+    "kind": "多选",
+    "knowledge": "精索",
+    "localID": 286,
+    "medicallyReviewed": true,
+    "options": [
+      "输精管",
+      "睾丸动脉",
+      "蔓状静脉丛",
+      "神经和淋巴管",
+      "射精管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "精索由下列哪些结构组成( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 17",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:287",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "四对韧带及盆底肌均参与固定，另有周围结缔组织。",
+    "kind": "多选",
+    "knowledge": "子宫",
+    "localID": 287,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫阔韧带",
+      "子宫圆韧带",
+      "子宫主韧带",
+      "子宫骶韧带",
+      "盆底肌"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "子宫的固定装置包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 18",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:288",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "A/B/C/D为四部分，伞是漏斗口边缘突起。",
+    "kind": "多选",
+    "knowledge": "输卵管",
+    "localID": 288,
+    "medicallyReviewed": true,
+    "options": [
+      "输卵管漏斗",
+      "输卵管壶腹",
+      "输卵管峡",
+      "输卵管子宫部",
+      "输卵管伞"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输卵管的分部( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 19",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:289",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫阔韧带连接盆侧壁、盆底并限制子宫侧移；主韧带固定宫颈以防下垂，圆韧带维持前倾，骶韧带协助维持前屈。",
+    "kind": "多选",
+    "knowledge": "子宫韧带",
+    "localID": 289,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫阔韧带从子宫侧缘连到盆侧壁和盆底，其内侧移行为覆盖子宫前、后面的脏腹膜",
+      "子宫圆韧带限制子宫向两侧移位",
+      "子宫主韧带防止子宫向下脱垂",
+      "子宫骶韧带维持子宫前屈位",
+      "盆底肌对子宫有承托和固定作用"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述正确的是 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 20",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:271",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "十二指肠约25 cm，呈C形包绕胰头，分为上、降、水平、升四部；上部近幽门的一段为十二指肠球。教材将降部和水平部列作腹膜外位，不能说全长都有系膜。",
+    "kind": "多选",
+    "knowledge": "十二指肠",
+    "localID": 271,
+    "medicallyReviewed": true,
+    "options": [
+      "长约25cm",
+      "呈“C”形包绕胰头",
+      "分为上部、降部、水平部、升部",
+      "上部近幽门的一段称为十二指肠球",
+      "全长均有系膜连于腹后壁"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列关于十二指肠的描述，正确的有（　）",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 2",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:272",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "回肠经回盲口通盲肠；阑尾开口于盲肠，盲肠上续升结肠。空肠和降结肠不与盲肠直接相通。",
+    "kind": "多选",
+    "knowledge": "盲肠",
+    "localID": 272,
+    "medicallyReviewed": true,
+    "options": [
+      "空肠",
+      "回肠",
+      "阑尾",
+      "升结肠",
+      "降结肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "与盲肠直接连通的有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 3",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:276",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "消化管壁由内向外通常分为黏膜、黏膜下层、肌层和外膜。黏膜皱襞不是独立的层。",
+    "kind": "多选",
+    "knowledge": "消化管壁",
+    "localID": 276,
+    "medicallyReviewed": true,
+    "options": [
+      "黏膜",
+      "黏膜皱襞",
+      "黏膜下层",
+      "肌层",
+      "外膜"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "消化管壁的构造一般包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 7",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:278",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "大肠分为盲肠、阑尾、结肠、直肠和肛管五部分，因此五项均选。",
+    "kind": "多选",
+    "knowledge": "大肠",
+    "localID": 278,
+    "medicallyReviewed": true,
+    "options": [
+      "结肠",
+      "盲肠",
+      "阑尾",
+      "直肠",
+      "肛管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "大肠的分部是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 9",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:280",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "壁胸膜分膈胸膜、肋胸膜、纵隔胸膜和胸膜顶。肺胸膜紧贴肺表面，是脏胸膜。",
+    "kind": "多选",
+    "knowledge": "胸膜",
+    "localID": 280,
+    "medicallyReviewed": true,
+    "options": [
+      "肺胸膜",
+      "膈胸膜",
+      "肋胸膜",
+      "纵隔胸膜",
+      "胸膜顶"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "壁胸膜包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 11",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:281",
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "喉腔侧壁有前庭襞、声襞，喉中间腔向两侧突出形成喉室。前庭裂和声门裂是两侧相应结构之间的间隙。",
+    "kind": "多选",
+    "knowledge": "喉",
+    "localID": 281,
+    "medicallyReviewed": true,
+    "options": [
+      "前庭裂",
+      "声门裂",
+      "前庭襞",
+      "声襞",
+      "喉室"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉腔侧壁可见下列哪些黏膜皱襞或向侧方突出的隐窝？（　）",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 12",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:282",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "脏、壁胸膜在肺根处相互移行，左右各围成一个封闭的胸膜腔，正常时腔内为负压。心包腔由浆膜心包的两层围成，与胸膜腔不相通。",
+    "kind": "多选",
+    "knowledge": "胸膜",
+    "localID": 282,
+    "medicallyReviewed": true,
+    "options": [
+      "只有一个",
+      "呈负压",
+      "与心包腔不通",
+      "经胸廓上口与颈部相通",
+      "由脏胸膜和壁胸膜共同围成"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于胸膜腔的描述，正确的有（　）",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 13",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:283",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "喉的主要软骨包括甲状软骨、环状软骨、会厌软骨和杓状软骨；“梨状软骨”不属于本题所列主要喉软骨。",
+    "kind": "多选",
+    "knowledge": "喉",
+    "localID": 283,
+    "medicallyReviewed": true,
+    "options": [
+      "甲状软骨",
+      "梨状软骨",
+      "会厌软骨",
+      "杓状软骨",
+      "环状软骨"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉的软骨包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 14",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:284",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "主支气管、肺动脉、肺静脉、神经和淋巴管等进出肺门，被结缔组织和胸膜包绕形成肺根。肝门静脉不属于肺根。",
+    "kind": "多选",
+    "knowledge": "肺",
+    "localID": 284,
+    "medicallyReviewed": true,
+    "options": [
+      "主支气管",
+      "肺动脉",
+      "肺的神经",
+      "淋巴管",
+      "肝门静脉"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "构成肺根的结构有 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 15",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:205",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "腮腺管沿咬肌表面前行，至咬肌前缘转向内穿过颊肌，开口在平对上颌第2磨牙的颊黏膜，不开在牙龈。",
+    "kind": "单选",
+    "knowledge": "腮腺管",
+    "localID": 205,
+    "medicallyReviewed": true,
+    "options": [
+      "上颌第2磨牙的腭侧牙龈",
+      "上颌第1磨牙的颊侧牙龈",
+      "平对上颌第二磨牙的颊黏膜处",
+      "平对上颌第一磨牙的颊黏膜处",
+      "以上都不是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腮腺管开口于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 16",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:211",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "胃分贲门部、胃底、胃体、幽门部；胃大弯和小弯是边缘，幽门窦属于幽门部。",
+    "kind": "单选",
+    "knowledge": "胃",
+    "localID": 211,
+    "medicallyReviewed": true,
+    "options": [
+      "贲门部、胃底、胃体和胃大弯",
+      "贲门部、胃底、胃体和胃小弯",
+      "贲门部、胃底、胃体和幽门部",
+      "贲门部、胃底、胃体和幽门窦",
+      "幽门部、胃底、胃体和胃大弯"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "胃的分部是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 22",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:225",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "环状软骨是唯一完整的喉软骨环；前方低窄为环状软骨弓，后方高宽为板。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 225,
+    "medicallyReviewed": true,
+    "options": [
+      "会厌软骨",
+      "甲状软骨",
+      "杓状软骨",
+      "环状软骨",
+      "小角状软骨"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉软骨支架中,唯一完整的软骨环是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 36",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:264",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "前列腺上端宽,称为前列腺底，邻膀胱颈；下端尖，邻尿生殖膈。直肠紧贴的是前列腺体后面。",
+    "kind": "单选",
+    "knowledge": "前列腺",
+    "localID": 264,
+    "medicallyReviewed": true,
+    "options": [
+      "尿生殖膈",
+      "直肠后壁",
+      "精囊外侧缘",
+      "膀胱尖",
+      "膀胱颈"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "根据本版教材，前列腺底直接邻接哪一结构？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 75",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:277",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽峡由腭垂、左右腭舌弓和舌根围成。腭扁桃体位于腭舌弓与腭咽弓之间的扁桃体窝，不参与咽峡边界。",
+    "kind": "多选",
+    "knowledge": "咽",
+    "localID": 277,
+    "medicallyReviewed": true,
+    "options": [
+      "腭垂",
+      "腭扁桃体",
+      "左、右腭舌弓",
+      "舌根",
+      "左、右腭咽弓"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "参与组成咽峡的有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 8",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:279",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "从口腔向后在咽峡处可辨认腭垂和腭舌弓；腭扁桃体位于口咽侧壁的扁桃体窝。梨状隐窝位于喉咽，咽隐窝位于鼻咽，不在咽峡及扁桃体窝。",
+    "kind": "多选",
+    "knowledge": "舌",
+    "localID": 279,
+    "medicallyReviewed": true,
+    "options": [
+      "腭垂",
+      "腭舌弓",
+      "咽隐窝",
+      "腭扁桃体",
+      "梨状隐窝"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列哪些属于咽峡的边界结构或口咽侧壁扁桃体窝内的结构？（　）",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 10",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:193",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "肝左纵沟前部容纳肝圆韧带，后部容纳静脉韧带。",
+    "kind": "单选",
+    "knowledge": "肝",
+    "localID": 193,
+    "medicallyReviewed": true,
+    "options": [
+      "胆囊",
+      "静脉韧带",
+      "下腔静脉",
+      "肝圆韧带",
+      "肝镰状韧带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肝脏左纵沟的后半部内有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 4",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:195",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "阑尾根部的体表投影称为麦氏点，位于脐与右髂前上棘连线中、外1/3交界处。",
+    "kind": "单选",
+    "knowledge": "阑尾",
+    "localID": 195,
+    "medicallyReviewed": true,
+    "options": [
+      "脐与右髂前上棘连线的中外1/3交点处",
+      "脐与右髂前上棘连线的中内1/3交点处",
+      "两侧髂前上棘连线的右侧中外1/3交点处",
+      "两侧髂结节连线的右侧中外1/3交点处",
+      "脐与右侧髂前上棘连线的中点处"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "阑尾根部通常投影于麦氏点。该点位于何处？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 6",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:203",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "十二指肠悬韧带固定十二指肠空肠曲，后者是空肠起始部的解剖标志。",
+    "kind": "单选",
+    "knowledge": "十二指肠",
+    "localID": 203,
+    "medicallyReviewed": true,
+    "options": [
+      "十二指肠起始部的标志",
+      "空肠起始的标志",
+      "回肠起始的标志",
+      "十二指肠降部起始的标志",
+      "以上都不对"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "十二指肠悬韧带(Treitz韧带) 可作为( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 14",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:229",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "气管隆嵴是气管杈内面向上凸出的半月形纵嵴，而非单指气管分叉。",
+    "kind": "单选",
+    "knowledge": "气管",
+    "localID": 229,
+    "medicallyReviewed": true,
+    "options": [
+      "气管分叉",
+      "气管隆嵴",
+      "左主支气管",
+      "右主支气管",
+      "声门裂"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "气管镜检查的方位标志是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 40",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:232",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "甲状软骨是最大的喉软骨，由两块软骨板形成，构成喉的前壁与两侧壁。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 232,
+    "medicallyReviewed": true,
+    "options": [
+      "甲状软骨",
+      "环状软骨",
+      "杓状软骨",
+      "会厌软骨",
+      "以上均不是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "最大的喉软骨是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 43",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:238",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "胸膜下界在锁骨中线平第8肋；肺下缘平第6肋，两者不能混同。",
+    "kind": "单选",
+    "knowledge": "胸膜",
+    "localID": 238,
+    "medicallyReviewed": true,
+    "options": [
+      "第6肋",
+      "第8肋",
+      "第10肋",
+      "第9肋",
+      "以上都不是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "胸膜下界体表投影在锁骨中线处相交于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 49",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:101",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "窦房结是心的正常起搏点；兴奋再传给房室结、房室束及其分支。",
+    "kind": "单选",
+    "knowledge": "心传导系统",
+    "localID": 101,
+    "medicallyReviewed": true,
+    "options": [
+      "窦房结",
+      "房室结",
+      "房室束",
+      "左、右束支",
+      "Purkinje纤维网"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "心的正常起搏点是？",
+    "sourceReference": "循环系统复习（选择题）.doc /         循环系统复习（选择题）      / 一、单选题 （共50题，77.5分） / 原题号 1",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:175",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "耳蜗、前庭、骨半规管是骨迷路的三部分。前庭虽然容纳椭圆囊和球囊，但后两者与蜗管均属于膜迷路。",
+    "kind": "单选",
+    "knowledge": "骨迷路",
+    "localID": 175,
+    "medicallyReviewed": true,
+    "options": [
+      "蜗管",
+      "连合管",
+      "球囊",
+      "前庭",
+      "椭圆囊"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "以下结构中,属于骨迷路的是()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc /         感觉器内分泌复习（选择题）      / 一、单选题 （共20题，83.6分） / 原题号 10",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:178",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "听小骨从外侧到内侧依次为锤骨、砧骨、镫骨。锤骨柄附着在鼓膜内面，镫骨底封闭前庭窗。",
+    "kind": "单选",
+    "knowledge": "听小骨",
+    "localID": 178,
+    "medicallyReviewed": true,
+    "options": [
+      "镫骨→锤骨→砧骨",
+      "镫骨→砧骨→锤骨",
+      "锤骨→砧骨→镫骨",
+      "砧骨→镫骨→锤骨",
+      "砧骨→锤骨→镫骨"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "听小骨的连接自外向内为( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc /         感觉器内分泌复习（选择题）      / 一、单选题 （共20题，83.6分） / 原题号 13",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:191",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "口咽侧壁的腭舌弓、腭咽弓之间形成扁桃体窝，其中容纳腭扁桃体。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 191,
+    "medicallyReviewed": true,
+    "options": [
+      "舌扁桃体",
+      "腭扁桃体",
+      "咽扁桃体",
+      "咽隐窝",
+      "梨状隐窝"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "口咽侧壁腭舌弓和腭咽弓之间的扁桃体窝内容纳哪一结构？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 2",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:192",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "肝门为脏面的横沟，有肝管、肝固有动脉和肝门静脉分支等出入；肝静脉不通过这里。",
+    "kind": "单选",
+    "knowledge": "肝",
+    "localID": 192,
+    "medicallyReviewed": true,
+    "options": [
+      "肝左、右管",
+      "肝固有动脉的左、右支",
+      "肝门静脉左、右支",
+      "肝静脉",
+      "肝的神经和淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不经肝门出入的结构是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 3",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:223",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "本版所列主要喉软骨里，杓状软骨左右各一；甲状、环状和会厌软骨各一。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 223,
+    "medicallyReviewed": true,
+    "options": [
+      "环状软骨",
+      "会厌软骨",
+      "甲状软骨",
+      "气管软骨",
+      "杓状软骨"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "成对的喉软骨是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 34",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:208",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "梨状隐窝在喉咽内，位于喉口的两侧，而非喉腔内。",
+    "kind": "单选",
+    "knowledge": "梨状隐窝",
+    "localID": 208,
+    "medicallyReviewed": true,
+    "options": [
+      "鼻咽",
+      "口咽",
+      "喉咽",
+      "喉腔",
+      "鼻腔"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "梨状隐窝位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 19",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:216",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "消化腺分大、小两类。唾液腺、肝和胰是大消化腺，消化管壁内还有小腺体；胆囊贮存胆汁，并非消化腺。",
+    "kind": "单选",
+    "knowledge": "消化腺",
+    "localID": 216,
+    "medicallyReviewed": true,
+    "options": [
+      "肝、胰、脾、大唾液腺",
+      "肝、胰、胆囊",
+      "肝、胰、腭扁桃体",
+      "肝、胰、脾、消化管壁内的小腺体",
+      "肝、胰、大唾液腺、消化管壁内的小腺体"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "消化腺包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 27",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:218",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "盲肠和各段结肠具有结肠带；直肠没有典型结肠带。",
+    "kind": "单选",
+    "knowledge": "结肠",
+    "localID": 218,
+    "medicallyReviewed": true,
+    "options": [
+      "盲肠",
+      "横结肠",
+      "降结肠",
+      "乙状结肠",
+      "直肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "没有结肠带的肠管是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 29",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:221",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "喉前庭是喉口至前庭裂以上的部分；前庭裂和声门裂之间才是喉中间腔。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 221,
+    "medicallyReviewed": true,
+    "options": [
+      "喉口至前庭裂平面之间的部分",
+      "声门裂以下的喉腔部分",
+      "前庭裂以下的喉腔部分",
+      "前庭裂与声门裂之间的部分",
+      "喉中间腔向两侧延伸的部分"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉前庭是指( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 32",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:227",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺下缘的体表投影与腋中线交于第8肋，胸膜下界在同线上比它更低。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 227,
+    "medicallyReviewed": true,
+    "options": [
+      "第5肋",
+      "第6肋",
+      "第7肋",
+      "第8肋",
+      "第10肋"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺下界在腋中线相交于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 38",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:197",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "三项外形标志均见于盲肠和结肠，并非见于整个大肠。",
+    "kind": "单选",
+    "knowledge": "结肠",
+    "localID": 197,
+    "medicallyReviewed": true,
+    "options": [
+      "大肠全长",
+      "直肠",
+      "阑尾",
+      "回肠",
+      "结肠和盲肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "结肠带、结肠袋、肠脂垂存在于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 8",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:199",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "第一狭窄位于咽与食管相续处，平第6颈椎体下缘，距中切牙约15 cm。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 199,
+    "medicallyReviewed": true,
+    "options": [
+      "5cm",
+      "8cm",
+      "12cm",
+      "15cm",
+      "18cm"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管的第一处狭窄距中切牙( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 10",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:202",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "从口腔到十二指肠为上消化道，空肠到肛门为下消化道。十二指肠属于小肠，却不属于下消化道。",
+    "kind": "单选",
+    "knowledge": "下消化道",
+    "localID": 202,
+    "medicallyReviewed": true,
+    "options": [
+      "十二指肠",
+      "空肠",
+      "回肠",
+      "盲肠",
+      "结肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不属于下消化道的器官是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 13",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:209",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "肝上界在右锁骨中线处平第5肋；在左锁骨中线处平第5肋间隙，不能混同。",
+    "kind": "单选",
+    "knowledge": "肝",
+    "localID": 209,
+    "medicallyReviewed": true,
+    "options": [
+      "第4肋间隙",
+      "第5肋间隙",
+      "第4肋",
+      "第5肋",
+      "第6肋"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肝的上界在右锁骨中线平( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 20",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:226",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "喉室是喉中间腔向两侧突出的隐窝，位于同侧前庭襞与声襞之间。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 226,
+    "medicallyReviewed": true,
+    "options": [
+      "两前庭襞之间",
+      "两声襞之间",
+      "喉前庭内",
+      "声门下腔内",
+      "前庭襞与声襞之间,喉中间腔外侧部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉室位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 37",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:230",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "纵隔位于两侧纵隔胸膜之间；下界是膈，肺不属于纵隔内容。",
+    "kind": "单选",
+    "knowledge": "纵隔",
+    "localID": 230,
+    "medicallyReviewed": true,
+    "options": [
+      "位于腹膜腔内",
+      "下界是腹内筋膜",
+      "容纳心、肺",
+      "两侧界是纵隔胸膜",
+      "两侧界是胸内筋膜"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "对纵隔的描述,哪项正确 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 41",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:200",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "扁桃体窝位于腭舌弓与腭咽弓之间，内含腭扁桃体。",
+    "kind": "单选",
+    "knowledge": "腭扁桃体",
+    "localID": 200,
+    "medicallyReviewed": true,
+    "options": [
+      "腭舌弓的前方",
+      "咽隐窝之内",
+      "咽鼓管圆枕的上方",
+      "腭咽弓的后方",
+      "腭舌弓、腭咽弓之间"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腭扁桃体位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 11",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:204",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "咽峡由腭垂、左和右腭舌弓及舌根共同围成。",
+    "kind": "单选",
+    "knowledge": "咽",
+    "localID": 204,
+    "medicallyReviewed": true,
+    "options": [
+      "腭垂、两侧腭舌弓和腭咽弓",
+      "腭垂、两侧腭舌弓和舌根",
+      "两侧腭咽弓、腭垂和舌根",
+      "两侧腭舌弓、腭咽弓和舌根",
+      "腭帆和舌根"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "咽峡是口腔与咽的分界处,它由下列结构围成 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 15",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:231",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "鼻中隔前下部的血管丰富而表浅，是教材指出的鼻易出血区。",
+    "kind": "单选",
+    "knowledge": "鼻中隔",
+    "localID": 231,
+    "medicallyReviewed": true,
+    "options": [
+      "鼻腔顶部",
+      "鼻中隔前下部",
+      "鼻中隔上部",
+      "鼻腔外侧壁上部",
+      "鼻腔外侧壁下部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "鼻出血的好发部位在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 42",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:233",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "上颌窦的窦口在中鼻道，位置高于窦底，因而直立时不易引流，不是完全不能引流。",
+    "kind": "单选",
+    "knowledge": "鼻旁窦",
+    "localID": 233,
+    "medicallyReviewed": true,
+    "options": [
+      "额窦",
+      "蝶窦",
+      "上颌窦",
+      "筛窦前组",
+      "筛窦后组"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "直立位时，哪一鼻旁窦因窦口高于窦底而不易引流？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 44",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:235",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "声门裂位于两声襞及相关杓状软骨基底部之间，是喉腔最狭窄处。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 235,
+    "medicallyReviewed": true,
+    "options": [
+      "喉口",
+      "前庭裂",
+      "声门裂",
+      "喉前庭",
+      "声门下腔"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉腔中最狭窄的部位是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 46",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:239",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "胸膜腔是壁、脏胸膜围成的左右各一封闭潜在间隙，正常呈负压，内含少量浆液；肺在胸腔内而不在胸膜腔内。",
+    "kind": "单选",
+    "knowledge": "胸膜",
+    "localID": 239,
+    "medicallyReviewed": true,
+    "options": [
+      "由壁、脏胸膜围成",
+      "是封闭的腔隙",
+      "腔内较大气压力低",
+      "腔内有肺及少量浆液",
+      "有左、右两腔,互不相通"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列关于胸膜腔的描述,不正确的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 50",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:66",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "chapter": "第一章 运动系统",
+    "developmentOnly": true,
+    "explanation": "完整关节盘将关节腔分为上、下两部，两部不直接相通。张口时盘与下颌头可一起前滑。结合教材列举的运动关系，可概括为：盘相对颞骨滑动主要在上部，下颌头相对盘转动主要在下部。",
+    "kind": "多选",
+    "knowledge": "关节学",
+    "localID": 66,
+    "medicallyReviewed": true,
+    "options": [
+      "关节盘将关节腔分为上、下两部分",
+      "完整关节盘使上下两腔始终直接相通",
+      "张大口时关节盘与下颌头可共同向前滑动",
+      "上腔主要允许关节盘与颞骨之间滑动",
+      "下腔主要允许下颌头与关节盘之间转动"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "颞下颌关节盘完整时，关于其上下两腔与运动方式，正确的有？",
+    "sourceReference": "卷01.docx / 第一章 运动系统 / 关节学 · AN-1569 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:69",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "chapter": "第一章 运动系统",
+    "developmentOnly": true,
+    "explanation": "肱骨头与肩胛骨关节盂构成肩关节；囊内走肱二头肌长头腱。关节囊薄而松弛，并由肌腱加固；前下方缺少肌腱加固，故多前下脱位。头大盂浅，使肩关节活动范围大。",
+    "kind": "多选",
+    "knowledge": "关节学",
+    "localID": 69,
+    "medicallyReviewed": true,
+    "options": [
+      "由肱骨头与肩胛骨关节盂构成",
+      "关节囊内有肱二头肌短头腱通过",
+      "关节囊厚而坚韧,没有肌腱纤维加强",
+      "以前下方脱位为多见",
+      "为人体运动最灵活的关节之一"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于肩关节的描述，正确的有？",
+    "sourceReference": "卷01.docx / 第一章 运动系统 / 关节学 · orig-068 · 用户提供题库 / 原题库",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:213",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "第二狭窄与左主支气管交叉，平第4、第5胸椎体之间，距中切牙约25 cm。教材未把主动脉弓末端单列为定位依据。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 213,
+    "medicallyReviewed": true,
+    "options": [
+      "咽与食管相续处，距中切牙约15 cm",
+      "穿膈的食管裂孔处，距中切牙约40 cm",
+      "与右主支气管交叉，距中切牙约25 cm",
+      "与左主支气管交叉，平第4、第5胸椎体之间，距中切牙约25 cm",
+      "与左主支气管交叉，平第10胸椎体，距中切牙约40 cm"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "依本版教材，哪组位置与距离都符合食管第二狭窄？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 24",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:217",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "explanation": "空肠的环状皱襞高而密；回肠皱襞疏而低，常见集合淋巴滤泡。",
+    "kind": "单选",
+    "knowledge": "空肠与回肠",
+    "localID": 217,
+    "medicallyReviewed": true,
+    "options": [
+      "空肠管径较粗大,管壁较厚",
+      "回肠黏膜环状皱襞高而密",
+      "空肠黏膜内有分散分布的孤立淋巴滤泡",
+      "回肠主要位于脐区和右腹股沟区",
+      "空肠主要位于左腹外侧区和脐区"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列哪项论述是错误的( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 28",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:228",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺尖钝圆；肺底为向上凹陷的膈面，与膈肌相贴。“肺底钝圆”把肺尖特征写给了肺底。",
+    "kind": "单选",
+    "knowledge": "肺的位置与形态",
+    "localID": 228,
+    "medicallyReviewed": true,
+    "options": [
+      "肺位于纵隔两侧",
+      "肺尖高出锁骨内侧段2~3cm",
+      "肺底钝圆,与膈相贴",
+      "左肺前缘下半有心切迹",
+      "右肺形状宽而短,左肺形状窄而长"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 39",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:237",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "右主支气管粗、短、走行较垂直；左侧细、长、走行较水平，故说左侧更陡直错误。",
+    "kind": "单选",
+    "knowledge": "气管与主支气管",
+    "localID": 237,
+    "medicallyReviewed": true,
+    "options": [
+      "右主支气管较粗短",
+      "左主支气管较陡直",
+      "气管的后壁缺少气管软骨,由结缔组织和平滑肌构成",
+      "气管以“C”形气管软骨为支架",
+      "气管后方为食管、上部两侧为甲状腺"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述哪项是错误的( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 48",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:92",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "卷01.docx / 第四章 泌尿系统 / 输尿管 · AN-0776 · 原创教学题",
+    "answer": -1,
+    "chapter": "第四章 泌尿系统",
+    "explanation": "是寻找输尿管口的标志，也参与构成三角区上界。",
+    "medicallyReviewed": true,
+    "knowledge": "输尿管",
+    "localID": 92,
+    "developmentOnly": true,
+    "options": [],
+    "kind": "名词解释",
+    "prompt": "名词解释：输尿管间襞",
+    "answerText": "膀胱内两输尿管口之间的横行黏膜皱襞。",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:93",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "卷01.docx / 第四章 泌尿系统 / 肾 · AN-0154 · 原创教学题",
+    "answer": -1,
+    "chapter": "第四章 泌尿系统",
+    "explanation": "肾门通向肾窦。",
+    "medicallyReviewed": true,
+    "knowledge": "肾",
+    "localID": 93,
+    "developmentOnly": true,
+    "options": [],
+    "kind": "名词解释",
+    "prompt": "名词解释：肾门",
+    "answerText": "肾内侧缘中部的凹陷，为肾血管、肾盂、神经和淋巴管出入处。",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "sourceReference": "原图 7383",
+    "answer": 0,
+    "chapter": "第四章 泌尿系统",
+    "explanation": "输尿管有三处生理性狭窄，顺尿流依次为肾盂输尿管移行处、跨髂血管处、穿膀胱壁处。结石已经过前两处，只剩穿膀胱壁处。\nB 是毗邻关系，不是生理性狭窄，最容易误选。\nC 已经通过，考的是下行方向。\nD 属于尿道，不属于输尿管。",
+    "medicallyReviewed": false,
+    "knowledge": "输尿管、输尿管的狭窄",
+    "localID": 5,
+    "developmentOnly": false,
+    "options": [
+      "输尿管穿膀胱壁的部分",
+      "输尿管与输精管（女性为子宫动脉）交叉处",
+      "肾盂与输尿管移行处",
+      "尿道内口"
+    ],
+    "answerIndices": [
+      0
+    ],
+    "kind": "单选",
+    "prompt": "一名患者的输尿管结石，B 超显示已通过输尿管跨越髂血管处的狭窄，继续向膀胱方向下移。它离开输尿管之前，最可能再次嵌顿在哪里？",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:53",
+    "answer": 0,
+    "options": [
+      "胫骨前肌",
+      "拇长伸肌",
+      "趾长伸肌",
+      "腓骨长肌",
+      "腓深神经"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "knowledge": "肌学",
+    "chapter": "第一章 运动系统",
+    "explanation": "胫骨前肌、拇长伸肌、趾长伸肌同属小腿前群，腓深神经在前群肌之间伴胫前动脉下行；腓骨长肌则属外侧群。",
+    "developmentOnly": true,
+    "prompt": "位于小腿前骨筋膜鞘内的结构有？",
+    "localID": 53,
+    "kind": "多选",
+    "medicallyReviewed": true,
+    "sourceReference": "卷01.docx / 第一章 运动系统 / 肌学 · AN-1966 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:201",
+    "answer": 0,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "上起颅底,下至喉口",
+      "咽的前壁是不完整的",
+      "咽分为鼻咽、口咽和喉咽三部分",
+      "咽经喉和气管相通",
+      "咽是空气和食物的共同通道"
+    ],
+    "knowledge": "咽",
+    "chapter": "第二章 消化系统",
+    "explanation": "咽上起颅底，下于第6颈椎体下缘移行为食管；喉口只是喉咽与喉腔相通的开口。",
+    "developmentOnly": true,
+    "prompt": "有关咽的描述,哪个是错误的( )",
+    "localID": 201,
+    "kind": "单选",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 12",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "answerIndices": [
+      0
+    ]
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:215",
+    "answer": 1,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "中切牙25cm",
+      "中切牙40cm",
+      "咽峡40cm",
+      "中切牙45cm",
+      "咽峡45cm"
+    ],
+    "knowledge": "食管",
+    "chapter": "第二章 消化系统",
+    "explanation": "第三狭窄位于穿膈食管裂孔处，平第10胸椎体，距中切牙约40 cm。",
+    "developmentOnly": true,
+    "prompt": "食管的第三个狭窄距( )",
+    "localID": 215,
+    "kind": "单选",
+    "medicallyReviewed": true,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 26",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "answerIndices": [
+      1
+    ]
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:222",
+    "answer": 3,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "呼吸系统由肺和肺外呼吸道两部分构成",
+      "鼻、咽、喉称上呼吸道",
+      "气管及各级支气管称下呼吸道",
+      "肺外呼吸道仅包括鼻、咽、喉和气管，不包括主支气管",
+      "肺由肺内各级支气管及肺泡构成"
+    ],
+    "knowledge": "呼吸系统组成",
+    "chapter": "第三章 呼吸系统",
+    "explanation": "肺外呼吸道由鼻、咽、喉、气管和主支气管构成；只列前四部分遗漏主支气管。",
+    "developmentOnly": true,
+    "prompt": "下列论述错误的是( )",
+    "localID": 222,
+    "kind": "单选",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 33",
+    "medicallyReviewed": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "answerIndices": [
+      3
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "251": {
+      "key": "B",
+      "evidence": [
+        {
+          "page": 110,
+          "anchor": "子宫颈与子宫体连接处",
+          "paragraphHash": "938b29c32a34de66c8eaf70198dd986a31121b43044782e5d817d58d6179a0f8"
+        },
+        {
+          "page": 110,
+          "anchor": "2. 峡部",
+          "paragraphHash": "25df5d00f43b81c2784374ea40b51d87e18ac89458b521fa1735b2d2589f12ee"
+        }
+      ],
+      "qa": "A为更上方的底体，B为体颈交界，C为颈与阴道相接，D为两个颈分部交界，E混淆子宫峡和输卵管峡。不额外加入临床操作。"
+    },
+    "254": {
+      "key": "C",
+      "evidence": [
+        {
+          "page": 112,
+          "anchor": "子宫阔韧带可限制子宫向侧方移位",
+          "paragraphHash": "1ff36592941738064b5c96e1d5d7d83f4a7ea28a72522d6c87d6d9e6841699c1"
+        },
+        {
+          "page": 112,
+          "anchor": "主要功能是维持子宫的前倾位",
+          "paragraphHash": "ff548779f8c26630f46ce6ec71914fa3e96f9ac443cee9562bce44fdeb428d43"
+        },
+        {
+          "page": 112,
+          "anchor": "主要作用是固定子宫颈，防止子宫向下脱垂",
+          "paragraphHash": "891481b01c47aec66e5849c16c06cf4e2c4ea2392ec71fbf84c465881e0a912f"
+        },
+        {
+          "page": 112,
+          "anchor": "维持子宫的前屈位",
+          "paragraphHash": "7ee2c7f3408aab69b19f0c0a2c17b65fc49f45e9c7fff12bd84a283ce221df70"
+        }
+      ],
+      "qa": "教材主作用：阔韧带限侧移，骶韧带协同前屈，主韧带固定颈及防止向下脱垂，圆韧带主要维持前倾，因此以上全是错误。勿称主韧带为唯一支持。"
+    },
+    "257": {
+      "key": "E",
+      "evidence": [
+        {
+          "page": 112,
+          "anchor": "子宫的后方与直肠相邻",
+          "paragraphHash": "421e19613bef16ecb2179532399c339e3ad725a75c2ee473e248db04eb619dc1"
+        }
+      ],
+      "qa": "按本版标准邻接：骶骨更后，阴道居下方，乙状结肠并非该段列出的后邻，卵巢位于两侧，后邻为直肠。翻译不可扩大成始终直接接触。"
+    },
+    "259": {
+      "key": "A",
+      "evidence": [
+        {
+          "page": 112,
+          "anchor": "子宫阔韧带可限制子宫向侧方移位",
+          "paragraphHash": "1ff36592941738064b5c96e1d5d7d83f4a7ea28a72522d6c87d6d9e6841699c1"
+        },
+        {
+          "page": 112,
+          "anchor": "主要功能是维持子宫的前倾位",
+          "paragraphHash": "ff548779f8c26630f46ce6ec71914fa3e96f9ac443cee9562bce44fdeb428d43"
+        },
+        {
+          "page": 112,
+          "anchor": "主要作用是固定子宫颈，防止子宫向下脱垂",
+          "paragraphHash": "891481b01c47aec66e5849c16c06cf4e2c4ea2392ec71fbf84c465881e0a912f"
+        },
+        {
+          "page": 112,
+          "anchor": "维持子宫的前屈位",
+          "paragraphHash": "7ee2c7f3408aab69b19f0c0a2c17b65fc49f45e9c7fff12bd84a283ce221df70"
+        },
+        {
+          "page": 109,
+          "anchor": "借卵巢悬韧带与盆腔壁相连",
+          "paragraphHash": "ae5cfe0ff7724f621054cb8bb6887b6c88cac32e8af588f0acd7a3dbaf57633c"
+        }
+      ],
+      "qa": "圆韧带主要前倾、阔限侧移、主固定颈、骶协同前屈、卵巢悬韧带连卵巢上端与盆壁。注意前倾和前屈不同。"
+    }
+  }
+}

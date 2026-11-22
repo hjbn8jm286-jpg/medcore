@@ -1,0 +1,34 @@
+{
+  "247": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the renal parenchyma is incorrect?",
+    "options": [
+      "It is divided into the renal cortex and renal medulla.",
+      "The cortex is superficial and is composed of renal corpuscles and renal tubules.",
+      "The medulla lies deep to the cortex and consists of 15–20 renal pyramids.",
+      "The apex of a renal pyramid points toward the cortex and is called the renal papilla.",
+      "Extensions of the cortex between renal pyramids are called renal columns."
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, electronic p. 99): The base of each renal pyramid faces the cortex, whereas its apex points toward the renal sinus. This edition describes two or three pyramidal apices joining to form one renal papilla.",
+    "references": [
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf",
+      "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html"
+    ],
+    "answer": 3
+  },
+  "249": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the trigone of the bladder is incorrect?",
+    "options": [
+      "It is a site where bladder tumors and tuberculosis commonly occur.",
+      "It is on the inner surface of the base of the bladder.",
+      "It lacks a submucosal layer.",
+      "It is the triangular area bounded by the two ureteric openings and the internal urethral opening.",
+      "The mucosa is loosely attached to the muscular layer."
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, electronic p. 103): The mucosa and the muscular layer are firmly attached at the trigone, not loosely attached. In the terminology of this edition, the region lacks intervening submucosal tissue.",
+    "references": [
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf",
+      "https://anatomy.ttuhscep.edu/schemes/urinary_tables.html"
+    ],
+    "answer": 4
+  }
+}

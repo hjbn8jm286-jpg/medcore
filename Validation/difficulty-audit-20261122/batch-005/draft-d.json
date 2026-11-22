@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:295",
+    "effectiveContentHash": "9b3b1a6c3a51916c6770bd9c523272759b1e680351398d307faa98a53111309f",
+    "level": null,
+    "reason": "A为明确共同项，但B也可依据寒性收引令气机收敛及寒凝气血阻滞成立；通问共同致病特征，解析未排除B。",
+    "confidence": "hold",
+    "basis": "第136–137页；教材锚点明确“湿为阴邪，易伤阳气，阻遏气机”，寒节另有收引、凝滞。建议限定两邪共属阴邪所易损或更换B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:333",
+    "effectiveContentHash": "206eba83c8e7164ce1c9576bfb8846a211d4c8f8720661303ebecca84a32a3e4",
+    "level": 1,
+    "reason": "按固定特性直接选收引、凝滞、阴邪，排除其它邪气标志。",
+    "confidence": "high",
+    "basis": "第136–137页；BCE；主动属风，重浊属湿。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:296",
+    "effectiveContentHash": "dc51e92bfb2add23f8590b34e25a7b9809d74c90430e94e22bae4d8565ed42c8",
+    "level": 2,
+    "reason": "以题中的身体下部为辨别目标，区分趋下的部位性与重浊、黏滞的性质。",
+    "confidence": "high",
+    "basis": "第138页；A，重浊亦与沉重相关，但不是下部偏好的最直接教材解释。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:334",
+    "effectiveContentHash": "7ba664f1a2d245ff20a30e71b3be937839c28f9cdefd5adb8fe18e815505b6d3",
+    "level": 1,
+    "reason": "从湿邪典型特性识别黏滞、重浊、阻滞气机。",
+    "confidence": "high",
+    "basis": "第137–138页，CDE；前两项为其它外邪的典型特征。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:297",
+    "effectiveContentHash": "f70ce5c9b7cdc8c3bc188bf066c96a3803201ef93e1508feca072e979bacf375",
+    "level": 1,
+    "reason": "从秽浊这一特征直接回忆湿性重浊。",
+    "confidence": "high",
+    "basis": "第137页，D；不用辨析复杂病例。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:335",
+    "effectiveContentHash": "54702a831dfcd5d6585d31b7b4c5e3b4f3630d68a5f2857c61515c863762c440",
+    "level": 1,
+    "reason": "逐项回忆燥的干涩、易伤肺、易伤津。",
+    "confidence": "high",
+    "basis": "第138页，ACE；排除开泄、炎上。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:298",
+    "effectiveContentHash": "7782010e3bba879f160be433da84a4ce8fa50efe2672c30acb277fb1e2807bda",
+    "level": 1,
+    "reason": "“重着”是教材用来识别湿痹的直接标志，关节痛本身不够但无需新规则。",
+    "confidence": "medium",
+    "basis": "第137页，D；风偏游走、寒偏疼痛，不影响此处重着提示。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:336",
+    "effectiveContentHash": "c2d9aa0d2803ab1d13c8c0d63bb31ccb2e15931d39b4680f1aca5c4614ed22a4",
+    "level": 1,
+    "reason": "逐项认出火热为阳邪、扰神、生风动血。",
+    "confidence": "high",
+    "basis": "第138页，BCD；干涩、善行数变为其他外邪的典型性质。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:299",
+    "effectiveContentHash": "d78cd1d2fd4a931abfa1b701d7443e011ba0650adf552782d5d77c7eaac0b7c3",
+    "level": 2,
+    "reason": "区分湿邪致病的各项性质，认出病程的迁延反复是黏滞最直接体现。",
+    "confidence": "high",
+    "basis": "第138页，C；其它湿邪相关表述不能同等直接解释题意。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:337",
+    "effectiveContentHash": "7ebd28060c14b7707634068eaef99fe1f6392ce7c4a065cf16f2e50a7cfcd617",
+    "level": 1,
+    "reason": "按固定暑邪性质识别阳、升散、挟湿及伤津。",
+    "confidence": "high",
+    "basis": "第137页，ABCD；暑挟湿不是暑本身重浊。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:300",
+    "effectiveContentHash": "5f8f7692500c8ee5789146a7040ffaf538b83f421af1a384b1ec7b0f00671c76",
+    "level": 1,
+    "reason": "干涩为直接标志，回忆即得燥邪。",
+    "confidence": "high",
+    "basis": "第138页，B；只看伤津会扩大到火暑，但题干并给干涩。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:338",
+    "effectiveContentHash": "cfe2a175940a2ec66599bce88fc4cca20a3673f8847fbd980618d7921e2ef1fb",
+    "level": 2,
+    "reason": "比较火热与暑在阳性、耗气伤津和热象的交集，并排除偏于火的疮痈与偏于暑的挟湿。",
+    "confidence": "medium",
+    "basis": "第137–138页，ACE；“可见高热”不等于两类病人必见高热。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:301",
+    "effectiveContentHash": "8f42670dbb6045e3dc69b6b538c865cfba9f935a60afd9af20bcee9f4d694757",
+    "level": 1,
+    "reason": "“易伤肺”加干咳少痰是教材直接标志，对应燥邪。",
+    "confidence": "high",
+    "basis": "第138页，E；无需对真实临床个案确诊。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:339",
+    "effectiveContentHash": "cc5df6e879815caa2215a4ab417c2263729343184e769e6316aa6f2c6ef9092f",
+    "level": 2,
+    "reason": "按情志和非情志区分熟悉的气机条目；后者是寒、劳。",
+    "confidence": "high",
+    "basis": "第141页，BD；怒、悲、思均属情志。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:302",
+    "effectiveContentHash": "48a5f48c730e390afcbd3503662502f717b2b4bbd8902af644ce526feec4507a",
+    "level": 1,
+    "reason": "由“易动血”直接回忆教材所列火热特征。",
+    "confidence": "high",
+    "basis": "第139页，D；不作实际频率比较。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:340",
+    "effectiveContentHash": "c7610b3f565438dd852e2446d865eac68533f33f3da2167a5c78ae240945badf",
+    "level": 1,
+    "reason": "逐项再认教材列举的瘀血致病特点，未要求解释机制或区分病例。",
+    "confidence": "medium",
+    "basis": "第146–147页，ABCDE；病位固定与病证繁多指不同维度，不能把“多样”读作病位游走。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:303",
+    "effectiveContentHash": "91a97584d3ba6e1f0a9e598a0babb142a3f619b9e210457d7e9c2ad313c886b9",
+    "level": 2,
+    "reason": "由典型扰神表现辨认火热，在给定选项里无暑，且狂躁强化这一关系。",
+    "confidence": "medium",
+    "basis": "第138页，E；不推断真实临床诊断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:341",
+    "effectiveContentHash": "c6657833ceb0499c5c9e6ede1dde83ed430b1602527e19d0bdd016e09c7216c2",
+    "level": 2,
+    "reason": "将气滞、气虚、血寒、血热归入可形成瘀血的机制，排除把气脱单列为典型成因。",
+    "confidence": "high",
+    "basis": "第146页，BCDE；出血另可成瘀，非选项。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:304",
+    "effectiveContentHash": "2e60a169aed4aca1cd90d2bbf6ca7008ec5803cbacd49a043e847d266a36a094",
+    "level": 2,
+    "reason": "在三邪间比对共同特征，只保留伤津；耗气是易混但不是三者共同的教材特征。",
+    "confidence": "high",
+    "basis": "第137–139页，C；问教材共同性而非任意个案。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:342",
+    "effectiveContentHash": "da85a07066c544ae06642b29c32350cd2b5264a71346484168c7bb161a5889cb",
+    "level": 1,
+    "reason": "直接再认痰饮本章列举的阻滞、代谢、心神、表型广与变化多等事项。",
+    "confidence": "medium",
+    "basis": "第145页，ABCDE；蒙蔽心神是可发生的致病特点，并非所有痰饮必出现。"
+  }
+]

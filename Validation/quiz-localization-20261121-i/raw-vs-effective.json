@@ -1,0 +1,206 @@
+{
+  "258": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "睾丸是男性生殖腺，前列腺等是附属腺。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "男性生殖腺"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 258
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "262": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "射精管由输精管壶腹末端、精囊排泄管汇成，经前列腺开口于尿道前列腺部。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "射精管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 262
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "263": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "精索连于睾丸上端与腹股沟管腹环，包含输精管等；非由附睾尾起始（输精管由附睾尾续）。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "精索"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 263
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "268": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "成年女性膀胱空虚时，子宫通常呈前倾前屈位；膀胱与直肠充盈可影响子宫的位置。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "子宫"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 268
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    },
+    "prompt": {
+      "raw": "成人子宫的正常位置是( )",
+      "effective": "成年女性膀胱空虚时，子宫的正常位置通常是？"
+    }
+  },
+  "269": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "阴茎是男性外生殖器；其余选项目标属于内生殖器。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "男性内生殖器"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 269
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "266": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第五章 生殖系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "本版教材称输卵管结扎通常在峡部进行；峡部较细、较短且壁较厚。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "输卵管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 266
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    },
+    "prompt": {
+      "raw": "输卵管结扎术的最佳部位在( )",
+      "effective": "按本版教材，输卵管结扎多在输卵管的哪个部位进行？"
+    }
+  }
+}

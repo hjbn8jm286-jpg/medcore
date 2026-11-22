@@ -1,0 +1,116 @@
+{
+  "101": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what is the normal pacemaker of the heart?",
+    "options": [
+      "Sinoatrial node",
+      "Atrioventricular node",
+      "Atrioventricular bundle",
+      "Left and right bundle branches",
+      "Network of Purkinje fibers"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 127): The sinoatrial node is the normal pacemaker. The impulse then travels through the atrioventricular node, the atrioventricular bundle and its branches.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/heart_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "175": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following structures belongs to the bony labyrinth?",
+    "options": [
+      "Cochlear duct",
+      "Ductus reuniens",
+      "Saccule",
+      "Vestibule",
+      "Utricle"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 173–174): The bony labyrinth consists of the cochlea, vestibule and bony semicircular canals. The saccule and utricle lie within the vestibule but are parts of the membranous labyrinth, as are the cochlear duct and the ductus reuniens.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf",
+      "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/3263/mod_resource/content/1/UAPA-Sistema-Auditivo/index.html"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "178": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, in what order are the auditory ossicles connected, from lateral to medial?",
+    "options": [
+      "Stapes → Malleus → Incus",
+      "Stapes → Incus → Malleus",
+      "Malleus → Incus → Stapes",
+      "Incus → Stapes → Malleus",
+      "Incus → Malleus → Stapes"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 172): The chain runs from the malleus to the incus and then to the stapes. The handle of the malleus attaches to the medial surface of the tympanic membrane; the footplate of the stapes closes the vestibular window.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf",
+      "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/3263/mod_resource/content/1/UAPA-Sistema-Auditivo/index.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "191": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structure occupies the tonsillar fossa between the palatoglossal and palatopharyngeal arches in the lateral wall of the oropharynx?",
+    "options": [
+      "Lingual tonsil",
+      "Palatine tonsil",
+      "Pharyngeal tonsil",
+      "Pharyngeal recess",
+      "Piriform recess"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 75): The palatine tonsil lies in the tonsillar fossa, between the palatoglossal and palatopharyngeal arches in the lateral wall of the oropharynx.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/swallowing_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "192": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following structures does not pass through the porta hepatis?",
+    "options": [
+      "Left and right hepatic ducts",
+      "Left and right branches of the proper hepatic artery",
+      "Left and right branches of the hepatic portal vein",
+      "Hepatic veins",
+      "Nerves and lymphatic vessels of the liver"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 82): The ducts, arterial and portal venous branches, nerves, and lymphatic vessels enter or leave at the porta hepatis. The hepatic veins do not pass through it.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/liver_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "223": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following laryngeal cartilages is paired?",
+    "options": [
+      "Cricoid cartilage",
+      "Epiglottic cartilage",
+      "Thyroid cartilage",
+      "Tracheal cartilage",
+      "Arytenoid cartilage"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 90–91): There is one arytenoid cartilage on each side. The cricoid, epiglottic and thyroid cartilages are unpaired, and tracheal cartilage is not a cartilage of the larynx.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  }
+}

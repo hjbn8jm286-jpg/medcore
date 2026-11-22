@@ -1,0 +1,1 @@
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/AccountDataControls.swift:3:8: error: Unable to resolve module dependency: 'AppKit' (in target 'MedCore-product' from project 'MedCore')

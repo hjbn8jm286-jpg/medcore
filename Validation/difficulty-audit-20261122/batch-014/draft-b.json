@@ -1,0 +1,194 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:784",
+    "effectiveContentHash": "d2e2375fcce6447ce04674dc97ecc7b5489822d15c64f0e0302920f6281e6bc7",
+    "level": 1,
+    "reason": "直接回忆生精小管上皮产生精子。",
+    "confidence": "high",
+    "basis": "解剖6版第105页睾丸结构，D；不是后续输送通路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:785",
+    "effectiveContentHash": "2f5911c37390f71743753d9c17bf19e66cc980315e4f29c528b5dc2a5f07b38d",
+    "level": 2,
+    "reason": "核对位置与分部、管道续接及贮存成熟功能，以附睾贴睾丸后缘辨错。",
+    "confidence": "high",
+    "basis": "解剖6版第105–106页附睾，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:786",
+    "effectiveContentHash": "6ccf84320aef57663c691226450238f3e65741ba7d8735bea2261a39889b304a",
+    "level": 2,
+    "reason": "区分精囊排泄管先汇入射精管，再由射精管穿过前列腺。",
+    "confidence": "high",
+    "basis": "解剖6版第106页输精管、精囊、前列腺，E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:854",
+    "effectiveContentHash": "7bd5b85791962f2b043bf8911d91753742d256c3fcc88192ac354959e8afb157",
+    "level": 2,
+    "reason": "将前倾和前屈按参与的轴线分开，同时辨认子宫颈分部、峡和两端开口。",
+    "confidence": "high",
+    "basis": "解剖6版第111–112页子宫，E错误；宫体与宫颈间为前屈角。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:6",
+    "effectiveContentHash": "4508223d824c708e076637aea09c1f7e9985907f42f73940a7ac9d142426ef25",
+    "level": 4,
+    "reason": "先定位受精常见段，再独立用向子宫方向排除同首项反向的组合。只知道相邻顺序不能排除其他同方向组合，只知道受精段不能排除C。",
+    "confidence": "medium",
+    "basis": "解剖6版第110页输卵管，B；两个提示都必需，但高阶定级交叉复审。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:251",
+    "effectiveContentHash": "e5f21531188f77d3cb7fb700f9c557432163c398775acecaf3a715c8550c8500",
+    "level": 1,
+    "reason": "直接回忆子宫峡是体颈交接的狭细处。",
+    "confidence": "high",
+    "basis": "解剖6版第111页子宫，B；不混输卵管峡。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:252",
+    "effectiveContentHash": "db307fabd0e7b2091cfd5d9dfbd3a3cb58d3b715724ab6657ee38337783c27e1",
+    "level": 1,
+    "reason": "直接记住通常在壶腹部受精。",
+    "confidence": "high",
+    "basis": "解剖6版第110页输卵管，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:253",
+    "effectiveContentHash": "b54fe5704e2442824ef7c7256d49b3ad8590a74ce57e6056dd20f1a4f05014c9",
+    "level": 2,
+    "reason": "辨清精索内容与位于前列腺内的射精管。",
+    "confidence": "high",
+    "basis": "解剖6版第106页精索及射精管，D不含。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:254",
+    "effectiveContentHash": "2c80cc2427efc6beb16802831b2156c903ebbb2bff342e7d0e52eeaf56a91473",
+    "level": 1,
+    "reason": "直接回忆子宫主韧带固定宫颈、防其向下脱垂。",
+    "confidence": "high",
+    "basis": "解剖6版第112页子宫固定，C。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:255",
+    "effectiveContentHash": "be3181ada435308c047b6af5c3d8b04344976919e8e1ff2094b4bfa180ebc388",
+    "level": 2,
+    "reason": "用输精管道与附属腺的类别区分精囊。",
+    "confidence": "high",
+    "basis": "解剖6版第104页男性生殖器总述，E。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:256",
+    "effectiveContentHash": "5bd2544d99d4a066873b28da13b85605746d05d915ba3d5d6e4373f1005dc3cc",
+    "level": 2,
+    "reason": "逐项区分两弯的朝向、可变性及所在尿道段，D误把膜部列入耻骨前弯。",
+    "confidence": "medium",
+    "basis": "解剖6版第109页按阴茎弛软图文；凸下后=凹前上，凸上前=凹后下。题干宜加体位，E及弯曲名称已界定该教材情形。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:257",
+    "effectiveContentHash": "5f132841f19eab8fc5ac961150c13eceb28d19db1164500275e00a3efab20d3f",
+    "level": 1,
+    "reason": "直接认出子宫后邻直肠。",
+    "confidence": "high",
+    "basis": "解剖6版第111页子宫位置，E。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:258",
+    "effectiveContentHash": "0109bb03021382fb7e512dd3e3f9ebc32b8f0850913aeacdf5da0463b24559c9",
+    "level": 1,
+    "reason": "直接回忆男性生殖腺是睾丸。",
+    "confidence": "high",
+    "basis": "解剖6版第104–105页男性生殖系统，C。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:259",
+    "effectiveContentHash": "553433da27e7f5ebe7f46e721a46464bd5733ba80a3c5e201725e25040e3f147",
+    "level": 1,
+    "reason": "直接回忆子宫圆韧带的主要固定方向为前倾。",
+    "confidence": "high",
+    "basis": "解剖6版第112页子宫固定，A。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:260",
+    "effectiveContentHash": "3d1faead143477544595eed50889937a00898028a7c7cff1fcb5aac6ae187d24",
+    "level": null,
+    "reason": "D是站立或坐位的教材答案；原题未给体位，不能把依体位的最低处作一般断言，且无原解析说明。",
+    "confidence": "hold",
+    "basis": "解剖6版第86–87页腹膜陷凹段明写站立或坐位；应先在题干限定体位。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:261",
+    "effectiveContentHash": "3957c58e51366cb6665ee35ecb1eaee530985c2f6c242ef38f9072389cbb80fc",
+    "level": 1,
+    "reason": "直接识记本版列示的输精管精索部。",
+    "confidence": "high",
+    "basis": "解剖6版第106页固定教材事实，B；不作医疗操作指导。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:262",
+    "effectiveContentHash": "fb50cdc4b784650e43037b393980fd1939319b6fb621b092b7cd8a9437de5ded",
+    "level": 1,
+    "reason": "直接回忆射精管开口于男性尿道前列腺部。",
+    "confidence": "high",
+    "basis": "解剖6版第106、109页，A。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:263",
+    "effectiveContentHash": "69eb2635653c34183a65dfc5454b73e3c2148171bc698976800671eb755456fb",
+    "level": 2,
+    "reason": "区分精索与输精管或射精管，核对经过腹股沟管与起止。",
+    "confidence": "high",
+    "basis": "解剖6版第106页精索，B；附睾尾和四部说的是输精管。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:264",
+    "effectiveContentHash": "efdf7c728975c6252a4dc01009026cb07bddbcfd2ac502f3afdadba482616661",
+    "level": 1,
+    "reason": "直接回忆前列腺底邻膀胱颈。",
+    "confidence": "high",
+    "basis": "解剖6版第106页前列腺，E；题干已限本版。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:265",
+    "effectiveContentHash": "5481fda9a831d80ed4317ee63091c11b4e4dffc1097943df70db48fb0944b611",
+    "level": 1,
+    "reason": "按指定由内向外直接回忆输卵管的四个固定分部。",
+    "confidence": "high",
+    "basis": "解剖6版第110页输卵管，D；伞是漏斗缘结构，不独立成部。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:266",
+    "effectiveContentHash": "b33a4e9c9616c8608fbd0475e7a02a3bd91fe45582913ebf1504f5716f4f9d22",
+    "level": 1,
+    "reason": "直接回忆该版给出的输卵管峡部。",
+    "confidence": "high",
+    "basis": "解剖6版第110页四部，B；不外推为现代临床唯一或推荐操作。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:267",
+    "effectiveContentHash": "e3de042f89c15fcdd6fe176b01515c2708dddcbfe6d15e1b0170d44253e25369",
+    "level": 2,
+    "reason": "在外生殖器、面缘、鞘膜及出入部位间辨析，选择后缘有血管神经淋巴出入。",
+    "confidence": "high",
+    "basis": "解剖6版第105页睾丸形态，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:268",
+    "effectiveContentHash": "e0b1e9a0b84cdcec5eae1b223684e4c3844c9ed6f1c61e550bd1b94d988c3aa1",
+    "level": 1,
+    "reason": "直接识记成年、膀胱空虚条件下常见的子宫前倾前屈位。",
+    "confidence": "high",
+    "basis": "解剖6版第111页子宫位置，C；不是绝对体位。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:269",
+    "effectiveContentHash": "12ad785b6c1645a5c9fbfd8bb36859789298070df69f46cbec9ab7fa21feedbc",
+    "level": 2,
+    "reason": "把阴茎与内生殖器的睾丸、附睾、输精管、前列腺作类别区分。",
+    "confidence": "high",
+    "basis": "解剖6版第104页男性生殖系统分类，A。"
+  }
+]

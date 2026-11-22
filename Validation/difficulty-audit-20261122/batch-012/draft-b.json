@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:321",
+    "effectiveContentHash": "d8a02c627d8b08ccc774edd9db0724b5fbba639aa7280d5da7f009f367d0db7b",
+    "level": 1,
+    "reason": "直接回忆心膈面主要由左心室构成。",
+    "confidence": "high",
+    "basis": "第六版心的外形，膈面与胸肋面。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:806",
+    "effectiveContentHash": "1b370d8fe86cad9c19a68c7a9a5641664da7e074fcd69d1fcdfc1a73688dc8c0",
+    "level": 2,
+    "reason": "区分胸主动脉壁支和脏支，排除把肋间后动脉划为脏支的选项。",
+    "confidence": "high",
+    "basis": "第六版胸主动脉本干与分支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:964",
+    "effectiveContentHash": "bc0e03199b673791ca275e095ddac1a6b79a1bf29a71486f281b63b1d35116f4",
+    "level": 1,
+    "reason": "按习得序列直接回忆升主动脉、主动脉弓、降主动脉。",
+    "confidence": "high",
+    "basis": "第六版主动脉分部；题干限定一级。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:967",
+    "effectiveContentHash": "ee0cf9d295646ad2f58eb725ed84b0c5a1e01e19ff46b5797e019543360a5503",
+    "level": 2,
+    "reason": "依左右位置和功能将四组瓣膜配齐，并分别说明房室瓣与动脉瓣的防返流阶段及方向。",
+    "confidence": "high",
+    "basis": "第六版左右心房室和流出口、瓣膜功能；不把整个心室收缩期视为射血期。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:322",
+    "effectiveContentHash": "d7bf61ec03136a462a8531046ec0ecd1021ea329f3ad5c456e2347c543cccc76",
+    "level": 1,
+    "reason": "由后室间沟伴行关系直接认出心中静脉。",
+    "confidence": "high",
+    "basis": "第六版心的静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:807",
+    "effectiveContentHash": "2cdacf4330eba50b5bdfa2f358a9c63d58174d2e7bc2cefce3f352d20d3a2335",
+    "level": 2,
+    "reason": "区别奇与半奇的注入关系、两条副半奇可能去向，并排除胸廓内静脉错误回流。",
+    "confidence": "high",
+    "basis": "第六版奇静脉属支明确副半奇可入半奇或奇静脉、胸廓内静脉入头臂静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:971",
+    "effectiveContentHash": "2b960feb918672bdc08a141067035f9ad072403933d12a013eef8534ef746286",
+    "level": 1,
+    "reason": "按该版直接列出整个淋巴系统三组成，不需写各部分细目。",
+    "confidence": "high",
+    "basis": "第六版淋巴系统的组成和主要功能。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:968",
+    "effectiveContentHash": "b8b6c3e3628a0f834cc38b6c5870435ec0e98780e0792fd9453c44d56df31e32",
+    "level": 2,
+    "reason": "组织属支名单与收集区域，并按系统层次把肠系膜下静脉作为间接属支纳入。",
+    "confidence": "high",
+    "basis": "第六版肝门静脉系释文及图6-48。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:323",
+    "effectiveContentHash": "4d6d65c38502d9cd593abed52094dca63e16cb5cd5264686bde6623074600f95",
+    "level": 3,
+    "reason": "由踝前搏动及足部观察先识别足背动脉，再据连续性追溯胫前动脉。",
+    "confidence": "medium",
+    "basis": "第六版胫前动脉与足背动脉；病史未加额外要求。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:812",
+    "effectiveContentHash": "2ae38693d9926870f027b288b5bfd47dabb6fa8f4c547c51276d5144cd79851c",
+    "level": 2,
+    "reason": "完整选中结构、起点、管道分层及干/导管数量的同组特征。",
+    "confidence": "high",
+    "basis": "第六版淋巴管道章节，核对各层与两导管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:972",
+    "effectiveContentHash": "ede0fa677ea32635e9644855c588ab40242131a5857cfa4097346f05dbe1e8ba",
+    "level": 1,
+    "reason": "直接复述教材四层的既定顺序。",
+    "confidence": "high",
+    "basis": "第六版淋巴管道：毛细淋巴管→淋巴管→淋巴干→淋巴导管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:974",
+    "effectiveContentHash": "0fd33db1f0ddd418bbd28418b621941cd36befeeecf5b33b142f16c35cdaf11c",
+    "level": 2,
+    "reason": "按四项组织胸导管的完整既有路线和左侧收集范围，不需新场景推导。",
+    "confidence": "high",
+    "basis": "第152页胸导管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:324",
+    "effectiveContentHash": "37f4bc943f78ea940d07764cbef28c37ef870a3ac2531d9d0186c700c39ac6a6",
+    "level": 1,
+    "reason": "直接回忆胸廓内动脉起自锁骨下动脉。",
+    "confidence": "high",
+    "basis": "第六版锁骨下动脉各分支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:858",
+    "effectiveContentHash": "9fd50f391e2889067d550767de2ecfb3d73247fc4d2df69f85e019ec578ee726",
+    "level": 2,
+    "reason": "区分纵隔与胸膜腔，并按指定版核对前、后毗邻水平，选ABC。",
+    "confidence": "high",
+    "basis": "第六版心的位置条及图6-7。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:10",
+    "effectiveContentHash": "a61c5ff9f2475d8535d87bcc31b1bed4df7a9741fd119a601b24d2cce79da199",
+    "level": 3,
+    "reason": "在给出的错误示例中用入肝与出肝方向，诊断并交换两条血管的位置。",
+    "confidence": "medium",
+    "basis": "第六版肝门静脉系、肝的血管及肝血窦。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:325",
+    "effectiveContentHash": "504dd576bac4d28654fce550b9ecc5be6bc003e55779b43cc629765acc385769",
+    "level": 1,
+    "reason": "直接辨认脾切迹在上缘。",
+    "confidence": "high",
+    "basis": "第158页脾。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:859",
+    "effectiveContentHash": "ce62f36af8645b005d9db044c6a44c4a02aacc147ed934b4a81b43a862c9986a",
+    "level": 2,
+    "reason": "按房、室及左/右侧区分右心耳、卵圆窝等结构归属。",
+    "confidence": "high",
+    "basis": "第六版各心腔结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:326",
+    "effectiveContentHash": "3956b7d8855ddb5472f3d5bfb41d70e77f2940c7c6c2ca7ae924c38c950447ce",
+    "level": 3,
+    "reason": "以腘窝血肿为线索将受损动脉定位为腘动脉，用其近侧连续关系找到收肌腱裂孔；足背动脉搏动弱可校验，但非独立必要。",
+    "confidence": "high",
+    "basis": "第六版股动脉、腘动脉及胫前动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:860",
+    "effectiveContentHash": "521c463991219d84ae3051771e269a76e62538a7ec19f3dcf1148cc52fbd6274",
+    "level": 2,
+    "reason": "用明确的射血相位区分房室瓣关闭与半月瓣开放，保持正确的左右射血去向。",
+    "confidence": "high",
+    "basis": "第六版左右心室瓣膜作用；限定已经射血，避开等容收缩相。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:329",
+    "effectiveContentHash": "eb47d72c4dee656fa0914ec502bf5e51c9ca48a1d48a6006e753d2e43f7f5080",
+    "level": 1,
+    "reason": "直接记忆颈总动脉分叉平甲状软骨上缘。",
+    "confidence": "high",
+    "basis": "第六版颈总动脉。"
+  }
+]

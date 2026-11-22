@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:305",
+    "effectiveContentHash": "0df5bbc7beb500c9daf93d3749995320cf794db504840282322b42fc7e9b8b29",
+    "level": 1,
+    "reason": "直接回忆暑邪兼有升散、常夹湿这一固定特性组合。",
+    "confidence": "high",
+    "basis": "D；病因暑邪条。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:343",
+    "effectiveContentHash": "ed431fd28eb9b2b06bc61b31b8352d5fa6b3432524a46dd1a87c7bd8d530f3ad",
+    "level": 1,
+    "reason": "据教材列举的四类成因直接识别，非分析某类结石个案。",
+    "confidence": "high",
+    "basis": "ABCD；结石形成逐项列四类；过量水中矿物/杂质不等于饮水过多。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:306",
+    "effectiveContentHash": "64264962e9e72d0a0ab33775abf1da2d92d28e330f1d64d4527d3536ede55c9a",
+    "level": 3,
+    "reason": "仅取病例病势迅速改变线索，归到风邪数变而不是症状可动。",
+    "confidence": "high",
+    "basis": "D；限定时程后可唯一识别，不需推断水肿病因的全程。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:344",
+    "effectiveContentHash": "031443281184c18ea80da2653f468eba54e1b66d063268731fc6e0718a4fe089",
+    "level": 1,
+    "reason": "直接选择教材生冷偏食所耗伤的脾胃阳气。",
+    "confidence": "high",
+    "basis": "BC；第143页寒热偏嗜逐字支持，脾胃同一范围。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:307",
+    "effectiveContentHash": "d49356e304d5a0e78297a9f55e303655c51ee9c6ce20dfa81db25799cbb05fc4",
+    "level": 3,
+    "reason": "把高热突见抽搐、神昏及热象应用到火热生风的病机。",
+    "confidence": "high",
+    "basis": "A；其他选项无法同时涵盖题给热盛兼动风。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:550",
+    "effectiveContentHash": "f0d8171c5b9e5c3b820fb620e654d3e36d6e13bd65515e0de958dfe9977e041d",
+    "level": 2,
+    "reason": "区分气的动力、阻滞、寒凝热迫及痰阻多种途径，选全可致瘀的机制。",
+    "confidence": "medium",
+    "basis": "ABCDE；第146–147页瘀血成因；题问可成立途径而非因果必然。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:308",
+    "effectiveContentHash": "fe0dc201373d846de1f0af294720b8d6bfab30764ac9e06e9407d0ba1f87eff2",
+    "level": 1,
+    "reason": "直接识别异气和乖戾之气均为疠气别名。",
+    "confidence": "high",
+    "basis": "E；疠气概论同段明确并列。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:309",
+    "effectiveContentHash": "04670245314a791149c0eebed000fc898142212484837d888c4eb705f352c637",
+    "level": 1,
+    "reason": "直接回忆本节四类列举，排除不在该归纳中的精神因素。",
+    "confidence": "high",
+    "basis": "E；并非否认压力能影响个体健康。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:310",
+    "effectiveContentHash": "129fab80eb0acb2a5ba7b092a46b7c57e3b5a4b04925b96636b6402749d15c39",
+    "level": 1,
+    "reason": "直接回忆怒与肝的配属。",
+    "confidence": "high",
+    "basis": "A；大怒所伤对应脏，不同于七情首影响心神。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:311",
+    "effectiveContentHash": "427f6a2ff6196d4c07f8094f1ff23c96825a41033a3ee077f15ea14f73524a65",
+    "level": 1,
+    "reason": "直接识别本版「易伤心肝脾」这组固定概括。",
+    "confidence": "high",
+    "basis": "A；不是具体病例多脏鉴别。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:312",
+    "effectiveContentHash": "11a5eddccbd33e13c08ee95ddd092163c53212b7f8bb99ba1689905eb5517f3b",
+    "level": 1,
+    "reason": "直接认七情首先影响心神。",
+    "confidence": "high",
+    "basis": "B；解析的其次涉及相应脏腑为课内语境。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:313",
+    "effectiveContentHash": "972dab7644fafd36414bfc2ae9ce0187269062abadd339a4edf9037a35fcf90f",
+    "level": 1,
+    "reason": "直接记经典概括恐则气下。",
+    "confidence": "high",
+    "basis": "B；不需由症状逆推。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:314",
+    "effectiveContentHash": "47fbbf394044a2dca553ee8592c88bfabc406585ae5a922e2b2a38128a6eb123",
+    "level": 1,
+    "reason": "直接将《举痛论》的固定引文连到惊则气乱。",
+    "confidence": "high",
+    "basis": "D；没有新的症群供归纳。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:315",
+    "effectiveContentHash": "3343dcfcb3634588cd3c145eace7af07dc20cc3acc7f6ca4fa0e3d1088666852",
+    "level": 2,
+    "reason": "在相近情志后果的表现中区分过喜之神不守舍与惊、怒、思、悲。",
+    "confidence": "high",
+    "basis": "D；解释对应心气涣散。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:316",
+    "effectiveContentHash": "4f646f962c6d055d7b455827ecf13003c2b435676d7bb8f9a90709e0a3528f0f",
+    "level": 1,
+    "reason": "直接再认本版久食积继发聚湿、化热、生痰的过饱条。",
+    "confidence": "high",
+    "basis": "B；142–143页饮食失节；无新食史需诊断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:317",
+    "effectiveContentHash": "7be1ddcf721507ada853299bf40b36c6ae20efa7c6ae56a92d98b5764dd6ce68",
+    "level": null,
+    "reason": "题干不限定直接的寒热偏颇，只问「易致阴阳失调」。教材既在寒热偏嗜小段明列D，也在饮食偏嗜总段将五味偏嗜列入可导致阴阳失调的类别。",
+    "confidence": "hold",
+    "basis": "第143页饮食偏嗜总段和两小段；C有合理教材依据，现有单选评分不能消歧。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:318",
+    "effectiveContentHash": "f6fee5d1d14f0f8f6ab1c758353fa5e2b75b7cc4ef786080a266951af5077e87",
+    "level": 1,
+    "reason": "直接回忆劳力太过首先易耗肺脾之气这一教材固定对应。",
+    "confidence": "high",
+    "basis": "C；第144页原文明确肺为气之主、脾为生气之源。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:319",
+    "effectiveContentHash": "09adc4f852e57165318bd498c21cda22f28ac553453dbf1b1a0c46da378de5b9",
+    "level": 1,
+    "reason": "直接回忆过度劳神耗心血伤脾气所涉两脏。",
+    "confidence": "high",
+    "basis": "B；第144页劳神段明确。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:320",
+    "effectiveContentHash": "6346ca1ee04d15b26bf9b560a45ae95fe1c311bcc5f0c0006211e83e3c2e143a",
+    "level": 1,
+    "reason": "直接选所列全部属于该章相关脏的成组名单；其他选项含未列的心或胆。",
+    "confidence": "high",
+    "basis": "D；第145页还明确三焦，题并未要求穷举全部脏腑，原解析已提醒。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:321",
+    "effectiveContentHash": "edbc0c0d2127a76f0f8f4471763b1770328e2a27b8381861becc7d06a50ad3c3",
+    "level": 1,
+    "reason": "直接匹配易蒙蔽心神这一教材病因特征。",
+    "confidence": "high",
+    "basis": "B；痰饮致病特点单列标题。"
+  }
+]

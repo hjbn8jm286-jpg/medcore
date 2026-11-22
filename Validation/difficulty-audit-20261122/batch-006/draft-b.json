@@ -1,0 +1,194 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:355",
+    "effectiveContentHash": "b74926d259b4a14f4caf12ac730d7c27624e20457bd3c8227c52eabfdead52f6",
+    "level": 2,
+    "reason": "把回流受阻与眼压升高这一局部因果配对；没有新患者线索。",
+    "confidence": "high",
+    "basis": "B；房水循环教材原文。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:371",
+    "effectiveContentHash": "0ad3bd5406f9dd8f59fdc81da49dad5218cf6be4d5379e0afd7613508ce52b78",
+    "level": 2,
+    "reason": "辨内、外淋巴正常所在空间及两类迷路的成组结构；去掉破裂背景判断不变。",
+    "confidence": "high",
+    "basis": "BCDE；骨、膜迷路及腔液定位。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:633",
+    "effectiveContentHash": "d51c12d42b0c9e1a8dfefbe09a71b76ec9dcd9dc003b0f092ba975a96f7a9792",
+    "level": 2,
+    "reason": "把蜗管不同壁分别与分隔、承托关系对应；两小问相互独立。",
+    "confidence": "medium",
+    "basis": "文字键A/B；前庭膜隔前庭阶，基底膜承托螺旋器。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:712",
+    "effectiveContentHash": "70687106e469c453638daf233c3e525f31e0eef75bcc98ba47f808cac364346a",
+    "level": 2,
+    "reason": "按正常通路追踪外中内耳传振，并另说明咽鼓管的均压作用；后者不被误作声波路径。",
+    "confidence": "high",
+    "basis": "精确教材空气传导及咽鼓管两段；题干已限定正常主要路线。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:824",
+    "effectiveContentHash": "9ce5a6dae80653fbd55527812daa735716665ce2d74c0a5c706ffea699f04264",
+    "level": 1,
+    "reason": "按给定外到内方向填固定神经层三项。",
+    "confidence": "high",
+    "basis": "感光、双极、节细胞；不包括色素上皮。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:825",
+    "effectiveContentHash": "4293d42e96c94f6fa3e4df4bc001fcf8015da0d7e146cf480279c5bcbfa72f95",
+    "level": 1,
+    "reason": "直接复述视神经盘的标准位置、形态及无感光这一界定。",
+    "confidence": "high",
+    "basis": "教材视网膜视部。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:831",
+    "effectiveContentHash": "b2298b3d165deaf2e11af777b4c06514810cbd1affe6e8a920aad6c1dffd53a8",
+    "level": 2,
+    "reason": "在教材两条明确已学传导路线中，按鼓膜穿孔选择第二鼓膜通路；不需推断新病理情况。",
+    "confidence": "high",
+    "basis": "声波传导段逐站明确蜗窗—鼓阶外淋巴—基底膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:357",
+    "effectiveContentHash": "286c5eb56962f02861a9f39241d1c2e1dfa277c6ce839973526a9f7d4abc8540",
+    "level": 1,
+    "reason": "直接识别耳的三大固定分部。",
+    "confidence": "high",
+    "basis": "A，外耳中耳内耳。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:372",
+    "effectiveContentHash": "708cd9b2354377d1feab285f458088e2faf6c9f5407447bb5e49cbbc365c0d02",
+    "level": 2,
+    "reason": "按耳蜗已学空间分层、隔膜与蜗孔连通选全；题面无独立图像或新条件要推导。",
+    "confidence": "high",
+    "basis": "BCDE；蜗窗邻鼓阶，不能以蜗孔及蜗窗相互代换。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:100",
+    "effectiveContentHash": "ab932121c68bdd66371be57c633edebec2e4d2422e25a866704440f39c92dafb",
+    "level": 3,
+    "reason": "先回忆鼻泪管至下鼻道的方向，再将哭泣产泪增多应用到流入鼻腔的结果。",
+    "confidence": "medium",
+    "basis": "参考答案明确组成、主要引流及哭泣解释；阻塞泪溢不另作必需机制。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:828",
+    "effectiveContentHash": "3def760568a8e40ecce89461e37befd23bc02dd57cab971e12c425b1b79ad297",
+    "level": 1,
+    "reason": "直接列出外耳三项固定组成。",
+    "confidence": "high",
+    "basis": "耳郭、外耳道、鼓膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:890",
+    "effectiveContentHash": "5fc42b8d3ba2777dff8e06ace9945ac16d7de46b2b36d9612791ad0438b27b0a",
+    "level": 1,
+    "reason": "一个术语标准定义，副属结构例仅帮助理解。",
+    "confidence": "high",
+    "basis": "感受器及其副属结构总称。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:900",
+    "effectiveContentHash": "e1b4795df86364d16dd30404ef65c0fa4c79724b3fb20665803a09c29433bfed",
+    "level": 2,
+    "reason": "按光线方向连起屈光介质和视网膜三层，非把神经传递方向反写。",
+    "confidence": "high",
+    "basis": "参考光线由玻璃体侧先遇节、双极层，后到感光。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:358",
+    "effectiveContentHash": "1fb56f4235b331d499bf218906da78e10f2d769ede34f0211a0eb5a91da20152",
+    "level": 1,
+    "reason": "直接识别鼓膜中央的凹陷术语。",
+    "confidence": "high",
+    "basis": "B；教材鼓膜脐及锤骨柄附着。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:374",
+    "effectiveContentHash": "9eeac1be680ce8d70045303b709719525e5e632123e42b3d104b27518e803932",
+    "level": 3,
+    "reason": "把旋转起始与可匀速的阶段、直线加速和静态倾斜分别映射到对应受器，至少须做旋转不等于加速度的一步应用。",
+    "confidence": "medium",
+    "basis": "BCD；教材囊斑感直线变速及头位、壶腹嵴感旋转变速；其他选择无额外依赖。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:829",
+    "effectiveContentHash": "ddd9962e021395025825d2e7e6d6afe7f05fd9a4400ec547216b2b5c9bc39ba6",
+    "level": 1,
+    "reason": "直接列出内耳固定两分部。",
+    "confidence": "high",
+    "basis": "骨迷路、膜迷路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:978",
+    "effectiveContentHash": "4e35ffbc5fd8aa665d5d8885678f778d0b1384f224d807d0f6ff60ceee58311d",
+    "level": 2,
+    "reason": "按直接收受刺激还是保护支持这一性质对给定两例分类；部位与作用已写明。",
+    "confidence": "high",
+    "basis": "参考答案与感觉器概念一致，不要求推断神经传递。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:901",
+    "effectiveContentHash": "35f2a81ab37581f9ba3381157cac25a3dea5b4ebe21da2fcbd2e469887acb475",
+    "level": 2,
+    "reason": "六肌与转向作成组匹配；按教材限定，不涉及变更起始眼位的动作推演。",
+    "confidence": "high",
+    "basis": "眼球外肌段逐项支持上内、下内、内、外、下外、上外。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:364",
+    "effectiveContentHash": "0429721200f9742162c0ae4a81b06003cf6ae1f1e57e86da1ea7dfc990c580d3",
+    "level": 3,
+    "reason": "把中央凹受损而视神经盘正常的具体线索应用到辨字受损，排除将视神经盘功能误归中央凹。",
+    "confidence": "medium",
+    "basis": "B；黄斑中央凹精细视觉，盘为视觉盲点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:376",
+    "effectiveContentHash": "7a52c9c7a11a4ab15e389520e993ff1b83f106ff16b77e7e73a6a4f6b80f4c1f",
+    "level": 1,
+    "reason": "直接识别直肌同起于总腱环的固定组，排除下斜肌。",
+    "confidence": "medium",
+    "basis": "ABCD；教材外眼肌原文。掌握四直肌共起即可作答。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:830",
+    "effectiveContentHash": "2ef7ea2e5c534b6414ccbc03d718a2cb26157ae6ca4a5a3b6407953eb5d375fe",
+    "level": 1,
+    "reason": "直接列出膜迷路的固定四部分。",
+    "confidence": "high",
+    "basis": "椭圆囊、球囊、膜半规管、蜗管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:980",
+    "effectiveContentHash": "bb24a9da4eec55524445e1e411c6ed88d8e5ad0911e8124717b814766dce7bcf",
+    "level": 3,
+    "reason": "根据两条文字标线分别定位前房角与窦，再用房水方向串接两处；描述足以作答，不依赖实图。",
+    "confidence": "medium",
+    "basis": "眼房、巩膜静脉窦及房水循环原文，完整评分命名两项与先后。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:981",
+    "effectiveContentHash": "32e142fc964747ffba672d61c302aeb016e04aa090f45ad89beafb4dc9d6d2b4",
+    "level": 2,
+    "reason": "起点已给，识别泪囊下端续鼻泪管及下鼻道开口这一固定方向，标记液不改变定位规则。",
+    "confidence": "high",
+    "basis": "参考下端连鼻泪管、入下鼻道外侧壁；题干未要求重新追踪上游。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:365",
+    "effectiveContentHash": "b739869cd2d4cb81e03c9d7ed0ddcc93a5b806bf1a6ab65485bebe65c0702cc9",
+    "level": 3,
+    "reason": "不能只认名称，还要把辐射状纤维在题给收缩条件下的向外牵拉映射为孔径增加。",
+    "confidence": "medium",
+    "basis": "D，其他项拆换结果和纤维排列；机制属于一条关系的应用。"
+  }
+]

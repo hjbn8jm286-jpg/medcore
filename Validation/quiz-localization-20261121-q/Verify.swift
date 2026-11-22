@@ -1,0 +1,96 @@
+import Foundation
+import MedCoreCore
+@testable import MedCore
+
+@_cdecl("quiz_qa_main")
+func verifyMain(_ argc: Int32, _ argv: UnsafeMutablePointer<UnsafeMutablePointer<CChar>?>) -> Int32 {
+    let path = URL(fileURLWithPath: String(cString: argv[1]!))
+    func bytes(_ name: String) throws -> Data { try Data(contentsOf: path.appendingPathComponent(name)) }
+    do {
+        let rows = try JSONDecoder().decode(ReviewedQuizLocalizations.Pack.self, from: bytes("new-rows.json"))
+        let pack = try JSONDecoder().decode(ReviewedQuizLocalizations.Pack.self, from: bytes("ReviewedQuizLocalizations.candidate.json"))
+        precondition(!pack.items.contains { $0.questionID == "E1CB0001-0000-4000-8000-000000000001:190" })
+        let qs = try JSONDecoder().decode([Question].self, from: bytes("source-fixture.json"))
+        let diffs = try JSONSerialization.jsonObject(with:bytes("raw-vs-effective.json")) as! [String:[String:[String:Any]]]
+        var checked = 0
+        var moved = 0
+        var nNeg = 0
+        var oNeg = 0
+        var oMoved = 0
+        var pNeg = 0
+        var pMoved = 0
+        var qNeg = 0
+        var qMoved = 0
+        for row in rows.items {
+            let q = qs.first { $0.id == row.questionID }!
+            let inputs = [q.prompt, q.explanation] + q.options + [q.answerText].compactMap { $0 }
+            let v = row.value
+            let outputs = [v.prompt, v.explanation] + v.options + [v.answerText].compactMap { $0 }
+            precondition(inputs.count == outputs.count)
+            for (input, output) in zip(inputs, outputs) {
+                precondition(ReviewedQuizLocalizations.resolve(input, question:q, language:row.language, pack:pack) == output, "Resolution failed \(row.questionID) \(row.language)")
+                checked += 1
+            }
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:q, language:"zh-Hans", pack:pack) == nil)
+            var wrong = q
+            wrong.catalogEditionID = "wrong-edition"
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:wrong, language:row.language, pack:pack) == nil)
+            var wrongKey = q
+            wrongKey.answerIndices = [42]
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:wrongKey, language:row.language, pack:pack) == nil)
+            if [271,272,276,278,280,281,282,283,284,286,287,288,289,277,279].contains(q.localID) {
+                let keys: [Int64:[Int]] = [271:[0,1,2,3], 272:[1,2,3], 276:[0,2,3,4], 278:[0,1,2,3,4], 280:[1,2,3,4], 281:[2,3,4], 282:[1,2,4], 283:[0,2,3,4], 284:[0,1,2,3], 286:[0,1,2,3], 287:[0,1,2,3,4], 288:[0,1,2,3], 289:[0,2,3,4],277:[0,2,3],279:[0,1,3]]
+                let full = keys[q.localID]!
+                precondition(q.answer == full.first && q.answerIndices == full)
+                for wrongIndices in [Array(full.dropLast()), [q.answer]] {
+                    var truncated=q
+                    truncated.answerIndices=wrongIndices
+                    precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:truncated, language:row.language, pack:pack) == nil)
+                }
+                if full.count < q.options.count {
+                    var extra=q
+                    extra.answerIndices=Array(q.options.indices)
+                    precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:extra, language:row.language, pack:pack) == nil)
+                }
+            }
+            if [247,249,250,251,252,253,254,255,257,258,259,262,263,265,266,267,268,269,271,272,276,278,280,281,282,283,284,286,287,288,289,205,211,225,264,277,279,193,195,203,229,232,238,101,175,178,191,192,223,208,216,218,221,227].contains(q.localID) {
+                let raw = try JSONSerialization.jsonObject(with: JSONEncoder().encode(q)) as! [String:Any]
+                for (key, value) in [("answer", ((q.answer + 1) % q.options.count) as Any), ("explanation", q.explanation + " changed" as Any)] {
+                    var changed = raw
+                    changed[key] = value
+                    let bad = try JSONDecoder().decode(Question.self, from: JSONSerialization.data(withJSONObject:changed))
+                    precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:bad, language:row.language, pack:pack) == nil)
+                }
+            }
+            if [250,266,268,271,272,276,278,280,281,282,283,284,286,287,288,289,205,211,225,264,277,279,193,195,203,229,232,238,101,175,178,191,192,223,208,216,218,221,227].contains(q.localID) {
+                var raw = try JSONSerialization.jsonObject(with: JSONEncoder().encode(q)) as! [String:Any]
+                for field in ["prompt","options","explanation"] { if let old=diffs[String(q.localID)]?[field]?["raw"] { raw[field]=old } }
+                let old = try JSONDecoder().decode(Question.self, from: JSONSerialization.data(withJSONObject:raw))
+                precondition(ReviewedQuizLocalizations.resolve(old.prompt, question:old, language:row.language, pack:pack) == nil)
+            }
+            if [205,211,225,264,277,279,193,195,203,229,232,238,101,175,178,191,192,223,208,216,218,221,227].contains(q.localID) {
+                var shuffled = q.options
+                shuffled.swapAt(0,1)
+                var payload = try JSONSerialization.jsonObject(with: JSONEncoder().encode(q)) as! [String:Any]
+                payload["options"] = shuffled
+                let rearranged = try JSONDecoder().decode(Question.self, from: JSONSerialization.data(withJSONObject:payload))
+                precondition(ReviewedQuizLocalizations.resolve(rearranged.prompt, question:rearranged, language:row.language, pack:pack) == nil)
+                if [208,216,218,221,227].contains(q.localID) { qMoved += 1; qNeg += 8 } else if [101,175,178,191,192,223].contains(q.localID) { pMoved += 1; pNeg += 8 } else if [193,195,203,229,232,238].contains(q.localID) { oMoved += 1; oNeg += 8 } else { moved += 1; nNeg += [277,279].contains(q.localID) ? 11 : 8 }
+            }
+            let duplicate = ReviewedQuizLocalizations.Pack(version:1, items:pack.items + [row])
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:q, language:row.language, pack:duplicate) == nil)
+        }
+        print("Native resolver: \(rows.items.count) rows, \(checked) exact field lookups, edition/key/duplicate/fallback gates passed")
+        print("N: \(moved) moved-option controls; \(nNeg) exact N negative checks including these moves")
+        precondition(oMoved == 60 && oNeg == 480)
+        print("O: \(oMoved) moved-option controls; \(oNeg) exact O negative checks including these moves")
+        precondition(pMoved == 60 && pNeg == 480)
+        print("P: \(pMoved) moved-option controls; \(pNeg) exact P negative checks including these moves")
+        precondition(qMoved == 50 && qNeg == 400)
+        print("Q: \(qMoved) moved-option controls; \(qNeg) exact Q negative checks including these moves")
+        return 0
+    } catch {
+        print(error)
+        return 2
+    }
+}

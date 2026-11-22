@@ -1,0 +1,117 @@
+{
+  "200": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, di mana letak tonsil palatina?",
+    "options": [
+      "Di depan arkus palatoglosus",
+      "Di dalam reses faring (pharyngeal recess)",
+      "Di atas torus tubarius",
+      "Di belakang arkus palatofaringeus",
+      "Di antara arkus palatoglosus dan arkus palatofaringeus"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 75): Tonsil palatina terletak di fosa tonsilaris di antara kedua arkus tersebut.",
+    "references": [
+      "https://pskps.ulm.ac.id/wp-content/uploads/2018/10/modul-praktikum-anatomi.pdf",
+      "https://repository.uki.ac.id/20911/1/ANATOMIDANFISIOLOGIRONGGAMULUT.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "204": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, struktur apa saja yang membatasi istmus faucium, yaitu batas antara rongga mulut dan faring?",
+    "options": [
+      "Uvula, kedua arkus palatoglosus, dan arkus palatofaringeus",
+      "Uvula, kedua arkus palatoglosus, dan akar lidah",
+      "Kedua arkus palatofaringeus, uvula, dan akar lidah",
+      "Kedua arkus palatoglosus, arkus palatofaringeus, dan akar lidah",
+      "Langit-langit lunak dan akar lidah"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 72): Buku ajar ini menetapkan uvula, arkus palatoglosus kiri dan kanan, serta akar lidah sebagai batasnya.",
+    "references": [
+      "https://pskps.ulm.ac.id/wp-content/uploads/2018/10/modul-praktikum-anatomi.pdf",
+      "https://repository.uki.ac.id/20911/1/ANATOMIDANFISIOLOGIRONGGAMULUT.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "231": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, di bagian manakah mimisan (epistaksis) sering terjadi?",
+    "options": [
+      "Atap rongga hidung",
+      "Bagian anteroinferior septum hidung",
+      "Bagian atas septum hidung",
+      "Bagian atas dinding lateral rongga hidung",
+      "Bagian bawah dinding lateral rongga hidung"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 89): Bagian anteroinferior septum hidung memiliki banyak pembuluh darah yang letaknya dangkal, sehingga sering menjadi lokasi mimisan.",
+    "references": [
+      "https://jurnal.fk.unand.ac.id/index.php/jka/article/download/70/65",
+      "https://unhaspress.unhas.ac.id/terbitan/gambaran-radiologi-variasi-rongga-hidung-dan-sinus-paranasal/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "233": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, sinus paranasal manakah yang lebih sulit mengalami drainase saat tubuh tegak karena lubangnya berada lebih tinggi daripada dasarnya?",
+    "options": [
+      "Sinus frontal",
+      "Sinus sfenoid",
+      "Sinus maksilaris",
+      "Sel udara etmoid anterior",
+      "Sel udara etmoid posterior"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 22): Sinus maksilaris bermuara ke meatus nasi medius. Muara yang lebih tinggi daripada dasar sinus membuat drainase saat tubuh tegak kurang mudah, bukan berarti tidak mungkin.",
+    "references": [
+      "https://unhaspress.unhas.ac.id/terbitan/gambaran-radiologi-variasi-rongga-hidung-dan-sinus-paranasal/",
+      "https://anatomy.ttuhscep.edu/schemes/sorethroat_ans.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "235": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, bagian manakah yang paling sempit di rongga laring?",
+    "options": [
+      "Pintu masuk laring (laryngeal inlet)",
+      "Rima vestibuli",
+      "Rima glottidis",
+      "Vestibulum laring",
+      "Rongga infraglotik (infraglottic cavity)"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 92): Rima glottidis adalah celah di antara lipatan vokal dan bagian dasar kartilago aritenoid kiri dan kanan. Buku ajar ini menyebutnya bagian tersempit rongga laring.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-2-anatomi-sistem-repirasi-dan-kardiovaskular.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "239": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan yang keliru tentang rongga pleura?",
+    "options": [
+      "Dibatasi oleh pleura parietal dan viseral",
+      "Merupakan ruang tertutup",
+      "Tekanannya lebih rendah daripada tekanan atmosfer",
+      "Berisi satu paru dan sedikit cairan serosa",
+      "Ada rongga pleura kiri dan kanan yang tidak saling berhubungan"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 95): Setiap rongga pleura adalah ruang potensial tertutup di antara kedua lapisan pleura. Dalam kondisi normal tekanannya lebih rendah daripada tekanan atmosfer dan berisi sedikit cairan serosa. Paru berada di rongga toraks, bukan di dalam rongga pleura.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-2-anatomi-sistem-repirasi-dan-kardiovaskular.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

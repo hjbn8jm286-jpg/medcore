@@ -1,0 +1,4 @@
+PASS original 7/7 types, private question links resolve, progress count=1 after second sync
+PASS reinstalled 7/7 types, private question links resolve, progress count=1 after second sync
+Isolated SQLite backup restore with identical logical contents, elapsed_s 0.005
+Restored entity counts [('annotation', 1), ('attempt', 1), ('favorite', 1), ('mistake', 1), ('privateKnowledge', 1), ('privateQuestion', 1), ('privateTextbook', 2)]

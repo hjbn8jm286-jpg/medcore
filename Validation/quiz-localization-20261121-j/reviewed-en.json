@@ -1,0 +1,66 @@
+{
+  "250": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the prostate is correct?",
+    "options": [
+      "It is the male gonad",
+      "Its base lies next to the urogenital diaphragm",
+      "There is one on each side",
+      "It secretes androgens",
+      "The urethra and the ejaculatory ducts pass through it"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 106): The prostate is an unpaired accessory gland. Its base meets the bladder neck; its apex, not its base, lies next to the structure this edition calls the urogenital diaphragm. The proximal urethra and the ejaculatory ducts traverse the prostate.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 4
+  },
+  "265": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what are the four parts of the uterine tube, from medial to lateral?",
+    "options": [
+      "Uterine part, Ampulla, Isthmus, Infundibulum",
+      "Infundibulum, Isthmus, Ampulla, Uterine part",
+      "Uterine part, Isthmus, Ampulla, Fimbriae of the uterine tube",
+      "Uterine part, Isthmus, Ampulla, Infundibulum",
+      "Isthmus, Ampulla, Infundibulum, Fimbriae of the uterine tube"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 110): The sequence is uterine part, isthmus, ampulla, and infundibulum. The fimbriae are projections at the opening of the infundibulum, not a separate segment.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "266": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, at which part of the uterine tube is tubal ligation usually described as being performed?",
+    "options": [
+      "Uterine part",
+      "Isthmus of the uterine tube",
+      "Ampulla of the uterine tube",
+      "Infundibulum of the uterine tube",
+      "Fimbriae of the uterine tube"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 110): This edition identifies the isthmus, which it describes as short and narrow with a relatively thick wall. This is a textbook anatomy question, not a recommendation on surgical technique.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "267": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the testis is correct?",
+    "options": [
+      "It lies in the scrotum and is an external genital organ",
+      "Blood vessels, nerves, and lymphatic vessels enter or leave at its posterior border",
+      "It has anterior and posterior surfaces and superior and inferior borders",
+      "It is completely enclosed within the cavity of the tunica vaginalis",
+      "Its lower pole is connected to the ductus deferens"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 104): The posterior border is where blood vessels, nerves, and lymphatic vessels enter or leave. In this edition the testis is an internal genital organ despite its scrotal location. It has anterior and posterior borders, medial and lateral surfaces, and upper and lower poles.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  }
+}

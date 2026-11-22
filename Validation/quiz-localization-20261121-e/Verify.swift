@@ -1,0 +1,40 @@
+import Foundation
+import MedCoreCore
+@testable import MedCore
+
+@_cdecl("quiz_qa_main")
+func verifyMain(_ argc: Int32, _ argv: UnsafeMutablePointer<UnsafeMutablePointer<CChar>?>) -> Int32 {
+    let path = URL(fileURLWithPath: String(cString: argv[1]!))
+    func bytes(_ name: String) throws -> Data { try Data(contentsOf: path.appendingPathComponent(name)) }
+    do {
+        let rows = try JSONDecoder().decode(ReviewedQuizLocalizations.Pack.self, from: bytes("new-rows.json"))
+        let pack = try JSONDecoder().decode(ReviewedQuizLocalizations.Pack.self, from: bytes("ReviewedQuizLocalizations.candidate.json"))
+        let qs = try JSONDecoder().decode([Question].self, from: bytes("source-fixture.json"))
+        var checked = 0
+        for row in rows.items {
+            let q = qs.first { $0.id == row.questionID }!
+            let inputs = [q.prompt, q.explanation] + q.options + [q.answerText].compactMap { $0 }
+            let v = row.value
+            let outputs = [v.prompt, v.explanation] + v.options + [v.answerText].compactMap { $0 }
+            precondition(inputs.count == outputs.count)
+            for (input, output) in zip(inputs, outputs) {
+                precondition(ReviewedQuizLocalizations.resolve(input, question:q, language:row.language, pack:pack) == output, "Resolution failed \(row.questionID) \(row.language)")
+                checked += 1
+            }
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:q, language:"zh-Hans", pack:pack) == nil)
+            var wrong = q
+            wrong.catalogEditionID = "wrong-edition"
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:wrong, language:row.language, pack:pack) == nil)
+            var wrongKey = q
+            wrongKey.answerIndices = [42]
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:wrongKey, language:row.language, pack:pack) == nil)
+            let duplicate = ReviewedQuizLocalizations.Pack(version:1, items:pack.items + [row])
+            precondition(ReviewedQuizLocalizations.resolve(q.prompt, question:q, language:row.language, pack:duplicate) == nil)
+        }
+        print("Native resolver: \(rows.items.count) rows, \(checked) exact field lookups, edition/key/duplicate/fallback gates passed")
+        return 0
+    } catch {
+        print(error)
+        return 2
+    }
+}

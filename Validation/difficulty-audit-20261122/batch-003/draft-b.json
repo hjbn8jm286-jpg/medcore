@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:347",
+    "effectiveContentHash": "4ec1361cf7ce1d667ccca3f59063b0e044ba979403d379abbca6e170bff2dbcd",
+    "level": 1,
+    "reason": "从四种位置中直接认出螺旋器位于蜗管。",
+    "confidence": "high",
+    "basis": "D；内耳膜迷路螺旋器在蜗管基底膜上。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:349",
+    "effectiveContentHash": "f3a2a64c233c848d20b8ff2c3349095eed72c024dde476b31ade4d50a0c40499",
+    "level": 1,
+    "reason": "一个名词定义，直接说出黄斑位置和中央凹。",
+    "confidence": "high",
+    "basis": "眼球壁视网膜段；精细视觉是解析补充。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:351",
+    "effectiveContentHash": "c7c83c97d0105645959b699b54f5e4c0687fbe60568ca0d5499bc945c2be1672",
+    "level": 1,
+    "reason": "直接复述三层及其固定组成，不要求比较各层功能或推导受损后果。",
+    "confidence": "high",
+    "basis": "眼球壁三层的完整标准层次；无额外感光要求。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:353",
+    "effectiveContentHash": "2ab3246de6c233d395136e53a5287cdb8c71d8829131d43aa58a82c615a01a83",
+    "level": 2,
+    "reason": "比较两套感受器的位置和适宜刺激，并把直线及旋转变速分别配到囊斑、壶腹嵴。",
+    "confidence": "high",
+    "basis": "蜗管基底膜和膜迷路位觉感受器段；线加速度、重力头位、角加速度均相合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:359",
+    "effectiveContentHash": "7a953afe17e8081582a7e3211fca89ee5b7627ffa0e06324849eb1dfd7c39419",
+    "level": 1,
+    "reason": "两个独立定义直接对应角膜、睫状体，不必用一问结果推定另一问。",
+    "confidence": "high",
+    "basis": "文字键A/D，教材与完整解析相合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:361",
+    "effectiveContentHash": "619d7b673d408ff34d136e61a99696ba736a6f2ba6b82eafe12353c94e96ce94",
+    "level": 1,
+    "reason": "单一判断：瞳孔括约肌受副交感而非交感。",
+    "confidence": "high",
+    "basis": "B；括约肌与开大肌按虹膜肌支配区分。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:369",
+    "effectiveContentHash": "1f1eedf01a1bf55e08ce2df7d1d7843af92df38f2c3128559c3cf366c6592f9f",
+    "level": 2,
+    "reason": "最短路径是区分结膜囊与眼房两个解剖空间并识别结膜反折。病例只复述题面「未穿通」；不给病例仍能直接判断所有选项。",
+    "confidence": "medium",
+    "basis": "ACE；结膜、眼房及房水两段，B经瞳孔错、D覆盖角膜错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:634",
+    "effectiveContentHash": "16152b071bf65afadc7a863a0f59a15fc23c3139b7e825c5b8323c33191dfdda",
+    "level": 1,
+    "reason": "直接补出下斜肌起点所在的眶下壁，前内侧已经给出。",
+    "confidence": "high",
+    "basis": "眼球外肌教材原文。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:348",
+    "effectiveContentHash": "529e60be9824e6e67250da2e07c8e769219206489e50993dfc59925e947b2844",
+    "level": 1,
+    "reason": "问的是正常房水经过瞳孔后的第一站，直接回忆前房即可；眼压升高不改变解题路径。",
+    "confidence": "high",
+    "basis": "C；房水由后房过瞳孔至前房。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:350",
+    "effectiveContentHash": "3d974c6cd0a5ee2933ebdef98efe7879d1fe17c2a45053b568f48c6b813816a7",
+    "level": 1,
+    "reason": "直接复述咽鼓管的标准定义、分部和基本功能。",
+    "confidence": "high",
+    "basis": "鼓室连鼻咽、骨部软骨部、平衡鼓膜两侧压力；咽口位置是解析补充。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:352",
+    "effectiveContentHash": "fac4a3ca8dbf4a45b879cac690927f7c970bb3fcb74b22c2e1509fa1def269a0",
+    "level": 1,
+    "reason": "直接列举四个固定组成，不必解释它们的交通。",
+    "confidence": "high",
+    "basis": "中耳开头明确鼓室、咽鼓管、乳突窦及乳突小房；听小骨是鼓室内容。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:363",
+    "effectiveContentHash": "8b8747a2a6d797cb71c25de3752ef35b1a477bdcfb70917d9885936c858652df",
+    "level": 2,
+    "reason": "按明确给定的六面分别配对邻部；参考要求至少写出六壁及关键毗邻，不必从具体传播病例重新推断。",
+    "confidence": "medium",
+    "basis": "鼓室六壁段及答点；结尾临床意义属结论，不另给必需病例评分条件。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:360",
+    "effectiveContentHash": "fcb3c57daae724309a4d06bf357af884798735593386c0d05c8f4451027a43f1",
+    "level": 1,
+    "reason": "两个固定封闭关系直接配对，互不依赖。",
+    "confidence": "high",
+    "basis": "文字键A/B：镫骨底封前庭窗，第二鼓膜封蜗窗。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:378",
+    "effectiveContentHash": "e955499e7e536fe123aec7151f31f17b0a3888939935e6eda4047ad2250bd276",
+    "level": 1,
+    "reason": "直接判断三条骨半规管皆经骨脚开口于前庭，不要求共同脚或开口数。",
+    "confidence": "high",
+    "basis": "A；骨迷路教材此句成立。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:370",
+    "effectiveContentHash": "7eff98650d6ca5f628207ebcf4b30372adc9737c2d9aec1151848e925e9611fe",
+    "level": 3,
+    "reason": "应用一次正常近调节规律：收缩使小带松弛后仍需晶状体本身回弹，故固定肌功能但降低弹性会削弱变凸。其余项是正常关系与辨析，不是第二套必需的独立诊断证据。",
+    "confidence": "medium",
+    "basis": "ABDE；教材晶状体调节及年龄弹性，保持肌正常是题给控制条件而非普遍断言。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:819",
+    "effectiveContentHash": "d519722511db12f856789490791d0f7fca8a917d16477c6abf4207c19a7fc19f",
+    "level": 1,
+    "reason": "依给定分布和刺激类型直接填本体感受器。",
+    "confidence": "high",
+    "basis": "感受器分类原文直接支持。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:354",
+    "effectiveContentHash": "a41f6b2ea2f907ed9341fe55772f74fb6db73bb94f1bbf15b44e15a714b8d525",
+    "level": 1,
+    "reason": "直接认巩膜静脉窦在角膜缘深部，不需顺房水流向作推导。",
+    "confidence": "high",
+    "basis": "A；眼球壁及房水段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:711",
+    "effectiveContentHash": "d2d42b205303c1553cf431182a65a2eee34a25bcef38aa5d844b5ace1cc5c5d8",
+    "level": 1,
+    "reason": "直接复述前房是虹膜前方的含房水间隙及周缘房角。",
+    "confidence": "high",
+    "basis": "教材眼房分界及前房角，题库定义不声称在瞳孔处存在封闭虹膜隔。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:826",
+    "effectiveContentHash": "7e610b64cfa7fb1a48eed56bfde2427fdc674d4be1564b53faf96c4093acd5c6",
+    "level": 2,
+    "reason": "说明已有的视远调节关系：睫状肌松弛、小带拉紧、曲度和屈光力减小。",
+    "confidence": "high",
+    "basis": "完整答点与解析一致；未给新患者或反事实。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:626",
+    "effectiveContentHash": "a64237aaa54d114da86dbe005e68b9ad01273a2037cdab483b0cacb8bb87805b",
+    "level": 3,
+    "reason": "依据两条交通通道说明感染从鼻咽入鼓室，再如何向后进入乳突；把既学交通方向应用于扩散。",
+    "confidence": "medium",
+    "basis": "中耳结构、咽鼓管与乳突窦/小房；小儿管特点是解释而非必选第三条通路，不要求比较竞争机制。"
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "241": {
+    "prompt": "中国語原典『人体解剖学』第6版の記載によると、次のうち腎門を通らないものはどれか。",
+    "options": [
+      "尿管",
+      "腎動脈",
+      "腎静脈",
+      "神経",
+      "リンパ管"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、99頁）：同版では、腎門を出入りする構造として腎動脈、腎静脈、リンパ管、神経、腎盂を挙げている。腎盂は腎門を出た後に細くなり、尿管へ移行するとしている。この設問では、腎門を通る腎盂と、それに続く尿管を区別する。",
+    "references": [
+      "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+      "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/328/1/dissection-manual.pdf"
+    ],
+    "answer": 0
+  },
+  "242": {
+    "prompt": "次のうち、腎洞に含まれないものはどれか。",
+    "options": [
+      "小腎杯",
+      "大腎杯",
+      "腎盂",
+      "腎柱",
+      "脂肪組織"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、99頁）：腎洞には、小腎杯、大腎杯、腎盂、腎血管、脂肪組織などがある。腎柱は腎錐体の間に入り込んだ腎皮質であり、腎洞の内容物ではない。",
+    "references": [
+      "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+      "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/328/1/dissection-manual.pdf"
+    ],
+    "answer": 3
+  },
+  "243": {
+    "prompt": "腎臓を覆う構造を、腎臓の表面に近いものから順に並べたものはどれか。",
+    "options": [
+      "腎筋膜、線維被膜、脂肪被膜",
+      "線維被膜、脂肪被膜、腎筋膜",
+      "腎筋膜、脂肪被膜、線維被膜",
+      "脂肪被膜、線維被膜、腎筋膜",
+      "脂肪被膜、腎筋膜、線維被膜"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版100頁）：腎臓の表面を直接覆うのは線維被膜である。その外側に脂肪被膜があり、さらに外側を腎筋膜が包む。",
+    "references": [
+      "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+      "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=BE1201&jn=2026"
+    ],
+    "answer": 1
+  },
+  "244": {
+    "prompt": "中国語原典『人体解剖学』第6版の区分では、尿管の第2狭窄部はどこにあるか。",
+    "options": [
+      "腸骨血管と交差する部位",
+      "腹大動脈と交差する部位",
+      "精管と交差する部位（男性）",
+      "膀胱壁を斜めに貫く部位",
+      "子宮動脈と交差する部位（女性）"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版102頁）：同版では、小骨盤入口で尿管が腸骨血管を乗り越える部位を中部の狭窄とし、膀胱壁内を下部の狭窄としている。",
+    "references": [
+      "https://www.jsum.or.jp/uploads_files/journal/bookinfo/training_guideline.pdf",
+      "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf"
+    ],
+    "answer": 0
+  },
+  "245": {
+    "prompt": "膀胱三角はどこにあるか。",
+    "options": [
+      "内尿道口と膀胱底の間",
+      "尿管間ヒダと膀胱尖の間",
+      "内尿道口と膀胱尖の間",
+      "内尿道口と左右の尿管口の間",
+      "内尿道口の周囲にある三角形の領域"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、103頁）：膀胱三角は膀胱底の内面にある。左右の尿管口と内尿道口が三つの頂点をなし、左右の尿管口は尿管間ヒダで結ばれる。内尿道口だけでは、この三角の範囲は定まらない。",
+    "references": [
+      "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+      "https://www.jstage.jst.go.jp/article/jserjje/36/2/36_170/_pdf/-char/en"
+    ],
+    "answer": 3
+  },
+  "246": {
+    "prompt": "中国語原典『人体解剖学』第6版の記載によると、小骨盤入口で左尿管はどこを通るか。",
+    "options": [
+      "左総腸骨動脈の終末部の後方",
+      "左外腸骨動脈の起始部",
+      "左内腸骨動脈の起始部",
+      "左総腸骨動脈の終末部の前方",
+      "左内腸骨動脈の終末部の前方"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、101頁）：同版では、左尿管は左総腸骨動脈の終末部の前を通ると記載している。一方、右尿管については、右外腸骨動脈の起始部の前を通るとしている。",
+    "references": [
+      "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/328/1/dissection-manual.pdf",
+      "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf",
+      "https://www.jsum.or.jp/uploads_files/journal/bookinfo/training_guideline.pdf"
+    ],
+    "answer": 3
+  },
+  "248": {
+    "prompt": "中国語原典『人体解剖学』第6版の記載によると、腎臓の形態について誤っているのはどれか。",
+    "options": [
+      "ソラマメの形をした実質性臓器である",
+      "内側縁のくぼみが腎門である",
+      "腎門は、腎血管、リンパ管、神経および腎盂が出入りする部位である",
+      "右の腎茎は左より長い",
+      "腎門を通る諸構造は結合組織に包まれ、まとまって腎茎をなす"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、99頁）：同版では、右の腎茎は左より短いと記載している。ここでいう腎茎とは、腎門を通る諸構造が結合組織に包まれてできる束であり、腎動脈や腎静脈のどちらか一方を指すのではない。",
+    "references": [
+      "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+      "https://www.jpeds.or.jp/uploads/files/yougo_2.pdf"
+    ],
+    "answer": 3
+  }
+}

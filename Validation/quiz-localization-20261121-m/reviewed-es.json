@@ -1,0 +1,110 @@
+{
+  "280": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles de las siguientes estructuras son partes de la pleura parietal?",
+    "options": [
+      "Pleura pulmonar",
+      "Pleura diafragmática",
+      "Pleura costal",
+      "Pleura mediastínica",
+      "Cúpula pleural"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 95–96): La pleura parietal comprende las porciones diafragmática, costal, mediastínica y cervical, esta última llamada cúpula pleural. La pleura pulmonar recubre la superficie del pulmón y es visceral, no parietal.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "281": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles de las siguientes estructuras son pliegues mucosos o recesos que se proyectan lateralmente en la pared lateral de la cavidad laríngea?",
+    "options": [
+      "Hendidura vestibular",
+      "Hendidura glótica",
+      "Pliegue vestibular",
+      "Pliegue vocal",
+      "Ventrículo laríngeo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 92): Los pliegues vestibular y vocal están en la pared lateral. El ventrículo laríngeo es un receso lateral entre esos pliegues. Las hendiduras vestibular y glótica son espacios entre los pliegues derecho e izquierdo correspondientes, no pliegues ni recesos laterales.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ]
+  },
+  "282": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmaciones sobre la cavidad pleural son correctas?",
+    "options": [
+      "Solo hay una cavidad pleural",
+      "Su presión es negativa en condiciones normales",
+      "No se comunica con la cavidad pericárdica",
+      "Se comunica con el cuello por la abertura superior del tórax",
+      "Está delimitada por las pleuras visceral y parietal"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 95, 128): Las pleuras visceral y parietal delimitan dos espacios cerrados e independientes, uno a cada lado. La presión suele ser negativa respecto de la atmosférica y varía con la respiración. Las cavidades pleurales no se comunican con la pericárdica. Según esta edición, la que se continúa con el cuello por la abertura superior del tórax es la cavidad torácica, no la pleural.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ]
+  },
+  "283": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles de los siguientes son cartílagos de la laringe?",
+    "options": [
+      "Cartílago tiroides",
+      "Cartílago piriforme",
+      "Cartílago epiglótico",
+      "Cartílago aritenoides",
+      "Cartílago cricoides"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 90): Esta edición enumera el tiroides, el cricoides, el epiglótico y los aritenoides como los principales cartílagos laríngeos. El cartílago piriforme no es un cartílago laríngeo y no debe confundirse con el receso piriforme.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "284": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles de las siguientes estructuras forman parte de la raíz del pulmón?",
+    "options": [
+      "Bronquio principal",
+      "Arteria pulmonar",
+      "Nervios del pulmón",
+      "Vasos linfáticos",
+      "Vena porta hepática"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 94): Por el hilio pulmonar pasan el bronquio principal, la arteria pulmonar, las venas pulmonares, nervios y vasos linfáticos. Junto con el tejido conjuntivo y la pleura que los envuelven, forman la raíz pulmonar. La vena porta hepática no forma parte de ella.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "medcore-portal-browser-qa",
+  "private": true,
+  "scripts": {
+    "test": "node browser.cjs",
+    "typecheck": "tsc -p ../tsconfig.json --noEmit",
+    "build": "tsc -p ../tsconfig.json"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright": "1.57.0",
+    "typescript": "5.9.3"
+  }
+}

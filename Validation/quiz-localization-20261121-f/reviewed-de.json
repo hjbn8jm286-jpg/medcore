@@ -1,0 +1,28 @@
+{
+  "247": {
+    "prompt": "Welche Aussage über das Nierenparenchym ist nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen» falsch?",
+    "options": [
+      "Es gliedert sich in Nierenrinde und Nierenmark.",
+      "Die Nierenrinde liegt oberflächlich und besteht aus Nierenkörperchen und Nierentubuli.",
+      "Das Nierenmark liegt in der Tiefe und besteht aus 15 bis 20 Markpyramiden.",
+      "Die Spitze einer Markpyramide zeigt zur Nierenrinde und wird Nierenpapille genannt.",
+      "Die zwischen die Markpyramiden reichenden Anteile der Nierenrinde heißen Nierensäulen."
+    ],
+    "explanation": "Ergänzende Erläuterung nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen», S. 99: Die Basis einer Markpyramide zeigt zur Nierenrinde, ihre Spitze hingegen zum Nierensinus. Nach dieser Ausgabe vereinigen sich die Spitzen von zwei oder drei Markpyramiden zu einer Nierenpapille. Die oberflächliche Nierenrinde besteht vor allem aus Nierenkörperchen und Nierentubuli. Ihre Anteile zwischen den Pyramiden heißen Nierensäulen. Die Ausgabe nennt für das tiefer gelegene Nierenmark 15 bis 20 Markpyramiden.",
+    "references": ["https://www.klinikum.uni-heidelberg.de/fileadmin/klinikschule/Dateien/Vortrag_2_Neph_Erkrankungen_Kinder__Jugendliche_Umgang_in_Schule_14-5-2019f.pdf","https://openscience.ub.uni-mainz.de/server/api/core/bitstreams/13470f67-610d-449c-bb32-d47553c689ff/content"],
+    "answer": 3
+  },
+  "249": {
+    "prompt": "Welche Aussage über das Harnblasendreieck (Trigonum vesicae) ist nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen» falsch?",
+    "options": [
+      "Es ist eine bevorzugte Lokalisation von Harnblasentumoren und Blasentuberkulose.",
+      "Es liegt an der Innenseite des Harnblasengrunds.",
+      "Ihm fehlt die Submukosa.",
+      "Es liegt im Dreieck, das durch die Verbindungslinien zwischen den beiden Harnleitermündungen und der inneren Harnröhrenöffnung begrenzt wird.",
+      "Die Schleimhaut ist locker mit der Muskelschicht verbunden."
+    ],
+    "explanation": "Ergänzende Erläuterung nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen», S. 103: Das Dreieck liegt an der Innenseite des Harnblasengrunds. Seine Eckpunkte sind die beiden Harnleitermündungen und die innere Harnröhrenöffnung. Ohne Submukosa ist die Schleimhaut direkt und fest mit der Muskelschicht verbunden; sie bleibt bei gefüllter wie bei leerer Blase glatt. Die bevorzugte Lokalisation von Harnblasentumoren und Blasentuberkulose gibt den Text dieser Ausgabe wieder, keine aktuelle epidemiologische Bewertung.",
+    "references": ["https://lehre.charite.de/course/index.php?categoryid=2333","https://freidok.uni-freiburg.de/data/258748"],
+    "answer": 4
+  }
+}

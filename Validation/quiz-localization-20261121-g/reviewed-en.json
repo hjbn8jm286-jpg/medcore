@@ -1,0 +1,50 @@
+{
+  "252": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, in which part of the uterine tube does fertilization usually occur?",
+    "options": [
+      "Infundibulum",
+      "Ampulla",
+      "Isthmus",
+      "Uterine part",
+      "All of the above"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 110): Fertilization usually occurs in the ampulla, the widened part of the uterine tube that continues laterally into the infundibulum.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/femalerepro_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "253": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structure is not contained in the spermatic cord?",
+    "options": [
+      "Testicular artery",
+      "Pampiniform venous plexus",
+      "Nerves",
+      "Ejaculatory duct",
+      "Lymphatic vessels"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 106): The cord contains the ductus deferens, blood vessels, nerves, and lymphatic vessels. The ejaculatory duct is formed by the union of the terminal ampulla of the ductus deferens and the duct of the seminal vesicle; it passes through the prostate, not the cord.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/femalerepro_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "255": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following is not part of the male reproductive duct system?",
+    "options": [
+      "Epididymis",
+      "Urethra",
+      "Ductus deferens",
+      "Ejaculatory duct",
+      "Seminal vesicle"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 104): The epididymis, ductus deferens, ejaculatory duct, and urethra are listed under the male reproductive ducts. The seminal vesicle is classified as an accessory gland.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/femalerepro_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 4
+  }
+}

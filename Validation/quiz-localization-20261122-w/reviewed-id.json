@@ -1,0 +1,117 @@
+{
+  "197": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, di manakah taenia coli, haustra, dan apendiks omental (omental appendages) ditemukan?",
+    "options": [
+      "Di sepanjang usus besar",
+      "Di rektum",
+      "Di apendiks vermiformis",
+      "Di ileum",
+      "Di kolon dan sekum"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 79): Edisi ini menyebut ketiganya sebagai ciri permukaan sekum dan kolon, bukan ciri seluruh usus besar.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/gastrointestinal_system/peritoneum_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf",
+      "https://repository.ubt.ac.id/repository/UBT25-03-2024-123046.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "199": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, berapa jarak penyempitan pertama esofagus dari gigi seri tengah?",
+    "options": [
+      "5 cm",
+      "8 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 76): Penyempitan pertama berada di peralihan faring ke esofagus, setinggi tepi bawah korpus vertebra servikal keenam (C6), sekitar 15 cm dari gigi seri tengah.",
+    "references": [
+      "https://jurnal.fk.unand.ac.id/index.php/jka/article/download/103/98",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "202": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, struktur manakah yang tidak termasuk saluran cerna bagian bawah?",
+    "options": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Sekum",
+      "Kolon"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 69): Edisi ini membagi saluran cerna bagian atas dari rongga mulut hingga duodenum, dan bagian bawah dari jejunum hingga anus. Duodenum termasuk usus halus, tetapi dalam pembagian ini termasuk saluran cerna bagian atas.",
+    "references": [
+      "https://repository.ubt.ac.id/repository/UBT25-03-2024-123046.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "209": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, setinggi apakah batas atas hati pada garis midklavikula kanan?",
+    "options": [
+      "Sela iga keempat",
+      "Sela iga kelima",
+      "Iga keempat",
+      "Iga kelima",
+      "Iga keenam"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 83): Menurut proyeksi permukaan di edisi ini, batas atas hati setinggi iga kelima pada garis midklavikula kanan, sedangkan pada garis midklavikula kiri batasnya setinggi sela iga kelima.",
+    "references": [
+      "https://skillslab.fk.uns.ac.id/wp-content/uploads/2019/02/smt-2-Pemeriksaan-Abdomen-dasar-2019.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "226": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, di mana letak ventrikulus laring?",
+    "options": [
+      "Di antara kedua lipatan vestibular",
+      "Di antara kedua lipatan vokal",
+      "Di dalam vestibulum laring",
+      "Di dalam rongga infraglotik (infraglottic cavity)",
+      "Di antara lipatan vestibular dan lipatan vokal, di bagian lateral rongga tengah laring"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 92): Ventrikulus laring adalah reses lateral (lateral recess) pada bagian tengah rongga laring. Letaknya di antara lipatan vestibular dan lipatan vokal pada sisi yang sama.",
+    "references": [
+      "https://kedokteran.med.unhas.ac.id/wp-content/uploads/2016/10/STRUKTUR-MORFOLOGI-LOKALISASI-VASKULARISASI-DAN-INNERVASI.pdf",
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-2-anatomi-sistem-repirasi-dan-kardiovaskular.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "230": {
+    "prompt": "Menurut buku ajar Anatomi Manusia berbahasa Mandarin edisi keenam, manakah pernyataan yang benar mengenai mediastinum?",
+    "options": [
+      "Terletak di dalam rongga peritoneum",
+      "Batas bawahnya adalah fasia endoabdominal (endoabdominal fascia)",
+      "Berisi jantung dan paru-paru",
+      "Batas lateralnya adalah pleura mediastinalis",
+      "Batas lateralnya adalah fasia endotorakal (endothoracic fascia)"
+    ],
+    "explanation": "Penjelasan tambahan (buku ajar edisi keenam, hlm. 97): Mediastinum terletak di antara pleura mediastinalis kanan dan kiri. Diafragma membatasi bagian bawahnya, dan paru-paru bukan bagian dari isinya.",
+    "references": [
+      "https://fk.usk.ac.id/assets/file/modul-pratikum-anatomi-blok-2-anatomi-sistem-repirasi-dan-kardiovaskular.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

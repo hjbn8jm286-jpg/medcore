@@ -1,0 +1,12 @@
+<details id="cloud"><summary>账号与同步</summary>
+<div id="credentials"><label>邮箱 <input id="mail" type="email" autocomplete="username"></label>
+<label>密码 <input id="pw" type="password" autocomplete="current-password"></label>
+<button id="login-password">密码登录</button>
+<label>验证码 <input id="otp" type="text" inputmode="numeric" autocomplete="one-time-code"></label>
+<button id="send-code">发送验证码</button><button id="login-code">验证码登录</button>
+<button id="google">Google 登录</button><button id="apple">Apple 登录</button>
+<details><summary>找回密码</summary><label>新密码 <input id="new-password" type="password" autocomplete="new-password"></label>
+<button id="reset-request">发送重置验证码</button><button id="reset-confirm">使用验证码重置密码</button></details></div>
+<div id="connected" hidden><span id="identity"></span> <button id="sync-now">同步学习记录</button>
+<button id="sign-out">退出账号</button><div id="conflicts"></div></div>
+<p id="cloud-status" role="status"></p></details>

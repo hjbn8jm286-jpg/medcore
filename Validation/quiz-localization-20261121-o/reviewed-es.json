@@ -1,0 +1,116 @@
+{
+  "193": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué se encuentra en la mitad posterior de la fisura sagital izquierda del hígado?",
+    "options": [
+      "Vesícula biliar",
+      "Ligamento venoso",
+      "Vena cava inferior",
+      "Ligamento redondo del hígado",
+      "Ligamento falciforme del hígado"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 82): La mitad posterior contiene el ligamento venoso y la mitad anterior, el ligamento redondo del hígado.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/liver_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "195": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde se localiza el punto de McBurney, proyección habitual en superficie de la base del apéndice?",
+    "options": [
+      "En la unión de los tercios medio y lateral de la línea que une el ombligo con la espina ilíaca anterosuperior derecha",
+      "En la unión de los tercios medio y medial de la línea que une el ombligo con la espina ilíaca anterosuperior derecha",
+      "En la unión de los tercios medio y lateral derecho de la línea que une ambas espinas ilíacas anterosuperiores",
+      "En la unión de los tercios medio y lateral derecho de la línea que une ambos tubérculos ilíacos",
+      "En el punto medio de la línea que une el ombligo con la espina ilíaca anterosuperior derecha"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 80): Esta edición sitúa el punto de McBurney a un tercio del trayecto desde la espina ilíaca anterosuperior derecha hacia el ombligo. Es la proyección habitual en superficie, no una posición invariable.",
+    "references": [
+      "https://biblat.unam.mx/hevila/Colombiamedica/2013/vol44/no3/12.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "203": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿el ligamento suspensorio del duodeno (ligamento de Treitz) sirve como referencia para localizar qué estructura?",
+    "options": [
+      "Inicio del duodeno",
+      "Inicio del yeyuno",
+      "Inicio del íleon",
+      "Inicio de la porción descendente del duodeno",
+      "Ninguna de las anteriores"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 78): El ligamento de Treitz sostiene la flexura duodenoyeyunal, que marca el inicio del yeyuno.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/noviembre/0675012/0675012_A1.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "229": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructura sirve como referencia anatómica en la traqueoscopia?",
+    "options": [
+      "Bifurcación de la tráquea",
+      "Carina traqueal",
+      "Bronquio principal izquierdo",
+      "Bronquio principal derecho",
+      "Hendidura glótica"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 94): La carina es la cresta que se proyecta hacia arriba en el interior de la bifurcación traqueal, no la bifurcación en su conjunto.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "232": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál es el cartílago laríngeo de mayor tamaño?",
+    "options": [
+      "Cartílago tiroides",
+      "Cartílago cricoides",
+      "Cartílago aritenoides",
+      "Cartílago epiglótico",
+      "Ninguno de los anteriores"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 90): El cartílago tiroides es el de mayor tamaño. Sus dos láminas forman la pared anterior y las paredes laterales del armazón laríngeo.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "238": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿a la altura de qué costilla cruza la línea medioclavicular la proyección en superficie del borde inferior de la pleura?",
+    "options": [
+      "Sexta costilla",
+      "Octava costilla",
+      "Décima costilla",
+      "Novena costilla",
+      "Ninguna de las anteriores"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 97): El borde inferior de la pleura cruza la línea medioclavicular a la altura de la octava costilla; el borde inferior del pulmón, a la altura de la sexta.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/thorax_wall_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  }
+}

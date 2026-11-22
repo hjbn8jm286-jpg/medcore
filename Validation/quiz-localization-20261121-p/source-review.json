@@ -1,0 +1,99 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "101": {
+      "key": "A",
+      "answerIndices": [
+        0
+      ],
+      "evidence": [
+        {
+          "page": 127,
+          "anchor": "1. 窦房结 sinoatrial node　位于上腔静脉与右心耳之间心外膜的深面，呈椭圆形，是心的正常起搏点。",
+          "paragraphHash": "8144b29d635737993e2099ab6509220d33ad0c70a17194d1ba44ecc5a5d9b304"
+        }
+      ],
+      "qa": "SA node is normal pacemaker, not merely any part of conduction system. B AV node, C AV bundle, D right/left bundle branches, E Purkinje fiber network; all distinct. Preserve normal physiology qualifier."
+    },
+    "175": {
+      "key": "D",
+      "answerIndices": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 173,
+          "anchor": "骨迷路 bony labyrinth 为颞骨岩部骨密质围成的不规则腔隙，可分为耳蜗、前庭和骨半规管三部分，依次由前内向后外沿颞骨岩部长轴排列，三者形状各异，但彼此相通（图8-16）。",
+          "paragraphHash": "897ec5c09c0b4c99abe46e7737641cb5104418fd5ac05f66062e564f68680d50"
+        },
+        {
+          "page": 174,
+          "anchor": "膜迷路 membranous labyrinth 是套在骨迷路内的膜性囊管，可分为椭圆囊、球囊、膜半规管和蜗管（图8-18），它们之间相互连通，其内充满内淋巴。",
+          "paragraphHash": "9c2d5e3f9a2618e12f4fafe74c8974135170d55e333cc9f05cfa96e894bda25f"
+        }
+      ],
+      "qa": "Vestibule of bony labyrinth (different from nasal/oral/laryngeal vestibules). The cochlear duct, ductus reuniens, saccule, and utricle all membranous. Ductus reuniens is not cochlear aqueduct or vestibular aqueduct."
+    },
+    "178": {
+      "key": "C",
+      "answerIndices": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 172,
+          "anchor": "2. 鼓室的内容物（图8-15）　主要有3块听小骨，由外侧至内侧依次为锤骨、砧骨和镫骨，三骨借关节相连而成听骨链。锤骨柄附着于鼓膜的内面，镫骨底封闭前庭窗。当声波振动鼓膜时，通过听小骨的杠杆系统，使镫",
+          "paragraphHash": "e6289a687691ceecc5e75e25214e74a02903062ad982e18aee35c68b90d14eda"
+        }
+      ],
+      "qa": "Lateral to medial: malleus→incus→stapes. All orders contain same three, preserve each option order and sequence direction exactly."
+    },
+    "191": {
+      "key": "B",
+      "answerIndices": [
+        1
+      ],
+      "evidence": [
+        {
+          "page": 75,
+          "anchor": "2. 口咽 oropharynx　位于口腔的后方，上接鼻咽，下通喉咽，向前借咽峡与口腔相通，为软腭后缘与会厌上缘之间的一段。在其侧壁上，腭舌弓与腭咽弓之间有一凹窝，称为扁桃体窝，窝内容纳腭扁桃体。腭扁",
+          "paragraphHash": "b1d55c15a1bcc3c22f314917a94412e5c56a2cab68847c2fbabd3ed5c1f221c7"
+        }
+      ],
+      "qa": "B palatine tonsil in tonsillar fossa between palatoglossal and palatopharyngeal arches; A lingual at tongue root, C pharyngeal at nasopharyngeal roof, D pharyngeal recess nasopharynx, E piriform recess laryngopharynx. Recent N 279 required several locations using different prompt; this is specific fossa content."
+    },
+    "192": {
+      "key": "D",
+      "answerIndices": [
+        3
+      ],
+      "evidence": [
+        {
+          "page": 82,
+          "anchor": "肝呈不规则的楔形，可分上下两面、左右两叶和前后两缘（图2-20，图2-21）。肝的上面膨隆，与膈肌相贴，称为膈面，由矢状位的镰状韧带将肝分为肝左叶和肝右叶。肝右叶大而厚，肝左叶小而薄。肝的下面凹凸不平",
+          "paragraphHash": "3f2f2d094012b687edf3a5ec1009b84d19ef34e0b78f87806dabcc017122389c"
+        }
+      ],
+      "qa": "D hepatic veins drain to inferior vena cava on posterior liver, not hepatic hilum. Hepatic ducts, proper hepatic artery branches, portal vein branches, and nerves/lymphatic vessels do traverse porta hepatis. Distinguish nerves and lymphatics as a combined E."
+    },
+    "223": {
+      "key": "E",
+      "answerIndices": [
+        4
+      ],
+      "evidence": [
+        {
+          "page": 90,
+          "anchor": "1. 喉软骨　是喉的支架，主要包括甲状软骨、环状软骨、会厌软骨和杓状软骨（图3-4）。",
+          "paragraphHash": "34996e472a5a89c82435409713ee983311e83cbfd78319c5e2f1d5475d733537"
+        },
+        {
+          "page": 91,
+          "anchor": "（3）杓状软骨 arytenoid cartilage　位于环状软骨板上方，左右各一，呈三棱锥体形，尖朝上，底朝下，底与环状软骨板上缘构成环杓关节。杓状软骨底向前伸出的突起称为声带突，有声韧带附着；向",
+          "paragraphHash": "23016ce0e79b9b2ae0f027ecf5a8ab8c1f8cd985b9906f8be8b5bb61307d4d58"
+        }
+      ],
+      "qa": "E arytenoid is paired. A cricoid, B epiglottic, C thyroid unpaired, D tracheal cartilage is not a laryngeal cartilage. Do not imply arytenoids are the only paired cartilage outside the stated options or narrow source classification."
+    }
+  }
+}

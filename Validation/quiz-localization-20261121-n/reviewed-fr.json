@@ -1,0 +1,114 @@
+{
+  "205": {
+    "prompt": "D’après la 6e édition chinoise du manuel, où s’ouvre le conduit parotidien ?",
+    "options": [
+      "Sur la gencive du côté palatin de la deuxième molaire maxillaire",
+      "Sur la gencive du côté vestibulaire de la première molaire maxillaire",
+      "Sur la muqueuse de la joue en regard de la deuxième molaire maxillaire",
+      "Sur la muqueuse de la joue en regard de la première molaire maxillaire",
+      "Aucune des réponses ci-dessus"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 74–75 de l’édition électronique, ISBN 9787524700302) : Le conduit parotidien chemine à la surface du muscle masséter. Au bord antérieur du masséter, il se dirige vers l’intérieur, traverse le muscle buccinateur et s’ouvre dans la muqueuse de la joue en regard de la deuxième molaire maxillaire, et non dans la gencive.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/chirurgie-maxillo-faciale-et-stomatologie/enseignement/stomatologie1/site/html/1_3.html"
+    ]
+  },
+  "211": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles sont les divisions de l’estomac ?",
+    "options": [
+      "Partie cardiale, fundus, corps et grande courbure",
+      "Partie cardiale, fundus, corps et petite courbure",
+      "Partie cardiale, fundus, corps et partie pylorique",
+      "Partie cardiale, fundus, corps et antre pylorique",
+      "Partie pylorique, fundus, corps et grande courbure"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 77 de l’édition électronique, ISBN 9787524700302) : L’estomac comprend la partie cardiale, le fundus, le corps et la partie pylorique. Les grande et petite courbures sont des bords ; l’antre pylorique est une subdivision de la partie pylorique.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "225": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel cartilage constitue le seul anneau complet de la charpente cartilagineuse du larynx ?",
+    "options": [
+      "Cartilage épiglottique",
+      "Cartilage thyroïde",
+      "Cartilage aryténoïde",
+      "Cartilage cricoïde",
+      "Cartilage corniculé"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 90 de l’édition électronique, ISBN 9787524700302) : Le cartilage cricoïde forme le seul anneau cartilagineux complet du larynx. Sa partie antérieure, basse et étroite, forme l’arc ; la partie postérieure, haute et large, forme la lame du cricoïde.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "264": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle structure est directement au contact de la base de la prostate ?",
+    "options": [
+      "Diaphragme urogénital",
+      "Paroi postérieure du rectum",
+      "Bord latéral de la vésicule séminale",
+      "Apex de la vessie",
+      "Col de la vessie"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 106 de l’édition électronique, ISBN 9787524700302) : L’extrémité supérieure et large de la prostate en constitue la base et jouxte le col de la vessie. Son extrémité inférieure et pointue avoisine le diaphragme urogénital. C’est la face postérieure du corps de la prostate qui jouxte le rectum.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie7/site/html/2.html"
+    ]
+  },
+  "277": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures délimitent l’isthme du gosier ?",
+    "options": [
+      "Luette",
+      "Tonsille palatine",
+      "Arcs palatoglosses droit et gauche",
+      "Racine de la langue",
+      "Arcs palatopharyngiens droit et gauche"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 72 et 75 de l’édition électronique, ISBN 9787524700302) : La luette, les deux arcs palatoglosses et la racine de la langue délimitent l’isthme du gosier. La tonsille palatine occupe la fosse tonsillaire, entre l’arc palatoglosse et l’arc palatopharyngien, et ne fait pas partie des limites de l’isthme.",
+    "references": [
+      "https://pepite-depot.univ-lille.fr/LIBRE/Th_Chirdent/2017/2017LIL2C058.pdf"
+    ]
+  },
+  "279": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures délimitent l’isthme du gosier ou se trouvent dans la fosse tonsillaire de la paroi latérale de l’oropharynx ?",
+    "options": [
+      "Luette",
+      "Arc palatoglosse",
+      "Récessus pharyngien",
+      "Tonsille palatine",
+      "Récessus piriforme"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 72 et 75 de l’édition électronique, ISBN 9787524700302) : En allant de la cavité orale vers l’arrière, la luette et l’arc palatoglosse sont visibles au niveau de l’isthme du gosier. La tonsille palatine occupe la fosse tonsillaire de la paroi latérale de l’oropharynx. Le récessus piriforme se trouve dans le laryngopharynx et le récessus pharyngien dans le nasopharynx ; ils ne se trouvent ni dans l’isthme ni dans la fosse tonsillaire.",
+    "references": [
+      "https://pepite-depot.univ-lille.fr/LIBRE/Th_Chirdent/2017/2017LIL2C058.pdf"
+    ]
+  }
+}

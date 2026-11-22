@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:521",
+    "effectiveContentHash": "601fddf39231f80f57fd2ad407fc101a3e6fb3706ef4f93dc69969dee51f90d1",
+    "level": 1,
+    "reason": "固定位置直接再认咽隐窝名称。",
+    "confidence": "high",
+    "basis": "B；咽鼓管圆枕后方、咽后壁间纵行深窝，非喉咽或鼻腔隐窝。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:729",
+    "effectiveContentHash": "d76be215d673cbc8401d5aa4f9022840d2ef6949eb3c0b2c783774d0c00fb994",
+    "level": 2,
+    "reason": "按教材的食管边界、形态和胸段走行分别排除管径一致、口咽续接和全程走于胸主动脉左侧。",
+    "confidence": "high",
+    "basis": "AD；食管胸段在第9胸椎体平面斜跨至主动脉左侧，避免把局部关系当全程。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:749",
+    "effectiveContentHash": "195c6c4e0cd114e1481c90e126b0bceb900f6fb9f39cd31f58ff53176d687d0b",
+    "level": 2,
+    "reason": "按被腹膜覆盖范围区分三种关系，每类配一个已学实例。",
+    "confidence": "high",
+    "basis": "教材本版明确内位、间位及外位；胃、肝、肾分别可用，无须借助歌诀或猜新器官。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:904",
+    "effectiveContentHash": "e1ef26942c693611e0c57d2bfb78d279c8e6f2e27f4a25866bb9bd45d58440b2",
+    "level": 1,
+    "reason": "直接复述咽峡的分界及三个围成结构；无实际形态题。",
+    "confidence": "medium",
+    "basis": "腭垂、左右腭舌弓、舌根。建议将“分界线”改为“口腔通向口咽的开口/两者分界处”，围成结构及答案路径不改。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:522",
+    "effectiveContentHash": "f04d21701386f7b22cbcd1d606a24783ef06bb8e90612581aaee5b38431b8ef1",
+    "level": 3,
+    "reason": "根据胃后壁与网膜囊毗邻推断穿孔后最初进入的空间；需区别首先与以后可能扩散。",
+    "confidence": "medium",
+    "basis": "B，本版典型相邻区域；题内有“最可能”，模型已限定朝向网膜囊的部位。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:730",
+    "effectiveContentHash": "5e1f968d1036c3988c29b7e113f4d243bea80b7e52ef2be1add8accb0ab30576",
+    "level": 2,
+    "reason": "在肛管结构与分界中区分齿状线和肛梳，并按本版识别痔界及静脉丛。",
+    "confidence": "medium",
+    "basis": "BCE；上续直肠、各肛瓣和肛柱下端连线为齿状线。依教材简化表述，不外推全部组织学过渡。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:836",
+    "effectiveContentHash": "82e8368a27e84f0b48f86ea372df23611b7fdb9bb86b915b1cb4a179c27d1d4b",
+    "level": 4,
+    "reason": "分别由胰头邻接胆总管与十二指肠推出梗阻性黄疸和肠腔梗阻；两条独立机制都必须回答。",
+    "confidence": "medium",
+    "basis": "模型分明两条受阻路径，任何单一机制均不能完成；并非必然双症状。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:905",
+    "effectiveContentHash": "1ab41b521d4cdd04ddfa208548d7a5ef21dd8c1aa58531c300fbdc0da24f57d8",
+    "level": 1,
+    "reason": "直接复述大乳头的典型位置、形态与开口关系。",
+    "confidence": "medium",
+    "basis": "降部后内侧壁纵襞下端；按本版通常共同开口，不外推排除胆胰开口变异。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:524",
+    "effectiveContentHash": "828e178c8da3b54079287b82ac33b183251e1abaa65db72904518108cc38fe1e",
+    "level": 3,
+    "reason": "把夹角变小映射到位于两动脉之间的肠段，依前后关系推哪处受压。",
+    "confidence": "medium",
+    "basis": "C，水平部；腹主动脉在后，肠系膜上动脉跨前。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:742",
+    "effectiveContentHash": "e7af490dc32c2bffea3be92ed8a37d61d42a1160d78b2d196b56a64beb4398df",
+    "level": 2,
+    "reason": "核对肝分面、左右叶和H形沟装备的成组关系，区分左右及前后互换的干扰项。",
+    "confidence": "high",
+    "basis": "AB；左纵沟前肝圆、后静脉韧带；右纵沟后下腔静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:908",
+    "effectiveContentHash": "511f30d88845f8b0f046fd7d1d0ee4b3b567b28d4bae9e6d6f32cd0bb5945f35",
+    "level": 2,
+    "reason": "答全需按膈面、脏面及其H形沟和腹区组织一组熟悉空间关系，非新式图位推导。",
+    "confidence": "medium",
+    "basis": "模型给出具体范围，歌诀所附肝下界数值不是题干明确必答项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:906",
+    "effectiveContentHash": "431964cc7b4e14f8f6295be74d8f4f16ce98112e2494f496d678c0d86f7c003c",
+    "level": 1,
+    "reason": "直接复述固定体表标志的名称与定义。",
+    "confidence": "high",
+    "basis": "脐至右髂前上棘中、外三分之一交界；指通常根部投影。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:525",
+    "effectiveContentHash": "b6c484dc6378201ec6d7a4b025e98a6969f395b7fb04fefb4eb0de86eedd89ba",
+    "level": 1,
+    "reason": "由已给结构部位与半月形直接再认直肠横襞。",
+    "confidence": "high",
+    "basis": "B；襞数及最大襞位点为解释附加信息。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:743",
+    "effectiveContentHash": "0a178672131cbdd5dda5c279a0e7f4f9947ab83baa91da5e61add6ba91525b1f",
+    "level": 2,
+    "reason": "按给定结构选择肝外胆道成员，区分虽与之汇合却不属于胆道的胰管。",
+    "confidence": "high",
+    "basis": "ABDE；胆囊管未列入选项，不构成遗漏键。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:909",
+    "effectiveContentHash": "6051ac2f09be8c2b5731f07bc6fcc36a66b2f37ea68dac12338f815f0e22baa4",
+    "level": 2,
+    "reason": "按肝生成、胆囊储存/排出与胆管入肠通路的标准关系作答，不需根据新阻塞点推断。",
+    "confidence": "medium",
+    "basis": "模型提供典型路径；有需要可补“未入胆囊的胆汁可经肝总管入胆总管”，不把胆囊储存视为所有胆汁必经。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:907",
+    "effectiveContentHash": "d49cf3c351ab58f76f2270e92f6b12ed0064f165c7db640a27682826dcddf938",
+    "level": 1,
+    "reason": "直接给肝门定义性的所在与通行清单。",
+    "confidence": "high",
+    "basis": "脏面横沟；不包含肝静脉，解析为通行结构联想提示。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:530",
+    "effectiveContentHash": "e9aea1d42d632ba41c6f7c72162c0e289290ba7ae358199f0d92cb83b69ec5ce",
+    "level": 1,
+    "reason": "直接回忆舌下腺小管通常开口于舌下襞。",
+    "confidence": "high",
+    "basis": "A；大管可能开口于舌下阜，但不纳入小管题。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:834",
+    "effectiveContentHash": "03a7989386e06c78f46bf6df2257eba19629053c8c1a2b6c449244bcd8ed4231",
+    "level": 1,
+    "reason": "题干限定本版列举结构，直接回忆男前列腺、女子宫和阴道，不需模拟指诊。",
+    "confidence": "high",
+    "basis": "BCD；不推断其他结构在所有情形均不可触及。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:913",
+    "effectiveContentHash": "17fa8ad0e3fc0a9235a415772583de364736933bcfa8f52fc54536870062c177",
+    "level": 1,
+    "reason": "按既有教材条目列出腹膜反折形成的结构，各自已知实例可复述；不要求识别图像。",
+    "confidence": "high",
+    "basis": "网膜、系膜、韧带、陷凹；解释的图和歌诀不是作答必需。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:911",
+    "effectiveContentHash": "a98f129feaf3496e5da736d492038f0f64b87adfb4f40f47338f495db9ce46de",
+    "level": 1,
+    "reason": "直接复述小网膜定义的两个端点、双层腹膜及两部分。",
+    "confidence": "high",
+    "basis": "肝胃与肝十二指肠韧带，答题边界明确。"
+  }
+]

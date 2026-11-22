@@ -1,0 +1,20 @@
+pages 128 recognized with correct page marker 127 unreadable 0 seconds 15.217391967773438
+Examples of differing markers [["Page 17", "117"]]
+       15.96 real         6.49 user         2.59 sys
+           488685568  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1122603  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   2  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               46348  involuntary context switches
+        110785295963  instructions retired
+         36023986028  cycles elapsed
+           462636112  peak memory footprint

@@ -1,0 +1,114 @@
+[
+  {
+    "explanation": "十二指肠约25 cm，呈C形包绕胰头，分为上、降、水平、升四部；上部近幽门的一段为十二指肠球。教材将降部和水平部列作腹膜外位，不能说全长都有系膜。",
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "difficulty": 3,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 2",
+    "localID": 271,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "kind": "多选",
+    "medicallyReviewed": true,
+    "options": [
+      "长约25cm",
+      "呈“C”形包绕胰头",
+      "分为上部、降部、水平部、升部",
+      "上部近幽门的一段称为十二指肠球",
+      "全长均有系膜连于腹后壁"
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "knowledge": "十二指肠",
+    "answer": 0,
+    "prompt": "下列关于十二指肠的描述，正确的有（　）"
+  },
+  {
+    "explanation": "回肠经回盲口通盲肠；阑尾开口于盲肠，盲肠上续升结肠。空肠和降结肠不与盲肠直接相通。",
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "difficulty": 3,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 3",
+    "localID": 272,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "kind": "多选",
+    "medicallyReviewed": true,
+    "options": [
+      "空肠",
+      "回肠",
+      "阑尾",
+      "升结肠",
+      "降结肠"
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "knowledge": "盲肠",
+    "answer": 1,
+    "prompt": "与盲肠直接连通的有( )"
+  },
+  {
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "answer": 0,
+    "kind": "多选",
+    "prompt": "消化管壁的构造一般包括( )",
+    "difficulty": 3,
+    "chapter": "第二章 消化系统",
+    "localID": 276,
+    "knowledge": "消化管壁",
+    "medicallyReviewed": true,
+    "developmentOnly": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "explanation": "消化管壁由内向外通常分为黏膜、黏膜下层、肌层和外膜。黏膜皱襞不是独立的层。",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 7",
+    "options": [
+      "黏膜",
+      "黏膜皱襞",
+      "黏膜下层",
+      "肌层",
+      "外膜"
+    ]
+  },
+  {
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "answer": 0,
+    "kind": "多选",
+    "prompt": "大肠的分部是( )",
+    "difficulty": 3,
+    "chapter": "第二章 消化系统",
+    "localID": 278,
+    "knowledge": "大肠",
+    "medicallyReviewed": true,
+    "developmentOnly": true,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "explanation": "大肠分为盲肠、阑尾、结肠、直肠和肛管五部分，因此五项均选。",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 9",
+    "options": [
+      "结肠",
+      "盲肠",
+      "阑尾",
+      "直肠",
+      "肛管"
+    ]
+  }
+]

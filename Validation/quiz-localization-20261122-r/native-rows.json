@@ -1,0 +1,152 @@
+[
+  {
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "三项外形标志均见于盲肠和结肠，并非见于整个大肠。",
+    "kind": "单选",
+    "knowledge": "结肠",
+    "localID": 197,
+    "medicallyReviewed": true,
+    "options": [
+      "大肠全长",
+      "直肠",
+      "阑尾",
+      "回肠",
+      "结肠和盲肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "结肠带、结肠袋、肠脂垂存在于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 8",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "第一狭窄位于咽与食管相续处，平第6颈椎体下缘，距中切牙约15 cm。",
+    "kind": "单选",
+    "knowledge": "食管",
+    "localID": 199,
+    "medicallyReviewed": true,
+    "options": [
+      "5cm",
+      "8cm",
+      "12cm",
+      "15cm",
+      "18cm"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "食管的第一处狭窄距中切牙( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 10",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "从口腔到十二指肠为上消化道，空肠到肛门为下消化道。十二指肠属于小肠，却不属于下消化道。",
+    "kind": "单选",
+    "knowledge": "下消化道",
+    "localID": 202,
+    "medicallyReviewed": true,
+    "options": [
+      "十二指肠",
+      "空肠",
+      "回肠",
+      "盲肠",
+      "结肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不属于下消化道的器官是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 13",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "difficulty": 2,
+    "explanation": "肝上界在右锁骨中线处平第5肋；在左锁骨中线处平第5肋间隙，不能混同。",
+    "kind": "单选",
+    "knowledge": "肝",
+    "localID": 209,
+    "medicallyReviewed": true,
+    "options": [
+      "第4肋间隙",
+      "第5肋间隙",
+      "第4肋",
+      "第5肋",
+      "第6肋"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肝的上界在右锁骨中线平( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 20",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "喉室是喉中间腔向两侧突出的隐窝，位于同侧前庭襞与声襞之间。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 226,
+    "medicallyReviewed": true,
+    "options": [
+      "两前庭襞之间",
+      "两声襞之间",
+      "喉前庭内",
+      "声门下腔内",
+      "前庭襞与声襞之间,喉中间腔外侧部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉室位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 37",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "difficulty": 3,
+    "explanation": "纵隔位于两侧纵隔胸膜之间；下界是膈，肺不属于纵隔内容。",
+    "kind": "单选",
+    "knowledge": "纵隔",
+    "localID": 230,
+    "medicallyReviewed": true,
+    "options": [
+      "位于腹膜腔内",
+      "下界是腹内筋膜",
+      "容纳心、肺",
+      "两侧界是纵隔胸膜",
+      "两侧界是胸内筋膜"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "对纵隔的描述,哪项正确 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 41",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

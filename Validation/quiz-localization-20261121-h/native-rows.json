@@ -1,0 +1,102 @@
+[
+  {
+    "kind": "单选",
+    "prompt": "子宫峡是( )",
+    "medicallyReviewed": true,
+    "answer": 1,
+    "knowledge": "子宫",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "子宫底与子宫体的连接处",
+      "子宫体与子宫颈的连接处",
+      "子宫颈与阴道的连接处",
+      "子宫颈阴道上部与阴道部连接处",
+      "女性节育手术的常用结扎部位"
+    ],
+    "developmentOnly": true,
+    "answerIndices": [
+      1
+    ],
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 62",
+    "chapter": "第五章 生殖系统",
+    "difficulty": 2,
+    "localID": 251,
+    "explanation": "子宫峡为子宫体、颈连接部的较狭细部分，区别于输卵管峡。"
+  },
+  {
+    "kind": "单选",
+    "prompt": "维持子宫正常位置,防止子宫颈向下脱垂的主要韧带( )",
+    "medicallyReviewed": true,
+    "answer": 2,
+    "knowledge": "子宫",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "子宫阔韧带",
+      "子宫骶韧带",
+      "子宫主韧带",
+      "子宫圆韧带",
+      "以上全是"
+    ],
+    "developmentOnly": true,
+    "answerIndices": [
+      2
+    ],
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 65",
+    "chapter": "第五章 生殖系统",
+    "difficulty": 2,
+    "localID": 254,
+    "explanation": "子宫主韧带固定子宫颈、防止向下脱垂。"
+  },
+  {
+    "answerIndices": [
+      4
+    ],
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "explanation": "子宫位于膀胱与直肠之间，后方邻直肠。",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "difficulty": 1,
+    "prompt": "子宫后面邻( )",
+    "developmentOnly": true,
+    "answer": 4,
+    "knowledge": "子宫",
+    "chapter": "第五章 生殖系统",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 68",
+    "medicallyReviewed": true,
+    "localID": 257,
+    "kind": "单选",
+    "options": [
+      "骶骨",
+      "阴道",
+      "乙状结肠",
+      "卵巢",
+      "直肠"
+    ]
+  },
+  {
+    "answerIndices": [
+      0
+    ],
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "explanation": "子宫圆韧带主要维持前倾；骶韧带主要协同维持前屈。",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "difficulty": 2,
+    "prompt": "维持子宫前倾的主要韧带是( )",
+    "developmentOnly": true,
+    "answer": 0,
+    "knowledge": "子宫",
+    "chapter": "第五章 生殖系统",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 70",
+    "medicallyReviewed": true,
+    "localID": 259,
+    "kind": "单选",
+    "options": [
+      "子宫圆韧带",
+      "子宫阔韧带",
+      "子宫主韧带",
+      "子宫骶韧带",
+      "卵巢悬韧带"
+    ]
+  }
+]

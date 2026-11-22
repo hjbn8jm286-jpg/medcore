@@ -1,0 +1,919 @@
+{
+  "items": [
+    {
+      "editionID": "9787524703235",
+      "language": "en",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "The same disease may present with different patterns because the time of onset, region, disease stage or type, or the patient’s constitution differs. Treatment therefore differs.",
+        "explanation": "The disease is the same, but the patterns and methods of treatment differ. Conversely, in treating different diseases alike, the disease names differ but the pathogenesis and patterns are similar.",
+        "options": [],
+        "prompt": "Different treatments for the same disease",
+        "references": [
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "en",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "As different diseases evolve, they can develop broadly similar pathogenesis and present with broadly similar patterns. The same treatment methods and medicinal formulas are therefore used.",
+        "explanation": "What matters is whether the current pathogenesis and patterns are broadly similar, not whether the diseases have the same name. Conversely, the same disease can present with different patterns at different stages or in different people, making treatment differ.",
+        "options": [],
+        "prompt": "Same treatment for different diseases",
+        "references": [
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "fr",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "Une même maladie peut se manifester par des syndromes différents selon le moment de survenue, la région, le stade ou le type de la maladie, ou encore la constitution du patient. Le traitement diffère en conséquence.",
+        "explanation": "La maladie est la même, mais le syndrome et la méthode thérapeutique diffèrent. À l’inverse, des maladies de noms différents peuvent recevoir le même traitement si les mécanismes pathogéniques et les syndromes sont proches.",
+        "options": [],
+        "prompt": "Une même maladie, des traitements différents",
+        "references": [
+          "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers10-12/010049941.pdf",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "fr",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "Des maladies différentes peuvent, au cours de leur évolution, présenter des mécanismes pathogéniques et des syndromes globalement similaires. On emploie alors les mêmes méthodes thérapeutiques et les mêmes formules médicinales.",
+        "explanation": "Le critère est la similitude des mécanismes pathogéniques et des syndromes au moment considéré, et non celle des noms des maladies. À l’inverse, une même maladie peut présenter des syndromes différents selon le stade ou la personne, ce qui conduit à des traitements différents.",
+        "options": [],
+        "prompt": "Des maladies différentes, un même traitement",
+        "references": [
+          "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers10-12/010049941.pdf",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "ja",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "同じ病気でも、発症時期や地域、病期や病型、患者の体質などの違いによって現れる証（しょう）が異なるため、治法も異なる。",
+        "explanation": "病気は同じでも証が異なり、治法も異なる。これに対し、異病同治では病名は異なるが、病機と証が近い。",
+        "options": [],
+        "prompt": "同病異治",
+        "references": [
+          "https://www.pharm.or.jp/words/post-60.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "ja",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "異なる病気でも、その経過のなかで病機が概ね共通し、同様の証（しょう）を呈する場合には、同じ治法と方薬を用いる。",
+        "explanation": "判断の基準は、その時点の病機と証が概ね共通しているかどうかであり、病名が同じかどうかではない。対して同病異治では、同じ病気でも、病期や患者によって異なる証を呈するため、治療も異なる。",
+        "options": [],
+        "prompt": "異病同治",
+        "references": [
+          "https://www.pharm.or.jp/words/post-60.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "zh-Hant",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "同一種疾病，因發病時間、地域、病程階段或疾病類型，以及患者體質等有所不同，可呈現不同的證候，因此採取不同的治法。",
+        "explanation": "關鍵是疾病相同、證候不同、治法也不同。相對地，異病同治的病名不同，但病機與證候相近。",
+        "options": [],
+        "prompt": "同病異治",
+        "references": [
+          "https://build.fhir.org/ig/nricmig/Nricm_TWCMIG/ValueSet-twcm-therapeuticprinciples.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "zh-Hant",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "不同疾病在發展變化過程中，可能出現大致相同的病機，呈現大致相同的證候，因此可採用相同的治法與方藥。",
+        "explanation": "判斷的關鍵是當下的病機與證候是否大致相同，而不是病名是否相同。相對地，同病異治是同一種疾病在不同階段或不同個體呈現不同的證候，因此治療不同。",
+        "options": [],
+        "prompt": "異病同治",
+        "references": [
+          "https://build.fhir.org/ig/nricmig/Nricm_TWCMIG/ValueSet-twcm-therapeuticprinciples.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: العمود الكلوي امتداد من القشرة الكلوية بين الأهرام الكلوية. أمّا الجيب الكلوي فيحتوي على الكؤوس الصغرى والكبرى والحويضة والأوعية الكلوية والنسيج الشحمي.",
+        "options": [
+          "الكأس الكلوية الصغرى",
+          "الكأس الكلوية الكبرى",
+          "الحويضة الكلوية",
+          "العمود الكلوي",
+          "النسيج الشحمي"
+        ],
+        "prompt": "أيٌّ مما يأتي لا يوجد داخل الجيب الكلوي؟",
+        "references": [
+          "https://arab-ency.com.sy/details/15455",
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: أغلفة الكلية من الداخل إلى الخارج هي المحفظة الليفية، ثم المحفظة الشحمية، ثم اللفافة الكلوية.",
+        "options": [
+          "اللفافة الكلوية، المحفظة الليفية، المحفظة الشحمية",
+          "المحفظة الليفية، المحفظة الشحمية، اللفافة الكلوية",
+          "اللفافة الكلوية، المحفظة الشحمية، المحفظة الليفية",
+          "المحفظة الشحمية، المحفظة الليفية، اللفافة الكلوية",
+          "المحفظة الشحمية، اللفافة الكلوية، المحفظة الليفية"
+        ],
+        "prompt": "ما ترتيب أغلفة الكلية من الداخل إلى الخارج؟",
+        "references": [
+          "https://arab-ency.com.sy/details/4873",
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: مثلث المثانة منطقة على السطح الداخلي لقاعها. تحدّه ثلاث فوهات: فوهتا الحالبين والفوهة الداخلية للإحليل. وتمتد الطية بين الحالبين على الحافة الواصلة بين فوهتيهما. ذكر فوهة الإحليل وحدها لا يكفي لتحديد حدود المثلث.",
+        "options": [
+          "بين الفوهة الداخلية للإحليل وقاع المثانة",
+          "بين الطية بين الحالبين وقمة المثانة",
+          "بين الفوهة الداخلية للإحليل وقمة المثانة",
+          "بين الفوهة الداخلية للإحليل وفوهتي الحالبين",
+          "في المنطقة المثلثة المحيطة بالفوهة الداخلية للإحليل"
+        ],
+        "prompt": "أين يقع مثلث المثانة؟",
+        "references": [
+          "https://spu.edu.sy/downloads/files/1535982315_Pelvic%20Pain.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 99: يذكر الكتاب الحويضة الكلوية، لا الحالب، ضمن التراكيب التي تمرّ عبر نقير الكلية، ويصف استمرار الحويضة في الحالب بعد خروجها من النقير. لذا فالإجابة المقصودة في هذه الطبعة هي الحالب.",
+        "options": [
+          "الحالب",
+          "الشريان الكلوي",
+          "الوريد الكلوي",
+          "الأعصاب",
+          "الأوعية اللمفية"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: أيٌّ من التراكيب الآتية لا يمرّ عبر نقير الكلية؟",
+        "references": [
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf",
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 102 من النسخة الإلكترونية: عند مدخل الحوض الصغير، يعبر الحالب الأوعية الحرقفية؛ ويسمّي الكتاب هذا الموضع التضيّق الأوسط. أمّا عبور جدار المثانة فيوافق التضيّق السفلي في تقسيمه.",
+        "options": [
+          "عند عبوره الأوعية الحرقفية",
+          "عند تقاطعه مع الأبهر البطني",
+          "عند تقاطعه مع الأسهر (عند الذكور)",
+          "حيث يعبر جدار المثانة عبورًا مائلًا",
+          "عند تقاطعه مع الشريان الرحمي (عند الإناث)"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: أين يقع التضيّق الثاني للحالب؟",
+        "references": [
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf",
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 101: يمرّ الحالب الأيسر أمام النهاية البعيدة للشريان الحرقفي المشترك الأيسر في الوصف الوارد في الكتاب. ويقابل ذلك مرور الحالب الأيمن أمام منشأ الشريان الحرقفي الخارجي الأيمن.",
+        "options": [
+          "خلف النهاية البعيدة للشريان الحرقفي المشترك الأيسر",
+          "عند منشأ الشريان الحرقفي الخارجي الأيسر",
+          "عند منشأ الشريان الحرقفي الداخلي الأيسر",
+          "أمام النهاية البعيدة للشريان الحرقفي المشترك الأيسر",
+          "أمام النهاية البعيدة للشريان الحرقفي الداخلي الأيسر"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: عند مدخل الحوض الصغير، أين يمرّ الحالب الأيسر؟",
+        "references": [
+          "https://bu.edu.eg/portal/uploads/discussed_thesis/10794095/10794095_A.pdf",
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 99: يذكر الكتاب أن السويقة الكلوية اليمنى أقصر من اليسرى، لا أطول. ويُقصد بالسويقة هنا حزمة التراكيب المارّة عبر نقير الكلية، التي يحيط بها نسيج ضام.",
+        "options": [
+          "هي عضو مصمت يشبه حبة الفول في شكله",
+          "التقعّر في الحافة الإنسية للكلية هو نقيرها",
+          "نقير الكلية موضع مرور الأوعية الدموية الكلوية والأوعية اللمفية والأعصاب والحويضة الكلوية",
+          "السويقة الكلوية اليمنى أطول من اليسرى",
+          "تُحاط التراكيب المارّة عبر نقير الكلية بنسيج ضام، وتشكّل معًا السويقة الكلوية"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: أيٌّ من العبارات الآتية عن شكل الكلية وبنيتها الظاهرة غير صحيحة؟",
+        "references": [
+          "https://wd.fmpm.uca.ma/biblio/theses/annee-htm/FT/2021/these28-21.pdf",
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Parmi les structures qui franchissent le hile, le manuel nomme les vaisseaux rénaux, les nerfs, les vaisseaux lymphatiques et le pelvis rénal. Il décrit ce dernier comme se rétrécissant après le hile et se poursuivant par l’uretère. La réponse attendue distingue donc le pelvis rénal (bassinet) de l’uretère, suivant la description de cette édition.",
+        "options": [
+          "Uretère",
+          "Artère rénale",
+          "Veine rénale",
+          "Nerfs",
+          "Vaisseaux lymphatiques"
+        ],
+        "prompt": "D’après la 6e édition du manuel, laquelle de ces structures ne passe pas par le hile du rein ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pelvis+r%C3%A9nal"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Le sinus rénal contient notamment les calices mineurs et majeurs, le pelvis rénal, des vaisseaux rénaux et du tissu adipeux. Les colonnes rénales sont des prolongements du cortex entre les pyramides, et non des éléments du contenu du sinus.",
+        "options": [
+          "Calice rénal mineur",
+          "Calice rénal majeur",
+          "Pelvis rénal",
+          "Colonne rénale",
+          "Tissu adipeux"
+        ],
+        "prompt": "Laquelle de ces structures ne se trouve pas dans le sinus rénal ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 100 de la version électronique). La capsule fibreuse est directement appliquée à la surface du rein. Elle est entourée par la capsule adipeuse, elle-même située en dedans du fascia rénal.",
+        "options": [
+          "Fascia rénal, capsule fibreuse, capsule adipeuse",
+          "Capsule fibreuse, capsule adipeuse, fascia rénal",
+          "Fascia rénal, capsule adipeuse, capsule fibreuse",
+          "Capsule adipeuse, capsule fibreuse, fascia rénal",
+          "Capsule adipeuse, fascia rénal, capsule fibreuse"
+        ],
+        "prompt": "Dans quel ordre se succèdent les enveloppes du rein, de la plus profonde à la plus superficielle ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=capsule+adipeuse+p%C3%A9rir%C3%A9nale"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 102 de la version électronique). Le manuel situe le rétrécissement moyen au croisement des vaisseaux iliaques, à l’entrée du petit bassin. Il situe le rétrécissement inférieur dans la paroi vésicale.",
+        "options": [
+          "Au croisement des vaisseaux iliaques",
+          "Au croisement de l’aorte abdominale",
+          "Au croisement du conduit déférent (chez l’homme)",
+          "Lors de son passage oblique à travers la paroi vésicale",
+          "Au croisement de l’artère utérine (chez la femme)"
+        ],
+        "prompt": "Dans le découpage anatomique de la 6e édition du manuel, où se trouve le deuxième rétrécissement de l’uretère ?",
+        "references": [
+          "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf",
+          "https://www.urofrance.org/wp-content/uploads/2023/06/Tumeurs-urotheliales.pdf",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8096766/"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 103). Le trigone est une région de la face interne du fond de la vessie. Ses trois sommets sont les deux orifices urétéraux et l’orifice interne de l’urètre. Le pli interurétérique relie les deux orifices urétéraux. L’orifice interne de l’urètre, à lui seul, ne suffit pas à définir les limites du trigone.",
+        "options": [
+          "Entre l’orifice interne de l’urètre et le fond de la vessie",
+          "Entre le pli interurétérique et l’apex de la vessie",
+          "Entre l’orifice interne de l’urètre et l’apex de la vessie",
+          "Entre l’orifice interne de l’urètre et les deux orifices urétéraux",
+          "Dans la zone triangulaire qui entoure l’orifice interne de l’urètre"
+        ],
+        "prompt": "Où se situe le trigone vésical ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=trigone+v%C3%A9sical",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pli+interur%C3%A9t%C3%A9rique"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 101). Dans la description du manuel, l’uretère gauche passe en avant de la portion terminale de l’artère iliaque commune gauche. À droite, le manuel le fait passer en avant de l’origine de l’artère iliaque externe droite.",
+        "options": [
+          "En arrière de la portion terminale de l’artère iliaque commune gauche",
+          "En croisant l’origine de l’artère iliaque externe gauche",
+          "En croisant l’origine de l’artère iliaque interne gauche",
+          "En avant de la portion terminale de l’artère iliaque commune gauche",
+          "En avant de la portion terminale de l’artère iliaque interne gauche"
+        ],
+        "prompt": "D’après la 6e édition du manuel, à l’entrée du petit bassin, où passe l’uretère gauche ?",
+        "references": [
+          "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Le manuel décrit le pédicule rénal droit comme plus court que le gauche. Dans ce contexte, le pédicule désigne l’ensemble des structures qui franchissent le hile, réunies dans une enveloppe conjonctive ; il ne désigne pas une artère ou une veine prise isolément.",
+        "options": [
+          "C’est un organe plein, en forme de fève",
+          "L’échancrure du bord médial correspond au hile du rein",
+          "Le hile du rein livre passage aux vaisseaux sanguins rénaux, aux vaisseaux lymphatiques, aux nerfs et au pelvis rénal",
+          "Le pédicule rénal droit est plus long que le gauche",
+          "Les structures qui franchissent le hile du rein sont engainées dans du tissu conjonctif et constituent ensemble le pédicule rénal"
+        ],
+        "prompt": "D’après la 6e édition du manuel, laquelle de ces affirmations sur la morphologie du rein est fausse ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): Am Nierenhilus treten Nierenarterie, Nierenvene, Lymphgefäße, Nerven und Nierenbecken ein oder aus. Das Nierenbecken verjüngt sich nach dem Austritt aus dem Hilus und geht in den Harnleiter über.",
+        "options": [
+          "Harnleiter",
+          "Nierenarterie",
+          "Nierenvene",
+          "Nerven",
+          "Lymphgefäße"
+        ],
+        "prompt": "Welche der folgenden Strukturen zieht nach der Darstellung in der 6. Ausgabe des Lehrbuchs nicht durch den Nierenhilus?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+          "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): Zum Inhalt des Nierensinus gehören unter anderem die kleinen und großen Nierenkelche, das Nierenbecken, Nierengefäße und Fettgewebe. Die Nierensäulen sind dagegen Fortsätze der Nierenrinde zwischen den Nierenpyramiden.",
+        "options": [
+          "Kleiner Nierenkelch",
+          "Großer Nierenkelch",
+          "Nierenbecken",
+          "Nierensäule",
+          "Fettgewebe"
+        ],
+        "prompt": "Welche der folgenden Strukturen gehört nicht zum Inhalt des Nierensinus?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+          "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 100, ISBN 9787524700302): Von innen nach außen folgen aufeinander die Faserkapsel der Niere, die perirenale Fettkapsel und die Nierenfaszie (Fascia renalis).",
+        "options": [
+          "Nierenfaszie, Faserkapsel, Fettkapsel",
+          "Faserkapsel, Fettkapsel, Nierenfaszie",
+          "Nierenfaszie, Fettkapsel, Faserkapsel",
+          "Fettkapsel, Faserkapsel, Nierenfaszie",
+          "Fettkapsel, Nierenfaszie, Faserkapsel"
+        ],
+        "prompt": "In welcher Reihenfolge liegen die Nierenhüllen von innen nach außen?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (elektronische Seite 102, ISBN 9787524700302): Die zweite Engstelle liegt am Eingang zum kleinen Becken, wo der Harnleiter die Iliakalgefäße kreuzt. Die dritte Engstelle liegt dagegen innerhalb der Harnblasenwand.",
+        "options": [
+          "An der Kreuzung mit den Iliakalgefäßen",
+          "An der Kreuzung mit der Bauchaorta",
+          "An der Kreuzung mit dem Samenleiter (beim Mann)",
+          "Am schrägen Durchtritt durch die Harnblasenwand",
+          "An der Kreuzung mit der Gebärmutterarterie (bei der Frau)"
+        ],
+        "prompt": "Wo liegt nach der Einteilung in der 6. Ausgabe des Lehrbuchs die zweite Engstelle des Harnleiters?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 103, ISBN 9787524700302): Auf der Innenseite des Blasengrundes bilden die beiden Harnleitermündungen und die innere Harnröhrenöffnung die drei Eckpunkte des Harnblasendreiecks. Die innere Harnröhrenöffnung allein reicht nicht aus, um seine Grenzen zu bestimmen.",
+        "options": [
+          "Zwischen der inneren Harnröhrenöffnung und dem Blasengrund",
+          "Zwischen der Plica interureterica und der Blasenspitze",
+          "Zwischen der inneren Harnröhrenöffnung und der Blasenspitze",
+          "Zwischen der inneren Harnröhrenöffnung und den beiden Harnleitermündungen",
+          "Im dreieckigen Bereich um die innere Harnröhrenöffnung"
+        ],
+        "prompt": "Wo liegt das Harnblasendreieck (Trigonum vesicae)?",
+        "references": [
+          "https://refubium.fu-berlin.de/bitstream/fub188/4624/1/Binder_lastcall.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "https://anatomische-gesellschaft.de/wp-content/uploads/hp-old/ta2023ag_2023-12-15.pdf",
+          "https://edoc.ub.uni-muenchen.de/16934/1/Herlemann_Annika.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 101, ISBN 9787524700302): Die Lehrbuchausgabe beschreibt den linken Harnleiter vor dem Endabschnitt der linken Arteria iliaca communis. Rechts verläuft der Harnleiter nach derselben Darstellung vor dem Ursprung der rechten Arteria iliaca externa. Diese Angaben beschreiben die hier gelehrte typische Anordnung.",
+        "options": [
+          "Hinter dem Endabschnitt der linken Arteria iliaca communis",
+          "Am Ursprung der linken Arteria iliaca externa",
+          "Am Ursprung der linken Arteria iliaca interna",
+          "Vor dem Endabschnitt der linken Arteria iliaca communis",
+          "Vor dem Endabschnitt der linken Arteria iliaca interna"
+        ],
+        "prompt": "Wo verläuft der linke Harnleiter am Eingang zum kleinen Becken nach der typischen Beschreibung in der 6. Ausgabe des Lehrbuchs?",
+        "references": [
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): In dieser Ausgabe ist der rechte Nierenstiel kürzer als der linke. Mit Nierenstiel ist hier das von Bindegewebe umgebene Bündel der am Hilus ein- und austretenden Strukturen gemeint; der Hilus selbst ist die Einbuchtung am medialen Nierenrand.",
+        "options": [
+          "Die Niere ist ein solides, bohnenförmiges Organ.",
+          "Die Einbuchtung am medialen Rand der Niere ist der Nierenhilus.",
+          "Der Nierenhilus ist die Ein- bzw. Austrittsstelle für Nierengefäße, Lymphgefäße, Nerven und das Nierenbecken.",
+          "Der rechte Nierenstiel ist länger als der linke.",
+          "Die am Nierenhilus ein- bzw. austretenden Strukturen sind von Bindegewebe umgeben und bilden zusammen den Nierenstiel."
+        ],
+        "prompt": "Welche Aussage zur äußeren Anatomie der Niere ist laut der 6. Ausgabe des Lehrbuchs falsch?",
+        "references": [
+          "https://shop.thieme.de/api/media-proxy?url=https%3A%2F%2Fnginx%2Fmedia%2F5e%2Fcb%2F77%2F1659427190%2F9783132413016_sachverzeichnis.pdf%3Fts%3D1659427190",
+          "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). El manual incluye entre las estructuras que pasan por el hilio los vasos renales, los nervios, los vasos linfáticos y la pelvis renal. Describe que la pelvis se estrecha después de salir del hilio y se continúa con el uréter. Esa distinción es la que exige la pregunta.",
+        "options": [
+          "Uréter",
+          "Arteria renal",
+          "Vena renal",
+          "Nervios",
+          "Vasos linfáticos"
+        ],
+        "prompt": "Según la 6.ª edición del manual, ¿cuál de las siguientes estructuras no atraviesa el hilio renal?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=111779",
+          "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). En el seno renal se encuentran los cálices menores y mayores, la pelvis renal, vasos renales y tejido adiposo. Las columnas renales son prolongaciones de la corteza entre las pirámides renales y no forman parte del contenido del seno.",
+        "options": [
+          "Cáliz renal menor",
+          "Cáliz renal mayor",
+          "Pelvis renal",
+          "Columna renal",
+          "Tejido adiposo"
+        ],
+        "prompt": "¿Cuál de las siguientes estructuras no se encuentra en el seno renal?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=43716",
+          "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 100 de la versión electrónica). La cápsula fibrosa recubre directamente la superficie del riñón. Por fuera de ella se encuentra la cápsula adiposa, rodeada a su vez por la fascia renal.",
+        "options": [
+          "Fascia renal, cápsula fibrosa, cápsula adiposa",
+          "Cápsula fibrosa, cápsula adiposa, fascia renal",
+          "Fascia renal, cápsula adiposa, cápsula fibrosa",
+          "Cápsula adiposa, cápsula fibrosa, fascia renal",
+          "Cápsula adiposa, fascia renal, cápsula fibrosa"
+        ],
+        "prompt": "¿En qué orden se disponen las cubiertas del riñón, de dentro afuera?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=883446",
+          "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 102 de la versión electrónica). El manual sitúa el estrechamiento medio en el cruce con los vasos ilíacos, a la entrada de la pelvis menor. En esa clasificación, el estrechamiento inferior se encuentra dentro de la pared vesical.",
+        "options": [
+          "En el cruce con los vasos ilíacos",
+          "En el cruce con la aorta abdominal",
+          "En el cruce con el conducto deferente (en el varón)",
+          "En su paso oblicuo por la pared vesical",
+          "En el cruce con la arteria uterina (en la mujer)"
+        ],
+        "prompt": "Según la clasificación anatómica de la 6.ª edición del manual, ¿dónde se encuentra el segundo estrechamiento del uréter?",
+        "references": [
+          "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf",
+          "https://alianza.bunam.unam.mx/cch/caracteristicas-anatomofisiologicas-del-sistema-urogenital-masculino/"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 103). El trígono ocupa una región de la cara interna del fondo de la vejiga. Tiene tres vértices: los dos orificios ureterales y el orificio interno de la uretra. Los dos orificios ureterales están unidos por el pliegue interuretérico. El orificio uretral interno por sí solo no basta para delimitar el trígono.",
+        "options": [
+          "Entre el orificio interno de la uretra y el fondo de la vejiga",
+          "Entre el pliegue interuretérico y el vértice de la vejiga",
+          "Entre el orificio interno de la uretra y el vértice de la vejiga",
+          "Entre el orificio interno de la uretra y los dos orificios ureterales",
+          "En la región triangular que rodea el orificio interno de la uretra"
+        ],
+        "prompt": "¿Dónde se encuentra el trígono vesical?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=242361",
+          "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf",
+          "https://biblioteca.galileo.edu/xmlui/bitstream/handle/123456789/1018/2019-T-lf-029_chavez_corado_marelin_sugeidi.pdf?sequence=1"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 101). El manual describe que el uréter izquierdo pasa por delante del segmento terminal de la arteria ilíaca común izquierda. En el lado derecho, describe el paso del uréter por delante del origen de la arteria ilíaca externa derecha.",
+        "options": [
+          "Por detrás del segmento terminal de la arteria ilíaca común izquierda",
+          "A la altura del origen de la arteria ilíaca externa izquierda",
+          "A la altura del origen de la arteria ilíaca interna izquierda",
+          "Por delante del segmento terminal de la arteria ilíaca común izquierda",
+          "Por delante del segmento terminal de la arteria ilíaca interna izquierda"
+        ],
+        "prompt": "Según la 6.ª edición del manual, ¿por dónde pasa el uréter izquierdo a la entrada de la pelvis menor?",
+        "references": [
+          "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2018-2019/listasEstructurasIdentificar4.pdf",
+          "https://tesiunamdocumentos.dgb.unam.mx/pmig2018/0037249/0037249.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). Según el manual, el pedículo renal derecho es más corto que el izquierdo. En este contexto, el pedículo es el conjunto de estructuras que atraviesan el hilio y que están rodeadas por tejido conjuntivo; el término no se refiere a una arteria o vena por separado.",
+        "options": [
+          "Es un órgano macizo con forma de haba",
+          "La escotadura del borde medial corresponde al hilio renal",
+          "Por el hilio renal pasan los vasos sanguíneos renales, los vasos linfáticos, los nervios y la pelvis renal",
+          "El pedículo renal derecho es más largo que el izquierdo",
+          "Las estructuras que atraviesan el hilio renal están envueltas en tejido conjuntivo y forman en conjunto el pedículo renal"
+        ],
+        "prompt": "Según la 6.ª edición del manual, ¿cuál de las siguientes afirmaciones sobre la morfología del riñón es incorrecta?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=111779",
+          "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): A artéria renal, a veia renal, os nervos, os vasos linfáticos e a pelve renal passam pelo hilo. Após sair do hilo, a pelve renal se estreita e continua como ureter.",
+        "options": [
+          "Ureter",
+          "Artéria renal",
+          "Veia renal",
+          "Nervos",
+          "Vasos linfáticos"
+        ],
+        "prompt": "Segundo a descrição da 6ª edição chinesa do livro-texto, qual das estruturas a seguir não passa pelo hilo renal?",
+        "references": [
+          "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): O seio renal contém, entre outras estruturas, os cálices renais menores e maiores, a pelve renal, vasos renais e tecido adiposo. As colunas renais são prolongamentos do córtex renal entre as pirâmides renais.",
+        "options": [
+          "Cálice renal menor",
+          "Cálice renal maior",
+          "Pelve renal",
+          "Coluna renal",
+          "Tecido adiposo"
+        ],
+        "prompt": "Qual das estruturas a seguir não faz parte do conteúdo do seio renal?",
+        "references": [
+          "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 100 da edição eletrônica, ISBN 9787524700302): Do revestimento mais interno ao mais externo, a sequência é cápsula fibrosa, cápsula adiposa perirrenal e fáscia renal.",
+        "options": [
+          "Fáscia renal, cápsula fibrosa, cápsula adiposa",
+          "Cápsula fibrosa, cápsula adiposa, fáscia renal",
+          "Fáscia renal, cápsula adiposa, cápsula fibrosa",
+          "Cápsula adiposa, cápsula fibrosa, fáscia renal",
+          "Cápsula adiposa, fáscia renal, cápsula fibrosa"
+        ],
+        "prompt": "Qual é a ordem dos revestimentos do rim, de dentro para fora?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 102 da edição eletrônica, ISBN 9787524700302): O segundo estreitamento fica na entrada da pelve menor, onde o ureter cruza os vasos ilíacos. Já o terceiro estreitamento fica dentro da parede da bexiga.",
+        "options": [
+          "No cruzamento com os vasos ilíacos",
+          "No cruzamento com a aorta abdominal",
+          "No cruzamento com o ducto deferente (no homem)",
+          "Na passagem oblíqua pela parede da bexiga",
+          "No cruzamento com a artéria uterina (na mulher)"
+        ],
+        "prompt": "Na divisão adotada na 6ª edição chinesa do livro-texto, onde fica o segundo estreitamento do ureter?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://www.unichristus.edu.br/wp-content/uploads/2024/04/E-book-Anatomia-de-Casos-Clinicos-Digital-Folha-de-Rosto-Corrigida.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 103 da edição eletrônica, ISBN 9787524700302): O trígono fica na superfície interna do fundo da bexiga. Seus três vértices correspondem aos dois óstios ureterais e ao óstio interno da uretra. A menção isolada ao óstio interno da uretra não basta para delimitar o trígono.",
+        "options": [
+          "Entre o óstio interno da uretra e o fundo da bexiga",
+          "Entre a prega interuretérica e o ápice da bexiga",
+          "Entre o óstio interno da uretra e o ápice da bexiga",
+          "Entre o óstio interno da uretra e os dois óstios ureterais",
+          "Na região triangular ao redor do óstio interno da uretra"
+        ],
+        "prompt": "Onde se situa o trígono da bexiga?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://www.unichristus.edu.br/wp-content/uploads/2024/04/E-book-Anatomia-de-Casos-Clinicos-Digital-Folha-de-Rosto-Corrigida.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 101 da edição eletrônica, ISBN 9787524700302): Na disposição típica descrita no livro, o ureter esquerdo passa anteriormente ao segmento terminal da artéria ilíaca comum esquerda. À direita, o ureter passa anteriormente à origem da artéria ilíaca externa direita.",
+        "options": [
+          "Posteriormente ao segmento terminal da artéria ilíaca comum esquerda",
+          "Ao nível da origem da artéria ilíaca externa esquerda",
+          "Ao nível da origem da artéria ilíaca interna esquerda",
+          "Anteriormente ao segmento terminal da artéria ilíaca comum esquerda",
+          "Anteriormente ao segmento terminal da artéria ilíaca interna esquerda"
+        ],
+        "prompt": "Na entrada da pelve menor, por onde passa o ureter esquerdo, segundo a descrição típica da 6ª edição chinesa do livro-texto?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): Segundo o livro, o pedículo renal direito é mais curto que o esquerdo. Nesta descrição, o pedículo é o conjunto de estruturas que passam pelo hilo, reunidas por tecido conjuntivo; o hilo, por sua vez, é a depressão na margem medial do rim.",
+        "options": [
+          "O rim é um órgão maciço em forma de feijão.",
+          "A depressão na margem medial do rim é o hilo renal.",
+          "O hilo renal é o local de passagem dos vasos sanguíneos renais, dos vasos linfáticos, dos nervos e da pelve renal.",
+          "O pedículo renal direito é mais longo que o esquerdo.",
+          "As estruturas que passam pelo hilo renal são envolvidas por tecido conjuntivo e formam o pedículo renal."
+        ],
+        "prompt": "Qual afirmação sobre a morfologia do rim está incorreta segundo a 6ª edição chinesa do livro-texto?",
+        "references": [
+          "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+          "https://new.scielo.br/j/rcbc/a/9hKmVSPGBT7mhcWktGdMskd/?ilang=pt_BR&lang=pt",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "https://md.uninta.edu.br/geral/fisiologia-basica/"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    }
+  ],
+  "version": 1
+}

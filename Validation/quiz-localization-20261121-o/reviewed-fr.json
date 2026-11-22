@@ -1,0 +1,110 @@
+{
+  "193": {
+    "prompt": "D’après la 6e édition chinoise du manuel, que contient la moitié postérieure du sillon sagittal gauche du foie ?",
+    "options": [
+      "Vésicule biliaire",
+      "Ligament veineux",
+      "Veine cave inférieure",
+      "Ligament rond du foie",
+      "Ligament falciforme du foie"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 82 de l’édition électronique, ISBN 9787524700302) : La moitié postérieure du sillon sagittal gauche contient le ligament veineux. La moitié antérieure contient le ligament rond du foie.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "195": {
+    "prompt": "D’après la 6e édition chinoise du manuel, la base de l’appendice se projette habituellement au point de McBurney. Où se situe ce point ?",
+    "options": [
+      "À la jonction des tiers moyen et latéral de la ligne reliant l’ombilic à l’épine iliaque antérosupérieure droite",
+      "À la jonction des tiers moyen et médial de la ligne reliant l’ombilic à l’épine iliaque antérosupérieure droite",
+      "À la jonction des tiers moyen et latéral du côté droit de la ligne reliant les deux épines iliaques antérosupérieures",
+      "À la jonction des tiers moyen et latéral du côté droit de la ligne reliant les deux tubercules iliaques",
+      "Au milieu de la ligne reliant l’ombilic à l’épine iliaque antérosupérieure droite"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 80 de l’édition électronique, ISBN 9787524700302) : Le point de McBurney est le repère de surface habituel de la base de l’appendice. Il correspond à la jonction des tiers moyen et latéral de la ligne reliant l’ombilic à l’épine iliaque antérosupérieure droite.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/gynecologie-et-obstetrique/enseignement/item88_2/site/html/glossaire.html"
+    ]
+  },
+  "203": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel début anatomique le ligament suspenseur du duodénum (ligament de Treitz) permet-il de repérer ?",
+    "options": [
+      "Début du duodénum",
+      "Début du jéjunum",
+      "Début de l’iléon",
+      "Début de la partie descendante du duodénum",
+      "Aucune des réponses ci-dessus"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 78 de l’édition électronique, ISBN 9787524700302) : Le ligament suspenseur fixe l’angle duodénojéjunal, qui constitue le repère anatomique du début du jéjunum.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "229": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle structure sert de repère d’orientation lors de l’endoscopie de la trachée ?",
+    "options": [
+      "Bifurcation trachéale",
+      "Carène trachéale",
+      "Bronche principale gauche",
+      "Bronche principale droite",
+      "Fente glottique"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 94 de l’édition électronique, ISBN 9787524700302) : La carène est une crête longitudinale en forme de croissant qui fait saillie vers le haut à l’intérieur de la bifurcation trachéale. Le terme ne désigne donc pas la bifurcation dans son ensemble.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/anatomie-pathologique/enseignement/anapath_48/site/html/2.html"
+    ]
+  },
+  "232": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel est le plus grand cartilage du larynx ?",
+    "options": [
+      "Cartilage thyroïde",
+      "Cartilage cricoïde",
+      "Cartilage aryténoïde",
+      "Cartilage épiglottique",
+      "Aucune des réponses ci-dessus"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 90 de l’édition électronique, ISBN 9787524700302) : Le cartilage thyroïde, le plus grand des cartilages du larynx, est constitué de deux lames qui forment les parois antérieure et latérales du larynx.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "238": {
+    "prompt": "D’après la 6e édition chinoise du manuel, à quelle côte la projection de la limite inférieure de la plèvre rencontre-t-elle la ligne médioclaviculaire ?",
+    "options": [
+      "6e côte",
+      "8e côte",
+      "10e côte",
+      "9e côte",
+      "Aucune des réponses ci-dessus"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 97 de l’édition électronique, ISBN 9787524700302) : Sur la ligne médioclaviculaire, la limite inférieure de la plèvre se projette au niveau de la 8e côte, tandis que le bord inférieur du poumon se projette au niveau de la 6e côte.",
+    "references": [
+      "https://cardiologie.uness.fr/portail/ECG_r%C3%A9alisation"
+    ]
+  }
+}

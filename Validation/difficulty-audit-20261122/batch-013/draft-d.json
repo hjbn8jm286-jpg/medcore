@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:112",
+    "effectiveContentHash": "b81421ad32b07525e71ef1259f8e478245c56df1c5f264c1d522f99889fe3ca4",
+    "level": 1,
+    "reason": "喜笑不休与心气实的固定对应可直接再认，不从病人真诊断推理。",
+    "confidence": "high",
+    "basis": "本版七情段引《灵枢·本神》，与心在志为喜段相符"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:155",
+    "effectiveContentHash": "9f581a36ac4451ac7a9b9c63312c77fa8bc1719fc1073c7c3d7b58024e715e9d",
+    "level": 2,
+    "reason": "辨析中气下陷的升举不足表现，选择久泻脱肛与胃下垂。",
+    "confidence": "high",
+    "basis": "本版脾主升及第167页气陷"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:113",
+    "effectiveContentHash": "d6bbe0e74c00802036c2c643a23eeb2f48b2fb18b69d38acde699535a5028bfe",
+    "level": 1,
+    "reason": "内脏下垂直接对应脾气虚、升举无力的教材固定链。",
+    "confidence": "high",
+    "basis": "本版脾主升及第167页中气下陷"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:156",
+    "effectiveContentHash": "80cb060930931e58d7b522114034bc8848dada2c5a2fea2406c8a710331821f5",
+    "level": 1,
+    "reason": "肾开窍于耳及二阴是直接固定配属。",
+    "confidence": "high",
+    "basis": "本版肾在窍为耳及二阴"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:114",
+    "effectiveContentHash": "1a9a2b9eb73b6d8f8e4cf468620ce06a91eee76af86d057920721460b7a4668d",
+    "level": 1,
+    "reason": "情志抑郁直接对应肝气郁结的代表表现，较肝气亢逆更符合。",
+    "confidence": "high",
+    "basis": "本版肝主疏泄·调畅情志"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:157",
+    "effectiveContentHash": "364610e66a7968775203994bbf9d6bad7a6c805c817bdf7022f1eb1b1bf3cae9",
+    "level": 2,
+    "reason": "完整作答需在不同类别配属中区分口、唇与他脏之志、液、体。",
+    "confidence": "high",
+    "basis": "本版脾系统配属"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:115",
+    "effectiveContentHash": "2c349e6ed73a40690c7cfd388356b24d1fc03f9cdc176a588a49560837d8742b",
+    "level": 2,
+    "reason": "题问二便共同所系，区分肾的总调节与膀胱、大肠分司。",
+    "confidence": "high",
+    "basis": "本版肾主水、肾在窍为二阴，以及第64–65页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:158",
+    "effectiveContentHash": "469c212821bbaca1a950261ee533a86e3e9290d8df509fa2d1addb92c42e9fe3",
+    "level": 2,
+    "reason": "区分膀胱直接贮尿排尿与肾气化生尿液；膀胱参与调节排尿不等于另列蒸化尿液的直接功能。",
+    "confidence": "high",
+    "basis": "本版第65页膀胱贮藏及排泄尿液"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:116",
+    "effectiveContentHash": "e7ae4fd242501ae8ee376f5b9f19cf01ab73afeb60b18dd840a59625434843dc",
+    "level": 1,
+    "reason": "精化气、气分阴阳是一个原文固定模式，不需分支推理。",
+    "confidence": "high",
+    "basis": "本版各脏精气阴阳理论及肾藏精"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:159",
+    "effectiveContentHash": "8de1d576984af7b0fb06194e3cc08fdc654a099c5d407dc2d425ee43b631f93d",
+    "level": 2,
+    "reason": "完整区分肝气亢逆的一组表现与肝郁的抑郁；虽窜痛也可见于肝郁，题问可归入而非专有。",
+    "confidence": "high",
+    "basis": "本版肝主疏泄段明确列出A–D，另见气逆"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:117",
+    "effectiveContentHash": "625a813aa731831ed3b2f717cc0cbcb3f497c0d7c194d3086b4a80bad89a9bf0",
+    "level": 1,
+    "reason": "直接复认肾阴为五脏之阴的根本。",
+    "confidence": "high",
+    "basis": "本版肾阴肾阳及脏腑阴阳"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:160",
+    "effectiveContentHash": "75917cf46099e64d07c3975fa371d91b3a86742444ccd59d5e5feb1ef03780c7",
+    "level": null,
+    "reason": "D由耳窍段直接支持；A由胆经入耳和肝胆火旺两处间接组合，主教材不明列其导致听力减退、耳聋。广义病因题无法以本版独锁AD。",
+    "confidence": "hold",
+    "basis": "本版肾在窍为耳、足少阳胆经循行、肝胆同司疏泄"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:118",
+    "effectiveContentHash": "268a3e06333260a25837bdfb33dc798319b4f0cf8ec5e0f0efbe26ac864ed310",
+    "level": 2,
+    "reason": "基本复现肝气虚而疏泄不及的教材组合；题问上位病机，抑郁太息和胁虚闷比仅凭眩晕脉细推肝血亏虚贴切。",
+    "confidence": "high",
+    "basis": "本版肝失疏泄三个方面，尤肝气虚弱段"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:161",
+    "effectiveContentHash": "5f787d406a1f84cd1a6944d4899513dfad7a6bed94d04f768a07f6a6be71f08f",
+    "level": null,
+    "reason": "本版心主通明段以心阴不足列心烦失眠及血行加速；并非心阳过亢逐项体征，尤其未明确以心阳过亢锁定脉数。当前解释从血行急推脉数，尚缺指定教材明确依据。",
+    "confidence": "hold",
+    "basis": "本版第46页心主通明，第72–73页心肾水火关系为旁证"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:119",
+    "effectiveContentHash": "4d72e4796d27609183f5c170461d3aef1e4d3ed791ab3361ae8baef1d4da3f0f",
+    "level": 1,
+    "reason": "直接复认教材引述的传统称谓。",
+    "confidence": "high",
+    "basis": "本版肝主疏泄引《四圣心源·六气解》"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:162",
+    "effectiveContentHash": "6d3ee16e5e0e21a51422d47f8a1018a42aec37106a44007e8fe0780704ea94f0",
+    "level": null,
+    "reason": "练习册键BCD；本版胃特性段未给这三项胃火炽盛完整表现，口臭亦列在食积化热，牙龈表现只由经脉关联推而非本段明示。应限习题册口径或补明确同版依据。",
+    "confidence": "hold",
+    "basis": "本版第63–64页胃及脾在窍为口、足阳明胃经循行"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:120",
+    "effectiveContentHash": "4bdf49197f6a325fa8bbb92cf765123f653bfa4f2e77582ba02568959a9f7d84",
+    "level": 1,
+    "reason": "直接再认肾为五脏阴阳之根，不另分相似脏腑功能。",
+    "confidence": "high",
+    "basis": "本版五脏·肾及肾精与肾气"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:262",
+    "effectiveContentHash": "dffaa3a892f4fc70a87a4c59b1a7b4743e6967ea5c6a457d7eb1f365b2e28124",
+    "level": 2,
+    "reason": "分清三项宣发与两项肃降，完整键需要运动方向和作用归类。",
+    "confidence": "high",
+    "basis": "本版五脏·肺宣发与肃降"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:121",
+    "effectiveContentHash": "5b272676025527531100924329b7cfce73cee4d38cc3e79dfa465394b2607e64",
+    "level": 1,
+    "reason": "天癸的直接化生条件为肾中精气充盛，直接再认。",
+    "confidence": "high",
+    "basis": "本版五脏·肾藏精、主生殖"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:263",
+    "effectiveContentHash": "d605c3b0dc0df6894cce14db08dbda866d8352854580a4ce30b96f5d21e85fbf",
+    "level": 2,
+    "reason": "按脾主运化两个方面与统血分类，排除肝藏血及疏泄特点。",
+    "confidence": "high",
+    "basis": "本版脾主运化、统血；肝藏血、疏泄"
+  }
+]

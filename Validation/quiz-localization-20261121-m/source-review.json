@@ -1,0 +1,103 @@
+{
+  "canonicalSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "decisions": {
+    "280": {
+      "key": "BCDE",
+      "answerIndices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 96,
+          "anchor": "壁胸膜依其所在部位可分为四部分，即膈胸膜、肋胸膜、纵隔胸膜和胸膜顶（图3-14）。膈胸膜覆盖于膈肌上面；肋胸膜紧贴于胸壁内面；纵隔胸膜被覆于纵隔两侧；胸膜顶是被覆于肺尖上方的部分，向下与肋胸膜和纵隔胸",
+          "paragraphHash": "495c703189347e2261b68accdbfa032f53f9ecca7adb679a00abfa22a770f054"
+        },
+        {
+          "page": 95,
+          "anchor": "胸膜 pleura 是一层薄而光滑的浆膜，可分为脏胸膜和壁胸膜。脏胸膜紧贴于肺表面并伸入肺裂内，构成肺的外膜，故又称肺胸膜。壁胸膜衬于胸壁内面、纵隔两侧和膈肌上面。脏胸膜和壁胸膜在肺根处相互移行，在左",
+          "paragraphHash": "007ac0d8d9417e200f231e9fa6a5c45b605146e713bf0dc2a707b6c4c29ef286"
+        }
+      ],
+      "qa": "A pulmonary pleura is visceral pleura; B diaphragmatic, C costal, D mediastinal, E pleural cupula (cervical pleura) are the four parietal parts. The dome names a part of pleura, not the lung apex."
+    },
+    "281": {
+      "key": "CDE",
+      "answerIndices": [
+        2,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 92,
+          "anchor": "在喉腔的两侧壁有上、下两对呈前后方向的黏膜皱襞，上方的一对称为前庭襞，下方的一对称为声襞。声襞内含有声韧带和声带肌，三者合称为声带。两侧前庭襞之间的裂隙称为前庭裂，两侧声襞及两侧杓状软骨基底部之间的裂",
+          "paragraphHash": "45947bd6bf4347e5a47901ff8db13f9b04d4eb4d15bae903d6db37b9135eed8f"
+        },
+        {
+          "page": 92,
+          "anchor": "喉腔借前庭裂和声门裂分为三部分：前庭裂以上的部分称为喉前庭；前庭裂和声门裂之间的部分称为喉中间腔，其向两侧突出的隐窝称为喉室；声门裂以下的部分称为声门下腔。声门下腔的黏膜下组织较疏松，炎症时容易发生水",
+          "paragraphHash": "d2715cad1282512704eb487250e17b364fd182870061ded1eaf7091c39bdc2e1"
+        }
+      ],
+      "qa": "A rima vestibuli and B rima glottidis are intervals between corresponding structures, not lateral folds or recesses. C vestibular and D vocal folds arise in each lateral wall, E laryngeal ventricle is a lateral recess of the intermediate cavity. Do not conflate ventricle and vestibule."
+    },
+    "282": {
+      "key": "BCE",
+      "answerIndices": [
+        1,
+        2,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 95,
+          "anchor": "胸膜 pleura 是一层薄而光滑的浆膜，可分为脏胸膜和壁胸膜。脏胸膜紧贴于肺表面并伸入肺裂内，构成肺的外膜，故又称肺胸膜。壁胸膜衬于胸壁内面、纵隔两侧和膈肌上面。脏胸膜和壁胸膜在肺根处相互移行，在左",
+          "paragraphHash": "007ac0d8d9417e200f231e9fa6a5c45b605146e713bf0dc2a707b6c4c29ef286"
+        },
+        {
+          "page": 128,
+          "anchor": "2. 浆膜心包 serous pericardium　薄而光滑，位于纤维心包的内面，可分为脏、壁两层。脏层紧贴在心肌的表面，即心外膜；壁层贴在纤维心包的内面。脏、壁两层在出入心的大血管根部相互移行，两",
+          "paragraphHash": "dfdcc075e28263204cf210ce44fd0e1f98728c23c0832b2609100f6255510a6f"
+        }
+      ],
+      "qa": "A false, two closed independent pleural cavities; B normally negative pressure per book, not invariant to breathing/pressure states; C separate from pericardial cavity; D cervical extension of cupula does not mean communication with neck; E enclosed by visceral and parietal pleura."
+    },
+    "283": {
+      "key": "ACDE",
+      "answerIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 90,
+          "anchor": "1. 喉软骨　是喉的支架，主要包括甲状软骨、环状软骨、会厌软骨和杓状软骨（图3-4）。",
+          "paragraphHash": "34996e472a5a89c82435409713ee983311e83cbfd78319c5e2f1d5475d733537"
+        }
+      ],
+      "qa": "A thyroid, C epiglottic, D arytenoid, E cricoid. B piriform cartilage is a deliberately nonstandard distractor, not a synonym of a real laryngeal cartilage; do not silently replace with piriform recess, cuneiform or corniculate cartilage."
+    },
+    "284": {
+      "key": "ABCD",
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": [
+        {
+          "page": 94,
+          "anchor": "3. 两面　肺外侧面广阔圆凸，贴近肋和肋间肌，又称肋面。内侧面贴近纵隔，又称纵隔面。纵隔面中央凹陷处称为肺门 hilum of lung，有主支气管、肺动脉、肺静脉、神经和淋巴管等出入。这些结构被结缔",
+          "paragraphHash": "5ef41824316194ee4dadef5ec2eb060c373e41fdcfe649f66b699a1bfcb1408b"
+        }
+      ],
+      "qa": "A main bronchus, B pulmonary artery, C nerves supplying lung, D lymphatic vessels included; E hepatic portal vein excluded. Pulmonary veins are mentioned in the rationale but not a listed option; do not insert them or conflate hilum with root."
+    }
+  }
+}

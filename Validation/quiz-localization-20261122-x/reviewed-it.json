@@ -1,0 +1,115 @@
+{
+  "66": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quando il disco articolare dell’articolazione temporomandibolare è integro, quali affermazioni sui suoi compartimenti superiore e inferiore e sui relativi movimenti sono corrette?",
+    "options": [
+      "Il disco articolare divide la cavità articolare in un compartimento superiore e uno inferiore",
+      "Il disco articolare integro mantiene i due compartimenti sempre in comunicazione diretta",
+      "All’apertura ampia della bocca, il disco articolare e la testa della mandibola possono scivolare in avanti insieme",
+      "Il compartimento superiore consente principalmente lo scivolamento tra il disco articolare e l’osso temporale",
+      "Il compartimento inferiore consente principalmente la rotazione della testa della mandibola rispetto al disco articolare"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pp. 37–38 dell’edizione elettronica, ISBN 9787524700302): Il disco integro separa due compartimenti che non comunicano direttamente. Quando la bocca si apre ampiamente, il disco e la testa della mandibola possono scivolare insieme in avanti. Lo scivolamento del disco rispetto all’osso temporale avviene soprattutto nel compartimento superiore, mentre la rotazione della testa della mandibola rispetto al disco avviene soprattutto in quello inferiore.",
+    "references": [
+      "https://www.unife.it/medicina/igienedentale/insegnamenti/anatomia-funzionale-dell2019apparato-stomatognatico/materiale-didattico/Lezione%201_%20ATM%20e%20movimenti%20mandibola.pdf/at_download/file"
+    ]
+  },
+  "69": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quali affermazioni sull’articolazione della spalla sono corrette?",
+    "options": [
+      "È formata dalla testa dell’omero e dalla cavità glenoidea della scapola",
+      "Il tendine del capo breve del bicipite brachiale passa all’interno della capsula articolare",
+      "La capsula articolare è spessa e resistente e non è rinforzata da fibre tendinee",
+      "La lussazione anteroinferiore è la più frequente",
+      "È una delle articolazioni più mobili del corpo umano"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (p. 29 dell’edizione elettronica, ISBN 9787524700302): La testa dell’omero si articola con la cavità glenoidea della scapola. All’interno della capsula passa il tendine del capo lungo del bicipite brachiale, non quello del capo breve. La capsula è sottile e lassa, rinforzata da tendini; il minore rinforzo tendineo in sede anteroinferiore favorisce la lussazione in quella direzione. Una testa omerale grande e una cavità glenoidea poco profonda permettono un’ampia escursione articolare.",
+    "references": [
+      "https://amsdottorato.unibo.it/id/eprint/6439/"
+    ]
+  },
+  "213": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale combinazione di sede e distanza corrisponde al secondo restringimento dell’esofago?",
+    "options": [
+      "Alla giunzione faringoesofagea, a circa 15 cm dagli incisivi centrali",
+      "In corrispondenza dello iato esofageo del diaframma, a circa 40 cm dagli incisivi centrali",
+      "All’incrocio con il bronco principale destro, a circa 25 cm dagli incisivi centrali",
+      "All’incrocio con il bronco principale sinistro, a livello dello spazio tra i corpi vertebrali di T4 e T5, a circa 25 cm dagli incisivi centrali",
+      "All’incrocio con il bronco principale sinistro, a livello del corpo vertebrale di T10, a circa 40 cm dagli incisivi centrali"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (p. 76 dell’edizione elettronica, ISBN 9787524700302): Il secondo restringimento si trova all’incrocio dell’esofago con il bronco principale sinistro, tra i corpi vertebrali di T4 e T5 e a circa 25 cm dagli incisivi centrali. In questa edizione, la parte terminale dell’arco aortico non è indicata come riferimento distinto.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-umana/digerente-1/at_download/file"
+    ]
+  },
+  "217": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale delle seguenti affermazioni è errata?",
+    "options": [
+      "Il digiuno ha un lume più ampio e una parete più spessa",
+      "Le pieghe circolari della mucosa dell’ileo sono alte e ravvicinate",
+      "Nella mucosa del digiuno sono disseminati follicoli linfoidi solitari",
+      "L’ileo si trova prevalentemente nella regione ombelicale e nella regione inguinale destra",
+      "Il digiuno si trova prevalentemente nella regione laterale sinistra dell’addome e nella regione ombelicale"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pp. 78–79 dell’edizione elettronica, ISBN 9787524700302): Le pieghe circolari sono alte e ravvicinate nel digiuno, mentre nell’ileo sono più basse e più distanziate. Nell’ileo si osservano spesso follicoli linfoidi aggregati.",
+    "references": [
+      "https://storage.sea.unife.it/00materiali/Elpmed/lezioni/Neri/DISPENSE%20Intestino%20tenue%20-%20crasso%20-%20vascolarizzazione%20sottomesocolica.pdf"
+    ]
+  },
+  "228": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale delle seguenti affermazioni è errata?",
+    "options": [
+      "I polmoni si trovano ai due lati del mediastino",
+      "L’apice del polmone sporge di 2–3 cm al di sopra del tratto mediale della clavicola",
+      "La base del polmone ha un profilo smusso e arrotondato ed è a contatto con il diaframma",
+      "Nella metà inferiore del margine anteriore del polmone sinistro si trova l’incisura cardiaca",
+      "Il polmone destro è più largo e più corto, mentre il sinistro è più stretto e più lungo"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (p. 94 dell’edizione elettronica, ISBN 9787524700302): Il profilo smusso e arrotondato è quello dell’apice, non quello della base. La base è la faccia diaframmatica, concava verso l’alto e a contatto con il diaframma.",
+    "references": [
+      "https://www.unife.it/medicina/radiologiamedica/insegnamenti/anatomia-istologia-e-genetica-umana-nelle-scienze-radiologiche/modulo-di-anatomia-umana-di-base/5_respiratorio/at_download/file"
+    ]
+  },
+  "237": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale delle seguenti affermazioni è errata?",
+    "options": [
+      "Il bronco principale destro è più largo e più corto",
+      "Il bronco principale sinistro ha un decorso più verticale",
+      "La parete posteriore della trachea è priva di cartilagine tracheale ed è costituita da tessuto connettivo e muscolatura liscia",
+      "La trachea è sostenuta da cartilagini tracheali a forma di C",
+      "L’esofago si trova dietro la trachea e la tiroide si trova ai lati della porzione superiore della trachea"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pp. 93–94 dell’edizione elettronica, ISBN 9787524700302): Il bronco principale destro è più largo, più corto e ha un decorso più verticale. Il sinistro è più stretto, più lungo e ha un decorso più orizzontale.",
+    "references": [
+      "https://storage.sea.unife.it/em/materiali/MCH/II_sem/mch1/Anatomia_Umana_e_Propedeutica_Clinica/Anatomia_Umana_II/PDF_lezioni_anatomia_II/MCH1_Lez05_microscopica_gonelli_respiratorio.pdf"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "251": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué es el istmo uterino?",
+    "options": [
+      "La unión entre el fondo y el cuerpo del útero",
+      "La unión entre el cuerpo y el cuello del útero",
+      "La unión entre el cuello del útero y la vagina",
+      "La unión entre las porciones supravaginal y vaginal del cuello uterino",
+      "Un sitio habitual de ligadura en la esterilización femenina"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 110): El istmo uterino es la zona estrecha en la unión del cuerpo con el cuello del útero. No debe confundirse con el istmo de la trompa uterina.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2019/abril/0787478/0787478.pdf",
+      "https://tesiunamdocumentos.dgb.unam.mx/pdtestdf/0221264/0221264.pdf"
+    ],
+    "answer": 1
+  },
+  "254": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué ligamento contribuye principalmente a mantener el útero en su posición al impedir el descenso del cuello uterino?",
+    "options": [
+      "Ligamento ancho del útero",
+      "Ligamento uterosacro",
+      "Ligamento cardinal",
+      "Ligamento redondo del útero",
+      "Todos los anteriores"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 112): El ligamento cardinal une los lados del cuello uterino a las paredes laterales de la pelvis. El manual le atribuye la función principal de fijar el cuello uterino y limitar su descenso.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2019/abril/0787478/0787478.pdf",
+      "https://tesiunamdocumentos.dgb.unam.mx/pdtestdf/0221264/0221264.pdf"
+    ],
+    "answer": 2
+  },
+  "257": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructura se describe en relación anatómica posterior con el útero?",
+    "options": [
+      "Sacro",
+      "Vagina",
+      "Colon sigmoide",
+      "Ovario",
+      "Recto"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 112): El manual sitúa el útero entre la vejiga, por delante, y el recto, por detrás. La relación posterior que describe es con el recto, no con el colon sigmoide.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/pdtestdf/0221264/0221264.pdf",
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html"
+    ],
+    "answer": 4
+  },
+  "259": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué ligamento mantiene principalmente la anteversión del útero?",
+    "options": [
+      "Ligamento redondo del útero",
+      "Ligamento ancho del útero",
+      "Ligamento cardinal",
+      "Ligamento uterosacro",
+      "Ligamento suspensorio del ovario"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 112): El manual atribuye al ligamento redondo el mantenimiento de la anteversión, es decir, la inclinación del útero hacia delante en su conjunto. La anteflexión es la flexión del cuerpo uterino hacia delante con respecto al cuello; el manual indica que el ligamento uterosacro contribuye a mantenerla.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2019/abril/0787478/0787478.pdf",
+      "https://tesiunamdocumentos.dgb.unam.mx/pmig2016/0204517/0204517.pdf"
+    ],
+    "answer": 0
+  }
+}

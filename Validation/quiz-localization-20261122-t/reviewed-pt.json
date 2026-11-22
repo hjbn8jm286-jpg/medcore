@@ -1,0 +1,115 @@
+{
+  "66": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, com o disco da articulação temporomandibular íntegro, quais afirmações sobre os dois compartimentos e seus movimentos estão corretas?",
+    "options": [
+      "O disco articular divide a cavidade articular em compartimentos superior e inferior",
+      "O disco íntegro permite que os dois compartimentos se comuniquem diretamente o tempo todo",
+      "Ao abrir bem a boca, o disco e a cabeça da mandíbula podem deslizar juntos para a frente",
+      "O compartimento superior permite principalmente o deslizamento do disco em relação ao osso temporal",
+      "O compartimento inferior permite principalmente a rotação da cabeça da mandíbula em relação ao disco"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 37–38 da edição eletrônica, ISBN 9787524700302): O disco íntegro separa os compartimentos sem comunicação direta. Ao abrir a boca, o disco e a cabeça mandibular podem deslizar juntos para a frente. O deslizamento do disco em relação ao temporal predomina no compartimento superior; a rotação da cabeça em relação ao disco, no inferior.",
+    "references": [
+      "https://wp.ufpel.edu.br/aditeme/files/2021/01/Anatomia-funcional-e-a-biomecanica-do-Sistema-Mastigatorio_Rev01.pdf"
+    ]
+  },
+  "69": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais afirmações sobre a articulação do ombro estão corretas?",
+    "options": [
+      "É formada pela cabeça do úmero e pela cavidade glenoidal da escápula",
+      "O tendão da cabeça curta do bíceps braquial passa pelo interior da cápsula articular",
+      "A cápsula é espessa e resistente, sem reforço por fibras tendíneas",
+      "As luxações anteroinferiores são as mais frequentes",
+      "É uma das articulações mais móveis do corpo humano"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 29 da edição eletrônica, ISBN 9787524700302): A cabeça do úmero articula-se com a cavidade glenoidal. O tendão que passa pelo interior da cápsula é o da cabeça longa do bíceps braquial. A cápsula é fina e frouxa e recebe reforço tendíneo, exceto na região anteroinferior, o que explica a frequência de luxações nessa direção. A cabeça volumosa e a cavidade rasa favorecem grande amplitude de movimento.",
+    "references": [
+      "https://www.unichristus.edu.br/wp-content/uploads/2023/10/Ebook-Anatomia-Humana-ultima-versao-corrigida.pdf"
+    ]
+  },
+  "213": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual alternativa indica corretamente o local do segundo estreitamento do esôfago e a sua distância dos incisivos centrais?",
+    "options": [
+      "Junção da faringe com o esôfago, a cerca de 15 cm dos incisivos centrais",
+      "Passagem pelo hiato esofágico do diafragma, a cerca de 40 cm dos incisivos centrais",
+      "Cruzamento com o brônquio principal direito, a cerca de 25 cm dos incisivos centrais",
+      "Cruzamento com o brônquio principal esquerdo, entre os corpos vertebrais de T4 e T5, a cerca de 25 cm dos incisivos centrais",
+      "Cruzamento com o brônquio principal esquerdo, ao nível do corpo vertebral de T10, a cerca de 40 cm dos incisivos centrais"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 76 da edição eletrônica, ISBN 9787524700302): O segundo estreitamento fica no cruzamento com o brônquio principal esquerdo, entre os corpos vertebrais de T4 e T5, a cerca de 25 cm dos incisivos centrais. O manual não cita separadamente a extremidade do arco aórtico como referência.",
+    "references": [
+      "https://www.unichristus.edu.br/wp-content/uploads/2023/10/Ebook-Anatomia-Humana-ultima-versao-corrigida.pdf"
+    ]
+  },
+  "217": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre o jejuno e o íleo está incorreta?",
+    "options": [
+      "O jejuno tem maior calibre e parede mais espessa",
+      "As pregas circulares da mucosa do íleo são altas e próximas entre si",
+      "A mucosa do jejuno apresenta folículos linfoides isolados e dispersos",
+      "O íleo situa-se principalmente nas regiões umbilical e inguinal direita",
+      "O jejuno situa-se principalmente nas regiões lateral esquerda do abdome e umbilical"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 78–79 da edição eletrônica, ISBN 9787524700302): No jejuno, as pregas circulares são altas e próximas entre si. No íleo, são mais baixas e espaçadas; nele são comuns os folículos linfoides agregados.",
+    "references": [
+      "https://medicina.ucpel.edu.br/atlas/sistemas/digestivo/"
+    ]
+  },
+  "228": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre os pulmões está incorreta?",
+    "options": [
+      "Os pulmões ficam dos dois lados do mediastino",
+      "O ápice do pulmão ultrapassa em 2 a 3 cm o segmento medial da clavícula",
+      "A base do pulmão é arredondada e está em contato com o diafragma",
+      "A metade inferior da margem anterior do pulmão esquerdo apresenta a incisura cardíaca",
+      "O pulmão direito é largo e curto, enquanto o esquerdo é estreito e longo"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 94 da edição eletrônica, ISBN 9787524700302): O ápice do pulmão é arredondado. A base é a face diafragmática, côncava superiormente e em contato com o diafragma. Portanto, é incorreto descrever a base como arredondada.",
+    "references": [
+      "https://www.unichristus.edu.br/wp-content/uploads/2023/10/Ebook-Anatomia-Humana-ultima-versao-corrigida.pdf"
+    ]
+  },
+  "237": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre a traqueia e os brônquios principais está incorreta?",
+    "options": [
+      "O brônquio principal direito é mais largo e mais curto",
+      "O brônquio principal esquerdo é mais vertical",
+      "A parede posterior da traqueia não tem cartilagem traqueal e é formada por tecido conjuntivo e músculo liso",
+      "As cartilagens traqueais em forma de C sustentam a traqueia",
+      "O esôfago fica atrás da traqueia, e a tireoide fica dos dois lados da porção superior da traqueia"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 93–94 da edição eletrônica, ISBN 9787524700302): O brônquio principal direito é mais largo, mais curto e mais vertical. O esquerdo é mais estreito, mais longo e mais horizontal. Portanto, é incorreto afirmar que o brônquio esquerdo é mais vertical.",
+    "references": [
+      "https://www.unichristus.edu.br/wp-content/uploads/2023/10/Ebook-Anatomia-Humana-ultima-versao-corrigida.pdf"
+    ]
+  }
+}

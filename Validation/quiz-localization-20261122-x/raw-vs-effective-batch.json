@@ -1,0 +1,218 @@
+{
+  "66": {
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 1,
+      "effective": 5
+    },
+    "explanation": {
+      "raw": "完整关节盘分隔上下腔：下腔主转动，上腔主滑动；大开口时盘与头共同前移。B错误，上下腔并非通过完整关节盘直接相通。不能把关节盘仅理解为静止垫片。",
+      "effective": "完整关节盘将关节腔分为上、下两部，两部不直接相通。张口时盘与下颌头可一起前滑。结合教材列举的运动关系，可概括为：盘相对颞骨滑动主要在上部，下颌头相对盘转动主要在下部。"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 66
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "69": {
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 5,
+      "effective": 3
+    },
+    "explanation": {
+      "raw": "肩关节由肱骨头与关节盂组成，囊内通过肱二头肌长头腱而非短头腱。",
+      "effective": "肱骨头与肩胛骨关节盂构成肩关节；囊内走肱二头肌长头腱。关节囊薄而松弛，并由肌腱加固；前下方缺少肌腱加固，故多前下脱位。头大盂浅，使肩关节活动范围大。"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 69
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "213": {
+    "answer": {
+      "raw": 4,
+      "effective": 3
+    },
+    "answerIndices": {
+      "raw": [
+        4
+      ],
+      "effective": [
+        3
+      ]
+    },
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "第二狭窄与左主支气管交叉，平第4、第5胸椎体之间，距中切牙约25 cm。教材未把主动脉弓末端单列为定位依据。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "食管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 213
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "options": {
+      "raw": [
+        "与左主支气管相交处",
+        "相当于第四、五胸椎之间椎间盘平面处",
+        "主动脉弓的末端平面处",
+        "距中切牙约25cm处",
+        "以上全对"
+      ],
+      "effective": [
+        "咽与食管相续处，距中切牙约15 cm",
+        "穿膈的食管裂孔处，距中切牙约40 cm",
+        "与右主支气管交叉，距中切牙约25 cm",
+        "与左主支气管交叉，平第4、第5胸椎体之间，距中切牙约25 cm",
+        "与左主支气管交叉，平第10胸椎体，距中切牙约40 cm"
+      ]
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    },
+    "prompt": {
+      "raw": "食管的第二个狭窄处位于( )",
+      "effective": "依本版教材，哪组位置与距离都符合食管第二狭窄？"
+    }
+  },
+  "217": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "空肠的环状皱襞高而密；回肠皱襞疏而低，常见集合淋巴滤泡。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "空肠与回肠"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 217
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "228": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "肺尖钝圆；肺底为向上凹陷的膈面，与膈肌相贴。“肺底钝圆”把肺尖特征写给了肺底。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "肺的位置与形态"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 228
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "237": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "右主支气管粗、短、走行较垂直；左侧细、长、走行较水平，故说左侧更陡直错误。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "气管与主支气管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 237
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  }
+}

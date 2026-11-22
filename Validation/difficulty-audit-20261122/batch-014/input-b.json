@@ -1,0 +1,653 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:784",
+    "effectiveContentHash": "d2e2375fcce6447ce04674dc97ecc7b5489822d15c64f0e0302920f6281e6bc7",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": false,
+    "explanation": "盘曲的生精小管上皮产生精子，精直小管和睾丸网是其后的输送通路。",
+    "kind": "单选",
+    "knowledge": "第二节 男性生殖系统",
+    "localID": 784,
+    "medicallyReviewed": false,
+    "options": [
+      "睾丸小隔",
+      "睾丸纵隔",
+      "精直小管",
+      "生精小管的上皮",
+      "睾丸网"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "精子产生的部位是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第1837行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:785",
+    "effectiveContentHash": "2f5911c37390f71743753d9c17bf19e66cc980315e4f29c528b5dc2a5f07b38d",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": false,
+    "explanation": "本题考查的是附睾。附睾呈新月形，紧贴睾丸的上端和后缘，故A错误。",
+    "kind": "单选",
+    "knowledge": "第二节 男性生殖系统",
+    "localID": 785,
+    "medicallyReviewed": false,
+    "options": [
+      "呈新月形，紧贴睾丸的前缘",
+      "分头、体、尾3部分",
+      "附睾管的末端移行为输精管",
+      "可暂时贮存精子",
+      "附睾液促进精子进一步成熟"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于附睾的描述，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第1846行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:786",
+    "effectiveContentHash": "6ccf84320aef57663c691226450238f3e65741ba7d8735bea2261a39889b304a",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": false,
+    "explanation": "前列腺为不成对的实质性器官，位于膀胱与尿生殖膈之间，包绕尿道起始部。精囊排泄管与输精管壶腹末端先汇合成射精管，由射精管穿过前列腺实质。",
+    "kind": "单选",
+    "knowledge": "第二节 男性生殖系统",
+    "localID": 786,
+    "medicallyReviewed": false,
+    "options": [
+      "为不成对的实质性器官",
+      "位于膀胱和尿生殖膈之间",
+      "有男性尿道穿过",
+      "有射精管穿过",
+      "有精囊排泄管穿过"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于前列腺的描述，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第1882行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:854",
+    "effectiveContentHash": "7bd5b85791962f2b043bf8911d91753742d256c3fcc88192ac354959e8afb157",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": false,
+    "explanation": "子宫颈向下伸入阴道的部分是子宫颈阴道部，向上与子宫体相接的狭细处是子宫峡。子宫颈管经子宫口通阴道，输卵管与子宫相交处称子宫角。子宫体与子宫颈形成的是前屈角；前倾角在子宫长轴与阴道长轴之间。",
+    "kind": "单选",
+    "knowledge": "第三节 女性生殖系统",
+    "localID": 854,
+    "medicallyReviewed": false,
+    "options": [
+      "子宫颈伸入阴道内的部分称子宫颈阴道部",
+      "子宫颈与子宫体连接处略狭细，称子宫峡",
+      "子宫颈管向下以子宫口通阴道",
+      "子宫与输卵管相交的部位称子宫角",
+      "子宫体与子宫颈形成的向前开放的钝角称子宫前倾角"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于子宫的说法，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2136行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:6",
+    "effectiveContentHash": "4508223d824c708e076637aea09c1f7e9985907f42f73940a7ac9d142426ef25",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": false,
+    "explanation": "通常在壶腹部发生受精。从壶腹部朝子宫方向走，紧接着是峡部；朝卵巢方向走才是漏斗部。B 和 C 的第一处都正确，区别在于辨认方向。",
+    "kind": "单选",
+    "knowledge": "女性生殖系统、输卵管的分部",
+    "localID": 6,
+    "medicallyReviewed": false,
+    "options": [
+      "漏斗部、壶腹部",
+      "壶腹部、峡部",
+      "壶腹部、漏斗部",
+      "峡部、子宫部"
+    ],
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "prompt": "在女性内生殖器模型上，学生要依次插两枚标记针。第一枚标出通常发生受精的部位；第二枚从第一枚的位置向子宫方向移动，标出紧邻的下一段。两枚针应依次插在哪里？",
+    "sourceReference": "原图 7387，图 5-9",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:251",
+    "effectiveContentHash": "e5f21531188f77d3cb7fb700f9c557432163c398775acecaf3a715c8550c8500",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫峡为子宫体、颈连接部的较狭细部分，区别于输卵管峡。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 251,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫底与子宫体的连接处",
+      "子宫体与子宫颈的连接处",
+      "子宫颈与阴道的连接处",
+      "子宫颈阴道上部与阴道部连接处",
+      "女性节育手术的常用结扎部位"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "子宫峡是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 62",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:252",
+    "effectiveContentHash": "db307fabd0e7b2091cfd5d9dfbd3a3cb58d3b715724ab6657ee38337783c27e1",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "通常受精在输卵管壶腹部。",
+    "kind": "单选",
+    "knowledge": "输卵管",
+    "localID": 252,
+    "medicallyReviewed": true,
+    "options": [
+      "漏斗部",
+      "壶腹部",
+      "峡部",
+      "子宫部",
+      "以上均是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输卵管内卵子受精的部位一般在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 63",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:253",
+    "effectiveContentHash": "b54fe5704e2442824ef7c7256d49b3ad8590a74ce57e6056dd20f1a4f05014c9",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "精索可有输精管与血管、神经等；射精管不是精索内容。",
+    "kind": "单选",
+    "knowledge": "精索",
+    "localID": 253,
+    "medicallyReviewed": true,
+    "options": [
+      "睾丸动脉",
+      "蔓状静脉丛",
+      "神经",
+      "射精管",
+      "淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "精索内不含有( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 64",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:254",
+    "effectiveContentHash": "2c80cc2427efc6beb16802831b2156c903ebbb2bff342e7d0e52eeaf56a91473",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫主韧带固定子宫颈、防止向下脱垂。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 254,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫阔韧带",
+      "子宫骶韧带",
+      "子宫主韧带",
+      "子宫圆韧带",
+      "以上全是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "维持子宫正常位置,防止子宫颈向下脱垂的主要韧带( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 65",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:255",
+    "effectiveContentHash": "be3181ada435308c047b6af5c3d8b04344976919e8e1ff2094b4bfa180ebc388",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "输精管道为附睾、输精管、射精管、尿道；精囊是附属腺。",
+    "kind": "单选",
+    "knowledge": "输精管",
+    "localID": 255,
+    "medicallyReviewed": true,
+    "options": [
+      "附睾",
+      "尿道",
+      "输精管",
+      "射精管",
+      "精囊腺"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输精管道不包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 66",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:256",
+    "effectiveContentHash": "5bd2544d99d4a066873b28da13b85605746d05d915ba3d5d6e4373f1005dc3cc",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "男性尿道耻骨下弯较固定，凹向前上；耻骨前弯可在阴茎提起时消失，凹向后下。",
+    "kind": "单选",
+    "knowledge": "尿道",
+    "localID": 256,
+    "medicallyReviewed": true,
+    "options": [
+      "耻骨前弯是阴茎根与体之间的弯曲",
+      "耻骨下弯凹向前上",
+      "耻骨前弯凹向后下",
+      "耻骨前弯由尿道膜部和尿道海绵体部构成",
+      "向上提阴茎时,可改变耻骨前弯至变直"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "关于男性尿道的弯曲, 不正确的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 67",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:257",
+    "effectiveContentHash": "5f132841f19eab8fc5ac961150c13eceb28d19db1164500275e00a3efab20d3f",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫位于膀胱与直肠之间，后方邻直肠。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 257,
+    "medicallyReviewed": true,
+    "options": [
+      "骶骨",
+      "阴道",
+      "乙状结肠",
+      "卵巢",
+      "直肠"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "子宫后面邻( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 68",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:258",
+    "effectiveContentHash": "0109bb03021382fb7e512dd3e3f9ebc32b8f0850913aeacdf5da0463b24559c9",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "睾丸是男性生殖腺，前列腺等是附属腺。",
+    "kind": "单选",
+    "knowledge": "男性生殖腺",
+    "localID": 258,
+    "medicallyReviewed": true,
+    "options": [
+      "前列腺",
+      "尿道球腺",
+      "睾丸",
+      "精囊",
+      "附睾"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "男性生殖腺为( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 69",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:259",
+    "effectiveContentHash": "553433da27e7f5ebe7f46e721a46464bd5733ba80a3c5e201725e25040e3f147",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "子宫圆韧带主要维持前倾；骶韧带主要协同维持前屈。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 259,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫圆韧带",
+      "子宫阔韧带",
+      "子宫主韧带",
+      "子宫骶韧带",
+      "卵巢悬韧带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "维持子宫前倾的主要韧带是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 70",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:260",
+    "effectiveContentHash": "3d1faead143477544595eed50889937a00898028a7c7cff1fcb5aac6ae187d24",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "腹膜",
+    "localID": 260,
+    "medicallyReviewed": true,
+    "options": [
+      "膀胱上窝",
+      "直肠膀胱陷凹",
+      "膀胱子宫陷凹",
+      "直肠子宫陷凹",
+      "腹股沟外侧窝"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "女性腹膜腔最低处位于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 71",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:261",
+    "effectiveContentHash": "3957c58e51366cb6665ee35ecb1eaee530985c2f6c242ef38f9072389cbb80fc",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "精索部位于皮下，教材列为结扎部位。",
+    "kind": "单选",
+    "knowledge": "输精管",
+    "localID": 261,
+    "medicallyReviewed": true,
+    "options": [
+      "睾丸部",
+      "精索部",
+      "腹股沟部",
+      "盆部",
+      "输精管壶腹处"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "男性输精管结扎常选部位是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 72",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:262",
+    "effectiveContentHash": "fb50cdc4b784650e43037b393980fd1939319b6fb621b092b7cd8a9437de5ded",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "射精管由输精管壶腹末端、精囊排泄管汇成，经前列腺开口于尿道前列腺部。",
+    "kind": "单选",
+    "knowledge": "射精管",
+    "localID": 262,
+    "medicallyReviewed": true,
+    "options": [
+      "尿道前列腺部",
+      "精囊腺",
+      "尿道膜部",
+      "尿道海绵体部",
+      "膀胱底部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "射精管开口于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 73",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:263",
+    "effectiveContentHash": "69eb2635653c34183a65dfc5454b73e3c2148171bc698976800671eb755456fb",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "精索连于睾丸上端与腹股沟管腹环，包含输精管等；非由附睾尾起始（输精管由附睾尾续）。",
+    "kind": "单选",
+    "knowledge": "精索",
+    "localID": 263,
+    "medicallyReviewed": true,
+    "options": [
+      "起于附睾尾",
+      "穿过腹股沟管",
+      "内有射精管",
+      "上端连于膀胱底",
+      "全长可分为四部分"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列关于精索的描述,正确的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 74",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:264",
+    "effectiveContentHash": "efdf7c728975c6252a4dc01009026cb07bddbcfd2ac502f3afdadba482616661",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "前列腺上端宽,称为前列腺底，邻膀胱颈；下端尖，邻尿生殖膈。直肠紧贴的是前列腺体后面。",
+    "kind": "单选",
+    "knowledge": "前列腺",
+    "localID": 264,
+    "medicallyReviewed": true,
+    "options": [
+      "尿生殖膈",
+      "直肠后壁",
+      "精囊外侧缘",
+      "膀胱尖",
+      "膀胱颈"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "根据本版教材，前列腺底直接邻接哪一结构？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 75",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:265",
+    "effectiveContentHash": "5481fda9a831d80ed4317ee63091c11b4e4dffc1097943df70db48fb0944b611",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "内向外依次为子宫部、峡部、壶腹部、漏斗部；伞不是第五部。",
+    "kind": "单选",
+    "knowledge": "输卵管",
+    "localID": 265,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫部,壶腹部、峡部、漏斗部",
+      "漏斗部、峡部、壶腹部、子宫部",
+      "子宫部、峡部、壶腹部、输卵管伞",
+      "子宫部、峡部、壶腹部、漏斗部",
+      "峡部、壶腹部、漏斗部、输卵管伞"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "输卵管全程由内侧向外侧分为四部,即( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 76",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:266",
+    "effectiveContentHash": "b33a4e9c9616c8608fbd0475e7a02a3bd91fe45582913ebf1504f5716f4f9d22",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "本版教材称输卵管结扎通常在峡部进行；峡部较细、较短且壁较厚。",
+    "kind": "单选",
+    "knowledge": "输卵管",
+    "localID": 266,
+    "medicallyReviewed": true,
+    "options": [
+      "子宫部",
+      "输卵管峡部",
+      "输卵管壶腹部",
+      "输卵管漏斗部",
+      "输卵管伞"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "按本版教材，输卵管结扎多在输卵管的哪个部位进行？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 77",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:267",
+    "effectiveContentHash": "e3de042f89c15fcdd6fe176b01515c2708dddcbfe6d15e1b0170d44253e25369",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "后缘有血管、神经、淋巴管出入；睾丸属于内生殖器。",
+    "kind": "单选",
+    "knowledge": "睾丸",
+    "localID": 267,
+    "medicallyReviewed": true,
+    "options": [
+      "位于阴囊内,属外生殖器",
+      "后缘有血管、神经、淋巴管出入",
+      "由前、后面和上、下缘",
+      "完全被包裹在睾丸鞘膜腔内",
+      "下端连于输精管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "正确描述睾丸的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 78",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:268",
+    "effectiveContentHash": "e0b1e9a0b84cdcec5eae1b223684e4c3844c9ed6f1c61e550bd1b94d988c3aa1",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "成年女性膀胱空虚时，子宫通常呈前倾前屈位；膀胱与直肠充盈可影响子宫的位置。",
+    "kind": "单选",
+    "knowledge": "子宫",
+    "localID": 268,
+    "medicallyReviewed": true,
+    "options": [
+      "直位",
+      "前倾后屈位",
+      "前倾前屈位",
+      "后倾前屈位",
+      "后倾后屈位"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "成年女性膀胱空虚时，子宫的正常位置通常是？",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 79",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:269",
+    "effectiveContentHash": "12ad785b6c1645a5c9fbfd8bb36859789298070df69f46cbec9ab7fa21feedbc",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "explanation": "阴茎是男性外生殖器；其余选项目标属于内生殖器。",
+    "kind": "单选",
+    "knowledge": "男性内生殖器",
+    "localID": 269,
+    "medicallyReviewed": true,
+    "options": [
+      "阴茎",
+      "前列腺",
+      "睾丸",
+      "附睾",
+      "输精管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "不属男性内生殖器的器官是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 80",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

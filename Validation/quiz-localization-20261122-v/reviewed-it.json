@@ -1,0 +1,110 @@
+{
+  "200": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, dove si trova la tonsilla palatina?",
+    "options": [
+      "Davanti all’arco palatoglosso",
+      "Nel recesso faringeo",
+      "Sopra il toro tubarico",
+      "Dietro l’arco palatofaringeo",
+      "Tra l’arco palatoglosso e l’arco palatofaringeo"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 75 dell’edizione elettronica, ISBN 9787524700302): La fossa tonsillare, situata tra l’arco palatoglosso e l’arco palatofaringeo, contiene la tonsilla palatina.",
+    "references": [
+      "https://www.unife.it/sveb/biotecnologie/insegnamenti/minisiti-anni-precedenti/istologia-e-anatomia-1/materiale-didattico/anatomia-1/materiale-didattico-di-supporto/faringe"
+    ]
+  },
+  "204": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, l’istmo delle fauci segna il confine tra la cavità orale e la faringe. Quali strutture lo delimitano?",
+    "options": [
+      "Ugola, archi palatoglossi e archi palatofaringei di entrambi i lati",
+      "Ugola, archi palatoglossi destro e sinistro e radice della lingua",
+      "Archi palatofaringei destro e sinistro, ugola e radice della lingua",
+      "Archi palatoglossi e archi palatofaringei di entrambi i lati e radice della lingua",
+      "Palato molle e radice della lingua"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 72 dell’edizione elettronica, ISBN 9787524700302): L’istmo delle fauci è delimitato dall’ugola, dai due archi palatoglossi e dalla radice della lingua.",
+    "references": [
+      "https://www.unife.it/sveb/biotecnologie/insegnamenti/minisiti-anni-precedenti/istologia-e-anatomia-1/materiale-didattico/anatomia-1/materiale-didattico-di-supporto/faringe"
+    ]
+  },
+  "231": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale regione è una sede frequente di epistassi?",
+    "options": [
+      "Volta della cavità nasale",
+      "Porzione anteroinferiore del setto nasale",
+      "Porzione superiore del setto nasale",
+      "Porzione superiore della parete laterale della cavità nasale",
+      "Porzione inferiore della parete laterale della cavità nasale"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 89 dell’edizione elettronica, ISBN 9787524700302): Nella porzione anteroinferiore del setto nasale i vasi sono numerosi e superficiali. Il manuale identifica questa regione come una sede in cui il sanguinamento si verifica facilmente.",
+    "references": [
+      "https://www.aooi.it/contents/attachment/c4/epista.pdf"
+    ]
+  },
+  "233": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, in posizione eretta, quale seno paranasale drena con difficoltà perché il suo ostio si trova al di sopra del pavimento del seno?",
+    "options": [
+      "Seno frontale",
+      "Seno sfenoidale",
+      "Seno mascellare",
+      "Cellule etmoidali anteriori",
+      "Cellule etmoidali posteriori"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 22 dell’edizione elettronica, ISBN 9787524700302): L’ostio del seno mascellare sbocca nel meato nasale medio e si trova al di sopra del pavimento del seno. In posizione eretta, questa disposizione ostacola il drenaggio, senza impedirlo del tutto.",
+    "references": [
+      "https://www.unife.it/medicina/radiologiamedica/insegnamenti/anatomia-istologia-e-genetica-umana-nelle-scienze-radiologiche/modulo-di-anatomia-umana-di-base/5_respiratorio/at_download/file"
+    ]
+  },
+  "235": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, qual è la parte più stretta della cavità laringea?",
+    "options": [
+      "Adito laringeo",
+      "Rima del vestibolo",
+      "Rima della glottide",
+      "Vestibolo laringeo",
+      "Cavità infraglottica"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 92 dell’edizione elettronica, ISBN 9787524700302): La rima della glottide è la parte più stretta. Si trova tra le due pieghe vocali e le porzioni basali corrispondenti delle cartilagini aritenoidi.",
+    "references": [
+      "https://www.unife.it/medicina/radiologiamedica/insegnamenti/anatomia-istologia-e-genetica-umana-nelle-scienze-radiologiche/modulo-di-anatomia-umana-di-base/5_respiratorio/at_download/file"
+    ]
+  },
+  "239": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale affermazione sulla cavità pleurica è errata?",
+    "options": [
+      "È delimitata dalla pleura parietale e dalla pleura viscerale",
+      "È uno spazio chiuso",
+      "La pressione al suo interno è inferiore a quella atmosferica",
+      "Contiene un polmone e una piccola quantità di liquido sieroso",
+      "Le cavità destra e sinistra non comunicano tra loro"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 95 dell’edizione elettronica, ISBN 9787524700302): Su ciascun lato, la cavità pleurica è uno spazio potenziale chiuso tra i due foglietti pleurici. Normalmente la pressione al suo interno è inferiore a quella atmosferica. Contiene poco liquido sieroso, non il polmone, che si trova nella cavità toracica.",
+    "references": [
+      "https://www.unife.it/medicina/radiologiamedica/insegnamenti/anatomia-istologia-e-genetica-umana-nelle-scienze-radiologiche/modulo-di-anatomia-umana-di-base/5_respiratorio/at_download/file"
+    ]
+  }
+}

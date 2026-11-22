@@ -1,0 +1,104 @@
+"""Candidate-only exact source intake for legacy anatomy 258, 262, 263, 268 and 269, never write live content."""
+import copy,hashlib,json,pathlib,re,sqlite3
+from urllib.parse import urlsplit
+out=pathlib.Path(__file__).resolve().parent
+root=out.parents[1]
+prior=out.with_name('quiz-localization-20261121-h')
+app=pathlib.Path.home()/'Applications/MedCore.app/Contents/Resources'
+support=pathlib.Path.home()/'Library/Containers/app.medcore.mac/Data/Library/Application Support'
+db=support/'MedCore'
+name='ReviewedQuizLocalizations'
+edition='9787524700302'
+pkg='E1CB0001-0000-4000-8000-000000000001'
+want={258:[104],262:[106,109],263:[106,106],268:[112],269:[104,107]}
+langs=['ar','de','en','es','fr','ja','ko','pt','ru','zh-Hant']
+def sha(data):return hashlib.sha256(data).hexdigest()
+def read(path):return json.loads(path.read_bytes())
+def save(path,value):path.write_text(json.dumps(value,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
+def ro(path):return sqlite3.connect(path.as_uri()+'?mode=ro',uri=True)
+def fingerprint(q):
+    parts=[q['prompt'],'\x1f'.join(q['options']),q['kind'],str(q['answer']),','.join(map(str,q.get('answerIndices') or [])),q.get('answerText') or '']
+    return sha('\x1e'.join(parts).encode())
+def digest(q):
+    return sha(''.join(f'{len(v.encode())}:{v}' for v in [q['prompt'],*q['options'],q['explanation'],q.get('answerText') or '']).encode())
+baseline=(app/(name+'.json')).read_bytes()
+assert sha(baseline)=='430811808cd441d4794d7843e5d7a13f086ab2c73542df380aa7ed5461975397'
+assert baseline==(root/'Resources'/(name+'.json')).read_bytes()
+candidate=(prior/(name+'.candidate.json')).read_bytes()
+assert sha(candidate)=='0d3ff08e57fd04c1539bde5e9c9d007a5792ccc3b22d26ad4c3ef134e9949b55'
+pack=json.loads(candidate)
+assert len(pack['items'])==196 and pack['items'][:35]==json.loads(baseline)['items']
+correction_bytes=(app/'ReviewedPublicCorrections.json').read_bytes()
+assert sha(correction_bytes)=='ca6fd7eec33cbec36426578c8db7930c7557304129657602aafc5e73d1837234'
+corrections={r['identity']['localID']:r for r in json.loads(correction_bytes) if r['identity']['namespace']==pkg and r['identity']['localID'] in want}
+assert set(corrections)==set(want)
+native={q['localID']:q for q in read(out/'native-rows.json')}
+assert set(native)==set(want)
+book=(support/'MedCoreTextbookOriginals'/(edition+'-clean-reading-final.txt')).read_bytes()
+assert sha(book)=='43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c'
+chunks=re.split(r'^第([0-9]+)页(?:〔[^〕]*〕)?[ \t]*$',book.decode().replace('\r\n','\n').replace('\r','\n'),flags=re.M)
+pages={int(k):p.strip() for k,p in zip(chunks[1::2],chunks[2::2])}
+assert set(pages)==set(range(1,245))
+review=read(out/'source-review.json')
+assert review['canonicalSHA256']==sha(book)
+assert set(map(int,review['decisions']))==set(want)
+for i,decision in review['decisions'].items():
+    assert ord(decision['key'])-ord('A')==native[int(i)]['answer']
+    for loc in decision['evidence']:
+        assert sum(loc['anchor'] in b and sha(b.encode())==loc['paragraphHash'] for b in pages[loc['page']].split('\n\n'))==1
+
+with ro(db/'private-v2.sqlite') as c:
+    filename,pm=c.execute('select filename,manifest from installed_packages where package_id=?',(pkg,)).fetchone()
+assert pathlib.Path(filename).name==filename and sha((db/filename).read_bytes())==json.loads(pm)['sha256']
+with ro(db/filename) as c:
+    raw=c.execute('select id,payload from questions where id in (258,262,263,268,269) order by id').fetchall()
+assert [i for i,_ in raw]==list(want)
+source='\n'.join((root/'Sources/MedCore'/p).read_text() for p in ('ExpandedTextbookLinks.swift','Batch30TextbookLinks.swift'))
+fixtures={}
+anchor_counts=0
+for i,data in raw:
+    ident=f'{pkg}:{i}'
+    before=json.loads(data)
+    q=native[i]
+    assert q['kind']=='单选' and len(q['options'])==5 and q.get('answerIndices')==[q['answer']] and not q.get('answerText')
+    assert q['packageNamespace']==pkg and q['developmentOnly'] and q['medicallyReviewed'] and q.get('catalogEditionID') is None
+    assert before['explanation']=='原文件未提供解析。' and q['explanation']!=before['explanation']
+    c=corrections[i]
+    for field in ('prompt','options','answer','answerIndices','sourceReference','explanation'):
+        ck={'answerIndices':'indices'}.get(field,field)
+        assert c['before'][ck]==before[field] and c['after'][ck]==q[field],(i,field)
+        if field!='explanation':
+            assert (before[field]!=q[field])==(i==268 and field=='prompt'),(i,field)
+    assert all(q[k]==c['identity'][k] for k in ('kind','chapter','knowledge','localID','developmentOnly','textbook'))
+    assert [x['page'] for x in c['locators']]==want[i] and all(x['edition']==edition for x in c['locators'])
+    for loc in c['locators']:
+        body=pages[loc['page']]
+        anchor=loc['anchor'].replace(r'\u3000','　')
+        assert sum(anchor in b and sha(b.encode())==loc['paragraphHash'] for b in body.split('\n\n'))==1,(i,loc['page'])
+        anchor_counts+=1
+    fixtures[i]=q
+added=[]
+for lang in langs:
+    reviewed=read(out/f'reviewed-{lang}.json')
+    assert set(map(int,reviewed))==set(want)
+    for i,q in fixtures.items():
+        v=reviewed[str(i)]
+        assert v['answer']==q['answer'] and len(v['options'])==5 and len(set(v['options']))==5
+        assert all(isinstance(x,str) and x.strip() for x in [v['prompt'],v['explanation'],*v['options']])
+        prompt=v['prompt'].casefold()
+        alt={'ar':['السادسة','6'],'de':['sechsten auflage','6. auflage'],'en':['sixth edition','6th edition'],'es':['sexta edición','6.ª edición','6ª edición'],'fr':['6e édition','6ᵉ édition','sixième édition'],'ja':['第6版','第６版','第六版'],'ko':['제6판','제 6판','제6 판'],'pt':['6ª edição','6.ª edição','sexta edição'],'ru':['6-му изданию','6-го издания','6-е издание','шестому изданию'],'zh-Hant':['第六版','第 6 版']}
+        assert any(x in prompt for x in alt[lang]), (lang,i,'explicit source-edition scope')
+        assert v['references'] and all(urlsplit(u).scheme=='https' and urlsplit(u).hostname for u in v['references'])
+        val={k:v[k] for k in ('prompt','options','explanation','references')}
+        val['sourceDigest']=digest(q)
+        assert val['sourceDigest']!=digest(dict(q,explanation='原文件未提供解析。'))
+        added.append(dict(editionID=edition,language=lang,questionID=f'{pkg}:{i}',questionFingerprint=fingerprint(q),value=val))
+combined=copy.deepcopy(pack)
+combined['items']+=added
+assert len(combined['items'])==246==len({(r['questionID'],r['language']) for r in combined['items']})
+assert len(added)==50 and not any(x['questionID'] in {f'{pkg}:266',f'{pkg}:285'} for x in combined['items'])
+save(out/(name+'.candidate.json'),combined)
+save(out/'resolver-correction-anchors.json',{f'{pkg}:{i}':[[fingerprint(fixtures[i]),x['edition']] for x in c['locators']] for i,c in corrections.items()})
+save(out/'new-rows.json',dict(version=1,items=read(prior/'new-rows.json')['items']+added))
+save(out/'source-fixture.json',read(prior/'source-fixture.json')+list(fixtures.values()))
+print(f'{len(added)} new rows / {anchor_counts} exact anchors; 196 prior rows unchanged; candidate SHA256 {sha((out/(name+".candidate.json")).read_bytes())}')

@@ -1,0 +1,116 @@
+{
+  "197": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde se encuentran las tenias del colon, las haustras y los apéndices omentales?",
+    "options": [
+      "En todo el intestino grueso",
+      "En el recto",
+      "En el apéndice vermiforme",
+      "En el íleon",
+      "En el colon y el ciego"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 79): Esta edición describe los tres como rasgos externos del ciego y el colon, no de todo el intestino grueso.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/01/Perfil-de-referencia-Anatomi%CC%81a-Bloque-4-2025-0.pdf",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "199": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿a qué distancia de los incisivos centrales se encuentra el primer estrechamiento del esófago?",
+    "options": [
+      "5 cm",
+      "8 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 76): El primer estrechamiento se sitúa en la unión faringoesofágica, a la altura del borde inferior del cuerpo de la sexta vértebra cervical, a unos 15 cm de los incisivos centrales.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/01/Perfil-de-referencia-Anatomi%CC%81a-Bloque-4-2025-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "202": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de las siguientes estructuras no pertenece al tubo digestivo inferior?",
+    "options": [
+      "Duodeno",
+      "Yeyuno",
+      "Íleon",
+      "Ciego",
+      "Colon"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 69): Esta edición define el tubo digestivo superior desde la cavidad oral hasta el duodeno inclusive y el inferior desde el yeyuno hasta el ano. El duodeno pertenece al intestino delgado, pero aquí se clasifica como parte del tubo digestivo superior.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/01/Perfil-de-referencia-Anatomi%CC%81a-Bloque-4-2025-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "209": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿a qué altura se sitúa el borde superior del hígado en la línea medioclavicular derecha?",
+    "options": [
+      "Cuarto espacio intercostal",
+      "Quinto espacio intercostal",
+      "Cuarta costilla",
+      "Quinta costilla",
+      "Sexta costilla"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 83): En la proyección en superficie de esta edición, el borde superior se sitúa a la altura de la quinta costilla en la línea medioclavicular derecha y del quinto espacio intercostal en la izquierda.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "226": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde se localiza el ventrículo laríngeo?",
+    "options": [
+      "Entre los dos pliegues vestibulares",
+      "Entre los dos pliegues vocales",
+      "Dentro del vestíbulo laríngeo",
+      "Dentro de la cavidad infraglótica",
+      "Entre el pliegue vestibular y el pliegue vocal, en la parte lateral de la región media de la cavidad laríngea"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 92): El ventrículo laríngeo es un receso lateral de la región media de la cavidad laríngea. Se sitúa entre el pliegue vestibular y el vocal del mismo lado.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/08/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-Bloque-1-2026-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "230": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el mediastino es correcta?",
+    "options": [
+      "Se encuentra dentro de la cavidad peritoneal",
+      "La fascia endoabdominal forma su límite inferior",
+      "Contiene el corazón y los pulmones",
+      "La pleura mediastínica forma sus límites laterales",
+      "La fascia endotorácica forma sus límites laterales"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 97): El mediastino se sitúa entre las pleuras mediastínicas derecha e izquierda y su límite inferior es el diafragma. Los pulmones no forman parte de su contenido.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

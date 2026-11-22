@@ -1,0 +1,27 @@
+[
+  {
+    "answerIndices": [
+      1
+    ],
+    "developmentOnly": true,
+    "options": [
+      "十二指肠升部",
+      "十二指肠上部",
+      "十二指肠下部",
+      "十二指肠降部",
+      "十二指肠水平部"
+    ],
+    "kind": "单选",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "localID": 190,
+    "medicallyReviewed": true,
+    "chapter": "第二章 消化系统",
+    "prompt": "十二指肠球位于( )",
+    "explanation": "十二指肠上部靠近幽门的一段较薄，腔较宽、黏膜光滑，称十二指肠球。",
+    "answer": 1,
+    "difficulty": 1,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 1",
+    "knowledge": "十二指肠"
+  }
+]

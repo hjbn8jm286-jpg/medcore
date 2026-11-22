@@ -1,0 +1,110 @@
+{
+  "197": {
+    "prompt": "D’après la 6e édition chinoise du manuel, où trouve-t-on à la fois les bandelettes coliques, les haustrations et les appendices omentaux ?",
+    "options": [
+      "Sur toute la longueur du gros intestin",
+      "Dans le rectum",
+      "Dans l’appendice vermiforme",
+      "Dans l’iléon",
+      "Dans le côlon et le cæcum"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 79 de l’édition électronique, ISBN 9787524700302) : Le cæcum et le côlon présentent ces trois caractéristiques externes ; elles ne se retrouvent pas sur toute la longueur du gros intestin.",
+    "references": [
+      "https://academie-medecine.fr/le-dictionnaire/index.php?q=bandelettes+longitudinales+du+c%C3%B4lon"
+    ]
+  },
+  "199": {
+    "prompt": "D’après la 6e édition chinoise du manuel, à quelle distance des incisives centrales se trouve le premier rétrécissement de l’œsophage ?",
+    "options": [
+      "5 cm",
+      "8 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 76 de l’édition électronique, ISBN 9787524700302) : Le premier rétrécissement se trouve à la jonction pharyngo-œsophagienne, au niveau du bord inférieur du corps de la sixième vertèbre cervicale, à environ 15 cm des incisives centrales.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "202": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel organe ne fait pas partie du tube digestif inférieur ?",
+    "options": [
+      "Duodénum",
+      "Jéjunum",
+      "Iléon",
+      "Cæcum",
+      "Côlon"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 69 de l’édition électronique, ISBN 9787524700302) : Dans cette classification, le tube digestif supérieur s’étend de la cavité orale au duodénum, et le tube digestif inférieur du jéjunum à l’anus. Le duodénum appartient à l’intestin grêle, mais pas au tube digestif inférieur.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  },
+  "209": {
+    "prompt": "D’après la 6e édition chinoise du manuel, à quel repère correspond la limite supérieure du foie sur la ligne médioclaviculaire droite ?",
+    "options": [
+      "4e espace intercostal",
+      "5e espace intercostal",
+      "4e côte",
+      "5e côte",
+      "6e côte"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 83 de l’édition électronique, ISBN 9787524700302) : La limite supérieure du foie correspond à la 5e côte sur la ligne médioclaviculaire droite, et au 5e espace intercostal sur la ligne médioclaviculaire gauche.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/semiologie/enseignement/esemio2/site/html/9.html"
+    ]
+  },
+  "226": {
+    "prompt": "D’après la 6e édition chinoise du manuel, où se situe le ventricule du larynx ?",
+    "options": [
+      "Entre les deux plis vestibulaires",
+      "Entre les deux plis vocaux",
+      "Dans le vestibule du larynx",
+      "Dans la cavité infraglottique",
+      "Entre le pli vestibulaire et le pli vocal, dans la partie latérale de l’étage moyen de la cavité laryngée"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 92 de l’édition électronique, ISBN 9787524700302) : Le ventricule est un récessus qui prolonge latéralement l’étage moyen de la cavité laryngée. Il se trouve entre le pli vestibulaire et le pli vocal du même côté.",
+    "references": [
+      "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=ventricule+du+larynx"
+    ]
+  },
+  "230": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur le médiastin est exact ?",
+    "options": [
+      "Il se trouve dans la cavité péritonéale",
+      "Sa limite inférieure est le fascia endoabdominal",
+      "Il contient le cœur et les poumons",
+      "Ses limites latérales sont les plèvres médiastinales",
+      "Ses limites latérales sont le fascia endothoracique"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 97 de l’édition électronique, ISBN 9787524700302) : Le médiastin occupe l’espace entre les deux plèvres médiastinales. Il est limité en bas par le diaphragme et ne contient pas les poumons.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/anatomie-pathologique/enseignement/anapath_48/site/html/2.html"
+    ]
+  }
+}

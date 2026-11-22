@@ -1,0 +1,39 @@
+# Optional overlay. Do not enable until qualified excerpts and a server-only
+# DeepSeek API credential are available; see README.md.
+x-review-config: &review-config
+  MEDCORE_DEEPSEEK_REVIEW: "1"
+  MEDCORE_DEEPSEEK_API_KEY_FILE: /run/secrets/deepseek_api_key
+  MEDCORE_DEEPSEEK_EVIDENCE_FILE: /review/excerpts.json
+  MEDCORE_DEEPSEEK_EVIDENCE_SHA256: ${MEDCORE_DEEPSEEK_EVIDENCE_SHA256:?Set the vetted excerpt SHA-256}
+  MEDCORE_DEEPSEEK_MODEL: ${MEDCORE_DEEPSEEK_MODEL:-deepseek-flash}
+  MEDCORE_DEEPSEEK_DAILY_LIMIT: ${MEDCORE_DEEPSEEK_DAILY_LIMIT:-50}
+x-review-evidence: &review-evidence ./review/excerpts.json:/review/excerpts.json:ro
+services:
+  api:
+    environment: *review-config
+    secrets: [deepseek_api_key]
+    volumes: [*review-evidence]
+  deepseek-review:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    env_file: production.env
+    environment:
+      <<: *review-config
+      MEDCORE_AUTH_DB: /data/accounts.sqlite
+      MEDCORE_AUTH_SECRET_FILE: /run/secrets/auth_secret
+    secrets: [auth_secret, deepseek_api_key]
+    volumes: ["private_data:/data", *review-evidence]
+    command: [flask, --app, account, process-ai-reviews, --watch]
+    depends_on:
+      api: {condition: service_healthy}
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging:
+      options: {max-size: 10m, max-file: "3"}
+secrets:
+  deepseek_api_key:
+    file: ./secrets/deepseek_api_key

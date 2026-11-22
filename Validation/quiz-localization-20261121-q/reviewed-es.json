@@ -1,0 +1,99 @@
+{
+  "208": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde se encuentra el receso piriforme?",
+    "options": [
+      "Nasofaringe",
+      "Orofaringe",
+      "Laringofaringe",
+      "Cavidad laríngea",
+      "Cavidad nasal"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 75): El receso piriforme se localiza en la laringofaringe, junto a la entrada de la laringe, no dentro de la cavidad laríngea.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/08/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-Bloque-1-2026-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "216": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de las siguientes listas corresponde a las glándulas digestivas?",
+    "options": [
+      "Hígado, páncreas, bazo y glándulas salivales mayores",
+      "Hígado, páncreas y vesícula biliar",
+      "Hígado, páncreas y amígdala palatina",
+      "Hígado, páncreas, bazo y glándulas pequeñas de la pared del tubo digestivo",
+      "Hígado, páncreas, glándulas salivales mayores y glándulas pequeñas de la pared del tubo digestivo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 69): Las glándulas digestivas mayores incluyen las glándulas salivales mayores, el hígado y el páncreas. También hay glándulas pequeñas en la pared del tubo digestivo. La vesícula biliar almacena bilis y no es una glándula digestiva.",
+    "references": [
+      "https://www.zaragoza.unam.mx/wp-content/2022/Licenciaturas/Medico_Cirujano/Manuales/Manual_Histologia_Tomo_1_2025.pdf",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "218": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de los siguientes segmentos intestinales no presenta tenias del colon?",
+    "options": [
+      "Ciego",
+      "Colon transverso",
+      "Colon descendente",
+      "Colon sigmoide",
+      "Recto"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 79 y 81): El ciego y las porciones del colon enumeradas presentan tenias. En el recto no se observan esas bandas diferenciadas.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "221": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de las siguientes opciones describe el vestíbulo laríngeo?",
+    "options": [
+      "Porción entre la entrada de la laringe y el nivel de la hendidura vestibular",
+      "Porción de la cavidad laríngea por debajo de la hendidura glótica",
+      "Porción de la cavidad laríngea por debajo de la hendidura vestibular",
+      "Porción entre la hendidura vestibular y la glótica",
+      "Porciones que se extienden lateralmente desde la región media de la cavidad laríngea"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 92): El vestíbulo laríngeo va desde la entrada de la laringe hasta la hendidura vestibular. Entre la hendidura vestibular y la glótica queda la región media de la cavidad laríngea, desde la que se proyectan lateralmente los ventrículos laríngeos.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/08/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-Bloque-1-2026-0.pdf",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2024/09/Perfil-de-referencia-Anatomi%CC%81a-Bloque-1-2025.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "227": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿a la altura de qué costilla cruza el borde inferior del pulmón la línea axilar media?",
+    "options": [
+      "Quinta costilla",
+      "Sexta costilla",
+      "Séptima costilla",
+      "Octava costilla",
+      "Décima costilla"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 96): La proyección en superficie del borde inferior del pulmón cruza la línea axilar media a la altura de la octava costilla. El borde inferior de la pleura queda más abajo en la misma línea.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/cardiovascular_system/thorax_wall_ans.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

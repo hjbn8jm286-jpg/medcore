@@ -1,0 +1,198 @@
+{
+  "197": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "三项外形标志均见于盲肠和结肠，并非见于整个大肠。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "结肠"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 197
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "199": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "第一狭窄位于咽与食管相续处，平第6颈椎体下缘，距中切牙约15 cm。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "食管"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 199
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "202": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "从口腔到十二指肠为上消化道，空肠到肛门为下消化道。十二指肠属于小肠，却不属于下消化道。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "下消化道"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 202
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "209": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 2
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "肝上界在右锁骨中线处平第5肋；在左锁骨中线处平第5肋间隙，不能混同。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "肝"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 209
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "226": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "喉室是喉中间腔向两侧突出的隐窝，位于同侧前庭襞与声襞之间。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "喉"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 226
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "230": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "纵隔位于两侧纵隔胸膜之间；下界是膈，肺不属于纵隔内容。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "纵隔"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 230
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  }
+}

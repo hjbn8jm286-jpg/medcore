@@ -1,0 +1,92 @@
+{
+  "208": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, onde fica o recesso piriforme?",
+    "options": [
+      "Nasofaringe",
+      "Orofaringe",
+      "Laringofaringe",
+      "Cavidade laríngea",
+      "Cavidade nasal"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 75 da edição eletrônica, ISBN 9787524700302): O recesso piriforme fica na laringofaringe, em cada lado do ádito da laringe, e não na cavidade laríngea.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "216": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas fazem parte das glândulas digestivas?",
+    "options": [
+      "Fígado, pâncreas, baço e glândulas salivares maiores",
+      "Fígado, pâncreas e vesícula biliar",
+      "Fígado, pâncreas e tonsila palatina",
+      "Fígado, pâncreas, baço e pequenas glândulas da parede do tubo digestório",
+      "Fígado, pâncreas, glândulas salivares maiores e pequenas glândulas da parede do tubo digestório"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 69 da edição eletrônica, ISBN 9787524700302): As glândulas digestivas incluem as grandes glândulas (glândulas salivares maiores, fígado e pâncreas) e as pequenas glândulas da parede do tubo digestório. A vesícula biliar armazena bile e não é uma glândula digestiva.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-digestorio/"
+    ]
+  },
+  "218": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual segmento intestinal não apresenta tênias do cólon?",
+    "options": [
+      "Ceco",
+      "Cólon transverso",
+      "Cólon descendente",
+      "Cólon sigmoide",
+      "Reto"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 79 e 81 da edição eletrônica, ISBN 9787524700302): O ceco e os diversos segmentos do cólon têm tênias do cólon. O reto não apresenta tênias típicas.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-digestorio/"
+    ]
+  },
+  "221": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, o que se entende por vestíbulo da laringe?",
+    "options": [
+      "Parte entre o ádito da laringe e o plano da rima do vestíbulo",
+      "Parte da cavidade laríngea abaixo da rima da glote",
+      "Parte da cavidade laríngea abaixo da rima do vestíbulo",
+      "Parte entre a rima do vestíbulo e a rima da glote",
+      "Parte formada pelos prolongamentos laterais da região média da cavidade laríngea"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 92 da edição eletrônica, ISBN 9787524700302): O vestíbulo estende-se do ádito da laringe até o plano da rima do vestíbulo. A região entre as rimas do vestíbulo e da glote é a parte média da cavidade laríngea.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "227": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, em qual costela o limite inferior do pulmão cruza a linha axilar média?",
+    "options": [
+      "5ª costela",
+      "6ª costela",
+      "7ª costela",
+      "8ª costela",
+      "10ª costela"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 96 da edição eletrônica, ISBN 9787524700302): A projeção do limite inferior do pulmão cruza a linha axilar média no nível da 8ª costela. Na mesma linha, o limite inferior da pleura fica mais abaixo.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-respiratorio/"
+    ]
+  }
+}

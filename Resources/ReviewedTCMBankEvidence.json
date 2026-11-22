@@ -1,0 +1,4231 @@
+{
+  "canonicalSHA256": "eb9eba35b0755847801fb94ac69cf1fb7a8e81537cd3b782f95344bd6b1e1925",
+  "edition": "9787524703235",
+  "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+  "rows": [
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 32,
+      "locators": [
+        {
+          "anchor": "可以向其相反的方向转化",
+          "page": 22,
+          "paragraphHash": "07a8ad14f9bece1e48b11d3e0dfe945244bb35bcd14f9c0e9ab496fb2a7225da"
+        },
+        {
+          "anchor": "可以表现为渐变的形式",
+          "page": 22,
+          "paragraphHash": "3068d4645ea725c1a4634540d0a14f6b86ada0fd5c910ae4eaa0fc92342e7efa"
+        },
+        {
+          "anchor": "阴阳互藏互根是阴阳转化的内在根据",
+          "page": 22,
+          "paragraphHash": "47c21ab2da921273f43c892e52f31ddc4adbc7c4f8dc657c76c15a6d640cc379"
+        },
+        {
+          "anchor": "一般产生于事物发展变化的“物极”阶段",
+          "page": 22,
+          "paragraphHash": "02fdb848c527ed1c875d88ce5ff344454f7b28aa3b6ef2693358b4a03f9ccea6"
+        }
+      ],
+      "questionHash": "b92a41487e5b6c9f11d387048fc22370a2a0ac132f7750fc48ad2138b62be672"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 107,
+      "locators": [
+        {
+          "anchor": "脾喜燥洁而恶湿浊的生理特性",
+          "page": 52,
+          "paragraphHash": "9072b75435bf00ad8e9dd01366296d536958bd954737fc579345db6a6fcc9326"
+        }
+      ],
+      "questionHash": "d092bd976f23652722b6a4f72ec0980b9ce5b175762619169e343c41b2462bcb"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 192,
+      "locators": [
+        {
+          "anchor": "二者之间可以相互资生、相互转化",
+          "page": 93,
+          "paragraphHash": "4ca8b9886e12b89817ae812d11f1a040a264cebb001aaeb7643a82e4f8b1fe4e"
+        },
+        {
+          "anchor": "夺血者无汗",
+          "page": 93,
+          "paragraphHash": "3bc2863879ef174baaaee942558a9ac2c3eea7b23ac8bf7a66404f6f6670f44d"
+        }
+      ],
+      "questionHash": "0a7e0eab27e3943aa724b3905c8b2cc09f351a5995cb6e6cb5c10fa687ce4b0e",
+      "supportNote": "本版电子正文直接支持津血同源，并在本段引用「夺血者无汗」；不把题干另一半引文冒称同段原文。"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 279,
+      "locators": [
+        {
+          "anchor": "形态结构、生理功能、心理状态方面相对稳定",
+          "page": 122,
+          "paragraphHash": "5d756d5e99144bb1a6680b8b33c3bbe0aa0d4da666ee7bad57a3ee28c5e1a018"
+        }
+      ],
+      "questionHash": "1fc3115e1a00c532a853bdcbd5003cd5d902ba34bb83c1e3c2c9946fd12012b4"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 280,
+      "locators": [
+        {
+          "anchor": "阴阳平和质是功能较为协调的体质类型",
+          "page": 127,
+          "paragraphHash": "f73569471f5e49afe71907256f987b4f3e28da7b1feac7663c848d0884b09de9"
+        },
+        {
+          "anchor": "具有兴奋、好动、偏热特征",
+          "page": 127,
+          "paragraphHash": "25d32d8078a03a1a4fedbdc7d8c6f22126a3909cb6b089800ec6a960ed2b0a2b"
+        },
+        {
+          "anchor": "性格内向，喜静少动",
+          "page": 128,
+          "paragraphHash": "034e0d8ded4cac04668835b310f8c0ca71bbb07b4e81bb3ad690582b8fbb61f0"
+        }
+      ],
+      "questionHash": "7d81340884c8a73ba52816d5ae92943699db528fa8d8a977c08abb15c26cdacd"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 281,
+      "locators": [
+        {
+          "anchor": "嗜食肥甘厚味可助湿生痰，形成痰湿体质；嗜食辛辣则易化火灼津，形成",
+          "page": 126,
+          "paragraphHash": "4bf9c03172a5ed4c89794a1c2d1332131d639555adfca76ea6b3e5c7fa2ec336"
+        }
+      ],
+      "questionHash": "934975e9f023a17cf312e29726477cfdbe95a877106dc6ce3169e19cecb8c7f5"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 282,
+      "locators": [
+        {
+          "anchor": "先天禀赋决定着个体体质的相对稳定性",
+          "page": 123,
+          "paragraphHash": "be2afd2bb90979ec084c466cb3af3d76f78e320d45004fa961b490f49fa8a481"
+        },
+        {
+          "anchor": "先天因素，是体质形成的基础",
+          "page": 125,
+          "paragraphHash": "c8a814c753685821354f0c96468c260139b30e74f0bb8cd3492b42ccabd11d9f"
+        }
+      ],
+      "questionHash": "bc3626e6db05a67fa6f1e552748c756c79d328ec8b2b76b8bdca0d2b6e355105"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 283,
+      "locators": [
+        {
+          "anchor": "及《灵枢·卫气失常》将人分为肥人与瘦人，肥胖体质又以其形态特",
+          "page": 123,
+          "paragraphHash": "1140a9658a313c46533fd7bca5daa2d97f6f7bf68d03d75c6b17a4e64418e23b"
+        }
+      ],
+      "questionHash": "03e5b939971c7a4c65730657af852c8fa4450d677e947c1833a71f81acf10b93"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 284,
+      "locators": [
+        {
+          "anchor": "体质评价具有可预测性",
+          "page": 123,
+          "paragraphHash": "83e3075b49fdb1b6af74f7a0fa8459a8f50652fa4724fa95d38cf3f195880062"
+        },
+        {
+          "anchor": "形神一体性、群类趋同性、相对稳定性",
+          "page": 122,
+          "paragraphHash": "d1777dfbb87f6fdcb6c6b02e4cd3ec7b159d6f9c7182480c037c884281c870eb"
+        },
+        {
+          "anchor": "体质因素决定个体对某种病邪的易感性",
+          "page": 130,
+          "paragraphHash": "efb59e6f02f5c0017c708866dc881fcee2c5ebae5d4b767881f8375db48e5c0d"
+        }
+      ],
+      "questionHash": "6184b8e220dbf5de205f91ee6d10c5330bbeeb4107971516daeba3a124d79c27"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 285,
+      "locators": [
+        {
+          "anchor": "阴阳均未充分成熟，故又称为“稚阴稚阳之体”。小儿的体质特点是脏腑娇嫩",
+          "page": 126,
+          "paragraphHash": "3ea8a0726bca1484f262b3445618a9a1aedef83119899ed0fba358d90202d265"
+        }
+      ],
+      "questionHash": "cf60c95cac9b87b22c512d7eec0e3d389712975eb193193c23be8aa9d77ac7dc"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 286,
+      "locators": [
+        {
+          "anchor": "动相对不足，受邪后多从寒化；素体津亏血虚者，易致邪从燥化；气虚湿盛者",
+          "page": 131,
+          "paragraphHash": "a3435118babbb00578a4a747261fe93da03d23603479569ddedb7b1070a3b44d"
+        }
+      ],
+      "questionHash": "9cee86fcbbaba7819f7f29abd2dc7b46ab1c203f8b0cc98a69baea6469c7143c"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 287,
+      "locators": [
+        {
+          "anchor": "嗜食肥甘厚味可助湿生痰，形成痰湿体质；嗜食辛辣则易化火灼津，形成",
+          "page": 126,
+          "paragraphHash": "4bf9c03172a5ed4c89794a1c2d1332131d639555adfca76ea6b3e5c7fa2ec336"
+        },
+        {
+          "anchor": "劳逸是影响体质的重要因素",
+          "page": 126,
+          "paragraphHash": "cd2d22a39e89f2f085a8bc084e150229715ad40df52f02150123137b52ac3b36"
+        },
+        {
+          "anchor": "进而影响人的体质",
+          "page": 126,
+          "paragraphHash": "48c1735737eaa3d2d7efd1a9e69bdec8a87732f4046c5813fce8f1786995a281"
+        },
+        {
+          "anchor": "素问·异法方宜论》详细论述了地域方土不同，受不同水土性质、气候类型、",
+          "page": 127,
+          "paragraphHash": "6c6555bbdb02ac0d8a3453fea00c2b89353943311681d58670aadbc9f64790ad"
+        },
+        {
+          "anchor": "性别差异以先天构成为基础",
+          "page": 126,
+          "paragraphHash": "263e754f8a66447913ca2bf692ca34fdb139f054406ec095477e7688caf5bad6"
+        }
+      ],
+      "questionHash": "2bd3a16bb478cbd82dc743d6829d08e5e3e7dfab243e29bef2f5cfcde559bc73"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 288,
+      "locators": [
+        {
+          "anchor": "性格内向，喜静少动",
+          "page": 128,
+          "paragraphHash": "034e0d8ded4cac04668835b310f8c0ca71bbb07b4e81bb3ad690582b8fbb61f0"
+        }
+      ],
+      "questionHash": "0d347831015dc2d7d3007a3cd5b28e4f020299d7c250c642c0aafebf702312cb"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 289,
+      "locators": [
+        {
+          "anchor": "忌肥腻厚味、辛辣燥烈之品",
+          "page": 132,
+          "paragraphHash": "50d9b22397624ce2167f87f075f1d2e8a06388e18777ac2b432431ff0575966c"
+        }
+      ],
+      "questionHash": "e4b1388e5c73092baba3ac542fb229ad6dbc63c75ae6c9e67bb335bc81ee4151"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 290,
+      "locators": [
+        {
+          "anchor": "易使气血津液凝结，经脉阻滞",
+          "page": 136,
+          "paragraphHash": "79a78876de131a8bc89a0c233a033f2d3cbf2443ef926b2383e4c6399af03ec7"
+        }
+      ],
+      "questionHash": "e8d721abb542899c73caa8fa295078eac1425f1f3d9080409e95e11e2ccf7cf0"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 291,
+      "locators": [
+        {
+          "anchor": "可使气机收敛，腠理、经络、筋脉收缩而挛急",
+          "page": 137,
+          "paragraphHash": "d1f16d933207b7a2a4c47b13a798236675bd488d8cf89bda6e2c4316e659c902"
+        }
+      ],
+      "questionHash": "e77b16087a24c752975bc77152af29e910cf7add150eecb57b76714c49079c38"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 292,
+      "locators": [
+        {
+          "anchor": "凝结阻滞不通，不通则痛",
+          "page": 136,
+          "paragraphHash": "79a78876de131a8bc89a0c233a033f2d3cbf2443ef926b2383e4c6399af03ec7"
+        }
+      ],
+      "questionHash": "cc1f11cf18262457910da9f3def4dbab4ca63da4498016d9cb6d97c700e39510"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 293,
+      "locators": [
+        {
+          "anchor": "风性开泄，指易使腠理疏泄开张而汗出",
+          "page": 136,
+          "paragraphHash": "61a91cb9fd16d9f46ac83ac1051831894ff8041c0640eb45ec80002f80ca5839"
+        }
+      ],
+      "questionHash": "fbbfff92fd860431436835ed2e4ad235a60fe8030863d1c11d995a3ae5427f7f"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 294,
+      "locators": [
+        {
+          "anchor": "寒邪直中于里，称为“中寒”",
+          "page": 136,
+          "paragraphHash": "61a91cb9fd16d9f46ac83ac1051831894ff8041c0640eb45ec80002f80ca5839"
+        }
+      ],
+      "questionHash": "b1a20f881180541141372ab8d1a4d27b2d904de16773f2c459a3d16ac6251722"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 295,
+      "locators": [
+        {
+          "anchor": "寒为阴邪，易伤阳气",
+          "page": 136,
+          "paragraphHash": "79a78876de131a8bc89a0c233a033f2d3cbf2443ef926b2383e4c6399af03ec7"
+        },
+        {
+          "anchor": "湿为阴邪，易伤阳气，阻遏气机",
+          "page": 137,
+          "paragraphHash": "ec0796be057b2e6bbd08fe1d58b2f930de9243457b61c9279680616b55b8ffb5"
+        }
+      ],
+      "questionHash": "c7cb2010f9e2adc0f45659da398bce453bd144e7d8bfdd312d205396888491bd"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 296,
+      "locators": [
+        {
+          "anchor": "湿邪为病，易伤及人体下部",
+          "page": 138,
+          "paragraphHash": "c5351611dcd770cf514bf2ee73c6c05c0c5bfe84d825aa0baa402fe0d9f30120"
+        }
+      ],
+      "questionHash": "ef2e256154ff7defda80b8a8a97c629976facbea16c7dfda26f2de41355fc58e"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 297,
+      "locators": [
+        {
+          "anchor": "分泌物和排泄物秽浊不清",
+          "page": 137,
+          "paragraphHash": "c27968f835c8faa7008e5fd9e15ea3e9ad2d6356dc3b6b599a1974e41fdec601"
+        }
+      ],
+      "questionHash": "dab4ec9836ea8c329437987bd0cb4a163836a2937c0e51073b0cbe66a3283e8b"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 298,
+      "locators": [
+        {
+          "anchor": "可见肌肤不仁、关节疼痛沉重",
+          "page": 137,
+          "paragraphHash": "c27968f835c8faa7008e5fd9e15ea3e9ad2d6356dc3b6b599a1974e41fdec601"
+        }
+      ],
+      "questionHash": "252e0b6bbd4748b98f1ce83a1281cd94728dd596e552644c6a1eadbbbfc26155"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 299,
+      "locators": [
+        {
+          "anchor": "、口黏和舌苔厚滑黏腻等。二是病程的缠绵性。因湿性黏滞，易阻气机，",
+          "page": 138,
+          "paragraphHash": "c5351611dcd770cf514bf2ee73c6c05c0c5bfe84d825aa0baa402fe0d9f30120"
+        }
+      ],
+      "questionHash": "15e38c33938a6a96a1088bd69312e6badf461a85337fa642bc43efd508e7e111"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 300,
+      "locators": [
+        {
+          "anchor": "外感燥邪最易损伤津液",
+          "page": 138,
+          "paragraphHash": "915c0ad838657d4196dfb1875a410bee5d6e327915779accbe9f7d16fc98a126"
+        }
+      ],
+      "questionHash": "8259b1224d62202d8ad2adec65b07f95868fa4b38676d029fad68af92a75d45d"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 301,
+      "locators": [
+        {
+          "anchor": "最易损伤肺津，影响肺气之宣降",
+          "page": 138,
+          "paragraphHash": "915c0ad838657d4196dfb1875a410bee5d6e327915779accbe9f7d16fc98a126"
+        }
+      ],
+      "questionHash": "32866bafeb497c3d7e50efc985300364cedb765f6e38e26ce47a0f0010d78179"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 302,
+      "locators": [
+        {
+          "anchor": "迫血妄行，而致各种出血",
+          "page": 139,
+          "paragraphHash": "968926b9b5f675e357cf5372b9e64d45d5d9a7c8ddce7a7b67bc02b52a86d508"
+        }
+      ],
+      "questionHash": "b9b4b97d660a9e563dc2b367ceac473d6afcad5e9e0c0f4507193cfbc0f10744"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 303,
+      "locators": [
+        {
+          "anchor": "火热之邪入于营血，尤易影响心神",
+          "page": 138,
+          "paragraphHash": "0f025b99601717105c3a9196375bab617f501ada790b878f502e10789966fc68"
+        }
+      ],
+      "questionHash": "8d4c54f7f1f8a47e96c8a8a755f6694a9249b2af5c7fa137b4ef37d70c7bba52"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 304,
+      "locators": [
+        {
+          "anchor": "外感燥邪最易损伤津液",
+          "page": 138,
+          "paragraphHash": "915c0ad838657d4196dfb1875a410bee5d6e327915779accbe9f7d16fc98a126"
+        },
+        {
+          "anchor": "暑性升散，易扰心神，伤津耗气",
+          "page": 137,
+          "paragraphHash": "51eeeb1fee3f2ee1e134a8573809590a34d9f27bd80ed536d947e53bd94257cb"
+        },
+        {
+          "anchor": "一方面迫津外泄，使气随津泄",
+          "page": 138,
+          "paragraphHash": "0f025b99601717105c3a9196375bab617f501ada790b878f502e10789966fc68"
+        }
+      ],
+      "questionHash": "6eb79855038facffcab097b3105531fdf228e8413aae35d3e298a6ae591be9bf"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 305,
+      "locators": [
+        {
+          "anchor": "暑性升散，易扰心神，伤津耗气",
+          "page": 137,
+          "paragraphHash": "51eeeb1fee3f2ee1e134a8573809590a34d9f27bd80ed536d947e53bd94257cb"
+        },
+        {
+          "anchor": "暑邪致病，多夹湿邪为患",
+          "page": 137,
+          "paragraphHash": "5fb76fc4bea857ff7dfe9cc87d34b9ab5cf4f60102a54238fd8bb157a69f3c50"
+        }
+      ],
+      "questionHash": "85eb523b3f9d53e7e4b2c0f95568312354c34cb1aeace1cd684983317913c363"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 306,
+      "locators": [
+        {
+          "anchor": "幻无常，发病迅速",
+          "page": 136,
+          "paragraphHash": "61a91cb9fd16d9f46ac83ac1051831894ff8041c0640eb45ec80002f80ca5839"
+        }
+      ],
+      "questionHash": "066743b7d7cc49edbce113c319bba164230a9685062c8baa1dd1278301d14ab0",
+      "supportNote": "按题中病情转变速度对应风性数变的理论；不是诊断。"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 307,
+      "locators": [
+        {
+          "anchor": "高热、神昏谵语、四肢抽搐",
+          "page": 139,
+          "paragraphHash": "968926b9b5f675e357cf5372b9e64d45d5d9a7c8ddce7a7b67bc02b52a86d508"
+        },
+        {
+          "anchor": "（4）火热易生风动血火热之邪侵犯人体，燔灼肝经，",
+          "page": 138,
+          "paragraphHash": "0f025b99601717105c3a9196375bab617f501ada790b878f502e10789966fc68"
+        }
+      ],
+      "questionHash": "c81da9403ca542fbc0e8caca62e18c0582521424e7153f5de3dd906140ebefbb",
+      "supportNote": "核验热极生风的教材理论，并非对题中患者作临床诊断。"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 308,
+      "locators": [
+        {
+          "anchor": "“戾气”“异气”“毒气”“乖戾之气”",
+          "page": 139,
+          "paragraphHash": "9642b6b99d99b135013b8c39ae769747c71aafa1b2bf7e9ff2370a037be488f7"
+        }
+      ],
+      "questionHash": "b6cd6a2ad768321c9872bdc88c2692a2eadc96915bd76772dc2e0a8e1e6c142a"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 309,
+      "locators": [
+        {
+          "anchor": "气候因素、环境因素、预防措施和社会因素",
+          "page": 139,
+          "paragraphHash": "10bea04a9f26eaaacd828a30154865de45051be220548a835d4728b66fe58e17"
+        }
+      ],
+      "questionHash": "69a7337dbce53bf43f9dc1f1b300eea9e92cdc976611c33814eeeb5c056c9daa"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 310,
+      "locators": [
+        {
+          "anchor": "肝在志为怒，过怒则伤肝",
+          "page": 141,
+          "paragraphHash": "848bf86897e0205073bba180d449033fac1208a6c3c6840d13be8d87efa66ad6"
+        }
+      ],
+      "questionHash": "758f3ac2e83e7c5e2827210f9d4563368462cce384332719779be69a1baf7106"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 311,
+      "locators": [
+        {
+          "anchor": "情志内伤，最易损伤心肝脾三脏",
+          "page": 141,
+          "paragraphHash": "052033b5687fd6ee16bd570d37f557df94967ea82c112a5d922ecba98e578093"
+        }
+      ],
+      "questionHash": "bed82637baaccc6664e6c907a305d583ead3213477ebf96d6f825cadb0a66fda"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 312,
+      "locators": [
+        {
+          "anchor": "七情过激伤人发病，首先作用于心神",
+          "page": 141,
+          "paragraphHash": "a2c773668077dbb081c61e5297331dd16be842a758a009841adc2416554996b2"
+        }
+      ],
+      "questionHash": "fc0c567ac67395709f481da6da99147b4279002ab48191a50ad413b0e9f39db1"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 313,
+      "locators": [
+        {
+          "anchor": "恐则气下指过度恐惧伤肾",
+          "page": 142,
+          "paragraphHash": "8160868366dfb7790eea11213302326c76bc14e5dd3ac2b24e952e454e33e663"
+        }
+      ],
+      "questionHash": "2b1302a60e80d7d95b4d7a8c051fcb40248ec82113143f851ffdc03b98e7acd8"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 314,
+      "locators": [
+        {
+          "anchor": "猝然受惊伤及心肾，导致心神不定、气机逆乱",
+          "page": 142,
+          "paragraphHash": "8160868366dfb7790eea11213302326c76bc14e5dd3ac2b24e952e454e33e663"
+        }
+      ],
+      "questionHash": "2451cb861978dca71ebbb8ddb505a31cb36fdf338bf005e7002d4a97d60966fb"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 315,
+      "locators": [
+        {
+          "anchor": "精神不集中，神志失常、狂乱",
+          "page": 141,
+          "paragraphHash": "052033b5687fd6ee16bd570d37f557df94967ea82c112a5d922ecba98e578093"
+        }
+      ],
+      "questionHash": "394897add2d780a42479e66a83549ef93e79c13fe12af19a083b0f7124f8e927"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 316,
+      "locators": [
+        {
+          "anchor": "若食积日久，脾胃运化功能久不得复",
+          "page": 142,
+          "paragraphHash": "f786049da5b199b4a1603d75d8b3f2cf8db934c913b2a3fad11b080cea336013"
+        },
+        {
+          "anchor": "热、生痰等病变。此外，对大病初愈者，若过食",
+          "page": 143,
+          "paragraphHash": "63f5d8c85dfb853a474392a017fc8631538e19300105e8fe9c179527950eaa4a"
+        }
+      ],
+      "questionHash": "e7010cfd5d96d109b52b3aabfc2f62bbbe7a8c79912786130a487baa83e07ea4"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 317,
+      "locators": [
+        {
+          "anchor": "饮食习惯要求寒温适宜，不宜过寒、过热",
+          "page": 143,
+          "paragraphHash": "df9372ec1205f43d55d53df157627c1812e8384fb505561c20fa23b26dd06aa0"
+        }
+      ],
+      "questionHash": "b6d1356f7c1fb97d6145c2bbd23132876fb54e5969deec6b20f29fa5c0cf857c"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 318,
+      "locators": [
+        {
+          "anchor": "劳力太过尤易耗伤肺脾之气",
+          "page": 144,
+          "paragraphHash": "954ffea4aeea7e3e6e2ddde5652e6b5b97a0933879cb5bee4f4fecf6f8d2e556"
+        }
+      ],
+      "questionHash": "2fc9e0b1f2bc653e9d4a11db308085c674139d22c0414332a122692395d84fa1"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 319,
+      "locators": [
+        {
+          "anchor": "则易耗伤心血，损伤脾气",
+          "page": 144,
+          "paragraphHash": "954ffea4aeea7e3e6e2ddde5652e6b5b97a0933879cb5bee4f4fecf6f8d2e556"
+        }
+      ],
+      "questionHash": "8164dd92c1dba1c021503abcc24ef991c26382b20125c3bbb72f820d129de4fa"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 320,
+      "locators": [
+        {
+          "anchor": "痰饮的形成多与肺、脾、肾、肝及三焦的功能失常密切相关",
+          "page": 145,
+          "paragraphHash": "ade804dea5f6e67b712af8699668caa2cf61b80574330bce1b3e1d72968003f5"
+        }
+      ],
+      "questionHash": "4a65e8cd7d4784a76c6f6a59866699807a91609d728becbbcd240f760acafa12",
+      "supportNote": "选项D为所给项目中的组合；教材另说明三焦的作用。"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 321,
+      "locators": [
+        {
+          "anchor": "痰浊为病，随气上逆，尤易蒙蔽清窍",
+          "page": 145,
+          "paragraphHash": "b61e7c67da358ad8e7ef297da278681dbecbf892fd46bbc4d5d32c941a21e3ac"
+        }
+      ],
+      "questionHash": "1a3b18b9cfee0b7b1180a1e99209e4a0eba769923d7d91b0b96e00a23dfa2de5"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 322,
+      "locators": [
+        {
+          "anchor": "痰浊为病，随气上逆，尤易蒙蔽清窍",
+          "page": 145,
+          "paragraphHash": "b61e7c67da358ad8e7ef297da278681dbecbf892fd46bbc4d5d32c941a21e3ac"
+        }
+      ],
+      "questionHash": "96433db2ba27633b1499a0aedf146f6f76fb85c9d92f556202a316e7dd3076de"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 323,
+      "locators": [
+        {
+          "anchor": "痰饮为实邪，可随气流行全身",
+          "page": 145,
+          "paragraphHash": "b61e7c67da358ad8e7ef297da278681dbecbf892fd46bbc4d5d32c941a21e3ac"
+        },
+        {
+          "anchor": "阻滞气机，损伤脉络",
+          "page": 148,
+          "paragraphHash": "08205c62ffec0faa674ff650f989cb1eb56e236903fe53ac6f69ca0681bf43fa"
+        }
+      ],
+      "questionHash": "681d1f67ad41e42754c226daab45cd42f1c274494fb7fee95d761788b17b3fff",
+      "supportNote": "对照痰饮列举特点与结石损伤脉络。"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 324,
+      "locators": [
+        {
+          "anchor": "安逸少动，气机不畅",
+          "page": 144,
+          "paragraphHash": "5c97e2e9f095faa3d465c3b4c5f296cc96353e38c7c98a200ac5408339797f67"
+        },
+        {
+          "anchor": "痰饮为实邪，可随气流行全身",
+          "page": 145,
+          "paragraphHash": "b61e7c67da358ad8e7ef297da278681dbecbf892fd46bbc4d5d32c941a21e3ac"
+        },
+        {
+          "anchor": "瘀血一旦形成，必然影响和加重气机郁滞",
+          "page": 146,
+          "paragraphHash": "48f5b0ce98a66ae3498697313d09d2f1bac620230936b5ac85ec0123c82cf60b"
+        },
+        {
+          "anchor": "气机不畅为各种结",
+          "page": 148,
+          "paragraphHash": "08205c62ffec0faa674ff650f989cb1eb56e236903fe53ac6f69ca0681bf43fa"
+        }
+      ],
+      "questionHash": "18f39d92b5e5b65edbb0527fc4e88aff42a686db0162d1c5ea59b7cc37f6137f"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 325,
+      "locators": [
+        {
+          "anchor": "瘀血一旦形成，必然影响和加重气机郁滞",
+          "page": 146,
+          "paragraphHash": "48f5b0ce98a66ae3498697313d09d2f1bac620230936b5ac85ec0123c82cf60b"
+        },
+        {
+          "anchor": "瘀血形成之后，无论瘀滞于脉内、脉外",
+          "page": 146,
+          "paragraphHash": "4b38581a4dea343ab721b29a3f69d1e0dc3dbdac3206df26fef039ef7d970083"
+        },
+        {
+          "anchor": "势必影响新血生成",
+          "page": 147,
+          "paragraphHash": "82d12df17042ccc3e6c3615c89a4a4f016e120324bbe134e02d72ca2ef6d0306"
+        },
+        {
+          "anchor": "其致病又具有病位相对固定的特征",
+          "page": 147,
+          "paragraphHash": "5b6846a97f963d6f5ae30c9715c438cdfa552a01a7bb8e46f57ffed1737bc6b7"
+        }
+      ],
+      "questionHash": "3f3249fc38007c0725203b60a7399adcb14ba060e930853e2bbc11c390d9ff7a",
+      "supportNote": "核验本节列举特点，不能排除脑络瘀阻可能影响意识。"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 326,
+      "locators": [
+        {
+          "anchor": "多，症状表现非常复杂，故有“百病多由痰作祟”之说。痰饮停滞于体内，其病",
+          "page": 145,
+          "paragraphHash": "b61e7c67da358ad8e7ef297da278681dbecbf892fd46bbc4d5d32c941a21e3ac"
+        }
+      ],
+      "questionHash": "ac8a1a260006a578458ee96bcfb42f5014c86466e5abbb0601437f8bb462a241"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 327,
+      "locators": [
+        {
+          "anchor": "多发于肝、胆、肾、膀胱等脏腑",
+          "page": 148,
+          "paragraphHash": "08205c62ffec0faa674ff650f989cb1eb56e236903fe53ac6f69ca0681bf43fa"
+        }
+      ],
+      "questionHash": "afe138b28c9159a0f70bafc6362a75ee4aaa8e30241dfd2c4091578b0fe730d4"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 328,
+      "locators": [
+        {
+          "anchor": "（1）外感性六淫致病，其侵犯途径多从肌表、口鼻而",
+          "page": 135,
+          "paragraphHash": "66cd1af4c30c8f4328ab3b3842c79c6e83fef0504c2a401866f251b512e7f270"
+        }
+      ],
+      "questionHash": "365f9a224bc8ca8f1cee4887bcdefb142103749ac16111ad22e9c40a49961a67"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 329,
+      "locators": [
+        {
+          "anchor": "外感燥邪最易损伤津液",
+          "page": 138,
+          "paragraphHash": "915c0ad838657d4196dfb1875a410bee5d6e327915779accbe9f7d16fc98a126"
+        },
+        {
+          "anchor": "暑性升散，易扰心神，伤津耗气",
+          "page": 137,
+          "paragraphHash": "51eeeb1fee3f2ee1e134a8573809590a34d9f27bd80ed536d947e53bd94257cb"
+        },
+        {
+          "anchor": "一方面迫津外泄，使气随津泄",
+          "page": 138,
+          "paragraphHash": "0f025b99601717105c3a9196375bab617f501ada790b878f502e10789966fc68"
+        }
+      ],
+      "questionHash": "bf6ffe358611b35e8adcd7e975679d29a6b3de37771f6522ab130216376630e2"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 330,
+      "locators": [
+        {
+          "anchor": "具有强烈的传染性和流行性",
+          "page": 139,
+          "paragraphHash": "4cfed684e9ff1693e99a93210ecb29938cd5255f7995aeec6711094836a91c08"
+        },
+        {
+          "anchor": "发病急骤、来势凶猛、变化多端、病情险恶",
+          "page": 139,
+          "paragraphHash": "b819766e67d2d0a1c26741b68e80842123620ba005b9546eb2489a704613ceeb"
+        },
+        {
+          "anchor": "一气一病，症状相似",
+          "page": 139,
+          "paragraphHash": "df1c3efa954788ea84f90dc6317a559d96f200e6403cdb35cc5fb650e3dc1e5c"
+        }
+      ],
+      "questionHash": "01c2b8b27b3342ac4f003ee6038c5c4414d9f70f4d2178040ac9f28005c9f850"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 331,
+      "locators": [
+        {
+          "anchor": "夏季多暑病、长夏多湿病",
+          "page": 135,
+          "paragraphHash": "66cd1af4c30c8f4328ab3b3842c79c6e83fef0504c2a401866f251b512e7f270"
+        }
+      ],
+      "questionHash": "5fb7e51a9a9ffc9f3d97f9a43e2036f942fe5e5a1cb5e3149f6c9377515d42ce"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 332,
+      "locators": [
+        {
+          "anchor": "风性开泄，指易使腠理疏泄开张而汗出",
+          "page": 136,
+          "paragraphHash": "61a91cb9fd16d9f46ac83ac1051831894ff8041c0640eb45ec80002f80ca5839"
+        }
+      ],
+      "questionHash": "c8f17b610506b05bac2a54ba3abbbd1be7c5e12dbe5f88c6f0dd15cbfdd7e7b9"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 333,
+      "locators": [
+        {
+          "anchor": "寒为阴邪，易伤阳气",
+          "page": 136,
+          "paragraphHash": "79a78876de131a8bc89a0c233a033f2d3cbf2443ef926b2383e4c6399af03ec7"
+        },
+        {
+          "anchor": "可使气机收敛，腠理、经络、筋脉收缩而挛急",
+          "page": 137,
+          "paragraphHash": "d1f16d933207b7a2a4c47b13a798236675bd488d8cf89bda6e2c4316e659c902"
+        }
+      ],
+      "questionHash": "d57f7339073356ba039f41d5abf9ea5d797f531ce3094f227ab8f1ae98b265db"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 334,
+      "locators": [
+        {
+          "anchor": "湿为阴邪，易伤阳气，阻遏气机",
+          "page": 137,
+          "paragraphHash": "ec0796be057b2e6bbd08fe1d58b2f930de9243457b61c9279680616b55b8ffb5"
+        },
+        {
+          "anchor": "湿邪致病，常出现以沉重感",
+          "page": 137,
+          "paragraphHash": "c27968f835c8faa7008e5fd9e15ea3e9ad2d6356dc3b6b599a1974e41fdec601"
+        },
+        {
+          "anchor": "湿邪致病的黏滞特性",
+          "page": 138,
+          "paragraphHash": "c5351611dcd770cf514bf2ee73c6c05c0c5bfe84d825aa0baa402fe0d9f30120"
+        }
+      ],
+      "questionHash": "c57243b62bd53071fb5559d2e13d1af806de3cd43ab149e44000d55dbc54d28a"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 335,
+      "locators": [
+        {
+          "anchor": "外感燥邪最易损伤津液",
+          "page": 138,
+          "paragraphHash": "915c0ad838657d4196dfb1875a410bee5d6e327915779accbe9f7d16fc98a126"
+        }
+      ],
+      "questionHash": "d02c042d843b4791d1d5efe903496335f46564195f8e1d5ef44d5fa16940abda"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 336,
+      "locators": [
+        {
+          "anchor": "多见高热、恶热、烦渴、汗出",
+          "page": 138,
+          "paragraphHash": "0f025b99601717105c3a9196375bab617f501ada790b878f502e10789966fc68"
+        }
+      ],
+      "questionHash": "6535e3b7c7bfaa20c21a6bf9e11483fa274534e26a008e83462526f28a230cb6"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 337,
+      "locators": [
+        {
+          "anchor": "暑为阳邪，其性炎热",
+          "page": 137,
+          "paragraphHash": "9aba2907b93bf90419e7f000995850ea2f2e1dad71fcb221a075a74f98128671"
+        },
+        {
+          "anchor": "暑性升散，易扰心神，伤津耗气",
+          "page": 137,
+          "paragraphHash": "51eeeb1fee3f2ee1e134a8573809590a34d9f27bd80ed536d947e53bd94257cb"
+        },
+        {
+          "anchor": "暑邪致病，多夹湿邪为患",
+          "page": 137,
+          "paragraphHash": "5fb76fc4bea857ff7dfe9cc87d34b9ab5cf4f60102a54238fd8bb157a69f3c50"
+        }
+      ],
+      "questionHash": "c8ecfe1e0b5621ccca34c70e123e6801264b616efb270e7e666fe7829b5a71fc"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 338,
+      "locators": [
+        {
+          "anchor": "暑为阳邪，其性炎热",
+          "page": 137,
+          "paragraphHash": "9aba2907b93bf90419e7f000995850ea2f2e1dad71fcb221a075a74f98128671"
+        },
+        {
+          "anchor": "暑性升散，易扰心神，伤津耗气",
+          "page": 137,
+          "paragraphHash": "51eeeb1fee3f2ee1e134a8573809590a34d9f27bd80ed536d947e53bd94257cb"
+        },
+        {
+          "anchor": "多见高热、恶热、烦渴、汗出",
+          "page": 138,
+          "paragraphHash": "0f025b99601717105c3a9196375bab617f501ada790b878f502e10789966fc68"
+        }
+      ],
+      "questionHash": "c2276917b312142283db56e61dd4a84f8b6762ba29b799bd0d87a00e3fb78d74"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 339,
+      "locators": [
+        {
+          "anchor": "怒则气上，喜则气缓，悲则气消",
+          "page": 141,
+          "paragraphHash": "052033b5687fd6ee16bd570d37f557df94967ea82c112a5d922ecba98e578093"
+        }
+      ],
+      "questionHash": "7a25be6e1deeb0d14d2f9f20d1ec413ef4baaacbd2031f86a1e8da13351eda33"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 340,
+      "locators": [
+        {
+          "anchor": "瘀血一旦形成，必然影响和加重气机郁滞",
+          "page": 146,
+          "paragraphHash": "48f5b0ce98a66ae3498697313d09d2f1bac620230936b5ac85ec0123c82cf60b"
+        },
+        {
+          "anchor": "瘀血形成之后，无论瘀滞于脉内、脉外",
+          "page": 146,
+          "paragraphHash": "4b38581a4dea343ab721b29a3f69d1e0dc3dbdac3206df26fef039ef7d970083"
+        },
+        {
+          "anchor": "势必影响新血生成",
+          "page": 147,
+          "paragraphHash": "82d12df17042ccc3e6c3615c89a4a4f016e120324bbe134e02d72ca2ef6d0306"
+        },
+        {
+          "anchor": "其致病又具有病位相对固定的特征",
+          "page": 147,
+          "paragraphHash": "5b6846a97f963d6f5ae30c9715c438cdfa552a01a7bb8e46f57ffed1737bc6b7"
+        }
+      ],
+      "questionHash": "3ca36388a5c7fe85064235ddf93c3efff366bf66816f70535c21821680859112"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 341,
+      "locators": [
+        {
+          "anchor": "气行则血行，气滞则血瘀",
+          "page": 146,
+          "paragraphHash": "7b915f7db5262a040030a43288a4a6214a958f06d4706372bf454680fbf69318"
+        },
+        {
+          "anchor": "3. 因虚致瘀　气虚则运血无力，阳虚则脉道失于温通，阴虚则",
+          "page": 146,
+          "paragraphHash": "6361b368ef51ed980592921ff24c5541ce8cf3537aa39cec0c33751b8fe26521"
+        },
+        {
+          "anchor": "血得温则行，得寒则凝",
+          "page": 146,
+          "paragraphHash": "c607f495635e0570fe5ef7c82f786fc310e9ee2a3ba1b959fb61c678409abacb"
+        },
+        {
+          "anchor": "煎灼血中津液，使血液黏稠",
+          "page": 146,
+          "paragraphHash": "b6ca61bc6c33a7f89596e6ded9412c4dede893b6952d289b4ad2010600d8ac51"
+        }
+      ],
+      "questionHash": "d49b061d3431fc252525e9cb7f505c90e2b3c218b9103feeb8895a2c6d8bfbb1"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 342,
+      "locators": [
+        {
+          "anchor": "痰饮为实邪，可随气流行全身",
+          "page": 145,
+          "paragraphHash": "b61e7c67da358ad8e7ef297da278681dbecbf892fd46bbc4d5d32c941a21e3ac"
+        }
+      ],
+      "questionHash": "4be5d3654300eaf1c921f146ff4b92cb068539d6b896666fcdd94629e5b12971"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 343,
+      "locators": [
+        {
+          "anchor": "饮食偏嗜，喜食肥甘厚味，影响脾胃运化",
+          "page": 147,
+          "paragraphHash": "42303bb7c70eb884a0a736d16dba5018da06b21b52b452f84c0414f4ac65c51e"
+        }
+      ],
+      "questionHash": "dc2b60ce46d8ec97f7843798841064e51a7f327fafd072e2c47244e98f2c562a"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 344,
+      "locators": [
+        {
+          "anchor": "偏食生冷寒凉之品，久则易于耗伤脾胃阳气",
+          "page": 143,
+          "paragraphHash": "df9372ec1205f43d55d53df157627c1812e8384fb505561c20fa23b26dd06aa0"
+        }
+      ],
+      "questionHash": "cf1a1b7db60154c3b59130f97de08cb158fe9902ddd942297c88a25fdcdbae44"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 345,
+      "locators": [
+        {
+          "anchor": "较稠浊者称为痰，较清稀者称为饮",
+          "page": 144,
+          "paragraphHash": "45a33f2d15c5944ceaad19a2c5130be4f478e05cc7c518a22faab2cc36321a14"
+        }
+      ],
+      "questionHash": "b95d4dae183961d233dbef59250129e2d7981f759725182a8d3652eb5b7c3283"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 346,
+      "locators": [
+        {
+          "anchor": "瘀血是体内血液停积而形成的病理产物",
+          "page": 146,
+          "paragraphHash": "4876537efa2da96c624862ecc300f2dd032c71aadd5c307c291b94e107d47495"
+        }
+      ],
+      "questionHash": "ce53453e29495c7d3d8a0fc95180874fc1ae2a0b156d7179634ae274d8d5e187"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 347,
+      "locators": [
+        {
+          "anchor": "六种外感病邪的统称",
+          "page": 135,
+          "paragraphHash": "66cd1af4c30c8f4328ab3b3842c79c6e83fef0504c2a401866f251b512e7f270"
+        }
+      ],
+      "questionHash": "c63392ec1a42e74d88bc3f1b7ecc5595b949a453d35801ceab3f2d2cc6eb7f92"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 348,
+      "locators": [
+        {
+          "anchor": "暑为阳邪，其性炎热",
+          "page": 137,
+          "paragraphHash": "9aba2907b93bf90419e7f000995850ea2f2e1dad71fcb221a075a74f98128671"
+        },
+        {
+          "anchor": "暑性升散，易扰心神，伤津耗气",
+          "page": 137,
+          "paragraphHash": "51eeeb1fee3f2ee1e134a8573809590a34d9f27bd80ed536d947e53bd94257cb"
+        },
+        {
+          "anchor": "暑邪致病，多夹湿邪为患",
+          "page": 137,
+          "paragraphHash": "5fb76fc4bea857ff7dfe9cc87d34b9ab5cf4f60102a54238fd8bb157a69f3c50"
+        },
+        {
+          "anchor": "火热之邪不像暑邪具有明显的季节性",
+          "page": 138,
+          "paragraphHash": "915c0ad838657d4196dfb1875a410bee5d6e327915779accbe9f7d16fc98a126"
+        },
+        {
+          "anchor": "火热之邪入于营血，尤易影响心神",
+          "page": 138,
+          "paragraphHash": "0f025b99601717105c3a9196375bab617f501ada790b878f502e10789966fc68"
+        },
+        {
+          "anchor": "高热、神昏谵语、四肢抽搐",
+          "page": 139,
+          "paragraphHash": "968926b9b5f675e357cf5372b9e64d45d5d9a7c8ddce7a7b67bc02b52a86d508"
+        }
+      ],
+      "questionHash": "f07d50cbfc71da3049488a81a066d593f44dfd41facb1be4eb7fba812962f062"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 349,
+      "locators": [
+        {
+          "anchor": "正气不足是疾病发生的内在因素；邪气是发病的重要条件",
+          "page": 154,
+          "paragraphHash": "834e3b9134f369cb5cf18a4ee4cbb61976906c304eac0239be888a8dbf9807d3"
+        }
+      ],
+      "questionHash": "b30d74648f33e508b6c7f4af692d1475c6cbe76c994d78ddf5acc86630034c16"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 350,
+      "locators": [
+        {
+          "anchor": "正气不足是疾病发生的内在因素；邪气是发病的重要条件",
+          "page": 154,
+          "paragraphHash": "834e3b9134f369cb5cf18a4ee4cbb61976906c304eac0239be888a8dbf9807d3"
+        }
+      ],
+      "questionHash": "d963111cbc9c274eb5f8b0171ba87f6a0ba9fa413cd4437a027bb47cbee9a25b"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 351,
+      "locators": [
+        {
+          "anchor": "正邪相搏的态势与胜负，决定发病与否",
+          "page": 154,
+          "paragraphHash": "834e3b9134f369cb5cf18a4ee4cbb61976906c304eac0239be888a8dbf9807d3"
+        }
+      ],
+      "questionHash": "89aba9fb55a90a4147fe51a9a2794b481fa4ff208c9b248d737c101f2d1b5f64"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 352,
+      "locators": [
+        {
+          "anchor": "抗邪、祛病、调节、修复等能力，概称为正气",
+          "page": 154,
+          "paragraphHash": "e8a9368d8a5a8362ac020ae2fc0cdcf26a9f27d5d5b7dbd2813c40d610d4ab8b"
+        }
+      ],
+      "questionHash": "88f15c737d963af5a21ed52672509ebdf34ce0f62dd152d2ae3b562af0eaa8a3",
+      "supportNote": "此题按本节正气能力分类作排除，不表示营养功能在人体中不存在。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 353,
+      "locators": [
+        {
+          "anchor": "邪气，与正气相对，是各种致病因素的总称",
+          "page": 155,
+          "paragraphHash": "2edb2bef42120313346a7d1ba193ce8c78d54867372bc8bc98574cd9664e77d0"
+        }
+      ],
+      "questionHash": "ca9f6a05d73428dd902728fb3d1c65f2b8250dc3eae90da951235656ef555071"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 354,
+      "locators": [
+        {
+          "anchor": "（1）抵御外邪",
+          "page": 154,
+          "paragraphHash": "7b361806f624014693827aec45d4172ac80e418b407e817b0eecc74595214996"
+        },
+        {
+          "anchor": "（2）祛除病邪",
+          "page": 154,
+          "paragraphHash": "a452e935dc2b1ede0f2cd5fce91cb74216a5897a8ad8b5e597ce85d9d8f3a592"
+        },
+        {
+          "anchor": "（3）修复调节",
+          "page": 154,
+          "paragraphHash": "003fa6bdea8aca17513d3ecb2c44873422982ec09dd802bfbc4c0254fdbdc861"
+        },
+        {
+          "anchor": "（4）维持脏腑经络功能的协调",
+          "page": 154,
+          "paragraphHash": "b4307bdb3f5cc73c478ae69d7c5ba73c858cf75ba2edb52782a0ae2425ffe190"
+        }
+      ],
+      "questionHash": "df9d2efbc7ca9471ea1725f179df1e24110012717af9584b18c3577abfa61d19",
+      "supportNote": "需合看本节四项作用；调节汗孔开合并非本段单列项目，不作生理功能绝对否定。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 355,
+      "locators": [
+        {
+          "anchor": "（1）导致生理功能失常",
+          "page": 155,
+          "paragraphHash": "ea15dd6cc72d5d88784457c066597c9c71618e7337b51e439d8a686365ff3c11"
+        },
+        {
+          "anchor": "（2）造成脏腑形质损害",
+          "page": 155,
+          "paragraphHash": "cfd9edebce207ecfe955aff971f47e2ebc712d399363873b5d6dcede0a2dcdb9"
+        },
+        {
+          "anchor": "（3）改变体质类型",
+          "page": 155,
+          "paragraphHash": "ff32788a17e14bc81a7c8d39ca8390e36b0a718aa32be694daec1e8d0c16f2f7"
+        }
+      ],
+      "questionHash": "61fb40709445129064c73b0c407965e6e818b7d02099fbdaf01a12095b0fd752",
+      "supportNote": "依本节列举的邪气侵害作用比较，不将未单列的自愈能力下降作临床绝对排除。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 356,
+      "locators": [
+        {
+          "anchor": "感邪即发，又称为卒发、顿发",
+          "page": 157,
+          "paragraphHash": "eab9edb198d1f699123d747e48bfe2c881cdf0eeed98850222dbce97810342cd"
+        },
+        {
+          "anchor": "徐发多见于内伤邪气致病，如思虑过度",
+          "page": 158,
+          "paragraphHash": "79b94cca2f691a7d9b13248eb29263a29bc67637821a45225a45faf488c9bb00"
+        }
+      ],
+      "questionHash": "70fc7c6c73e654f653644f369223692a092de0afdc46482f0dc3f507b3ed4b2a"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 357,
+      "locators": [
+        {
+          "anchor": "伏而后发，指感邪之后，邪藏体内",
+          "page": 158,
+          "paragraphHash": "759743b35f0c49a33b0a6c39fb77e9ccf917a0360a0b93c450291b8d2b68d572"
+        }
+      ],
+      "questionHash": "9babe35b852d7c303c71c8ea60cf193189e4a002eb7b6a99c08dbb2e5a5e7a82"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 358,
+      "locators": [
+        {
+          "anchor": "2. 影响对某些病邪的易感性",
+          "page": 157,
+          "paragraphHash": "04b996cd45542eefa565d2a4c4e44705a7ec6bd3bafdbd07e215856bd7b715f7"
+        }
+      ],
+      "questionHash": "79cd3fdd44d84b02b37ceb7627c6c3abbab9303f6cb26409132ad9462280b53d"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 359,
+      "locators": [
+        {
+          "anchor": "继发，指在原发疾病未愈的基础上继而发生新的疾病",
+          "page": 158,
+          "paragraphHash": "4821058fce48ed7d01eacea2d3fc23f3aa01d7f5fa4f471d9ee56d41d0f81d0b"
+        },
+        {
+          "anchor": "气滞血瘀多与肝失疏泄密切相关",
+          "page": 169,
+          "paragraphHash": "7104f69130b043d7b550b04414602492f3daaf48424f2957333cf1fb3edaacc0"
+        }
+      ],
+      "questionHash": "c5203d45e2e5ed2149034d82370642e03bede0ddd767731b2e4f97c180a1417d",
+      "supportNote": "原题肝郁日久出现癥积是习题应用，需结合继发定义及气滞血瘀段，不是教材原病例。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 360,
+      "locators": [
+        {
+          "anchor": "（1）疾病少愈即复发",
+          "page": 158,
+          "paragraphHash": "968624dde04d4394f670ef390b7ee6c14d2a56f6f27fdcf5972fd7e7069ef40b"
+        }
+      ],
+      "questionHash": "380a2ef9c7998683c59d07dbd0894c89c0c005160c067229182d8600650cbaf2"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 361,
+      "locators": [
+        {
+          "anchor": "作为反映正气盛衰特点的体质",
+          "page": 156,
+          "paragraphHash": "d171b43e09b7c59f9a975511d5e58726703088745438c5c18d3c8ab9db33b908"
+        },
+        {
+          "anchor": "精神状态好，情志舒畅，气血调和",
+          "page": 157,
+          "paragraphHash": "d15b894696a026c5c05504f7ba3f713f9bcd04621dceb60ae6aab9dbbfb5b8aa"
+        }
+      ],
+      "questionHash": "f7abfcaccbf1832f4e1e9d292871b36bcf85d4f642f584473137150a775416d8"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 362,
+      "locators": [
+        {
+          "anchor": "基本病机主要包括邪正盛衰、阴阳失调和精气血津液失常",
+          "page": 159,
+          "paragraphHash": "5a09dc7e35300b00055ee68f9ce23739d7bf606dbed129d56a8df9a6c30f4fb2"
+        }
+      ],
+      "questionHash": "4c1dfb9dcb9301a74b455749c1d34ad2225943910b197ba74a71245017ee286a"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 363,
+      "locators": [
+        {
+          "anchor": "同时也决定病证的虚实变化",
+          "page": 160,
+          "paragraphHash": "f6354e452299f10a1de554ec9e7d5668e624ded326ff7cc2ab4aab1182bdaa31"
+        }
+      ],
+      "questionHash": "c9a5e5c40139c153bb4204a5f61c014eed6c990f62d95e4ac62ee23e3c118e80"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 364,
+      "locators": [
+        {
+          "anchor": "真实假虚，又称为“大实有羸状”",
+          "page": 161,
+          "paragraphHash": "dc5ee1c10a2838acf36f166e571ad2294796dc7452e177b417cfbaecab1f6325"
+        }
+      ],
+      "questionHash": "2b23b2a233eb9ac9bab88b103029583cbbae8be09a6400767241a355d3acf08f"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 365,
+      "locators": [
+        {
+          "anchor": "（1）实指邪气盛",
+          "page": 160,
+          "paragraphHash": "5dccbf69551366d7f89f8ea970f97f93022dcf7ba44c112a846b203fcb2da168"
+        }
+      ],
+      "questionHash": "52aa0c43329f1ddb81f2e6a33031e86226d49e4c92ca54772d3c230818b677e5"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 366,
+      "locators": [
+        {
+          "anchor": "腹痛拒按、二便不通、脉实有力",
+          "page": 160,
+          "paragraphHash": "f223f319cdab731c6c8120638485d234e18e50c6ef793a5bbf64f94bc8c9f1c7"
+        }
+      ],
+      "questionHash": "3c3ba1cf00336137e99555da8721109ffdcd6fe1be9c7cdb498432d0415a7c32",
+      "supportNote": "本段列常见实证表现；不凭二便不通一项作独立临床诊断。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 367,
+      "locators": [
+        {
+          "anchor": "（2）虚指正气不足",
+          "page": 160,
+          "paragraphHash": "9049826166d3a5c395470687bdc41765823e14dd9104e596fca1916155b7827b"
+        }
+      ],
+      "questionHash": "e191c712a1ff1d9bbbe902649e71d69b09488ec1c84407a19acf08ef61078588"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 368,
+      "locators": [
+        {
+          "anchor": "真实假虚，又称为“大实有羸状”",
+          "page": 161,
+          "paragraphHash": "dc5ee1c10a2838acf36f166e571ad2294796dc7452e177b417cfbaecab1f6325"
+        }
+      ],
+      "questionHash": "035a68bb8bb1c8bfddf4eaa7cdb523287b3672ef080fdbfe090c5e61e7df6166"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 369,
+      "locators": [
+        {
+          "anchor": "5.正虚邪恋正虚邪恋",
+          "page": 162,
+          "paragraphHash": "61f4907bb8c52d70d8c4f2e3fc5ddc8ed4722f691527cb6ec366b7d6a6389593"
+        }
+      ],
+      "questionHash": "6d6b981ee40d6c863d827f6be091b8b0375be92f1d40c1e3415ab5c82d8b6f59"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 370,
+      "locators": [
+        {
+          "anchor": "阳邪偏盛、功能亢奋、机体反应性增强",
+          "page": 162,
+          "paragraphHash": "fda6da0c59356317fe487141b23b5f8a735bb67d7bd7944fdfb7f50fe0521ef6"
+        }
+      ],
+      "questionHash": "eba3792cdb976a8cb7f6882a90559891779afd8babd1a05bf2fa19ebc7bc62c2"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 371,
+      "locators": [
+        {
+          "anchor": "阴盛的病机特点为阴盛而阳未虚的实寒证",
+          "page": 162,
+          "paragraphHash": "42604a8980bb86dd340d25d072f487c93e909ae692dd9c9cf905fcc329da522c"
+        }
+      ],
+      "questionHash": "c1e64e1ec5b3fb0124983f4a53ad56a6ca222a65b649a94661e064b03d45b8e5"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 372,
+      "locators": [
+        {
+          "anchor": "一般以肾阳虚衰最为重要",
+          "page": 163,
+          "paragraphHash": "cb7cf719e251a97003eb87e612f9b298e43c3f0213b13bbc2d7684cb67c15429"
+        }
+      ],
+      "questionHash": "a2579f65df86df888d0a5c0afe97c6b62f7007d0d8389f25bb21c633effac996"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 373,
+      "locators": [
+        {
+          "anchor": "2.阴偏衰阴偏衰",
+          "page": 163,
+          "paragraphHash": "f7538ba2735ce0814152552332160ce2d85e45a101bd7528f8549bcd390cc148"
+        },
+        {
+          "anchor": "脏腑功能虚性亢奋",
+          "page": 163,
+          "paragraphHash": "717846290ce5632b4c648569c8b10613691e9772ebe01b2a35cd9fb686954f84"
+        }
+      ],
+      "questionHash": "522147994dad90eaffda3abe0199de74547f999db10dc1dc3c02e0a44e229eef"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 374,
+      "locators": [
+        {
+          "anchor": "一般以肾阴亏虚为主",
+          "page": 163,
+          "paragraphHash": "111c310729722f28672706e57c884c6c58f8d00af5968d8e1d9453fc3e635193"
+        }
+      ],
+      "questionHash": "91feccac2138baeebb3d6338751e1357928f17bb8d6d82d48af02b9b806c2b91"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 375,
+      "locators": [
+        {
+          "anchor": "1.阴损及阳 阴损及阳",
+          "page": 163,
+          "paragraphHash": "a772a1dbbc4cef858fbb98fb371ac96ae1f633d18d0fdc6ff0c265e948883eed"
+        }
+      ],
+      "questionHash": "726db2d61e5453b69200aa54d20f3375414fc1551f4757688007d7bedcc98999"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 376,
+      "locators": [
+        {
+          "anchor": "以肾之阴阳失调为条件",
+          "page": 163,
+          "paragraphHash": "a61bfb504f858255ea9b052528b6acbd9200abb853c97d1b3dd48094f975fef0"
+        }
+      ],
+      "questionHash": "c784b14e1f009e20db4013dd341d0d25625ec718214c11db89caa8f9a56760a9"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 377,
+      "locators": [
+        {
+          "anchor": "迫使阴阳之间不相维系",
+          "page": 164,
+          "paragraphHash": "e68a9e1fcf1ce51a7b4c86eaf66c3f16c4dcad1c0cf8e00676dee5d5cb8c0e20"
+        }
+      ],
+      "questionHash": "2d4bded4e2b622c883eddc6908648ee3b18ea4543c30ec16deb4272a4a1293b3"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 378,
+      "locators": [
+        {
+          "anchor": "2.阳盛格阴 阳盛格阴",
+          "page": 164,
+          "paragraphHash": "c58d59fda28fc673c32f1e47d9e9a94d74ade587419f86bfa89c617d8054afcc"
+        }
+      ],
+      "questionHash": "50d96e6168f806b00e27c581f90a02f53ad8bb9e6bb5c8238e075eb0a614b608"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 379,
+      "locators": [
+        {
+          "anchor": "1.阴盛格阳阴盛格阳",
+          "page": 164,
+          "paragraphHash": "8718f2b922869573e8017e9cf92f25df64f4858d859d6601a6460248554f7e44"
+        }
+      ],
+      "questionHash": "788cef15d8bf6ce63bef763ecb26c9f65238663e95eba21b0b372d9c73a1f944"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 380,
+      "locators": [
+        {
+          "anchor": "偏于宗气虚者可见动则心悸、气短",
+          "page": 166,
+          "paragraphHash": "6031c1c65b1c5afa7777560e2ff121d63ffc2c6c958d2811cc054024528a7d1c"
+        }
+      ],
+      "questionHash": "5be87d70e8dd20ea031682d92873ec5da5803797b192e280e4f9c460743c62e8"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 381,
+      "locators": [
+        {
+          "anchor": "气的失常主要包括两个方面",
+          "page": 166,
+          "paragraphHash": "2c9a083ec9326ff238128c430996d3d4d9cb21b865a458afdae244f037438c8a"
+        }
+      ],
+      "questionHash": "e9b6ca3edecc2dfe86020929f2311b2d591e8627bd831bb5daafddcc6f0a7208",
+      "supportNote": "本段区分气虚与气机失调两个层面；气虚不作为本题的气机运动失常分类项。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 382,
+      "locators": [
+        {
+          "anchor": "气陷是在气虚的基础上形成的，而且与脾气不升的关系最为密切",
+          "page": 167,
+          "paragraphHash": "a4f4aad62dc3dfb86dad1d74ebab9ebe357d7b4781525ba362252c212ff3fb4d"
+        }
+      ],
+      "questionHash": "68ad697bc4e8ba48255a591dfc687eaa1a813f1909d0edd73c076d36da67799b"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 383,
+      "locators": [
+        {
+          "anchor": "故气滞以肺、肝、脾胃气滞最为多见",
+          "page": 166,
+          "paragraphHash": "861229116cc76de93e35e5fe2265fe6c67beae95b36e25b5b3838ee844e86724"
+        }
+      ],
+      "questionHash": "3f644caa9848a6c221e491e53495033baafa37fa9911bc3f54b59d3ba6a1fd4e"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 384,
+      "locators": [
+        {
+          "anchor": "气逆最常见于肺、胃和肝等脏腑",
+          "page": 166,
+          "paragraphHash": "cff75cf0a0b9b505dfd2106e57b44a282c84db68726a0c0c5430cdd3167205bc"
+        }
+      ],
+      "questionHash": "809cb014ed04382f0fea6d40bbc27688d3f45205eedfb7b53b99b1b3881a68a2"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 385,
+      "locators": [
+        {
+          "anchor": "气陷主要包括上气不足与中气下陷两方面",
+          "page": 167,
+          "paragraphHash": "7c34d351da56a0dbdbb5de32a5999612d2227bd593541e194f29845d2c2fc2dd"
+        }
+      ],
+      "questionHash": "f78ff877a92982dda31012ee5367144ec3244f252f96095a4683b301d6496cec"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 386,
+      "locators": [
+        {
+          "anchor": "心主血，肝藏血，故血虚多见于心、肝两脏",
+          "page": 167,
+          "paragraphHash": "c1328183cbbf688f0722aa4c0b858144875463da28f0911622c2f31c6733a8ca"
+        }
+      ],
+      "questionHash": "8cb80ca0ec2bda8cfc63e211bac741b1fdcaf4d215e6f453edced8f9f479e40f"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 387,
+      "locators": [
+        {
+          "anchor": "心主血，肝藏血，故血虚多见于心、肝两脏",
+          "page": 167,
+          "paragraphHash": "c1328183cbbf688f0722aa4c0b858144875463da28f0911622c2f31c6733a8ca"
+        },
+        {
+          "anchor": "肌肤甲错，面色黧黑",
+          "page": 168,
+          "paragraphHash": "fcdf37bdd4b54af1a21dc7d4a2d158c4d6240d1cfce436694cdb135cd354236d"
+        }
+      ],
+      "questionHash": "f26c3056c713ddb442b229e54cbc31c402d297efab3731787fefb1c1f782a975",
+      "supportNote": "比较血虚失养与血瘀段列举表现，不作单症绝对诊断。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 388,
+      "locators": [
+        {
+          "anchor": "气滞血瘀多与肝失疏泄密切相关",
+          "page": 169,
+          "paragraphHash": "7104f69130b043d7b550b04414602492f3daaf48424f2957333cf1fb3edaacc0"
+        }
+      ],
+      "questionHash": "e3a03d2d87283169fe466aa1740891c6bb0e1734371e90d87c5498354692abb1"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 389,
+      "locators": [
+        {
+          "anchor": "气虚血瘀多见于心气不足",
+          "page": 169,
+          "paragraphHash": "79b32aeb8ea12903a5be19a53b4f623538b6cefb6a9798c3f001407d8078b4b5"
+        }
+      ],
+      "questionHash": "4717914d4ca4a6b294d217f6c6d735541d6e5d52409e23e0a42853f37a072223"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 390,
+      "locators": [
+        {
+          "anchor": "出血的形成主要有外伤、气不摄血、血热妄行、瘀血内阻",
+          "page": 168,
+          "paragraphHash": "bb3b50ac4a8ce28735194dd29d8bc7811b8c768e353fc22c525edaf5a6d2e786"
+        },
+        {
+          "anchor": "（1）血寒指血脉受寒",
+          "page": 167,
+          "paragraphHash": "fd77391a8dd372349618ca16615fc3ffeb4becc70a8c013ee385e86fef28a43c"
+        },
+        {
+          "anchor": "肝不藏血可见吐血、衄血、咯血",
+          "page": 57,
+          "paragraphHash": "463b1d8dd235d4c9749056b997754645cdee45feb3a52a02f9f89aec10554262"
+        }
+      ],
+      "questionHash": "9cff4cfee4b51476bdd7a5f52b812193e52202d91bfabe9ba99b7a53fe2f8442",
+      "supportNote": "本题为习题所列一般病机比较，并非血寒任何条件下均不可能伴出血。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 391,
+      "locators": [
+        {
+          "anchor": "（1）气滞血瘀指",
+          "page": 169,
+          "paragraphHash": "77a295f5aced89448289fdb1f5e242c85ab665a2ee727603415c0bc5aabd31ab"
+        },
+        {
+          "anchor": "（2）气虚血瘀指",
+          "page": 169,
+          "paragraphHash": "4eb9e6e602bbd1e1c09876f4cfd0efa6e99ec5b258273204120e4e574b591df9"
+        },
+        {
+          "anchor": "（3）气不摄血指",
+          "page": 169,
+          "paragraphHash": "2364768ef109f6a21f638d08b037e4f8e484490ac73a2fcbd64f2b9fd404b393"
+        },
+        {
+          "anchor": "（4）气随血脱指",
+          "page": 169,
+          "paragraphHash": "bceb90d2ab270e2c7529ffd6c5407135e671db3b48b108d1cddf0949a38ecb20"
+        },
+        {
+          "anchor": "（5）气血两虚指",
+          "page": 169,
+          "paragraphHash": "b855f7ca9d8cc8b8db8eb30b8be40f0080be83a4d539ca95365df3b2caa61a12"
+        }
+      ],
+      "questionHash": "d2e52760b2bdfad5a3c633e30ca48640f8edb2c85243f3626f8a035192942068",
+      "supportNote": "合看本节五类气血关系失调，用于本题分类排除，非临床绝对断言。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 392,
+      "locators": [
+        {
+          "anchor": "津液不足的形成原因有三",
+          "page": 168,
+          "paragraphHash": "999608f7c873d676a83ae33544c1145309d503d6ead080968075ab43671851f0"
+        },
+        {
+          "anchor": "津液的生成、输布、排泄依赖于多个脏腑功能活动",
+          "page": 168,
+          "paragraphHash": "3023bed4b3fbdc45c03d273f718428e5ee9891df5fe9e452a7c810f1efc700fc"
+        },
+        {
+          "anchor": "气滞影响血则血行不利，影响津液则津液输布不畅",
+          "page": 166,
+          "paragraphHash": "c5a4514681bc30d7b57938825ee6b6dd887e29134744ccf9988073a04d8049c0"
+        }
+      ],
+      "questionHash": "50c6c37d0cde80e9cb1cab81b9629ba53a0ae5bac8504666fd91d149e057c641",
+      "supportNote": "教材列伤津、丢失过多、生成不足；选项气化功能减退需结合上段脏腑气化总论，气滞偏属输布障碍，不能据此绝对排除复杂兼证。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 393,
+      "locators": [
+        {
+          "anchor": "（4）津亏血瘀指津液耗损",
+          "page": 170,
+          "paragraphHash": "db0161191a644b5a09dc5ee2d4ccd2ffdc8a6d56912dbf5cf0513c38105494e9"
+        },
+        {
+          "anchor": "致使津液大量亏耗，血行涩滞不畅",
+          "page": 170,
+          "paragraphHash": "d8141f8064c42ad7f738e420b15123ac9fe1f0515f6923baa8c2523507f5255a"
+        }
+      ],
+      "questionHash": "1de68c1677583ce79f33c78b918ad3d71bcd299906c5cf2de198805d4fbe2e3c"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 394,
+      "locators": [
+        {
+          "anchor": "内生五邪，又称“内生五气”，指在疾病过程中",
+          "page": 170,
+          "paragraphHash": "a03a4ad0a2fadf65233b02c0bf079382682748d70c551272f85f1b118a186603"
+        }
+      ],
+      "questionHash": "08d884e091f72a2621455b1c47c62a7734616ad57c7e3a4b0f65de51415bc17b"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 395,
+      "locators": [
+        {
+          "anchor": "内风乃身中阳气之变动",
+          "page": 171,
+          "paragraphHash": "1f6c100a8b04fde53a697a8b18b8aea447502326256605d02232e0e32a274868"
+        }
+      ],
+      "questionHash": "fa1398a6478f594ac3be540dcc0935eb2aeac7e0e9f98d4b291c8869dc102c18"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 396,
+      "locators": [
+        {
+          "anchor": "血虚生风，是指血液虚少，筋脉失养而动风的病机",
+          "page": 171,
+          "paragraphHash": "ac7df1a3e697e499abdb26fe3a296c36692f99af778dedad6e4fcda42a996ded"
+        }
+      ],
+      "questionHash": "49307a71a428d6608535547977c3de656c03144be22fb5671eb06b8e6a5f4172",
+      "supportNote": "本段核对的是教材对所给表现的病机归类，不据单一表现作现实诊断。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 397,
+      "locators": [
+        {
+          "anchor": "阴虚风动，指阴液衰竭，宁静、抑制功能减退而动",
+          "page": 171,
+          "paragraphHash": "6cf1696a05e10300d69f067573955ddf6b16a1612207d2a8beb50a2aefa976c3"
+        }
+      ],
+      "questionHash": "d64db0893d8d51adaac30847f601ccc37fcee14c738be99929c1628214f86b05"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 398,
+      "locators": [
+        {
+          "anchor": "内寒病机主要包括阳虚温煦失常、气化失司两个方",
+          "page": 171,
+          "paragraphHash": "64b07a9da77e624625519545ffc2f687ff55ec5f3c02e01a0d594e9382af4096"
+        },
+        {
+          "anchor": "阳气虚衰，气化失司，蒸化水液的功能减退，津液",
+          "page": 172,
+          "paragraphHash": "898380c051ff035907ed89e664ad9d4b4d23c98077fbaa268b3d6d8537532762"
+        },
+        {
+          "anchor": "内燥病变可发生于各脏腑组织，而以肺、胃及大肠",
+          "page": 172,
+          "paragraphHash": "746276a6de46877b9b489d5929d8ebc56c0540ba377d7669b116457e7877a23d"
+        }
+      ],
+      "questionHash": "6196d7aff8115cd967e045c2fae2cf6fefa7b8f6aba54be4f52ac771a6a7706a",
+      "supportNote": "前两段说明内寒的常见表现，第三段用于与内燥的干燥表现对比；不是排除兼证。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 399,
+      "locators": [
+        {
+          "anchor": "湿浊内生，又称“内湿”，指由于脾的运化水液功",
+          "page": 172,
+          "paragraphHash": "f8367d2745cdc6bd15a5ee1ce998abee694d5e465cc3ac8f47294d2124833728"
+        },
+        {
+          "anchor": "内湿的形成，多因过食肥甘，恣食生冷，内伤脾胃",
+          "page": 172,
+          "paragraphHash": "4762e19d557f75bad7305afd84acbd8244e41269a5f2067f826e2f7134be0664"
+        }
+      ],
+      "questionHash": "3822cd45dfa899c774050bb927d096ffda084ec85161b1201432ad24df033b84"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 400,
+      "locators": [
+        {
+          "anchor": "内燥与外燥的区别与联系：内燥由于全身脏腑组织",
+          "page": 172,
+          "paragraphHash": "4eac483d983d41409618342703c87966d37f13e5276200c6bdaa5166e5762a8e"
+        }
+      ],
+      "questionHash": "3ffe776d93e0138d460740307fec5ffbc8fdcb3afc206f3da760812c8e2ac022"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 401,
+      "locators": [
+        {
+          "anchor": "火热内生，多由于阳盛有余，或阴虚阳亢，或由于",
+          "page": 173,
+          "paragraphHash": "4e8da142e01dc5763bac86bd90f84d940d0308a13e48f1ed5d1e08450780da42"
+        },
+        {
+          "anchor": "火热内生有虚实之分，阳盛化火、邪郁化火、五志",
+          "page": 173,
+          "paragraphHash": "2b317bae73f5d1e21bb6d07b36279dc894b8236675c153461cc8e57d9b9d3525"
+        }
+      ],
+      "questionHash": "ad0eaab39d9f06e261ca89f731c8924f5b80c2a166d61192354276cc9062c4af",
+      "supportNote": "只核本版「火热内生」并列病机分类，不表示火热不能影响心包。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 402,
+      "locators": [
+        {
+          "anchor": "表里传变，又称表里出入、内外传变，代表病变部",
+          "page": 174,
+          "paragraphHash": "38e786e45ee44d0b0b53eda2aceb5a757ae7012c24ef3c00b1ae78ee21632f1d"
+        },
+        {
+          "anchor": "外感热病，指外邪侵入人体，以发热为主要症状的",
+          "page": 174,
+          "paragraphHash": "e0021f8c2ad3f56da75808936b589111c8f1cf774b01bad44705e36c59ee8916"
+        }
+      ],
+      "questionHash": "630d42b7806a50b82dbed610209ed2cf762ef2c8afdd9ee16be7272bc8a81cb6"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 403,
+      "locators": [
+        {
+          "anchor": "疾病初愈，因重感外邪致疾病复发者，称为重感致",
+          "page": 159,
+          "paragraphHash": "a3c26ef2328558e761a46752f6ae88b978025cfd0a405c9880fe4809d8ec4e4e"
+        },
+        {
+          "anchor": "疾病初愈，因饮食不节、饮食不洁等因素导致疾病",
+          "page": 159,
+          "paragraphHash": "a8f09c80f7053576c40ecd5625b45276a393370fa67631d7cda9186493827212"
+        },
+        {
+          "anchor": "疾病初愈，因过劳使正气受损，而导致疾病复发",
+          "page": 159,
+          "paragraphHash": "4900a5aa5345541ca949fb3de5bc644e7f001cab249892662040a34c3e72960e"
+        },
+        {
+          "anchor": "病后滥施补剂，或药物调理失当，而致疾病复发者",
+          "page": 159,
+          "paragraphHash": "cbfbf2c3edade23bd13a97547adf48dcf746033da6c38c8d4b4b10401885ed06"
+        },
+        {
+          "anchor": "疾病初愈，因情志失调而引起疾病复发者，称为情",
+          "page": 159,
+          "paragraphHash": "395989f9e148cde23f7cf4e664a2b3fa48d5e58c16a29df28768068ef5da3d34"
+        }
+      ],
+      "questionHash": "09f15a34c9d777bdbf0a12572b1d0b39f80831029b8d94190d2ddead5db5de93"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 404,
+      "locators": [
+        {
+          "anchor": "发病类型，是邪正交争结果的反映。由于正气强弱",
+          "page": 157,
+          "paragraphHash": "adc898bd8c6dd51461b76ac13702c3c4fdfc95048d72894f93437e0c985789fd"
+        }
+      ],
+      "questionHash": "86d739b093d7919f16032488c3937de8bc2240cc89fe30aa41029f7ff404c51e"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 405,
+      "locators": [
+        {
+          "anchor": "环境，指人类生存的自然环境与社会环境，主要包",
+          "page": 156,
+          "paragraphHash": "7a9775dfc6ce833f5fa304bd990e01a90d9dd51de64a1600eee2b571fe19a4b6"
+        }
+      ],
+      "questionHash": "8f3293b7ac27d0ab838f2f8f0cd44cb0c73a20ee103da57c66773e62d269440e"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 406,
+      "locators": [
+        {
+          "anchor": "邪气，与正气相对，是各种致病因素的总称，包括",
+          "page": 155,
+          "paragraphHash": "2edb2bef42120313346a7d1ba193ce8c78d54867372bc8bc98574cd9664e77d0"
+        }
+      ],
+      "questionHash": "ffdc0dff6e4fef56d5f573ff5b443d173c4e37e769bd23e95b5b60ee7259597d"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 407,
+      "locators": [
+        {
+          "anchor": "邪气侵入发病，可导致机体阴阳失调，脏腑经络功",
+          "page": 155,
+          "paragraphHash": "ea15dd6cc72d5d88784457c066597c9c71618e7337b51e439d8a686365ff3c11"
+        },
+        {
+          "anchor": "邪气作用于人体，可对机体的皮肉筋骨、脏腑形质",
+          "page": 155,
+          "paragraphHash": "cfd9edebce207ecfe955aff971f47e2ebc712d399363873b5d6dcede0a2dcdb9"
+        },
+        {
+          "anchor": "邪气侵入，还能改变个体的体质特征，进而影响其",
+          "page": 155,
+          "paragraphHash": "ff32788a17e14bc81a7c8d39ca8390e36b0a718aa32be694daec1e8d0c16f2f7"
+        }
+      ],
+      "questionHash": "0dce872abe84694bfc0da1ed649be8f0730d2b46ac995788cd63456d0a587a74"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 408,
+      "locators": [
+        {
+          "anchor": "体质强弱是正气盛衰的体现，因而影响发病的倾向",
+          "page": 157,
+          "paragraphHash": "14d10a7fcbf8b0a605f421be2e17fb5883fa43624ab7cb35f2b34e3996c8c639"
+        },
+        {
+          "anchor": "影响对某些病邪的易感性",
+          "page": 157,
+          "paragraphHash": "04b996cd45542eefa565d2a4c4e44705a7ec6bd3bafdbd07e215856bd7b715f7"
+        },
+        {
+          "anchor": "影响某些疾病的证候类型、性质与从化",
+          "page": 157,
+          "paragraphHash": "ae1bc2b59962f33798a27aa799b4dfe3de35bd7ce7d13025b506b9f54250cc46"
+        }
+      ],
+      "questionHash": "21c27190c0bf09721f304bbd6753a6c8587d5021c50f8e935a43617fb9478e98"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 409,
+      "locators": [
+        {
+          "anchor": "正气不足，适应和调节能力低下，抗邪无力，外邪",
+          "page": 154,
+          "paragraphHash": "fd801b8105fa6bfea599a10e9ac945d16f39bc3236c3d1f21a21043ae937dd69"
+        },
+        {
+          "anchor": "正气不足，调节脏腑经络功能活动的能力下降，易",
+          "page": 154,
+          "paragraphHash": "6f6bad0b2f80aa64a9555f8424317cddb50e4d9cc85534e32028f66ef6156540"
+        },
+        {
+          "anchor": "正气强弱可决定发病的证候性质",
+          "page": 155,
+          "paragraphHash": "632bec2b076b1e106691860f5e2bc3668c5fce15b71b2175b30a2a9d87c048cf"
+        }
+      ],
+      "questionHash": "9cd523a1208a20360de04a44e8faaf15feac7da29a60f36192e9889a9af10df5"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 410,
+      "locators": [
+        {
+          "anchor": "感邪即发，又称为卒发、顿发，指机体感受病邪后",
+          "page": 157,
+          "paragraphHash": "eab9edb198d1f699123d747e48bfe2c881cdf0eeed98850222dbce97810342cd"
+        }
+      ],
+      "questionHash": "55337f9d08089bc2233d699beca85b1c41efe4127f2aedd7d9e41891cc037aaf"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 411,
+      "locators": [
+        {
+          "anchor": "复发，指疾病已愈，在病因或诱因的作用下，再次",
+          "page": 158,
+          "paragraphHash": "2b2e3746bc4a2404720f7edd43f0aebbea43f1dd88b6f7b3ccfb3813b4596ff9"
+        }
+      ],
+      "questionHash": "ca3bd8e56f6abdbb86ee9087278cbec05278142a8ff6816e94db249f3847d83f"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 412,
+      "locators": [
+        {
+          "anchor": "由于病邪的性质不同，正气强弱各异，邪正交争态",
+          "page": 158,
+          "paragraphHash": "f70e6a5ef90f9b7dbb7a867ddb64e9d2ad0edf783bea5639aa95510c3d984c78"
+        }
+      ],
+      "questionHash": "6aad891a96c48734e4263d0926e04bbdfc372e0630c1951393b4cbdd4b88b568"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 413,
+      "locators": [
+        {
+          "anchor": "邪正盛衰，指在疾病的发生、发展过程中，机体正",
+          "page": 160,
+          "paragraphHash": "d03d096e89f9dda48087c55e950b4e491fbc6e87ab843a96f26c38e1eed7e43f"
+        },
+        {
+          "anchor": "邪气侵犯人体后，一方面邪气对机体的正气造成损",
+          "page": 160,
+          "paragraphHash": "f6354e452299f10a1de554ec9e7d5668e624ded326ff7cc2ab4aab1182bdaa31"
+        }
+      ],
+      "questionHash": "e56765c3b7fa61dadf326fd798b73a1e33d6dc6f1a399891cf370c63f3c6e33b"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 414,
+      "locators": [
+        {
+          "anchor": "阴虚的病机特点为阴液不足",
+          "page": 163,
+          "paragraphHash": "f7538ba2735ce0814152552332160ce2d85e45a101bd7528f8549bcd390cc148"
+        },
+        {
+          "anchor": "阴液亏虚，凉润功能下降，可见五心烦热，骨蒸潮",
+          "page": 163,
+          "paragraphHash": "717846290ce5632b4c648569c8b10613691e9772ebe01b2a35cd9fb686954f84"
+        }
+      ],
+      "questionHash": "8e543215cda9f529295f28ed4559df573d0fd575de2c22392ef3ecc80b7cf0a9"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 415,
+      "locators": [
+        {
+          "anchor": "亡阳的形成，多由于邪气太盛，正不敌邪，阳气突",
+          "page": 165,
+          "paragraphHash": "b38d6dffb6cf33ade8ae1d3f526b4ae77e2c9d25e6c0fc494e0be32d888b167a"
+        },
+        {
+          "anchor": "亡阴和亡阳，在病机和临床征象等方面，虽然有所",
+          "page": 165,
+          "paragraphHash": "84fefa4d973ee8a7138c7f3ff0e6f9268ec73b11e652fefaf6ed29d4837bc944"
+        }
+      ],
+      "questionHash": "7d9cdce76168533c0d7bf635335f609aaa0ed0bab3518d9d9927321849f3bec6",
+      "supportNote": "对应教材论述的病机形成途径，不作现实诊疗依据。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 416,
+      "locators": [
+        {
+          "anchor": "亡阴的形成，多由于热邪炽盛",
+          "page": 164,
+          "paragraphHash": "ad156977c863609050ca83a507708afce8a682f3e9b5a8a2fdfd5d115e39b569"
+        },
+        {
+          "anchor": "亡阴和亡阳，在病机和临床征象等方面，虽然有所",
+          "page": 165,
+          "paragraphHash": "84fefa4d973ee8a7138c7f3ff0e6f9268ec73b11e652fefaf6ed29d4837bc944"
+        }
+      ],
+      "questionHash": "acd489f23a5070fd99856ea26cf162f20529270548762b2415a96e473a462ae4",
+      "supportNote": "对应教材论述的病机形成途径，不作现实诊疗依据。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 417,
+      "locators": [
+        {
+          "anchor": "气滞影响血则血行不利，影响津液则津液输布不畅",
+          "page": 166,
+          "paragraphHash": "c5a4514681bc30d7b57938825ee6b6dd887e29134744ccf9988073a04d8049c0"
+        },
+        {
+          "anchor": "气逆最常见于肺、胃和肝等脏腑，以气逆上冲为特",
+          "page": 166,
+          "paragraphHash": "cff75cf0a0b9b505dfd2106e57b44a282c84db68726a0c0c5430cdd3167205bc"
+        },
+        {
+          "anchor": "气闭指气闭阻于内，不能外出，以致清窍闭塞，出",
+          "page": 167,
+          "paragraphHash": "d346ece4e53c0f9d36b96616ddec7d70d9cfdc3f11d0e28ef2fe49e795bb3cf7"
+        }
+      ],
+      "questionHash": "d3a6952619c47e07def5b1e0e8740d03c8684dd46dcb51a7b419b4507cde69ca"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 418,
+      "locators": [
+        {
+          "anchor": "气的运动升之太过，或降之不及",
+          "page": 166,
+          "paragraphHash": "c3fa1a55014c6d8b52c2e86ee75d8b14cc747eea47e50c452781b20f3f17bf80"
+        },
+        {
+          "anchor": "气虚升举无力而下陷",
+          "page": 166,
+          "paragraphHash": "9f316ff1ff0a82d5e1a43a5f7c5ded1178456d0a242d9b54fb4a7fc9baa40707"
+        }
+      ],
+      "questionHash": "6bd0b8a081733468eda6b709aecb5aa3110363f819d9d94b8b67debbe9728631"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 419,
+      "locators": [
+        {
+          "anchor": "气脱的形成，多由正不敌邪或长期消耗而正气衰竭",
+          "page": 167,
+          "paragraphHash": "7d2361170c8df6e114f82b5ac9caa2c0d3625590eec513877d43c35210cf4907"
+        }
+      ],
+      "questionHash": "765742c315093a390e4bf4486039037d6d9e3b550f6a463d957063e4452650fa",
+      "supportNote": "本段支持教材列举的危重见症，不作为实际诊断或处置建议。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 420,
+      "locators": [
+        {
+          "anchor": "血具有濡养全身的功能，故血虚可出现全身或局部",
+          "page": 167,
+          "paragraphHash": "c1328183cbbf688f0722aa4c0b858144875463da28f0911622c2f31c6733a8ca"
+        },
+        {
+          "anchor": "唇舌爪甲色淡无华",
+          "page": 167,
+          "paragraphHash": "4808b23ccd87b7cea92eee7d598e24ee4fd9c8b5f5e9bcfd81cf19d48e25e8c5"
+        }
+      ],
+      "questionHash": "2005e60e88617ae92ee88938e7751c02941a30f24364c45c2bd934080044ed73"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 421,
+      "locators": [
+        {
+          "anchor": "由于津和液在性状、分布部位、生理功能等方面的",
+          "page": 168,
+          "paragraphHash": "905426b3f1791db7bfb5c0fe61c0b375cb53f6083fbaaf19e7280de6d3a6c7db"
+        },
+        {
+          "anchor": "津与液在生理上互生互用，伤津和脱液也相互影响",
+          "page": 168,
+          "paragraphHash": "2d10174ac016065606637826a8ece49fb79b74ac20cde276dc504a6a6eb4fca4"
+        }
+      ],
+      "questionHash": "e22e76639f5784db84ccccafd51661b4181d1180dc82b22e2548afcbaaeeb435"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 422,
+      "locators": [
+        {
+          "anchor": "脾气散精以输布津液。脾输布津液主要有两条途径",
+          "page": 87,
+          "paragraphHash": "0c6ac16698315a058ca0d81f0af40d72119ad34459863ec4dd8da3c95fb730ac"
+        },
+        {
+          "anchor": "肺通调水道而行水。肺为水之上源，肺气宣发，将",
+          "page": 88,
+          "paragraphHash": "5661a5d21bacbb080021926d144a2020746afd950f517a6b79995ae15feb78d8"
+        },
+        {
+          "anchor": "肝调畅气机以行水。肝主疏泄，调畅气机，气行则",
+          "page": 88,
+          "paragraphHash": "58616e139192c1029f477041219063dfdf0483cccabf00428de884ea39ff0c00"
+        },
+        {
+          "anchor": "三焦决渎为水道。三焦水道通利，津液得以正常输",
+          "page": 88,
+          "paragraphHash": "43416cbade191d7cd15df40aa5deaf44fd6597db28296403c4b26882030f354c"
+        },
+        {
+          "anchor": "津液输布障碍是指津液得不到正常的转输和布散",
+          "page": 168,
+          "paragraphHash": "a30e80d1327149b5bfdfe8fdba0ef76d4de2376285d13e1ba0bd2c89a0d6e66f"
+        }
+      ],
+      "questionHash": "435122090f7e00c9528a73b060833c4e280a6a38bfc27c9690d9ca9512e00dd3",
+      "supportNote": "第87–88页是津液输布的正常机制与失常例；按本版区分输布与排泄。 第8章辅助区分输布与排泄。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 423,
+      "locators": [
+        {
+          "anchor": "津液输布排泄障碍津液输布障碍是指津液得不到正",
+          "page": 168,
+          "paragraphHash": "a30e80d1327149b5bfdfe8fdba0ef76d4de2376285d13e1ba0bd2c89a0d6e66f"
+        },
+        {
+          "anchor": "湿浊困阻脾运失常，津液不能转输布散，多聚为湿",
+          "page": 168,
+          "paragraphHash": "55903f8973aa22bbed2995f15ba3974a9c48fe75e689ed90a99f2d3a95752bf6"
+        },
+        {
+          "anchor": "痰饮凝聚脾肺肾等脏腑功能失调，津液可停而为饮",
+          "page": 168,
+          "paragraphHash": "a1e1421be0c98a1fb3f1644cba6020d12c5b3779e12afdb12eba58a4571d0059"
+        },
+        {
+          "anchor": "是指由于津液代谢障碍，贮留于肌肤或体内，发为",
+          "page": 169,
+          "paragraphHash": "2d4ef3730d58268e88bc187fbec64659dbf9879e852d06f211081027810fd649"
+        }
+      ],
+      "questionHash": "cf9a02641f94e7e2b14c99d18b36528a4236ab09bc8714c275a3540ae030ea11",
+      "supportNote": "前几项是津液障碍所致的病理变化，少汗或尿少是排泄功能减退的表现，不是并列的病机类别。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 424,
+      "locators": [
+        {
+          "anchor": "肝阳化风，指肝阳偏亢，或肝肾阴亏，阴不制阳",
+          "page": 171,
+          "paragraphHash": "d7838aa75faf8fe2cd92c24b64c2dd8b11ba299151c4db4cacc033d9dc2191e5"
+        }
+      ],
+      "questionHash": "6404f62786c996e589093f96364e8ba3aa89c7b4ca71cf7c416750d90d0cae3e"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 425,
+      "locators": [
+        {
+          "anchor": "风气内动的病机，主要有肝阳化风、热极生风、阴",
+          "page": 171,
+          "paragraphHash": "4d1287e2d45bf07e86406df719d00a950bb7f04f1729654b14c8431827aa6b67"
+        },
+        {
+          "anchor": "此外，血燥生风，指血虚津亏，失润化燥，肌肤失",
+          "page": 171,
+          "paragraphHash": "13334ca3b86da1a971f15000aa30f273450f8789f5edd851665d8e94d831e91d"
+        }
+      ],
+      "questionHash": "61355054008051ee336b76ef0ee6b78aad2c9b0ae5273ae498d576695b4e5a71"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 426,
+      "locators": [
+        {
+          "anchor": "内寒病机主要包括阳虚温煦失常、气化失司两个方",
+          "page": 171,
+          "paragraphHash": "64b07a9da77e624625519545ffc2f687ff55ec5f3c02e01a0d594e9382af4096"
+        }
+      ],
+      "questionHash": "7e32151d5450736520696b93a3203f6f576ffba363f0396ba765e13cbd108dc6"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 427,
+      "locators": [
+        {
+          "anchor": "湿浊内生，又称“内湿”，指由于脾的运化水液功",
+          "page": 172,
+          "paragraphHash": "f8367d2745cdc6bd15a5ee1ce998abee694d5e465cc3ac8f47294d2124833728"
+        },
+        {
+          "anchor": "脾主运化有赖于肾阳的温煦气化。因此，内湿不仅",
+          "page": 172,
+          "paragraphHash": "7faeefb220df30d96509d7efab0b6029252ec3dd5d1c548f4c2bb114153dd13c"
+        }
+      ],
+      "questionHash": "af79d0bf8f2618a9186a08074f74d1dbe6ebd9b23f0e4547a6f5dfa2f59defce"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 428,
+      "locators": [
+        {
+          "anchor": "内燥病变可发生于各脏腑组织，而以肺、胃及大肠",
+          "page": 172,
+          "paragraphHash": "746276a6de46877b9b489d5929d8ebc56c0540ba377d7669b116457e7877a23d"
+        }
+      ],
+      "questionHash": "bb98fbb4bb0d5881ea55d2d184c9b80e1e84d326ab59634b1ffc5fd47ab154be"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 429,
+      "locators": [
+        {
+          "anchor": "正气，与邪气相对而言，即人体正常功能活动的统",
+          "page": 154,
+          "paragraphHash": "7bdb66c9f7b6ae62e4fa6b63c1c2301c3c524c8f9d83fefba8c7942b52d1a275"
+        }
+      ],
+      "questionHash": "5f0493c2d6cd4b8e9311e1f7729647f215200ebabdfadeae3ca9fcd89366f7e7"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 430,
+      "locators": [
+        {
+          "anchor": "邪气，与正气相对，是各种致病因素的总称，包括",
+          "page": 155,
+          "paragraphHash": "2edb2bef42120313346a7d1ba193ce8c78d54867372bc8bc98574cd9664e77d0"
+        }
+      ],
+      "questionHash": "7f37b8856b527e4178334418b3816c6eb42573b237e4af2cde14cf63bcce6c9b"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 431,
+      "locators": [
+        {
+          "anchor": "内生五邪，又称“内生五气”，指在疾病过程中",
+          "page": 170,
+          "paragraphHash": "a03a4ad0a2fadf65233b02c0bf079382682748d70c551272f85f1b118a186603"
+        },
+        {
+          "anchor": "因病起于内，又与风、寒、湿、燥、火外邪所致病",
+          "page": 170,
+          "paragraphHash": "0dced689914ab1bf585b98a0d39b42036c8abe4959d6fcdd1d6038a1982a2e61"
+        }
+      ],
+      "questionHash": "fd2845eeeaabbb961ad317cf7e2c3d71d0de0d80f301a8840b1e24f51c7b6e23"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 432,
+      "locators": [
+        {
+          "anchor": "邪正盛衰，指在疾病的发生、发展过程中，机体正",
+          "page": 160,
+          "paragraphHash": "d03d096e89f9dda48087c55e950b4e491fbc6e87ab843a96f26c38e1eed7e43f"
+        },
+        {
+          "anchor": "邪气侵犯人体后，一方面邪气对机体的正气造成损",
+          "page": 160,
+          "paragraphHash": "f6354e452299f10a1de554ec9e7d5668e624ded326ff7cc2ab4aab1182bdaa31"
+        },
+        {
+          "anchor": "虚实病机《素问·通评虚实论》说：“邪气盛则实",
+          "page": 160,
+          "paragraphHash": "e804e040e5d9cfac044073bc264bc2f8f03b086230613cd3e7870f5c0ec7d894"
+        },
+        {
+          "anchor": "虚实错杂虚实错杂，指在疾病过程中，邪盛和正虚",
+          "page": 160,
+          "paragraphHash": "d6468fe46fa6bb5fcf28480f08d30ad22398a8840ec0ac984690cac4d6b8e998"
+        },
+        {
+          "anchor": "由实转虚指原本以邪气盛为矛盾主要方面的实性病",
+          "page": 161,
+          "paragraphHash": "f19e54018cc7012246baa54a74036733d51e1a3d3fe55cc9a58a7be35209bdff"
+        },
+        {
+          "anchor": "真实假虚和真虚假实两种类型",
+          "page": 161,
+          "paragraphHash": "2fed7472bee2a1863847c6ece3ea0916535c8d90941ac2dd60941e285683ab55"
+        }
+      ],
+      "questionHash": "f3b821856fad28282beef54b81d38acc0d1d8ad68e0fa2da7bfffe3d56f1d7cb",
+      "supportNote": "须合看虚实、虚实错杂、虚实转化和虚实真假等段落，单段不足以答完。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 433,
+      "locators": [
+        {
+          "anchor": "由于津和液在性状、分布部位、生理功能等方面的",
+          "page": 168,
+          "paragraphHash": "905426b3f1791db7bfb5c0fe61c0b375cb53f6083fbaaf19e7280de6d3a6c7db"
+        },
+        {
+          "anchor": "津与液在生理上互生互用，伤津和脱液也相互影响",
+          "page": 168,
+          "paragraphHash": "2d10174ac016065606637826a8ece49fb79b74ac20cde276dc504a6a6eb4fca4"
+        }
+      ],
+      "questionHash": "0c58e06194aeb56604dc04708e1e4b284f34c6f5c373ef9741bf536332a55589"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 434,
+      "locators": [
+        {
+          "anchor": "中医学历来重视预防，早在《黄帝内经》就提出“治未病”的",
+          "page": 180,
+          "paragraphHash": "e1d3ead3873fc693e834cfba612e0b0899af8e85bd85264408337f95efbb5cec"
+        }
+      ],
+      "questionHash": "360b02e62561dae4f0c6926228b2a3cfbe6da741460a340e2db8480c4687fb68"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 435,
+      "locators": [
+        {
+          "anchor": "治则，是治疗疾病的基本原则，对临床立法、处方、遣药等具",
+          "page": 183,
+          "paragraphHash": "06fe9e55e3b7148d732f34488dfa91682688c535915f7023ca1f1186e47b5a17"
+        }
+      ],
+      "questionHash": "69f79d3f705a685607601770fdf985a63fdbc1ca4001084fc2379b874c887dd8",
+      "supportNote": "此处指基本治则总类；广义调和脏腑是治则。"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 436,
+      "locators": [
+        {
+          "anchor": "治标和治本，首见于《素问·标本病传论》。标和本的概念是",
+          "page": 185,
+          "paragraphHash": "7d0eefae4e9136b217518b3c24a46aa385ca5c9b5ccafb56a7672b743d7d794f"
+        }
+      ],
+      "questionHash": "a5cee72a06b82c3103097ee1d903da87d08d496590aefb39194a1fda78231604"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 437,
+      "locators": [
+        {
+          "anchor": "急则治标，指标病危急，先治其标，标病缓解再治本病。一般",
+          "page": 185,
+          "paragraphHash": "1408653c3ec1113e29d7ff6bebab6c9f41bd0a35fdf2a4483fa69be4fcb43f61"
+        }
+      ],
+      "questionHash": "66cffc737f4bf8d524ff88409026b3f4a42fc0f98902f4972cc15d0a4fc38fff",
+      "supportNote": "按习题比较可能急重的表现，非仅凭此症作治疗判断。"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 438,
+      "locators": [
+        {
+          "anchor": "正治适用于疾病的表象与其本质相一致的病证。由于疾病的性",
+          "page": 184,
+          "paragraphHash": "dc52e34cac1cc81d2b31b0468aa00757b457220dfb87c4466400778412897717"
+        }
+      ],
+      "questionHash": "e72d17e49874788ca3e18bd47c171fe23dd697c5068fdca7d19d260343f7cc38"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 439,
+      "locators": [
+        {
+          "anchor": "根据不同季节气候的特点，制订适宜治法和方药的原则，称为",
+          "page": 192,
+          "paragraphHash": "cdec062a45064ef998c960af7fed157f5eaf407d938a10680c8bd8e30967bfa2"
+        }
+      ],
+      "questionHash": "c374dbcbd47aa07f63e5e19a4d6b694e002a1c8f3425debd0da416717ea29864"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 440,
+      "locators": [
+        {
+          "anchor": "3. 塞因塞用　塞因塞用即以补开塞，是指用补益、固涩方",
+          "page": 184,
+          "paragraphHash": "ed2c6e0829a6f285e1b8db045bbd0160064e795bb3e1407db970077a0683ff2f"
+        }
+      ],
+      "questionHash": "6e3c6f4f505f661b9feed26fd54cf6cee59472224287a4cd82b4d5aa4eaa9df0"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 441,
+      "locators": [
+        {
+          "anchor": "4. 通因通用　通因通用即以通治通，是指用通利方药或具",
+          "page": 185,
+          "paragraphHash": "5013d816eafd15b9da97ef29ca54894b0a939d474f52cea2d7f609e3b27bddd0"
+        }
+      ],
+      "questionHash": "bb5916b013fe1f1172eddd551121685b99187f58c51270f184d5e5b46831508a",
+      "supportNote": "仅为习题所考的反治分类，不作为出血处置建议。"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 442,
+      "locators": [
+        {
+          "anchor": "1. 热因热用　热因热用即以热治热，是指用温热方药或具",
+          "page": 184,
+          "paragraphHash": "b920affc556fdb284e6593e951d51869348427db403574658c3f82adff260858"
+        }
+      ],
+      "questionHash": "dfe4290ce13a9855e52a9623e6137b659169ce5d604851949a33cec3d4d4a782"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 443,
+      "locators": [
+        {
+          "anchor": "2. 寒因寒用　寒因寒用即以寒治寒，是指用寒凉方药或具",
+          "page": 184,
+          "paragraphHash": "7cf1b812a5f0591f3b65ddfd83dd2f1a60a08c04b70c9e2fa1f3390ac5080861"
+        }
+      ],
+      "questionHash": "17f74d2e01ebf320117f1e21fe27abe8dd23f9a94daaa7be36408d7b3bdc05f0"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 444,
+      "locators": [
+        {
+          "anchor": "反治，指顺从病证的某些表象而治的治则。由于采用方药的性",
+          "page": 184,
+          "paragraphHash": "17e3a378812ee8eb9823808df0d2a003efefdeb506a8a5d8cfa703c120c88d2d"
+        }
+      ],
+      "questionHash": "5ab873b68c241b80dfdb5477bc001e45296045f1a0f773b6ff58b51a25c69eb1"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 445,
+      "locators": [
+        {
+          "anchor": "扶正，即扶正固本，指用扶持机体正气的措施，使正气充足以",
+          "page": 186,
+          "paragraphHash": "b0e59d3e5db071a0f60b771b5e7578cd8c800dd0ff03a6767cd0f7ea3332ff61"
+        }
+      ],
+      "questionHash": "643ab11fb707746f5117000a1014ccd8550734ee24e191dd8e7b93a00a2be9fd"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 446,
+      "locators": [
+        {
+          "anchor": "补其不足，即“虚则补之”，适用于人体阴阳失调中阴阳偏衰",
+          "page": 188,
+          "paragraphHash": "7e5b902f19123a6c8e174b4e731ebf13988cdeb05ecd3453fea99dffdd7048b0"
+        }
+      ],
+      "questionHash": "75b373208542223c005f71436ddf4aff4a561b32e1cbd4fb228d23c59a56b6b5"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 447,
+      "locators": [
+        {
+          "anchor": "1. 阴阳互制之调补阴阳　对“阴虚则热”所出现的虚热证",
+          "page": 188,
+          "paragraphHash": "54de1e35dcee6d146bf08a37134bf96ae0f1ccd0a7456096c6bd8ff9531be6f7"
+        }
+      ],
+      "questionHash": "3c4cff6e05ddbcb1ca5da46b705f1be9f069994282f19a037feedf3dbd09dd6e"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 448,
+      "locators": [
+        {
+          "anchor": "2. 阴阳互济之调补阴阳　对于阴阳偏衰的虚热及虚寒证的",
+          "page": 188,
+          "paragraphHash": "a64424c463c43e201c9b6fde24ad78c33da2c58ec523c989b3884b5a3b5c087a"
+        }
+      ],
+      "questionHash": "367a91ef39aee06ecf87d55837b57fdaa089dcd468cb2c2447b8d6612f95a172"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 449,
+      "locators": [
+        {
+          "anchor": "4. 回阳救阴　此法适用于阴阳亡失者。亡阳者，当回阳以",
+          "page": 188,
+          "paragraphHash": "db8b63f3c98702a21cca81843cfe9d14d0309fb4bcdffa04b590920deba1b529"
+        }
+      ],
+      "questionHash": "88ed58e2e4d38b779dca34e11b55ea71f57673d2e7d0f58745fce8635140a340",
+      "supportNote": "仅为本版亡阴与固脱原则的名词对应。"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 450,
+      "locators": [
+        {
+          "anchor": "2. 同时运用　扶正与祛邪的同时使用，即攻补兼施，适用",
+          "page": 187,
+          "paragraphHash": "c7e68b75af8ff3ad48315b97e53fdc8d6ef990490fe60225e32a6d648bb7f23c"
+        }
+      ],
+      "questionHash": "74ade820fbf9a17357d31a1c64f930691204055b48976e98e6cdac65f1f50a6c"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 451,
+      "locators": [
+        {
+          "anchor": "根据不同的地域环境特点，制订适宜治法和方药的原则，称为",
+          "page": 193,
+          "paragraphHash": "b0da62fd5b021f611bea67a4982538366f0b43882d7e2445218b77b10ee84329"
+        }
+      ],
+      "questionHash": "624116b62f457fca56296a59510e05f3f14ee7fbc74dbd78f70216de693b6675"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 452,
+      "locators": [
+        {
+          "anchor": "根据五行相生规律确立的治法，包括滋水涵木法、益火补土法",
+          "page": 189,
+          "paragraphHash": "0400486b17992b34103618642d2b5f45666cb2788189aa80227ce1d8780a6b7d"
+        }
+      ],
+      "questionHash": "214f332fcfe59f718f5287d879c224adcd28eb8240b8dd4e5ec4c29276b4bf3c"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 453,
+      "locators": [
+        {
+          "anchor": "泻南补北法，是泻心火补肾水以治疗心肾不交病证的治法，又",
+          "page": 190,
+          "paragraphHash": "def6ebbf379dc9611077f7107d1cc9d8bb22a68dfb4598fed8bad23a48da63d2"
+        }
+      ],
+      "questionHash": "4ae48375d6a019cfdc9fa4c43f3e4b101f0ef46915338650ced31c621dd76f17"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 454,
+      "locators": [
+        {
+          "anchor": "根据患者的年龄、性别、体质、生活习惯等不同特点，制订适",
+          "page": 193,
+          "paragraphHash": "f37bb0a1a5a07de3dc7a6475f16809ea4c1fb995fbd1b23d493c29d0fc609576"
+        }
+      ],
+      "questionHash": "15fcfb6223a2436d691db164c8f8e6ed91e56e8494f0c6c07bca32c2c2d3bd71"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 455,
+      "locators": [
+        {
+          "anchor": "对“阳虚则寒”所出现的虚寒证，治宜扶阳以抑阴，即王冰所",
+          "page": 188,
+          "paragraphHash": "268fd42b0106662dd07e01e1dea1f553647c0c2b9e8687f415a1e7bd8537a425"
+        }
+      ],
+      "questionHash": "4a4e58ba4f5a739651b631c683f65698816417ec6553ef9a9a2eaf53f577ae3d"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 456,
+      "locators": [
+        {
+          "anchor": "补其不足，即“虚则补之”，适用于人体阴阳失调中阴阳偏衰",
+          "page": 188,
+          "paragraphHash": "7e5b902f19123a6c8e174b4e731ebf13988cdeb05ecd3453fea99dffdd7048b0"
+        },
+        {
+          "anchor": "1. 阴阳互制之调补阴阳　对“阴虚则热”所出现的虚热证",
+          "page": 188,
+          "paragraphHash": "54de1e35dcee6d146bf08a37134bf96ae0f1ccd0a7456096c6bd8ff9531be6f7"
+        },
+        {
+          "anchor": "对“阳虚则寒”所出现的虚寒证，治宜扶阳以抑阴，即王冰所",
+          "page": 188,
+          "paragraphHash": "268fd42b0106662dd07e01e1dea1f553647c0c2b9e8687f415a1e7bd8537a425"
+        },
+        {
+          "anchor": "2. 阴阳互济之调补阴阳　对于阴阳偏衰的虚热及虚寒证的",
+          "page": 188,
+          "paragraphHash": "a64424c463c43e201c9b6fde24ad78c33da2c58ec523c989b3884b5a3b5c087a"
+        },
+        {
+          "anchor": "3. 阴阳双补　由于阴根于阳，阳根于阴，故阴虚可累及阳",
+          "page": 188,
+          "paragraphHash": "b460a5cd61ccae60f8baebcac6a320f64c56b82f5d15d62679c94a14d82bd91d"
+        },
+        {
+          "anchor": "4. 回阳救阴　此法适用于阴阳亡失者。亡阳者，当回阳以",
+          "page": 188,
+          "paragraphHash": "db8b63f3c98702a21cca81843cfe9d14d0309fb4bcdffa04b590920deba1b529"
+        }
+      ],
+      "questionHash": "1320bdba3a79754d46a8025d25281f061649492e48756ffd9cfbfbf403a56c5c"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 457,
+      "locators": [
+        {
+          "anchor": "1. 热因热用　热因热用即以热治热，是指用温热方药或具",
+          "page": 184,
+          "paragraphHash": "b920affc556fdb284e6593e951d51869348427db403574658c3f82adff260858"
+        }
+      ],
+      "questionHash": "ff0c8b847e8a9dddad3981f158f5e2deb5a16603c59120ba7d7f12e7421ae42b"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 458,
+      "locators": [
+        {
+          "anchor": "治则，是治疗疾病的基本原则，对临床立法、处方、遣药等具",
+          "page": 183,
+          "paragraphHash": "06fe9e55e3b7148d732f34488dfa91682688c535915f7023ca1f1186e47b5a17"
+        },
+        {
+          "anchor": "治病求本是中医学治疗疾病的指导思想。治病求本，指在治疗",
+          "page": 183,
+          "paragraphHash": "e8ad4eb09a61b3f3afdc925e238e8f593f840cf85e228f51c02ecc1666dfbda2"
+        }
+      ],
+      "questionHash": "52a1efc7c39f3b5822503818fdc52e6857bb18c51251a481294a123000d0199d"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 459,
+      "locators": [
+        {
+          "anchor": "5. 形体锻炼　《素问·上古天真论》说：“形体不敝，精",
+          "page": 181,
+          "paragraphHash": "e58dfbd6b6d903eb38db4045e8d9e9ebace5e7e49391ecf0a12e458439e6507c"
+        }
+      ],
+      "questionHash": "05547144aaebd7abd4570459add940fd7bb7a0fb7538e2ed21bb99a2d41551bc",
+      "supportNote": "对应未病先防下的形体锻炼。"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 460,
+      "locators": [
+        {
+          "anchor": "补其不足，即“虚则补之”，适用于人体阴阳失调中阴阳偏衰",
+          "page": 188,
+          "paragraphHash": "7e5b902f19123a6c8e174b4e731ebf13988cdeb05ecd3453fea99dffdd7048b0"
+        }
+      ],
+      "questionHash": "cacb281cc7535d8e8c1e4b7981bdf29645ce915dc1ce363e3067bcd05ab4a766"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 461,
+      "locators": [
+        {
+          "anchor": "2. 阴阳互济之调补阴阳　对于阴阳偏衰的虚热及虚寒证的",
+          "page": 188,
+          "paragraphHash": "a64424c463c43e201c9b6fde24ad78c33da2c58ec523c989b3884b5a3b5c087a"
+        }
+      ],
+      "questionHash": "9ee5590a36130d4a71123ccbbb2ed7cac8dda815df9fc011abddd4db6ff7b957"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 462,
+      "locators": [
+        {
+          "anchor": "1. 阴阳互制之调补阴阳　对“阴虚则热”所出现的虚热证",
+          "page": 188,
+          "paragraphHash": "54de1e35dcee6d146bf08a37134bf96ae0f1ccd0a7456096c6bd8ff9531be6f7"
+        },
+        {
+          "anchor": "对“阳虚则寒”所出现的虚寒证，治宜扶阳以抑阴，即王冰所",
+          "page": 188,
+          "paragraphHash": "268fd42b0106662dd07e01e1dea1f553647c0c2b9e8687f415a1e7bd8537a425"
+        },
+        {
+          "anchor": "3. 阴阳双补　由于阴根于阳，阳根于阴，故阴虚可累及阳",
+          "page": 188,
+          "paragraphHash": "b460a5cd61ccae60f8baebcac6a320f64c56b82f5d15d62679c94a14d82bd91d"
+        }
+      ],
+      "questionHash": "7b1cb2762cbfd10eef13333f04992a6f7fe1ad5ba3fe93820c43983b96a17df1"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 463,
+      "locators": [
+        {
+          "anchor": "2. 寒因寒用　寒因寒用即以寒治寒，是指用寒凉方药或具",
+          "page": 184,
+          "paragraphHash": "7cf1b812a5f0591f3b65ddfd83dd2f1a60a08c04b70c9e2fa1f3390ac5080861"
+        }
+      ],
+      "questionHash": "b84f2a3dfdbaaac0104cb5608b8b64942017980932e4899350986b72b70463b2"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 464,
+      "locators": [
+        {
+          "anchor": "4. 通因通用　通因通用即以通治通，是指用通利方药或具",
+          "page": 185,
+          "paragraphHash": "5013d816eafd15b9da97ef29ca54894b0a939d474f52cea2d7f609e3b27bddd0"
+        }
+      ],
+      "questionHash": "7d4142c0bc85f4c70ed0b1b7926d2cb55755340b563e48afade3a98cde3c5bb4"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 465,
+      "locators": [
+        {
+          "anchor": "治法，是治疗疾病的方法，治法与治则有别。治则是治疗疾病",
+          "page": 183,
+          "paragraphHash": "26bb9b7c401d7d5fc6a98b7cf69e647de2f0d5b10b59fd55d99bf7811e9b5778"
+        }
+      ],
+      "questionHash": "e78254207ff680155c37c5f1b169bbe9fd6eb972ac78f48e14a796cab92dea1f"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 466,
+      "locators": [
+        {
+          "anchor": "反治，指顺从病证的某些表象而治的治则。由于采用方药的性",
+          "page": 184,
+          "paragraphHash": "17e3a378812ee8eb9823808df0d2a003efefdeb506a8a5d8cfa703c120c88d2d"
+        }
+      ],
+      "questionHash": "c72c1cb5c8da65cd2a10969c27282b56013bc0c81e8a2e1a3af98774804fc22f"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 467,
+      "locators": [
+        {
+          "anchor": "1. 阴阳互制之调补阴阳　对“阴虚则热”所出现的虚热证",
+          "page": 188,
+          "paragraphHash": "54de1e35dcee6d146bf08a37134bf96ae0f1ccd0a7456096c6bd8ff9531be6f7"
+        }
+      ],
+      "questionHash": "0a4fe2b4face4b3aa2a1da8c858013db9f85370a19ec505669c0563c0d6d0251"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 468,
+      "locators": [
+        {
+          "anchor": "对“阳虚则寒”所出现的虚寒证，治宜扶阳以抑阴，即王冰所",
+          "page": 188,
+          "paragraphHash": "268fd42b0106662dd07e01e1dea1f553647c0c2b9e8687f415a1e7bd8537a425"
+        }
+      ],
+      "questionHash": "bc9c86b842848c8ea60e2cd6cd78d0c9ef68102f8301b319ac9dd4c7ee4ee03c"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 469,
+      "locators": [
+        {
+          "anchor": "1. 气虚宜补　肺主一身之气，脾为气血生化之源，故补气",
+          "page": 191,
+          "paragraphHash": "843c2593af50c9d646933b5910c368d63d120f3c4c6bdb00e860932b49017484"
+        },
+        {
+          "anchor": "2. 气滞宜疏　人体气机升降出入，多与肝主疏泄、肺主宣",
+          "page": 191,
+          "paragraphHash": "8edacba0e940f7788ee4fe60cb6b4c0d6fe19028d03281c30c2e420e8dfa7c21"
+        },
+        {
+          "anchor": "3. 气陷宜升　气陷宜用升提之法，所谓“陷者举之”。适",
+          "page": 191,
+          "paragraphHash": "529d68b050f3fec1e28d83085229f19d4b8dffdaa7b5e8851ef289de997dbbd5"
+        },
+        {
+          "anchor": "4. 气逆宜降　气逆宜用降气之法。气逆于上，以实为主，",
+          "page": 191,
+          "paragraphHash": "4a1661b2d5a1933f7cbd01245754363d9a98b6a2c29cb20b6d830c6b7799256d"
+        },
+        {
+          "anchor": "5. 气脱则固　脱有缓急，故临床上有虚脱和暴脱之分。虚",
+          "page": 191,
+          "paragraphHash": "c3d375c320409778ced8328a2fb368133eea0fc8924c563a33f9cac0be5a5e11"
+        },
+        {
+          "anchor": "6. 气闭则开　气闭多有清窍闭塞而昏厥，故又称开窍通闭",
+          "page": 191,
+          "paragraphHash": "12a477435db5a362e6a6ca014e9e27d70cbcf556d00f6e2e82c073ff332ecfff"
+        }
+      ],
+      "questionHash": "375a4ca5997d784e9362e802dd8e5e091506b0fddbd50fa1fae1a278c0c84871"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 470,
+      "locators": [
+        {
+          "anchor": "旦慧昼安，夕加夜甚",
+          "page": 8,
+          "paragraphHash": "5ecf74e02855d550dd2ad127b6aca0d193a7548846ebd44bc24acc9060307568"
+        }
+      ],
+      "questionHash": "30d4f53491f73e8f10599c20e05f0029984a34d163beaaac96f24ecd2c20f453"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 471,
+      "locators": [
+        {
+          "anchor": "向日为阳",
+          "page": 18,
+          "paragraphHash": "923b878d803b2dd1028f125766ac82d11b54915d9cfc5afa4f9a5815c876dfc0"
+        }
+      ],
+      "questionHash": "5415f1f318650bbfdf74926cc8564028ffca034d66e2178c8ed63457cdf5de1b"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 472,
+      "locators": [
+        {
+          "anchor": "佐金平木",
+          "page": 33,
+          "paragraphHash": "660aae0bac7f96235f1db424d60894b17f482eaefb6fe40eb660a99b52c5dd8f"
+        },
+        {
+          "anchor": "佐金平木法，是滋肺阴清肝火",
+          "page": 190,
+          "paragraphHash": "4baddc3b29c3d4be204c197cc793025a3833fffa43828187fc8cd3f061c0230d"
+        }
+      ],
+      "questionHash": "bd63d47556cf6f7c82adf191261af7301bbcdb61f677777938f4add58182b861"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 473,
+      "locators": [
+        {
+          "anchor": "贯注心脉，推动血行",
+          "page": 83,
+          "paragraphHash": "f7e946eaf1d648dac73a314c0a6933520dab07dfb2ba96273e1d5ee7c5051dda"
+        }
+      ],
+      "questionHash": "d5ff6da7c819fea2a15a5cd2d5c478f9dd857fc78ee76c25dc6fdea115d46454"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 474,
+      "locators": [
+        {
+          "anchor": "吐下之余",
+          "page": 92,
+          "paragraphHash": "ed419c9a47601f5c367d4cc075f28789632fe9a497e14a4a6be5341f7b1ae0fb"
+        }
+      ],
+      "questionHash": "de2355b04bd53e4dc6e5ffb2dfc6cfdc193d5daee05cc1bb2bec5a918560a189"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 475,
+      "locators": [
+        {
+          "anchor": "水之上源",
+          "page": 50,
+          "paragraphHash": "514ff9a11f567da6b8569a9663cbef0fcc5c5d20302747fb2e2e83c1db959ebf"
+        }
+      ],
+      "questionHash": "d35fd66dd30433016209fe00c4596bb54258e5e556e518f4bdb00ae1079fa229"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 476,
+      "locators": [
+        {
+          "anchor": "涎为口津",
+          "page": 54,
+          "paragraphHash": "eec8b5ea117c0ea92420981e1d18dc4ef434b2889e86639a7bbd19adf6c2dcef"
+        }
+      ],
+      "questionHash": "68ed2a75eaad8dc10a48340ce0a17a903885e0e9c9e0533bc707010fb4c71490"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 477,
+      "locators": [
+        {
+          "anchor": "肾为先天之本",
+          "page": 58,
+          "paragraphHash": "65adadf4341d1e899e3bf8562cdc5607fa6ad5b3b246302bb2a29c080e636aab"
+        }
+      ],
+      "questionHash": "30daa32d1969a4a70be0401c992dbbc7a8deddeb6421ec2c5aa5cde6184c20dc"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 478,
+      "locators": [
+        {
+          "anchor": "中焦如沤",
+          "page": 66,
+          "paragraphHash": "3818d9393d0be4b2d5c6c9206430c9423be1d2a1de34c146a5afa43801cc92dc"
+        }
+      ],
+      "questionHash": "f5d5a3a8b8107de96d77e6ffcd5a4969acdc091663c14b64440b4c5e5d1b1945"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 479,
+      "locators": [
+        {
+          "anchor": "调节血量和防止出血",
+          "page": 56,
+          "paragraphHash": "ba54b2502176cde27afd79f33d9a7263ede0bb6bba6957aa9bf3b857a2291625"
+        }
+      ],
+      "questionHash": "586f2be4b460195181912d66be50628fb6c0f93cd52166459d8007bd4a7bac38"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 480,
+      "locators": [
+        {
+          "anchor": "离、入、出、合",
+          "page": 115,
+          "paragraphHash": "535892e94e860afbaefd2c248724789edb229712252e972bbdd0978d9f0900e8"
+        }
+      ],
+      "questionHash": "e2b64384702d95637db3da7c8d6c1ad783cf17f757695ceee19cec231f5e4f18"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 481,
+      "locators": [
+        {
+          "anchor": "少阳经在中线",
+          "page": 99,
+          "paragraphHash": "cd6a4c843ce336c12261b8421d6653d6077f3e80315ff0b1fd17cd1b6f5b5aec"
+        },
+        {
+          "anchor": "少阳三焦经 | 上肢 | 中线",
+          "page": 98,
+          "paragraphHash": "49ea5953c43e7b56104079754a26b46d0a1a26177413851419a858b51d854528"
+        }
+      ],
+      "questionHash": "1e86b9bec7d2457b0185457d36395f19fcfa4e6a4e9c906bba4cb6704154bde1"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 482,
+      "locators": [
+        {
+          "anchor": "足太阳膀胱经和足少阴肾经在足小趾端交接",
+          "page": 98,
+          "paragraphHash": "7d8ea8362524ed29e2c16aeca8ddfa53bdbcb8703b03a82233c656c5613e0ebd"
+        }
+      ],
+      "questionHash": "ffda4311e7e4db3bc7d639270177775be78c47ea5dd3414c8029a2cafde8184c"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 483,
+      "locators": [
+        {
+          "anchor": "数变，指风邪致病变",
+          "page": 136,
+          "paragraphHash": "61a91cb9fd16d9f46ac83ac1051831894ff8041c0640eb45ec80002f80ca5839"
+        }
+      ],
+      "questionHash": "007bc7a91b6b241e144d03228815cd1fa215ebcf45173e0c9e1e3353c94824d7"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 484,
+      "locators": [
+        {
+          "anchor": "西北多燥",
+          "page": 135,
+          "paragraphHash": "66cd1af4c30c8f4328ab3b3842c79c6e83fef0504c2a401866f251b512e7f270"
+        }
+      ],
+      "questionHash": "e786248477a73911e86c8f507087a385ad4a76767929761c7b2f24557e920cc3"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 485,
+      "locators": [
+        {
+          "anchor": "一气一病",
+          "page": 139,
+          "paragraphHash": "df1c3efa954788ea84f90dc6317a559d96f200e6403cdb35cc5fb650e3dc1e5c"
+        }
+      ],
+      "questionHash": "bebd330e95db2df56a25950d4771f11c0bf24550a1d096ee8683ce2113fba218"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 486,
+      "locators": [
+        {
+          "anchor": "湿浊内生，又称",
+          "page": 172,
+          "paragraphHash": "f8367d2745cdc6bd15a5ee1ce998abee694d5e465cc3ac8f47294d2124833728"
+        }
+      ],
+      "questionHash": "749a7df42ef7fb4c17efe2d6286dc733279cd8bd1b3798a4a3a3b07d8332730e"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 487,
+      "locators": [
+        {
+          "anchor": "大实有羸状",
+          "page": 161,
+          "paragraphHash": "dc5ee1c10a2838acf36f166e571ad2294796dc7452e177b417cfbaecab1f6325"
+        }
+      ],
+      "questionHash": "78d4e68ae03dd33e77d16d2e42c45d061cc7fdef6321a7744bd662923d94d69c"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 488,
+      "locators": [
+        {
+          "anchor": "在滋阴剂中适当佐以补阳药",
+          "page": 188,
+          "paragraphHash": "a64424c463c43e201c9b6fde24ad78c33da2c58ec523c989b3884b5a3b5c087a"
+        }
+      ],
+      "questionHash": "11f8d6815dd43ff0cbf7b9fc580b96bed1c812510df34f557b272c51db6368e9"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 489,
+      "locators": [
+        {
+          "anchor": "与证候性质相反",
+          "page": 184,
+          "paragraphHash": "6e0d143f2624090fdca47e34fc53315e76903ec48472cfa5cb78c0fcb90a34df"
+        }
+      ],
+      "questionHash": "f4a49bc999e29d70922e7c2c9bd8420a3a44dc0957e03c50498f664365407b4a"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 490,
+      "locators": [
+        {
+          "anchor": "后头",
+          "page": 120,
+          "paragraphHash": "2ede880c1736bd2e8a08a3abd05df9a26fa16aed48f7454d2a6e1accbf4fb5e8"
+        }
+      ],
+      "questionHash": "c68e86b10f4f441f1515cb0db32e2bc9925db2b4e6af5d69c5de96553028f56b",
+      "supportNote": "此段支持后头及项部与太阳经的定位原理；病例不是教材原文。"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 491,
+      "locators": [
+        {
+          "anchor": "骨蒸潮热",
+          "page": 163,
+          "paragraphHash": "717846290ce5632b4c648569c8b10613691e9772ebe01b2a35cd9fb686954f84"
+        }
+      ],
+      "questionHash": "30d1cc8a19e95a7572d6db0e8ae753a96729ad6d1182e66baf2c04eb31a6087f",
+      "supportNote": "此段支持阴偏衰的理论依据；病例不是教材原文。"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 492,
+      "locators": [
+        {
+          "anchor": "滋阴派",
+          "page": 4,
+          "paragraphHash": "3b136689c75a6ed74a87eea90f88b3a6b43914693750d9934b76fc406ac874cb"
+        }
+      ],
+      "questionHash": "a4334666eef707bff55bfc56f5d7fe457108048b7fb8b7455060a7ed13b773f4"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 493,
+      "locators": [
+        {
+          "anchor": "土爰稼穑",
+          "page": 27,
+          "paragraphHash": "e125984f2925a2594fabcca0ebf8f121c6d6698045ef4ad01fa6704cc4d8eb7d"
+        }
+      ],
+      "questionHash": "2ff182ea6a66f72d6b215937c7e1eab381521ef85a97fdd3035ecf951c0a395b"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 494,
+      "locators": [
+        {
+          "anchor": "木曰曲直",
+          "page": 27,
+          "paragraphHash": "8dcbf57f90cac65fdc1af8b8b09fd2752fd23ba2d0b40fdd99c815a1e99445da"
+        }
+      ],
+      "questionHash": "1df0cef6ae1882c7be80672bc2ac0125f7aeab6f22fbc28f49141df41d21ca3b"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 495,
+      "locators": [
+        {
+          "anchor": "生痰之源",
+          "page": 70,
+          "paragraphHash": "dba598990890507053bff52e36bdd4195c49d5e4746cbead237780f34600e0b8"
+        }
+      ],
+      "questionHash": "d7949bdf76f38b97c275927e2f4fae9f41dfe8cbd0969eea64178573f52c3f95"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 496,
+      "locators": [
+        {
+          "anchor": "贮痰之器",
+          "page": 70,
+          "paragraphHash": "dba598990890507053bff52e36bdd4195c49d5e4746cbead237780f34600e0b8"
+        }
+      ],
+      "questionHash": "7c2c930126d1ff235ee1bd18bc9f771d388038678e8be5d6babb6aef4fe08d92"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 497,
+      "locators": [
+        {
+          "anchor": "病，即",
+          "page": 10,
+          "paragraphHash": "cbb5809d6468bfff72e2130efb0d2c80afaf6f6968df9f15cad50a4d3a0a4eae"
+        }
+      ],
+      "questionHash": "6db9f3b96324c82503e523eb36678f6d71d6962ff7f8a42502de2216f9643ed5"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 498,
+      "locators": [
+        {
+          "anchor": "辛、甘、淡味属阳",
+          "page": 25,
+          "paragraphHash": "bd701fa89c3aee60c73dc2be86c288fe6a5cbc4b4809dbf932d75ffd70902fea"
+        }
+      ],
+      "questionHash": "dfe02ee78c208fee2eb7b2c107db839d9115e6b64fd46cbdfadfc8f03bae6608"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 499,
+      "locators": [
+        {
+          "anchor": "（一）繁衍生命",
+          "page": 78,
+          "paragraphHash": "bf37b8cb43c93a49e0e39d6c6797436c7314404a712bc44d398b9f28035e313b"
+        }
+      ],
+      "questionHash": "865f90f1c586d582dd655d9d0b85e7e269e6d87f04b78d1d88f4e91461b7a0c7",
+      "supportNote": "本页始列人体之精的功能，分项续见下一页。"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 500,
+      "locators": [
+        {
+          "anchor": "液的性状较为稠厚",
+          "page": 88,
+          "paragraphHash": "56c36ffa7c9f29c03ad70e1da02ac47014468ad5500a05a903ceda09f7378421"
+        }
+      ],
+      "questionHash": "99a232cf0a603a54e90ee53a5ed1ad7c6724c3dd4b11e792e84546d0ff021ee1"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 501,
+      "locators": [
+        {
+          "anchor": "心主通明，见于",
+          "page": 45,
+          "paragraphHash": "a1920d071781959f561171dafcff85b58ea36ccb2d90b5896741716dda5ba7d6"
+        },
+        {
+          "anchor": "心火宜降",
+          "page": 46,
+          "paragraphHash": "66e19216e51be22048d790767ec137825bb4ef8c80ac8dc0d4a9083304f0dc05"
+        }
+      ],
+      "questionHash": "e10c0bdd60f3892c9570b74d4c66c2ac6f4cecb412fd6a40f1120097c5e8418c"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 502,
+      "locators": [
+        {
+          "anchor": "满而不能实",
+          "page": 45,
+          "paragraphHash": "6e08dedd32e2fefdbe0fa9bba9696dad53d64f805246d61b2be96802439c3ae4"
+        }
+      ],
+      "questionHash": "9ad9bf03bbf395a13dd227950cb0f856b8d4bfc004e8e79c0bb9efde031cd8c4"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 503,
+      "locators": [
+        {
+          "anchor": "从头走足",
+          "page": 98,
+          "paragraphHash": "bb80cbc4b7993187af83d97ae38ca39276e928de9f9184e21df973c76d5e78c2"
+        }
+      ],
+      "questionHash": "b57f35b15c2b5e882aecd40c3f9d2487779e284f89bb25c69e4bc8f36397b993"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 504,
+      "locators": [
+        {
+          "anchor": "气滞以肺、肝、脾胃气滞最为多见",
+          "page": 166,
+          "paragraphHash": "861229116cc76de93e35e5fe2265fe6c67beae95b36e25b5b3838ee844e86724"
+        }
+      ],
+      "questionHash": "c1e31d58252525bb9ae804527bbdfe47baa7cee35befba87555146e6e9c8c9f3"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 505,
+      "locators": [
+        {
+          "anchor": "扶正固本",
+          "page": 186,
+          "paragraphHash": "b0e59d3e5db071a0f60b771b5e7578cd8c800dd0ff03a6767cd0f7ea3332ff61"
+        }
+      ],
+      "questionHash": "0d5289002bf406ed9de8fa469b863a62ae0ac5a25a5b5c2d600c8eeb61d7d523"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 506,
+      "locators": [
+        {
+          "anchor": "心为阳中之阳",
+          "page": 24,
+          "paragraphHash": "c578e90c5964d582319ce7b92ba57a988ebb8dd80ac0faa204d5815c81e4834f"
+        }
+      ],
+      "questionHash": "bb9b625b949acfbee47c841a81355a916a0b18747dad59042c1ba49c199956da"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 507,
+      "locators": [
+        {
+          "anchor": "水谷之精化生的营气",
+          "page": 85,
+          "paragraphHash": "39a6190f8865b12b81cfb67958136cb3dcaf5affd41fbe665c2e054941e7e3c0"
+        }
+      ],
+      "questionHash": "d524c7037b6cc16b394e0a43c982a1e7394509d03900242bb6c216dc8a8ad3de"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 508,
+      "locators": [
+        {
+          "anchor": "贮藏和排泄尿液",
+          "page": 65,
+          "paragraphHash": "061afb8990f60c9bcdc33b49aa469122c23e1765c6aaf0f7ab8059a54022f452"
+        }
+      ],
+      "questionHash": "ad794c56663966e06384caf5f03168a4a5b25ffa430b244a377d082c9eee3df1"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 509,
+      "locators": [
+        {
+          "anchor": "调节阳经气血，为",
+          "page": 109,
+          "paragraphHash": "1863cc921a4aaa5ded50d9f409a4cb6f34d95a396c59d861ed97d877ddbc9f21"
+        },
+        {
+          "anchor": "调节月经及孕育",
+          "page": 110,
+          "paragraphHash": "524344f48be738ada55885bbc27d88ae3043085913c336ed9adf3e117c89f453"
+        }
+      ],
+      "questionHash": "d39134e48a16ef3ed0f43682be73a70db304390db0ad219b485972265556989a"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 510,
+      "locators": [
+        {
+          "anchor": "病势等病机本质",
+          "page": 9,
+          "paragraphHash": "926ba7fd414ffeb8073ba85053a4bf2492108fe20c226f4f9ebc445341a5f44f"
+        }
+      ],
+      "questionHash": "9651b38ab4bcd02e884a33006e917c4147063818cadedcc7b443c98af9499158"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 511,
+      "locators": [
+        {
+          "anchor": "相对稳定的个体化特性",
+          "page": 122,
+          "paragraphHash": "5d756d5e99144bb1a6680b8b33c3bbe0aa0d4da666ee7bad57a3ee28c5e1a018"
+        }
+      ],
+      "questionHash": "5c4945b8f748c9218e61ec65217d7c6662801ec7c4dfb7db2986a8c83c573f51"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 512,
+      "locators": [
+        {
+          "anchor": "实中夹虚指",
+          "page": 160,
+          "paragraphHash": "c6b1c182cac65131a1d62bfe4c83d1fbc24535f41032e87d8c400d772afbee67"
+        }
+      ],
+      "questionHash": "57428ecf805818d454588ffcc260cb62a66c477bf0f2b81717286a451a5f6e0a"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 513,
+      "locators": [
+        {
+          "anchor": "既病防变，指在疾病发生之后",
+          "page": 182,
+          "paragraphHash": "037f9e815787f39056dd8976b7d7a3f61c5036fa2b23df26543bf940604743a5"
+        }
+      ],
+      "questionHash": "35674e37e262b1e730891d92392029457eb6e2a89f64de8d7e80655b65effb3f"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 514,
+      "locators": [
+        {
+          "anchor": "木克土，土克水",
+          "page": 28,
+          "paragraphHash": "4bb0a182db9fc6a6e71cc87659844d8ca8cc2d38fc4119ceb128bcd09e3b733f"
+        }
+      ],
+      "questionHash": "d783f4f4615d750370a9277922392edcaff55d3b6c117e9e031271bdac5a289d"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 515,
+      "locators": [
+        {
+          "anchor": "营气与卫气，既有联系，又有区别",
+          "page": 84,
+          "paragraphHash": "76852cb0b357d3aae86ec85576eb15f0d52ce3f2d81da43c6f625a7924676079"
+        }
+      ],
+      "questionHash": "da404be9d8b6b4e0f912b69d03aef754181f69b71bd3e9fd8d2a8ed3f3aa6e1d"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 516,
+      "locators": [
+        {
+          "anchor": "肝不藏血的病机",
+          "page": 56,
+          "paragraphHash": "8167e8d5694c66677a0d1aff5881570a793672ef23b20c1177051d5fc3df60f3"
+        },
+        {
+          "anchor": "肝不藏血",
+          "page": 57,
+          "paragraphHash": "463b1d8dd235d4c9749056b997754645cdee45feb3a52a02f9f89aec10554262"
+        }
+      ],
+      "questionHash": "05710725b107b6b288ebc2236ca7a388b4a4b0f98487af10c9902c2e7a2bd302"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 517,
+      "locators": [
+        {
+          "anchor": "具有以下共同的症状特点",
+          "page": 147,
+          "paragraphHash": "59d8f01d3a1cc8d2d9259bcb43df73dbb17543c3cb574e07e9178508b9d3eca9"
+        }
+      ],
+      "questionHash": "f3653e864577d985e9e957b1ee167f1dffebf060ab4488166f509da3fa7a15ca"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 518,
+      "locators": [
+        {
+          "anchor": "肾主藏精，指肾贮存",
+          "page": 58,
+          "paragraphHash": "a127ef538409683e0d24e10e37c340cb6cf31de61e7fd8c080f4b30507df75fd"
+        },
+        {
+          "anchor": "肾藏精，精能生髓",
+          "page": 60,
+          "paragraphHash": "c0dfed7e78cb1e9f9973e7df388754bdf05f78e37aca5eb009eeb3b4b86b20d5"
+        },
+        {
+          "anchor": "肾精濡养于耳",
+          "page": 61,
+          "paragraphHash": "12b3867c7c8d7b937bf21e6eea5d92ccb44c0740c36da21bb340a78b3249e207"
+        },
+        {
+          "anchor": "故历代医家益髓多重滋补肾精",
+          "page": 75,
+          "paragraphHash": "4c607b341707944f583b724fca9be76d9e21a9271709b252c2fe28b66690cd8b"
+        }
+      ],
+      "questionHash": "59f8b97864841254d80123316feaac273733af6be3374c93c53f4f155449f54b",
+      "supportNote": "教材原理依据；病例和作答要求来自习题书，不是教材病例。 同章补充只支持教材中肾精不足、髓失所养时的治法取向，不作实际诊疗建议。"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 519,
+      "locators": [
+        {
+          "anchor": "病由邪生",
+          "page": 4,
+          "paragraphHash": "924e258a9f576bd92892a5032e7960e07dcc91355974e3f3922adb1b4edb4b14"
+        }
+      ],
+      "questionHash": "0a1f91949a45f2c9d9443528c46386c951a0eb0466487964b49cb155fd7cc6db"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 520,
+      "locators": [
+        {
+          "anchor": "脉学专著",
+          "page": 3,
+          "paragraphHash": "aaa3e5edd56e763d482415755ed5583be1babbb7ce1949bcb503a040d481bee2"
+        }
+      ],
+      "questionHash": "a690a73fb23402884b67f0066c9a860d4d8bddf7c1754489a02a80c7904386d1"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 521,
+      "locators": [
+        {
+          "anchor": "金曰从革",
+          "page": 27,
+          "paragraphHash": "d2e93a86adf5d3a772817c49a7b7f27be0fde1dd743b72df1b55080bcbe71f0f"
+        }
+      ],
+      "questionHash": "8ce2fb82597ef0aadd99c9e096a0805baee3bbdba1f624a00bc79af1a01e67c7"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 522,
+      "locators": [
+        {
+          "anchor": "身热恶热",
+          "page": 25,
+          "paragraphHash": "3bad38f5930dbe2eac089c77f09ef0510b395cccaca94fe5883e5a1649a95de2"
+        }
+      ],
+      "questionHash": "1ad89ab8eddbe61013fb60d962e62c07c3e93305c21cae9645533c480ffa7e92"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 523,
+      "locators": [
+        {
+          "anchor": "心主神明，指心具有",
+          "page": 46,
+          "paragraphHash": "93a9d60e57d6aa44c6196950a0bc44af0a058c989168c391dffe8a669ebd63fe"
+        }
+      ],
+      "questionHash": "a13e8abe6d1ac3bc2e970c60527b59e459d73c427e28f8aaba87cf1dd2649d20"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 524,
+      "locators": [
+        {
+          "anchor": "治节出焉",
+          "page": 48,
+          "paragraphHash": "1c73a8dc7bd10ab4e0cb1b2fa4eb3846e9676d39acebe6321ef23cf1e929b377"
+        }
+      ],
+      "questionHash": "c69b97d62a9bcdd191a7d1bc1c180ceb3d333edf95376ed0db603c1000b83a3e"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 525,
+      "locators": [
+        {
+          "anchor": "化生血液",
+          "page": 84,
+          "paragraphHash": "6228b64b061058dab290fe8453cb39d621cad13651fd0dd08cd733d58a8027e3"
+        }
+      ],
+      "questionHash": "4545b01e1583e9b3556c18ed2be8e5328f46b2c9eceb54d279e49b577f0a042c"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 526,
+      "locators": [
+        {
+          "anchor": "发为血之余",
+          "page": 61,
+          "paragraphHash": "adf6b6c3c13b4cddeeb1f74cf427c61212614e59e4b26703c137b0c329e88580"
+        }
+      ],
+      "questionHash": "a44ab5a27c7aedf269be70df0c81d0e8ee69ed613c4af431946a0a1933b60b7f"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 527,
+      "locators": [
+        {
+          "anchor": "女子以血为本",
+          "page": 76,
+          "paragraphHash": "adcf1b763a3eafd163870faa7b14110776e397a5be49735258b2569bb62cc3c3"
+        }
+      ],
+      "questionHash": "7bb1f8915484a27831771651b0ca16b95eca744cb8e102cd187cf477ba7d2c3a",
+      "supportNote": "教材原文为传统体质/妇女生理理论，不是现代诊疗结论。"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 528,
+      "locators": [
+        {
+          "anchor": "嗜食辛辣则易化火灼津",
+          "page": 126,
+          "paragraphHash": "4bf9c03172a5ed4c89794a1c2d1332131d639555adfca76ea6b3e5c7fa2ec336"
+        }
+      ],
+      "questionHash": "6ec75351853bf5f5a062101362f04d90210934b154c019df96c309d8fada47fe",
+      "supportNote": "教材准确表述为阴虚火旺体质。"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 529,
+      "locators": [
+        {
+          "anchor": "斜走足心",
+          "page": 105,
+          "paragraphHash": "f97adcd90aaf2fa2496977edb294a117c9298ac96790cd312aa9db6ec1f5502e"
+        }
+      ],
+      "questionHash": "d4b433f7a625d27969299a35154a7526324952731e49939eeda605b39e0edf0a"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 530,
+      "locators": [
+        {
+          "anchor": "离、入、出、合",
+          "page": 115,
+          "paragraphHash": "535892e94e860afbaefd2c248724789edb229712252e972bbdd0978d9f0900e8"
+        }
+      ],
+      "questionHash": "3c0ca78310c6a18fbcde547c9217d33b937379a9962101ae7f2e092c413d95d0"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 531,
+      "locators": [
+        {
+          "anchor": "善行而数变",
+          "page": 136,
+          "paragraphHash": "61a91cb9fd16d9f46ac83ac1051831894ff8041c0640eb45ec80002f80ca5839"
+        }
+      ],
+      "questionHash": "b4bd3721fbd5bcbb4cbbe5e8112cce73b7c82222ec0a1746f695913d7e29c633"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 532,
+      "locators": [
+        {
+          "anchor": "怒则气上，喜则气缓",
+          "page": 141,
+          "paragraphHash": "052033b5687fd6ee16bd570d37f557df94967ea82c112a5d922ecba98e578093"
+        }
+      ],
+      "questionHash": "80ad00c4a01c592d54b02f8e2a466c3d63d69ec3a9cdde4bf4ac5d3f6e82b4cb"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 533,
+      "locators": [
+        {
+          "anchor": "舌质紫暗",
+          "page": 147,
+          "paragraphHash": "59d8f01d3a1cc8d2d9259bcb43df73dbb17543c3cb574e07e9178508b9d3eca9"
+        }
+      ],
+      "questionHash": "b879ae3a9ec0866976bf884d6c429459e999ce038804e438ccb42f7781ce3b6f"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 534,
+      "locators": [
+        {
+          "anchor": "五心烦热",
+          "page": 163,
+          "paragraphHash": "717846290ce5632b4c648569c8b10613691e9772ebe01b2a35cd9fb686954f84"
+        }
+      ],
+      "questionHash": "69ad78926cbe18a5ffb1292221dfc6b189670003de683c65ba749eaf5d9c21fd"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 535,
+      "locators": [
+        {
+          "anchor": "缓则治本，指病势缓和",
+          "page": 185,
+          "paragraphHash": "adfe539ce9b362376fb55f0b2a2786d9ec5ab9b76789faea90755e7ae7b24d2d"
+        }
+      ],
+      "questionHash": "fb259419e217e3e3b09056764c3623a3b04d8fa9effc2cad25890a3f3b6b52d2"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 536,
+      "locators": [
+        {
+          "anchor": "塞因塞用即以补开塞",
+          "page": 184,
+          "paragraphHash": "ed2c6e0829a6f285e1b8db045bbd0160064e795bb3e1407db970077a0683ff2f"
+        }
+      ],
+      "questionHash": "f85903680d6516e73fe673f1d40af641f1876a30ef7cbef56cadf464d048928e"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 537,
+      "locators": [
+        {
+          "anchor": "风性开泄",
+          "page": 136,
+          "paragraphHash": "61a91cb9fd16d9f46ac83ac1051831894ff8041c0640eb45ec80002f80ca5839"
+        }
+      ],
+      "questionHash": "a0306a23a7cfbab94b36201bfe4b54399d3aac60eb2f4ff5901bd2ebbe15d9a9",
+      "supportNote": "仅作风性开泄的理论依据，不是教材原病例或现实诊断。"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 538,
+      "locators": [
+        {
+          "anchor": "肝主疏泄的中心环节是调畅气机",
+          "page": 55,
+          "paragraphHash": "ac80fec8a03349c3d291a74551dd38b567660014a7b7ed0af1bff9b2bdad39ee"
+        }
+      ],
+      "questionHash": "42271946e10cbf1bbe0706b854923162e0f49e93ed56dde1040a0c88f2b36051",
+      "supportNote": "仅作肝气疏泄的理论依据，不是教材原病例或现实诊断。"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 539,
+      "locators": [
+        {
+          "anchor": "识神是在“元神之府”脑的调控下",
+          "page": 67,
+          "paragraphHash": "c8a26f55cc3477f91df9779031a2008afc8da3ee52c4866bcabcce105f36938a"
+        }
+      ],
+      "questionHash": "e10112ee20c52fd9e5044a6bd901f408fea5ea93c83deb16aff9bbe91fd19835"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 540,
+      "locators": [
+        {
+          "anchor": "把汗孔称作“玄府”",
+          "page": 51,
+          "paragraphHash": "3778062bc3ffefd906f5462757f4629acb4afbc21de81a0bcf87b12275f5f35a"
+        }
+      ],
+      "questionHash": "016d04423c018106e950264b646e95f952738ca3b0d456b4ff0a1b47e31f0669"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 541,
+      "locators": [
+        {
+          "anchor": "湿性黏滞　黏，即黏腻不爽",
+          "page": 138,
+          "paragraphHash": "c5351611dcd770cf514bf2ee73c6c05c0c5bfe84d825aa0baa402fe0d9f30120"
+        }
+      ],
+      "questionHash": "91c31f56e02de1170a6a3af14afaad08bb0e17b247724abf99bcd4a367326a03"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 542,
+      "locators": [
+        {
+          "anchor": "燥性干涩",
+          "page": 138,
+          "paragraphHash": "915c0ad838657d4196dfb1875a410bee5d6e327915779accbe9f7d16fc98a126"
+        }
+      ],
+      "questionHash": "51dc8ba28dde2f5639311a24d4cf4b11bad0f24223aa89d4a9dc8750f36cb266"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 543,
+      "locators": [
+        {
+          "anchor": "入下齿中",
+          "page": 101,
+          "paragraphHash": "800e02f88977c86ea1d02437a0a0e9965bfbb9a1a7f3a545221b77fdec98c003"
+        }
+      ],
+      "questionHash": "c545746aedf174a334274e43fb05870398220656aa123b86e79cd131e9677942"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 544,
+      "locators": [
+        {
+          "anchor": "寸口",
+          "page": 100,
+          "paragraphHash": "3c8a7e91ae2d1041ec8361406bfe579d80b1c8c8dbdc0131762fc6694643893f"
+        }
+      ],
+      "questionHash": "78c2f38712bccbed3eaff3794f01aab8750fdfd70b6a81cf1a8f07388058afeb"
+    },
+    {
+      "chapter": "第一章 中医学的哲学基础",
+      "localID": 545,
+      "locators": [
+        {
+          "anchor": "苦 | 赤",
+          "page": 27,
+          "paragraphHash": "c5d38c667090e31b005bb3ba2fbf3896900f370f41d25681372a3e15c1c72c52"
+        }
+      ],
+      "questionHash": "92755030ea022334365c8222131c64a602f32356660d71f1d24d5b8d896f5b9a"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 546,
+      "locators": [
+        {
+          "anchor": "上行至巅顶",
+          "page": 111,
+          "paragraphHash": "cca30d9e86d1eb33c85e52a75dec7b7c431ec94fc88df220d096444257beb23b"
+        },
+        {
+          "anchor": "头顶部",
+          "page": 107,
+          "paragraphHash": "cd23c0e8d9b68ae75e0a6495854b192e27f4fc3e0653a3769e59ad3bd4def27b"
+        }
+      ],
+      "questionHash": "112c99e40a32eba495844a3d7b69885cb2c75e495e63796b75412d7691844190"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 547,
+      "locators": [
+        {
+          "anchor": "中西汇通学派",
+          "page": 5,
+          "paragraphHash": "cb56ed17311a9e833c7c18d67a062ba3c5180d7c846cfd03560a1de9c1c7607e"
+        }
+      ],
+      "questionHash": "c29f468831d06ec20ac58a1de0dcb19eb9b34813440b19bcbbebabc2af13c8f3"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 548,
+      "locators": [
+        {
+          "anchor": "性质相反",
+          "page": 184,
+          "paragraphHash": "6e0d143f2624090fdca47e34fc53315e76903ec48472cfa5cb78c0fcb90a34df"
+        }
+      ],
+      "questionHash": "3ea24daefb4e0745622a60accc6d47c37352db6c459458998feb283e588d687a",
+      "supportNote": "仅支持正治的判别原则，不是逐项重复题干或临床建议。"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 549,
+      "locators": [
+        {
+          "anchor": "卫气有防御外邪、温养全身和调节腠理",
+          "page": 84,
+          "paragraphHash": "aee4a8f063dc06c74beac804a4ea7240bf70e309bd73d122704287589dc691fb"
+        }
+      ],
+      "questionHash": "0f333acfaddce9a6eaccab5133418da4305ec3e38afbe226a3408e45d488f16f"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 550,
+      "locators": [
+        {
+          "anchor": "气滞致瘀　气行则血行，气滞则血瘀",
+          "page": 146,
+          "paragraphHash": "7b915f7db5262a040030a43288a4a6214a958f06d4706372bf454680fbf69318"
+        },
+        {
+          "anchor": "气虚则运血无力",
+          "page": 146,
+          "paragraphHash": "6361b368ef51ed980592921ff24c5541ce8cf3537aa39cec0c33751b8fe26521"
+        },
+        {
+          "anchor": "血寒致瘀　血得温则行",
+          "page": 146,
+          "paragraphHash": "c607f495635e0570fe5ef7c82f786fc310e9ee2a3ba1b959fb61c678409abacb"
+        },
+        {
+          "anchor": "血热致瘀　外感火热邪气",
+          "page": 146,
+          "paragraphHash": "b6ca61bc6c33a7f89596e6ded9412c4dede893b6952d289b4ad2010600d8ac51"
+        },
+        {
+          "anchor": "痰饮停滞，阻滞气机，妨碍血行",
+          "page": 146,
+          "paragraphHash": "03128b440b40c3f7febca38514411b7dbfd693e9365e6fae40d5d41f761d36ea"
+        }
+      ],
+      "questionHash": "fe4ff62e5145065b8e8ee77d657c017518409b2d7eaef52c50a1bcb42b3881d1"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 551,
+      "locators": [
+        {
+          "anchor": "复发的诱因",
+          "page": 159,
+          "paragraphHash": "0ac536c908901203aa0f669547b8bc8326c4dc372d2d513b824e48481a3ed610"
+        }
+      ],
+      "questionHash": "0583e80af379c2bde0f7740d08af9e92d2e9b517dda926dcf2a21edf3e5989ad"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 552,
+      "locators": [
+        {
+          "anchor": "内寒主要与脾肾阳虚有关",
+          "page": 171,
+          "paragraphHash": "64b07a9da77e624625519545ffc2f687ff55ec5f3c02e01a0d594e9382af4096"
+        }
+      ],
+      "questionHash": "5e1fa3fa63bfcf78bf96ae09a6ee23bba94d9389c6dc9c80601fa5422e9cf895"
+    },
+    {
+      "chapter": "第五章 经络",
+      "localID": 553,
+      "locators": [
+        {
+          "anchor": "调节十二经脉气血，为“十二经之海”",
+          "page": 110,
+          "paragraphHash": "00dd166b34bd42c2a540b156db77b628b3fcee5bfca698fc36db88b740e69a11"
+        },
+        {
+          "anchor": "调节月经及孕育，为“血海”",
+          "page": 110,
+          "paragraphHash": "524344f48be738ada55885bbc27d88ae3043085913c336ed9adf3e117c89f453"
+        }
+      ],
+      "questionHash": "75660a33c7de7217abd4eecc2b3ed13828eaac3b3a921c0230b00d6b894c5488"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 554,
+      "locators": [
+        {
+          "anchor": "濡养和化神",
+          "page": 86,
+          "paragraphHash": "70bf0a8667be4ac1b1150f6313dd4cd766205a6e50bb5eb6648319a7e4b395f9"
+        }
+      ],
+      "questionHash": "7ac4c666cd90e451ef7323eef292c13c606d250e8ba6242a4ffb09c7ff6ecb62"
+    },
+    {
+      "chapter": "第六章 体质",
+      "localID": 555,
+      "locators": [
+        {
+          "anchor": "形态结构、生理功能、心理状态",
+          "page": 122,
+          "paragraphHash": "5d756d5e99144bb1a6680b8b33c3bbe0aa0d4da666ee7bad57a3ee28c5e1a018"
+        }
+      ],
+      "questionHash": "75028ea72f53820faf5db12d2509ad89f1c1d980c3277ee374bedbd650980a1e"
+    },
+    {
+      "chapter": "第八章 病机",
+      "localID": 556,
+      "locators": [
+        {
+          "anchor": "邪气是发病的重要条件",
+          "page": 154,
+          "paragraphHash": "834e3b9134f369cb5cf18a4ee4cbb61976906c304eac0239be888a8dbf9807d3"
+        }
+      ],
+      "questionHash": "541ba9b34a5fcd0e549c2e81a20d85a413ef84046f5841497da5e38c46908ed2"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 557,
+      "locators": [
+        {
+          "anchor": "腰者，肾之府",
+          "page": 58,
+          "paragraphHash": "0537b0227487beeae390de775cebe9b312d6444e7fea99a8c5b2e01dc7104ffe"
+        },
+        {
+          "anchor": "发为血之余",
+          "page": 61,
+          "paragraphHash": "adf6b6c3c13b4cddeeb1f74cf427c61212614e59e4b26703c137b0c329e88580"
+        }
+      ],
+      "questionHash": "47dd0969d45a761777a3c8c653853fd928ddbb897fd674c551b6e8a123d58f05"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 558,
+      "locators": [
+        {
+          "anchor": "认识人体自身以及人与环境之间联系性和统一性",
+          "page": 6,
+          "paragraphHash": "981f490d6c03260354402ccf71e9b4456cfbf0c3f82c34ae93eb75260e5000d4"
+        }
+      ],
+      "questionHash": "ec8fcdeb67adabc88c38f2910c531b9c893a6d0d1d08f467acbe54dcb828dcac"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 559,
+      "locators": [
+        {
+          "anchor": "天癸是",
+          "page": 59,
+          "paragraphHash": "72b0b9c67daa838dfcc0fbe2c350b586101c69760447d14fb8e82952cda91d15"
+        }
+      ],
+      "questionHash": "05971e5587ab2e031a5d94b11d06ad740fa5ba1f15c793634a0c1b7e23c0ae5e"
+    },
+    {
+      "chapter": "绪论",
+      "localID": 560,
+      "locators": [
+        {
+          "anchor": "“辨证求因”，又称“审证求因”",
+          "page": 134,
+          "paragraphHash": "7d455daa0915a25c61a774798d22372f6dec61346d8b6bff9714a549e3ace034"
+        }
+      ],
+      "questionHash": "7ddc27446bf25641cb325c5daeb6add8348299502962024dfa6cb34e8e7d8877"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 561,
+      "locators": [
+        {
+          "anchor": "性质相反",
+          "page": 184,
+          "paragraphHash": "6e0d143f2624090fdca47e34fc53315e76903ec48472cfa5cb78c0fcb90a34df"
+        }
+      ],
+      "questionHash": "908ab11206cebbfc89e7e9a06653badf3bc8c402aeca2f780525bd49de757b84"
+    },
+    {
+      "chapter": "第九章 养生与防治原则",
+      "localID": 562,
+      "locators": [
+        {
+          "anchor": "补母和泻子",
+          "page": 32,
+          "paragraphHash": "3ddcd246226b3f072599483d96e6cb4e9f4e56fd94c5145773b2cf4e478734ba"
+        },
+        {
+          "anchor": "包括滋水涵木法",
+          "page": 189,
+          "paragraphHash": "0400486b17992b34103618642d2b5f45666cb2788189aa80227ce1d8780a6b7d"
+        }
+      ],
+      "questionHash": "c94bdd5f6704db13153bd3e28bbe858b061fe016f404d6233961f6298b385612",
+      "supportNote": "教材还列益木生火法，参考答案列的四法非穷尽。"
+    },
+    {
+      "chapter": "第四章 精气血津液神",
+      "localID": 563,
+      "locators": [
+        {
+          "anchor": "气为血之帅，指",
+          "page": 91,
+          "paragraphHash": "9e805b1b8a9e40a348f2e9c893b13639c1e6357026b935cab0ab11bb3795635b"
+        },
+        {
+          "anchor": "血为气之母，指",
+          "page": 91,
+          "paragraphHash": "054ce2116c14feada02e4b886d469fbc1e44075e0d3bad45e99503f7dba205a5"
+        }
+      ],
+      "questionHash": "f66ac0508ce88bb2b95c8e9f60ecdee92ab0a8e697454088be3f6bbfe51e32de"
+    },
+    {
+      "chapter": "第七章 病因",
+      "localID": 564,
+      "locators": [
+        {
+          "anchor": "湿邪致病的黏滞特性",
+          "page": 138,
+          "paragraphHash": "c5351611dcd770cf514bf2ee73c6c05c0c5bfe84d825aa0baa402fe0d9f30120"
+        }
+      ],
+      "questionHash": "d1b19141ab4bcc6c5d1ce48c42208e954727d3a1379ad4faa18fbfc233d8f3a1"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 565,
+      "locators": [
+        {
+          "anchor": "肝在窍为目",
+          "page": 57,
+          "paragraphHash": "ca2c891ccf50e6ac1d8f2ecec100004df4239d981b43941c4f7b3b5cc6a52a31"
+        }
+      ],
+      "questionHash": "36bfe85a0cf12060fa12e1cf912bf26062a456bb8e2ac9875f3e6ab650d03d26"
+    },
+    {
+      "chapter": "第三章 藏象",
+      "localID": 566,
+      "locators": [
+        {
+          "anchor": "疏泄与运化互用",
+          "page": 71,
+          "paragraphHash": "7d0b4c6d70638408efb2b85d4e810399bd778d253f347f24031a732267d4cc0c"
+        },
+        {
+          "anchor": "出现肝脾不调",
+          "page": 190,
+          "paragraphHash": "123cf6a3ce1ab4c28b5ec13e7b4ccde0ce55822d15c501fa5ddd628a90750780"
+        }
+      ],
+      "questionHash": "60ad340df7697a24164a51819df196f8975007834eb016d8a75887680bbfc811",
+      "supportNote": "仅作教材原理依据，不是教材原病例或现实诊治。"
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:346",
+    "effectiveContentHash": "4196e47c7e1379f3435104088da2e8b91fc02a13279a30594478003d0807ceee",
+    "level": 1,
+    "reason": "两小问分别直接匹配胰岛和睾丸间质细胞，彼此不依赖。",
+    "confidence": "high",
+    "basis": "159页内分泌组织；男性生殖系统睾丸的结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:613",
+    "effectiveContentHash": "7bd1eb1796de58f607b8721de15c8ec24bffea6caad24e3dd772cbfe703c6252",
+    "level": 1,
+    "reason": "直接回忆甲状腺峡前方所跨的第2～4气管软骨环，选B。",
+    "confidence": "high",
+    "basis": "160页甲状腺。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:886",
+    "effectiveContentHash": "4f73fafeb7b234a05f88612a5a2c6b24441aaed10a7173f1a7357a64a3ead1f4",
+    "level": 2,
+    "reason": "先分清左右肾上腺外形的镜像错配，再区分共同位置及两层分泌功能，选DE。",
+    "confidence": "high",
+    "basis": "160–161页肾上腺。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:81",
+    "effectiveContentHash": "ecc895fae94a535c4c08a7832c7aef33ee48128b70247d490a492c75742daf76",
+    "level": 1,
+    "reason": "判断激素的合成来源，不是腺垂体；其储存和释放不等于合成。",
+    "confidence": "high",
+    "basis": "162页垂体后叶与血管升压素。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:87",
+    "effectiveContentHash": "4559e9e73d521e76bd5a7003053d9d86256c9983c182d3a73d9e89be705d2f95",
+    "level": null,
+    "reason": "指定版只描述垂体分部、位置和激素，未核到口凹外胚层形成拉特克囊；解析还只给了神经垂体来源。",
+    "confidence": "hold",
+    "basis": "161–162页垂体；所考胚胎来源未核到。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:615",
+    "effectiveContentHash": "282012acae9d19edf75b256c206ae2a96a1bb49510e80e4e76ec53d7043da33b",
+    "level": 1,
+    "reason": "直接按教材成组特征再认松果体，干扰项不要求推理。",
+    "confidence": "high",
+    "basis": "162页松果体。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:887",
+    "effectiveContentHash": "f2d7cf59eb4f5c8c716b55f3e17b27b2014e6a6c15f359350c5251bcc6cd6f43",
+    "level": 2,
+    "reason": "依指定版区分胸腺与松果体各自年龄性退化，同时排除其余腺体，选BD。",
+    "confidence": "high",
+    "basis": "160–162页器官各条，尤其162页。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:88",
+    "effectiveContentHash": "35a597d367a597cfee27fb099796993f369aa825f8191be2cf3ad0db9b5e3b9a",
+    "level": 1,
+    "reason": "根据直接的静脉回流归属填“下”。",
+    "confidence": "high",
+    "basis": "脉管系统上腔静脉系头臂静脉段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:619",
+    "effectiveContentHash": "dfcc701f77fd94741092bd0ad69caf95bcabb5d5ce3fb89e4ee4c23b5f9063a1",
+    "level": 1,
+    "reason": "上纵隔前部或年龄变化均可直接再认胸腺；病例外壳无额外推理。",
+    "confidence": "high",
+    "basis": "162页胸腺。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:89",
+    "effectiveContentHash": "d35553e971c7137283f6590afdc608210aa467a5324f190d82c575dddc2ffafc",
+    "level": 1,
+    "reason": "直接回忆松果体在间脑归属上丘脑。",
+    "confidence": "high",
+    "basis": "间脑图内分组明列松果体于上丘脑。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:975",
+    "effectiveContentHash": "1252b273ae586486ea67d06a76781e2b826f2cce4ae7a6559d302c6ee5e2f839",
+    "level": 2,
+    "reason": "需区分峡部相对的气管软骨与甲状软骨，并确认甲状旁腺位置等其余结构描述，选D。",
+    "confidence": "high",
+    "basis": "160页甲状腺、甲状旁腺。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:90",
+    "effectiveContentHash": "79d368b836705f10eeba40b87fa19a62fc122203a14eec68031b6906e947285f",
+    "level": 1,
+    "reason": "根据直接的甲状旁腺激素调节对象填“钙”；题干不要求解释拮抗。",
+    "confidence": "medium",
+    "basis": "160页明载维持血钙及切除后血钙降低；拮抗短句未获本版同段直接支持。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:976",
+    "effectiveContentHash": "db212bda2d5fd00aa628b2d0f444fae1cadeec7ba64e15353decfff612c35019",
+    "level": 2,
+    "reason": "区分上纵隔前部和胸膜腔两个空间概念，选A。",
+    "confidence": "high",
+    "basis": "162页胸腺；呼吸系统胸膜腔。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:16",
+    "effectiveContentHash": "dfb0f92e485f0baa8aa6d413601f6a2405a68b1b0318c38e9e16329cc4f24440",
+    "level": 2,
+    "reason": "只需分清甲状腺随喉而非食管移动；C碘调节用语宽泛且非该段直接引文，但不构成明显第二个错误项。",
+    "confidence": "medium",
+    "basis": "160页直接支持A、B及否定E，162页促甲状腺激素支持D；C未见直接表述。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:17",
+    "effectiveContentHash": "d16d6e8078b77491184e56c7c29645cc47e773a46cdb70151a9ba56a9bcbed45",
+    "level": 2,
+    "reason": "实际需辨别左右外形错配而非孤立记一个部位；选D。",
+    "confidence": "high",
+    "basis": "160–161页肾上腺。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:18",
+    "effectiveContentHash": "98fce1af680384b8a66d6a804b16fea81af7b1b6fd4ba2a8e2090cb9b54dcbd2",
+    "level": null,
+    "reason": "D符合激素经血液到靶器官；B的“独立于…之外”可被理解作系统区分，接近教材“神经系统以外的另一个重要调节系统”，单选边界未排除。",
+    "confidence": "hold",
+    "basis": "159页概述；将“独立”理解为完全无神经调节才必错，建议明确措辞。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:19",
+    "effectiveContentHash": "53b76323f2cdaa34a304c055f93e6f61b60ff7e28c629649c84dc3faa1c0a640",
+    "level": 1,
+    "reason": "分清松果体褪黑素抑制生殖而非刺激性成熟，选D。",
+    "confidence": "high",
+    "basis": "162页松果体。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:20",
+    "effectiveContentHash": "d5e906b685d02c0b2a009c5e141692b7470e8c78d636835abd218941cad409aa",
+    "level": 2,
+    "reason": "应用本章分类边界，区别作为消化腺的胰和散在其中的内分泌胰岛，选C。",
+    "confidence": "high",
+    "basis": "159页内分泌系统的组成。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:3",
+    "effectiveContentHash": "ad979409eda7dacb4cb768561b94c17409e30577a11381bff1bf91a37f3ddb56",
+    "level": 1,
+    "reason": "记住垂体三类靶腺即可；A的括注事实上也直接给出排除依据。",
+    "confidence": "high",
+    "basis": "162页垂体前叶促激素清单，160页甲状旁腺。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:9",
+    "effectiveContentHash": "c3174d82b812c27f281fbecacad33a6d1c98e2a75f9c58787ec20738dec448b9",
+    "level": null,
+    "reason": "常见下甲状旁腺位置可核，但第三咽囊/随胸腺下降及所列异位点未在该版核到。",
+    "confidence": "hold",
+    "basis": "160页甲状旁腺及162页胸腺不支持所考发生学变异。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:20",
+    "effectiveContentHash": "ef5fb03936ef532cd5d31a3b4fd1f6064d9f83a0f4f1057ef6976388829ef435",
+    "level": null,
+    "reason": "同包肾筋膜与肾上方筋膜融合可核，但B还捆绑具体脂肪隔开与独立附着原因，未核到完整因果。",
+    "confidence": "hold",
+    "basis": "101页肾筋膜／矢状图及160–161页肾上腺；不能从图中有脂肪标签推出完整B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:24",
+    "effectiveContentHash": "2bf7c353e4c6f18866ae6a7582daf4d0478b2c9ec0828898244f09b0ae15a101",
+    "level": null,
+    "reason": "第六版写气管切开应尽量避开峡部，但未核到甲状腺最下动脉的变异、起源和前方走行。",
+    "confidence": "hold",
+    "basis": "160页甲状腺；循环章节仅核见上/下甲状腺动脉，非最下动脉。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:25",
+    "effectiveContentHash": "c4a04fd3aaf0a6b2b3c7fbcf103df5dbc5680391e14d28bcf80a7a7f24151b87",
+    "level": null,
+    "reason": "拉特克囊/颅咽管残留与该肿瘤的关系未在指定版本锁证；解析仅述位置。",
+    "confidence": "hold",
+    "basis": "161–162页垂体；胚胎病理前提缺证。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:33",
+    "effectiveContentHash": "ff771692d5a8bccb3f42c4bf67c2bc6c9fc84d4ee35cc7ab93ff1515c934c1e1",
+    "level": 2,
+    "reason": "侧方扩展仅需辨别垂体紧邻的海绵窦，而非根据症状反推或逐一辨神经。",
+    "confidence": "medium",
+    "basis": "161页垂体窝、237页蝶骨体两侧海绵窦及图9-84；解析所列窦壁与窦内通行细节未逐条在该版支持。"
+  }
+]

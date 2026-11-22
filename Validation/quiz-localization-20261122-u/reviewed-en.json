@@ -1,0 +1,81 @@
+{
+  "53": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures are located in the anterior fascial compartment of the leg?",
+    "options": [
+      "Tibialis anterior",
+      "Extensor hallucis longus",
+      "Extensor digitorum longus",
+      "Fibularis longus",
+      "Deep fibular nerve"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 39, 53, 140, 196): Tibialis anterior, extensor hallucis longus and extensor digitorum longus are in the anterior compartment. The deep fibular nerve descends among them alongside the anterior tibial artery. Fibularis longus is in the lateral compartment.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "201": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the pharynx is incorrect?",
+    "options": [
+      "It extends from the base of the skull to the laryngeal inlet",
+      "Its anterior wall is incomplete",
+      "It is divided into the nasopharynx, oropharynx, and laryngopharynx",
+      "It communicates with the trachea through the larynx",
+      "It is a common passage for air and food"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 75): The pharynx extends from the base of the skull to the lower border of the body of C6, where it continues as the esophagus. The laryngeal inlet is an opening between the laryngopharynx and the laryngeal cavity, not the inferior limit of the pharynx.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/sorethroat_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "215": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what is the distance to the third esophageal constriction, and from which landmark is it measured?",
+    "options": [
+      "25 cm from the central incisors",
+      "40 cm from the central incisors",
+      "40 cm from the isthmus of the fauces",
+      "45 cm from the central incisors",
+      "45 cm from the isthmus of the fauces"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 76): The third constriction is at the esophageal hiatus of the diaphragm, at about the level of the T10 vertebral body. This edition gives a distance of approximately 40 cm from the central incisors.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/sorethroat_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "222": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the respiratory system is incorrect?",
+    "options": [
+      "The respiratory system consists of the lungs and the extrapulmonary airways",
+      "The nose, pharynx, and larynx are called the upper respiratory tract",
+      "The trachea and all levels of bronchi are called the lower respiratory tract",
+      "The extrapulmonary airways include only the nose, pharynx, larynx, and trachea, and do not include the main bronchi",
+      "The lungs are formed by the intrapulmonary bronchial branches and alveoli"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 88): In this edition the extrapulmonary airways include the nose, pharynx, larynx, trachea, and main bronchi. A list limited to the first four omits the main bronchi.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

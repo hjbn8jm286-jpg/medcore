@@ -1,0 +1,66 @@
+{
+  "250": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre la próstata es correcta?",
+    "options": [
+      "Es la gónada masculina",
+      "Su base está junto al diafragma urogenital",
+      "Hay una a cada lado",
+      "Secreta andrógenos",
+      "La uretra y los conductos eyaculadores la atraviesan"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 106): La próstata es una glándula accesoria impar. Su base se relaciona con el cuello vesical; su vértice, y no su base, está junto a la estructura que esta edición denomina diafragma urogenital. La uretra proximal y los conductos eyaculadores atraviesan la próstata.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://uapa.bunam.unam.mx/u/ciencias/sistema_reproductor_masculino/"
+    ],
+    "answer": 4
+  },
+  "265": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles son las cuatro porciones de la tuba uterina, de medial a lateral?",
+    "options": [
+      "Porción uterina, Ampolla, Istmo, Infundíbulo",
+      "Infundíbulo, Istmo, Ampolla, Porción uterina",
+      "Porción uterina, Istmo, Ampolla, Fimbrias de la tuba uterina",
+      "Porción uterina, Istmo, Ampolla, Infundíbulo",
+      "Istmo, Ampolla, Infundíbulo, Fimbrias de la tuba uterina"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 110): El orden es porción uterina, istmo, ampolla e infundíbulo. Las fimbrias son prolongaciones situadas en el borde del orificio del infundíbulo, no una porción independiente.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "266": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿en qué porción de la tuba uterina se describe que suele realizarse la ligadura tubárica?",
+    "options": [
+      "Porción uterina",
+      "Istmo de la tuba uterina",
+      "Ampolla de la tuba uterina",
+      "Infundíbulo de la tuba uterina",
+      "Fimbrias de la tuba uterina"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 110): Esta edición señala el istmo y lo describe como un segmento corto, estrecho y de pared relativamente gruesa. Se trata de una pregunta de anatomía del manual, no de una recomendación de técnica quirúrgica.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "267": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el testículo es correcta?",
+    "options": [
+      "Está en el escroto y es un órgano genital externo",
+      "Por su borde posterior entran o salen vasos sanguíneos, nervios y vasos linfáticos",
+      "Tiene caras anterior y posterior y bordes superior e inferior",
+      "Está completamente encerrado dentro de la cavidad de la túnica vaginal",
+      "Su polo inferior está unido al conducto deferente"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 104): Por el borde posterior entran o salen vasos sanguíneos, nervios y vasos linfáticos. Pese a su localización en el escroto, esta edición clasifica el testículo como órgano genital interno. Describe bordes anterior y posterior, caras medial y lateral y polos superior e inferior.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/pd2000/286631/286631.pdf",
+      "https://www.zaragoza.unam.mx/wp-content/2022/Licenciaturas/Medico_Cirujano/Manuales/Manual_Histologia_Tomo_2_2025.pdf"
+    ],
+    "answer": 1
+  }
+}

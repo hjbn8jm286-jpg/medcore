@@ -1,0 +1,49 @@
+{
+  "252": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: In welchem Abschnitt des Eileiters findet die Befruchtung der Eizelle gewöhnlich statt?",
+    "options": [
+      "Eileitertrichter",
+      "Ampulle",
+      "Isthmus",
+      "Uterusabschnitt",
+      "Alle genannten Abschnitte"
+    ],
+    "explanation": "Die ursprüngliche Fragendatei enthält keine Erläuterung. Ergänzende Erläuterung nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen», elektronische S. 110: Die Ampulle ist der erweiterte Abschnitt des Eileiters, in dem sich Eizelle und Spermium nach dieser Ausgabe gewöhnlich vereinigen. Trichter, Isthmus und Uterusabschnitt sind andere Abschnitte des Eileiters; daher ist „alle genannten Abschnitte“ nicht richtig.",
+    "references": [
+      "https://openscience.ub.uni-mainz.de/server/api/core/bitstreams/fb054d4e-c1c4-4ff3-a892-41d1e41546c7/content"
+    ],
+    "answer": 1
+  },
+  "253": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Struktur ist nicht im Samenstrang enthalten?",
+    "options": [
+      "Hodenarterie",
+      "Plexus pampiniformis",
+      "Nerven",
+      "Ductus ejaculatorius",
+      "Lymphgefäße"
+    ],
+    "explanation": "Die ursprüngliche Fragendatei enthält keine Erläuterung. Ergänzende Erläuterung nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen», S. 106: Der Samenstrang enthält unter anderem die Hodenarterie, den Plexus pampiniformis, Nerven und Lymphgefäße. Der Ductus ejaculatorius entsteht dagegen im Becken aus der Vereinigung des Endes der Samenleiterampulle mit dem Ausführungsgang der Samenblase und verläuft durch die Prostata. Er gehört nicht zum Inhalt des Samenstrangs.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Genital/genital_m_09.html",
+      "https://www.lmu-klinikum.de/urologie/patientenportal/andrologie/glossar/943f589a81024f53"
+    ],
+    "answer": 3
+  },
+  "255": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Struktur wird in diesem Lehrbuch nicht zu den ableitenden Samenwegen gezählt?",
+    "options": [
+      "Nebenhoden",
+      "Harnröhre",
+      "Samenleiter",
+      "Ductus ejaculatorius",
+      "Samenblase"
+    ],
+    "explanation": "Die ursprüngliche Fragendatei enthält keine Erläuterung. Ergänzende Erläuterung nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen», S. 104: Diese Ausgabe zählt den Nebenhoden, den Samenleiter, den Ductus ejaculatorius und die Harnröhre zu den ableitenden Samenwegen. Die Samenblase ist dagegen eine akzessorische Geschlechtsdrüse. Sie gibt ihr Sekret über ihren Ausführungsgang ab, zählt in dieser Einteilung aber nicht selbst zu den ableitenden Samenwegen.",
+    "references": [
+      "https://www.lmu-klinikum.de/urologie/patientenportal/andrologie/glossar/943f589a81024f53",
+      "https://openscience.ub.uni-mainz.de/server/api/core/bitstreams/fb054d4e-c1c4-4ff3-a892-41d1e41546c7/content"
+    ],
+    "answer": 4
+  }
+}

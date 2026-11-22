@@ -1,0 +1,23 @@
+{
+  "252": {
+    "prompt": "中国語原典『人体解剖学』第6版によると、卵子は通常、卵管のどの部位で受精するか。",
+    "options": ["卵管漏斗", "卵管膨大部", "卵管峡部", "卵管の子宮部", "以上のすべて"],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版110頁、ISBN 9787524700302）：卵管膨大部は管腔が広がった部分で、外側では卵管漏斗に続く。卵子と精子が結合するのは通常、この膨大部である。",
+    "references": ["https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf"],
+    "answer": 1
+  },
+  "253": {
+    "prompt": "中国語原典『人体解剖学』第6版によると、次のうち精索に含まれない構造はどれか。",
+    "options": ["精巣動脈", "蔓状静脈叢", "神経", "射精管", "リンパ管"],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版106頁、ISBN 9787524700302）：精索には精管、精巣動脈、蔓状静脈叢、神経、リンパ管などが含まれる。一方、射精管は精管膨大部の末端と精嚢の排出管が合流してでき、前立腺を通る。精索に含まれる精管とは別の構造である。",
+    "references": ["https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf", "https://www.anatomy.or.jp/file/pdf/yougo/kaibo6.pdf", "https://structure.med.kobe-u.ac.jp/wp-content/uploads/2020/05/20_21_%E7%94%9F%E6%AE%96%E5%99%A8.pdf"],
+    "answer": 3
+  },
+  "255": {
+    "prompt": "中国語原典『人体解剖学』第6版の分類では、男性の生殖管（精子の通り道）に含まれないのはどれか。",
+    "options": ["精巣上体", "尿道", "精管", "射精管", "精嚢腺"],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版104頁、ISBN 9787524700302）：この版では、男性の生殖管に精巣上体、精管、射精管、尿道を含める。精嚢腺（精嚢）は前立腺や尿道球腺とともに付属腺に分類される。",
+    "references": ["https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf", "https://structure.med.kobe-u.ac.jp/wp-content/uploads/2020/05/20_21_%E7%94%9F%E6%AE%96%E5%99%A8.pdf"],
+    "answer": 4
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "101": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Was ist der normale Schrittmacher des Herzens?",
+    "options": [
+      "Sinusknoten",
+      "Atrioventrikularknoten",
+      "Atrioventrikularbündel",
+      "Linker und rechter Kammerschenkel",
+      "Netz der Purkinje-Fasern"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 127: Der Sinusknoten ist der normale Schrittmacher. Die Erregung wird danach an den Atrioventrikularknoten, das Atrioventrikularbündel und seine Äste weitergeleitet.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "175": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Struktur gehört zum knöchernen Labyrinth?",
+    "options": [
+      "Ductus cochlearis",
+      "Ductus reuniens",
+      "Sacculus",
+      "Vestibulum",
+      "Utriculus"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 173–174: Schnecke, Vestibulum und knöcherne Bogengänge bilden das knöcherne Labyrinth. Utriculus und Sacculus liegen im Vestibulum, gehören aber ebenso wie der Ductus cochlearis zum häutigen Labyrinth.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "178": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wie sind die Gehörknöchelchen von lateral nach medial miteinander verbunden?",
+    "options": [
+      "Steigbügel, dann Hammer, dann Amboss",
+      "Steigbügel, dann Amboss, dann Hammer",
+      "Hammer, dann Amboss, dann Steigbügel",
+      "Amboss, dann Steigbügel, dann Hammer",
+      "Amboss, dann Hammer, dann Steigbügel"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 172: Von lateral nach medial folgen Hammer, Amboss und Steigbügel. Der Hammergriff ist an der Innenseite des Trommelfells befestigt; die Fußplatte des Steigbügels verschließt das Vorhoffenster.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "191": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Struktur liegt in der Tonsillennische zwischen Gaumenzungen- und Gaumenrachenbogen an der Seitenwand des Oropharynx?",
+    "options": [
+      "Zungenmandel",
+      "Gaumenmandel",
+      "Rachenmandel",
+      "Recessus pharyngeus",
+      "Recessus piriformis"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 75: Zwischen Gaumenzungen- und Gaumenrachenbogen liegt an der Seitenwand des Oropharynx die Fossa tonsillaris. Sie enthält die Gaumenmandel.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/kopf/Mund10.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsPharynx08.html"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "192": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Struktur tritt nicht durch die Leberpforte?",
+    "options": [
+      "Rechter und linker Lebergang",
+      "Rechter und linker Ast der A. hepatica propria",
+      "Rechter und linker Ast der Leberpfortader",
+      "Lebervenen",
+      "Nerven und Lymphgefäße der Leber"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 82: Die Leberpforte ist die Querfurche auf der Eingeweidefläche der Leber. Lebergänge und Äste der A. hepatica propria und der Leberpfortader ziehen unter anderem durch die Pforte; die Lebervenen treten dort nicht hindurch.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "223": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welcher der folgenden Knorpel gehört zu den paarigen Kehlkopfknorpeln?",
+    "options": [
+      "Ringknorpel",
+      "Kehldeckelknorpel",
+      "Schildknorpel",
+      "Trachealknorpel",
+      "Stellknorpel"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 90–91: Unter den in dieser Auflage aufgeführten wichtigsten Kehlkopfknorpeln liegen die Stellknorpel rechts und links vor. Schildknorpel, Ringknorpel und Kehldeckelknorpel sind unpaar.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  }
+}

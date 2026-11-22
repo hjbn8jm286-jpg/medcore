@@ -1,0 +1,44 @@
+{
+  "native": {
+    "explanation": "结肠的外形可见结肠带、结肠袋及肠脂垂，这三项有助于与直肠区分。系膜及集合淋巴滤泡不是这里所考的三项外形标志。",
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "difficulty": 2,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 二、多选题 （共20题，20分） / 原题号 1",
+    "localID": 270,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "kind": "多选",
+    "medicallyReviewed": true,
+    "options": [
+      "结肠带",
+      "系膜",
+      "结肠袋",
+      "肠脂垂",
+      "有无集合淋巴滤泡"
+    ],
+    "chapter": "第二章 消化系统",
+    "developmentOnly": true,
+    "knowledge": "直肠、结肠",
+    "answer": 0,
+    "prompt": "结肠区别于直肠的结构特点主要有( )"
+  },
+  "reason": "Stem as shown by native still says broad structural traits, not gross external hallmarks; mesentery option is not unambiguously false across comparative interpretations.",
+  "nativeLocators": [
+    {
+      "edition": "9787524700302",
+      "page": 79,
+      "paragraphHash": "d959e5fabcab848d48c1061cac31ce5cba7a523119517d93b58ccc4b7dcd9467",
+      "anchor": "大肠在外形上与小肠有明显不同，大肠口径较粗，肠壁较薄，而盲肠和结肠还具有3个特征性结构（图2-15）：一是沿肠壁的表面排列有3条纵行的结肠带，由纵行平滑肌增厚而成；二是肠壁上被横沟分隔开的许多囊状突起"
+    },
+    {
+      "edition": "9787524700302",
+      "page": 81,
+      "paragraphHash": "8d58d70e9c08304ae338d6913fa9f59cbd10dc1c5dd706fab324659ec07a9e82",
+      "anchor": "1. 直肠的位置　直肠 rectum 位于盆腔，长10～14cm。上端平第3骶椎体处接乙状结肠，下端至盆膈处续于肛管。直肠的后方紧邻骶骨与尾骨，前方毗邻器官存在性别差异。在男性，直肠的前方有膀胱、前列"
+    }
+  ]
+}

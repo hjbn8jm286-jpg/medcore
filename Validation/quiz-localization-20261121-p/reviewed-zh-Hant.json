@@ -1,0 +1,111 @@
+{
+  "101": {
+    "prompt": "依邵水金《人體解剖學》第六版，心臟正常的起搏點在哪裡？",
+    "options": [
+      "竇房結",
+      "房室結",
+      "房室束",
+      "左、右束支",
+      "浦肯野纖維網"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "電子教材第 127 頁：竇房結是心臟正常的起搏點。興奮接著傳至房室結，再經房室束及其分支傳導。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Coronary%20Artery.html"
+    ]
+  },
+  "175": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列何者屬於骨迷路？",
+    "options": [
+      "蝸管",
+      "連合管",
+      "球囊",
+      "前庭",
+      "橢圓囊"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 173–174 頁：耳蝸、前庭和骨半規管構成骨迷路。橢圓囊與球囊位於前庭內，但和蝸管一樣屬於膜迷路。",
+    "references": [
+      "https://fms.hsc.edu.tw/sysdata/doc/d/d6b3373d20d92264/pdf.pdf"
+    ]
+  },
+  "178": {
+    "prompt": "依邵水金《人體解剖學》第六版，聽小骨從外側到內側依何順序相連？",
+    "options": [
+      "鐙骨 → 錘骨 → 砧骨",
+      "鐙骨 → 砧骨 → 錘骨",
+      "錘骨 → 砧骨 → 鐙骨",
+      "砧骨 → 鐙骨 → 錘骨",
+      "砧骨 → 錘骨 → 鐙骨"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "電子教材第 172 頁：聽小骨由外向內依序為錘骨、砧骨和鐙骨。錘骨柄附著於鼓膜內面，鐙骨底封閉前庭窗。",
+    "references": [
+      "https://dict.revised.moe.edu.tw/dictView.jsp?ID=53706&q=1&word=%E9%AA%A8",
+      "https://www2.nsysu.edu.tw/Bio/images/commen/Anatomy1121209.pdf"
+    ]
+  },
+  "191": {
+    "prompt": "依邵水金《人體解剖學》第六版，口咽側壁的顎舌弓和顎咽弓之間，扁桃腺窩內有哪個構造？",
+    "options": [
+      "舌扁桃腺",
+      "顎扁桃腺",
+      "咽扁桃腺",
+      "咽隱窩",
+      "梨狀隱窩"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 75 頁：顎舌弓與顎咽弓在口咽側壁形成扁桃腺窩，內有顎扁桃腺。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Tongue%20Muscles.html"
+    ]
+  },
+  "192": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列何者不經肝門進出？",
+    "options": [
+      "左、右肝管",
+      "肝固有動脈的左、右支",
+      "肝門靜脈的左、右支",
+      "肝靜脈",
+      "肝臟的神經及淋巴管"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 82 頁：肝門是肝臟臟面的橫溝，肝管、肝固有動脈及肝門靜脈的分支等經過肝門，肝靜脈則不經此處。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Liver.html"
+    ]
+  },
+  "223": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列哪種喉軟骨是成對的？",
+    "options": [
+      "環狀軟骨",
+      "會厭軟骨",
+      "甲狀軟骨",
+      "氣管軟骨",
+      "杓狀軟骨"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "電子教材第 90–91 頁：本版所列主要喉軟骨中，杓狀軟骨左右各一；甲狀、環狀及會厭軟骨各一塊。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  }
+}

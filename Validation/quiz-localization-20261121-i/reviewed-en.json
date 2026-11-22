@@ -1,0 +1,80 @@
+{
+  "258": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structure is the male gonad?",
+    "options": [
+      "Prostate",
+      "Bulbourethral gland",
+      "Testis",
+      "Seminal vesicle",
+      "Epididymis"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 104): The testis produces sperm and secretes male sex hormones. The prostate, bulbourethral glands and seminal vesicles are accessory glands; the epididymis belongs to the reproductive duct system.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://anatomy.ttuhscep.edu/schemes/abdo_wall_ing_tables.html"
+    ],
+    "answer": 2
+  },
+  "262": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where does the ejaculatory duct open?",
+    "options": [
+      "Prostatic urethra",
+      "Seminal vesicle",
+      "Membranous urethra",
+      "Spongy urethra",
+      "Base of the urinary bladder"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 106): The ejaculatory duct is formed by the union of the terminal part of the ampulla of the ductus deferens and the duct of the seminal vesicle. It passes through the prostate and opens into the prostatic urethra.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html"
+    ],
+    "answer": 0
+  },
+  "263": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the spermatic cord is correct?",
+    "options": [
+      "It begins at the tail of the epididymis",
+      "It passes through the inguinal canal",
+      "It contains the ejaculatory duct",
+      "Its upper end attaches to the base of the urinary bladder",
+      "It is divided into four parts along its length"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 45, 106): The spermatic cord runs between the upper pole of the testis and the deep inguinal ring, traversing the inguinal canal. It contains the ductus deferens, not the ejaculatory duct. The ductus deferens begins at the tail of the epididymis and is divided into four parts in the textbook.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://anatomy.ttuhscep.edu/schemes/abdo_wall_ing_tables.html"
+    ],
+    "answer": 1
+  },
+  "268": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what is the usual position of the uterus in an adult woman when the urinary bladder is empty?",
+    "options": [
+      "Upright",
+      "Anteverted and retroflexed",
+      "Anteverted and anteflexed",
+      "Retroverted and anteflexed",
+      "Retroverted and retroflexed"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 112): The textbook describes the usual empty-bladder position as anteverted and anteflexed. Anteversion describes the forward tilt of the uterus relative to the vagina; anteflexion describes the forward bend of the uterine body relative to the cervix. Bladder and rectal filling can affect uterine position.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html"
+    ],
+    "answer": 2
+  },
+  "269": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following is not an internal male reproductive organ?",
+    "options": [
+      "Penis",
+      "Prostate",
+      "Testis",
+      "Epididymis",
+      "Ductus deferens"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 104): The textbook classifies the penis and scrotum as external male reproductive organs. The prostate is an accessory gland, the testis is the gonad, and the epididymis and ductus deferens belong to the reproductive duct system.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://anatomy.ttuhscep.edu/schemes/abdo_wall_ing_tables.html"
+    ],
+    "answer": 0
+  }
+}

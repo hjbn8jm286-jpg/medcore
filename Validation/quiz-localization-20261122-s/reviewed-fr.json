@@ -1,0 +1,110 @@
+{
+  "200": {
+    "prompt": "D’après la 6e édition chinoise du manuel, où se trouve la tonsille palatine ?",
+    "options": [
+      "En avant de l’arc palatoglosse",
+      "Dans le récessus pharyngien",
+      "Au-dessus du torus tubaire",
+      "En arrière de l’arc palatopharyngien",
+      "Entre l’arc palatoglosse et l’arc palatopharyngien"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 75 de l’édition électronique, ISBN 9787524700302) : La fosse tonsillaire, située entre ces deux arcs, contient la tonsille palatine.",
+    "references": [
+      "https://pepite-depot.univ-lille.fr/LIBRE/Th_Chirdent/2017/2017LIL2C058.pdf"
+    ]
+  },
+  "204": {
+    "prompt": "D’après la 6e édition chinoise du manuel, l’isthme du gosier marque la limite entre la cavité orale et le pharynx. Quelles structures le délimitent ?",
+    "options": [
+      "Luette, arcs palatoglosses et arcs palatopharyngiens des deux côtés",
+      "Luette, arcs palatoglosses droit et gauche et racine de la langue",
+      "Arcs palatopharyngiens droit et gauche, luette et racine de la langue",
+      "Arcs palatoglosses et arcs palatopharyngiens des deux côtés et racine de la langue",
+      "Voile du palais et racine de la langue"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 72 de l’édition électronique, ISBN 9787524700302) : La luette, les deux arcs palatoglosses et la racine de la langue délimitent l’isthme du gosier.",
+    "references": [
+      "https://pepite-depot.univ-lille.fr/LIBRE/Th_Chirdent/2017/2017LIL2C058.pdf"
+    ]
+  },
+  "231": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle région est un siège fréquent de l’épistaxis ?",
+    "options": [
+      "Toit de la cavité nasale",
+      "Partie antéro-inférieure du septum nasal",
+      "Partie supérieure du septum nasal",
+      "Partie supérieure de la paroi latérale de la cavité nasale",
+      "Partie inférieure de la paroi latérale de la cavité nasale"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 89 de l’édition électronique, ISBN 9787524700302) : Les vaisseaux sont nombreux et superficiels dans la partie antéro-inférieure du septum nasal. Le manuel indique que cette région saigne facilement.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/orl/enseignement/epistaxis/site/html/1.html"
+    ]
+  },
+  "233": {
+    "prompt": "D’après la 6e édition chinoise du manuel, en position verticale, quel sinus paranasal se draine difficilement parce que son orifice est situé au-dessus de son plancher ?",
+    "options": [
+      "Sinus frontal",
+      "Sinus sphénoïdal",
+      "Sinus maxillaire",
+      "Cellules ethmoïdales antérieures",
+      "Cellules ethmoïdales postérieures"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 22 de l’édition électronique, ISBN 9787524700302) : L’orifice du sinus maxillaire débouche dans le méat nasal moyen, plus haut que le plancher du sinus. En position verticale, cette disposition rend le drainage moins facile, sans l’empêcher complètement.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/orl/enseignement/epistaxis/site/html/1.html"
+    ]
+  },
+  "235": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle est la partie la plus étroite de la cavité laryngée ?",
+    "options": [
+      "Aditus laryngé",
+      "Fente vestibulaire",
+      "Fente glottique",
+      "Vestibule du larynx",
+      "Cavité infraglottique"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 92 de l’édition électronique, ISBN 9787524700302) : La fente glottique est la partie la plus étroite. Elle se situe entre les deux plis vocaux et les portions basales correspondantes des cartilages aryténoïdes.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "239": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé sur la cavité pleurale est inexact ?",
+    "options": [
+      "Elle est délimitée par les plèvres pariétale et viscérale",
+      "Il s’agit d’un espace clos",
+      "La pression y est inférieure à la pression atmosphérique",
+      "Elle contient un poumon et un peu de liquide séreux",
+      "Les cavités droite et gauche ne communiquent pas"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 95 de l’édition électronique, ISBN 9787524700302) : De chaque côté, la cavité pleurale est un espace potentiel clos entre les deux feuillets pleuraux. Sa pression est normalement négative par rapport à la pression atmosphérique. Elle contient un peu de liquide séreux, pas le poumon : celui-ci se trouve dans la cavité thoracique.",
+    "references": [
+      "https://anatomie-fmpm.uca.ma/wp-content/uploads/2020/08/POUMONS-ET-PLEVRES.pdf"
+    ]
+  }
+}

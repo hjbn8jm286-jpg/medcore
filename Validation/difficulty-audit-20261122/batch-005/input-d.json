@@ -1,0 +1,587 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:295",
+    "effectiveContentHash": "9b3b1a6c3a51916c6770bd9c523272759b1e680351398d307faa98a53111309f",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "二者均为阴邪，易伤阳气；黏腻重浊偏属湿，凝滞收引偏属寒。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 295,
+    "medicallyReviewed": false,
+    "options": [
+      "易伤阳气",
+      "阻遏气机",
+      "黏腻重浊",
+      "凝滞收引",
+      "易袭阳位"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "湿邪、寒邪的共同致病特征是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第74页（习题册）原第10题；本版电子教材第136、137页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:333",
+    "effectiveContentHash": "206eba83c8e7164ce1c9576bfb8846a211d4c8f8720661303ebecca84a32a3e4",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "寒属阴，凝滞、收引是其典型特性。主动对应风，重浊对应湿。",
+    "kind": "多选",
+    "knowledge": "第一节 外感病因",
+    "localID": 333,
+    "medicallyReviewed": false,
+    "options": [
+      "主动",
+      "收引",
+      "凝滞",
+      "重浊",
+      "为阴邪"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "寒邪的性质和致病特征有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第82页（习题册）原第7题；本版电子教材第136、137页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:296",
+    "effectiveContentHash": "dc51e92bfb2add23f8590b34e25a7b9809d74c90430e94e22bae4d8565ed42c8",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "湿性似水而趋下，故练习册所举水肿、湿疹多见下部。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 296,
+    "medicallyReviewed": false,
+    "options": [
+      "湿性趋下",
+      "湿性重浊",
+      "湿为阴邪",
+      "湿性黏滞",
+      "湿性缠绵"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "湿邪致病可见水肿、湿疹等，症多见于下肢的主要原因是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第74页（习题册）原第11题；本版电子教材第138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:334",
+    "effectiveContentHash": "7ba664f1a2d245ff20a30e71b3be937839c28f9cdefd5adb8fe18e815505b6d3",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "湿的黏滞、重浊和阻滞气机是题眼；A、B分别是风、暑等的复习线索。",
+    "kind": "多选",
+    "knowledge": "第一节 外感病因",
+    "localID": 334,
+    "medicallyReviewed": false,
+    "options": [
+      "为百病之长",
+      "易耗气伤津",
+      "其性黏滞",
+      "其性重浊",
+      "阻滞气机"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "湿邪的性质和致病特征有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第82页（习题册）原第8题；本版电子教材第137、138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:297",
+    "effectiveContentHash": "f70ce5c9b7cdc8c3bc188bf066c96a3803201ef93e1508feca072e979bacf375",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "湿性重浊，分泌物和排泄物可见秽浊不清。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 297,
+    "medicallyReviewed": false,
+    "options": [
+      "风邪",
+      "寒邪",
+      "火邪",
+      "湿邪",
+      "燥邪"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "致病可出现各种秽浊不清症状的邪气是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第74页（习题册）原第12题；本版电子教材第137页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:335",
+    "effectiveContentHash": "54702a831dfcd5d6585d31b7b4c5e3b4f3630d68a5f2857c61515c863762c440",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "干涩、伤津、易伤肺是本章对燥的归纳；开泄、炎上不可混入。",
+    "kind": "多选",
+    "knowledge": "第一节 外感病因",
+    "localID": 335,
+    "medicallyReviewed": false,
+    "options": [
+      "性干涩",
+      "性开泄",
+      "易伤肺",
+      "性炎上",
+      "易伤津"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "燥邪的性质和致病特征有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第82页（习题册）原第9题；本版电子教材第138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:298",
+    "effectiveContentHash": "7782010e3bba879f160be433da84a4ce8fa50efe2672c30acb277fb1e2807bda",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "湿邪以沉重为特征，阻滞经络关节可见疼痛重着，称湿痹或着痹。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 298,
+    "medicallyReviewed": false,
+    "options": [
+      "风邪",
+      "寒邪",
+      "暑邪",
+      "湿邪",
+      "燥邪"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "侵犯人体可引起关节疼痛重着症状的邪气是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第74页（习题册）原第13题；本版电子教材第137页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:336",
+    "effectiveContentHash": "c2d9aa0d2803ab1d13c8c0d63bb31ccb2e15931d39b4680f1aca5c4614ed22a4",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "火热是阳邪，传统表述涉及扰神、生风动血。干涩和善行数变分别属燥、风的典型特点。",
+    "kind": "多选",
+    "knowledge": "第一节 外感病因",
+    "localID": 336,
+    "medicallyReviewed": false,
+    "options": [
+      "性干涩",
+      "为阳邪",
+      "易扰心神",
+      "易生风动血",
+      "善行数变"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "火热之邪的性质和致病特征有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第83页（习题册）原第10题；本版电子教材第138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:299",
+    "effectiveContentHash": "d78cd1d2fd4a931abfa1b701d7443e011ba0650adf552782d5d77c7eaac0b7c3",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "湿性黏滞、胶着难解，易起病隐缓、病程较长、反复发作或缠绵难愈。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 299,
+    "medicallyReviewed": false,
+    "options": [
+      "湿为阴邪，易阻遏气机",
+      "湿邪伤阳困脾",
+      "湿性黏滞，胶着难解",
+      "湿性重浊，留滞体内",
+      "湿性趋下，易袭阴位"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "湿邪致病缠绵难愈的主要原因是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第74页（习题册）原第14题；本版电子教材第138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:337",
+    "effectiveContentHash": "7ebd28060c14b7707634068eaef99fe1f6392ce7c4a065cf16f2e50a7cfcd617",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "暑的升散可耗气伤津，也常挟湿；挟湿不等于暑本身具有湿邪的重浊性质。",
+    "kind": "多选",
+    "knowledge": "第一节 外感病因",
+    "localID": 337,
+    "medicallyReviewed": false,
+    "options": [
+      "为阳邪",
+      "性升散",
+      "多挟湿",
+      "易伤津",
+      "性重浊"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "暑邪的性质和致病特征有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第83页（习题册）原第11题；本版电子教材第137页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:300",
+    "effectiveContentHash": "5f8f7692500c8ee5789146a7040ffaf538b83f421af1a384b1ec7b0f00671c76",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "燥邪为干涩之邪，容易损伤津液而见干燥涩滞；关键词干涩。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 300,
+    "medicallyReviewed": false,
+    "options": [
+      "风邪",
+      "燥邪",
+      "火邪",
+      "暑邪",
+      "疠气"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "其性干涩，易伤津液的病邪是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第75页（习题册）原第15题；本版电子教材第138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:338",
+    "effectiveContentHash": "cfe2a175940a2ec66599bce88fc4cca20a3673f8847fbd980618d7921e2ef1fb",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "两者均属阳邪，可见高热并耗气伤津；挟湿更常用来概括暑，疮痈是火热的典型区别线索。",
+    "kind": "多选",
+    "knowledge": "第一节 外感病因",
+    "localID": 338,
+    "medicallyReviewed": false,
+    "options": [
+      "均为阳邪",
+      "均易致疮痈",
+      "耗气伤津",
+      "均挟湿邪",
+      "均可见高热"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "火（热）邪、暑邪的共同致病特征有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第83页（习题册）原第13题；本版电子教材第137、138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:301",
+    "effectiveContentHash": "8f42670dbb6045e3dc69b6b538c865cfba9f935a60afd9af20bcee9f4d694757",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "肺喜清润而恶燥；燥伤肺津、影响宣降，可见干咳少痰或痰黏难咯。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 301,
+    "medicallyReviewed": false,
+    "options": [
+      "风邪",
+      "寒邪",
+      "暑邪",
+      "湿邪",
+      "燥邪"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "易于伤肺，导致干咳少痰，或痰黏难咯等症的邪气是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第75页（习题册）原第16题；本版电子教材第138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:339",
+    "effectiveContentHash": "cc5df6e879815caa2215a4ab417c2263729343184e769e6316aa6f2c6ef9092f",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "寒和劳不是情志因素；怒、悲、思才是此题要排除出答案的情志项目。",
+    "kind": "多选",
+    "knowledge": "第二节 内伤病因",
+    "localID": 339,
+    "medicallyReviewed": false,
+    "options": [
+      "怒则气上",
+      "寒则气收",
+      "悲则气消",
+      "劳则气耗",
+      "思则气结"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列不属于情志异常病机的有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第83页（习题册）原第14题；本版电子教材第141页·第二节 内伤病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:302",
+    "effectiveContentHash": "48a5f48c730e390afcbd3503662502f717b2b4bbd8902af644ce526feec4507a",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "火热入血可灼伤脉络、迫血妄行，属教材所说的“火热易动血”。不是在比较六淫导致出血的频率。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 302,
+    "medicallyReviewed": false,
+    "options": [
+      "寒邪",
+      "湿邪",
+      "暑邪",
+      "火邪",
+      "燥邪"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "在六淫致病特点中，哪一种邪气具有“易动血”的特点？",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第75页（习题册）原第17题；本版电子教材第139页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:340",
+    "effectiveContentHash": "c7610b3f565438dd852e2446d865eac68533f33f3da2167a5c78ae240945badf",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "瘀血可阻气、碍血行和新血生成。原书也以病位较固定和病证多样两方面提示辨识。",
+    "kind": "多选",
+    "knowledge": "第三节 病理产物性病因",
+    "localID": 340,
+    "medicallyReviewed": false,
+    "options": [
+      "易于阻滞气机",
+      "影响血脉运行",
+      "影响新血生成",
+      "病位固定",
+      "病证繁多"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "瘀血的致病特点包括（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第83页（习题册）原第15题；本版电子教材第146、147页·第三节 病理产物性病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:303",
+    "effectiveContentHash": "91a97584d3ba6e1f0a9e598a0babb142a3f619b9e210457d7e9c2ad313c886b9",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "火热与心相通应，入营血易扰心神，教材理论题例可见心烦、狂躁或神昏谵语。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 303,
+    "medicallyReviewed": false,
+    "options": [
+      "风邪",
+      "寒邪",
+      "燥邪",
+      "湿邪",
+      "火邪"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "常引起心烦失眠、狂躁妄动等症状的邪气是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第76页（习题册）原第19题；本版电子教材第138页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:341",
+    "effectiveContentHash": "c6657833ceb0499c5c9e6ede1dde83ed430b1602527e19d0bdd016e09c7216c2",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "气滞使血行不畅，气虚则推动不足，血寒可凝滞，血热也能成瘀；原析还提到出血，题内未列。",
+    "kind": "多选",
+    "knowledge": "第三节 病理产物性病因",
+    "localID": 341,
+    "medicallyReviewed": false,
+    "options": [
+      "气脱",
+      "气滞",
+      "血寒",
+      "血热",
+      "气虚"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "瘀血形成的因素包括（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第84页（习题册）原第16题；本版电子教材第146页·第三节 病理产物性病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:304",
+    "effectiveContentHash": "2e60a169aed4aca1cd90d2bbf6ca7008ec5803cbacd49a043e847d266a36a094",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "三邪共同易伤津；题目只问共有特征，不把三邪其他属性混同。",
+    "kind": "单选",
+    "knowledge": "第一节 外感病因",
+    "localID": 304,
+    "medicallyReviewed": false,
+    "options": [
+      "上炎",
+      "耗气",
+      "伤津",
+      "动血",
+      "生风"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列属火邪、燥邪、暑邪共同致病特征的是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第76页（习题册）原第20题；本版电子教材第138、137页·第一节 外感病因。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:342",
+    "effectiveContentHash": "da85a07066c544ae06642b29c32350cd2b5264a71346484168c7bb161a5889cb",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第七章 病因",
+    "developmentOnly": false,
+    "explanation": "痰饮可妨碍气血、水液运行，也可因停留部位不同呈现多种表现；原册把蒙蔽心神列为其中一项。",
+    "kind": "多选",
+    "knowledge": "第三节 病理产物性病因",
+    "localID": 342,
+    "medicallyReviewed": false,
+    "options": [
+      "阻滞气血运行",
+      "影响水液代谢",
+      "易于蒙蔽心神",
+      "致病广泛",
+      "变幻多端"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "痰饮的致病特点有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》第84页（习题册）原第17题；本版电子教材第145页·第三节 病理产物性病因。",
+    "textbook": "中医基础理论"
+  }
+]

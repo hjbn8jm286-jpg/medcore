@@ -1,0 +1,25 @@
+{% extends "base.html" %}{% from "macros.html" import featurecards,form with context %}
+{% block body %}
+{% if page=='home' %}
+<section class="hero"><div class="herocopy"><p class="kicker"><span></span>{{t('医学学习工作台','Medical learning workspace')}}</p>
+<h1>{{t('学医学，','Learn Medicine.')}}<br><em>{{t('让知识相连。','Connect Knowledge.')}}</em></h1><p class="lead">{{t(*intro)}}</p>
+<div class="actions"><a class="button primary" href="{{url('download')}}">{{t('下载 Mac 版','Download for Mac')}} <span aria-hidden="true">↓</span></a><a class="button" href="{{url('features')}}">{{t('探索功能','Explore features')}} <span aria-hidden="true">→</span></a></div>
+{% if releases %}<small>macOS {{releases[0].minimum_macos}}+ · {{t('当前版本','Version')}} {{releases[0].version}}</small>{% endif %}</div>
+<figure class="atlas"><img fetchpriority="high" src="/assets/atlas-heart.jpg" width="1120" height="840" alt="{{t('心脏解剖风格插画','Anatomical illustration of the heart')}}"><figcaption><span>{{t('医学图谱','Medical atlas')}}</span><i>Cor humanum</i></figcaption></figure></section>
+<section class="band"><div class="sectionhead"><h2>{{t('学习工具','Study tools')}}</h2><a href="{{url('features')}}">{{t('功能总览','All features')}} →</a></div>{{featurecards()}}</section>
+<section class="tour"><div><p class="kicker">MedCore for Mac</p><h2>{{t('从教材走进练习','From chapter to practice')}}</h2><p>{{t('选定章节，查看题干、选项和参考答案。','Select a chapter to review questions, options, and reference answers.')}}</p><a href="{{url('practice')}}">{{t('查看题库与练习','Explore question practice')}} →</a></div>
+<figure class="product"><img loading="lazy" src="/assets/product-study.webp" width="1700" height="968" alt="{{t('MedCore Mac 客户端的章节练习界面','Chapter practice in the MedCore Mac client')}}"><figcaption>{{t('Mac 客户端 · 构建 111','Mac client · Build 111 · Chinese interface')}}</figcaption></figure></section>
+{% else %}
+<div class="pagehead"><a class="crumb" href="{{url()}}">MedCore</a><span class="crumb"> / {{t(*P[page])}}</span><h1>{{t(*P[page])}}</h1><p class="lead">{{t(*intro)}}</p></div>
+{% for msg in get_flashed_messages() %}<p class="notice" role="status">{{msg}}</p>{% endfor %}
+{% if page=='account' %}{% include '_account.html' %}
+{% elif page=='admin' %}{% include '_admin.html' %}
+{% elif page in ('download','changelog') %}
+<div class="stack">{% for r in releases %}<article class="panel release"><div class="sectionhead"><div><p class="kicker">macOS</p><h2>MedCore {{r.version}}</h2></div><span class="tag">Build {{r.build}}</span></div>
+<p>{{r.en if lang=='en' else r.zh}}</p><dl class="facts"><div><dt>{{t('发布日期','Release date')}}</dt><dd><time>{{r.published}}</time></dd></div><div><dt>{{t('系统要求','Requires')}}</dt><dd>macOS {{r.minimum_macos}}+</dd></div><div><dt>{{t('处理器','Architecture')}}</dt><dd>{{'Apple silicon + Intel' if r.architectures=='universal' else 'Apple silicon'}}</dd></div></dl>
+<a class="button primary" download href="/downloads/{{r.name}}">{{t('下载安装包','Download installer')}} ↓</a> <small>{{'%.1f'|format(r.size/1000000)}} MB · {{r.format}}</small>
+<details class="fold"><summary>{{t('文件校验','Verify the file')}} · SHA-256</summary><code>{{r.sha256}}</code><p><a href="{{url('help')}}">{{t('校验方法','Verification instructions')}} →</a></p></details></article>
+{% else %}<p>{{t('目前没有公开安装包。','No installers are currently published.')}}</p>{% endfor %}</div>
+{% elif page=='features' %}{{featurecards()}}<figure class="screenshot"><img src="/assets/product-study.webp" width="1700" height="968" alt="{{t('Mac 版真实练习界面','Actual practice view in the Mac client')}}"><figcaption>{{t('Mac 客户端 · 构建 111','Mac client · Build 111 · Chinese interface')}}</figcaption></figure>
+{% else %}{% if page in ('textbooks','practice') %}<figure class="screenshot"><img src="/assets/{{'product-knowledge.webp' if page=='textbooks' else 'product-mock.webp'}}" alt="{{t('按教材和章节筛选公共知识点','Public knowledge notes filtered by textbook and chapter') if page=='textbooks' else t('选择教材、章节和限时的组卷设置','Mock exam setup with textbook, chapter and time limit')}}"><figcaption>{{t('Mac 客户端 · 构建 111','Mac client · Build 111 · Chinese interface')}}</figcaption></figure>{% endif %}<div class="reading">{% for title,copy in sections %}<section><h2>{{t(*title)}}</h2><p>{{t(*copy)}}</p></section>{% endfor %}
+{% if page in ('practice','textbooks','ai') %}<a class="button primary" href="{{url('download')}}">{{t('下载 Mac 版','Download for Mac')}} ↓</a>{% elif page=='help' %}<a class="button" href="{{url('account')}}">{{t('登录并反馈问题','Sign in to send feedback')}} →</a>{% endif %}</div>{% endif %}{% endif %}{% endblock %}

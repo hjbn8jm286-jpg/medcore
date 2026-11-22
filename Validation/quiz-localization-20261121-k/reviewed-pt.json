@@ -1,0 +1,89 @@
+{
+  "286": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas fazem parte do funículo espermático?",
+    "options": [
+      "Ducto deferente",
+      "Artéria testicular",
+      "Plexo venoso pampiniforme",
+      "Nervos e vasos linfáticos",
+      "Ducto ejaculatório"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 106 da edição eletrônica, ISBN 9787524700302): O funículo espermático contém o ducto deferente, a artéria testicular, o plexo pampiniforme, nervos e vasos linfáticos. O ducto ejaculatório não faz parte do funículo: ele atravessa a próstata.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf",
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas.pdf"
+    ]
+  },
+  "287": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas contribuem para manter o útero em posição?",
+    "options": [
+      "Ligamento largo do útero",
+      "Ligamento redondo do útero",
+      "Ligamento cardinal",
+      "Ligamento uterossacro",
+      "Músculos do assoalho pélvico"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 112 da edição eletrônica, ISBN 9787524700302): Os quatro pares de ligamentos citados, os músculos do assoalho pélvico e o tecido conjuntivo ao redor contribuem para manter o útero em posição. Os músculos não constituem um quinto par de ligamentos.",
+    "references": [
+      "https://portal.unila.edu.br/institutos/ilacvn/processo_464520252_compressed.pdf"
+    ]
+  },
+  "288": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas constituem os segmentos da tuba uterina?",
+    "options": [
+      "Infundíbulo da tuba uterina",
+      "Ampola da tuba uterina",
+      "Istmo da tuba uterina",
+      "Parte uterina da tuba",
+      "Fímbrias tubárias"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 110 da edição eletrônica, ISBN 9787524700302): O infundíbulo, a ampola, o istmo e a parte uterina são os quatro segmentos. As fímbrias são projeções da borda do óstio abdominal do infundíbulo e não constituem um segmento distinto.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  },
+  "289": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais afirmações sobre a sustentação do útero estão corretas?",
+    "options": [
+      "O ligamento largo une a margem lateral do útero à parede lateral e ao assoalho da pelve; sua margem medial se continua com o peritônio visceral que reveste as faces anterior e posterior do útero",
+      "O ligamento redondo limita os deslocamentos laterais do útero",
+      "O ligamento cardinal impede a descida do útero",
+      "O ligamento uterossacro contribui para manter a anteflexão do útero",
+      "Os músculos do assoalho pélvico sustentam e estabilizam o útero"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 112 da edição eletrônica, ISBN 9787524700302): O ligamento largo limita os deslocamentos laterais. O ligamento cardinal fixa o colo e impede a descida do útero. O ligamento redondo mantém principalmente a anteversão, enquanto o ligamento uterossacro contribui, em conjunto com ele, para manter a anteflexão. Os músculos do assoalho pélvico também dão suporte.",
+    "references": [
+      "https://portal.unila.edu.br/institutos/ilacvn/processo_464520252_compressed.pdf",
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  }
+}

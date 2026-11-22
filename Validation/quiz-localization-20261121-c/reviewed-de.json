@@ -1,0 +1,118 @@
+{
+  "241": {
+    "prompt": "Welche der folgenden Strukturen zieht nach der Darstellung in der 6. Ausgabe des Lehrbuchs nicht durch den Nierenhilus?",
+    "options": [
+      "Harnleiter",
+      "Nierenarterie",
+      "Nierenvene",
+      "Nerven",
+      "Lymphgefäße"
+    ],
+    "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): Am Nierenhilus treten Nierenarterie, Nierenvene, Lymphgefäße, Nerven und Nierenbecken ein oder aus. Das Nierenbecken verjüngt sich nach dem Austritt aus dem Hilus und geht in den Harnleiter über.",
+    "references": [
+      "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+      "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0
+  },
+  "242": {
+    "prompt": "Welche der folgenden Strukturen gehört nicht zum Inhalt des Nierensinus?",
+    "options": [
+      "Kleiner Nierenkelch",
+      "Großer Nierenkelch",
+      "Nierenbecken",
+      "Nierensäule",
+      "Fettgewebe"
+    ],
+    "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): Zum Inhalt des Nierensinus gehören unter anderem die kleinen und großen Nierenkelche, das Nierenbecken, Nierengefäße und Fettgewebe. Die Nierensäulen sind dagegen Fortsätze der Nierenrinde zwischen den Nierenpyramiden.",
+    "references": [
+      "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+      "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "243": {
+    "prompt": "In welcher Reihenfolge liegen die Nierenhüllen von innen nach außen?",
+    "options": [
+      "Nierenfaszie, Faserkapsel, Fettkapsel",
+      "Faserkapsel, Fettkapsel, Nierenfaszie",
+      "Nierenfaszie, Fettkapsel, Faserkapsel",
+      "Fettkapsel, Faserkapsel, Nierenfaszie",
+      "Fettkapsel, Nierenfaszie, Faserkapsel"
+    ],
+    "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 100, ISBN 9787524700302): Von innen nach außen folgen aufeinander die Faserkapsel der Niere, die perirenale Fettkapsel und die Nierenfaszie (Fascia renalis).",
+    "references": [
+      "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "244": {
+    "prompt": "Wo liegt nach der Einteilung in der 6. Ausgabe des Lehrbuchs die zweite Engstelle des Harnleiters?",
+    "options": [
+      "An der Kreuzung mit den Iliakalgefäßen",
+      "An der Kreuzung mit der Bauchaorta",
+      "An der Kreuzung mit dem Samenleiter (beim Mann)",
+      "Am schrägen Durchtritt durch die Harnblasenwand",
+      "An der Kreuzung mit der Gebärmutterarterie (bei der Frau)"
+    ],
+    "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (elektronische Seite 102, ISBN 9787524700302): Die zweite Engstelle liegt am Eingang zum kleinen Becken, wo der Harnleiter die Iliakalgefäße kreuzt. Die dritte Engstelle liegt dagegen innerhalb der Harnblasenwand.",
+    "references": [
+      "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf"
+    ],
+    "answer": 0
+  },
+  "245": {
+    "prompt": "Wo liegt das Harnblasendreieck (Trigonum vesicae)?",
+    "options": [
+      "Zwischen der inneren Harnröhrenöffnung und dem Blasengrund",
+      "Zwischen der Plica interureterica und der Blasenspitze",
+      "Zwischen der inneren Harnröhrenöffnung und der Blasenspitze",
+      "Zwischen der inneren Harnröhrenöffnung und den beiden Harnleitermündungen",
+      "Im dreieckigen Bereich um die innere Harnröhrenöffnung"
+    ],
+    "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 103, ISBN 9787524700302): Auf der Innenseite des Blasengrundes bilden die beiden Harnleitermündungen und die innere Harnröhrenöffnung die drei Eckpunkte des Harnblasendreiecks. Die innere Harnröhrenöffnung allein reicht nicht aus, um seine Grenzen zu bestimmen.",
+    "references": [
+      "https://refubium.fu-berlin.de/bitstream/fub188/4624/1/Binder_lastcall.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+      "https://anatomische-gesellschaft.de/wp-content/uploads/hp-old/ta2023ag_2023-12-15.pdf",
+      "https://edoc.ub.uni-muenchen.de/16934/1/Herlemann_Annika.pdf"
+    ],
+    "answer": 3
+  },
+  "246": {
+    "prompt": "Wo verläuft der linke Harnleiter am Eingang zum kleinen Becken nach der typischen Beschreibung in der 6. Ausgabe des Lehrbuchs?",
+    "options": [
+      "Hinter dem Endabschnitt der linken Arteria iliaca communis",
+      "Am Ursprung der linken Arteria iliaca externa",
+      "Am Ursprung der linken Arteria iliaca interna",
+      "Vor dem Endabschnitt der linken Arteria iliaca communis",
+      "Vor dem Endabschnitt der linken Arteria iliaca interna"
+    ],
+    "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 101, ISBN 9787524700302): Die Lehrbuchausgabe beschreibt den linken Harnleiter vor dem Endabschnitt der linken Arteria iliaca communis. Rechts verläuft der Harnleiter nach derselben Darstellung vor dem Ursprung der rechten Arteria iliaca externa. Diese Angaben beschreiben die hier gelehrte typische Anordnung.",
+    "references": [
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+      "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf"
+    ],
+    "answer": 3
+  },
+  "248": {
+    "prompt": "Welche Aussage zur äußeren Anatomie der Niere ist laut der 6. Ausgabe des Lehrbuchs falsch?",
+    "options": [
+      "Die Niere ist ein solides, bohnenförmiges Organ.",
+      "Die Einbuchtung am medialen Rand der Niere ist der Nierenhilus.",
+      "Der Nierenhilus ist die Ein- bzw. Austrittsstelle für Nierengefäße, Lymphgefäße, Nerven und das Nierenbecken.",
+      "Der rechte Nierenstiel ist länger als der linke.",
+      "Die am Nierenhilus ein- bzw. austretenden Strukturen sind von Bindegewebe umgeben und bilden zusammen den Nierenstiel."
+    ],
+    "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): In dieser Ausgabe ist der rechte Nierenstiel kürzer als der linke. Mit Nierenstiel ist hier das von Bindegewebe umgebene Bündel der am Hilus ein- und austretenden Strukturen gemeint; der Hilus selbst ist die Einbuchtung am medialen Nierenrand.",
+    "references": [
+      "https://shop.thieme.de/api/media-proxy?url=https%3A%2F%2Fnginx%2Fmedia%2F5e%2Fcb%2F77%2F1659427190%2F9783132413016_sachverzeichnis.pdf%3Fts%3D1659427190",
+      "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  }
+}

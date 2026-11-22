@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:97",
+    "effectiveContentHash": "8681a79c745818115baa18fe46a1aca7f767a22811280a896b5944044f9e19e9",
+    "level": 1,
+    "reason": "直接回忆椎间盘分类、位置和两个构造",
+    "confidence": "high",
+    "basis": "本版电子正文：脊柱连结"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:82",
+    "effectiveContentHash": "183e8ccc4a680e7f380d71e0eb4bbf191ef66e3251b31d28b5f87965ab48025e",
+    "level": 1,
+    "reason": "直接再认颈曲与腰曲的固定方向",
+    "confidence": "high",
+    "basis": "本版电子正文：脊柱形态"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:102",
+    "effectiveContentHash": "1c901a92ae5116c30ce0359e8c44d97ad7b82e0c3ca8a1af2f63b827eeba4b9f",
+    "level": 1,
+    "reason": "直接回忆固定组成；三个同类空理论上不分先后",
+    "confidence": "medium",
+    "basis": "本版电子正文：骨盆构成"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:964",
+    "effectiveContentHash": "bc0e03199b673791ca275e095ddac1a6b79a1bf29a71486f281b63b1d35116f4",
+    "level": 1,
+    "reason": "按已知血流方向直接回忆主动脉三个一级段",
+    "confidence": "high",
+    "basis": "本版电子正文：主动脉行程"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:972",
+    "effectiveContentHash": "ede0fa677ea32635e9644855c588ab40242131a5857cfa4097346f05dbe1e8ba",
+    "level": 1,
+    "reason": "直接复述淋巴管道四级顺序",
+    "confidence": "high",
+    "basis": "本版电子正文：淋巴系统概述"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:326",
+    "effectiveContentHash": "3956b7d8855ddb5472f3d5bfb41d70e77f2940c7c6c2ca7ae924c38c950447ce",
+    "level": 3,
+    "reason": "把腘窝血肿及远端搏动减弱定位至腘动脉，再选其与股动脉的固定移行点",
+    "confidence": "high",
+    "basis": "本版电子正文：下肢动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:930",
+    "effectiveContentHash": "3fdc62f36b631dac44e4373670667b18dc76c21139ffd4029ce011a4b02c19da",
+    "level": 1,
+    "reason": "直接认出肾在脊柱两侧，余项是常见固定位置误述",
+    "confidence": "high",
+    "basis": "本版电子正文：肾的位置"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:8",
+    "effectiveContentHash": "654a3606469f05d41e1024552bb4897cb0fa6b6f27139e7491535062870837cd",
+    "level": 2,
+    "reason": "用明确的三个开口识别膀胱三角，解释无黏膜下组织导致平滑；病例非重新诊断",
+    "confidence": "high",
+    "basis": "本版电子正文：102–103页"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:247",
+    "effectiveContentHash": "237ad826ad1499912b0e9167ce2cf24c010951794042401217c99dcdd9ca5389",
+    "level": 1,
+    "reason": "直接回忆肾锥体底向皮质、尖向肾窦",
+    "confidence": "high",
+    "basis": "本版电子正文：肾的结构"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:565",
+    "effectiveContentHash": "a3b3933ba70ab087b9284684245326271648c4caa3b42ffee72f97bc6ba45e52",
+    "level": 2,
+    "reason": "在肝开窍于目单一关系内解释生理机制并举对应的失常例；无新病例应用",
+    "confidence": "high",
+    "basis": "本版电子正文：肝与目"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:150",
+    "effectiveContentHash": "1cbd4f5898452897bac6cb3b951480a1474bb8d3a1687983bed8eed5dc41ff0f",
+    "level": null,
+    "reason": "“可见”范围宽；本版常见项明确支持心悸、腹胀，面色无华可近似面白，但参考答案仅以习题册原键支持气短，未找到把气短列为本问同范围的本版直接依据",
+    "confidence": "hold",
+    "basis": "本版电子正文：藏象心脾关系及内伤病因"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:110",
+    "effectiveContentHash": "9b3d5bb9fcbca48c7da759f8b71bd22c43aed3c993e7f8029cd2261533cf9426",
+    "level": 2,
+    "reason": "区分情志太过主要影响肝疏泄，而非其他脏腑功能",
+    "confidence": "high",
+    "basis": "本版电子正文：肝的生理功能"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:373",
+    "effectiveContentHash": "435941a35b250a03d9293dcf90c9ef8842498bb47e8462e08cf0d024ba63d6ff",
+    "level": 2,
+    "reason": "区分阴自身不足所致虚性亢奋与阳盛、格拒及阴损及阳",
+    "confidence": "high",
+    "basis": "本版电子正文：基本病机阴偏衰"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:376",
+    "effectiveContentHash": "f33f32c8d0290cd8e326679e0d990d5f556cda0fa6723a796d930bd8f5fe74d0",
+    "level": 1,
+    "reason": "直接回忆最易出现阴阳互损的肾",
+    "confidence": "high",
+    "basis": "本版电子正文：基本病机阴阳互损"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:380",
+    "effectiveContentHash": "9714291ffddff0bbdefbc6263e2acdd9863e0fb88c1bb65405af4cfae8114ab7",
+    "level": 1,
+    "reason": "动则心悸、气短系教材宗气偏虚的直接原例，其他选项多为一般气虚或元气不足",
+    "confidence": "high",
+    "basis": "本版电子正文：基本病机气虚"
+  }
+]

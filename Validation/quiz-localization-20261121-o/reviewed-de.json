@@ -1,0 +1,114 @@
+{
+  "193": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Struktur liegt in der hinteren Hälfte der linken Längsfurche der Leber?",
+    "options": [
+      "Gallenblase",
+      "Ligamentum venosum",
+      "Untere Hohlvene",
+      "Ligamentum teres hepatis",
+      "Ligamentum falciforme hepatis"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 82: Der vordere Teil der linken Leberlängsfurche enthält das Ligamentum teres hepatis, der hintere Teil das Ligamentum venosum.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "195": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Die Appendixbasis projiziert sich gewöhnlich auf den McBurney-Punkt. Wo liegt dieser Punkt?",
+    "options": [
+      "Am Übergang vom mittleren zum lateralen Drittel der Verbindungslinie zwischen Bauchnabel und rechter Spina iliaca anterior superior",
+      "Am Übergang vom mittleren zum medialen Drittel der Verbindungslinie zwischen Bauchnabel und rechter Spina iliaca anterior superior",
+      "Am Übergang vom mittleren zum rechten lateralen Drittel der Verbindungslinie zwischen den beiden Spinae iliacae anteriores superiores",
+      "Am Übergang vom mittleren zum rechten lateralen Drittel der Verbindungslinie zwischen den beiden Tubercula iliaca",
+      "In der Mitte der Verbindungslinie zwischen Bauchnabel und rechter Spina iliaca anterior superior"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 80: Der McBurney-Punkt ist die typische Oberflächenprojektion der Appendixbasis. Er liegt am Übergang vom mittleren zum lateralen Drittel der Linie zwischen Bauchnabel und rechter Spina iliaca anterior superior.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/AbdomenOrgane16.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "203": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wofür dient das Aufhängeband des Duodenums (Treitz-Band) als anatomische Landmarke?",
+    "options": [
+      "Für den Beginn des Duodenums",
+      "Für den Beginn des Jejunums",
+      "Für den Beginn des Ileums",
+      "Für den Beginn der Pars descendens des Duodenums",
+      "Keine der genannten Antworten"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 78: Das Treitz-Band fixiert die Flexura duodenojejunalis. Diese markiert den Beginn des Jejunums.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/UntbauchUebersicht05.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "229": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche anatomische Struktur dient bei der Tracheoskopie als Orientierungspunkt?",
+    "options": [
+      "Trachealbifurkation",
+      "Carina tracheae",
+      "Linker Hauptbronchus",
+      "Rechter Hauptbronchus",
+      "Stimmritze"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 94: Die Carina tracheae ist eine halbmondförmige, nach oben vorspringende Längsleiste an der Innenseite der Trachealbifurkation. Sie ist nicht mit der Bifurkation als Ganzes gleichzusetzen.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "232": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welcher Knorpel des Kehlkopfs ist der größte?",
+    "options": [
+      "Schildknorpel",
+      "Ringknorpel",
+      "Stellknorpel",
+      "Kehldeckelknorpel",
+      "Keiner der genannten Knorpel"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 90: Der Schildknorpel ist der größte Kehlkopfknorpel. Er besteht aus zwei Knorpelplatten und bildet die Vorder- und Seitenwände des Kehlkopfs.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "238": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Auf welcher Rippe schneidet die Oberflächenprojektion der unteren Pleuragrenze die Medioklavikularlinie?",
+    "options": [
+      "6. Rippe",
+      "8. Rippe",
+      "10. Rippe",
+      "9. Rippe",
+      "Keine der genannten Rippen"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 97: Diese Auflage setzt die untere Pleuragrenze in der Medioklavikularlinie auf Höhe der 8. Rippe an. Der untere Lungenrand liegt dort auf Höhe der 6. Rippe. Die beiden Grenzen sind zu unterscheiden.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxLinien01.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  }
+}

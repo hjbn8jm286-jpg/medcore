@@ -1,0 +1,119 @@
+{
+  "241": {
+    "prompt": "Segundo a descrição da 6ª edição chinesa do livro-texto, qual das estruturas a seguir não passa pelo hilo renal?",
+    "options": [
+      "Ureter",
+      "Artéria renal",
+      "Veia renal",
+      "Nervos",
+      "Vasos linfáticos"
+    ],
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): A artéria renal, a veia renal, os nervos, os vasos linfáticos e a pelve renal passam pelo hilo. Após sair do hilo, a pelve renal se estreita e continua como ureter.",
+    "references": [
+      "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+      "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0
+  },
+  "242": {
+    "prompt": "Qual das estruturas a seguir não faz parte do conteúdo do seio renal?",
+    "options": [
+      "Cálice renal menor",
+      "Cálice renal maior",
+      "Pelve renal",
+      "Coluna renal",
+      "Tecido adiposo"
+    ],
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): O seio renal contém, entre outras estruturas, os cálices renais menores e maiores, a pelve renal, vasos renais e tecido adiposo. As colunas renais são prolongamentos do córtex renal entre as pirâmides renais.",
+    "references": [
+      "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "243": {
+    "prompt": "Qual é a ordem dos revestimentos do rim, de dentro para fora?",
+    "options": [
+      "Fáscia renal, cápsula fibrosa, cápsula adiposa",
+      "Cápsula fibrosa, cápsula adiposa, fáscia renal",
+      "Fáscia renal, cápsula adiposa, cápsula fibrosa",
+      "Cápsula adiposa, cápsula fibrosa, fáscia renal",
+      "Cápsula adiposa, fáscia renal, cápsula fibrosa"
+    ],
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 100 da edição eletrônica, ISBN 9787524700302): Do revestimento mais interno ao mais externo, a sequência é cápsula fibrosa, cápsula adiposa perirrenal e fáscia renal.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "244": {
+    "prompt": "Na divisão adotada na 6ª edição chinesa do livro-texto, onde fica o segundo estreitamento do ureter?",
+    "options": [
+      "No cruzamento com os vasos ilíacos",
+      "No cruzamento com a aorta abdominal",
+      "No cruzamento com o ducto deferente (no homem)",
+      "Na passagem oblíqua pela parede da bexiga",
+      "No cruzamento com a artéria uterina (na mulher)"
+    ],
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 102 da edição eletrônica, ISBN 9787524700302): O segundo estreitamento fica na entrada da pelve menor, onde o ureter cruza os vasos ilíacos. Já o terceiro estreitamento fica dentro da parede da bexiga.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+      "https://www.unichristus.edu.br/wp-content/uploads/2024/04/E-book-Anatomia-de-Casos-Clinicos-Digital-Folha-de-Rosto-Corrigida.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0
+  },
+  "245": {
+    "prompt": "Onde se situa o trígono da bexiga?",
+    "options": [
+      "Entre o óstio interno da uretra e o fundo da bexiga",
+      "Entre a prega interuretérica e o ápice da bexiga",
+      "Entre o óstio interno da uretra e o ápice da bexiga",
+      "Entre o óstio interno da uretra e os dois óstios ureterais",
+      "Na região triangular ao redor do óstio interno da uretra"
+    ],
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 103 da edição eletrônica, ISBN 9787524700302): O trígono fica na superfície interna do fundo da bexiga. Seus três vértices correspondem aos dois óstios ureterais e ao óstio interno da uretra. A menção isolada ao óstio interno da uretra não basta para delimitar o trígono.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+      "https://www.unichristus.edu.br/wp-content/uploads/2024/04/E-book-Anatomia-de-Casos-Clinicos-Digital-Folha-de-Rosto-Corrigida.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "246": {
+    "prompt": "Na entrada da pelve menor, por onde passa o ureter esquerdo, segundo a descrição típica da 6ª edição chinesa do livro-texto?",
+    "options": [
+      "Posteriormente ao segmento terminal da artéria ilíaca comum esquerda",
+      "Ao nível da origem da artéria ilíaca externa esquerda",
+      "Ao nível da origem da artéria ilíaca interna esquerda",
+      "Anteriormente ao segmento terminal da artéria ilíaca comum esquerda",
+      "Anteriormente ao segmento terminal da artéria ilíaca interna esquerda"
+    ],
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 101 da edição eletrônica, ISBN 9787524700302): Na disposição típica descrita no livro, o ureter esquerdo passa anteriormente ao segmento terminal da artéria ilíaca comum esquerda. À direita, o ureter passa anteriormente à origem da artéria ilíaca externa direita.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "248": {
+    "prompt": "Qual afirmação sobre a morfologia do rim está incorreta segundo a 6ª edição chinesa do livro-texto?",
+    "options": [
+      "O rim é um órgão maciço em forma de feijão.",
+      "A depressão na margem medial do rim é o hilo renal.",
+      "O hilo renal é o local de passagem dos vasos sanguíneos renais, dos vasos linfáticos, dos nervos e da pelve renal.",
+      "O pedículo renal direito é mais longo que o esquerdo.",
+      "As estruturas que passam pelo hilo renal são envolvidas por tecido conjuntivo e formam o pedículo renal."
+    ],
+    "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): Segundo o livro, o pedículo renal direito é mais curto que o esquerdo. Nesta descrição, o pedículo é o conjunto de estruturas que passam pelo hilo, reunidas por tecido conjuntivo; o hilo, por sua vez, é a depressão na margem medial do rim.",
+    "references": [
+      "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+      "https://new.scielo.br/j/rcbc/a/9hKmVSPGBT7mhcWktGdMskd/?ilang=pt_BR&lang=pt",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+      "https://md.uninta.edu.br/geral/fisiologia-basica/"
+    ],
+    "answer": 3
+  }
+}

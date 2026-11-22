@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:255",
+    "effectiveContentHash": "6427ac891fa70f63e31eb003ba1cc8f3e7139309aa583dcf97b1ebad5f34ec5e",
+    "level": 1,
+    "reason": "按肾床别名直接辨认脂肪囊；位置线索可用于同义核对。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 100：脂肪囊又称肾床，位于纤维囊外面。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:553",
+    "effectiveContentHash": "354befae52e51e85902d44e498f63eaea783e8599e15645afb7704054b07d700",
+    "level": 2,
+    "reason": "按三层被膜性质及邻近器官、血管和腹压解释固定；是教材正常结构关系。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 100–101：肾被膜与肾的位置固定。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:779",
+    "effectiveContentHash": "ae4adff51e7e76cc4468faa99bc44d7fd4d5aff5083507a664227db0aa95be4d",
+    "level": 1,
+    "reason": "直接给出肾蒂位置、由结缔组织包裹及结构组成的定义。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 99：肾门结构由结缔组织包裹成束。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:839",
+    "effectiveContentHash": "c7553f2613205f34f2d7c9f81acc001927682e11653e7e0e3990b100d8995ad3",
+    "level": 2,
+    "reason": "辨析器官组成、储尿、内环境与“排出所有废物”的过度概括。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 98：泌尿系统组成和功能。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:938",
+    "effectiveContentHash": "a1a65b8c348cbfd1c9f9f2392e15d0848e3adfb2bcd976e2d21e97782afebebe",
+    "level": 2,
+    "reason": "按流向重建乳头孔之后至输尿管前的三段顺序。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第六版电子版 99：小盏、大盏、肾盂相续。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:943",
+    "effectiveContentHash": "8296299f2c0fd4a3bf9cc273ec2eb195a5a2570c848dc67cbf6bc9942b39a3a2",
+    "level": 1,
+    "reason": "直接列膀胱四部，各空是固定教材名称。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 102：膀胱形态及分部。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:256",
+    "effectiveContentHash": "d3c95378eaea7b36afca602f2a50720fb6b902fc4b7ee535aed49936c4e5c667",
+    "level": 1,
+    "reason": "直接再认女性膀胱下方相邻结构，题目已给性别和方向。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第六版电子版 102：女性膀胱下方邻尿生殖膈。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:936",
+    "effectiveContentHash": "c123129fe86e515b530a730f1ce62c832ff91f8815370dc658293065f1da225a",
+    "level": 1,
+    "reason": "直接复述肾门凹陷位置及出入结构。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 99：肾门定义。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:840",
+    "effectiveContentHash": "1583d61dda2d21a62e1fffe08377ef6ed138f20bd70f556b462a0ddccf4e336a",
+    "level": 2,
+    "reason": "区分肾蒂与肾窦，辨认蒂内结构、前后排列和左右长度。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 99：肾蒂结构及左右、前后关系。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:939",
+    "effectiveContentHash": "0570a85a5502a5992f6984f7b788d224a5d6b9b40c05264c849a75c772a4bce6",
+    "level": 2,
+    "reason": "沿体表椎体水平和肋骨两条已知轴比较两侧，不需将其用于新定位。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第六版电子版 100：右肾比左肾低半椎体及同侧第12肋对应。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:548",
+    "effectiveContentHash": "f5cec942a8daac025023c92a5189f8b79306a0578cf12629ff8494d3a06e5e9a",
+    "level": 1,
+    "reason": "再认输尿管的腹膜位置分类，不需从毗邻迁移。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 85、101：腹膜外位及沿腰大肌走行。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:937",
+    "effectiveContentHash": "b2eae71d1974a4450f408376afd582f00797054fddcb0ac12048029bdb488ea2",
+    "level": 1,
+    "reason": "直接回忆肾区定义，临床叩压特点是补充。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 100：第12肋和竖脊肌外缘夹角。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:841",
+    "effectiveContentHash": "8a3b39616d885a571383ad83dd1570e90f9d6083aa10ea21e98f50d21d8c8045",
+    "level": 2,
+    "reason": "区分腹腔位置与腹膜腔，合并核对两侧高度及肾上腺相对位置。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 100、161：肾腹膜外位、左右肾高度、肾上腺位置。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:550",
+    "effectiveContentHash": "f83810996f67a46dc072d414fec8781a2134e9e5bc5beb95dbea23c241dcabfd",
+    "level": 1,
+    "reason": "直接再认女性尿道开口处。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 103：女性尿道外口在阴道前庭。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:842",
+    "effectiveContentHash": "cec51e56a1b9394bf7b2a62b6f9c25c530a317863dd488676ec13f2c869ea28d",
+    "level": 2,
+    "reason": "把给出的结构名分到肾实质、肾窦或器官外，不需从图上识别无标记的位置。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第六版电子版 99 图4-2及其正文：肾柱、肾锥体属实质，肾盂和大小盏在肾窦内；102：壁内段属膀胱壁。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:551",
+    "effectiveContentHash": "ff64625408a93fc4ffb0a77dfe730ffeabc52bd0fa9c0bb0919aa16188b262e8",
+    "level": 1,
+    "reason": "直接再认左肾上端的椎体平面。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 100：约平第11胸椎体下缘。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:843",
+    "effectiveContentHash": "2b5aae1b977ceb29be752c6d5782faf06ac84d39ea4508a9041b14afed539ad6",
+    "level": 2,
+    "reason": "按教材给出的女性输尿管走向辨析与子宫动脉的交叉方向和终向。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 101：子宫动脉后下方通过并到达膀胱底。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:554",
+    "effectiveContentHash": "dc340392e132b6ac8ac72ad1be8b29411bfcbf11ea739c2c77c8b57e2ccaa772",
+    "level": 3,
+    "reason": "将后上部隔膈邻胸膜的关系用于一例肾周炎症表现，只推断解剖可能性，不推断确切传播途径。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 100：肾后面上部邻膈，隔膈与胸膜腔相邻。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:847",
+    "effectiveContentHash": "2ccb160f3254c687e9d3af72f5e95f3106b5222df61267ee2fa6a10ce30b0094",
+    "level": 2,
+    "reason": "对照空虚、充盈时膀胱尖与耻骨联合及腹膜反折的动态关系。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 102：盆腔前部、耻骨联合后方；充盈后腹膜反折上移。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:556",
+    "effectiveContentHash": "263f8df8cb8976fe9c550712c1549d7250110ada094257dfe8b60916ff8f9d97",
+    "level": 1,
+    "reason": "直接再认指定肾表面区域的毗邻。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第六版电子版 100：右肾前面下部外侧邻结肠右曲。"
+  }
+]

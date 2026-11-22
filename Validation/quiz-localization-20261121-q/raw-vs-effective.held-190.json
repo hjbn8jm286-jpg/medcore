@@ -1,0 +1,34 @@
+{
+  "chapter": {
+    "raw": "        内脏学复习     ",
+    "effective": "第二章 消化系统"
+  },
+  "developmentOnly": {
+    "raw": null,
+    "effective": true
+  },
+  "difficulty": {
+    "raw": 3,
+    "effective": 1
+  },
+  "explanation": {
+    "raw": "原文件未提供解析。",
+    "effective": "十二指肠上部靠近幽门的一段较薄，腔较宽、黏膜光滑，称十二指肠球。"
+  },
+  "knowledge": {
+    "raw": "外部复习题",
+    "effective": "十二指肠"
+  },
+  "localID": {
+    "raw": null,
+    "effective": 190
+  },
+  "medicallyReviewed": {
+    "raw": null,
+    "effective": true
+  },
+  "packageNamespace": {
+    "raw": null,
+    "effective": "E1CB0001-0000-4000-8000-000000000001"
+  }
+}

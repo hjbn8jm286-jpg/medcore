@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="下载 MedCore 的 Mac 正式版，查看系统要求、更新记录及安装包校验值。">
+<title>MedCore · Mac 版下载</title>
+<style>
+  :root { color-scheme: light dark; font: 17px/1.6 system-ui, sans-serif }
+  body { margin: 0 }
+  main { max-width: 38rem; margin: clamp(2rem, 10vh, 6rem) auto; padding: 0 1.25rem 2rem }
+  h1 { font-size: clamp(3rem, 10vw, 5rem); line-height: 1; letter-spacing: -.04em; margin: 0 }
+  h2 { margin: 2.75rem 0 .25rem; font-size: 1.4rem }
+  h3 { font-size: 1rem; margin-bottom: 0 }
+  article p { margin: .25rem 0 }
+  .download { display: inline-block; background: #155bc1; color: white; padding: .65rem 1.25rem; border-radius: .7rem; text-decoration: none }
+  .download:is(:hover,:focus-visible) { background: #104693 }
+  code { overflow-wrap: anywhere }
+</style>
+</head>
+<body>
+<main>
+  <h1>MedCore</h1>
+  <p>Mac 版 $version · 构建 $build · $architectures</p>
+  <p><a class="download" href="$url" download>下载 Mac 版</a></p>
+  <p>支持 macOS $minimum_macos 及以上版本。解压后将 MedCore 拖入「应用程序」，再打开并登录。</p>
+  <details><summary>核对安装包 SHA-256</summary><code>$sha256</code></details>
+  <section aria-labelledby="updates">
+    <h2 id="updates">更新记录</h2>
+$history
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,119 @@
+{
+  "241": {
+    "prompt": "중국어 교재 제6판의 설명에 따르면, 다음 중 콩팥문을 통과하지 않는 구조는 무엇인가?",
+    "options": [
+      "요관",
+      "콩팥동맥",
+      "콩팥정맥",
+      "신경",
+      "림프관"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 99쪽, ISBN 9787524700302): 콩팥동맥, 콩팥정맥, 림프관, 신경, 콩팥깔때기는 콩팥문을 드나든다. 콩팥깔때기는 콩팥문을 나온 뒤 점차 좁아져 요관으로 이어진다.",
+    "references": [
+      "https://www.ksn.or.kr/general/disease/index.php",
+      "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0
+  },
+  "242": {
+    "prompt": "다음 중 콩팥동굴에 들어 있지 않은 구조는 무엇인가?",
+    "options": [
+      "작은콩팥술잔",
+      "큰콩팥술잔",
+      "콩팥깔때기",
+      "콩팥기둥",
+      "지방조직"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 99쪽, ISBN 9787524700302): 콩팥동굴에는 큰콩팥술잔과 작은콩팥술잔, 콩팥깔때기, 콩팥혈관과 지방조직 등이 들어 있다. 반면 콩팥기둥은 콩팥피라미드 사이로 뻗어 들어간 콩팥겉질의 일부이다.",
+    "references": [
+      "https://www.ksn.or.kr/general/disease/index.php",
+      "https://journal.kci.go.kr/aba/archive/articlePdf?artiId=ART002295653",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "243": {
+    "prompt": "콩팥을 싸는 구조를 콩팥 표면에 가까운 것부터 순서대로 나열한 것은 무엇인가?",
+    "options": [
+      "콩팥근막, 섬유피막, 지방피막",
+      "섬유피막, 지방피막, 콩팥근막",
+      "콩팥근막, 지방피막, 섬유피막",
+      "지방피막, 섬유피막, 콩팥근막",
+      "지방피막, 콩팥근막, 섬유피막"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 100쪽, ISBN 9787524700302): 콩팥을 싸는 세 층은 안쪽부터 섬유피막, 지방피막, 콩팥근막 순이다.",
+    "references": [
+      "https://journal.kci.go.kr/aba/archive/articlePdf?artiId=ART002295653",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "244": {
+    "prompt": "중국어 교재 제6판의 구분에 따르면, 요관이 두 번째로 좁아지는 곳은 어디인가?",
+    "options": [
+      "엉덩혈관과 교차하는 부위",
+      "배대동맥과 교차하는 부위",
+      "정관과 교차하는 부위(남성)",
+      "방광벽을 비스듬히 통과하는 부위",
+      "자궁동맥과 교차하는 부위(여성)"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 102쪽, ISBN 9787524700302): 두 번째 좁아지는 부위는 작은골반 입구에서 요관이 엉덩혈관과 교차하는 곳이다. 세 번째 좁아지는 부위는 방광벽 안에 있다.",
+    "references": [
+      "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+      "https://contents.kocw.or.kr/KOCW/document/2014/gacheon/chohwiyoung2/13.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0
+  },
+  "245": {
+    "prompt": "방광삼각은 어디에 위치하는가?",
+    "options": [
+      "속요도구멍과 방광바닥 사이",
+      "요관사이주름과 방광꼭대기 사이",
+      "속요도구멍과 방광꼭대기 사이",
+      "속요도구멍과 두 요관구멍 사이",
+      "속요도구멍을 둘러싼 삼각형 영역"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 103쪽, ISBN 9787524700302): 방광삼각은 방광바닥의 안쪽 면에 있으며, 두 요관구멍과 하나의 속요도구멍이 세 꼭짓점을 이룬다. 속요도구멍만으로는 방광삼각의 경계를 정할 수 없다. 양쪽 요관구멍은 요관사이주름으로 이어진다.",
+    "references": [
+      "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+      "https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=3965&menu_seq=3968",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "246": {
+    "prompt": "중국어 교재 제6판이 제시하는 전형적인 주행에 따르면, 왼쪽 요관은 작은골반 입구에서 어디를 지나는가?",
+    "options": [
+      "왼쪽 온엉덩동맥 끝부분 뒤쪽",
+      "왼쪽 바깥엉덩동맥 시작부",
+      "왼쪽 속엉덩동맥 시작부",
+      "왼쪽 온엉덩동맥 끝부분 앞쪽",
+      "왼쪽 속엉덩동맥 끝부분 앞쪽"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 101쪽, ISBN 9787524700302): 교재에서는 왼쪽 요관이 왼쪽 온엉덩동맥 끝부분의 앞쪽을 지난다고 설명한다. 같은 설명에서 오른쪽 요관은 오른쪽 바깥엉덩동맥 시작부의 앞쪽을 지난다.",
+    "references": [
+      "https://contents.kocw.or.kr/KOCW/document/2014/gacheon/chohwiyoung2/13.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  },
+  "248": {
+    "prompt": "중국어 교재 제6판에 따른 콩팥의 형태 설명으로 옳지 않은 것은 무엇인가?",
+    "options": [
+      "잠두콩 모양의 실질기관이다.",
+      "안쪽모서리의 오목한 부분은 콩팥문이다.",
+      "콩팥문은 콩팥혈관, 림프관, 신경 및 콩팥깔때기가 드나드는 곳이다.",
+      "오른쪽 콩팥문을 드나드는 구조의 다발은 왼쪽보다 길다.",
+      "콩팥문을 드나드는 구조는 결합조직에 싸여 하나의 다발을 이룬다."
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 99쪽, ISBN 9787524700302): 이 교재에 따르면 오른쪽 콩팥문을 드나드는 구조의 다발은 왼쪽보다 짧다. 여기서 이 다발(renal pedicle)은 콩팥문을 드나드는 여러 구조를 결합조직이 한데 싸고 있는 것을 가리키며, 콩팥문 자체와는 구별된다.",
+    "references": [
+      "https://www.ksn.or.kr/general/disease/index.php",
+      "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+      "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3
+  }
+}

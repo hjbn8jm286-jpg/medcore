@@ -1,0 +1,114 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:279",
+    "effectiveContentHash": "693ff1c9625ebb080c84c3bc57a9b02bd79cce838dc5355cb100f94af43a0a05",
+    "level": 1,
+    "reason": "由定义直接再认“身心特性”，不需根据新征象判定体质。",
+    "confidence": "high",
+    "basis": "第122页，C；其他选项均只覆盖一个维度或来源。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:287",
+    "effectiveContentHash": "320c15b30e99c72a423def9495ddcb903f999b07310464d5228573a581d566e9",
+    "level": 2,
+    "reason": "将饮食、劳逸、情志、地理四项归入后天影响，并与教材用性别作先天分类的语境区别。",
+    "confidence": "high",
+    "basis": "第126–127页，BCDE；不作遗传决定论，也不否认性别相关体质可受后天影响。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:511",
+    "effectiveContentHash": "e5de0bdf5c57130c4d364e15f916d8db62cf2f9b92d9abf98ff537853c3c0286",
+    "level": 1,
+    "reason": "复述标准定义的先天和后天两来源及形态、功能、心理三维度。",
+    "confidence": "high",
+    "basis": "第122页，参考答案与完整要求一致。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:555",
+    "effectiveContentHash": "eeba8ba399d96584e214caa53e1de737b7518f810dc5633314e2a208ed74a290",
+    "level": 1,
+    "reason": "按固定构成直接补形态结构和生理功能，心理已在题干。",
+    "confidence": "high",
+    "basis": "第122页；两空语义同属并列构成，若自动分空评分需兼容对调。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:280",
+    "effectiveContentHash": "1b166c462008eea9c42ef266418ced9b49fb97d312e00270f487bdf68464e13f",
+    "level": 1,
+    "reason": "由“理想体质”直接识别教材固定名称阴阳平和质。",
+    "confidence": "high",
+    "basis": "第127–128页，D，其余不等同于协调的教材分类。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:288",
+    "effectiveContentHash": "e03cea38817b768f877dd2c8768d1ed9845bf83c88eff190745b24c2bd4f8870",
+    "level": 2,
+    "reason": "辨识偏阴质的典型性格和活动特征，排除其他类型的外形与动静表现。",
+    "confidence": "high",
+    "basis": "第128页，BC；属于教材典型特征而非对个人定性。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:281",
+    "effectiveContentHash": "478655cb2a50dd685c3fea93fbc1f52c857600763c7b097184bd4a8a48edcdb1",
+    "level": 1,
+    "reason": "复述偏嗜肥甘厚味与易形成痰湿体质的教材固定对应。",
+    "confidence": "medium",
+    "basis": "第126页，B；未要求根据个体综合资料辨别其他体质。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:289",
+    "effectiveContentHash": "7aee9f445642ecba71e483400902c029878fd1ff55e72302f6ce5197ed97daf2",
+    "level": 1,
+    "reason": "识别教材对阴虚养生列出的三种应慎用类别。",
+    "confidence": "medium",
+    "basis": "第132页，ABD；本地签名锚点“忌肥腻厚味、辛辣燥烈之品”；甘润生津相反，苦寒不在本条。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:282",
+    "effectiveContentHash": "3e8340f4fd5bd3a1bc1757ae49253035010115a1551d0d2a44cc4e85a23c6e7e",
+    "level": 2,
+    "reason": "区分先天禀赋造成的相对稳定性与后天因素参与的动态可变性。",
+    "confidence": "medium",
+    "basis": "第123、125页，E；题意不意味着体质绝对固定。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:283",
+    "effectiveContentHash": "ce8d10c4422707a9f8283440f67f9b7501e31492f82dea4578aefc939c488a4e",
+    "level": 1,
+    "reason": "直接回忆朱丹溪的教材引述“肥人多湿”，不需以体型作个体诊断。",
+    "confidence": "high",
+    "basis": "第123页，D；瘦人多火系同段另述。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:284",
+    "effectiveContentHash": "89b9bf6c02801e21e630032b9ffe3ca0946612bc0df70f28dcf4ef421393ad17",
+    "level": 1,
+    "reason": "辨认本版列出的体质特点，剔除没有列入且与预测应用相反的不可预测性。",
+    "confidence": "high",
+    "basis": "第122–123、130页，D；仅是教学范围下的某些倾向。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:285",
+    "effectiveContentHash": "ca14c3c1a7e4a6c3e2fb61938343bff3e26965d77113858269206e7d6d0633bb",
+    "level": 1,
+    "reason": "直接回忆教材概括小儿体质的定型短语。",
+    "confidence": "high",
+    "basis": "第126页，C；不需临床辨证。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:286",
+    "effectiveContentHash": "9b6bc2dc636e58302d3aac4a34a726eef9cfc801e836036b10b8f95ee73f9ff0",
+    "level": 1,
+    "reason": "题面提供教材的典型线索素体津亏、血耗，直接回忆易从燥化。",
+    "confidence": "medium",
+    "basis": "第131页，E；签名锚点原作“素体津亏血虚者，易致邪从燥化”，题面血耗与解释中的血虚相应。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:528",
+    "effectiveContentHash": "d82cdbc750280911bc9694ca934e68f0827fc6cf3aca9aaa844ee2c4c5a39412",
+    "level": 1,
+    "reason": "题面是教材固定的长期饮食倾向和体质类型配对，直接检索完整名称。",
+    "confidence": "medium",
+    "basis": "第126页，A；辛辣可化火灼津为给定解释，未要求另推新病例。"
+  }
+]

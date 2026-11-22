@@ -1,0 +1,116 @@
+{
+  "197": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where are the taeniae coli, haustra, and omental appendages found?",
+    "options": [
+      "Throughout the large intestine",
+      "Rectum",
+      "Vermiform appendix",
+      "Ileum",
+      "Colon and cecum"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 79): This edition describes all three as external features of the cecum and colon, not of the entire large intestine.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/gastrointestinal_system/peritoneum_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "199": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, how far is the first esophageal constriction from the central incisors?",
+    "options": [
+      "5 cm",
+      "8 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 76): The first constriction is at the pharyngoesophageal junction, at the level of the inferior border of the sixth cervical vertebral body, approximately 15 cm from the central incisors.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/swallowing_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "202": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following does not belong to the lower digestive tract?",
+    "options": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Cecum",
+      "Colon"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 69): This edition defines the upper digestive tract as extending from the oral cavity through the duodenum, and the lower digestive tract as extending from the jejunum through the anus. The duodenum belongs to the small intestine but is classified here as part of the upper digestive tract.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/gastrointestinal_system/peritoneum_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "209": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, at what level is the superior border of the liver at the right midclavicular line?",
+    "options": [
+      "Fourth intercostal space",
+      "Fifth intercostal space",
+      "Fourth rib",
+      "Fifth rib",
+      "Sixth rib"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 83): In this edition’s surface projection, the superior border is at the fifth rib on the right midclavicular line and at the fifth intercostal space on the left midclavicular line.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/liver_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "226": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where is the laryngeal ventricle located?",
+    "options": [
+      "Between the two vestibular folds",
+      "Between the two vocal folds",
+      "Within the laryngeal vestibule",
+      "Within the infraglottic cavity",
+      "Between the vestibular fold and the vocal fold, in the lateral part of the middle laryngeal cavity"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 92): The laryngeal ventricle is a lateral recess of the middle laryngeal cavity. It lies between the vestibular fold and the vocal fold on the same side.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/larynx_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "230": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the mediastinum is correct?",
+    "options": [
+      "It lies within the peritoneal cavity",
+      "The endoabdominal fascia forms its inferior boundary",
+      "It contains the heart and lungs",
+      "The mediastinal pleura forms its lateral boundaries",
+      "The endothoracic fascia forms its lateral boundaries"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 97): The mediastinum lies between the right and left mediastinal pleurae and is bounded inferiorly by the diaphragm. The lungs are not among its contents.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/schemes/lungs_ans.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

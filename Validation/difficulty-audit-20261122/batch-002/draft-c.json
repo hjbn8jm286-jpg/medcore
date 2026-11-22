@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:566",
+    "effectiveContentHash": "5d43967799474a7d3f208361dc353af3f3f1eea3029ab07bcdd1ad5b52c22cf3",
+    "level": 1,
+    "reason": "直接记忆正常肾纤维囊可与肾实质分离。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：纤维囊与肾表面关系"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:246",
+    "effectiveContentHash": "49a862fb4ba2fac0e1477244d3e3474afe8bb0199cb58b580403d282d37b0f97",
+    "level": 1,
+    "reason": "直接再认标准肾区体表标志；叩击痛没有增加定位步骤。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：第12肋与竖脊肌外缘夹角"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:251",
+    "effectiveContentHash": "39ebe5872861397136298fe4de4bdfffb657cf2e8a81b8a4847829702a9fd6f1",
+    "level": 1,
+    "reason": "直接定义肾盂，说明构成、所在及续接。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99页：肾盂由肾大盏汇成，出肾门后续输尿管"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:777",
+    "effectiveContentHash": "aaf3b3b153d868f71e17cdee34a35844fb7b9d21246f34dcc62be3a3405b114b",
+    "level": 2,
+    "reason": "按指定上下轴重建顺序并区别前后排列。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版第99页：肾蒂两轴排列"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:247",
+    "effectiveContentHash": "b84eb5e523d7c744d0c1a8955e32964250739fd5a24fa9966fad4873ceecbd38",
+    "level": 2,
+    "reason": "区分共同固定因素与虚构的独立悬吊系膜。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100–101页：肾固定因素与被膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:245",
+    "effectiveContentHash": "284584c5fe21a50265d7d64d617507d30b5651030d765a26f6908237d5fbafb1",
+    "level": 2,
+    "reason": "按连续流向把集尿结构和下游通路串联；不用推断病变或阻塞。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版第99、101–103页：肾盏、肾盂至尿道"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:546",
+    "effectiveContentHash": "c28eb125e1bbdd15f18bcaaa4e792b1d72e43df8cce884d35be10251e82a3bd3",
+    "level": 2,
+    "reason": "沿实质分区及尿液流向说明连续结构；没有病例或需推断的机制。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99页：肾柱、肾锥体、乳头、肾盏与肾窦"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:543",
+    "effectiveContentHash": "7f3e01f55e2091c6b85ea8c8af71631a84a7b2d1452685625ac43661a6450110",
+    "level": 1,
+    "reason": "分别按两条直接形态定义再认膀胱颈与膀胱底，文字键 D/C。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第102页：膀胱分部与朝向"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:253",
+    "effectiveContentHash": "ae93a87682e384c475e6787ff07cd551b116fe070419da30d563d5d43227f418",
+    "level": 1,
+    "reason": "直接再认右肾前面上部与肝右叶的固定毗邻。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：右肾前面毗邻"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:252",
+    "effectiveContentHash": "4301be008c6dc002c74cca6f7ab21213fac1dc83bc51911e2d48a855607aa486",
+    "level": 1,
+    "reason": "按参考答案直接给出输尿管的起止、三部及三狭窄，无临床推导要求。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版第101–102页：输尿管定义、分部与狭窄"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:778",
+    "effectiveContentHash": "5036ed31b592c7476d114c9d63769bd697e39e52a217a09a82db42aaae3dfc9e",
+    "level": 1,
+    "reason": "直接填入版次指定的体表椎体高度。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：教材记肾门约平第1腰椎体"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:258",
+    "effectiveContentHash": "db627c4a425bc0770901726c701fa6a885217413303ca773e8a1d4b5f5b9c4d6",
+    "level": 2,
+    "reason": "辨别前后筋膜层按方向的融合、分离、跨行和最内被膜。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第101页：肾筋膜各缘与层间关系"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:545",
+    "effectiveContentHash": "83bf45dad9984560fad0e509e6b94090f0a761a163becf6ad090129f6dbde9e0",
+    "level": 1,
+    "reason": "分别回忆外形与一般位置的教材要点，无需图示或因果推导。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99–100页：肾外形、肾门和腹膜后位置"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:547",
+    "effectiveContentHash": "9c54a4e54998c6d2c548b6250df78c9ca4fb3c168169749d30203e4b79adf436",
+    "level": 2,
+    "reason": "沿形态和位置分项比较男女尿道，并区分其功能。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第103、109页：尿道形态、开口和分部"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:565",
+    "effectiveContentHash": "2563105350e8b327fdbf258aefa11612642d7086de4e8c5f98586a33109208db",
+    "level": 2,
+    "reason": "用教材中两个固定的临床例子辨析涉及的被膜；并非实际操作或新病例，文字键 B/A。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：纤维囊修补与脂肪囊封闭的例示"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:254",
+    "effectiveContentHash": "ec636d5367a2ac7e6ff2a1032b833149ba655baf6871e86d89aca0d5fd785c67",
+    "level": 1,
+    "reason": "直接再认成年女性尿道长度范围。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第103页：女性尿道长约3～5 cm"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:544",
+    "effectiveContentHash": "905036c0c2463fa758639b2db470d558f9debf1f1dcf803f4c9781fdde5fbfc9",
+    "level": 1,
+    "reason": "直接回忆肾窦的定义及主要内容物。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99页：由肾门深入肾内的腔隙"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:935",
+    "effectiveContentHash": "1cf27324987928cf934a37306d9f414ddf2af692fda55f1e7ecce78fa7ad402c",
+    "level": 1,
+    "reason": "直接填入已学的标准三层清单及内外顺序。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：三层肾被膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:776",
+    "effectiveContentHash": "b5f0e55dca6767dea26b100e16ab429025450a8ec2cda0887657b0de708b4fb4",
+    "level": 2,
+    "reason": "在同一肋骨高度下分辨左右肾后面所跨部位；题目直接考教材的侧别对应。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：左侧第12肋过后面中部、右侧过后面上部"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:844",
+    "effectiveContentHash": "af34a06984a27f289302f7057265bfbdc7a22cdb126cbc44087f8eaf15b400fb",
+    "level": 2,
+    "reason": "按输尿管行程将分部边界、同位置狭窄和共同临床意义一一对照，没有新病例要求。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第102页：分段边界、三处狭窄与结石易滞留"
+  }
+]

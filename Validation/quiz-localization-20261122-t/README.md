@@ -1,0 +1,7 @@
+# Round T staged multilingual questions
+
+Staging only. Native public Store re-read against signed corrections, original sixth edition ISBN 9787524700302, and actual visible public rows. Six IDs: 66,69,213,217,228,237. Q213 raw answer E is superseded by signed effective D, verified from p76; preserved released effective options and key, not raw. Q66/Q69 require the full multi-answer arrays (ACDE and ADE); omit-one, add-false and scalar-only must all fail. The Q228 lung-base source is also verified directly on p94 as a supplementary paragraph, not claimed as an extra shipped runtime locator.
+
+219 held: stem says anterior to the right sagittal groove, but the intended gallbladder lies in the anterior part of that groove (specifically the gallbladder fossa). A scope change requires separate source repair; no silent translation correction. Others remain held: 190/206/240/256/270/285. 224 remains a close counterpart of R226.
+
+Potential U, visible only and not admitted: 53 (anterior leg fascial compartment, must check diagram p39 and all deep fibular nerve anchors), 201 (inferior pharyngeal extent; validate wall discontinuity and all directional content), 222 (scope how book classifies extra-pulmonary airway and pulmonary composition, no clinical interpretation), 215 (third constriction differs from R199/T213, assess exercise redundancy; textbook’s approximate 40cm from central incisors). Recheck actual visibility, options, and exact source before any translation.

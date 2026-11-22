@@ -1,0 +1,86 @@
+{
+  "271": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quels énoncés sur le duodénum sont exacts ?",
+    "options": [
+      "Il mesure environ 25 cm",
+      "Il forme un C autour de la tête du pancréas",
+      "Il se divise en quatre parties : supérieure, descendante, horizontale et ascendante",
+      "Le segment de la partie supérieure situé près du pylore est appelé bulbe duodénal",
+      "Sur toute sa longueur, il est relié à la paroi abdominale postérieure par un mésentère"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 78 et 85 de l’édition électronique, ISBN 9787524700302) : Le duodénum mesure environ 25 cm, forme un C autour de la tête du pancréas et comporte quatre parties. Le bulbe est le segment de la partie supérieure proche du pylore. Le manuel classe les parties descendante et horizontale comme extrapéritonéales : le duodénum n’a donc pas de mésentère sur toute sa longueur.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/1.html"
+    ]
+  },
+  "272": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures communiquent directement avec le cæcum ?",
+    "options": [
+      "Jéjunum",
+      "Iléon",
+      "Appendice vermiforme",
+      "Côlon ascendant",
+      "Côlon descendant"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 80 de l’édition électronique, ISBN 9787524700302) : L’iléon débouche dans le cæcum par l’orifice iléocæcal, l’appendice vermiforme s’ouvre dans le cæcum et celui-ci se prolonge directement par le côlon ascendant. Ni le jéjunum ni le côlon descendant ne communiquent directement avec le cæcum.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/1.html"
+    ]
+  },
+  "276": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles couches composent généralement la paroi du tube digestif ?",
+    "options": [
+      "Muqueuse",
+      "Plis de la muqueuse",
+      "Sous-muqueuse",
+      "Musculeuse",
+      "Tunique externe"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 70 de l’édition électronique, ISBN 9787524700302) : De l’intérieur vers l’extérieur, on distingue la muqueuse, la sous-muqueuse, la musculeuse et la tunique externe, qui correspond à une séreuse ou à une adventice selon la région. Les plis de la muqueuse ne forment pas une couche à part.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/1.html"
+    ]
+  },
+  "278": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures sont comptées comme des parties distinctes du gros intestin ?",
+    "options": [
+      "Côlon",
+      "Cæcum",
+      "Appendice vermiforme",
+      "Rectum",
+      "Canal anal"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 79 de l’édition électronique, ISBN 9787524700302) : Dans cette édition, le gros intestin est divisé en cinq parties distinctes : le cæcum, l’appendice vermiforme, le côlon, le rectum et le canal anal. Les cinq propositions sont donc exactes.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/1.html"
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:2",
+    "effectiveContentHash": "d21a868a8544e6a543e908a5cec4ad99e5549e94b286c697a691f4b38a908fcb",
+    "level": 1,
+    "reason": "直接根据角膜占眼球纤维膜前1/6、后部为巩膜识别E。",
+    "confidence": "high",
+    "basis": "解剖第六版眼球纤维膜；其余各项亦与原文一致。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:3",
+    "effectiveContentHash": "962af990702eb8a71917d7aa09c3d901eefc1e063f5d65dc6a085b92c4f3c076",
+    "level": 2,
+    "reason": "区分外淋巴中的前庭阶、鼓阶相通和内外淋巴并不经蜗孔相通。",
+    "confidence": "high",
+    "basis": "解剖第六版内耳骨迷路、耳蜗和膜迷路。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:4",
+    "effectiveContentHash": "9ad2bf6d967ca666f33572ec62b3250416cc408310389780de45857bd53d6978",
+    "level": 1,
+    "reason": "直接回忆晶状体混浊是白内障。",
+    "confidence": "high",
+    "basis": "解剖第六版晶状体；解析补充近视远视不影响A独立成立。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:5",
+    "effectiveContentHash": "f8e0e3794627f0b4c10dba3fce3a5e45aa3f3d21cb56d36e277c456e8a487578",
+    "level": 1,
+    "reason": "直接认出听觉感受器是螺旋器，而非容纳它的耳蜗或传导的蜗神经。",
+    "confidence": "high",
+    "basis": "解剖第六版膜迷路蜗管与螺旋器。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:6",
+    "effectiveContentHash": "f5b2b71c88f0d658447d54a7ad3a88d88fafe5fe1f6d2bd66b92dfb4d8871b8a",
+    "level": 2,
+    "reason": "按眼球壁层次辨认虹膜属血管膜，区别纤维膜、视网膜及眼副器。",
+    "confidence": "high",
+    "basis": "解剖第六版眼球壁、结膜。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:7",
+    "effectiveContentHash": "602371847b7e9ceac5f4d4532b50c09dc4916e1301a5b107991518651256d7be",
+    "level": 1,
+    "reason": "直接回忆眼球纤维膜的固定组成是角膜、巩膜。",
+    "confidence": "high",
+    "basis": "解剖第六版眼球纤维膜。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:8",
+    "effectiveContentHash": "8acb47fadf765c533ba330599312b14d34ff6765a4b682eac488559eb7c7f42f",
+    "level": 1,
+    "reason": "标准原文方向直接配对上斜肌和外下方。",
+    "confidence": "high",
+    "basis": "解剖第六版运动眼球的肌。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:9",
+    "effectiveContentHash": "70a4795f0105fc7d2403bc93c35f216591e18a55aee9156fb29d7f36508c8378",
+    "level": 1,
+    "reason": "呈现的就是近视定义中的焦点位置，无需病例推导。",
+    "confidence": "high",
+    "basis": "解剖第六版晶状体与常见屈光异常。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:11",
+    "effectiveContentHash": "08e7f1226f291a1565508a645c517532a30d40291455eea2cd9423b85ac42a78",
+    "level": 2,
+    "reason": "识别两囊斑及壶腹嵴都接收位觉，排除听觉感受器与窗等非感受结构。",
+    "confidence": "high",
+    "basis": "解剖第六版膜迷路椭圆囊、球囊、膜半规管。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:12",
+    "effectiveContentHash": "1696521b1393689b3656c31721ce8895481773255e87de967556cf3b50dd9c32",
+    "level": 1,
+    "reason": "直接回忆房水产生部位睫状体。",
+    "confidence": "high",
+    "basis": "解剖第六版房水生成及循环。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:14",
+    "effectiveContentHash": "f22e89299c6b7842237f9e1874f45937a60be0723fb690d547d1f322733fe431",
+    "level": 2,
+    "reason": "按熟悉的近物调节关系辨清肌收缩、小带放松与晶状体变凸。",
+    "confidence": "high",
+    "basis": "解剖第六版晶状体的屈光调节。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:15",
+    "effectiveContentHash": "a8ca4bd98d6ac797e528eba380ac73cc1f127adeb03b318fb8ed56ccdff7bc3e",
+    "level": 1,
+    "reason": "直接识别已学的四屈光介质顺序，不需根据新条件改变光路。",
+    "confidence": "high",
+    "basis": "解剖第六版角膜、眼球内容物与屈光作用。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:175",
+    "effectiveContentHash": "95abf70bd50b397b10d402d2ee1926dbb569a5745a0aa4a784a8a491585f7ce7",
+    "level": 2,
+    "reason": "区分前庭作为骨性空间与其内的膜性囊、蜗管及连合结构。",
+    "confidence": "high",
+    "basis": "解剖第六版骨迷路与膜迷路。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:178",
+    "effectiveContentHash": "8d254d4119bfe60439f00dfe9dbf328b8443b8d3e79695471bfe6b5a7438945e",
+    "level": 1,
+    "reason": "直接回忆听小骨经典外到内次序。",
+    "confidence": "high",
+    "basis": "解剖第六版鼓室听小骨。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:486",
+    "effectiveContentHash": "3649b0fd16b623fe3aa2b5a903430caab1e265567527f6193d834df0f26e9e50",
+    "level": 1,
+    "reason": "内湿的定义即脾运化水液障碍，直接选脾。",
+    "confidence": "high",
+    "basis": "中基病机之湿浊内生“脾虚生湿”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:487",
+    "effectiveContentHash": "b22c92983337e80a8965647cc2f9181994a50cfec75f6ca98c031fb7a0ee4e64",
+    "level": 1,
+    "reason": "直接把原文经典语句与其等义术语“真实假虚”相匹配。",
+    "confidence": "high",
+    "basis": "中基病机真实假虚条直接并列两名称。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:491",
+    "effectiveContentHash": "25865a2a903f733adadff778cb73dcbd0b371126c46741d1dbfc8d3088b8404c",
+    "level": 2,
+    "reason": "辨认五心烦热、骨蒸潮热、盗汗等教材列举的同一虚热组，非逐项取舍独立病机。",
+    "confidence": "medium",
+    "basis": "中基阴偏衰列本题几乎全部症状，按题设传统理论分类。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:527",
+    "effectiveContentHash": "5639260f59db25b9fb2a159dcd350738454d06b14f93d832ec0f8c76105be144",
+    "level": 1,
+    "reason": "直接识别传统教材中的“女子以血为本”。",
+    "confidence": "high",
+    "basis": "中基第76、193页相应妇人生理和体质表述；只指教材理论概括。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:534",
+    "effectiveContentHash": "7217e5f184719428696189b781e7ac34bb45cda27b62f8b16421c55efc30f173",
+    "level": 1,
+    "reason": "五心烦热是教材原列的阴偏衰表现，作为直接记忆即可选E。",
+    "confidence": "high",
+    "basis": "中基阴阳失调之阴偏衰；其余为偏寒、功能衰减的对照。"
+  }
+]

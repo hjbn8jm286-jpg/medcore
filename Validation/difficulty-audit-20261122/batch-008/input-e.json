@@ -1,0 +1,418 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:439",
+    "effectiveContentHash": "fa5492854f405a1945e5a906b066842a81cb3488af5d68ff0305742ebf33fef5",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "“用寒远寒”的后一“寒”指寒凉时令，属于因时制宜。第192页为原则，第193页为直接表述。",
+    "kind": "单选",
+    "knowledge": "第三节 治则",
+    "localID": 439,
+    "medicallyReviewed": false,
+    "options": [
+      "扶正祛邪",
+      "因地制宜",
+      "因人制宜",
+      "因时制宜",
+      "反治法"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "用寒远寒属于（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第116页（习题册），原第7题；本版电子教材第192、193页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:459",
+    "effectiveContentHash": "f6f4f57146e7627fa6f8b396ea6e1708f82ca65f9118c64a378c34b69cd41eb0",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "形体锻炼对应气机、血脉与肌肉筋骨，原解析亦纳脏腑功能；保精护肾是另一养生原则，不是本列锻炼作用。",
+    "kind": "多选",
+    "knowledge": "第二节 治未病",
+    "localID": 459,
+    "medicallyReviewed": false,
+    "options": [
+      "促进血脉流通",
+      "强壮肌肉筋骨",
+      "促使脏腑功能旺盛",
+      "调畅人体气机",
+      "保精以护肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "形体锻炼可（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第121页（习题册），原第8题；本版电子教材第181页·第二节 治未病。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:513",
+    "effectiveContentHash": "ef9f625b57373ac1582f9999416f513f524855fc92602e2370ebeaa5504c9a38",
+    "subject": "中医基础理论",
+    "answer": -1,
+    "answerText": "疾病发生后，早期诊断、早期治疗，见微知著，防微杜渐，以防止疾病发展及传变。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "需说明已经发病及防发展传变。",
+    "kind": "名词解释",
+    "knowledge": "第二节 治未病",
+    "localID": 513,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "既病防变",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第50题（习题书第136页）；教材ISBN 9787524703235 本版电子正文第182页 · 第二节 治未病",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:440",
+    "effectiveContentHash": "cd510c4cf38be9c138362fdb44dcc5c13574d65b531a112cff935c1de3ef79e6",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "脾气虚是本，胀满是假实表象，正合以补开塞。",
+    "kind": "单选",
+    "knowledge": "第三节 治则",
+    "localID": 440,
+    "medicallyReviewed": false,
+    "options": [
+      "通因通用",
+      "寒因寒用",
+      "热因热用",
+      "塞因塞用",
+      "寒者热之"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "脾虚运化无力所引起的腹部胀满，宜选用的治法是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第116页（习题册），原第8题；本版电子教材第184、185页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:460",
+    "effectiveContentHash": "b1f74998417a5b0996fb1dde0a463dff91a7f442e7d85915ff4c0a2866e38cd5",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "阴阳互损和一方虚损均归不足；阳盛格阴属于真假寒热的反治，不归此列。",
+    "kind": "多选",
+    "knowledge": "第三节 治则",
+    "localID": 460,
+    "medicallyReviewed": false,
+    "options": [
+      "阳损及阴",
+      "阴损及阳",
+      "阴虚",
+      "阳虚",
+      "阳盛格阴"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列属于补其不足治疗的有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第121页（习题册），原第10题；本版电子教材第188页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:561",
+    "effectiveContentHash": "194202ae926761cca228bb01050bd9be060e4e78387222ae661d483b88bd1c3c",
+    "subject": "中医基础理论",
+    "answer": -1,
+    "answerText": "用性质与证候性质相反的方药施治的治则。",
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "抓住证候性质和相反，另与顺从假象的反治区分。 教材依据：第184页，正治。",
+    "kind": "名词解释",
+    "knowledge": "第三节 治则",
+    "localID": 561,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "正治",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第50题（习题册第145页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第184页：正治",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:441",
+    "effectiveContentHash": "6c9bc0ca405fed536d3f26e8bf5c25081fe0c8d5341b35e32b030dfbd067f145",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "在反治小节以瘀阻所致崩漏举例说明通因通用；只作教材分类，不引申为出血处置建议。",
+    "kind": "单选",
+    "knowledge": "第三节 治则",
+    "localID": 441,
+    "medicallyReviewed": false,
+    "options": [
+      "塞因塞用",
+      "通因通用",
+      "补气摄血",
+      "清热凉血",
+      "热者寒之"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "瘀血引起的崩漏，治疗宜选用的治法是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第116、117页（习题册），原第9题；本版电子教材第185、187页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:461",
+    "effectiveContentHash": "cf1415cfe08fa5e4c55762bfa1cc0824f68d075f019a014ad182dca524278f0d",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "阴中求阳与阳中求阴为互济，需与互制及真正双补分开。",
+    "kind": "多选",
+    "knowledge": "第三节 治则",
+    "localID": 461,
+    "medicallyReviewed": false,
+    "options": [
+      "阳病治阴",
+      "阴病治阳",
+      "阴中求阳",
+      "阴阳并补",
+      "阳中求阴"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "阴阳互济的调补阴阳方法，包括（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第122页（习题册），原第12题；本版电子教材第188页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:442",
+    "effectiveContentHash": "e0d35c8a33860020df3aded133db42275b9a32ce94326c323d0961c5f3732fd0",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "温热性质顺从假热而针对真寒，故D。",
+    "kind": "单选",
+    "knowledge": "第三节 治则",
+    "localID": 442,
+    "medicallyReviewed": false,
+    "options": [
+      "热证",
+      "寒证",
+      "真热假寒证",
+      "真寒假热证",
+      "寒热错杂证"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "热因热用，系指采用温热性质的药物来治疗（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第117页（习题册），原第10题；本版电子教材第184页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:462",
+    "effectiveContentHash": "4496b81d432668733a83f81cdd5d99ef3762e7306421bd3068fcbfd247ff0b40",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "阳虚不能制阴时扶阳抑阴，代表表述为“益火之源，以消阴翳”；阴虚不能制阳时滋阴抑阳，代表表述为“壮水之主，以制阳光”。阴阳双补及阴阳互济均另列。",
+    "kind": "多选",
+    "knowledge": "第三节 治则",
+    "localID": 462,
+    "medicallyReviewed": false,
+    "options": [
+      "益火之源，以消阴翳",
+      "壮水之主，以制阳光",
+      "阴阳两虚而阴阳并补",
+      "从阴阳互根出发采用阴中求阳",
+      "阴阳双补"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "阴阳互制的调补阴阳方法，包括（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第122页（习题册），原第13题；本版电子教材第188页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:443",
+    "effectiveContentHash": "2f6c167b1eb95cc7ae0be990e808b38e124d26c208d777082c4211568666c65b",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "C属于因时制宜话语，其他各项均与真热假寒的反治关系一致。",
+    "kind": "单选",
+    "knowledge": "第三节 治则",
+    "localID": 443,
+    "medicallyReviewed": false,
+    "options": [
+      "用寒性药物治疗真热假寒之证",
+      "用寒性药物治疗阳盛格阴所致的病证",
+      "用寒凉药应尽量避免在寒冷季节使用",
+      "所采用方药的性质顺从疾病的假象",
+      "实质上仍是逆其证候真象性质而治的治法"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "对寒因寒用的表述，下列哪项是错误的（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第117页（习题册），原第11题；本版电子教材第184、193页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:463",
+    "effectiveContentHash": "5046527f5e2e5cb8053a84728a4d3285cc66d2bd062a1f622bed0d3d12c01963",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "病机为阳盛格阴、证候为真热假寒，热厥是本版举例。",
+    "kind": "多选",
+    "knowledge": "第三节 治则",
+    "localID": 463,
+    "medicallyReviewed": false,
+    "options": [
+      "阳盛格阴",
+      "真寒假热",
+      "真热假寒",
+      "热厥证",
+      "阴盛格阳"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "寒因寒用的治法适用于（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第122页（习题册），原第14题；本版电子教材第184页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:444",
+    "effectiveContentHash": "94e31a58d5ad4ba7a5cbff9e3d4ddf3ee353e878890cd06f4eecd60c8423fb51",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "顺从某些外在假象，但仍针对本质，不是针对所有现象。",
+    "kind": "单选",
+    "knowledge": "第三节 治则",
+    "localID": 444,
+    "medicallyReviewed": false,
+    "options": [
+      "顺从疾病的病因而治",
+      "逆着疾病的假象而治",
+      "逆其疾病的现象而治",
+      "顺从疾病的假象而治",
+      "顺从疾病的病机而治"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "反治法是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第117页（习题册），原第12题；本版电子教材第184页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:464",
+    "effectiveContentHash": "33896f2ec9fc57543f72032443ef0d8f99b6a495dfc8221eaec1e731d9e43d0c",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "限实邪内阻出现通泄：食积泄泻、瘀血出血、湿热尿频；虚性泄泻和肾气不固不符合。",
+    "kind": "多选",
+    "knowledge": "第三节 治则",
+    "localID": 464,
+    "medicallyReviewed": false,
+    "options": [
+      "脾虚腹泻",
+      "食积腹泻",
+      "肾气不固所致的小便频数",
+      "瘀血引起的出血",
+      "膀胱湿热所致的尿频、尿急"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "通因通用的治法适用于（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第122页（习题册），原第15题；本版电子教材第185页·第三节 治则。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:445",
+    "effectiveContentHash": "ba23aa0f98b2553c4f8290bb8dc0d2086609b93a5d15cc776e178eb901c00029",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第九章 养生与防治原则",
+    "developmentOnly": false,
+    "explanation": "发汗在本题分类中属祛邪，滋阴、养血、益气、扶阳在此属扶正。",
+    "kind": "单选",
+    "knowledge": "第三节 治则",
+    "localID": 445,
+    "medicallyReviewed": false,
+    "options": [
+      "发汗",
+      "滋阴",
+      "养血",
+      "益气",
+      "扶阳"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列不属于扶正治则指导下确定的治法（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第117、118页（习题册），原第14题；本版电子教材第186页·第三节 治则。",
+    "textbook": "中医基础理论"
+  }
+]

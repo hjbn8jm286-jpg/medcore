@@ -1,0 +1,43 @@
+{
+  "batch": "T",
+  "stageOnly": true,
+  "candidate": "ReviewedQuizLocalizations.candidate.json",
+  "sha256": "b43f7738b916cf46392677556306f735905d5708ab9c44e7eefd4601cf58bbc6",
+  "baseSSHA256": "4468f1c42d1d0841cf94a7b21c2caa44b521cf9e60716489e12b473be0c13615",
+  "unchangedSItems": 766,
+  "newItems": 60,
+  "totalItems": 826,
+  "questionIDs": [
+    66,
+    69,
+    213,
+    217,
+    228,
+    237
+  ],
+  "exactNativeLocators": 15,
+  "supplementalExactParagraphs": 1,
+  "cumulativeTestRows": 791,
+  "cumulativeExactFieldLookups": 5505,
+  "tNegativeChecks": 540,
+  "tMovedOptionsChecks": 60,
+  "qaLogSHA256": "c4e4ac64344e11ccd2780436df4b3e594ae9ad95021af6bc7a7e54d461c61a18",
+  "inputSHA256": {
+    "native-locators.json": "2e981ce0aa27bab7a77f0c76a88fecb4f6c72c9efd6e26dae7bb6fdf4eaff859",
+    "native-rows.json": "f16c44cecd67f951f56203e4c6791d6dc9174d4c0842d8c8371f58caafe14e7d",
+    "native-rows.lock.json": "e96c3f2e7e627c6b1fe2236955bb1d9774224995fffdbed62a7ab24c29a0d395",
+    "raw-vs-effective-batch.json": "2527e82da0cc4373a107caedb1515c929810b7fdb1265741be3ad6a2a0473734",
+    "reviewed-ar.json": "6c057da02b88c793942df3eb9adc25c9afedcf8ae00a40878f37f2f30939a2bf",
+    "reviewed-de.json": "efc7d5fa0b266e0a7385c0bd006c8dd18bfc23eb65c63ea4cc56d53a96cefa49",
+    "reviewed-en.json": "9163687f129eadcb2b2a38517eda180e1e968095c2605a05bb3b933fafcf9d14",
+    "reviewed-es.json": "f8bffec2fa926b338484ca75699f45b23b71a48533380677af443ea93cba5a6d",
+    "reviewed-fr.json": "b94290cd5ea3009796f2cca99c7d18529273c9fb6cb7a1f85fa0ecd08fcb76c8",
+    "reviewed-ja.json": "cd479b2facfdabfdcfb0802285445223e20d291c687901fb021f0d9c597ae4d8",
+    "reviewed-ko.json": "558a531430513ab795395a557ed91890240607575468839a5bdbaeecaa7c1607",
+    "reviewed-pt.json": "45ad7ac05d30bf18c2ed5bb2dd76b3c856761672bc0ac927d8b297d5504a6f35",
+    "reviewed-ru.json": "c85c05535713694b7b6d494131c43fd06a107bca832212833dd631424f1d814d",
+    "reviewed-zh-Hant.json": "a6adb9e1bad94121d41fb72aa09d70c11fbc4586ca7b9cf94905c968664b0965",
+    "source-fixture.json": "1308148d40ffcf2e3e8306bbef7f23ce9a3c48ade0b517ae072481bf1da7e9a9",
+    "source-review.json": "6f0e2d8668d26825b4eaf43c112ee29d5e029cd690d0baac730c190872b591a6"
+  }
+}

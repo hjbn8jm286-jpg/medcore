@@ -1,0 +1,82 @@
+{
+  "258": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de las siguientes estructuras es la gónada masculina?",
+    "options": [
+      "Próstata",
+      "Glándula bulbouretral",
+      "Testículo",
+      "Vesícula seminal",
+      "Epidídimo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 104): El testículo produce espermatozoides y secreta hormonas sexuales masculinas. La próstata, las glándulas bulbouretrales y las vesículas seminales son glándulas accesorias; el epidídimo forma parte de las vías espermáticas.",
+    "references": [
+      "https://uapa.bunam.unam.mx/u/ciencias/sistema_reproductor_masculino/",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructurasUT4-2020-0.pdf"
+    ],
+    "answer": 2
+  },
+  "262": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde desemboca el conducto eyaculador?",
+    "options": [
+      "Uretra prostática",
+      "Vesícula seminal",
+      "Uretra membranosa",
+      "Uretra esponjosa",
+      "Base de la vejiga urinaria"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 106): El conducto eyaculador se forma por la unión del extremo de la ampolla del conducto deferente con el conducto de la vesícula seminal. Atraviesa la próstata y desemboca en la uretra prostática.",
+    "references": [
+      "https://uapa.bunam.unam.mx/u/ciencias/sistema_reproductor_masculino/",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructurasUT4-2020-0.pdf"
+    ],
+    "answer": 0
+  },
+  "263": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el cordón espermático es correcta?",
+    "options": [
+      "Se origina en la cola del epidídimo",
+      "Atraviesa el conducto inguinal",
+      "Contiene el conducto eyaculador",
+      "Su extremo superior se une a la base de la vejiga urinaria",
+      "Se divide en cuatro porciones a lo largo de su trayecto"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 45 y 106): El cordón espermático se extiende entre el polo superior del testículo y el anillo inguinal profundo y atraviesa el conducto inguinal. Contiene el conducto deferente, no el eyaculador. El conducto deferente se origina en la cola del epidídimo y el manual lo divide en cuatro porciones.",
+    "references": [
+      "https://uapa.bunam.unam.mx/u/ciencias/sistema_reproductor_masculino/",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructurasUT4-2020-0.pdf",
+      "https://saluddigital.facmed.unam.mx/microscopio/imagen_35.php"
+    ],
+    "answer": 1
+  },
+  "268": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál es la posición habitual del útero en la mujer adulta cuando la vejiga urinaria está vacía?",
+    "options": [
+      "Posición vertical",
+      "En anteversión y retroflexión",
+      "En anteversión y anteflexión",
+      "En retroversión y anteflexión",
+      "En retroversión y retroflexión"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 112): El manual describe como habitual, con la vejiga vacía, la posición en anteversión y anteflexión. La anteversión es la inclinación del útero hacia delante con respecto a la vagina; la anteflexión es la flexión del cuerpo uterino hacia delante con respecto al cuello uterino. El grado de llenado de la vejiga y del recto puede modificar la posición uterina.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2019/abril/0787478/0787478.pdf"
+    ],
+    "answer": 2
+  },
+  "269": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de las siguientes estructuras no pertenece a los genitales internos masculinos?",
+    "options": [
+      "Pene",
+      "Próstata",
+      "Testículo",
+      "Epidídimo",
+      "Conducto deferente"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 104): El manual clasifica el pene y el escroto como genitales externos masculinos. La próstata es una glándula accesoria, el testículo es la gónada, y el epidídimo y el conducto deferente forman parte de las vías espermáticas.",
+    "references": [
+      "https://uapa.bunam.unam.mx/u/ciencias/sistema_reproductor_masculino/",
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructurasUT4-2020-0.pdf"
+    ],
+    "answer": 0
+  }
+}

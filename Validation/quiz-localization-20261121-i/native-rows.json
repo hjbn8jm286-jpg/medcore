@@ -1,0 +1,127 @@
+[
+  {
+    "kind": "单选",
+    "options": [
+      "前列腺",
+      "尿道球腺",
+      "睾丸",
+      "精囊",
+      "附睾"
+    ],
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第五章 生殖系统",
+    "developmentOnly": true,
+    "prompt": "男性生殖腺为( )",
+    "medicallyReviewed": true,
+    "answer": 2,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "localID": 258,
+    "explanation": "睾丸是男性生殖腺，前列腺等是附属腺。",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 69",
+    "difficulty": 2,
+    "knowledge": "男性生殖腺"
+  },
+  {
+    "medicallyReviewed": true,
+    "chapter": "第五章 生殖系统",
+    "answerIndices": [
+      0
+    ],
+    "prompt": "射精管开口于( )",
+    "kind": "单选",
+    "developmentOnly": true,
+    "explanation": "射精管由输精管壶腹末端、精囊排泄管汇成，经前列腺开口于尿道前列腺部。",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 73",
+    "localID": 262,
+    "knowledge": "射精管",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "尿道前列腺部",
+      "精囊腺",
+      "尿道膜部",
+      "尿道海绵体部",
+      "膀胱底部"
+    ],
+    "difficulty": 3,
+    "answer": 0,
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "medicallyReviewed": true,
+    "chapter": "第五章 生殖系统",
+    "answerIndices": [
+      1
+    ],
+    "prompt": "下列关于精索的描述,正确的是( )",
+    "kind": "单选",
+    "developmentOnly": true,
+    "explanation": "精索连于睾丸上端与腹股沟管腹环，包含输精管等；非由附睾尾起始（输精管由附睾尾续）。",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 74",
+    "localID": 263,
+    "knowledge": "精索",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "options": [
+      "起于附睾尾",
+      "穿过腹股沟管",
+      "内有射精管",
+      "上端连于膀胱底",
+      "全长可分为四部分"
+    ],
+    "difficulty": 3,
+    "answer": 1,
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "medicallyReviewed": true,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "answer": 2,
+    "localID": 268,
+    "knowledge": "子宫",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "chapter": "第五章 生殖系统",
+    "difficulty": 2,
+    "developmentOnly": true,
+    "explanation": "成年女性膀胱空虚时，子宫通常呈前倾前屈位；膀胱与直肠充盈可影响子宫的位置。",
+    "kind": "单选",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 79",
+    "answerIndices": [
+      2
+    ],
+    "prompt": "成年女性膀胱空虚时，子宫的正常位置通常是？",
+    "options": [
+      "直位",
+      "前倾后屈位",
+      "前倾前屈位",
+      "后倾前屈位",
+      "后倾后屈位"
+    ]
+  },
+  {
+    "medicallyReviewed": true,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "answer": 0,
+    "localID": 269,
+    "knowledge": "男性内生殖器",
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "chapter": "第五章 生殖系统",
+    "difficulty": 2,
+    "developmentOnly": true,
+    "explanation": "阴茎是男性外生殖器；其余选项目标属于内生殖器。",
+    "kind": "单选",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 80",
+    "answerIndices": [
+      0
+    ],
+    "prompt": "不属男性内生殖器的器官是( )",
+    "options": [
+      "阴茎",
+      "前列腺",
+      "睾丸",
+      "附睾",
+      "输精管"
+    ]
+  }
+]

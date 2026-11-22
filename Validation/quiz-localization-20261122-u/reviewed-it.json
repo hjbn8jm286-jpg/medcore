@@ -1,0 +1,77 @@
+{
+  "53": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quali strutture si trovano nel compartimento anteriore della gamba?",
+    "options": [
+      "Muscolo tibiale anteriore",
+      "Muscolo estensore lungo dell’alluce",
+      "Muscolo estensore lungo delle dita del piede",
+      "Muscolo fibulare lungo",
+      "Nervo fibulare profondo"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 39, 53, 140 e 196 dell’edizione elettronica, ISBN 9787524700302): Il tibiale anteriore, l’estensore lungo dell’alluce e l’estensore lungo delle dita appartengono al compartimento anteriore. In questo compartimento il nervo fibulare profondo discende insieme all’arteria tibiale anteriore. Il muscolo fibulare lungo appartiene invece al compartimento laterale.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-speciale/anatomia-speciale-2019-20/arto-inferiore-4/at_download/file"
+    ]
+  },
+  "201": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale affermazione sulla faringe è errata?",
+    "options": [
+      "Si estende dalla base del cranio all’adito laringeo",
+      "La sua parete anteriore è incompleta",
+      "Si divide in rinofaringe, orofaringe e laringofaringe",
+      "Comunica con la trachea attraverso la laringe",
+      "È una via comune per l’aria e gli alimenti"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 75 dell’edizione elettronica, ISBN 9787524700302): La faringe va dalla base del cranio fino al livello del margine inferiore del corpo della sesta vertebra cervicale (C6), dove prosegue nell’esofago. L’adito laringeo è l’apertura che mette in comunicazione la laringofaringe con la cavità della laringe.",
+    "references": [
+      "https://iris.uniroma1.it/handle/11573/766811"
+    ]
+  },
+  "215": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, a quale distanza si trova il terzo restringimento dell’esofago?",
+    "options": [
+      "A 25 cm dagli incisivi centrali",
+      "A 40 cm dagli incisivi centrali",
+      "A 40 cm dall’istmo delle fauci",
+      "A 45 cm dagli incisivi centrali",
+      "A 45 cm dall’istmo delle fauci"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 76 dell’edizione elettronica, ISBN 9787524700302): Il terzo restringimento corrisponde al passaggio dell’esofago attraverso lo iato esofageo del diaframma, a livello del corpo della decima vertebra toracica (T10), a circa 40 cm dagli incisivi centrali.",
+    "references": [
+      "https://www.unife.it/medicina/fisioterapia/minisiti-fe/anatomia-umana-e-istologia/modulo-di-anatomia-umana/digerente-1/at_download/file"
+    ]
+  },
+  "222": {
+    "prompt": "Secondo la sesta edizione cinese del manuale, quale affermazione sull’apparato respiratorio è errata?",
+    "options": [
+      "L’apparato respiratorio comprende i polmoni e le vie aeree extrapolmonari",
+      "Il naso, la faringe e la laringe costituiscono le vie aeree superiori",
+      "La trachea e i bronchi di tutti gli ordini costituiscono le vie aeree inferiori",
+      "Le vie aeree extrapolmonari comprendono soltanto il naso, la faringe, la laringe e la trachea, non i bronchi principali",
+      "Tra le strutture dei polmoni vi sono i bronchi intrapolmonari di tutti gli ordini e gli alveoli polmonari"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Spiegazione integrativa basata sulla sesta edizione cinese del manuale (pag. 88 dell’edizione elettronica, ISBN 9787524700302): Nella classificazione del manuale, le vie aeree extrapolmonari comprendono il naso, la faringe, la laringe, la trachea e i bronchi principali. L’elenco che riporta solo le prime quattro strutture è quindi incompleto.",
+    "references": [
+      "https://www.research.unipd.it/retrieve/e14fb26f-d9b3-3de1-e053-1705fe0ac030/Tesi_Dottorato_Enrica_Fornaro.pdf"
+    ]
+  }
+}

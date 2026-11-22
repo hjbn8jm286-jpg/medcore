@@ -1,0 +1,114 @@
+{
+  "200": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo liegt die Gaumenmandel?",
+    "options": [
+      "Vor dem Gaumenzungenbogen",
+      "Im Recessus pharyngeus",
+      "Oberhalb des Torus tubarius",
+      "Hinter dem Gaumenrachenbogen",
+      "Zwischen Gaumenzungen- und Gaumenrachenbogen"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 75: Die Tonsillennische liegt zwischen Gaumenzungen- und Gaumenrachenbogen und enthält die Gaumenmandel.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/kopf/Mund10.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsPharynx08.html"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "204": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Die Schlundenge (Isthmus faucium) bildet die Grenze zwischen Mundhöhle und Pharynx. Welche Strukturen begrenzen sie?",
+    "options": [
+      "Gaumenzäpfchen, beide Gaumenzungenbögen und Gaumenrachenbogen",
+      "Gaumenzäpfchen, beide Gaumenzungenbögen und Zungenwurzel",
+      "Beide Gaumenrachenbögen, Gaumenzäpfchen und Zungenwurzel",
+      "Beide Gaumenzungenbögen, Gaumenrachenbogen und Zungenwurzel",
+      "Gaumensegel und Zungenwurzel"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 72: Die Schlundenge wird von Gaumenzäpfchen, rechtem und linkem Gaumenzungenbogen und Zungenwurzel begrenzt.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/kopf/Mund10.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "231": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: An welcher Stelle tritt Nasenbluten nach der Darstellung des Lehrbuchs häufig auf?",
+    "options": [
+      "Am Dach der Nasenhöhle",
+      "Im vorderen unteren Abschnitt der Nasenscheidewand",
+      "Im oberen Abschnitt der Nasenscheidewand",
+      "Im oberen Abschnitt der seitlichen Nasenhöhlenwand",
+      "Im unteren Abschnitt der seitlichen Nasenhöhlenwand"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 89: Der vordere untere Abschnitt der Nasenscheidewand ist reich an oberflächlich gelegenen Gefäßen. Diese Region nennt das Lehrbuch als häufige Blutungsstelle.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "233": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Bei welcher Nasennebenhöhle ist der Abfluss in aufrechter Haltung erschwert, weil ihre Öffnung oberhalb ihres Bodens liegt?",
+    "options": [
+      "Stirnhöhle",
+      "Keilbeinhöhle",
+      "Kieferhöhle",
+      "Vordere Siebbeinzellen",
+      "Hintere Siebbeinzellen"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 22: Die Öffnung der Kieferhöhle liegt im mittleren Nasengang und höher als der Höhlenboden. In aufrechter Haltung ist der Abfluss daher erschwert, aber nicht völlig unmöglich.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "235": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo ist die Kehlkopfhöhle am engsten?",
+    "options": [
+      "Kehlkopfeingang",
+      "Rima vestibuli",
+      "Rima glottidis",
+      "Kehlkopfvorhof",
+      "Infraglottische Höhle"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 92: Die Rima glottidis liegt zwischen den Stimmfalten und den zugehörigen Basen der beiden Stellknorpel. In der Darstellung dieser Auflage ist sie die engste Stelle der Kehlkopfhöhle.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx08.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "239": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussage über die Pleurahöhle ist falsch?",
+    "options": [
+      "Sie wird von Pleura parietalis und Pleura visceralis begrenzt",
+      "Sie ist ein geschlossener Spaltraum",
+      "Der Druck darin liegt unter dem Atmosphärendruck",
+      "Sie enthält die Lunge und eine kleine Menge seröser Flüssigkeit",
+      "Es gibt eine linke und eine rechte Pleurahöhle; sie stehen nicht miteinander in Verbindung"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 95: Pleura parietalis und Pleura visceralis begrenzen rechts und links je einen geschlossenen potenziellen Spaltraum. Darin herrscht normalerweise Unterdruck, und er enthält etwas seröse Flüssigkeit. Die Lunge liegt in der Brusthöhle, nicht im Pleuraspalt.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxLunge01.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

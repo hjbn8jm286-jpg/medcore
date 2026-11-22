@@ -1,0 +1,185 @@
+{
+  "pt": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, onde fica o bulbo duodenal?",
+    "options": [
+      "Parte ascendente do duodeno",
+      "Parte superior do duodeno",
+      "Parte inferior do duodeno",
+      "Parte descendente do duodeno",
+      "Parte horizontal do duodeno"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 78 da edição eletrônica, ISBN 9787524700302): O bulbo duodenal é o segmento da parte superior próximo ao piloro. Tem parede relativamente fina, luz mais ampla e mucosa lisa.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-digestorio/"
+    ]
+  },
+  "en": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, where is the duodenal bulb located?",
+    "options": [
+      "Ascending part of the duodenum",
+      "Superior part of the duodenum",
+      "Inferior part of the duodenum",
+      "Descending part of the duodenum",
+      "Horizontal part of the duodenum"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 78): The duodenal bulb is the segment of the superior part near the pylorus. It has a relatively thin wall, a wider lumen, and smooth mucosa.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/gastrointestinal_system/duodenum_tables.html",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "ru": {
+    "prompt": "Согласно 6-му изданию учебника «Анатомия человека»: Где расположена луковица двенадцатиперстной кишки?",
+    "options": [
+      "В восходящей части",
+      "В верхней части",
+      "В нижней части",
+      "В нисходящей части",
+      "В горизонтальной части"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Электронное издание, с. 78. Луковица — участок верхней части у привратника; её стенка тоньше, просвет шире, а слизистая оболочка гладкая.",
+    "references": [
+      "https://www.nsmu.ru/student/faculty/faculty/im/raspisanie/RP_Anatomia_SD.pdf"
+    ]
+  },
+  "zh-Hant": {
+    "prompt": "依邵水金《人體解剖學》第六版，十二指腸球位於何處？",
+    "options": [
+      "十二指腸升部",
+      "十二指腸上部",
+      "十二指腸下部",
+      "十二指腸降部",
+      "十二指腸水平部"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "電子教材第 78 頁：十二指腸上部靠近幽門的一段稱為十二指腸球，管壁較薄、管腔較寬，黏膜平滑。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/SMAIMA.html"
+    ]
+  },
+  "de": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo liegt der Bulbus duodeni?",
+    "options": [
+      "Aufsteigender Abschnitt des Duodenums",
+      "Oberer Abschnitt des Duodenums",
+      "Unterer Abschnitt des Duodenums",
+      "Absteigender Abschnitt des Duodenums",
+      "Horizontaler Abschnitt des Duodenums"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 78: Der pylorusnahe Teil der Pars superior heißt Bulbus duodeni. Er hat eine vergleichsweise dünne Wand, ein weiteres Lumen und eine glatte Schleimhaut.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/AbdomenOrgane11.html"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "ja": {
+    "prompt": "中国語原典『人体解剖学』第6版によると、十二指腸球部はどこにあるか。",
+    "options": [
+      "十二指腸上行部",
+      "十二指腸上部",
+      "十二指腸下部",
+      "十二指腸下行部",
+      "十二指腸水平部"
+    ],
+    "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版78頁、ISBN 9787524700302）：十二指腸上部のうち幽門に近い区間は、壁が薄く、内腔が広く、粘膜が平滑である。この区間を十二指腸球部と呼ぶ。",
+    "references": [
+      "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "ar": {
+    "prompt": "وفقًا للطبعة السادسة من كتاب «تشريح الإنسان» بالصينية، أين تقع بصلة الاثني عشر؟",
+    "options": [
+      "الجزء الصاعد من الاثني عشر",
+      "الجزء العلوي من الاثني عشر",
+      "الجزء السفلي من الاثني عشر",
+      "الجزء النازل من الاثني عشر",
+      "الجزء الأفقي من الاثني عشر"
+    ],
+    "explanation": "شرح وفق الطبعة السادسة الصينية، ص. 78: بصلة الاثني عشر هي القسم من جزئه العلوي القريب من البوّاب. جدارها أرق نسبيًا، وتجويفها أوسع، ومخاطيتها ملساء.",
+    "references": [
+      "https://manara.edu.sy/downloads/files/1736864499_8.pdf",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "es": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde se encuentra el bulbo duodenal?",
+    "options": [
+      "Porción ascendente del duodeno",
+      "Porción superior del duodeno",
+      "Porción inferior del duodeno",
+      "Porción descendente del duodeno",
+      "Porción horizontal del duodeno"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 78): El bulbo duodenal es el segmento de la porción superior próximo al píloro. Tiene una pared relativamente delgada, una luz más amplia y una mucosa lisa.",
+    "references": [
+      "https://www.zaragoza.unam.mx/wp-content/2022/Licenciaturas/Medico_Cirujano/Manuales/Manual_Histologia_Tomo_1_2025.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "ko": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 샘창자팽대는 어디에 있는가?",
+    "options": [
+      "샘창자 오름부분",
+      "샘창자 위부분",
+      "샘창자 아래부분",
+      "샘창자 내림부분",
+      "샘창자 수평부분"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 78쪽, ISBN 9787524700302): 샘창자 위부분에서 날문과 가까운 구간은 벽이 얇고 내강이 넓으며 점막이 매끈하다. 이 구간을 샘창자팽대라고 한다.",
+    "references": [
+      "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1013441&ty=B"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "fr": {
+    "prompt": "D’après la 6e édition chinoise du manuel, où se situe le bulbe duodénal ?",
+    "options": [
+      "Partie ascendante du duodénum",
+      "Partie supérieure du duodénum",
+      "Partie inférieure du duodénum",
+      "Partie descendante du duodénum",
+      "Partie horizontale du duodénum"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 78 de l’édition électronique, ISBN 9787524700302) : Le bulbe duodénal est le segment de la partie supérieure situé près du pylore. Sa paroi est relativement mince, sa lumière est plus large et sa muqueuse est lisse.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie13/site/html/cours.pdf"
+    ]
+  }
+}

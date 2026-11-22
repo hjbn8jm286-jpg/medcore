@@ -1,0 +1,583 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:208",
+    "effectiveContentHash": "e8fb5f18c9c9a0723aa968abbc19cbf8176c41709b90b6addbdb803a61e6d902",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：手太阳小肠经下接同名经，即足太阳膀胱经。",
+    "kind": "单选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 208,
+    "medicallyReviewed": false,
+    "options": [
+      "膀胱经",
+      "大肠经",
+      "心经",
+      "肾经",
+      "三焦经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "按十二经脉流注次序，小肠经下接（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第53页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:239",
+    "effectiveContentHash": "a991806c73ab262e55d83b546d9d0a69a1726f80e90cd225a311caf4b4a8ca5b",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：手足六阳经会于大椎，阳维脉也与督脉会合，三项均符合题意。",
+    "kind": "多选",
+    "knowledge": "第三节 奇经八脉",
+    "localID": 239,
+    "medicallyReviewed": false,
+    "options": [
+      "足三阳经",
+      "手三阳经",
+      "阳跷脉",
+      "阴跷脉",
+      "阳维脉"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "交会于督脉的经脉有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第61页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:209",
+    "effectiveContentHash": "97aa6acf8dd96db465f19517e6d6ed99404c907a180a9e176cbfcc47b1c9fbfb",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：足厥阴肝经沿大腿内侧上行，绕阴器至小腹，再布于胁肋。",
+    "kind": "单选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 209,
+    "medicallyReviewed": false,
+    "options": [
+      "足少阴经",
+      "足太阳经",
+      "足太阴经",
+      "足厥阴经",
+      "足少阳经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "绕阴器，至小腹的经脉是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第53页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:240",
+    "effectiveContentHash": "c4c6847178c26d45a89591642a68b58faa7ac0be30e9691a786741308037ad29",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：原书按经脉在巅顶的会合辨析头痛部位。足太阳膀胱经、足厥阴肝经与督脉会于巅顶；前两条是题内选项。",
+    "kind": "多选",
+    "knowledge": "第五节 经络的生理功能和应用",
+    "localID": 240,
+    "medicallyReviewed": false,
+    "options": [
+      "足太阳经",
+      "足少阳经",
+      "足阳明经",
+      "足太阴经",
+      "足厥阴经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "头痛在巅顶者，病属（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第61、62页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:210",
+    "effectiveContentHash": "d8aad30f43866c6258119cbd04f081155ba657eb3e6d1694afdbd651b80c30e1",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：手太阳小肠经的循行联系目内眦和目外眦；不要与起于目内眦的足太阳膀胱经混淆。",
+    "kind": "单选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 210,
+    "medicallyReviewed": false,
+    "options": [
+      "手少阳三焦经",
+      "手太阳小肠经",
+      "足少阳胆经",
+      "手阳明大肠经",
+      "足太阳膀胱经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "十二正经中，既分布于目内眦，又分布于目外眦的经脉是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第53页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:241",
+    "effectiveContentHash": "6026e2a48cb164e9880355564cb4d72336c3b30dd8c4b2eaeb620384963f30f2",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：按原书循行，胃、大肠、胆和小肠经入缺盆；膀胱经由项背部下行，并非由缺盆入胸腹。",
+    "kind": "多选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 241,
+    "medicallyReviewed": false,
+    "options": [
+      "胃经",
+      "大肠经",
+      "膀胱经",
+      "胆经",
+      "小肠经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "经脉循行过程中，入缺盆的有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第62页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:211",
+    "effectiveContentHash": "6007916d657c2ba4dc8434285a23abebf98da25d6f2027eac737b9177df9b0fa",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：在本题的分经理论中，手阳明大肠经入下齿，足阳明胃经入上齿。",
+    "kind": "单选",
+    "knowledge": "第五节 经络的生理功能和应用",
+    "localID": 211,
+    "medicallyReviewed": false,
+    "options": [
+      "足阳明胃经",
+      "手阳明大肠经",
+      "手太阳小肠经",
+      "足少阳胆经",
+      "手少阳三焦经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "按分经诊断，下牙痛多在（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第54页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:242",
+    "effectiveContentHash": "8d749a3419ae0a70ca79e5b8ee5178e3e40659bee95aab0fbf1ba0b3e81ceb74",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：原析列足三阴经、冲脉、阴维脉与任脉交会；不选手三阴经和阴跷脉。",
+    "kind": "多选",
+    "knowledge": "第三节 奇经八脉",
+    "localID": 242,
+    "medicallyReviewed": false,
+    "options": [
+      "足三阴经",
+      "手三阴经",
+      "冲脉",
+      "阴跷脉",
+      "阴维脉"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "与任脉交会的经脉有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第62页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:212",
+    "effectiveContentHash": "6ad5523647e23f24f288d4bd2c1d6ef8ca4c4d35964fe2703f371f6cca8f2c83",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：要区分该经的循行起点和所联系的脏器：手太阴肺经起于中焦，并非从肺中起。",
+    "kind": "单选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 212,
+    "medicallyReviewed": false,
+    "options": [
+      "肺中",
+      "中焦",
+      "胃中",
+      "膻中",
+      "手拇指桡侧端"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "手太阴肺经的起点在（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第54页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:243",
+    "effectiveContentHash": "2726e893bf168dfd41c5fe1197b88b2c1b0ac1b0fbf173b48452aed0d9656966",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：督脉在脊柱内上行，冲脉有支脉在脊柱内上行，足少阴肾经入脊内；膀胱经沿脊柱两旁，不等于走脊柱内。",
+    "kind": "多选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 243,
+    "medicallyReviewed": false,
+    "options": [
+      "督脉",
+      "冲脉",
+      "足少阴肾经",
+      "足太阳膀胱经",
+      "足少阳胆经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "行于脊柱内的经脉有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第62页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:213",
+    "effectiveContentHash": "d2c5e0cecc34c4dd44cefed4b956c674007d1a042521fc300a910e45242152d3",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：经别深入体腔，密切表里两经在体内的联系；别络则主要加强表里两经在体表的联系。",
+    "kind": "单选",
+    "knowledge": "第四节 经别、经筋、皮部、别络",
+    "localID": 213,
+    "medicallyReviewed": false,
+    "options": [
+      "别络",
+      "经别",
+      "皮部",
+      "奇经八脉",
+      "经筋"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "具有加强十二经脉表里两经在体内联系作用的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第54页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:244",
+    "effectiveContentHash": "3627375571a1e774dfab4c0bc3266d9314615a18c79c9844e7b79961742ad768",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：任脉调节阴经气血，并主胞胎，与月经、妊养和生殖相关；眼睑开合不是任脉的主要功能，不要因经脉分支接近目眶误选。",
+    "kind": "多选",
+    "knowledge": "第三节 奇经八脉",
+    "localID": 244,
+    "medicallyReviewed": false,
+    "options": [
+      "调节阴经气血，为阴脉之海",
+      "主一身左右之阳",
+      "约束诸脉",
+      "主胞胎",
+      "濡养眼目，司眼睑开合"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "任脉的主要功能是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第62、63页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:214",
+    "effectiveContentHash": "a97af2fded62d5812b5f2a64e147ceb67940235aa626d60d9cf46b0bfe46a02a",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：就本题的循经辨析而言，疼痛牵连左手臂和小指与手少阴心经走行相符，故选心脏疾病；题干的“虚里”不应直接等同于脾胃病。",
+    "kind": "单选",
+    "knowledge": "第五节 经络的生理功能和应用",
+    "localID": 214,
+    "medicallyReviewed": false,
+    "options": [
+      "心脏疾病",
+      "肺脏疾病",
+      "肝胆疾病",
+      "脾胃疾病",
+      "肾脏疾病"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "按循经诊断，在胸前“虚里”处疼痛，痛连左手臂及小指，应考虑（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第54页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:245",
+    "effectiveContentHash": "ab041e8236f102649d66f608a11fe26d344331f684b6b168d72553bee5febeaa",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "足太阴脾经连舌本、散舌下，足少阴肾经夹舌根两旁，故选 C、E。手少阴心经与舌的联系属于别络，不计入本题。",
+    "kind": "多选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 245,
+    "medicallyReviewed": false,
+    "options": [
+      "心经",
+      "肝经",
+      "脾经",
+      "肺经",
+      "肾经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "只按本版十二正经的循行（不计别络），到达舌的经脉有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第63页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:215",
+    "effectiveContentHash": "0db9b484afb8f0bc7aebe5d2100d429a3a7021b2097b8f8a1ac4295e67be3eb5",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：冲脉从气街与足少阴经并行，夹脐上行；任脉则沿腹、胸正中线上行。",
+    "kind": "单选",
+    "knowledge": "第三节 奇经八脉",
+    "localID": 215,
+    "medicallyReviewed": false,
+    "options": [
+      "任脉",
+      "督脉",
+      "冲脉",
+      "阴维脉",
+      "阴跷脉"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "奇经八脉中，与足少阴经相并，夹脐上行的经脉是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第54、55页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:246",
+    "effectiveContentHash": "6df600bdc3dc023e4f649624995518f1523c1e8a51d2e0bc73873d930a1f8fc7",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：足少阴肾经经足跟、小腿内侧后缘到腰部，再上行及舌根两旁；气街在此为足阳明胃经的循行部位。",
+    "kind": "多选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 246,
+    "medicallyReviewed": false,
+    "options": [
+      "足跟",
+      "舌根",
+      "气街",
+      "小腿内侧后缘",
+      "腰部"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "足少阴肾经到达的部位有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第63页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:216",
+    "effectiveContentHash": "98498fc1edc4f7758cc09b8729e426f6ce8837a57b8d465c7530d9159cb8d6ac",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：足阳明胃经的直行分支由缺盆出体表，沿乳中线向下；足厥阴肝经主要布于胁肋，并不行经乳中线。",
+    "kind": "单选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 216,
+    "medicallyReviewed": false,
+    "options": [
+      "肝经",
+      "胃经",
+      "胆经",
+      "脾经",
+      "肾经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "循行于“乳中线”的经脉是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第55页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:247",
+    "effectiveContentHash": "2e1a465b5d6f630fbd2f79d403b9b951129a8998a34a0c020c4790c73e1b136b",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：胃经主干到第二趾，分支分别到中趾和大趾内侧端，后者与脾经相接。",
+    "kind": "多选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 247,
+    "medicallyReviewed": false,
+    "options": [
+      "足大趾",
+      "足二趾",
+      "足中趾",
+      "足四趾",
+      "足小趾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "足阳明经到达的部位有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第63页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:217",
+    "effectiveContentHash": "44dcdd03109615a36195eb35e1087101f67a17aca6553fe9b6e89db665f66d8d",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：在备选经脉中，足少阴肾经循行进入足跟。其他选项可以行经足部，但不符合这里的足跟定位。",
+    "kind": "单选",
+    "knowledge": "第二节 十二经脉",
+    "localID": 217,
+    "medicallyReviewed": false,
+    "options": [
+      "足太阴经",
+      "足厥阴经",
+      "冲脉",
+      "足少阴经",
+      "足少阳经"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "循行于足跟部的经脉有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第55页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:248",
+    "effectiveContentHash": "e03a191f8b229b681cd3a3afd6f4e4f0cd2c46b281f73a6adf7e2ec19a3e2b96",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第五章 经络",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：在中医经络理论的功能分类中，沟通联系、运行气血、调节，以及感应和传导刺激均在范围内；感应和传导是同一组功能的两个方面。",
+    "kind": "多选",
+    "knowledge": "第五节 经络的生理功能和应用",
+    "localID": 248,
+    "medicallyReviewed": false,
+    "options": [
+      "调节作用",
+      "沟通联系作用",
+      "运行气血作用",
+      "感应作用",
+      "传导作用"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "经络的生理功能有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第63页（习题册定位；非主教材页码）",
+    "textbook": "中医基础理论"
+  }
+]

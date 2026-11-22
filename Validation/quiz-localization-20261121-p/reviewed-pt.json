@@ -1,0 +1,110 @@
+{
+  "101": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual é o local normal de origem do ritmo cardíaco?",
+    "options": [
+      "Nó sinoatrial",
+      "Nó atrioventricular",
+      "Feixe atrioventricular",
+      "Ramos esquerdo e direito do feixe",
+      "Rede de fibras de Purkinje"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 127 da edição eletrônica, ISBN 9787524700302): O nó sinoatrial normalmente inicia o ritmo cardíaco. A excitação é então transmitida ao nó atrioventricular, ao feixe atrioventricular e aos seus ramos.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023157068748e2314350917fe9a31f21/ROTEIRO_PRTICO_DE_SISTEMA_CARDIOVASCULAR.pdf"
+    ]
+  },
+  "175": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual das estruturas abaixo pertence ao labirinto ósseo?",
+    "options": [
+      "Ducto coclear",
+      "Ducto de reunião",
+      "Sáculo",
+      "Vestíbulo",
+      "Utrículo"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 173–174 da edição eletrônica, ISBN 9787524700302): A cóclea, o vestíbulo e os canais semicirculares ósseos formam o labirinto ósseo. O utrículo e o sáculo ficam no vestíbulo, mas pertencem ao labirinto membranáceo, assim como o ducto coclear.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "178": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, em que ordem os ossículos da audição se articulam, de lateral para medial?",
+    "options": [
+      "Estribo → martelo → bigorna",
+      "Estribo → bigorna → martelo",
+      "Martelo → bigorna → estribo",
+      "Bigorna → estribo → martelo",
+      "Bigorna → martelo → estribo"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 172 da edição eletrônica, ISBN 9787524700302): De lateral para medial, a sequência é martelo, bigorna e estribo. O cabo do martelo se fixa à face interna da membrana timpânica; a base do estribo fecha a janela do vestíbulo.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "191": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual estrutura ocupa a fossa tonsilar entre os arcos palatoglosso e palatofaríngeo, na parede lateral da orofaringe?",
+    "options": [
+      "Tonsila lingual",
+      "Tonsila palatina",
+      "Tonsila faríngea",
+      "Recesso faríngeo",
+      "Recesso piriforme"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 75 da edição eletrônica, ISBN 9787524700302): Entre os arcos palatoglosso e palatofaríngeo, a parede lateral da orofaringe apresenta a fossa tonsilar, que contém a tonsila palatina.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "192": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas não passam pelo hilo hepático?",
+    "options": [
+      "Ductos hepáticos esquerdo e direito",
+      "Ramos esquerdo e direito da artéria hepática própria",
+      "Ramos esquerdo e direito da veia porta hepática",
+      "Veias hepáticas",
+      "Nervos e vasos linfáticos do fígado"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 82 da edição eletrônica, ISBN 9787524700302): O hilo hepático é o sulco transversal da face visceral do fígado. Por ali passam os ductos hepáticos, os ramos da artéria hepática própria e os da veia porta hepática, mas não as veias hepáticas.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/estruturas-anexas-do-sistema-digestorio/"
+    ]
+  },
+  "223": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual cartilagem laríngea é par?",
+    "options": [
+      "Cartilagem cricóidea",
+      "Cartilagem epiglótica",
+      "Cartilagem tireóidea",
+      "Cartilagem traqueal",
+      "Cartilagem aritenoide"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 90–91 da edição eletrônica, ISBN 9787524700302): Entre as principais cartilagens da laringe descritas nesta edição, há duas aritenoides, uma de cada lado. As cartilagens tireóidea, cricóidea e epiglótica são ímpares.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  }
+}

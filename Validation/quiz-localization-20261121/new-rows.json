@@ -1,0 +1,205 @@
+{
+  "items": [
+    {
+      "editionID": "9787524703235",
+      "language": "en",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "The same disease may present with different patterns because the time of onset, region, disease stage or type, or the patient’s constitution differs. Treatment therefore differs.",
+        "explanation": "The disease is the same, but the patterns and methods of treatment differ. Conversely, in treating different diseases alike, the disease names differ but the pathogenesis and patterns are similar.",
+        "options": [],
+        "prompt": "Different treatments for the same disease",
+        "references": [
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "en",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "As different diseases evolve, they can develop broadly similar pathogenesis and present with broadly similar patterns. The same treatment methods and medicinal formulas are therefore used.",
+        "explanation": "What matters is whether the current pathogenesis and patterns are broadly similar, not whether the diseases have the same name. Conversely, the same disease can present with different patterns at different stages or in different people, making treatment differ.",
+        "options": [],
+        "prompt": "Same treatment for different diseases",
+        "references": [
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "fr",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "Une même maladie peut se manifester par des syndromes différents selon le moment de survenue, la région, le stade ou le type de la maladie, ou encore la constitution du patient. Le traitement diffère en conséquence.",
+        "explanation": "La maladie est la même, mais le syndrome et la méthode thérapeutique diffèrent. À l’inverse, des maladies de noms différents peuvent recevoir le même traitement si les mécanismes pathogéniques et les syndromes sont proches.",
+        "options": [],
+        "prompt": "Une même maladie, des traitements différents",
+        "references": [
+          "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers10-12/010049941.pdf",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "fr",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "Des maladies différentes peuvent, au cours de leur évolution, présenter des mécanismes pathogéniques et des syndromes globalement similaires. On emploie alors les mêmes méthodes thérapeutiques et les mêmes formules médicinales.",
+        "explanation": "Le critère est la similitude des mécanismes pathogéniques et des syndromes au moment considéré, et non celle des noms des maladies. À l’inverse, une même maladie peut présenter des syndromes différents selon le stade ou la personne, ce qui conduit à des traitements différents.",
+        "options": [],
+        "prompt": "Des maladies différentes, un même traitement",
+        "references": [
+          "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers10-12/010049941.pdf",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "ja",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "同じ病気でも、発症時期や地域、病期や病型、患者の体質などの違いによって現れる証（しょう）が異なるため、治法も異なる。",
+        "explanation": "病気は同じでも証が異なり、治法も異なる。これに対し、異病同治では病名は異なるが、病機と証が近い。",
+        "options": [],
+        "prompt": "同病異治",
+        "references": [
+          "https://www.pharm.or.jp/words/post-60.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "ja",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "異なる病気でも、その経過のなかで病機が概ね共通し、同様の証（しょう）を呈する場合には、同じ治法と方薬を用いる。",
+        "explanation": "判断の基準は、その時点の病機と証が概ね共通しているかどうかであり、病名が同じかどうかではない。対して同病異治では、同じ病気でも、病期や患者によって異なる証を呈するため、治療も異なる。",
+        "options": [],
+        "prompt": "異病同治",
+        "references": [
+          "https://www.pharm.or.jp/words/post-60.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "zh-Hant",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "同一種疾病，因發病時間、地域、病程階段或疾病類型，以及患者體質等有所不同，可呈現不同的證候，因此採取不同的治法。",
+        "explanation": "關鍵是疾病相同、證候不同、治法也不同。相對地，異病同治的病名不同，但病機與證候相近。",
+        "options": [],
+        "prompt": "同病異治",
+        "references": [
+          "https://build.fhir.org/ig/nricmig/Nricm_TWCMIG/ValueSet-twcm-therapeuticprinciples.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "zh-Hant",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "不同疾病在發展變化過程中，可能出現大致相同的病機，呈現大致相同的證候，因此可採用相同的治法與方藥。",
+        "explanation": "判斷的關鍵是當下的病機與證候是否大致相同，而不是病名是否相同。相對地，同病異治是同一種疾病在不同階段或不同個體呈現不同的證候，因此治療不同。",
+        "options": [],
+        "prompt": "異病同治",
+        "references": [
+          "https://build.fhir.org/ig/nricmig/Nricm_TWCMIG/ValueSet-twcm-therapeuticprinciples.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: العمود الكلوي امتداد من القشرة الكلوية بين الأهرام الكلوية. أمّا الجيب الكلوي فيحتوي على الكؤوس الصغرى والكبرى والحويضة والأوعية الكلوية والنسيج الشحمي.",
+        "options": [
+          "الكأس الكلوية الصغرى",
+          "الكأس الكلوية الكبرى",
+          "الحويضة الكلوية",
+          "العمود الكلوي",
+          "النسيج الشحمي"
+        ],
+        "prompt": "أيٌّ مما يأتي لا يوجد داخل الجيب الكلوي؟",
+        "references": [
+          "https://arab-ency.com.sy/details/15455",
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: أغلفة الكلية من الداخل إلى الخارج هي المحفظة الليفية، ثم المحفظة الشحمية، ثم اللفافة الكلوية.",
+        "options": [
+          "اللفافة الكلوية، المحفظة الليفية، المحفظة الشحمية",
+          "المحفظة الليفية، المحفظة الشحمية، اللفافة الكلوية",
+          "اللفافة الكلوية، المحفظة الشحمية، المحفظة الليفية",
+          "المحفظة الشحمية، المحفظة الليفية، اللفافة الكلوية",
+          "المحفظة الشحمية، اللفافة الكلوية، المحفظة الليفية"
+        ],
+        "prompt": "ما ترتيب أغلفة الكلية من الداخل إلى الخارج؟",
+        "references": [
+          "https://arab-ency.com.sy/details/4873",
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: مثلث المثانة منطقة على السطح الداخلي لقاعها. تحدّه ثلاث فوهات: فوهتا الحالبين والفوهة الداخلية للإحليل. وتمتد الطية بين الحالبين على الحافة الواصلة بين فوهتيهما. ذكر فوهة الإحليل وحدها لا يكفي لتحديد حدود المثلث.",
+        "options": [
+          "بين الفوهة الداخلية للإحليل وقاع المثانة",
+          "بين الطية بين الحالبين وقمة المثانة",
+          "بين الفوهة الداخلية للإحليل وقمة المثانة",
+          "بين الفوهة الداخلية للإحليل وفوهتي الحالبين",
+          "في المنطقة المثلثة المحيطة بالفوهة الداخلية للإحليل"
+        ],
+        "prompt": "أين يقع مثلث المثانة؟",
+        "references": [
+          "https://spu.edu.sy/downloads/files/1535982315_Pelvic%20Pain.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    }
+  ],
+  "version": 1
+}

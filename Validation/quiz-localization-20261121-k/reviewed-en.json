@@ -1,0 +1,91 @@
+{
+  "286": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures are components of the spermatic cord?",
+    "options": [
+      "Ductus deferens",
+      "Testicular artery",
+      "Pampiniform venous plexus",
+      "Nerves and lymphatic vessels",
+      "Ejaculatory duct"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 106): The spermatic cord contains the ductus deferens, testicular artery, pampiniform venous plexus, nerves and lymphatic vessels. The ejaculatory duct instead passes through the prostate.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "287": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following structures help hold the uterus in position?",
+    "options": [
+      "Broad ligament of the uterus",
+      "Round ligament of the uterus",
+      "Cardinal ligament",
+      "Uterosacral ligament",
+      "Pelvic floor muscles"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 112): Four pairs of ligaments help maintain the position of the uterus: the broad, round, cardinal and uterosacral ligaments. The pelvic floor muscles and surrounding connective tissue also provide support; the muscles are not a fifth ligament.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "288": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following are parts of the uterine tube?",
+    "options": [
+      "Infundibulum of the uterine tube",
+      "Ampulla of the uterine tube",
+      "Isthmus of the uterine tube",
+      "Uterine part of the uterine tube",
+      "Fimbriae of the uterine tube"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 110): The four parts are the uterine part, isthmus, ampulla and infundibulum. The fimbriae are projections at the margin of the infundibular opening and are not a separate segment.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "289": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statements about uterine support are correct?",
+    "options": [
+      "The broad ligament extends from the lateral margin of the uterus to the lateral pelvic wall and pelvic floor; medially it continues as the visceral peritoneum covering the anterior and posterior surfaces of the uterus",
+      "The round ligament limits lateral displacement of the uterus",
+      "The cardinal ligament prevents downward prolapse of the uterus",
+      "The uterosacral ligament helps maintain uterine anteflexion",
+      "The pelvic floor muscles help support and stabilize the uterus"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 112): The broad ligament is continuous with the visceral peritoneum medially and limits lateral displacement. The round ligament primarily maintains anteversion. The cardinal ligament stabilizes the cervix and resists descent; the uterosacral ligament assists in maintaining anteflexion. The pelvic floor muscles also help maintain uterine position.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  }
+}

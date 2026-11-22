@@ -1,0 +1,81 @@
+{
+  "258": {
+    "prompt": "依邵水金《人體解剖學》第六版，男性的生殖腺是哪一個器官？",
+    "options": [
+      "攝護腺",
+      "尿道球腺",
+      "睪丸",
+      "精囊",
+      "副睪"
+    ],
+    "answer": 2,
+    "explanation": "依第六版電子教材第 104 頁補充：睪丸是男性的生殖腺，負責產生精子及分泌男性性荷爾蒙。攝護腺、尿道球腺和精囊是附屬腺體，副睪則屬於輸精管道。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Inguinal-male.html",
+      "https://www.hospital.fju.edu.tw/Media/images/files/PL-3J00-00001%20%E6%AA%A2%E9%A9%97%E9%86%AB%E5%AD%B8%E7%A7%91%E6%8E%A1%E6%AA%A2%E6%89%8B%E5%86%8A_11408-%E5%B7%B2%E5%A3%93%E7%B8%AE-%E5%B7%B2%E5%A3%93%E7%B8%AE.pdf"
+    ]
+  },
+  "262": {
+    "prompt": "依邵水金《人體解剖學》第六版，射精管開口於何處？",
+    "options": [
+      "尿道攝護腺部",
+      "精囊",
+      "尿道膜部",
+      "尿道海綿體部",
+      "膀胱底部"
+    ],
+    "answer": 0,
+    "explanation": "依第六版電子教材第 106、109 頁補充：輸精管壺腹末端與精囊的排泄管會合形成射精管。射精管穿過攝護腺，開口於尿道攝護腺部。",
+    "references": [
+      "https://dict.revised.moe.edu.tw/dictView.jsp?ID=129535&la=0&powerMode=0",
+      "https://www.hospital.fju.edu.tw/Media/images/files/PL-3J00-00001%20%E6%AA%A2%E9%A9%97%E9%86%AB%E5%AD%B8%E7%A7%91%E6%8E%A1%E6%AA%A2%E6%89%8B%E5%86%8A_11408-%E5%B7%B2%E5%A3%93%E7%B8%AE-%E5%B7%B2%E5%A3%93%E7%B8%AE.pdf"
+    ]
+  },
+  "263": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列有關精索的敘述，何者正確？",
+    "options": [
+      "起於副睪尾",
+      "穿過腹股溝管",
+      "內含射精管",
+      "上端連於膀胱底",
+      "全長可分成四部分"
+    ],
+    "answer": 1,
+    "explanation": "依第六版電子教材第 45、106 頁補充：精索由睪丸上端延伸至腹股溝管深環，途中穿過腹股溝管。接續副睪尾的是輸精管；本版把輸精管分為四部分，而不是把精索分成四部分。射精管也不在精索內。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Inguinal-male.html",
+      "https://dict.revised.moe.edu.tw/dictView.jsp?ID=129535&la=0&powerMode=0"
+    ]
+  },
+  "268": {
+    "prompt": "依邵水金《人體解剖學》第六版，成年女性膀胱空虛時，子宮通常呈什麼位置？",
+    "options": [
+      "直位（不傾斜也不屈曲）",
+      "前傾後屈位",
+      "前傾前屈位",
+      "後傾前屈位",
+      "後傾後屈位"
+    ],
+    "answer": 2,
+    "explanation": "依第六版電子教材第 112 頁補充：在題述情況下，子宮通常前傾前屈。前傾是子宮相對陰道長軸向前傾斜，前屈是子宮體相對子宮頸向前彎曲。膀胱和直腸的充盈程度都可能改變子宮的位置。",
+    "references": [
+      "https://nhuir.nhu.edu.tw/retrieve/53591/104NHU00067004-005.pdf"
+    ]
+  },
+  "269": {
+    "prompt": "依邵水金《人體解剖學》第六版的分類，下列哪一個不是男性內生殖器？",
+    "options": [
+      "陰莖",
+      "攝護腺",
+      "睪丸",
+      "副睪",
+      "輸精管"
+    ],
+    "answer": 0,
+    "explanation": "依第六版電子教材第 104 頁補充：陰莖和陰囊屬於外生殖器。睪丸是生殖腺，副睪和輸精管屬於輸精管道，攝護腺則是附屬腺體；這三類都列為內生殖器。",
+    "references": [
+      "https://www.hospital.fju.edu.tw/Media/images/files/PL-3J00-00001%20%E6%AA%A2%E9%A9%97%E9%86%AB%E5%AD%B8%E7%A7%91%E6%8E%A1%E6%AA%A2%E6%89%8B%E5%86%8A_11408-%E5%B7%B2%E5%A3%93%E7%B8%AE-%E5%B7%B2%E5%A3%93%E7%B8%AE.pdf",
+      "https://anatomy.kmu.edu.tw/vapp/Inguinal-male.html"
+    ]
+  }
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:222",
+    "effectiveContentHash": "a70515d55f0c24f9015984d2436ad3180d75a2d4aa52c6af9dce599d25f74246",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺外呼吸道由鼻、咽、喉、气管和主支气管构成；只列前四部分遗漏主支气管。",
+    "kind": "单选",
+    "knowledge": "呼吸系统组成",
+    "localID": 222,
+    "medicallyReviewed": true,
+    "options": [
+      "呼吸系统由肺和肺外呼吸道两部分构成",
+      "鼻、咽、喉称上呼吸道",
+      "气管及各级支气管称下呼吸道",
+      "肺外呼吸道仅包括鼻、咽、喉和气管，不包括主支气管",
+      "肺由肺内各级支气管及肺泡构成"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 33",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:223",
+    "effectiveContentHash": "3ed9a994ca8c0d5e0f0d8a9765dc8c0cc0da7ab7388ae44fb07f3d2c474c86b0",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "本版所列主要喉软骨里，杓状软骨左右各一；甲状、环状和会厌软骨各一。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 223,
+    "medicallyReviewed": true,
+    "options": [
+      "环状软骨",
+      "会厌软骨",
+      "甲状软骨",
+      "气管软骨",
+      "杓状软骨"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "成对的喉软骨是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 34",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:224",
+    "effectiveContentHash": "4c47587f5b4c1fad5c075012f833a8878e696844923fffaf265dd7d9dd6b200d",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "喉中间腔介于前庭裂与声门裂之间，向两侧突出的隐窝才是喉室；声门裂以下为声门下腔，其黏膜下组织疏松、易发生水肿。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 224,
+    "medicallyReviewed": true,
+    "options": [
+      "又称喉室",
+      "以前庭裂与声门下腔分界",
+      "指声门裂以下的喉腔",
+      "位于前庭裂和声门裂之间",
+      "此部黏膜下组织比较疏松,炎症时易引起水肿"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "对于喉中间腔正确的描述是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 35",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:225",
+    "effectiveContentHash": "031843e4437a2605f98a657a1e815503dd35ff9727e0ec67882c214bafdbecad",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "环状软骨是唯一完整的喉软骨环；前方低窄为环状软骨弓，后方高宽为板。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 225,
+    "medicallyReviewed": true,
+    "options": [
+      "会厌软骨",
+      "甲状软骨",
+      "杓状软骨",
+      "环状软骨",
+      "小角状软骨"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉软骨支架中,唯一完整的软骨环是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 36",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:227",
+    "effectiveContentHash": "16865511d7ba745159b8c8371965e3c43bfec9e939ced0f3f28c597b9ca292dc",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺下缘的体表投影与腋中线交于第8肋，胸膜下界在同线上比它更低。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 227,
+    "medicallyReviewed": true,
+    "options": [
+      "第5肋",
+      "第6肋",
+      "第7肋",
+      "第8肋",
+      "第10肋"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺下界在腋中线相交于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 38",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:228",
+    "effectiveContentHash": "732d31a79a43cb7b63c9a9b6fdc632db64d26ef7254266dde7feb353c73cf03f",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺尖钝圆；肺底为向上凹陷的膈面，与膈肌相贴。“肺底钝圆”把肺尖特征写给了肺底。",
+    "kind": "单选",
+    "knowledge": "肺的位置与形态",
+    "localID": 228,
+    "medicallyReviewed": true,
+    "options": [
+      "肺位于纵隔两侧",
+      "肺尖高出锁骨内侧段2~3cm",
+      "肺底钝圆,与膈相贴",
+      "左肺前缘下半有心切迹",
+      "右肺形状宽而短,左肺形状窄而长"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 39",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:229",
+    "effectiveContentHash": "cd6e66f731f82816afe85338befbd1d922ff3b402c756fb342677682e075dacd",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "气管隆嵴是气管杈内面向上凸出的半月形纵嵴，而非单指气管分叉。",
+    "kind": "单选",
+    "knowledge": "气管",
+    "localID": 229,
+    "medicallyReviewed": true,
+    "options": [
+      "气管分叉",
+      "气管隆嵴",
+      "左主支气管",
+      "右主支气管",
+      "声门裂"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "气管镜检查的方位标志是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 40",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:230",
+    "effectiveContentHash": "4c378b8b38b2e677e9ca4351351692896ee12d8c0914bac0bd94872ff0e2c85e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "纵隔位于两侧纵隔胸膜之间；下界是膈，肺不属于纵隔内容。",
+    "kind": "单选",
+    "knowledge": "纵隔",
+    "localID": 230,
+    "medicallyReviewed": true,
+    "options": [
+      "位于腹膜腔内",
+      "下界是腹内筋膜",
+      "容纳心、肺",
+      "两侧界是纵隔胸膜",
+      "两侧界是胸内筋膜"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "对纵隔的描述,哪项正确 ( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 41",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:231",
+    "effectiveContentHash": "2be42cf38d1d44c72c5023762da6ec7cd986f3bab59b48649a43ff60ba9f2f3b",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "鼻中隔前下部的血管丰富而表浅，是教材指出的鼻易出血区。",
+    "kind": "单选",
+    "knowledge": "鼻中隔",
+    "localID": 231,
+    "medicallyReviewed": true,
+    "options": [
+      "鼻腔顶部",
+      "鼻中隔前下部",
+      "鼻中隔上部",
+      "鼻腔外侧壁上部",
+      "鼻腔外侧壁下部"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "鼻出血的好发部位在( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 42",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:232",
+    "effectiveContentHash": "fe8bf209347bbd5e1fcabb0d65d93c0a86d31cad52a551badecf3cf1f4d760ab",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "甲状软骨是最大的喉软骨，由两块软骨板形成，构成喉的前壁与两侧壁。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 232,
+    "medicallyReviewed": true,
+    "options": [
+      "甲状软骨",
+      "环状软骨",
+      "杓状软骨",
+      "会厌软骨",
+      "以上均不是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "最大的喉软骨是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 43",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:234",
+    "effectiveContentHash": "5b86bec2430a266a2db63dcdff618c504bfd3c29dc173a6d17dce5809424eb6b",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "鼻中隔由骨性鼻中隔和鼻中隔软骨组成并衬以黏膜；只列软骨遗漏骨性部分。",
+    "kind": "单选",
+    "knowledge": "鼻腔",
+    "localID": 234,
+    "medicallyReviewed": true,
+    "options": [
+      "固有鼻腔黏膜分为呼吸区和嗅区",
+      "鼻前庭缺乏皮下组织",
+      "下鼻道有鼻泪管的开口",
+      "鼻中隔由软骨衬以黏膜构成",
+      "固有鼻腔的下壁即口腔顶"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述错误的是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 45",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:235",
+    "effectiveContentHash": "3708c42d6a0d306f12d9845af1bc8959cb4236e3c452d57cecae2f0f9cf96380",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "声门裂位于两声襞及相关杓状软骨基底部之间，是喉腔最狭窄处。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 235,
+    "medicallyReviewed": true,
+    "options": [
+      "喉口",
+      "前庭裂",
+      "声门裂",
+      "喉前庭",
+      "声门下腔"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉腔中最狭窄的部位是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 46",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:236",
+    "effectiveContentHash": "5f6ff816b2389b3b9343350678d422cea371f93d17afd2db6b005da1cdb4c4d0",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "会厌在吞咽时关闭喉口，有助于防止食物误入喉腔。",
+    "kind": "单选",
+    "knowledge": "气管",
+    "localID": 236,
+    "medicallyReviewed": true,
+    "options": [
+      "喉口",
+      "舌根",
+      "会厌",
+      "前庭裂",
+      "声门裂"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "防止食物落入气管的结构是( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 47",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:237",
+    "effectiveContentHash": "8d44ab78d207f823a438540ee7f3f2fce0cb321fe84cddc09776900620a88a8f",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "右主支气管粗、短、走行较垂直；左侧细、长、走行较水平，故说左侧更陡直错误。",
+    "kind": "单选",
+    "knowledge": "气管与主支气管",
+    "localID": 237,
+    "medicallyReviewed": true,
+    "options": [
+      "右主支气管较粗短",
+      "左主支气管较陡直",
+      "气管的后壁缺少气管软骨,由结缔组织和平滑肌构成",
+      "气管以“C”形气管软骨为支架",
+      "气管后方为食管、上部两侧为甲状腺"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下列论述哪项是错误的( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 48",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:238",
+    "effectiveContentHash": "38c536fb9956a17f2c80be1205addd40e0622cfb01e4c7d823a10dcf8b473f72",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "胸膜下界在锁骨中线平第8肋；肺下缘平第6肋，两者不能混同。",
+    "kind": "单选",
+    "knowledge": "胸膜",
+    "localID": 238,
+    "medicallyReviewed": true,
+    "options": [
+      "第6肋",
+      "第8肋",
+      "第10肋",
+      "第9肋",
+      "以上都不是"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "胸膜下界体表投影在锁骨中线处相交于( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 49",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

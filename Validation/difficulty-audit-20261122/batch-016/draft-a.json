@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:595",
+    "effectiveContentHash": "ade5fb649287b1e5ba8b9b6a5e68b98948fcf888dab68ee8ec0b73e2f00d6858",
+    "level": 1,
+    "reason": "直接回忆右冠两结支营养两结的典型事实。",
+    "confidence": "high",
+    "basis": "第六版心的动脉：右冠状动脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:51",
+    "effectiveContentHash": "c0770a99409c41a13be20e4665bd8d9ca183186b66dad08f360200cd57cb5e80",
+    "level": 2,
+    "reason": "区分颈内、椎动脉与上颌动脉脑膜支进入颅腔的情况。",
+    "confidence": "medium",
+    "basis": "第六版上颌动脉的脑膜中动脉及脑的动脉；原题缺解析，题面用“颅内”非“脑实质”。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:596",
+    "effectiveContentHash": "87323d91187afac28bcdad275c9518fbb4a1b70f9f0067834cf74a2ccbf16ee7",
+    "level": 1,
+    "reason": "根据教材的供区直接认出前室间支。",
+    "confidence": "high",
+    "basis": "第六版心的动脉：左冠状动脉及前室间支。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:52",
+    "effectiveContentHash": "7eb4fe4c8d474d26ea6cbe678f7f86e044b5b1475b0e07e1ca17b63a529bd232",
+    "level": 2,
+    "reason": "区分肺循环的血管方向与血液氧合性质，并排除肺组织营养供血的混淆。",
+    "confidence": "high",
+    "basis": "第六版肺循环、支气管动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:597",
+    "effectiveContentHash": "0fddb8be57526b23f81a986e59c9cb5df706b01ed386a0a90ebb88063e049634",
+    "level": 1,
+    "reason": "直接回忆股动脉触诊的体表位置。",
+    "confidence": "high",
+    "basis": "第六版股动脉体表投影与摸脉点。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:53",
+    "effectiveContentHash": "530731fa754c2c8a77941295babd836c17a5a12baf599518ee93daf7859c0429",
+    "level": 2,
+    "reason": "五条都属于该版肝门静脉系属支清单，但要区别直接注入与间接经脾静脉。",
+    "confidence": "medium",
+    "basis": "第六版肝门静脉及其属支列出肠系膜下静脉，同时明确它注入脾静脉；题未限定直接。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:598",
+    "effectiveContentHash": "be20f433c18051f450d96f771b7db09361835f60cd496d050673c9c332be3013",
+    "level": 3,
+    "reason": "由头臂干起始部异常联系其两支，再落到右头颈与右上肢的共同供区。",
+    "confidence": "high",
+    "basis": "第六版主动脉弓、右颈总动脉及右锁骨下动脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:54",
+    "effectiveContentHash": "3ed6623826e26a5bd328c6bf03db980920276a2f7b00922db34edefa8b12fc9d",
+    "level": null,
+    "reason": "原键ABCD，但教材正文列出的三条主要吻合只对应ABC。椎静脉丛虽在总图中有标注，题未明确“相关”是指图中相邻/间接交通，还是实际吻合通路；原解析未解决D。",
+    "confidence": "hold",
+    "basis": "第149页图6-49及其后三条主要侧支各段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:600",
+    "effectiveContentHash": "3b8a38b5d00200a314b4062b48372f816eda50464169b4848c57e0d03e7824f5",
+    "level": 1,
+    "reason": "直接回忆锁骨下动脉哪一支经过横突孔。",
+    "confidence": "high",
+    "basis": "第六版椎动脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:55",
+    "effectiveContentHash": "c8b914978a7bf43080c69f681e26b25da120d21e83ae0a3359c4dab51f0c79f4",
+    "level": 2,
+    "reason": "比较性腺和肾上腺静脉左右两组直接或间接注入下腔静脉的区别。",
+    "confidence": "high",
+    "basis": "第147–148页下腔静脉脏支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:602",
+    "effectiveContentHash": "6435157afd0a7a92af9356a043927bf762c4e5f6a8c791621a888cf6bc13fbe5",
+    "level": 2,
+    "reason": "把头静脉行经的三角肌胸大肌间沟与腋/锁骨下静脉回流对应。",
+    "confidence": "high",
+    "basis": "第六版上肢静脉：头静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:56",
+    "effectiveContentHash": "9084e6ee61090406501114e67a1b91fe8e165216c132dcbb4dfc57e3d23392f4",
+    "level": 2,
+    "reason": "按上下肢和浅深两项分类区分易混静脉，选AC。",
+    "confidence": "high",
+    "basis": "第六版上、下肢浅静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:603",
+    "effectiveContentHash": "35175194dc24fea25f9d3651e89e16b9b28ab4135331c25032ed47cee7213486",
+    "level": 1,
+    "reason": "直接回忆腹主动脉分叉的L4椎体平面。",
+    "confidence": "high",
+    "basis": "第六版降主动脉和髂总动脉；更确切为L4下缘。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:57",
+    "effectiveContentHash": "cc4e2fe23e0e9b25c1ba55b5ad114eacbf99a5bc909cc03b8c546af486240b5c",
+    "level": 2,
+    "reason": "辨别主动脉弓的三个直接分支，与头臂干的右侧次级分支区分。",
+    "confidence": "high",
+    "basis": "第130–131页主动脉弓、头臂干。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:604",
+    "effectiveContentHash": "fb3435284848edb4296ec4c403ae6a66f29105ae884706fa083747b18078aeac",
+    "level": 1,
+    "reason": "直接回忆颈干来自颈外侧深淋巴结输出管。",
+    "confidence": "high",
+    "basis": "第六版头颈部淋巴管及淋巴结。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:58",
+    "effectiveContentHash": "9e210786577ccc984d83b49d5b39af48285e9655b11daa2ec9a18ed86a415e25",
+    "level": 2,
+    "reason": "区分上、下肠系膜动脉，并认出胰受其胰十二指肠下动脉部分供血。",
+    "confidence": "high",
+    "basis": "第六版肠系膜上动脉及其空肠支、胰十二指肠下动脉；“受供血”不要求全部或唯一供血。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:605",
+    "effectiveContentHash": "e565e1905127b5be9c0b21f52fe7582e7dc0b493c4ec57166366cada461971de",
+    "level": 1,
+    "reason": "直接识别肠干三组淋巴结输出管的固定来源。",
+    "confidence": "high",
+    "basis": "第六版腹部淋巴结、肠干。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:59",
+    "effectiveContentHash": "dd7e4832aedf4533b79e558931950bbc8b2f704f4338d523bde4f2d432810bae",
+    "level": 2,
+    "reason": "完整辨认左冠供区，注意左冠也及右室前壁一部分，前室间支达心尖。",
+    "confidence": "medium",
+    "basis": "第六版心的动脉左冠条明确前四项；结合心尖主要为左室与前室间支绕心尖，支持E；原题缺解析。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:606",
+    "effectiveContentHash": "0013dc5df1dad3198e9ab1d9792ca6ef334eeb1aed38dd817f1aaed77c54a666",
+    "level": 1,
+    "reason": "直接回忆房间隔右心房面下部的卵圆窝。",
+    "confidence": "high",
+    "basis": "第六版右心房：房间隔及卵圆窝。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:60",
+    "effectiveContentHash": "524fc91f9b8aef999ac588838bb294959a3bbdb3d8726d9d8e21dd4ecae2db9e",
+    "level": 2,
+    "reason": "对照纤维外囊的上下附着、包裹范围及浆膜心包才分两层。",
+    "confidence": "medium",
+    "basis": "第六版心包，D的原文概略能够成立；解析建议另精确写出大血管根部并不是当前题面。"
+  }
+]

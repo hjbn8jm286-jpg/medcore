@@ -1,0 +1,78 @@
+{
+  "258": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelle est la gonade masculine ?",
+    "options": [
+      "Prostate",
+      "Glande bulbo-urétrale",
+      "Testicule",
+      "Vésicule séminale",
+      "Épididyme"
+    ],
+    "answer": 2,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 104 de l’édition électronique, ISBN 9787524700302) : Le testicule est la gonade masculine. La prostate, les glandes bulbo-urétrales et les vésicules séminales sont des glandes annexes ; l’épididyme fait partie des voies spermatiques.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie7/site/html/2.html",
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/histologie-et-embryologie-medicales/enseignement/embryo_13/site/html/3_8.html"
+    ]
+  },
+  "262": {
+    "prompt": "D’après la 6e édition chinoise du manuel, où s’ouvre le canal éjaculateur ?",
+    "options": [
+      "Partie prostatique de l’urètre",
+      "Vésicule séminale",
+      "Partie membraneuse de l’urètre",
+      "Partie spongieuse de l’urètre",
+      "Fond de la vessie"
+    ],
+    "answer": 0,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 106 de l’édition électronique, ISBN 9787524700302) : Le canal éjaculateur est formé par la réunion de l’extrémité de l’ampoule du canal déférent et du canal excréteur de la vésicule séminale. Il traverse la prostate et s’ouvre dans la partie prostatique de l’urètre.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie7/site/html/2.html"
+    ]
+  },
+  "263": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quel énoncé décrit correctement le cordon spermatique ?",
+    "options": [
+      "Il naît de la queue de l’épididyme",
+      "Il traverse le canal inguinal",
+      "Il contient le canal éjaculateur",
+      "Son extrémité supérieure rejoint le fond de la vessie",
+      "Il est divisé en quatre parties sur sa longueur"
+    ],
+    "answer": 1,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 45 et 106 de l’édition électronique, ISBN 9787524700302) : Le cordon spermatique s’étend du pôle supérieur du testicule à l’anneau inguinal profond, en traversant le canal inguinal. C’est le canal déférent, l’un de ses composants, qui prolonge la queue de l’épididyme.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/semiologie/enseignement/esemio10/site/html/3_6.html"
+    ]
+  },
+  "268": {
+    "prompt": "D’après la 6e édition chinoise du manuel, chez la femme adulte, quelle est habituellement la position de l’utérus lorsque la vessie est vide ?",
+    "options": [
+      "Position droite",
+      "Antéversion avec rétroflexion",
+      "Antéversion avec antéflexion",
+      "Rétroversion avec antéflexion",
+      "Rétroversion avec rétroflexion"
+    ],
+    "answer": 2,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 112 de l’édition électronique, ISBN 9787524700302) : Lorsque la vessie est vide, l’utérus adulte est habituellement antéversé et antéfléchi. Le remplissage de la vessie et du rectum peut modifier sa position.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/gynecologie-et-obstetrique/diuecho/poly/5300faq1.html"
+    ]
+  },
+  "269": {
+    "prompt": "D’après la 6e édition chinoise du manuel, lequel de ces organes ne fait pas partie des organes génitaux internes masculins ?",
+    "options": [
+      "Pénis",
+      "Prostate",
+      "Testicule",
+      "Épididyme",
+      "Canal déférent"
+    ],
+    "answer": 0,
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 104 de l’édition électronique, ISBN 9787524700302) : Le manuel classe le pénis parmi les organes génitaux externes. La prostate, le testicule, l’épididyme et le canal déférent sont classés parmi les organes génitaux internes.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie7/site/html/2.html"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "280": {
+    "prompt": "依邵水金《人體解剖學》第六版，壁層胸膜包括哪些部分？",
+    "options": [
+      "肺胸膜",
+      "膈胸膜",
+      "肋胸膜",
+      "縱隔胸膜",
+      "胸膜頂"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "電子教材第 95–96 頁：壁層胸膜包括膈胸膜、肋胸膜、縱隔胸膜和胸膜頂。肺胸膜緊貼肺表面，屬於臟層胸膜。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/PPP.html"
+    ]
+  },
+  "281": {
+    "prompt": "依邵水金《人體解剖學》第六版，喉腔側壁可見哪些黏膜皺襞或向側方突出的隱窩？",
+    "options": [
+      "前庭裂",
+      "聲門裂",
+      "前庭襞",
+      "聲襞",
+      "喉室"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "電子教材第 92 頁：喉腔側壁有前庭襞與聲襞，喉中間腔向兩側伸出形成喉室。前庭裂與聲門裂是兩側相應構造之間的間隙，不是側壁的隱窩。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "282": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列有關胸膜腔的敘述，哪些正確？",
+    "options": [
+      "只有一個",
+      "呈負壓",
+      "與心包腔不相通",
+      "經胸廓上口與頸部相通",
+      "由臟層胸膜與壁層胸膜共同圍成"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "電子教材第 95、128 頁：壁層與臟層胸膜在肺根處互相延續，左右各圍成一個封閉的胸膜腔，正常時腔內相對於大氣呈負壓。心包腔由漿膜性心包的兩層圍成，與胸膜腔不相通。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/PPP.html"
+    ]
+  },
+  "283": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列哪些屬於喉軟骨？",
+    "options": [
+      "甲狀軟骨",
+      "梨狀軟骨",
+      "會厭軟骨",
+      "杓狀軟骨",
+      "環狀軟骨"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "電子教材第 90 頁：選項中屬於主要喉軟骨的是甲狀軟骨、會厭軟骨、杓狀軟骨和環狀軟骨。B 不在本版列出的主要喉軟骨中。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "284": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列哪些構造組成肺根？",
+    "options": [
+      "主支氣管",
+      "肺動脈",
+      "肺的神經",
+      "淋巴管",
+      "肝門靜脈"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "電子教材第 94 頁：主支氣管、肺動脈、肺靜脈、神經和淋巴管等進出肺門，由結締組織及胸膜包繞成肺根。肝門靜脈不屬於肺根。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/PPP.html"
+    ]
+  }
+}

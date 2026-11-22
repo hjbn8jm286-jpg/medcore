@@ -1,0 +1,121 @@
+{
+  "205": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde desemboca el conducto parotídeo?",
+    "options": [
+      "En la encía palatina del segundo molar maxilar",
+      "En la encía bucal del primer molar maxilar",
+      "En la mucosa yugal frente al segundo molar maxilar",
+      "En la mucosa yugal frente al primer molar maxilar",
+      "Ninguna de las anteriores"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 74–75): El conducto parotídeo atraviesa el músculo buccinador y desemboca en la mucosa yugal frente al segundo molar maxilar, no en la encía.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2021/03/Lista-de-estructuras-a-identificar-bloque-3.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "211": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuáles son las cuatro porciones del estómago?",
+    "options": [
+      "Porción cardial, fondo, cuerpo y curvatura mayor",
+      "Porción cardial, fondo, cuerpo y curvatura menor",
+      "Porción cardial, fondo, cuerpo y porción pilórica",
+      "Porción cardial, fondo, cuerpo y antro pilórico",
+      "Porción pilórica, fondo, cuerpo y curvatura mayor"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 77): Las cuatro porciones son la cardial, el fondo, el cuerpo y la pilórica. Las curvaturas son bordes; el antro pilórico es una subdivisión de la porción pilórica. La porción cardial es la región que rodea el orificio del cardias, no el orificio mismo.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2021/03/Lista-de-estructuras-a-identificar-bloque-3.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "225": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál es el único anillo cartilaginoso completo del armazón de la laringe?",
+    "options": [
+      "Cartílago epiglótico",
+      "Cartílago tiroides",
+      "Cartílago aritenoides",
+      "Cartílago cricoides",
+      "Cartílago corniculado"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 90): El cartílago cricoides forma un anillo completo, con un arco anterior estrecho y una lámina posterior ancha. Los demás cartílagos de la lista no forman anillos completos.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "264": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructura está directamente adyacente a la base de la próstata?",
+    "options": [
+      "Diafragma urogenital",
+      "Pared posterior del recto",
+      "Borde lateral de la vesícula seminal",
+      "Vértice de la vejiga urinaria",
+      "Cuello de la vejiga urinaria"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 106): La base de la próstata es su extremo superior ancho y está junto al cuello vesical. El vértice es su extremo inferior estrecho y está junto a la estructura que esta edición denomina diafragma urogenital.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2026/02/PRACTICA-DE-PELVIS-.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "277": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras delimitan el istmo de las fauces?",
+    "options": [
+      "Úvula",
+      "Amígdala palatina",
+      "Arcos palatoglosos izquierdo y derecho",
+      "Raíz de la lengua",
+      "Arcos palatofaríngeos izquierdo y derecho"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 72 y 75): En esta edición, la úvula, ambos arcos palatoglosos y la raíz de la lengua delimitan el istmo de las fauces. La amígdala palatina se aloja en la fosa tonsilar, entre los arcos palatogloso y palatofaríngeo.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ]
+  },
+  "279": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras delimitan el istmo de las fauces o se encuentran en la fosa tonsilar de la pared lateral de la orofaringe?",
+    "options": [
+      "Úvula",
+      "Arco palatogloso",
+      "Receso faríngeo",
+      "Amígdala palatina",
+      "Receso piriforme"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 72 y 75): La úvula y el arco palatogloso forman parte de los límites del istmo de las fauces. La amígdala palatina se aloja en la fosa tonsilar. El receso faríngeo pertenece a la nasofaringe y el receso piriforme, a la laringofaringe.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2023/marzo/0836196/0836196.pdf",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ]
+  }
+}

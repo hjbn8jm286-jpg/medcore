@@ -1,0 +1,97 @@
+{
+  "103": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre las arterias coronarias es correcta?",
+    "options": [
+      "Irrigan el propio corazón",
+      "Nacen del inicio del tronco pulmonar",
+      "Discurren por los surcos interventriculares anterior y posterior",
+      "Solo hay una arteria coronaria",
+      "Irrigan únicamente las paredes de los ventrículos izquierdo y derecho"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 128): Las arterias coronarias derecha e izquierda nacen de la raíz aórtica e irrigan la pared cardíaca. Son sus ramas interventriculares las que discurren por los surcos correspondientes; ese trayecto no describe ambos troncos coronarios principales.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-4.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "116": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructura señala en la superficie del corazón el límite entre las aurículas y los ventrículos?",
+    "options": [
+      "Surco interventricular anterior",
+      "Surco interventricular posterior",
+      "Surco coronario",
+      "Tabique interventricular",
+      "Cresta terminal"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 122): El surco coronario señala el límite entre las aurículas y los ventrículos. Los surcos interventriculares anterior y posterior señalan el límite entre ambos ventrículos en la superficie cardíaca.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-4.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "119": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué arterias forman el arco palmar superficial?",
+    "options": [
+      "Rama terminal de la arteria ulnar y rama terminal de la arteria radial",
+      "Rama terminal de la arteria ulnar y rama palmar superficial de la arteria radial",
+      "Rama terminal de la arteria radial y rama palmar superficial de la arteria ulnar",
+      "Rama terminal de la arteria radial y rama palmar profunda de la arteria ulnar",
+      "Rama palmar superficial de la arteria ulnar y rama palmar superficial de la arteria radial"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 135): En la disposición que describe esta edición, la rama terminal de la arteria ulnar se une a la rama palmar superficial de la radial. La rama terminal de la radial y la rama palmar profunda de la ulnar forman el arco profundo.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/10/Lista-de-estructuras-a-identificar-Anatomi%CC%81a-Bloque-2-2026-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "128": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras se encuentran en el territorio de la arteria mesentérica inferior?",
+    "options": [
+      "Duodeno y páncreas",
+      "Yeyuno e íleon",
+      "Apéndice, ciego y colon ascendente",
+      "Colon ascendente, transverso y sigmoide",
+      "Colon descendente, colon sigmoide y porción superior del recto"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 138): Entre las estructuras enumeradas, las ramas de la arteria mesentérica inferior irrigan el colon descendente, el colon sigmoide y la porción superior del recto.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-4.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "130": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿dónde se sitúa el ángulo venoso?",
+    "options": [
+      "En la unión de las venas yugulares interna y externa",
+      "En la unión de las venas braquiocefálicas izquierda y derecha",
+      "En la unión de la vena subclavia y la vena yugular interna",
+      "En la desembocadura de la vena yugular externa en la subclavia",
+      "En la desembocadura de la vena ácigos en la vena cava superior"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 143): Las venas yugular interna y subclavia del mismo lado se unen y forman la vena braquiocefálica. Su unión constituye el ángulo venoso.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-4.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  }
+}

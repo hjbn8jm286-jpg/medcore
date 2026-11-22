@@ -1,0 +1,79 @@
+{
+  "53": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 종아리 앞쪽 근막칸에 있는 구조는 무엇인가? 해당하는 것을 모두 고르시오.",
+    "options": [
+      "앞정강근",
+      "긴엄지폄근",
+      "긴발가락폄근",
+      "긴종아리근",
+      "깊은종아리신경"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 39·53·140·196쪽, ISBN 9787524700302): 앞정강근, 긴엄지폄근, 긴발가락폄근은 종아리 앞쪽 근육이다. 깊은종아리신경은 앞정강동맥과 함께 이 근육들 사이로 내려간다. 긴종아리근은 가쪽 근육에 속한다.",
+    "references": [
+      "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1013441&ty=B",
+      "https://pthsc.hsc.ac.kr/pthsc/community/study.do?articleNo=205258&mode=view&title=%EC%95%9E%EC%A0%95%EA%B0%95%EA%B7%BC+%28tibialis+anterior+muscle%29"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "201": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 인두에 관한 설명 중 옳지 않은 것은 무엇인가?",
+    "options": [
+      "머리뼈바닥에서 시작하여 후두어귀까지 이어진다.",
+      "앞벽은 완전히 막혀 있지 않다.",
+      "코인두, 입인두, 후두인두의 세 부분으로 나뉜다.",
+      "후두를 통해 기관과 통한다.",
+      "공기와 음식물이 함께 지나는 통로이다."
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 75쪽, ISBN 9787524700302): 인두는 머리뼈바닥에서 시작하여 제6목뼈 몸통의 아래모서리 높이에서 식도로 이어진다. 후두어귀는 후두인두와 후두안을 잇는 개구부이지 인두의 아래쪽 끝이 아니다.",
+    "references": [
+      "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1013441&ty=B"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "215": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 식도의 세 번째 좁아지는 부위까지의 거리를 바르게 나타낸 것은 무엇인가?",
+    "options": [
+      "가운데앞니에서 25 cm",
+      "가운데앞니에서 40 cm",
+      "구협에서 40 cm",
+      "가운데앞니에서 45 cm",
+      "구협에서 45 cm"
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 76쪽, ISBN 9787524700302): 세 번째로 좁아지는 부위는 식도가 가로막의 식도구멍을 지나는 곳이다. 제10등뼈 몸통 높이에서 가운데앞니로부터 약 40 cm 떨어져 있다.",
+    "references": [
+      "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1013441&ty=B",
+      "https://contents.kocw.or.kr/KOCW/document/2014/gacheon/kimheeeun1/13.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "222": {
+    "prompt": "중국어 교재 『인체해부학』 제6판에 따르면, 호흡계통에 관한 설명 중 옳지 않은 것은 무엇인가?",
+    "options": [
+      "호흡계통은 폐와 폐 바깥 기도의 두 부분으로 이루어진다.",
+      "코, 인두, 후두를 위기도라고 한다.",
+      "기관과 각 단계의 기관지를 아래기도라고 한다.",
+      "폐 바깥 기도에는 코, 인두, 후두, 기관만 포함되며 주기관지는 포함되지 않는다.",
+      "폐는 폐 안의 각 단계 기관지와 폐포로 이루어진다."
+    ],
+    "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 88쪽, ISBN 9787524700302): 이 교재에서는 폐 바깥 기도에 코, 인두, 후두, 기관, 주기관지가 포함된다고 설명한다. 주기관지를 제외한 설명은 옳지 않다.",
+    "references": [
+      "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=1013441&ty=B"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

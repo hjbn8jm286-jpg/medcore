@@ -1,0 +1,28 @@
+{
+  "247":{
+    "prompt":"Segundo a 6ª edição chinesa do livro-texto, qual afirmação sobre o parênquima renal está incorreta?",
+    "options":[
+      "Divide-se em duas partes: o córtex renal e a medula renal.",
+      "O córtex é superficial e contém corpúsculos renais e túbulos renais.",
+      "A medula é profunda e é formada por 15 a 20 pirâmides renais.",
+      "O ápice das pirâmides renais aponta para o córtex e recebe o nome de papila renal.",
+      "As extensões do córtex entre as pirâmides são chamadas de colunas renais."
+    ],
+    "explanation":"Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): a base das pirâmides está voltada para o córtex, enquanto o ápice se dirige ao seio renal. O livro também descreve as colunas renais como prolongamentos do córtex entre as pirâmides. Por isso, a orientação indicada em D está incorreta.",
+    "references":["https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf","https://mol.icb.usp.br/index.php/19-14-aparelho-urinario/"],
+    "answer":3
+  },
+  "249":{
+    "prompt":"Segundo a descrição do trígono da bexiga na 6ª edição chinesa do livro-texto, qual afirmação está incorreta?",
+    "options":[
+      "É um local de predileção de tumores da bexiga e da tuberculose vesical.",
+      "Situa-se na superfície interna do fundo da bexiga.",
+      "Não possui camada submucosa.",
+      "É delimitado pelas linhas que unem os dois óstios ureterais e o óstio interno da uretra.",
+      "A mucosa está frouxamente unida à camada muscular."
+    ],
+    "explanation":"Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 103 da edição eletrônica, ISBN 9787524700302): no trígono, a mucosa adere diretamente à camada muscular, sem submucosa entre elas. Assim, permanece lisa, esteja a bexiga vazia ou cheia. O livro inclui tumores da bexiga e tuberculose vesical entre as afecções com predileção por essa região; a questão trata da descrição desta edição, não de uma afirmação clínica geral.",
+    "references":["https://teses.usp.br/teses/disponiveis/42/42131/tde-30052008-122009/publico/GiseleReisdoerfer_Mestrado.pdf","https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf"],
+    "answer":4
+  }
+}

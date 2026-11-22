@@ -1,0 +1,64 @@
+{
+  "250": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussage über die Prostata ist richtig?",
+    "options": [
+      "Sie ist die männliche Keimdrüse",
+      "Die Prostatabasis grenzt unmittelbar an das Diaphragma urogenitale",
+      "Sie ist paarig, mit je einem Organ rechts und links",
+      "Sie sezerniert Androgene",
+      "Die Harnröhre und die Ductus ejaculatorii durchziehen sie"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 106: Die Prostata ist ein unpaares, solides Organ. Ihre Basis grenzt an den Harnblasenhals, nicht an das Diaphragma urogenitale. Harnröhre und Ductus ejaculatorii durchziehen die Prostata. Die männliche Keimdrüse ist der Hoden.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus07.html"
+    ],
+    "answer": 4
+  },
+  "265": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wie lauten die vier Abschnitte des Eileiters von medial nach lateral?",
+    "options": [
+      "Pars uterina, Ampulle, Isthmus, Infundibulum",
+      "Infundibulum, Isthmus, Ampulle, Pars uterina",
+      "Pars uterina, Isthmus, Ampulle, Eileiterfimbrien",
+      "Pars uterina, Isthmus, Ampulle, Infundibulum",
+      "Isthmus, Ampulle, Infundibulum, Eileiterfimbrien"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, elektronische S. 110: Von medial nach lateral folgen Pars uterina, Isthmus, Ampulle und Infundibulum. Die Fimbrien sitzen am Ende des Infundibulums und bilden keinen fünften Abschnitt.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus09.html"
+    ],
+    "answer": 3
+  },
+  "266": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: In welchem Abschnitt des Eileiters erfolgt die Eileiterunterbindung laut Lehrbuch gewöhnlich?",
+    "options": [
+      "Pars uterina",
+      "Isthmus des Eileiters",
+      "Ampulle des Eileiters",
+      "Infundibulum des Eileiters",
+      "Eileiterfimbrien"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, elektronische S. 110: Das Lehrbuch nennt den Isthmus als den Abschnitt, in dem die Unterbindung gewöhnlich erfolgt, und beschreibt ihn als schmal, kurz und vergleichsweise dickwandig. Dies gibt die Darstellung der Ausgabe wieder und ist keine medizinische Empfehlung.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus09.html"
+    ],
+    "answer": 1
+  },
+  "267": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussage über den Hoden ist richtig?",
+    "options": [
+      "Er liegt im Hodensack und gehört zu den äußeren Geschlechtsorganen",
+      "Am hinteren Rand treten Blutgefäße, Nerven und Lymphgefäße ein oder aus",
+      "Er hat eine Vorder- und eine Hinterfläche sowie einen oberen und einen unteren Rand",
+      "Er ist vollständig in der Höhle der Tunica vaginalis testis eingeschlossen",
+      "Sein unterer Pol ist mit dem Samenleiter verbunden"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 104: Am hinteren Hodenrand treten Blutgefäße, Nerven und Lymphgefäße ein oder aus. Der Hoden liegt zwar im Hodensack, gehört in dieser Einteilung aber zu den inneren Geschlechtsorganen.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Genital/genital_m_09.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus06.html"
+    ],
+    "answer": 1
+  }
+}

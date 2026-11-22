@@ -1,0 +1,116 @@
+{
+  "101": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál es el marcapasos normal del corazón?",
+    "options": [
+      "Nodo sinoauricular",
+      "Nodo auriculoventricular",
+      "Fascículo auriculoventricular",
+      "Ramas izquierda y derecha del fascículo auriculoventricular",
+      "Red de fibras de Purkinje"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 127): El nodo sinoauricular es el marcapasos normal. El impulso se transmite después al nodo auriculoventricular, al fascículo auriculoventricular y a sus ramas.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-4.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "175": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de las siguientes estructuras pertenece al laberinto óseo?",
+    "options": [
+      "Conducto coclear",
+      "Conducto de unión (ductus reuniens)",
+      "Sáculo",
+      "Vestíbulo",
+      "Utrículo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 173–174): El laberinto óseo comprende la cóclea, el vestíbulo y los canales semicirculares óseos. El sáculo y el utrículo se alojan en el vestíbulo, pero pertenecen al laberinto membranoso, al igual que el conducto coclear y el conducto de unión.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf",
+      "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/3263/mod_resource/content/1/UAPA-Sistema-Auditivo/index.html"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "178": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿en qué orden se articulan los huesecillos del oído, de lateral a medial?",
+    "options": [
+      "Estribo → Martillo → Yunque",
+      "Estribo → Yunque → Martillo",
+      "Martillo → Yunque → Estribo",
+      "Yunque → Estribo → Martillo",
+      "Yunque → Martillo → Estribo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 172): La cadena va del martillo al yunque y luego al estribo. El mango del martillo se fija a la cara medial de la membrana timpánica; la base del estribo cierra la ventana vestibular.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf",
+      "https://repositorio-uapa.cuaed.unam.mx/repositorio/moodle/pluginfile.php/3263/mod_resource/content/1/UAPA-Sistema-Auditivo/index.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "191": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructura ocupa la fosa tonsilar situada entre los arcos palatogloso y palatofaríngeo en la pared lateral de la orofaringe?",
+    "options": [
+      "Amígdala lingual",
+      "Amígdala palatina",
+      "Amígdala faríngea",
+      "Receso faríngeo",
+      "Receso piriforme"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 75): La amígdala palatina se aloja en la fosa tonsilar, entre los arcos palatogloso y palatofaríngeo, en la pared lateral de la orofaringe.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "192": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de las siguientes estructuras no pasa por el hilio hepático?",
+    "options": [
+      "Conductos hepáticos izquierdo y derecho",
+      "Ramas izquierda y derecha de la arteria hepática propia",
+      "Ramas izquierda y derecha de la vena porta hepática",
+      "Venas hepáticas",
+      "Nervios y vasos linfáticos del hígado"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 82): Los conductos, las ramas arteriales y portales, los nervios y los vasos linfáticos entran o salen por el hilio hepático. Las venas hepáticas no pasan por él.",
+    "references": [
+      "https://fisiologia.facmed.unam.mx/wp-content/uploads/2025/08/WINNY_UT3.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  },
+  "223": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿cuál de los siguientes cartílagos de la laringe es par?",
+    "options": [
+      "Cartílago cricoides",
+      "Cartílago epiglótico",
+      "Cartílago tiroides",
+      "Cartílago traqueal",
+      "Cartílago aritenoides"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 90–91): Hay un cartílago aritenoides a cada lado. Los cartílagos cricoides, epiglótico y tiroides son impares; el cartílago traqueal no pertenece a la laringe.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2019-2020/Lista-de-estructuras-a-identificar-UT1-2020-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  }
+}

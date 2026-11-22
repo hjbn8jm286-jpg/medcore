@@ -1,0 +1,10 @@
+services:
+  api:
+    environment:
+      MEDCORE_PRIVATE_VOLUME: /private-library
+    volumes:
+      - type: bind
+        source: ${MEDCORE_PRIVATE_MOUNT:?Set the existing dedicated private data mount}
+        target: /private-library
+        bind:
+          create_host_path: false

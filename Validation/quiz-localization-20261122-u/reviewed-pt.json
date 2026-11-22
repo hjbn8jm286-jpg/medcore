@@ -1,0 +1,77 @@
+{
+  "53": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas estão no compartimento anterior da perna?",
+    "options": [
+      "Músculo tibial anterior",
+      "Músculo extensor longo do hálux",
+      "Músculo extensor longo dos dedos",
+      "Músculo fibular longo",
+      "Nervo fibular profundo"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 39, 53, 140 e 196 da edição eletrônica, ISBN 9787524700302): Os músculos tibial anterior, extensor longo do hálux e extensor longo dos dedos integram o compartimento anterior. O nervo fibular profundo desce ali com a artéria tibial anterior. O músculo fibular longo pertence ao compartimento lateral.",
+    "references": [
+      "https://www.univille.edu.br/community/novoportal/VirtualDisk.html/downloadDirect/2932056/Manual_ortopedico_capanova.pdf"
+    ]
+  },
+  "201": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre a faringe está incorreta?",
+    "options": [
+      "Estende-se da base do crânio ao ádito da laringe",
+      "Sua parede anterior é incompleta",
+      "Divide-se em nasofaringe, orofaringe e laringofaringe",
+      "Comunica-se com a traqueia por meio da laringe",
+      "É uma via comum para o ar e os alimentos"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 75 da edição eletrônica, ISBN 9787524700302): A faringe vai da base do crânio até o nível da margem inferior do corpo de C6, onde continua no esôfago. O ádito da laringe é apenas a abertura que comunica a laringofaringe com a cavidade laríngea.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "215": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, a que distância fica o terceiro estreitamento do esôfago?",
+    "options": [
+      "A 25 cm dos incisivos centrais",
+      "A 40 cm dos incisivos centrais",
+      "A 40 cm do istmo das fauces",
+      "A 45 cm dos incisivos centrais",
+      "A 45 cm do istmo das fauces"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 76 da edição eletrônica, ISBN 9787524700302): O terceiro estreitamento ocorre na passagem pelo hiato esofágico do diafragma, ao nível do corpo de T10, a cerca de 40 cm dos incisivos centrais.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/liac/Sistema%20Digesto%CC%81rio.pdf"
+    ]
+  },
+  "222": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação sobre o sistema respiratório está incorreta?",
+    "options": [
+      "O sistema respiratório compreende os pulmões e as vias respiratórias extrapulmonares",
+      "O nariz, a faringe e a laringe constituem as vias respiratórias superiores",
+      "A traqueia e os brônquios de todas as ordens constituem as vias respiratórias inferiores",
+      "As vias respiratórias extrapulmonares incluem apenas o nariz, a faringe, a laringe e a traqueia, sem os brônquios principais",
+      "Os pulmões incluem, entre suas estruturas, os brônquios intrapulmonares de todas as ordens e os alvéolos pulmonares"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 88 da edição eletrônica, ISBN 9787524700302): Na classificação do manual, as vias respiratórias extrapulmonares incluem o nariz, a faringe, a laringe, a traqueia e os brônquios principais. A lista que menciona apenas as quatro primeiras estruturas está incompleta.",
+    "references": [
+      "https://www.unichristus.edu.br/wp-content/uploads/2023/10/Ebook-Anatomia-Humana-ultima-versao-corrigida.pdf"
+    ]
+  }
+}

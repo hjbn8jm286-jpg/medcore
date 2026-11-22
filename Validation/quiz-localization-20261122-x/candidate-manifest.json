@@ -1,0 +1,37 @@
+{
+  "batch": "X",
+  "stageOnly": true,
+  "candidate": "ReviewedQuizLocalizations.candidate.json",
+  "sha256": "56d9a09979a2026a656f2082a4e4e83ccae840579fdd41b3d62235f07e4afa74",
+  "baseWSHA256": "e7d8c8fa5e4442d876603f25c4ca0d5a46d05fa1cddefd55efccbe63030b4e3e",
+  "unchangedWItems": 898,
+  "newItems": 12,
+  "totalItems": 910,
+  "questionIDs": [
+    66,
+    69,
+    213,
+    217,
+    228,
+    237
+  ],
+  "italian": 22,
+  "indonesian": 22,
+  "exactNativeLocators": 15,
+  "cumulativeTestRows": 875,
+  "cumulativeExactFieldLookups": 6093,
+  "xNegativeChecks": 108,
+  "xMovedOptionsChecks": 12,
+  "qaLogSHA256": "435ce2cfa0211e30ac57414d3440f279ab5db5163a92a39fe163e437b00b77fa",
+  "inputSHA256": {
+    "native-locators.fresh.json": "70dfce8bbaa2addc81ebcd3e0b23b4e0ba5f2522c1fdb1818eec99dc6f52a7c0",
+    "native-locators.json": "2e981ce0aa27bab7a77f0c76a88fecb4f6c72c9efd6e26dae7bb6fdf4eaff859",
+    "native-rows.fresh.json": "9dc2b74ae3bd9ada2357dc20e234d7da2a4dd327183b91b9e26a0a0dd485db13",
+    "native-rows.lock.json": "e96c3f2e7e627c6b1fe2236955bb1d9774224995fffdbed62a7ab24c29a0d395",
+    "raw-vs-effective-batch.json": "2527e82da0cc4373a107caedb1515c929810b7fdb1265741be3ad6a2a0473734",
+    "reviewed-id.json": "5a90b29737f1dbf8936bb8d6627d1ea980b24e1bc20b0d167852460a273f0f03",
+    "reviewed-it.json": "9f78bf2c4765672b3ec036525f76007a4d11246ed458d8a5d53407c0501bd01f",
+    "source-fixture.json": "e914b0522f29f5b7af17ed2ff546dea8e13ed9e803c1bf50ebb82501741f1b6b",
+    "source-review.json": "6f0e2d8668d26825b4eaf43c112ee29d5e029cd690d0baac730c190872b591a6"
+  }
+}

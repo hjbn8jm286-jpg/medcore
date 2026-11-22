@@ -1,0 +1,81 @@
+{
+  "53": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué estructuras se encuentran en el compartimento fascial anterior de la pierna?",
+    "options": [
+      "Tibial anterior",
+      "Extensor largo del dedo gordo",
+      "Extensor largo de los dedos",
+      "Fibular largo",
+      "Nervio fibular profundo"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, pp. 39, 53, 140 y 196): El tibial anterior, el extensor largo del dedo gordo y el extensor largo de los dedos están en el compartimento anterior. El nervio fibular profundo desciende entre estos músculos junto a la arteria tibial anterior. El fibular largo pertenece al compartimento lateral.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2022/01/Lista-de-estructuras-a-identificar-Anatom%C3%ADa-UT3-2022-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "201": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre la faringe es incorrecta?",
+    "options": [
+      "Se extiende desde la base del cráneo hasta la entrada de la laringe",
+      "Su pared anterior es incompleta",
+      "Se divide en nasofaringe, orofaringe y laringofaringe",
+      "Se comunica con la tráquea a través de la laringe",
+      "Es una vía común para el aire y los alimentos"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 75): La faringe va desde la base del cráneo hasta el borde inferior del cuerpo vertebral de C6, donde se continúa con el esófago. La entrada laríngea comunica la laringofaringe con la cavidad laríngea; no constituye el límite inferior de la faringe.",
+    "references": [
+      "https://tesiunamdocumentos.dgb.unam.mx/ptd2009/enero/0637716/0637716_A1.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "215": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿a qué distancia se encuentra el tercer estrechamiento del esófago y desde qué referencia se mide?",
+    "options": [
+      "A 25 cm de los incisivos centrales",
+      "A 40 cm de los incisivos centrales",
+      "A 40 cm del istmo de las fauces",
+      "A 45 cm de los incisivos centrales",
+      "A 45 cm del istmo de las fauces"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 76): El tercer estrechamiento está en el hiato esofágico del diafragma, aproximadamente a la altura del cuerpo vertebral de T10. Esta edición indica una distancia de unos 40 cm desde los incisivos centrales.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/01/Perfil-de-referencia-Anatomi%CC%81a-Bloque-4-2025-0.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "222": {
+    "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el aparato respiratorio es incorrecta?",
+    "options": [
+      "El aparato respiratorio consta de los pulmones y las vías respiratorias extrapulmonares",
+      "La nariz, la faringe y la laringe se denominan vías respiratorias superiores",
+      "La tráquea y los bronquios de todos los órdenes se denominan vías respiratorias inferiores",
+      "Las vías respiratorias extrapulmonares incluyen solo la nariz, la faringe, la laringe y la tráquea; no incluyen los bronquios principales",
+      "Los pulmones están formados por las ramas bronquiales intrapulmonares y los alvéolos"
+    ],
+    "explanation": "Explicación complementaria (manual chino, sexta edición, p. 88): En esta edición, las vías respiratorias extrapulmonares comprenden la nariz, la faringe, la laringe, la tráquea y los bronquios principales. Si se enumeran solo los cuatro primeros, se omiten los bronquios principales.",
+    "references": [
+      "https://anatomia.facmed.unam.mx/wp-content/uploads/2025/04/MANUAL-DE-PRACTICAS-PRACTICA-6.pdf",
+      "https://anatomy.ttuhscep.edu/AnatomicalTerminology/TA2.pdf"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

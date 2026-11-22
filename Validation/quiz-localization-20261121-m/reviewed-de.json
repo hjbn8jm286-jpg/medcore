@@ -1,0 +1,107 @@
+{
+  "280": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Teile gehören zur Pleura parietalis?",
+    "options": [
+      "Lungenpleura",
+      "Zwerchfellpleura",
+      "Rippenpleura",
+      "Mediastinalpleura",
+      "Pleurakuppel"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 95 und 96: Die Pleura parietalis umfasst Zwerchfellpleura, Rippenpleura, Mediastinalpleura und Pleurakuppel. Die Lungenpleura liegt der Lungenoberfläche an und ist die Pleura visceralis.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "281": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Schleimhautfalten oder seitlichen Aussackungen finden sich an der Seitenwand der Kehlkopfhöhle?",
+    "options": [
+      "Rima vestibuli",
+      "Rima glottidis",
+      "Plica vestibularis",
+      "Plica vocalis",
+      "Ventriculus laryngis"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 92: Die Seitenwand weist Plica vestibularis und Plica vocalis auf. Der mittlere Abschnitt der Kehlkopfhöhle buchtet sich seitlich zum Ventriculus laryngis aus. Rima vestibuli und Rima glottidis sind Spalten zwischen den jeweiligen gegenüberliegenden Strukturen.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx07.html"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ]
+  },
+  "282": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussagen über die Pleurahöhle sind richtig?",
+    "options": [
+      "Es gibt nur eine Pleurahöhle",
+      "Unter normalen Bedingungen herrscht darin Unterdruck",
+      "Sie steht nicht mit der Perikardhöhle in Verbindung",
+      "Sie steht durch die obere Thoraxapertur mit dem Hals in Verbindung",
+      "Pleura visceralis und Pleura parietalis begrenzen sie gemeinsam"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 95 und 128: An der Lungenwurzel gehen viszerale und parietale Pleura ineinander über. Sie begrenzen rechts und links je eine geschlossene Pleurahöhle, in der normalerweise Unterdruck herrscht. Die Perikardhöhle liegt zwischen den beiden Blättern des serösen Perikards und steht nicht mit den Pleurahöhlen in Verbindung.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ]
+  },
+  "283": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche der folgenden Knorpel gehören zum Kehlkopf?",
+    "options": [
+      "Schildknorpel",
+      "Birnknorpel",
+      "Kehldeckelknorpel",
+      "Stellknorpel",
+      "Ringknorpel"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 90: Zu den wichtigsten Kehlkopfknorpeln gehören Schildknorpel, Ringknorpel, Kehldeckelknorpel und Stellknorpel. Der in der Frage genannte „Birnknorpel“ gehört nicht dazu.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "284": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Strukturen gehören zur Lungenwurzel?",
+    "options": [
+      "Hauptbronchus",
+      "Lungenarterie",
+      "Lungennerven",
+      "Lymphgefäße",
+      "Leberpfortader"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 94: Hauptbronchus, Lungenarterie, Lungenvenen, Nerven und Lymphgefäße treten am Lungenhilus ein oder aus. Von Bindegewebe und Pleura umgeben bilden sie die Lungenwurzel. Die Leberpfortader gehört nicht zur Lungenwurzel.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

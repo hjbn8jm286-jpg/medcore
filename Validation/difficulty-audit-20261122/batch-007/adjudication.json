@@ -1,0 +1,92 @@
+{
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:1": {
+    "level": 3,
+    "reason": "把横向器官位置投影到正中矢状面，识别胸腔内两肺与正中面之间有纵隔。",
+    "review": "Root checked whole answer and exact chapter wording: 第六版绪论正中矢状面和呼吸系统肺位置；按典型解剖，未规定个体变异。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:167": {
+    "level": 2,
+    "reason": "区分三轴正交、切面及所含轴和法线；普通偏矢状面不能按正中矢状面描述。",
+    "review": "Root checked whole answer and exact chapter wording: 第六版第4–5页轴面，键 ABCE。解析的“完全相等”不宜理解成所有器官严格镜像，应按教材对称半体的几何术语。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:483": {
+    "level": 2,
+    "reason": "把题干已明确的髋关节屈、伸对应到已学的冠状轴和矢状运动面。",
+    "review": "不必从未命名动作或新方位转换反推；从宽按熟悉对应关系。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:34": {
+    "level": 2,
+    "reason": "须区分颈椎通性和典型颈椎特征，排除全部分叉及胸椎肋凹，选ACD。",
+    "review": "Root checked whole answer and exact chapter wording: 颈椎、隆椎及胸椎条；“全部有横突孔”按教材典型结构口径。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:113": {
+    "level": 2,
+    "reason": "完整答题按关节组成、囊周围/囊内支撑结构和膝屈曲时的旋转条件区分。",
+    "review": "Root checked whole answer and exact chapter wording: 34–35页膝关节；髌上囊属膝周滑膜囊，可与关节腔相通，不是独立的关节腔内结构。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:161": {
+    "level": 1,
+    "reason": "分别复述六块具名肌的位置、起止和主要作用。",
+    "review": "版内主要要点齐；相互独立、答案很长不抬级。"
+  },
+  "E1CB0039-0000-4000-8000-000000000001:570": {
+    "level": 1,
+    "reason": "直接列出术语在本版的三个并列方面；熟悉教材目录即可。",
+    "review": "Root checked whole answer and exact chapter wording: ABC；D可归到形神整体性，E非同级分类。若按邻近类别排除可视为L2，但不是必走路径。"
+  },
+  "E1CB0039-0000-4000-8000-000000000001:571": {
+    "level": 2,
+    "reason": "将季节、昼夜影响到生理、病理与防治的不同实例归入同一整体观类别。",
+    "review": "Root checked whole answer and exact chapter wording: ABCDE；第7–8页直接支持类别及B/C/E，第25页养生明确D；A具体口诀未在绪论逐字出现但题目以所述变化作分类，不考口诀校订。"
+  },
+  "E1CB0039-0000-4000-8000-000000000001:568": {
+    "level": null,
+    "reason": "题干断言「首次提出」；本版仅明确该书的分类为后来理论的确立奠定基础，不能据此替代史学先后断言。",
+    "review": "Root checked whole answer and exact chapter wording: 绪论《神农本草经》原文为「为……确立奠定了基础」，解析把它改成确立；如改成奠基属L1。"
+  },
+  "E1CB0039-0000-4000-8000-000000000001:354": {
+    "level": null,
+    "reason": "题干明指本版“第七章”正气小节；所依据的正气作用段落实际是第八章第一节，题干所指范围错误。",
+    "review": "Root checked whole answer and exact chapter wording: ISBN 9787524703235 本版电子正文154页；章题见153页"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:873": {
+    "level": 2,
+    "reason": "对照两冠状动脉的典型主要分支及总体供区；要求熟悉映射，不是遇变异后定位。",
+    "review": "Root checked whole answer and exact chapter wording: 明确按本版典型描述；总供区不能分配给每条终支。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:878": {
+    "level": 4,
+    "reason": "独立锁定头静脉至上腔静脉及腹主动脉至阑尾动脉的分支，再经中心循环接通。",
+    "review": "另一次盲评同意 L4；任一端缺失都不能建立完整路径，允许教材所列静脉变式。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:328": {
+    "level": 2,
+    "reason": "识别注入奇静脉系的系统分属，排除虽有吻合联系但属另一主干的肝门静脉。",
+    "review": "Root checked whole answer and exact chapter wording: ABDE；常注入不表示食管静脉全部都走该系。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:879": {
+    "level": 4,
+    "reason": "识别左手背尺侧回流、重建胆囊动脉供血支，再经心肺桥连接。",
+    "review": "另一位盲评同意 L4；贵要静脉两种汇入保留，按本版典型动脉分支。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:966": {
+    "level": 1,
+    "reason": "直接复述题目已规定的部位、形态和化学感受功能三点；未要求在图上辨认或分析反射。",
+    "review": "Root checked whole answer and exact chapter wording: 颈动脉叉后方扁椭圆小体；感受血液气体变化，区别颈动脉窦的压力感受。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:330": {
+    "level": 2,
+    "reason": "将三条同侧淋巴干归入右淋巴导管，以肠、腰干流入胸导管方向为系统性区别。",
+    "review": "Root checked whole answer and exact chapter wording: ABC；典型汇合已明确，不以个体变异替代。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:875": {
+    "level": 2,
+    "reason": "按三条固定不成对脏支对应熟悉的主要供区，有近端共享但不要求推断病变。",
+    "review": "Root checked whole answer and exact chapter wording: 腹腔干、肠系膜上和肠系膜下；模型的范围为主要而非绝对边界。"
+  },
+  "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:880": {
+    "level": 4,
+    "reason": "分别建立大隐静脉至下腔静脉与腹主动脉至肾动脉两端，再经心肺循环串接。",
+    "review": "另一位盲评同意边界 L4；保留因不同起始腔静脉与器官供血需各自选择，而非路径长。"
+  }
+}

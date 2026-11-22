@@ -1,0 +1,81 @@
+{
+  "53": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Strukturen liegen in der vorderen osteofaszialen Loge des Unterschenkels?",
+    "options": [
+      "M. tibialis anterior",
+      "M. extensor hallucis longus",
+      "M. extensor digitorum longus",
+      "M. fibularis longus",
+      "N. fibularis profundus"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 39, 53, 140, 196: Der M. tibialis anterior, der M. extensor hallucis longus und der M. extensor digitorum longus gehören zur vorderen Muskelgruppe des Unterschenkels. Der N. fibularis profundus zieht zwischen diesen Muskeln mit der A. tibialis anterior nach distal. Der M. fibularis longus gehört hingegen zur lateralen Muskelgruppe.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/untereextr/UntereextrReCruAnt03.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "201": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussage über den Pharynx ist falsch?",
+    "options": [
+      "Er reicht von der Schädelbasis bis zum Kehlkopfeingang",
+      "Die Vorderwand des Pharynx ist nicht durchgehend geschlossen",
+      "Der Pharynx gliedert sich in Nasopharynx, Oropharynx und Laryngopharynx",
+      "Der Pharynx steht über den Kehlkopf mit der Trachea in Verbindung",
+      "Der Pharynx dient als gemeinsamer Durchgang für Luft und Nahrung"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 75: Der Pharynx beginnt an der Schädelbasis und geht auf Höhe des Unterrands des sechsten Halswirbelkörpers in den Ösophagus über. Der Kehlkopfeingang ist lediglich die Öffnung zwischen Laryngopharynx und Kehlkopfhöhle.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Atmung/atmung_12.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "215": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: In welchem Abstand und von welcher Bezugsstruktur aus gemessen liegt die dritte Ösophagusenge?",
+    "options": [
+      "25 cm von den mittleren Schneidezähnen",
+      "40 cm von den mittleren Schneidezähnen",
+      "40 cm von der Schlundenge (Isthmus faucium)",
+      "45 cm von den mittleren Schneidezähnen",
+      "45 cm von der Schlundenge (Isthmus faucium)"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 76: Die dritte Enge liegt am Durchtritt des Ösophagus durch den Hiatus oesophageus auf Höhe des zehnten Brustwirbelkörpers, etwa 40 cm von den mittleren Schneidezähnen entfernt.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxOrgane09.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1
+    ]
+  },
+  "222": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche der folgenden Aussagen ist falsch?",
+    "options": [
+      "Das Atmungssystem besteht aus zwei Teilen: den Lungen und den extrapulmonalen Atemwegen",
+      "Nase, Pharynx und Larynx werden als obere Atemwege bezeichnet",
+      "Die Trachea und die Bronchien aller Verzweigungsstufen werden als untere Atemwege bezeichnet",
+      "Die extrapulmonalen Atemwege umfassen nur Nase, Pharynx, Larynx und Trachea, nicht aber die Hauptbronchien",
+      "Die Lungen bestehen aus den intrapulmonalen Bronchien aller Verzweigungsstufen und den Alveolen"
+    ],
+    "explanation": "Erläuterung nach der chinesischen 6. Auflage, S. 88: Zu den extrapulmonalen Atemwegen zählen Nase, Pharynx, Larynx, Trachea und Hauptbronchien. Wer nur die ersten vier Strukturen nennt, lässt die Hauptbronchien aus.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxHilum01.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

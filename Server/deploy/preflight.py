@@ -1,0 +1,50 @@
+"""Offline production checks. Never sends mail or requests a certificate."""
+import os
+import re
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from smtp_delivery import setting
+from email_validator import validate_email, EmailNotValidError
+
+
+def valid_mailbox(value):
+    try:
+        validate_email(value,check_deliverability=False,allow_display_name=False)
+        return not any(token in value for token in ('REPLACE','example.com','example.invalid'))
+    except EmailNotValidError:
+        return False
+
+
+def validate():
+    errors = []
+    def check(name, predicate, message):
+        try:
+            if not predicate(setting(name)):
+                errors.append(message)
+        except (ValueError, OSError):
+            errors.append(message)
+    check('MEDCORE_AUTH_SECRET', lambda s: len(s.encode()) >= 32 and len(set(s)) >= 12 and 'REPLACE' not in s,
+          'Supply a strong MEDCORE_AUTH_SECRET via a mounted secret file (32+ bytes).')
+    check('MEDCORE_DOMAIN', lambda s: bool(re.fullmatch(r'(?=.{1,253}$)(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}', s)) and not s.lower().endswith(('.invalid','.example','.test','.local','.localhost','.internal','.onion','.lan','.home','.corp','.arpa','.example.com','.example.net','.example.org')) and s.lower() not in ('example.com','example.net','example.org','localhost'),
+          'Set a real public MEDCORE_DOMAIN; point DNS to the production server.')
+    check('ACME_EMAIL',valid_mailbox,'Set a valid ACME_EMAIL contact; value not printed.')
+    check('SMTP_FROM',valid_mailbox,'Set a valid verified SMTP_FROM sender; value not printed.')
+    for key in ('SMTP_HOST', 'SMTP_FROM', 'SMTP_USER', 'SMTP_PASSWORD'):
+        check(key, lambda s: not any(x in s for x in ('REPLACE', 'example.com', 'example.invalid', '<', '>')), 'Configure '+key+' (value not printed).')
+    check('SMTP_SECURITY', lambda s: s in ('ssl','starttls'), 'SMTP_SECURITY must be ssl or starttls.')
+    check('SMTP_PORT', lambda s: s.isascii() and s.isdigit() and 1 <= int(s) <= 65535, 'SMTP_PORT must be 1–65535.')
+    check('MEDCORE_AUTH_DB', lambda s: s.startswith('/data/') and '..' not in Path(s).parts, 'MEDCORE_AUTH_DB must be inside the persistent /data volume.')
+    google_client = os.getenv("MEDCORE_GOOGLE_DESKTOP_CLIENT_ID", "")
+    if google_client:
+        from google_auth import CLIENT_ID_PATTERN
+        if not re.fullmatch(CLIENT_ID_PATTERN, google_client):
+            errors.append("Set a valid Google OAuth Desktop app client ID, or leave Google login disabled.")
+    return errors
+
+
+if __name__ == '__main__':
+    errors = validate()
+    for error in errors: print('ERROR: ' + error)
+    if not errors: print('Offline checks passed. DNS, ACME issuance, mail delivery, SPF/DKIM/DMARC and Apple/Google login still require production verification.')
+    raise SystemExit(bool(errors))

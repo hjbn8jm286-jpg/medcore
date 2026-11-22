@@ -1,0 +1,81 @@
+{
+  "258": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Was ist die männliche Keimdrüse?",
+    "options": [
+      "Prostata",
+      "Bulbourethraldrüse",
+      "Hoden",
+      "Samenblase",
+      "Nebenhoden"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 104: Der Hoden ist die männliche Keimdrüse. Er bildet Spermien und produziert männliche Geschlechtshormone. Prostata, Bulbourethraldrüse und Samenblase sind akzessorische Geschlechtsdrüsen; der Nebenhoden gehört zu den ableitenden Samenwegen.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Genital/genital_m_09.html"
+    ],
+    "answer": 2
+  },
+  "262": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo mündet der Ductus ejaculatorius?",
+    "options": [
+      "Pars prostatica der Harnröhre",
+      "Samenblase",
+      "Pars membranacea der Harnröhre",
+      "Pars spongiosa der Harnröhre",
+      "Harnblasengrund"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 106: Der Ductus ejaculatorius verläuft durch die Prostata und mündet in die Pars prostatica der Harnröhre, nicht in die Pars membranacea oder die Pars spongiosa.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus06.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus07.html"
+    ],
+    "answer": 0
+  },
+  "263": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussage über den Samenstrang ist richtig?",
+    "options": [
+      "Er beginnt am Nebenhodenschwanz",
+      "Er zieht durch den Leistenkanal",
+      "Er enthält den Ductus ejaculatorius",
+      "Sein oberes Ende ist mit dem Harnblasengrund verbunden",
+      "Er lässt sich über seine gesamte Länge in vier Abschnitte unterteilen"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 106 und 45: Der Samenstrang erstreckt sich zwischen oberem Hodenpol und tiefem Leistenring und zieht durch den Leistenkanal. Er enthält den Samenleiter, nicht den Ductus ejaculatorius.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Genital/genital_m_09.html",
+      "https://www.lmu-klinikum.de/urologie/patientenportal/andrologie/glossar/943f589a81024f53"
+    ],
+    "answer": 1
+  },
+  "268": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Lage hat die Gebärmutter einer erwachsenen Frau bei leerer Harnblase gewöhnlich?",
+    "options": [
+      "Geradstellung",
+      "Anteversion und Retroflexion",
+      "Anteversion und Anteflexion",
+      "Retroversion und Anteflexion",
+      "Retroversion und Retroflexion"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 112: Bei leerer Harnblase liegt die Gebärmutter in dieser Darstellung gewöhnlich in Anteversion und Anteflexion. Anteversion bezeichnet hier die Vorwärtsneigung der Gebärmutter gegenüber der Scheide; bei der Anteflexion ist der Gebärmutterkörper gegenüber dem Gebärmutterhals nach vorn gebeugt.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/WeibSitus06.html"
+    ],
+    "answer": 2
+  },
+  "269": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welches der folgenden Organe zählt nicht zu den inneren männlichen Geschlechtsorganen?",
+    "options": [
+      "Penis",
+      "Prostata",
+      "Hoden",
+      "Nebenhoden",
+      "Samenleiter"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 104: Penis und Hodensack gehören in dieser Einteilung zu den äußeren männlichen Geschlechtsorganen. Prostata, Hoden, Nebenhoden und Samenleiter gehören zu den inneren.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/becken/MaennlSitus07.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Histologie/histo_HTML/histo_S_Genital/genital_m_09.html"
+    ],
+    "answer": 0
+  }
+}

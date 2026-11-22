@@ -1,0 +1,89 @@
+{
+  "271": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Aussagen über das Duodenum sind richtig?",
+    "options": [
+      "Es ist etwa 25 cm lang",
+      "Es umgreift den Pankreaskopf C-förmig",
+      "Es gliedert sich in Pars superior, Pars descendens, Pars horizontalis und Pars ascendens",
+      "Der pylorusnahe Abschnitt der Pars superior heißt Bulbus duodeni",
+      "Es ist auf seiner gesamten Länge durch ein Mesenterium mit der hinteren Bauchwand verbunden"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 78 und 85: Das Duodenum ist etwa 25 cm lang und umgreift den Pankreaskopf C-förmig. Die vier Abschnitte sind Pars superior, descendens, horizontalis und ascendens. Der pylorusnahe Teil der Pars superior heißt Bulbus duodeni. Pars descendens und Pars horizontalis liegen nach dieser Ausgabe außerhalb der Peritonealhöhle; das Duodenum hat nicht auf seiner gesamten Länge ein Mesenterium.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/AbdomenOrgane11.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/AbdomenRetroDuodenum05.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "272": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Abschnitte stehen mit dem Lumen des Zäkums in direkter Verbindung?",
+    "options": [
+      "Jejunum",
+      "Ileum",
+      "Appendix vermiformis",
+      "Colon ascendens",
+      "Colon descendens"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 80: Das Ileum mündet über die Ileozäkalöffnung in das Zäkum, und die Appendix vermiformis mündet ebenfalls in das Zäkum. Nach oben setzt es sich in das Colon ascendens fort. Jejunum und Colon descendens haben keine direkte Verbindung zu seinem Lumen.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/UntbauchUebersicht04.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/AbdomenOrgane16.html"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ]
+  },
+  "276": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Aus welchen Schichten besteht die Wand des Verdauungsrohrs in der Regel?",
+    "options": [
+      "Mukosa",
+      "Schleimhautfalten",
+      "Submukosa",
+      "Muskelschicht",
+      "Äußere Wandschicht"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 70: Von innen nach außen unterscheidet man üblicherweise Mukosa, Submukosa, Muskelschicht und äußere Wandschicht. Letztere ist je nach Abschnitt eine Serosa oder Adventitia. Schleimhautfalten stellen keine eigenständige Wandschicht dar.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/UntbauchUebersicht04.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "278": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche der folgenden Strukturen zählt diese Ausgabe zu den Abschnitten des Dickdarms?",
+    "options": [
+      "Kolon",
+      "Zäkum",
+      "Appendix vermiformis",
+      "Rektum",
+      "Analkanal"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 79: Das Lehrbuch unterscheidet fünf Abschnitte des Dickdarms: Zäkum, Appendix vermiformis, Kolon, Rektum und Analkanal. In dieser Einteilung treffen daher alle fünf Optionen zu.",
+    "references": [
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/UntbauchUebersicht04.html",
+      "https://e-learn.anatomy.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/AbdomenHintBauch01.html"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

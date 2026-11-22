@@ -1,0 +1,87 @@
+{
+  "271": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statements about the duodenum are correct?",
+    "options": [
+      "It is about 25 cm long",
+      "It curves around the head of the pancreas in a C shape",
+      "It consists of superior, descending, horizontal, and ascending parts",
+      "The segment of the superior part near the pylorus is called the duodenal bulb",
+      "A mesentery attaches its entire length to the posterior abdominal wall"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, pp. 78, 85): The duodenum is about 25 cm long, forms a C-shaped curve around the pancreatic head, and has four parts. The duodenal bulb is the portion of the superior part near the pylorus. The descending and horizontal parts are classified as extraperitoneal in this edition, so the duodenum does not have a mesentery along its entire length.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/gastrointestinal_system/duodenum_tables.html",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "272": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures are in direct continuity with the cecum?",
+    "options": [
+      "Jejunum",
+      "Ileum",
+      "Vermiform appendix",
+      "Ascending colon",
+      "Descending colon"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 80): The terminal ileum opens into the cecum at the ileocecal opening, the appendix opens into the cecum, and the cecum continues superiorly as the ascending colon. Neither the jejunum nor the descending colon communicates directly with it.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ]
+  },
+  "276": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which of the following are usually layers of the digestive tract wall?",
+    "options": [
+      "Mucosa",
+      "Mucosal folds",
+      "Submucosa",
+      "Muscular layer",
+      "Outer coat"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 70): From inside out, the usual layers are the mucosa, submucosa, muscular layer, and outer coat. Depending on the segment, the outer coat is serosa or adventitia. Mucosal folds are not an independent layer.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ]
+  },
+  "278": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structures are listed as parts of the large intestine?",
+    "options": [
+      "Colon",
+      "Cecum",
+      "Vermiform appendix",
+      "Rectum",
+      "Anal canal"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 79): This edition lists five separate parts: cecum, vermiform appendix, colon, rectum, and anal canal.",
+    "references": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "208": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Wo liegt der Recessus piriformis?",
+    "options": [
+      "Nasopharynx",
+      "Oropharynx",
+      "Laryngopharynx",
+      "Kehlkopfhöhle",
+      "Nasenhöhle"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 75: Der Recessus piriformis liegt im Laryngopharynx beidseits des Kehlkopfeingangs, nicht in der Kehlkopfhöhle.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ]
+  },
+  "216": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welche Strukturen gehören zu den Verdauungsdrüsen?",
+    "options": [
+      "Leber, Pankreas, Milz und große Speicheldrüsen",
+      "Leber, Pankreas und Gallenblase",
+      "Leber, Pankreas und Gaumenmandel",
+      "Leber, Pankreas, Milz und kleine Drüsen in der Wand des Verdauungsrohrs",
+      "Leber, Pankreas, große Speicheldrüsen und kleine Drüsen in der Wand des Verdauungsrohrs"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 69: Die Verdauungsdrüsen werden in große und kleine Drüsen eingeteilt. Zu den großen gehören Speicheldrüsen, Leber und Pankreas. Die kleinen liegen in der Wand des Verdauungsrohrs. Die Gallenblase speichert Galle und ist keine Verdauungsdrüse.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "218": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Welcher Darmabschnitt besitzt keine Tänien?",
+    "options": [
+      "Zäkum",
+      "Colon transversum",
+      "Colon descendens",
+      "Colon sigmoideum",
+      "Rektum"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 79 und 81: Das Zäkum und alle Kolonabschnitte besitzen Tänien. Das Rektum besitzt keine typischen Tänien.",
+    "references": [
+      "https://fipat.library.dal.ca/ta2/",
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/abdomen/UntbauchUebersicht04.html"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ]
+  },
+  "221": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Was ist das Vestibulum laryngis?",
+    "options": [
+      "Der Abschnitt zwischen dem Kehlkopfeingang und der Ebene der Rima vestibuli",
+      "Der Abschnitt der Kehlkopfhöhle unterhalb der Rima glottidis",
+      "Der Abschnitt der Kehlkopfhöhle unterhalb der Rima vestibuli",
+      "Der Abschnitt zwischen Rima vestibuli und Rima glottidis",
+      "Die seitliche Aussackung des mittleren Abschnitts der Kehlkopfhöhle"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 92: Das Vestibulum laryngis erstreckt sich vom Kehlkopfeingang bis zur Ebene der Rima vestibuli. Zwischen der Rima vestibuli und der Rima glottidis liegt hingegen der mittlere Abschnitt der Kehlkopfhöhle.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/hals/HalsLarynx06.html",
+      "https://fipat.library.dal.ca/ta2/"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0
+    ]
+  },
+  "227": {
+    "prompt": "Nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen»: Auf welcher Rippe kreuzt die untere Lungengrenze die mittlere Axillarlinie?",
+    "options": [
+      "5. Rippe",
+      "6. Rippe",
+      "7. Rippe",
+      "8. Rippe",
+      "10. Rippe"
+    ],
+    "explanation": "Erläuterung nach der sechsten chinesischen Auflage, S. 96: Die Projektion des unteren Lungenrands schneidet die mittlere Axillarlinie auf Höhe der 8. Rippe. Die untere Pleuragrenze liegt auf derselben Linie weiter kaudal.",
+    "references": [
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxLinien01.html",
+      "https://anatom-server9.uzh.ch/anatomie/Topographie/topo_HTML/thorax/ThoraxLunge01.html"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "chapter": "第五章 生殖系统",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "difficulty": 2,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "developmentOnly": true,
+    "answer": 4,
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 61",
+    "explanation": "前列腺为不成对的实质性器官，前列腺底邻接膀胱颈，有尿道和射精管通行。男性生殖腺为睾丸。",
+    "answerIndices": [
+      4
+    ],
+    "prompt": "有关前列腺的说法何者正确?( )",
+    "knowledge": "前列腺",
+    "kind": "单选",
+    "medicallyReviewed": true,
+    "options": [
+      "为男性生殖腺",
+      "前列腺底紧邻尿生殖膈",
+      "左右各一",
+      "能分泌雄激素",
+      "有尿道和射精管穿过"
+    ],
+    "localID": 250
+  },
+  {
+    "chapter": "第五章 生殖系统",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "difficulty": 1,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "developmentOnly": true,
+    "answer": 3,
+    "prompt": "输卵管全程由内侧向外侧分为四部,即( )",
+    "explanation": "内向外依次为子宫部、峡部、壶腹部、漏斗部；伞不是第五部。",
+    "answerIndices": [
+      3
+    ],
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 76",
+    "knowledge": "输卵管",
+    "kind": "单选",
+    "medicallyReviewed": true,
+    "options": [
+      "子宫部,壶腹部、峡部、漏斗部",
+      "漏斗部、峡部、壶腹部、子宫部",
+      "子宫部、峡部、壶腹部、输卵管伞",
+      "子宫部、峡部、壶腹部、漏斗部",
+      "峡部、壶腹部、漏斗部、输卵管伞"
+    ],
+    "localID": 265
+  },
+  {
+    "chapter": "第五章 生殖系统",
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "difficulty": 2,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "developmentOnly": true,
+    "answer": 1,
+    "prompt": "按本版教材，输卵管结扎多在输卵管的哪个部位进行？",
+    "explanation": "本版教材称输卵管结扎通常在峡部进行；峡部较细、较短且壁较厚。",
+    "answerIndices": [
+      1
+    ],
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 77",
+    "knowledge": "输卵管",
+    "kind": "单选",
+    "medicallyReviewed": true,
+    "options": [
+      "子宫部",
+      "输卵管峡部",
+      "输卵管壶腹部",
+      "输卵管漏斗部",
+      "输卵管伞"
+    ],
+    "localID": 266
+  },
+  {
+    "answerIndices": [
+      1
+    ],
+    "developmentOnly": true,
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "answer": 1,
+    "knowledge": "睾丸",
+    "prompt": "正确描述睾丸的是( )",
+    "difficulty": 2,
+    "textbook": "人体解剖学 · 第一节 运动系统",
+    "options": [
+      "位于阴囊内,属外生殖器",
+      "后缘有血管、神经、淋巴管出入",
+      "由前、后面和上、下缘",
+      "完全被包裹在睾丸鞘膜腔内",
+      "下端连于输精管"
+    ],
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 78",
+    "explanation": "后缘有血管、神经、淋巴管出入；睾丸属于内生殖器。",
+    "kind": "单选",
+    "chapter": "第五章 生殖系统",
+    "localID": 267,
+    "medicallyReviewed": true
+  }
+]

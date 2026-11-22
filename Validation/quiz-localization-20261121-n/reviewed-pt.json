@@ -1,0 +1,116 @@
+{
+  "205": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, onde se abre o ducto parotídeo?",
+    "options": [
+      "Na gengiva do lado palatino do segundo molar superior",
+      "Na gengiva do lado vestibular do primeiro molar superior",
+      "Na mucosa da bochecha, em frente ao segundo molar superior",
+      "Na mucosa da bochecha, em frente ao primeiro molar superior",
+      "Nenhuma das alternativas anteriores"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 74–75 da edição eletrônica, ISBN 9787524700302): O ducto parotídeo segue sobre a superfície do músculo masseter. Na margem anterior do masseter, dirige-se medialmente, atravessa o músculo bucinador e desemboca na mucosa da bochecha, em frente ao segundo molar superior, e não na gengiva.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023255202d47023852104bec729e89fc/Aula_8_sist_digestorio.pdf"
+    ]
+  },
+  "211": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais são as divisões do estômago?",
+    "options": [
+      "Parte cárdica, fundo, corpo e curvatura maior",
+      "Parte cárdica, fundo, corpo e curvatura menor",
+      "Parte cárdica, fundo, corpo e parte pilórica",
+      "Parte cárdica, fundo, corpo e antro pilórico",
+      "Parte pilórica, fundo, corpo e curvatura maior"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 77 da edição eletrônica, ISBN 9787524700302): O estômago compreende a parte cárdica, o fundo, o corpo e a parte pilórica. As curvaturas maior e menor são margens; o antro pilórico é uma subdivisão da parte pilórica.",
+    "references": [
+      "https://www.unifal-mg.edu.br/histologiainterativa/sistema-digestorio/"
+    ]
+  },
+  "225": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual cartilagem forma o único anel completo do arcabouço cartilaginoso da laringe?",
+    "options": [
+      "Cartilagem epiglótica",
+      "Cartilagem tireóidea",
+      "Cartilagem aritenoide",
+      "Cartilagem cricóidea",
+      "Cartilagem corniculada"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 90 da edição eletrônica, ISBN 9787524700302): A cartilagem cricóidea forma o único anel cartilaginoso completo da laringe. A parte anterior, baixa e estreita, forma o arco; a parte posterior, alta e larga, forma a lâmina da cartilagem cricóidea.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "264": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual estrutura está diretamente em contato com a base da próstata?",
+    "options": [
+      "Diafragma urogenital",
+      "Parede posterior do reto",
+      "Margem lateral da vesícula seminal",
+      "Ápice da bexiga",
+      "Colo da bexiga"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 106 da edição eletrônica, ISBN 9787524700302): A extremidade superior e larga da próstata é a base e fica junto ao colo da bexiga. A extremidade inferior e afilada fica junto ao diafragma urogenital. É a face posterior do corpo da próstata que fica junto ao reto.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "277": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas delimitam o istmo das fauces?",
+    "options": [
+      "Úvula",
+      "Tonsila palatina",
+      "Arcos palatoglossos direito e esquerdo",
+      "Raiz da língua",
+      "Arcos palatofaríngeos direito e esquerdo"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 72 e 75 da edição eletrônica, ISBN 9787524700302): A úvula, os dois arcos palatoglossos e a raiz da língua delimitam o istmo das fauces. A tonsila palatina ocupa a fossa tonsilar, entre o arco palatoglosso e o arco palatofaríngeo, e não faz parte dos limites do istmo.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023255202d47023852104bec729e89fc/Aula_8_sist_digestorio.pdf",
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  },
+  "279": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, quais estruturas delimitam o istmo das fauces ou ficam na fossa tonsilar da parede lateral da orofaringe?",
+    "options": [
+      "Úvula",
+      "Arco palatoglosso",
+      "Recesso faríngeo",
+      "Tonsila palatina",
+      "Recesso piriforme"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 72 e 75 da edição eletrônica, ISBN 9787524700302): Da cavidade oral em direção posterior, a úvula e o arco palatoglosso são visíveis no istmo das fauces. A tonsila palatina ocupa a fossa tonsilar na parede lateral da orofaringe. O recesso piriforme fica na laringofaringe, e o recesso faríngeo, na nasofaringe; nenhum deles fica no istmo ou na fossa tonsilar.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023255202d47023852104bec729e89fc/Aula_8_sist_digestorio.pdf",
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas%20Dezembro%202024%20compactado.pdf"
+    ]
+  }
+}

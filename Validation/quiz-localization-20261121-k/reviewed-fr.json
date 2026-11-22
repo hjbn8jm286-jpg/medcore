@@ -1,0 +1,88 @@
+{
+  "286": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures font partie du cordon spermatique ?",
+    "options": [
+      "Canal déférent",
+      "Artère testiculaire",
+      "Plexus veineux pampiniforme",
+      "Nerfs et vaisseaux lymphatiques",
+      "Canal éjaculateur"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 106 de l’édition électronique, ISBN 9787524700302) : Le cordon spermatique contient le canal déférent, l’artère testiculaire, le plexus pampiniforme, des nerfs et des vaisseaux lymphatiques. Le canal éjaculateur n’appartient pas au cordon : il traverse la prostate.",
+    "references": [
+      "https://www.urofrance.org/fileadmin/documents2/data/PU/1992/PU-1992-00020031/TEXF-PU-1992-00020031.PDF",
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie7/site/html/2.html"
+    ]
+  },
+  "287": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures participent au maintien de l’utérus ?",
+    "options": [
+      "Ligament large de l’utérus",
+      "Ligament rond de l’utérus",
+      "Ligament cardinal",
+      "Ligament utérosacré",
+      "Muscles du plancher pelvien"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 112 de l’édition électronique, ISBN 9787524700302) : Les quatre paires de ligaments citées, les muscles du plancher pelvien et le tissu conjonctif environnant contribuent au maintien de l’utérus. Les muscles ne constituent pas une cinquième paire de ligaments.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/mae/SGF/SGF-Campus/cours-uterusgravide.pdf"
+    ]
+  },
+  "288": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures constituent les segments de la trompe utérine ?",
+    "options": [
+      "Pavillon de la trompe utérine",
+      "Ampoule de la trompe utérine",
+      "Isthme de la trompe utérine",
+      "Partie utérine de la trompe",
+      "Franges tubaires"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 110 de l’édition électronique, ISBN 9787524700302) : Le pavillon, l’ampoule, l’isthme et la partie utérine sont les quatre segments. Les franges sont des prolongements du bord de l’orifice abdominal du pavillon et non un segment distinct.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2014/histologie-et-embryologie-medicales/enseignement/histologie_8/site/html/2.html"
+    ]
+  },
+  "289": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quels énoncés sur le maintien de l’utérus sont exacts ?",
+    "options": [
+      "Le ligament large unit le bord latéral de l’utérus à la paroi latérale et au plancher du pelvis ; son bord médial se continue avec le péritoine viscéral qui recouvre les faces antérieure et postérieure de l’utérus",
+      "Le ligament rond limite les déplacements latéraux de l’utérus",
+      "Le ligament cardinal prévient la descente de l’utérus",
+      "Le ligament utérosacré contribue au maintien de l’antéflexion de l’utérus",
+      "Les muscles du plancher pelvien soutiennent et stabilisent l’utérus"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 112 de l’édition électronique, ISBN 9787524700302) : Le ligament large limite les déplacements latéraux. Le ligament cardinal fixe le col et prévient la descente de l’utérus. Le ligament rond maintient principalement l’antéversion, tandis que le ligament utérosacré contribue, avec lui, à maintenir l’antéflexion. Les muscles du plancher pelvien participent aussi au soutien.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/mae/SGF/SGF-Campus/cours-uterusgravide.pdf"
+    ]
+  }
+}

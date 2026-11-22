@@ -1,0 +1,66 @@
+{
+  "251": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, what is the isthmus of the uterus?",
+    "options": [
+      "The junction between the fundus and body of the uterus",
+      "The junction between the body and cervix of the uterus",
+      "The junction between the cervix and vagina",
+      "The junction between the supravaginal and vaginal parts of the cervix",
+      "A common site of ligation in female sterilization"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 110): The uterine isthmus is the narrowed part at the junction of the uterine body and cervix. It is distinct from the isthmus of the uterine tube.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 1
+  },
+  "254": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which ligament primarily helps maintain uterine position by preventing downward descent of the cervix?",
+    "options": [
+      "Broad ligament of the uterus",
+      "Uterosacral ligament",
+      "Cardinal ligament",
+      "Round ligament of the uterus",
+      "All of the above"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 112): The cardinal ligament connects the sides of the cervix to the lateral pelvic walls. The textbook identifies its main role as stabilizing the cervix and resisting downward descent.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 2
+  },
+  "257": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which structure is described as the posterior anatomical relation of the uterus?",
+    "options": [
+      "Sacrum",
+      "Vagina",
+      "Sigmoid colon",
+      "Ovary",
+      "Rectum"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 112): The textbook places the uterus between the bladder anteriorly and the rectum posteriorly. Its stated posterior relation is the rectum, not the sigmoid colon.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 4
+  },
+  "259": {
+    "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which ligament primarily maintains anteversion of the uterus?",
+    "options": [
+      "Round ligament of the uterus",
+      "Broad ligament of the uterus",
+      "Cardinal ligament",
+      "Uterosacral ligament",
+      "Suspensory ligament of the ovary"
+    ],
+    "explanation": "Supplemental explanation (Chinese textbook, sixth edition, p. 112): The textbook identifies the round ligament as the principal ligament maintaining anteversion, the forward tilt of the uterus as a whole. Anteflexion is the forward bend of the uterine body relative to the cervix; the textbook describes a supporting role for the uterosacral ligament in maintaining that bend.",
+    "references": [
+      "https://anatomy.ttuhscep.edu/reproductive_system/pelvicvisc_tables.html",
+      "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf"
+    ],
+    "answer": 0
+  }
+}

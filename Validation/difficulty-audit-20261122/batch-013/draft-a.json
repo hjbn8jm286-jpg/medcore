@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:919",
+    "effectiveContentHash": "66caae3fe83d4b3aa1d924a4dc7733aad37e2d567612baf3a89ed530fca8c5fe",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分肺与胸膜腔、肺的膈面和纵隔面、心切迹侧别，再确认肺尖高于锁骨。",
+    "basis": "第六版肺的外形直接给锁骨内侧段上方 2–3 cm，键 C。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:282",
+    "effectiveContentHash": "5fa2390fce97c6241e3a598802b7e2fea7be457372a9a4289d839d40fb6d3570",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用左右两腔、脏壁胸膜围成及与心包腔分隔来辨析，选全 BCE。",
+    "basis": "第六版胸膜及胸膜腔，负压按正常状态。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:923",
+    "effectiveContentHash": "3ffb781f20acceb0aa4e471771206ad1ed378376c521b7a855643b4df783eb4d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对应肩胛线的胸膜下界，不取同线第10肋肺下缘、也不取近脊柱第12胸椎棘突。",
+    "basis": "第六版胸膜体表投影明列第11肋，D。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:283",
+    "effectiveContentHash": "2dfc50c7d2b2adc9090acd057da5cdecf15491a5fe5c38114cec4dbbdabd2e4a",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接选出甲状、会厌、杓状与环状四种，排除不存在的梨状软骨。",
+    "basis": "第六版喉软骨，ACDE；不把梨状隐窝混入。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:924",
+    "effectiveContentHash": "7a425b2a4971b91f3ea8fee9a06a80888d55a8ec0dc9a925042e176fcfa5d9c3",
+    "level": 2,
+    "confidence": "high",
+    "reason": "根据上下纵隔和下纵隔三分辨食管可向下经后纵隔，而非心包与上部大静脉。",
+    "basis": "第六版纵隔分部及内容，E。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:284",
+    "effectiveContentHash": "225c7d852d02642c31105b656d368efe3dfc5adc7964d831d6ed0687d844ddc4",
+    "level": 2,
+    "confidence": "high",
+    "reason": "依进出肺门的成组结构认主支气管、肺动脉、神经和淋巴管，排除肝门静脉。",
+    "basis": "第六版肺门肺根定义，ABCD；肺静脉没有单列为选项。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:4",
+    "effectiveContentHash": "e994d561124944134cefd2d0fed4f1f1fd978d1839b2dd1233af885ebb728960",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把标准肺裂图谱应用到无标签标本；水平裂只能定右侧，判断标记叶在其下及斜裂之上才能定右中叶。",
+    "basis": "第六版肺裂分叶和右肺图；C。两条线索都用于同一空间定位，不另推第二机制。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:1",
+    "effectiveContentHash": "d8b00b69319de5438718ade85e6b3703d64d93d328a41ac9b441d017ac905fc3",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆右肺的常见段数为10。",
+    "basis": "支气管肺段条目，D；左肺数属解析补充。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:2",
+    "effectiveContentHash": "ac9b6ac87c6bb8601607892ad75521a05deec5ccfbe3faa78ecc8c87695e9a8b",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆蝶窦开口于蝶筛隐窝。",
+    "basis": "鼻旁窦开口表和鼻腔定位，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:5",
+    "effectiveContentHash": "1502b32c1ee9ae3ec532a5ddb7844cad57b0057a924821b8da78198c40569ee9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认覆盖肺尖、上出胸廓上口的壁胸膜部分为胸膜顶。",
+    "basis": "第六版壁胸膜分部，B；本版写“锁骨内侧段”而解析写内侧1/3，非作答要求。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:8",
+    "effectiveContentHash": "4bf90cd6d2520aabb7029139e718f7e4f36e072a990a517054a9de17027bafd2",
+    "level": 1,
+    "confidence": "high",
+    "reason": "两反折结构直接对应专名肋膈隐窝。",
+    "basis": "第六版肋膈隐窝来源，D。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:11",
+    "effectiveContentHash": "3a8f2e84a2864c7c0ea9a5905a97ab426a1158292322431fcb69c66e58647b05",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接由鼻中隔前下份易出血区辨利特尔区专名，不需临床判断。",
+    "basis": "第六版明确其位置与常见出血事实，利特尔区为常用同义命名，本版此段未写人名或逐项动脉。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:12",
+    "effectiveContentHash": "2058fc86895ee0cafdf69919cd04e6e387d8819e65f3425275d2b2af83e11614",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接认出筛窦和眶间的薄板为筛骨纸样板，其他骨均非这一边界。",
+    "basis": "第六版筛骨及鼻冠状切面确认筛窦、眶毗邻；纸样板是该薄眶板标准称呼，临床后果为补充。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:13",
+    "effectiveContentHash": "d686a22bbee5030ba07204726dbc787390010d1a5e2e9a48b1854d9168c2be0e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆额窦开于中鼻道。",
+    "basis": "第六版鼻旁窦通路，A。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:14",
+    "effectiveContentHash": "a9a31485068a42d0e394141e8e2a8da72f37ba27ac267e422f15dba5c9667730",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "先沿胸导管后纵隔上升路线，再区分右向左跨越水平，而不是起始或终点。",
+    "basis": "第六版胸导管明确第5胸椎体高度；B 的第4、5胸椎是近似区间，题干“大约”且无竞争项。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:15",
+    "effectiveContentHash": "024e3b25f0c79a2a74e9dcfe9e73aa1e741074f1fdf9eb4d0ce768ce3807a904",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接把鼻泪管开口定位到下鼻道前部。",
+    "basis": "第六版固有鼻腔明文，D。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:17",
+    "effectiveContentHash": "1325d0fb16711a851eda4471e2066e7cc4c339c78841aca8e86b8c9537c7d332",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆临床上呼吸道三项鼻、咽、喉。",
+    "basis": "第六版呼吸系统总述，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:18",
+    "effectiveContentHash": "e8fd6a68eba03f0df229917998011a3b897a69fd9becd891c9c698c76771023d",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按肺根下方壁、脏胸膜关系辨认向下的返折，而非膈胸膜或其他组织。",
+    "basis": "第六版肺根胸膜移行及肺内侧面图标肺韧带；键 C，解析中具体内容物不是作答条件。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:19",
+    "effectiveContentHash": "8d9dea24ced9d14e3232c69935a65346f688b4e931f8d22c60118c197c1e588f",
+    "level": 3,
+    "confidence": "high",
+    "reason": "将左右胸膜腔互不连通用于单侧气胸的即时影响，解释为何并非两侧同样压缩。",
+    "basis": "第六版两胸膜腔各自封闭，A；限定直接初期影响。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:21",
+    "effectiveContentHash": "9804e36b853c5eb084f097609b907dfe5dbe36425ce15884ad5c0ade689d10a7",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用段支气管为形态中心、各自供血与多行段间的静脉来区别肺段。",
+    "basis": "支气管肺段段落，C。"
+  }
+]

@@ -1,0 +1,10 @@
+__pycache__
+*.sqlite*
+.env*
+deploy/production.env
+deploy/secrets
+*.pem
+*.p8
+*.key
+
+deploy/mac-releases

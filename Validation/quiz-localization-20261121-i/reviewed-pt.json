@@ -1,0 +1,80 @@
+{
+  "258": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual é a gônada masculina?",
+    "options": [
+      "Próstata",
+      "Glândula bulbouretral",
+      "Testículo",
+      "Vesícula seminal",
+      "Epidídimo"
+    ],
+    "answer": 2,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 104 da edição eletrônica, ISBN 9787524700302): O testículo é a gônada masculina. A próstata, as glândulas bulbouretrais e as vesículas seminais são glândulas acessórias; o epidídimo integra as vias espermáticas.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf",
+      "https://arquivos.sistemas.ufj.edu.br/arquivos/2023232215303520342213bf1589592f3/9_ER_endocrino_reprod.pdf"
+    ]
+  },
+  "262": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, onde se abre o ducto ejaculatório?",
+    "options": [
+      "Parte prostática da uretra",
+      "Vesícula seminal",
+      "Parte membranácea da uretra",
+      "Parte esponjosa da uretra",
+      "Fundo da bexiga"
+    ],
+    "answer": 0,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 106 da edição eletrônica, ISBN 9787524700302): O ducto ejaculatório se forma pela união da extremidade da ampola do ducto deferente com o ducto excretor da vesícula seminal. Ele atravessa a próstata e se abre na parte prostática da uretra.",
+    "references": [
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas.pdf",
+      "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf"
+    ]
+  },
+  "263": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual afirmação descreve corretamente o funículo espermático?",
+    "options": [
+      "Origina-se na cauda do epidídimo",
+      "Atravessa o canal inguinal",
+      "Contém o ducto ejaculatório",
+      "Sua extremidade superior se liga ao fundo da bexiga",
+      "Divide-se em quatro partes ao longo de sua extensão"
+    ],
+    "answer": 1,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 45 e 106 da edição eletrônica, ISBN 9787524700302): O funículo espermático se estende do polo superior do testículo ao anel inguinal profundo e atravessa o canal inguinal. Quem dá continuidade à cauda do epidídimo é o ducto deferente, um dos componentes do funículo.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf",
+      "https://ufsj.edu.br/portal2-repositorio/File/comed/Manual%20de%20Habilidades%20Praticas.pdf"
+    ]
+  },
+  "268": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, na mulher adulta, qual é a posição habitual do útero quando a bexiga está vazia?",
+    "options": [
+      "Posição reta",
+      "Anteversão com retroflexão",
+      "Anteversão com anteflexão",
+      "Retroversão com anteflexão",
+      "Retroversão com retroflexão"
+    ],
+    "answer": 2,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 112 da edição eletrônica, ISBN 9787524700302): Com a bexiga vazia, o útero adulto costuma estar em anteversão e anteflexão. O enchimento da bexiga e do reto pode modificar a posição uterina.",
+    "references": [
+      "https://portal.unila.edu.br/institutos/ilacvn/processo_464520252_compressed.pdf"
+    ]
+  },
+  "269": {
+    "prompt": "De acordo com a 6ª edição chinesa do manual, qual destes órgãos não faz parte dos órgãos genitais internos masculinos?",
+    "options": [
+      "Pênis",
+      "Próstata",
+      "Testículo",
+      "Epidídimo",
+      "Ducto deferente"
+    ],
+    "answer": 0,
+    "explanation": "Explicação complementar com base na 6ª edição chinesa do manual (p. 104 da edição eletrônica, ISBN 9787524700302): O manual classifica o pênis como órgão genital externo. A próstata, o testículo, o epidídimo e o ducto deferente são classificados como órgãos genitais internos.",
+    "references": [
+      "https://sigarq.uffs.edu.br/arquivos/2023114124e3fa2412700a6a7bf121611/Anatomia_Sistema_Genital_Masculino_e_Feminino.pdf"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "build": 114,
+  "totalPhysical": 1870,
+  "totalNativePackageVisible": 1870,
+  "canonicalEffectiveContentHashes": 1870,
+  "crossPackageDuplicateAliases": 0,
+  "difficultyBefore": {
+    "4": 29,
+    "3": 1433,
+    "1": 71,
+    "5": 5,
+    "2": 332
+  },
+  "subjects": {
+    "中医基础理论": {
+      "单选": 292,
+      "名词解释": 59,
+      "简答": 42,
+      "论述": 16,
+      "多选": 144,
+      "填空": 13,
+      "配伍": 11
+    },
+    "人体解剖学": {
+      "单选": 628,
+      "多选": 278,
+      "填空": 102,
+      "名词解释": 77,
+      "简答": 87,
+      "配伍": 49,
+      "判断": 36,
+      "论述": 36
+    }
+  },
+  "sha256": {
+    "public-questions.native.json": "45fb80dc158eeb98e6fa3e77534ba0c5cb4b58a2bc2f6a026bbfc3c2dd339cc4",
+    "calibration-public.json": "1bf31adf3e6693cb01cf573fbb99910ce80a7f681ff53a9ccfbade70023ffe8d",
+    "public-reviewer-input.json": "be3f1b9cd785f097c040ef7f952a7f82138933bb56f4c49a33d05b69ea1e70c2",
+    "packages.json": "304016d3b1175eeb04a4b99d4cc20c6c1c90fbf0ae35403ff5213acef8580b60",
+    "effective-content-hashes.json": "caa597d86586967fe4a63f3299d8ba800444ca90d121aaf1a37b6ccd14da0082",
+    "installed-order.json": "f7b11e630339f178a61db58566c008bb531d153e6c81126d187d0deb2db288bc"
+  }
+}

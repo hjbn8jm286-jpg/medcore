@@ -1,0 +1,198 @@
+{
+  "200": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 1
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "扁桃体窝位于腭舌弓与腭咽弓之间，内含腭扁桃体。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "腭扁桃体"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 200
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "204": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第二章 消化系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "咽峡由腭垂、左和右腭舌弓及舌根共同围成。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "咽"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 204
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "231": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 1
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "鼻中隔前下部的血管丰富而表浅，是教材指出的鼻易出血区。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "鼻中隔"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 231
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "233": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "上颌窦的窦口在中鼻道，位置高于窦底，因而直立时不易引流，不是完全不能引流。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "鼻旁窦"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 233
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    },
+    "prompt": {
+      "raw": "在直立姿势时,不能借助于重力引流的鼻旁窦是( )",
+      "effective": "直立位时，哪一鼻旁窦因窦口高于窦底而不易引流？"
+    }
+  },
+  "235": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "difficulty": {
+      "raw": 3,
+      "effective": 1
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "声门裂位于两声襞及相关杓状软骨基底部之间，是喉腔最狭窄处。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "喉"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 235
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  },
+  "239": {
+    "chapter": {
+      "raw": "        内脏学复习     ",
+      "effective": "第三章 呼吸系统"
+    },
+    "developmentOnly": {
+      "raw": null,
+      "effective": true
+    },
+    "explanation": {
+      "raw": "原文件未提供解析。",
+      "effective": "胸膜腔是壁、脏胸膜围成的左右各一封闭潜在间隙，正常呈负压，内含少量浆液；肺在胸腔内而不在胸膜腔内。"
+    },
+    "knowledge": {
+      "raw": "外部复习题",
+      "effective": "胸膜"
+    },
+    "localID": {
+      "raw": null,
+      "effective": 239
+    },
+    "medicallyReviewed": {
+      "raw": null,
+      "effective": true
+    },
+    "packageNamespace": {
+      "raw": null,
+      "effective": "E1CB0001-0000-4000-8000-000000000001"
+    }
+  }
+}

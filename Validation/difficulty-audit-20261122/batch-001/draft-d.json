@@ -1,0 +1,130 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:3",
+    "effectiveContentHash": "eea55f1ba1c24c1f5722f7f0fbbe713b1cd5f93a527bdc5b1b9c91d0e9e67b67",
+    "level": 2,
+    "reason": "脱肛或胃下垂即提示生理上的升举内脏失常；久泻等佐证不构成独立必需推理。",
+    "confidence": "high",
+    "basis": "第51–52页，升清与升举内脏不同；选项E为升举。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:16",
+    "effectiveContentHash": "cc8d7ffc1676aff18af99e8e900317cac9ea8a69b4dec42b04fe571140a8e6bc",
+    "level": 1,
+    "reason": "复述标准定义的内脏、外在征象、与自然相应三项。",
+    "confidence": "high",
+    "basis": "第42页，三个必要评分点明确。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:508",
+    "effectiveContentHash": "7d1fbbc18bef39f41e4a184e914361d9e811c07e062c90c22cbeb4bb2fcd9f07",
+    "level": 1,
+    "reason": "回忆膀胱贮藏、排泄尿液二项固定功能。",
+    "confidence": "high",
+    "basis": "第65页，固定双项的答案齐全，顺序对应。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:136",
+    "effectiveContentHash": "a8680da28eb541a42c1002b0c19de85df58aa10e798686145f8dc0ea2422c9d1",
+    "level": 1,
+    "reason": "按脑、髓、骨、脉、胆、女子胞的固定成员表识别；无需对病例作归类。",
+    "confidence": "high",
+    "basis": "第三章藏象习题及题解，BCDE；三焦非奇恒之腑，胆可兼属六腑。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:83",
+    "effectiveContentHash": "a610fcb9e0b04218f5fcdfedeb474c0d84c419bab5cfb75b719eb715caa35e12",
+    "level": 2,
+    "reason": "完整作答要对比藏象功能系统与解剖器官，并明确非一对一映射。",
+    "confidence": "high",
+    "basis": "第42–43页，三个必要评分点；形态、外在征象和自然相应是对比的具体内容。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:90",
+    "effectiveContentHash": "07158c68a9ee526a9c350e6f2276af6295fed817f18f717bd3230809f067d71e",
+    "level": 2,
+    "reason": "把通明和心火宜降与主血脉、藏神分别联系，再阐明熟悉的失常后果；给定模型的关系说明足够，无新病例。",
+    "confidence": "medium",
+    "basis": "第45–47页，五个评分点，要求关系不是仅按术语清单。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:495",
+    "effectiveContentHash": "17cb4bd6cbe61b4dbdf5a1ca998738268e4147d96c33c2af9b8f763951f63135",
+    "level": 1,
+    "reason": "由教材固定称谓“生痰之源”直接回忆脾。",
+    "confidence": "high",
+    "basis": "第70页；配伍采用文本键(1) C，选项C为脾。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:4",
+    "effectiveContentHash": "b016e14d6d0c9a4039c82c5476aa590263fc71f0a9d8c817b879634411f324b1",
+    "level": 2,
+    "reason": "“呼多吸少”直接对应教材中肾不纳气的典型表现，腰膝酸软是支持而非必须独立整合的线索。",
+    "confidence": "high",
+    "basis": "第60页，A；其他选项至多解释泛化咳喘。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:17",
+    "effectiveContentHash": "b43c5449c6410ed613bc50d75479fea39d7b3172d939f5409d1fc5d200782371",
+    "level": 1,
+    "reason": "复述定义及运化谷食、运化水饮两项熟悉内容。",
+    "confidence": "high",
+    "basis": "第52页，转化、吸收与输布等完整评分明列。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:557",
+    "effectiveContentHash": "5bbf5bc76541f0d0efb68962abdcd382dfa66b2c9ae5bc44730284e07528246b",
+    "level": 1,
+    "reason": "两空分别回忆固定表述“腰为肾之府”“发为血之余”，互相并不推导。",
+    "confidence": "high",
+    "basis": "第58、61页，肾、血；答案及释义一致。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:137",
+    "effectiveContentHash": "a93bb9d0ea52b3da46484b50592b18cc652fef3e0f29c0e557c539a812b01fe7",
+    "level": 2,
+    "reason": "辨认心推动、肺助行、肝调气和脾摄血四种与既有血液运行相关的作用，区分肾的气化所涉及的化生。",
+    "confidence": "medium",
+    "basis": "第三章藏象完整题解，ABDE。题干“关系密切”宽于解析末的“直接”，此处按本章运行与化生的教学区分；建议复核措辞。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:84",
+    "effectiveContentHash": "c2747928d574462666c635bfaee3b0e23fcc002496b14bf8ebc063e2f281204e",
+    "level": 2,
+    "reason": "评分要求解释五脏功能系统观和阴阳时空观的内涵，非单列两个名称；仍为教材已概括的关系。",
+    "confidence": "high",
+    "basis": "第44页，两个完整评分点各要求内涵。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:91",
+    "effectiveContentHash": "f0c841a2bb4e6b46ddd85d8c1334d53248497c8ed12ec595ff5ea49d55f07975",
+    "level": 2,
+    "reason": "说明疏泄如何使血行调畅、藏血如何为疏泄供养，再归纳体阴用阳及熟悉病理；双向关系直接由教材给定，不额外推断新情境。",
+    "confidence": "medium",
+    "basis": "第55–58页，五个评分点。解析虽提治法思路，不另把未明确评分的治疗计划作为定级依据。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:496",
+    "effectiveContentHash": "a79cde62256178f7c3069a8b0ff26732d1ebdbce63d53f010170804a4c0167d7",
+    "level": 1,
+    "reason": "由教材固定称谓“贮痰之器”直接回忆肺。",
+    "confidence": "high",
+    "basis": "第70页；配伍采用文本键(1) D，选项D为肺。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:80",
+    "effectiveContentHash": "d851a1c49aca62b43c039ee48707d50653abb261d455263dd2b5b328383d9561",
+    "level": 2,
+    "reason": "需识别心系统的完整配属并排除大肠、筋泪或口的所属错位；属于已学的一组功能关系。",
+    "confidence": "high",
+    "basis": "第44页，B，心—小肠—脉—舌—面—汗。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:18",
+    "effectiveContentHash": "166eac34f15ce3677afcd855ebcb8e5a96c9393818e130e219de8cf5241da904",
+    "level": 1,
+    "reason": "回忆疏泄的教材定义与枚举的生理内容，无须推导案例或比较另一功能。",
+    "confidence": "high",
+    "basis": "第55页，调畅气机为核心，其他必要评分点对应定义内涵。"
+  }
+]

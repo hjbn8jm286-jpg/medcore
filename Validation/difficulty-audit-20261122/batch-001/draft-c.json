@@ -1,0 +1,130 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:381",
+    "effectiveContentHash": "0b543db1266d8055346996eb9d6983f87f5030291fe37dd20f1c9a25ec7a2d09",
+    "level": 1,
+    "reason": "记住小脑维持平衡即可否定题干，不必推导随意运动的起始机制。",
+    "confidence": "high",
+    "basis": "教材小脑功能段：维持平衡、调节肌张力、协调随意运动。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:207",
+    "effectiveContentHash": "a0fde005463c4a402368f73f0ed7435dbe8a031a089a6d27bdd5afa3cf4f0819",
+    "level": 2,
+    "reason": "将“离开颅底”与面神经进岩部相区分，选其出颅的茎乳孔；近颅底受损只是走行关系的应用包装。",
+    "confidence": "high",
+    "basis": "教材面神经段：经内耳门入内耳道，再经茎乳孔出颅。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:340",
+    "effectiveContentHash": "4c3b252c3265f214ca9cfed64774b86bff79452654265dbb52b8b13a06d6f779",
+    "level": 1,
+    "reason": "回忆这个门静脉系统连接的两端及运送调节物质的主要功能，是完整定义而非调节机制分析。",
+    "confidence": "high",
+    "basis": "教材以下丘脑与腺垂体之间门脉联系作为调节基础；快照给出明确参考答案。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:383",
+    "effectiveContentHash": "01c0f02af0d560d6968e85f27a2f5e5b709aecf07a4e868985e78fc96f29c8c7",
+    "level": 1,
+    "reason": "直接填写脊髓下端变细部分的解剖名称。",
+    "confidence": "high",
+    "basis": "教材脊髓外形段及图：脊髓圆锥，下续终丝。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:219",
+    "effectiveContentHash": "891d673dd3877ba54ecdadd7f03eb62fdf05aa1c195684b157cb930e39b4745e",
+    "level": 2,
+    "reason": "区分梨状肌上、下孔的常见出盆结构，再核对其余各项；无需根据走行线索推导一个新通路。",
+    "confidence": "high",
+    "basis": "教材骶丛及臀部相关段：坐骨、臀下及股后皮神经等经下孔；阴部神经和阴部内血管亦经该孔出盆。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:362",
+    "effectiveContentHash": "c37b3518267b67345e7b3d9aea23a831aec4ba614c846fddce999e46e6f9623e",
+    "level": 1,
+    "reason": "逐项回忆三块眼肌的支配神经，三个配对相互独立。",
+    "confidence": "high",
+    "basis": "教材脑神经段及小结表：上斜肌—滑车、外直肌—展、上睑提肌—动眼。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:388",
+    "effectiveContentHash": "9eacdc380a18aa42e9e11a64e853e6b5c2d299e2106409648be07a860767925d",
+    "level": 2,
+    "reason": "按灰质、白质这一对照轴组织两处结构，额外指出大脑深部也有灰质；无需由比较推导功能异常。",
+    "confidence": "medium",
+    "basis": "教材脊髓内构及大脑端脑结构段；脊髓在相应节段另有侧角，参考答案未将前后角表述为唯一。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:380",
+    "effectiveContentHash": "4a4f5179aa2b368ace9f93a90218d8cb665bb68add0d0e7a3b661c27ddf95fa4",
+    "level": 1,
+    "reason": "依各小问题干分别再认下丘脑与延髓，两个答案独立。",
+    "confidence": "high",
+    "basis": "教材下丘脑功能及延髓外形段；配伍文字参考答案顺序为 C、E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:382",
+    "effectiveContentHash": "dfe0b4faeee97fc9408e7cbefbe94190d7db4fa7a572eb948357fa92388d3980",
+    "level": 2,
+    "reason": "以脊髓短于椎管说明末段神经根为何下行形成马尾；为一个直接的形态关系。",
+    "confidence": "high",
+    "basis": "教材脊髓位置及外形：成人脊髓下端较高，腰骶等下段神经根下行。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:227",
+    "effectiveContentHash": "046b2983cf86eb83bb8e2f3ca202bb9feead70f3f34aa38483e98f7cc963f1ce",
+    "level": 2,
+    "reason": "通过股神经支配股四头肌辨别主要缺损为伸膝，而非踝或髋动作；为经典神经—动作直接关系。",
+    "confidence": "medium",
+    "basis": "教材股神经损伤段直接列不能伸小腿，归因于股四头肌瘫痪。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:384",
+    "effectiveContentHash": "039be77edde49e01e2783dcce7afdd610f5894f2620a5c569251ba25bcf72161",
+    "level": 1,
+    "reason": "直接给出结构定义、位置和三分部，未要求推断病变。",
+    "confidence": "high",
+    "basis": "教材内囊段：位于背侧丘脑、尾状核与豆状核之间，含前肢、膝、后肢。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:430",
+    "effectiveContentHash": "08642f56314b227ae2aaa21ed498bd97272d4bd561b84732b6faac506e0431d5",
+    "level": 1,
+    "reason": "直接回忆视交叉处交叉纤维来自鼻侧半视网膜；解析中的视野定位不进入评分。",
+    "confidence": "high",
+    "basis": "教材视觉传导通路段：鼻侧半交叉，颞侧半不交叉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:226",
+    "effectiveContentHash": "7bf8121ed43020a30891da0f9e00d06454af00d9ce52f6ce05f31c067fe4b029",
+    "level": 2,
+    "reason": "按尺神经与正中神经的前臂支配范围辨析，识别指深屈肌仅尺侧一半；不涉及损伤定位。",
+    "confidence": "high",
+    "basis": "教材尺神经肌支段：尺侧腕屈肌、指深屈肌尺侧半。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:385",
+    "effectiveContentHash": "7ee5576f6b179fa5055c2f1d8de777989c5e29dc3497451e983d6cf70f343862",
+    "level": 1,
+    "reason": "直接列出该版教材的大脑半球常见五叶，无应用。",
+    "confidence": "high",
+    "basis": "教材大脑半球分叶段：额、顶、颞、枕、岛叶。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:398",
+    "effectiveContentHash": "84a89c28b5f8a418506d93c8db8740006a67649f47c9de58902c73e1ad10fdfb",
+    "level": 2,
+    "reason": "沿“传何种感觉、何处换元交叉”两条轴复述两条已学通路，不需要结合症状比较竞争机制。",
+    "confidence": "high",
+    "basis": "教材感觉传导通路段：延髓薄/楔束核换元并交叉，相对脊髓内换元并较早交叉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:392",
+    "effectiveContentHash": "8363ef5aa647b5d10d84bf03bcdfe95d0571592bdc454306628e6742aee24e61",
+    "level": 1,
+    "reason": "按两个独立功能描述直接回忆束名：痛温觉上行与随意运动下行。",
+    "confidence": "high",
+    "basis": "教材脊髓白质主要长束段；配伍文字参考答案顺序为 B、C。"
+  }
+]

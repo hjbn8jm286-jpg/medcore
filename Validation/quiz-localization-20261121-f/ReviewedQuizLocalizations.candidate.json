@@ -1,0 +1,2611 @@
+{
+  "items": [
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "No explanation was provided in the original file.",
+        "options": [
+          "Ureter",
+          "Renal artery",
+          "Renal vein",
+          "Nerves",
+          "Lymphatic vessels"
+        ],
+        "prompt": "Which of the following does not pass through the renal hilum?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "No explanation was provided in the original file.",
+        "options": [
+          "Minor renal calyx",
+          "Major renal calyx",
+          "Renal pelvis",
+          "Renal column",
+          "Adipose tissue"
+        ],
+        "prompt": "Which of the following is not found in the renal sinus?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "No explanation was provided in the original file.",
+        "options": [
+          "Renal fascia, fibrous capsule, adipose capsule",
+          "Fibrous capsule, adipose capsule, renal fascia",
+          "Renal fascia, adipose capsule, fibrous capsule",
+          "Adipose capsule, fibrous capsule, renal fascia",
+          "Adipose capsule, renal fascia, fibrous capsule"
+        ],
+        "prompt": "What is the order of the coverings of the kidney from innermost to outermost?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "No explanation was provided in the original file.",
+        "options": [
+          "Where it crosses the iliac vessels",
+          "Where it crosses the abdominal aorta",
+          "Where it crosses the ductus deferens (in males)",
+          "Where it passes obliquely through the bladder wall",
+          "Where it crosses the uterine artery (in females)"
+        ],
+        "prompt": "Where is the second constriction of the ureter?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "No explanation was provided in the original file.",
+        "options": [
+          "Between the internal urethral orifice and the fundus of the bladder",
+          "Between the interureteric fold and the apex of the bladder",
+          "Between the internal urethral orifice and the apex of the bladder",
+          "Between the internal urethral orifice and the two ureteric orifices",
+          "In the triangular area surrounding the internal urethral orifice"
+        ],
+        "prompt": "Where is the trigone of the bladder located?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "Eine quer verlaufende Schleimhautfalte zwischen den beiden Harnleitermündungen in der Harnblase.",
+        "explanation": "Sie dient beim Auffinden der Harnleitermündungen als Orientierung und trägt zur Begrenzung des Blasendreiecks nach oben bei.",
+        "options": [],
+        "prompt": "Definieren Sie die Plica interureterica.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "Eine Vertiefung in der Mitte des medialen Nierenrands, durch die Nierengefäße, Nierenbecken, Nerven und Lymphgefäße ziehen.",
+        "explanation": "Der Nierenhilus führt in den Nierensinus (Sinus renalis).",
+        "options": [],
+        "prompt": "Definieren Sie den Nierenhilus.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "In Harnflussrichtung beschreibt das Lehrbuch drei physiologische Engstellen: den Übergang vom Nierenbecken zum Harnleiter, die Kreuzung mit den Iliakalgefäßen und den Durchtritt durch die Harnblasenwand. Nach der Gefäßkreuzung liegt nur die letzte dieser Engstellen noch vor dem Stein.\nB beschreibt eine Nachbarschaftsbeziehung, keine Engstelle dieser Einteilung.\nC liegt in Harnflussrichtung vor der Gefäßkreuzung.\nD gehört zur Harnröhre, nicht zum Harnleiter.",
+        "options": [
+          "In dem Abschnitt des Harnleiters, der die Harnblasenwand durchsetzt.",
+          "An der Kreuzung des Harnleiters mit dem Samenleiter beim Mann bzw. mit der Gebärmutterarterie bei der Frau.",
+          "Am Übergang vom Nierenbecken zum Harnleiter.",
+          "An der inneren Harnröhrenöffnung."
+        ],
+        "prompt": "Bei einem Patienten mit einem Harnleiterstein zeigt der Ultraschall, dass der Stein die Engstelle am Kreuzungspunkt des Harnleiters mit den Iliakalgefäßen bereits passiert hat und weiter in Richtung Harnblase wandert. An welcher der im Lehrbuch beschriebenen Engstellen kann der Stein erneut stecken bleiben, bevor er den Harnleiter verlässt?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "A transverse mucosal fold between the two ureteric orifices inside the urinary bladder.",
+        "explanation": "It is a landmark for locating the ureteric orifices and helps form the upper border of the bladder trigone.",
+        "options": [],
+        "prompt": "Define: interureteric crest.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "An indentation in the middle of the medial border of the kidney through which the renal vessels, renal pelvis, nerves and lymphatic vessels pass.",
+        "explanation": "The hilum opens into the renal sinus.",
+        "options": [],
+        "prompt": "Define: hilum of the kidney.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "In the three-narrowing model used by this textbook, the sites in the direction of urine flow are the junction of the renal pelvis and ureter, the crossing of the iliac vessels, and the passage through the bladder wall. The stone is already downstream of the iliac crossing, so the intramural part is the remaining textbook narrowing.\nB describes an anatomical crossing, not one of the textbook narrowings.\nC is upstream of the stone’s current position. The question asks about its downstream course.\nD belongs to the urethra, not the ureter.",
+        "options": [
+          "The part of the ureter that passes through the bladder wall",
+          "The crossing of the ureter with the ductus deferens (in males) or with the uterine artery (in females)",
+          "The junction of the renal pelvis and ureter",
+          "The internal urethral orifice"
+        ],
+        "prompt": "Ultrasonography shows that a patient’s ureteric stone has passed the narrowing where the ureter crosses the iliac vessels and is moving down toward the bladder. Among the narrowings described in this textbook, where could it lodge again before it leaves the ureter?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "Pliegue transversal de la mucosa vesical situado entre los dos orificios ureterales.",
+        "explanation": "Sirve de referencia para localizar los orificios ureterales y contribuye a delimitar el borde superior del trígono vesical.",
+        "options": [],
+        "prompt": "Define la barra interuretérica.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "Depresión en la parte media del borde medial del riñón, por donde pasan los vasos renales, la pelvis renal, los nervios y los vasos linfáticos.",
+        "explanation": "El hilio renal da acceso al seno renal.",
+        "options": [],
+        "prompt": "Define el hilio renal.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "En el sentido del flujo urinario, este manual describe tres estrechamientos fisiológicos: la unión de la pelvis renal con el uréter, el cruce con los vasos ilíacos y el segmento que atraviesa la pared vesical. Después del cruce ilíaco, el último es el único de esos estrechamientos que queda por delante del cálculo.\nB indica una relación anatómica, no un estrechamiento de esta clasificación.\nC se encuentra antes del cruce ilíaco en el sentido del flujo.\nD pertenece a la uretra, no al uréter.",
+        "options": [
+          "En el segmento del uréter que atraviesa la pared vesical.",
+          "En el cruce del uréter con el conducto deferente en el varón o con la arteria uterina en la mujer.",
+          "En la unión de la pelvis renal con el uréter.",
+          "En el orificio interno de la uretra."
+        ],
+        "prompt": "Una ecografía muestra que un cálculo ureteral ya ha pasado el estrechamiento situado en el cruce del uréter con los vasos ilíacos y que sigue descendiendo hacia la vejiga. Según la clasificación del manual, ¿en cuál de estos estrechamientos podría volver a quedar impactado antes de salir del uréter?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "Repli transversal de la muqueuse vésicale situé entre les deux orifices urétéraux.",
+        "explanation": "Il sert de repère pour localiser les orifices urétéraux et participe à la délimitation du bord supérieur du trigone vésical.",
+        "options": [],
+        "prompt": "Définissez le pli interurétérique.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "Dépression au milieu du bord médial du rein, par laquelle passent les vaisseaux rénaux, le pelvis rénal, les nerfs et les vaisseaux lymphatiques.",
+        "explanation": "Le hile du rein donne accès au sinus rénal.",
+        "options": [],
+        "prompt": "Définissez le hile du rein.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "Dans le sens de l’écoulement de l’urine, le manuel décrit trois rétrécissements physiologiques : à la jonction pyélo-urétérale, au croisement avec les vaisseaux iliaques et à la traversée de la paroi vésicale. Le calcul se trouve déjà en aval du croisement iliaque : seule la portion intramurale de l’uretère reste en aval dans cette classification.\nB indique un rapport anatomique, pas un rétrécissement physiologique dans cette classification.\nC est en amont du calcul.\nD appartient à l’urètre, non à l’uretère.",
+        "options": [
+          "Dans la portion de l’uretère qui traverse la paroi vésicale.",
+          "Au croisement de l’uretère avec le canal déférent chez l’homme ou avec l’artère utérine chez la femme.",
+          "À la jonction entre le pelvis rénal et l’uretère.",
+          "À l’orifice urétral interne."
+        ],
+        "prompt": "Chez un patient présentant un calcul urétéral, l’échographie montre que le calcul a déjà franchi le rétrécissement situé au croisement de l’uretère avec les vaisseaux iliaques. Il poursuit sa descente vers la vessie. D’après les rétrécissements décrits dans ce manuel, à quel endroit pourrait-il s’enclaver de nouveau avant de quitter l’uretère ?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "膀胱内の左右の尿管口の間を横に走る粘膜のヒダ。",
+        "explanation": "尿管口を確認する目印となり、膀胱三角の上縁を形づくる。",
+        "options": [],
+        "prompt": "用語説明：尿管間ヒダとは何か。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "腎臓の内側縁の中央部にあるくぼみで、腎血管、腎盂、神経およびリンパ管が出入りする部位。",
+        "explanation": "腎門は腎洞に通じる。",
+        "options": [],
+        "prompt": "用語説明：腎門とは何か。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "この教科書では、尿の流れに沿って、腎盂尿管移行部、腸骨血管との交差部、膀胱壁貫通部の順に三つの生理的狭窄がある。結石はすでに腸骨血管との交差部より下流にあり、進行方向には膀胱壁を貫く壁内部だけが残る。\nBは隣接する構造との位置関係を示し、この分類での生理的狭窄部ではない。\nCは結石の現在位置より上流にある。\nDは尿道の構造であり、尿管の構造ではない。",
+        "options": [
+          "尿管が膀胱壁を貫く部位。",
+          "男性では尿管と精管、女性では尿管と子宮動脈が交差する部位。",
+          "腎盂から尿管への移行部。",
+          "内尿道口。"
+        ],
+        "prompt": "尿管結石のある患者の超音波検査で、結石が腸骨血管と尿管が交差する部位の狭窄をすでに通過し、膀胱に向かって下降していることが分かった。この教科書が挙げる狭窄部のうち、結石が尿管を出る前に再び嵌頓しうるのはどこか。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "방광 안에서 두 요관구 사이를 가로지르는 점막주름이다.",
+        "explanation": "두 요관구를 찾는 표지가 되며 방광삼각의 위쪽 경계를 이룬다.",
+        "options": [],
+        "prompt": "용어 설명: 요관사이주름.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "콩팥 안쪽모서리의 가운데에 있는 오목한 부분으로, 콩팥혈관, 콩팥깔때기, 신경과 림프관이 드나드는 곳이다.",
+        "explanation": "콩팥문은 콩팥굴로 이어진다.",
+        "options": [],
+        "prompt": "용어 설명: 콩팥문.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "이 교재의 세 협착부 분류에서 소변 흐름을 따라 콩팥깔때기와 요관의 이행부, 엉덩혈관과의 교차부, 방광벽을 통과하는 부분이 차례로 위치한다. 결석은 이미 엉덩혈관 교차부보다 하류에 있으므로 남은 부위는 방광벽을 통과하는 부분이다.\nB는 해부학적 교차 관계이지 이 교재의 협착부가 아니다.\nC는 결석의 현재 위치보다 상류에 있다.\nD는 요관이 아니라 요도에 속한다.",
+        "options": [
+          "요관이 방광벽을 통과하는 부분",
+          "요관이 정관(남성) 또는 자궁동맥(여성)과 교차하는 곳",
+          "콩팥깔때기와 요관의 이행부",
+          "속요도구"
+        ],
+        "prompt": "초음파 검사에서 환자의 요관결석이 요관과 엉덩혈관이 교차하는 곳의 협착부를 이미 지나 방광 쪽으로 내려가고 있음이 확인되었다. 이 교재가 설명하는 협착부 가운데, 결석이 요관을 벗어나기 전에 다시 걸릴 수 있는 곳은 어디인가?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "Prega transversal da mucosa vesical situada entre os dois óstios ureterais.",
+        "explanation": "Serve de referência para localizar os óstios ureterais e contribui para delimitar a borda superior do trígono vesical.",
+        "options": [],
+        "prompt": "Defina a prega interuretérica.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "Depressão na parte média da margem medial do rim, por onde passam os vasos renais, a pelve renal, os nervos e os vasos linfáticos.",
+        "explanation": "O hilo renal dá acesso ao seio renal.",
+        "options": [],
+        "prompt": "Defina o hilo renal.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "No sentido do fluxo urinário, o livro descreve três estreitamentos fisiológicos: na junção entre a pelve renal e o ureter, no cruzamento com os vasos ilíacos e na travessia da parede da bexiga. Após o cruzamento ilíaco, só o último desses estreitamentos está à frente do cálculo.\nB descreve uma relação anatômica, não um estreitamento dessa classificação.\nC fica antes do cruzamento ilíaco no sentido do fluxo.\nD pertence à uretra, não ao ureter.",
+        "options": [
+          "Na parte do ureter que atravessa a parede da bexiga.",
+          "No cruzamento do ureter com o ducto deferente no homem ou com a artéria uterina na mulher.",
+          "Na junção da pelve renal com o ureter.",
+          "No óstio interno da uretra."
+        ],
+        "prompt": "A ultrassonografia de um paciente com cálculo ureteral mostra que o cálculo já passou pelo estreitamento no cruzamento do ureter com os vasos ilíacos e continua descendo em direção à bexiga. Segundo a classificação do livro, em qual desses estreitamentos ele pode voltar a ficar impactado antes de sair do ureter?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "value": {
+        "answerText": "Поперечная складка слизистой оболочки мочевого пузыря между двумя устьями мочеточников.",
+        "explanation": "Служит ориентиром для поиска устьев мочеточников и участвует в образовании верхней границы треугольника мочевого пузыря.",
+        "options": [],
+        "prompt": "Дайте определение: межмочеточниковая складка.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "Углубление в средней части медиального края почки, через которое проходят почечные сосуды, почечная лоханка, нервы и лимфатические сосуды.",
+        "explanation": "Ворота почки ведут в почечную пазуху.",
+        "options": [],
+        "prompt": "Дайте определение: ворота почки.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "В принятой в учебнике схеме трёх сужений по ходу тока мочи следуют переход почечной лоханки в мочеточник, пересечение подвздошных сосудов и прохождение через стенку мочевого пузыря. Камень уже расположен ниже места пересечения подвздошных сосудов, поэтому остаётся сужение в толще стенки мочевого пузыря.\nB — анатомическое пересечение, а не сужение в этой схеме.\nC находится выше текущего положения камня.\nD относится к мочеиспускательному каналу, а не к мочеточнику.",
+        "options": [
+          "Часть мочеточника, проходящая через стенку мочевого пузыря",
+          "Место пересечения мочеточника с семявыносящим протоком у мужчин или с маточной артерией у женщин",
+          "Место перехода почечной лоханки в мочеточник",
+          "Внутреннее отверстие мочеиспускательного канала"
+        ],
+        "prompt": "УЗИ показало, что камень мочеточника миновал сужение в месте пересечения мочеточником подвздошных сосудов и продолжает смещаться вниз к мочевому пузырю. В каком из сужений, описанных в этом учебнике, камень может застрять снова, прежде чем выйдет из мочеточника?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "腎內側緣中部的凹陷，是腎血管、腎盂、神經和淋巴管出入的部位。",
+        "explanation": "腎門通向腎竇。",
+        "options": [],
+        "prompt": "名詞解釋：腎門",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "依本教材，順著尿流依序為腎盂與輸尿管交界處、跨越髂血管處及穿過膀胱壁處。結石已到了髂血管交叉處的下游。依這個分類，往膀胱方向剩下的狹窄位於輸尿管穿過膀胱壁的壁內段。\nB 是解剖位置關係，不是本教材列出的生理性狹窄。\nC 已在結石目前位置的上游。\nD 屬於尿道，不屬於輸尿管。",
+        "options": [
+          "輸尿管穿過膀胱壁的部分",
+          "輸尿管與輸精管（男性）或子宮動脈（女性）的交叉處",
+          "腎盂與輸尿管交界處",
+          "尿道內口"
+        ],
+        "prompt": "一名患者有輸尿管結石。超音波顯示，結石已通過輸尿管跨越髂血管處的狹窄，並繼續朝膀胱方向下移。依本教材的狹窄分類，結石在離開輸尿管前，在哪一處狹窄仍可能嵌頓？",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "value": {
+        "answerText": "انخفاض في منتصف الحافة الإنسية للكلية، تمر منه الأوعية الكلوية والحويضة الكلوية والأعصاب والأوعية اللمفية.",
+        "explanation": "يؤدي نقير الكلية إلى الجيب الكلوي.",
+        "options": [],
+        "prompt": "عرّف نقير الكلية.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "value": {
+        "explanation": "وفق نموذج التضيق الثلاثي في هذا الكتاب، تتوالى المواضع باتجاه جريان البول: اتصال الحويضة الكلوية بالحالب، وعبور الأوعية الحرقفية، والمرور عبر جدار المثانة. الحصاة الآن أسفل موضع عبور الأوعية الحرقفية، لذا يبقى موضع التضيق داخل جدار المثانة.\nالخيار B يصف تقاطعا تشريحيا وليس أحد مواضع التضيق في هذا النموذج.\nالخيار C يقع أعلى الموضع الحالي للحصاة، عكس اتجاه حركتها.\nالخيار D جزء من الإحليل لا من الحالب.",
+        "options": [
+          "الجزء من الحالب الذي يمر عبر جدار المثانة",
+          "موضع تقاطع الحالب مع الأسهر عند الذكور أو الشريان الرحمي عند الإناث",
+          "موضع اتصال الحويضة الكلوية بالحالب",
+          "الفوهة الداخلية للإحليل"
+        ],
+        "prompt": "أظهر التصوير بالموجات فوق الصوتية أن حصاة في الحالب تجاوزت موضع التضيق عند عبور الحالب للأوعية الحرقفية، وتواصل نزولها نحو المثانة. من بين مواضع التضيق الموصوفة في هذا الكتاب، أين يمكن أن تنحشر مرة أخرى قبل خروجها من الحالب؟",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "No explanation was provided in the original file.",
+        "options": [
+          "posterior to the terminal part of the left common iliac artery",
+          "across the origin of the left external iliac artery",
+          "across the origin of the left internal iliac artery",
+          "anterior to the terminal part of the left common iliac artery",
+          "anterior to the terminal part of the left internal iliac artery"
+        ],
+        "prompt": "At the inlet of the lesser pelvis, the left ureter passes …",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "No explanation was provided in the original file.",
+        "options": [
+          "It is a solid, broad-bean-shaped organ",
+          "The indentation on its medial border is the renal hilum",
+          "The renal hilum is where the renal blood vessels, lymphatic vessels, nerves, and renal pelvis enter or leave the kidney",
+          "The right renal pedicle is longer than the left",
+          "The structures passing through the renal hilum are enclosed in connective tissue and together form the renal pedicle"
+        ],
+        "prompt": "Which statement about the morphology of the kidney is incorrect?",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "en",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "The same disease may present with different patterns because the time of onset, region, disease stage or type, or the patient’s constitution differs. Treatment therefore differs.",
+        "explanation": "The disease is the same, but the patterns and methods of treatment differ. Conversely, in treating different diseases alike, the disease names differ but the pathogenesis and patterns are similar.",
+        "options": [],
+        "prompt": "Different treatments for the same disease",
+        "references": [
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "en",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "As different diseases evolve, they can develop broadly similar pathogenesis and present with broadly similar patterns. The same treatment methods and medicinal formulas are therefore used.",
+        "explanation": "What matters is whether the current pathogenesis and patterns are broadly similar, not whether the diseases have the same name. Conversely, the same disease can present with different patterns at different stages or in different people, making treatment differ.",
+        "options": [],
+        "prompt": "Same treatment for different diseases",
+        "references": [
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "fr",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "Une même maladie peut se manifester par des syndromes différents selon le moment de survenue, la région, le stade ou le type de la maladie, ou encore la constitution du patient. Le traitement diffère en conséquence.",
+        "explanation": "La maladie est la même, mais le syndrome et la méthode thérapeutique diffèrent. À l’inverse, des maladies de noms différents peuvent recevoir le même traitement si les mécanismes pathogéniques et les syndromes sont proches.",
+        "options": [],
+        "prompt": "Une même maladie, des traitements différents",
+        "references": [
+          "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers10-12/010049941.pdf",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "fr",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "Des maladies différentes peuvent, au cours de leur évolution, présenter des mécanismes pathogéniques et des syndromes globalement similaires. On emploie alors les mêmes méthodes thérapeutiques et les mêmes formules médicinales.",
+        "explanation": "Le critère est la similitude des mécanismes pathogéniques et des syndromes au moment considéré, et non celle des noms des maladies. À l’inverse, une même maladie peut présenter des syndromes différents selon le stade ou la personne, ce qui conduit à des traitements différents.",
+        "options": [],
+        "prompt": "Des maladies différentes, un même traitement",
+        "references": [
+          "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers10-12/010049941.pdf",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "ja",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "同じ病気でも、発症時期や地域、病期や病型、患者の体質などの違いによって現れる証（しょう）が異なるため、治法も異なる。",
+        "explanation": "病気は同じでも証が異なり、治法も異なる。これに対し、異病同治では病名は異なるが、病機と証が近い。",
+        "options": [],
+        "prompt": "同病異治",
+        "references": [
+          "https://www.pharm.or.jp/words/post-60.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "ja",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "異なる病気でも、その経過のなかで病機が概ね共通し、同様の証（しょう）を呈する場合には、同じ治法と方薬を用いる。",
+        "explanation": "判断の基準は、その時点の病機と証が概ね共通しているかどうかであり、病名が同じかどうかではない。対して同病異治では、同じ病気でも、病期や患者によって異なる証を呈するため、治療も異なる。",
+        "options": [],
+        "prompt": "異病同治",
+        "references": [
+          "https://www.pharm.or.jp/words/post-60.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "zh-Hant",
+      "questionFingerprint": "10858d0d9d52a767091728fdababf5abe71fd6bfe2adf2d8ac5e10a1937d41f4",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:573",
+      "value": {
+        "answerText": "同一種疾病，因發病時間、地域、病程階段或疾病類型，以及患者體質等有所不同，可呈現不同的證候，因此採取不同的治法。",
+        "explanation": "關鍵是疾病相同、證候不同、治法也不同。相對地，異病同治的病名不同，但病機與證候相近。",
+        "options": [],
+        "prompt": "同病異治",
+        "references": [
+          "https://build.fhir.org/ig/nricmig/Nricm_TWCMIG/ValueSet-twcm-therapeuticprinciples.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "021c0de8b01d6656b190bd13bca4f3ef5ab2447c070a29b605ad74e8d6c36a22"
+      }
+    },
+    {
+      "editionID": "9787524703235",
+      "language": "zh-Hant",
+      "questionFingerprint": "23850e99b7a7ac99b3baa1de327a26f3d7e8997d4c1bf6121ad37a20ab14f136",
+      "questionID": "E1CB0039-0000-4000-8000-000000000001:575",
+      "value": {
+        "answerText": "不同疾病在發展變化過程中，可能出現大致相同的病機，呈現大致相同的證候，因此可採用相同的治法與方藥。",
+        "explanation": "判斷的關鍵是當下的病機與證候是否大致相同，而不是病名是否相同。相對地，同病異治是同一種疾病在不同階段或不同個體呈現不同的證候，因此治療不同。",
+        "options": [],
+        "prompt": "異病同治",
+        "references": [
+          "https://build.fhir.org/ig/nricmig/Nricm_TWCMIG/ValueSet-twcm-therapeuticprinciples.html",
+          "https://www.who.int/publications/i/item/9789240042322"
+        ],
+        "sourceDigest": "ca08dbd62707f0605bed43e20fe0c2c4670049e8b9302c60e68650eabad93d63"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: العمود الكلوي امتداد من القشرة الكلوية بين الأهرام الكلوية. أمّا الجيب الكلوي فيحتوي على الكؤوس الصغرى والكبرى والحويضة والأوعية الكلوية والنسيج الشحمي.",
+        "options": [
+          "الكأس الكلوية الصغرى",
+          "الكأس الكلوية الكبرى",
+          "الحويضة الكلوية",
+          "العمود الكلوي",
+          "النسيج الشحمي"
+        ],
+        "prompt": "أيٌّ مما يأتي لا يوجد داخل الجيب الكلوي؟",
+        "references": [
+          "https://arab-ency.com.sy/details/15455",
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: أغلفة الكلية من الداخل إلى الخارج هي المحفظة الليفية، ثم المحفظة الشحمية، ثم اللفافة الكلوية.",
+        "options": [
+          "اللفافة الكلوية، المحفظة الليفية، المحفظة الشحمية",
+          "المحفظة الليفية، المحفظة الشحمية، اللفافة الكلوية",
+          "اللفافة الكلوية، المحفظة الشحمية، المحفظة الليفية",
+          "المحفظة الشحمية، المحفظة الليفية، اللفافة الكلوية",
+          "المحفظة الشحمية، اللفافة الكلوية، المحفظة الليفية"
+        ],
+        "prompt": "ما ترتيب أغلفة الكلية من الداخل إلى الخارج؟",
+        "references": [
+          "https://arab-ency.com.sy/details/4873",
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "شرح إضافي وفق الكتاب المقرّر: مثلث المثانة منطقة على السطح الداخلي لقاعها. تحدّه ثلاث فوهات: فوهتا الحالبين والفوهة الداخلية للإحليل. وتمتد الطية بين الحالبين على الحافة الواصلة بين فوهتيهما. ذكر فوهة الإحليل وحدها لا يكفي لتحديد حدود المثلث.",
+        "options": [
+          "بين الفوهة الداخلية للإحليل وقاع المثانة",
+          "بين الطية بين الحالبين وقمة المثانة",
+          "بين الفوهة الداخلية للإحليل وقمة المثانة",
+          "بين الفوهة الداخلية للإحليل وفوهتي الحالبين",
+          "في المنطقة المثلثة المحيطة بالفوهة الداخلية للإحليل"
+        ],
+        "prompt": "أين يقع مثلث المثانة؟",
+        "references": [
+          "https://spu.edu.sy/downloads/files/1535982315_Pelvic%20Pain.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 99: يذكر الكتاب الحويضة الكلوية، لا الحالب، ضمن التراكيب التي تمرّ عبر نقير الكلية، ويصف استمرار الحويضة في الحالب بعد خروجها من النقير. لذا فالإجابة المقصودة في هذه الطبعة هي الحالب.",
+        "options": [
+          "الحالب",
+          "الشريان الكلوي",
+          "الوريد الكلوي",
+          "الأعصاب",
+          "الأوعية اللمفية"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: أيٌّ من التراكيب الآتية لا يمرّ عبر نقير الكلية؟",
+        "references": [
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf",
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 102 من النسخة الإلكترونية: عند مدخل الحوض الصغير، يعبر الحالب الأوعية الحرقفية؛ ويسمّي الكتاب هذا الموضع التضيّق الأوسط. أمّا عبور جدار المثانة فيوافق التضيّق السفلي في تقسيمه.",
+        "options": [
+          "عند عبوره الأوعية الحرقفية",
+          "عند تقاطعه مع الأبهر البطني",
+          "عند تقاطعه مع الأسهر (عند الذكور)",
+          "حيث يعبر جدار المثانة عبورًا مائلًا",
+          "عند تقاطعه مع الشريان الرحمي (عند الإناث)"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: أين يقع التضيّق الثاني للحالب؟",
+        "references": [
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf",
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 101: يمرّ الحالب الأيسر أمام النهاية البعيدة للشريان الحرقفي المشترك الأيسر في الوصف الوارد في الكتاب. ويقابل ذلك مرور الحالب الأيمن أمام منشأ الشريان الحرقفي الخارجي الأيمن.",
+        "options": [
+          "خلف النهاية البعيدة للشريان الحرقفي المشترك الأيسر",
+          "عند منشأ الشريان الحرقفي الخارجي الأيسر",
+          "عند منشأ الشريان الحرقفي الداخلي الأيسر",
+          "أمام النهاية البعيدة للشريان الحرقفي المشترك الأيسر",
+          "أمام النهاية البعيدة للشريان الحرقفي الداخلي الأيسر"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: عند مدخل الحوض الصغير، أين يمرّ الحالب الأيسر؟",
+        "references": [
+          "https://bu.edu.eg/portal/uploads/discussed_thesis/10794095/10794095_A.pdf",
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "شرح إضافي بحسب الطبعة السادسة، ص. 99: يذكر الكتاب أن السويقة الكلوية اليمنى أقصر من اليسرى، لا أطول. ويُقصد بالسويقة هنا حزمة التراكيب المارّة عبر نقير الكلية، التي يحيط بها نسيج ضام.",
+        "options": [
+          "هي عضو مصمت يشبه حبة الفول في شكله",
+          "التقعّر في الحافة الإنسية للكلية هو نقيرها",
+          "نقير الكلية موضع مرور الأوعية الدموية الكلوية والأوعية اللمفية والأعصاب والحويضة الكلوية",
+          "السويقة الكلوية اليمنى أطول من اليسرى",
+          "تُحاط التراكيب المارّة عبر نقير الكلية بنسيج ضام، وتشكّل معًا السويقة الكلوية"
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب التشريح البشري: أيٌّ من العبارات الآتية عن شكل الكلية وبنيتها الظاهرة غير صحيحة؟",
+        "references": [
+          "https://wd.fmpm.uca.ma/biblio/theses/annee-htm/FT/2021/these28-21.pdf",
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Parmi les structures qui franchissent le hile, le manuel nomme les vaisseaux rénaux, les nerfs, les vaisseaux lymphatiques et le pelvis rénal. Il décrit ce dernier comme se rétrécissant après le hile et se poursuivant par l’uretère. La réponse attendue distingue donc le pelvis rénal (bassinet) de l’uretère, suivant la description de cette édition.",
+        "options": [
+          "Uretère",
+          "Artère rénale",
+          "Veine rénale",
+          "Nerfs",
+          "Vaisseaux lymphatiques"
+        ],
+        "prompt": "D’après la 6e édition du manuel, laquelle de ces structures ne passe pas par le hile du rein ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pelvis+r%C3%A9nal"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Le sinus rénal contient notamment les calices mineurs et majeurs, le pelvis rénal, des vaisseaux rénaux et du tissu adipeux. Les colonnes rénales sont des prolongements du cortex entre les pyramides, et non des éléments du contenu du sinus.",
+        "options": [
+          "Calice rénal mineur",
+          "Calice rénal majeur",
+          "Pelvis rénal",
+          "Colonne rénale",
+          "Tissu adipeux"
+        ],
+        "prompt": "Laquelle de ces structures ne se trouve pas dans le sinus rénal ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 100 de la version électronique). La capsule fibreuse est directement appliquée à la surface du rein. Elle est entourée par la capsule adipeuse, elle-même située en dedans du fascia rénal.",
+        "options": [
+          "Fascia rénal, capsule fibreuse, capsule adipeuse",
+          "Capsule fibreuse, capsule adipeuse, fascia rénal",
+          "Fascia rénal, capsule adipeuse, capsule fibreuse",
+          "Capsule adipeuse, capsule fibreuse, fascia rénal",
+          "Capsule adipeuse, fascia rénal, capsule fibreuse"
+        ],
+        "prompt": "Dans quel ordre se succèdent les enveloppes du rein, de la plus profonde à la plus superficielle ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=capsule+adipeuse+p%C3%A9rir%C3%A9nale"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 102 de la version électronique). Le manuel situe le rétrécissement moyen au croisement des vaisseaux iliaques, à l’entrée du petit bassin. Il situe le rétrécissement inférieur dans la paroi vésicale.",
+        "options": [
+          "Au croisement des vaisseaux iliaques",
+          "Au croisement de l’aorte abdominale",
+          "Au croisement du conduit déférent (chez l’homme)",
+          "Lors de son passage oblique à travers la paroi vésicale",
+          "Au croisement de l’artère utérine (chez la femme)"
+        ],
+        "prompt": "Dans le découpage anatomique de la 6e édition du manuel, où se trouve le deuxième rétrécissement de l’uretère ?",
+        "references": [
+          "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf",
+          "https://www.urofrance.org/wp-content/uploads/2023/06/Tumeurs-urotheliales.pdf",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8096766/"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 103). Le trigone est une région de la face interne du fond de la vessie. Ses trois sommets sont les deux orifices urétéraux et l’orifice interne de l’urètre. Le pli interurétérique relie les deux orifices urétéraux. L’orifice interne de l’urètre, à lui seul, ne suffit pas à définir les limites du trigone.",
+        "options": [
+          "Entre l’orifice interne de l’urètre et le fond de la vessie",
+          "Entre le pli interurétérique et l’apex de la vessie",
+          "Entre l’orifice interne de l’urètre et l’apex de la vessie",
+          "Entre l’orifice interne de l’urètre et les deux orifices urétéraux",
+          "Dans la zone triangulaire qui entoure l’orifice interne de l’urètre"
+        ],
+        "prompt": "Où se situe le trigone vésical ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=trigone+v%C3%A9sical",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=pli+interur%C3%A9t%C3%A9rique"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 101). Dans la description du manuel, l’uretère gauche passe en avant de la portion terminale de l’artère iliaque commune gauche. À droite, le manuel le fait passer en avant de l’origine de l’artère iliaque externe droite.",
+        "options": [
+          "En arrière de la portion terminale de l’artère iliaque commune gauche",
+          "En croisant l’origine de l’artère iliaque externe gauche",
+          "En croisant l’origine de l’artère iliaque interne gauche",
+          "En avant de la portion terminale de l’artère iliaque commune gauche",
+          "En avant de la portion terminale de l’artère iliaque interne gauche"
+        ],
+        "prompt": "D’après la 6e édition du manuel, à l’entrée du petit bassin, où passe l’uretère gauche ?",
+        "references": [
+          "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition du manuel (p. 99). Le manuel décrit le pédicule rénal droit comme plus court que le gauche. Dans ce contexte, le pédicule désigne l’ensemble des structures qui franchissent le hile, réunies dans une enveloppe conjonctive ; il ne désigne pas une artère ou une veine prise isolément.",
+        "options": [
+          "C’est un organe plein, en forme de fève",
+          "L’échancrure du bord médial correspond au hile du rein",
+          "Le hile du rein livre passage aux vaisseaux sanguins rénaux, aux vaisseaux lymphatiques, aux nerfs et au pelvis rénal",
+          "Le pédicule rénal droit est plus long que le gauche",
+          "Les structures qui franchissent le hile du rein sont engainées dans du tissu conjonctif et constituent ensemble le pédicule rénal"
+        ],
+        "prompt": "D’après la 6e édition du manuel, laquelle de ces affirmations sur la morphologie du rein est fausse ?",
+        "references": [
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=sinus+du+rein",
+          "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=rein"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): Am Nierenhilus treten Nierenarterie, Nierenvene, Lymphgefäße, Nerven und Nierenbecken ein oder aus. Das Nierenbecken verjüngt sich nach dem Austritt aus dem Hilus und geht in den Harnleiter über.",
+        "options": [
+          "Harnleiter",
+          "Nierenarterie",
+          "Nierenvene",
+          "Nerven",
+          "Lymphgefäße"
+        ],
+        "prompt": "Welche der folgenden Strukturen zieht nach der Darstellung in der 6. Ausgabe des Lehrbuchs nicht durch den Nierenhilus?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+          "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): Zum Inhalt des Nierensinus gehören unter anderem die kleinen und großen Nierenkelche, das Nierenbecken, Nierengefäße und Fettgewebe. Die Nierensäulen sind dagegen Fortsätze der Nierenrinde zwischen den Nierenpyramiden.",
+        "options": [
+          "Kleiner Nierenkelch",
+          "Großer Nierenkelch",
+          "Nierenbecken",
+          "Nierensäule",
+          "Fettgewebe"
+        ],
+        "prompt": "Welche der folgenden Strukturen gehört nicht zum Inhalt des Nierensinus?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+          "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 100, ISBN 9787524700302): Von innen nach außen folgen aufeinander die Faserkapsel der Niere, die perirenale Fettkapsel und die Nierenfaszie (Fascia renalis).",
+        "options": [
+          "Nierenfaszie, Faserkapsel, Fettkapsel",
+          "Faserkapsel, Fettkapsel, Nierenfaszie",
+          "Nierenfaszie, Fettkapsel, Faserkapsel",
+          "Fettkapsel, Faserkapsel, Nierenfaszie",
+          "Fettkapsel, Nierenfaszie, Faserkapsel"
+        ],
+        "prompt": "In welcher Reihenfolge liegen die Nierenhüllen von innen nach außen?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (elektronische Seite 102, ISBN 9787524700302): Die zweite Engstelle liegt am Eingang zum kleinen Becken, wo der Harnleiter die Iliakalgefäße kreuzt. Die dritte Engstelle liegt dagegen innerhalb der Harnblasenwand.",
+        "options": [
+          "An der Kreuzung mit den Iliakalgefäßen",
+          "An der Kreuzung mit der Bauchaorta",
+          "An der Kreuzung mit dem Samenleiter (beim Mann)",
+          "Am schrägen Durchtritt durch die Harnblasenwand",
+          "An der Kreuzung mit der Gebärmutterarterie (bei der Frau)"
+        ],
+        "prompt": "Wo liegt nach der Einteilung in der 6. Ausgabe des Lehrbuchs die zweite Engstelle des Harnleiters?",
+        "references": [
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 103, ISBN 9787524700302): Auf der Innenseite des Blasengrundes bilden die beiden Harnleitermündungen und die innere Harnröhrenöffnung die drei Eckpunkte des Harnblasendreiecks. Die innere Harnröhrenöffnung allein reicht nicht aus, um seine Grenzen zu bestimmen.",
+        "options": [
+          "Zwischen der inneren Harnröhrenöffnung und dem Blasengrund",
+          "Zwischen der Plica interureterica und der Blasenspitze",
+          "Zwischen der inneren Harnröhrenöffnung und der Blasenspitze",
+          "Zwischen der inneren Harnröhrenöffnung und den beiden Harnleitermündungen",
+          "Im dreieckigen Bereich um die innere Harnröhrenöffnung"
+        ],
+        "prompt": "Wo liegt das Harnblasendreieck (Trigonum vesicae)?",
+        "references": [
+          "https://refubium.fu-berlin.de/bitstream/fub188/4624/1/Binder_lastcall.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "https://anatomische-gesellschaft.de/wp-content/uploads/hp-old/ta2023ag_2023-12-15.pdf",
+          "https://edoc.ub.uni-muenchen.de/16934/1/Herlemann_Annika.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 101, ISBN 9787524700302): Die Lehrbuchausgabe beschreibt den linken Harnleiter vor dem Endabschnitt der linken Arteria iliaca communis. Rechts verläuft der Harnleiter nach derselben Darstellung vor dem Ursprung der rechten Arteria iliaca externa. Diese Angaben beschreiben die hier gelehrte typische Anordnung.",
+        "options": [
+          "Hinter dem Endabschnitt der linken Arteria iliaca communis",
+          "Am Ursprung der linken Arteria iliaca externa",
+          "Am Ursprung der linken Arteria iliaca interna",
+          "Vor dem Endabschnitt der linken Arteria iliaca communis",
+          "Vor dem Endabschnitt der linken Arteria iliaca interna"
+        ],
+        "prompt": "Wo verläuft der linke Harnleiter am Eingang zum kleinen Becken nach der typischen Beschreibung in der 6. Ausgabe des Lehrbuchs?",
+        "references": [
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "https://shop.elsevier.de/media/wysiwyg/PDF/DE/9783437459009.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Ergänzende Erläuterung auf Grundlage der 6. chinesischen Lehrbuchausgabe (S. 99, ISBN 9787524700302): In dieser Ausgabe ist der rechte Nierenstiel kürzer als der linke. Mit Nierenstiel ist hier das von Bindegewebe umgebene Bündel der am Hilus ein- und austretenden Strukturen gemeint; der Hilus selbst ist die Einbuchtung am medialen Nierenrand.",
+        "options": [
+          "Die Niere ist ein solides, bohnenförmiges Organ.",
+          "Die Einbuchtung am medialen Rand der Niere ist der Nierenhilus.",
+          "Der Nierenhilus ist die Ein- bzw. Austrittsstelle für Nierengefäße, Lymphgefäße, Nerven und das Nierenbecken.",
+          "Der rechte Nierenstiel ist länger als der linke.",
+          "Die am Nierenhilus ein- bzw. austretenden Strukturen sind von Bindegewebe umgeben und bilden zusammen den Nierenstiel."
+        ],
+        "prompt": "Welche Aussage zur äußeren Anatomie der Niere ist laut der 6. Ausgabe des Lehrbuchs falsch?",
+        "references": [
+          "https://shop.thieme.de/api/media-proxy?url=https%3A%2F%2Fnginx%2Fmedia%2F5e%2Fcb%2F77%2F1659427190%2F9783132413016_sachverzeichnis.pdf%3Fts%3D1659427190",
+          "https://www.ub.uni-heidelberg.de/ausstellungen/anatomie2013/exponate/sektion3/III_02c.html",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). El manual incluye entre las estructuras que pasan por el hilio los vasos renales, los nervios, los vasos linfáticos y la pelvis renal. Describe que la pelvis se estrecha después de salir del hilio y se continúa con el uréter. Esa distinción es la que exige la pregunta.",
+        "options": [
+          "Uréter",
+          "Arteria renal",
+          "Vena renal",
+          "Nervios",
+          "Vasos linfáticos"
+        ],
+        "prompt": "Según la 6.ª edición del manual, ¿cuál de las siguientes estructuras no atraviesa el hilio renal?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=111779",
+          "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). En el seno renal se encuentran los cálices menores y mayores, la pelvis renal, vasos renales y tejido adiposo. Las columnas renales son prolongaciones de la corteza entre las pirámides renales y no forman parte del contenido del seno.",
+        "options": [
+          "Cáliz renal menor",
+          "Cáliz renal mayor",
+          "Pelvis renal",
+          "Columna renal",
+          "Tejido adiposo"
+        ],
+        "prompt": "¿Cuál de las siguientes estructuras no se encuentra en el seno renal?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=43716",
+          "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 100 de la versión electrónica). La cápsula fibrosa recubre directamente la superficie del riñón. Por fuera de ella se encuentra la cápsula adiposa, rodeada a su vez por la fascia renal.",
+        "options": [
+          "Fascia renal, cápsula fibrosa, cápsula adiposa",
+          "Cápsula fibrosa, cápsula adiposa, fascia renal",
+          "Fascia renal, cápsula adiposa, cápsula fibrosa",
+          "Cápsula adiposa, cápsula fibrosa, fascia renal",
+          "Cápsula adiposa, fascia renal, cápsula fibrosa"
+        ],
+        "prompt": "¿En qué orden se disponen las cubiertas del riñón, de dentro afuera?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=883446",
+          "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 102 de la versión electrónica). El manual sitúa el estrechamiento medio en el cruce con los vasos ilíacos, a la entrada de la pelvis menor. En esa clasificación, el estrechamiento inferior se encuentra dentro de la pared vesical.",
+        "options": [
+          "En el cruce con los vasos ilíacos",
+          "En el cruce con la aorta abdominal",
+          "En el cruce con el conducto deferente (en el varón)",
+          "En su paso oblicuo por la pared vesical",
+          "En el cruce con la arteria uterina (en la mujer)"
+        ],
+        "prompt": "Según la clasificación anatómica de la 6.ª edición del manual, ¿dónde se encuentra el segundo estrechamiento del uréter?",
+        "references": [
+          "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf",
+          "https://alianza.bunam.unam.mx/cch/caracteristicas-anatomofisiologicas-del-sistema-urogenital-masculino/"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 103). El trígono ocupa una región de la cara interna del fondo de la vejiga. Tiene tres vértices: los dos orificios ureterales y el orificio interno de la uretra. Los dos orificios ureterales están unidos por el pliegue interuretérico. El orificio uretral interno por sí solo no basta para delimitar el trígono.",
+        "options": [
+          "Entre el orificio interno de la uretra y el fondo de la vejiga",
+          "Entre el pliegue interuretérico y el vértice de la vejiga",
+          "Entre el orificio interno de la uretra y el vértice de la vejiga",
+          "Entre el orificio interno de la uretra y los dos orificios ureterales",
+          "En la región triangular que rodea el orificio interno de la uretra"
+        ],
+        "prompt": "¿Dónde se encuentra el trígono vesical?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=242361",
+          "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/octubre/0674660/0674660_A1.pdf",
+          "https://biblioteca.galileo.edu/xmlui/bitstream/handle/123456789/1018/2019-T-lf-029_chavez_corado_marelin_sugeidi.pdf?sequence=1"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 101). El manual describe que el uréter izquierdo pasa por delante del segmento terminal de la arteria ilíaca común izquierda. En el lado derecho, describe el paso del uréter por delante del origen de la arteria ilíaca externa derecha.",
+        "options": [
+          "Por detrás del segmento terminal de la arteria ilíaca común izquierda",
+          "A la altura del origen de la arteria ilíaca externa izquierda",
+          "A la altura del origen de la arteria ilíaca interna izquierda",
+          "Por delante del segmento terminal de la arteria ilíaca común izquierda",
+          "Por delante del segmento terminal de la arteria ilíaca interna izquierda"
+        ],
+        "prompt": "Según la 6.ª edición del manual, ¿por dónde pasa el uréter izquierdo a la entrada de la pelvis menor?",
+        "references": [
+          "https://anatomia.facmed.unam.mx/wp-content/uploads/Ciclo2018-2019/listasEstructurasIdentificar4.pdf",
+          "https://tesiunamdocumentos.dgb.unam.mx/pmig2018/0037249/0037249.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Explicación complementaria según la 6.ª edición del manual (pág. 99). Según el manual, el pedículo renal derecho es más corto que el izquierdo. En este contexto, el pedículo es el conjunto de estructuras que atraviesan el hilio y que están rodeadas por tejido conjuntivo; el término no se refiere a una arteria o vena por separado.",
+        "options": [
+          "Es un órgano macizo con forma de haba",
+          "La escotadura del borde medial corresponde al hilio renal",
+          "Por el hilio renal pasan los vasos sanguíneos renales, los vasos linfáticos, los nervios y la pelvis renal",
+          "El pedículo renal derecho es más largo que el izquierdo",
+          "Las estructuras que atraviesan el hilio renal están envueltas en tejido conjuntivo y forman en conjunto el pedículo renal"
+        ],
+        "prompt": "Según la 6.ª edición del manual, ¿cuál de las siguientes afirmaciones sobre la morfología del riñón es incorrecta?",
+        "references": [
+          "https://dtme.ranm.es/dtm/ver.php?id=111779",
+          "https://histo.uaz.edu.mx/TortorAna/ch26/ch26_RmzRgz.htm"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): A artéria renal, a veia renal, os nervos, os vasos linfáticos e a pelve renal passam pelo hilo. Após sair do hilo, a pelve renal se estreita e continua como ureter.",
+        "options": [
+          "Ureter",
+          "Artéria renal",
+          "Veia renal",
+          "Nervos",
+          "Vasos linfáticos"
+        ],
+        "prompt": "Segundo a descrição da 6ª edição chinesa do livro-texto, qual das estruturas a seguir não passa pelo hilo renal?",
+        "references": [
+          "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): O seio renal contém, entre outras estruturas, os cálices renais menores e maiores, a pelve renal, vasos renais e tecido adiposo. As colunas renais são prolongamentos do córtex renal entre as pirâmides renais.",
+        "options": [
+          "Cálice renal menor",
+          "Cálice renal maior",
+          "Pelve renal",
+          "Coluna renal",
+          "Tecido adiposo"
+        ],
+        "prompt": "Qual das estruturas a seguir não faz parte do conteúdo do seio renal?",
+        "references": [
+          "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 100 da edição eletrônica, ISBN 9787524700302): Do revestimento mais interno ao mais externo, a sequência é cápsula fibrosa, cápsula adiposa perirrenal e fáscia renal.",
+        "options": [
+          "Fáscia renal, cápsula fibrosa, cápsula adiposa",
+          "Cápsula fibrosa, cápsula adiposa, fáscia renal",
+          "Fáscia renal, cápsula adiposa, cápsula fibrosa",
+          "Cápsula adiposa, cápsula fibrosa, fáscia renal",
+          "Cápsula adiposa, fáscia renal, cápsula fibrosa"
+        ],
+        "prompt": "Qual é a ordem dos revestimentos do rim, de dentro para fora?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 102 da edição eletrônica, ISBN 9787524700302): O segundo estreitamento fica na entrada da pelve menor, onde o ureter cruza os vasos ilíacos. Já o terceiro estreitamento fica dentro da parede da bexiga.",
+        "options": [
+          "No cruzamento com os vasos ilíacos",
+          "No cruzamento com a aorta abdominal",
+          "No cruzamento com o ducto deferente (no homem)",
+          "Na passagem oblíqua pela parede da bexiga",
+          "No cruzamento com a artéria uterina (na mulher)"
+        ],
+        "prompt": "Na divisão adotada na 6ª edição chinesa do livro-texto, onde fica o segundo estreitamento do ureter?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://www.unichristus.edu.br/wp-content/uploads/2024/04/E-book-Anatomia-de-Casos-Clinicos-Digital-Folha-de-Rosto-Corrigida.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 103 da edição eletrônica, ISBN 9787524700302): O trígono fica na superfície interna do fundo da bexiga. Seus três vértices correspondem aos dois óstios ureterais e ao óstio interno da uretra. A menção isolada ao óstio interno da uretra não basta para delimitar o trígono.",
+        "options": [
+          "Entre o óstio interno da uretra e o fundo da bexiga",
+          "Entre a prega interuretérica e o ápice da bexiga",
+          "Entre o óstio interno da uretra e o ápice da bexiga",
+          "Entre o óstio interno da uretra e os dois óstios ureterais",
+          "Na região triangular ao redor do óstio interno da uretra"
+        ],
+        "prompt": "Onde se situa o trígono da bexiga?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://www.unichristus.edu.br/wp-content/uploads/2024/04/E-book-Anatomia-de-Casos-Clinicos-Digital-Folha-de-Rosto-Corrigida.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 101 da edição eletrônica, ISBN 9787524700302): Na disposição típica descrita no livro, o ureter esquerdo passa anteriormente ao segmento terminal da artéria ilíaca comum esquerda. À direita, o ureter passa anteriormente à origem da artéria ilíaca externa direita.",
+        "options": [
+          "Posteriormente ao segmento terminal da artéria ilíaca comum esquerda",
+          "Ao nível da origem da artéria ilíaca externa esquerda",
+          "Ao nível da origem da artéria ilíaca interna esquerda",
+          "Anteriormente ao segmento terminal da artéria ilíaca comum esquerda",
+          "Anteriormente ao segmento terminal da artéria ilíaca interna esquerda"
+        ],
+        "prompt": "Na entrada da pelve menor, por onde passa o ureter esquerdo, segundo a descrição típica da 6ª edição chinesa do livro-texto?",
+        "references": [
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): Segundo o livro, o pedículo renal direito é mais curto que o esquerdo. Nesta descrição, o pedículo é o conjunto de estruturas que passam pelo hilo, reunidas por tecido conjuntivo; o hilo, por sua vez, é a depressão na margem medial do rim.",
+        "options": [
+          "O rim é um órgão maciço em forma de feijão.",
+          "A depressão na margem medial do rim é o hilo renal.",
+          "O hilo renal é o local de passagem dos vasos sanguíneos renais, dos vasos linfáticos, dos nervos e da pelve renal.",
+          "O pedículo renal direito é mais longo que o esquerdo.",
+          "As estruturas que passam pelo hilo renal são envolvidas por tecido conjuntivo e formam o pedículo renal."
+        ],
+        "prompt": "Qual afirmação sobre a morfologia do rim está incorreta segundo a 6ª edição chinesa do livro-texto?",
+        "references": [
+          "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+          "https://new.scielo.br/j/rcbc/a/9hKmVSPGBT7mhcWktGdMskd/?ilang=pt_BR&lang=pt",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+          "https://md.uninta.edu.br/geral/fisiologia-basica/"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、99頁）：同版では、腎門を出入りする構造として腎動脈、腎静脈、リンパ管、神経、腎盂を挙げている。腎盂は腎門を出た後に細くなり、尿管へ移行するとしている。この設問では、腎門を通る腎盂と、それに続く尿管を区別する。",
+        "options": [
+          "尿管",
+          "腎動脈",
+          "腎静脈",
+          "神経",
+          "リンパ管"
+        ],
+        "prompt": "中国語原典『人体解剖学』第6版の記載によると、次のうち腎門を通らないものはどれか。",
+        "references": [
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/328/1/dissection-manual.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、99頁）：腎洞には、小腎杯、大腎杯、腎盂、腎血管、脂肪組織などがある。腎柱は腎錐体の間に入り込んだ腎皮質であり、腎洞の内容物ではない。",
+        "options": [
+          "小腎杯",
+          "大腎杯",
+          "腎盂",
+          "腎柱",
+          "脂肪組織"
+        ],
+        "prompt": "次のうち、腎洞に含まれないものはどれか。",
+        "references": [
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/328/1/dissection-manual.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版100頁）：腎臓の表面を直接覆うのは線維被膜である。その外側に脂肪被膜があり、さらに外側を腎筋膜が包む。",
+        "options": [
+          "腎筋膜、線維被膜、脂肪被膜",
+          "線維被膜、脂肪被膜、腎筋膜",
+          "腎筋膜、脂肪被膜、線維被膜",
+          "脂肪被膜、線維被膜、腎筋膜",
+          "脂肪被膜、腎筋膜、線維被膜"
+        ],
+        "prompt": "腎臓を覆う構造を、腎臓の表面に近いものから順に並べたものはどれか。",
+        "references": [
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+          "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=BE1201&jn=2026"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版102頁）：同版では、小骨盤入口で尿管が腸骨血管を乗り越える部位を中部の狭窄とし、膀胱壁内を下部の狭窄としている。",
+        "options": [
+          "腸骨血管と交差する部位",
+          "腹大動脈と交差する部位",
+          "精管と交差する部位（男性）",
+          "膀胱壁を斜めに貫く部位",
+          "子宮動脈と交差する部位（女性）"
+        ],
+        "prompt": "中国語原典『人体解剖学』第6版の区分では、尿管の第2狭窄部はどこにあるか。",
+        "references": [
+          "https://www.jsum.or.jp/uploads_files/journal/bookinfo/training_guideline.pdf",
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、103頁）：膀胱三角は膀胱底の内面にある。左右の尿管口と内尿道口が三つの頂点をなし、左右の尿管口は尿管間ヒダで結ばれる。内尿道口だけでは、この三角の範囲は定まらない。",
+        "options": [
+          "内尿道口と膀胱底の間",
+          "尿管間ヒダと膀胱尖の間",
+          "内尿道口と膀胱尖の間",
+          "内尿道口と左右の尿管口の間",
+          "内尿道口の周囲にある三角形の領域"
+        ],
+        "prompt": "膀胱三角はどこにあるか。",
+        "references": [
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+          "https://www.jstage.jst.go.jp/article/jserjje/36/2/36_170/_pdf/-char/en"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、101頁）：同版では、左尿管は左総腸骨動脈の終末部の前を通ると記載している。一方、右尿管については、右外腸骨動脈の起始部の前を通るとしている。",
+        "options": [
+          "左総腸骨動脈の終末部の後方",
+          "左外腸骨動脈の起始部",
+          "左内腸骨動脈の起始部",
+          "左総腸骨動脈の終末部の前方",
+          "左内腸骨動脈の終末部の前方"
+        ],
+        "prompt": "中国語原典『人体解剖学』第6版の記載によると、小骨盤入口で左尿管はどこを通るか。",
+        "references": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/328/1/dissection-manual.pdf",
+          "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p19/chaffanjon_philippe_p19.pdf",
+          "https://www.jsum.or.jp/uploads_files/journal/bookinfo/training_guideline.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、99頁）：同版では、右の腎茎は左より短いと記載している。ここでいう腎茎とは、腎門を通る諸構造が結合組織に包まれてできる束であり、腎動脈や腎静脈のどちらか一方を指すのではない。",
+        "options": [
+          "ソラマメの形をした実質性臓器である",
+          "内側縁のくぼみが腎門である",
+          "腎門は、腎血管、リンパ管、神経および腎盂が出入りする部位である",
+          "右の腎茎は左より長い",
+          "腎門を通る諸構造は結合組織に包まれ、まとまって腎茎をなす"
+        ],
+        "prompt": "中国語原典『人体解剖学』第6版の記載によると、腎臓の形態について誤っているのはどれか。",
+        "references": [
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf",
+          "https://www.jpeds.or.jp/uploads/files/yougo_2.pdf"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 99쪽, ISBN 9787524700302): 콩팥동맥, 콩팥정맥, 림프관, 신경, 콩팥깔때기는 콩팥문을 드나든다. 콩팥깔때기는 콩팥문을 나온 뒤 점차 좁아져 요관으로 이어진다.",
+        "options": [
+          "요관",
+          "콩팥동맥",
+          "콩팥정맥",
+          "신경",
+          "림프관"
+        ],
+        "prompt": "중국어 교재 제6판의 설명에 따르면, 다음 중 콩팥문을 통과하지 않는 구조는 무엇인가?",
+        "references": [
+          "https://www.ksn.or.kr/general/disease/index.php",
+          "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 99쪽, ISBN 9787524700302): 콩팥동굴에는 큰콩팥술잔과 작은콩팥술잔, 콩팥깔때기, 콩팥혈관과 지방조직 등이 들어 있다. 반면 콩팥기둥은 콩팥피라미드 사이로 뻗어 들어간 콩팥겉질의 일부이다.",
+        "options": [
+          "작은콩팥술잔",
+          "큰콩팥술잔",
+          "콩팥깔때기",
+          "콩팥기둥",
+          "지방조직"
+        ],
+        "prompt": "다음 중 콩팥동굴에 들어 있지 않은 구조는 무엇인가?",
+        "references": [
+          "https://www.ksn.or.kr/general/disease/index.php",
+          "https://journal.kci.go.kr/aba/archive/articlePdf?artiId=ART002295653",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 100쪽, ISBN 9787524700302): 콩팥을 싸는 세 층은 안쪽부터 섬유피막, 지방피막, 콩팥근막 순이다.",
+        "options": [
+          "콩팥근막, 섬유피막, 지방피막",
+          "섬유피막, 지방피막, 콩팥근막",
+          "콩팥근막, 지방피막, 섬유피막",
+          "지방피막, 섬유피막, 콩팥근막",
+          "지방피막, 콩팥근막, 섬유피막"
+        ],
+        "prompt": "콩팥을 싸는 구조를 콩팥 표면에 가까운 것부터 순서대로 나열한 것은 무엇인가?",
+        "references": [
+          "https://journal.kci.go.kr/aba/archive/articlePdf?artiId=ART002295653",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 102쪽, ISBN 9787524700302): 두 번째 좁아지는 부위는 작은골반 입구에서 요관이 엉덩혈관과 교차하는 곳이다. 세 번째 좁아지는 부위는 방광벽 안에 있다.",
+        "options": [
+          "엉덩혈관과 교차하는 부위",
+          "배대동맥과 교차하는 부위",
+          "정관과 교차하는 부위(남성)",
+          "방광벽을 비스듬히 통과하는 부위",
+          "자궁동맥과 교차하는 부위(여성)"
+        ],
+        "prompt": "중국어 교재 제6판의 구분에 따르면, 요관이 두 번째로 좁아지는 곳은 어디인가?",
+        "references": [
+          "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+          "https://contents.kocw.or.kr/KOCW/document/2014/gacheon/chohwiyoung2/13.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 103쪽, ISBN 9787524700302): 방광삼각은 방광바닥의 안쪽 면에 있으며, 두 요관구멍과 하나의 속요도구멍이 세 꼭짓점을 이룬다. 속요도구멍만으로는 방광삼각의 경계를 정할 수 없다. 양쪽 요관구멍은 요관사이주름으로 이어진다.",
+        "options": [
+          "속요도구멍과 방광바닥 사이",
+          "요관사이주름과 방광꼭대기 사이",
+          "속요도구멍과 방광꼭대기 사이",
+          "속요도구멍과 두 요관구멍 사이",
+          "속요도구멍을 둘러싼 삼각형 영역"
+        ],
+        "prompt": "방광삼각은 어디에 위치하는가?",
+        "references": [
+          "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+          "https://www.cancer.go.kr/lay1/program/S1T211C223/cancer/view.do?cancer_seq=3965&menu_seq=3968",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 101쪽, ISBN 9787524700302): 교재에서는 왼쪽 요관이 왼쪽 온엉덩동맥 끝부분의 앞쪽을 지난다고 설명한다. 같은 설명에서 오른쪽 요관은 오른쪽 바깥엉덩동맥 시작부의 앞쪽을 지난다.",
+        "options": [
+          "왼쪽 온엉덩동맥 끝부분 뒤쪽",
+          "왼쪽 바깥엉덩동맥 시작부",
+          "왼쪽 속엉덩동맥 시작부",
+          "왼쪽 온엉덩동맥 끝부분 앞쪽",
+          "왼쪽 속엉덩동맥 끝부분 앞쪽"
+        ],
+        "prompt": "중국어 교재 제6판이 제시하는 전형적인 주행에 따르면, 왼쪽 요관은 작은골반 입구에서 어디를 지나는가?",
+        "references": [
+          "https://contents.kocw.or.kr/KOCW/document/2014/gacheon/chohwiyoung2/13.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 제6판 전자본 99쪽, ISBN 9787524700302): 이 교재에 따르면 오른쪽 콩팥문을 드나드는 구조의 다발은 왼쪽보다 짧다. 여기서 이 다발(renal pedicle)은 콩팥문을 드나드는 여러 구조를 결합조직이 한데 싸고 있는 것을 가리키며, 콩팥문 자체와는 구별된다.",
+        "options": [
+          "잠두콩 모양의 실질기관이다.",
+          "안쪽모서리의 오목한 부분은 콩팥문이다.",
+          "콩팥문은 콩팥혈관, 림프관, 신경 및 콩팥깔때기가 드나드는 곳이다.",
+          "오른쪽 콩팥문을 드나드는 구조의 다발은 왼쪽보다 길다.",
+          "콩팥문을 드나드는 구조는 결합조직에 싸여 하나의 다발을 이룬다."
+        ],
+        "prompt": "중국어 교재 제6판에 따른 콩팥의 형태 설명으로 옳지 않은 것은 무엇인가?",
+        "references": [
+          "https://www.ksn.or.kr/general/disease/index.php",
+          "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 99 электронной версии). Через ворота почки проходят почечные сосуды, нервы, лимфатические сосуды и почечная лоханка. Учебник указывает, что после выхода из ворот лоханка суживается и переходит в мочеточник. Это различие определяет ответ.",
+        "options": [
+          "Мочеточник",
+          "Почечная артерия",
+          "Почечная вена",
+          "Нервы",
+          "Лимфатические сосуды"
+        ],
+        "prompt": "Согласно 6-му изданию учебника, какая структура не проходит через ворота почки?",
+        "references": [
+          "https://gpma.ru/structure/chair/anatomy/doc/1.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 99 электронной версии). В почечной пазухе находятся малые и большие почечные чашки, почечная лоханка, почечные сосуды и жировая ткань. Почечные столбы — участки коркового вещества между почечными пирамидами; они не входят в содержимое пазухи.",
+        "options": [
+          "Малая почечная чашка",
+          "Большая почечная чашка",
+          "Почечная лоханка",
+          "Почечный столб",
+          "Жировая ткань"
+        ],
+        "prompt": "Какая из перечисленных структур не входит в содержимое почечной пазухи?",
+        "references": [
+          "https://gpma.ru/structure/chair/anatomy/doc/1.pdf",
+          "https://www.sechenov.ru/upload/iblock/a7f/mu7c1yqohnb1ivxxqfrduriqqm35y6i8/6.6-FOS-_-Anatomiya-cheloveka.pdf"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 100 электронной версии). Фиброзная капсула непосредственно покрывает почку. Кнаружи от неё лежит жировая капсула, которую, в свою очередь, окружает почечная фасция.",
+        "options": [
+          "Почечная фасция → фиброзная капсула → жировая капсула",
+          "Фиброзная капсула → жировая капсула → почечная фасция",
+          "Почечная фасция → жировая капсула → фиброзная капсула",
+          "Жировая капсула → фиброзная капсула → почечная фасция",
+          "Жировая капсула → почечная фасция → фиброзная капсула"
+        ],
+        "prompt": "В какой последовательности располагаются оболочки почки изнутри кнаружи?",
+        "references": [
+          "https://gpma.ru/structure/chair/anatomy/doc/1.pdf",
+          "https://lib.krsu.kg/uploads/files/public/487.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 102 электронной версии). Второе, или среднее, сужение расположено на уровне входа в малый таз, где мочеточник пересекает подвздошные сосуды. По классификации этого издания нижнее сужение находится во внутристеночной части мочеточника.",
+        "options": [
+          "В месте перекреста с подвздошными сосудами",
+          "В месте перекреста с брюшной аортой",
+          "В месте перекреста с семявыносящим протоком у мужчин",
+          "В месте косого прохождения через стенку мочевого пузыря",
+          "В месте перекреста с маточной артерией у женщин"
+        ],
+        "prompt": "Согласно 6-му изданию учебника, где находится второе физиологическое сужение мочеточника?",
+        "references": [
+          "https://gpma.ru/structure/chair/anatomy/doc/1.pdf",
+          "https://lib.krsu.kg/uploads/files/public/487.pdf"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 103 электронной версии). Мочепузырный треугольник расположен на внутренней поверхности дна мочевого пузыря. Его вершины — два устья мочеточников и внутреннее отверстие мочеиспускательного канала. Межмочеточниковая складка соединяет оба устья. Одного внутреннего отверстия мочеиспускательного канала для определения границ треугольника недостаточно.",
+        "options": [
+          "Между внутренним отверстием мочеиспускательного канала и дном мочевого пузыря",
+          "Между межмочеточниковой складкой и верхушкой мочевого пузыря",
+          "Между внутренним отверстием мочеиспускательного канала и верхушкой мочевого пузыря",
+          "Между внутренним отверстием мочеиспускательного канала и двумя устьями мочеточников",
+          "В треугольном участке вокруг внутреннего отверстия мочеиспускательного канала"
+        ],
+        "prompt": "Где расположен мочепузырный треугольник?",
+        "references": [
+          "https://gpma.ru/structure/chair/anatomy/doc/1.pdf",
+          "https://lib.krsu.kg/uploads/files/public/487.pdf",
+          "https://bspu.ru/tpl/sveden/files/education/RPD/FOS/MM_06.03.01-24_B_BIOEK.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 101 электронной версии). На с. 101 указано, что левый мочеточник проходит спереди от конечного отдела левой общей подвздошной артерии, а правый — спереди от начального отдела правой наружной подвздошной артерии.",
+        "options": [
+          "Позади конечного отдела левой общей подвздошной артерии",
+          "В области начала левой наружной подвздошной артерии",
+          "В области начала левой внутренней подвздошной артерии",
+          "Спереди от конечного отдела левой общей подвздошной артерии",
+          "Спереди от конечного отдела левой внутренней подвздошной артерии"
+        ],
+        "prompt": "Согласно 6-му изданию учебника, как проходит левый мочеточник на уровне входа в малый таз?",
+        "references": [
+          "https://gpma.ru/structure/chair/anatomy/doc/1.pdf",
+          "https://www.sechenov.ru/upload/iblock/f9f/f9ff70c8c483a26ebd4804363a758c0d.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 99 электронной версии). В этом учебнике правая почечная ножка описана как более короткая, чем левая. Под почечной ножкой имеется в виду совокупность структур, проходящих через ворота и окружённых соединительной тканью, а не отдельная артерия или вена.",
+        "options": [
+          "Почка — паренхиматозный орган бобовидной формы",
+          "Углубление на медиальном крае почки образует её ворота",
+          "Через ворота почки проходят почечные сосуды, лимфатические сосуды, нервы и почечная лоханка",
+          "Правая почечная ножка длиннее левой",
+          "Структуры, проходящие через ворота почки и окружённые соединительной тканью, образуют почечную ножку"
+        ],
+        "prompt": "Согласно 6-му изданию учебника, какое из утверждений о морфологии почки неверно?",
+        "references": [
+          "https://gpma.ru/structure/chair/anatomy/doc/1.pdf"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "value": {
+        "explanation": "依《人體解剖學》第六版補充解析（電子版第99頁，ISBN 9787524700302）：腎動脈、腎靜脈、神經、淋巴管和腎盂通過腎門。依本版描述，腎盂離開腎門後逐漸變細，接續為輸尿管。",
+        "options": [
+          "輸尿管",
+          "腎動脈",
+          "腎靜脈",
+          "神經",
+          "淋巴管"
+        ],
+        "prompt": "依《人體解剖學》第六版的描述，下列哪一構造不通過腎門？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/Kidney.html",
+          "https://fms.hsc.edu.tw/sysdata/doc/4/46ee4c1c81ead277/pdf.pdf"
+        ],
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "value": {
+        "explanation": "依《人體解剖學》第六版補充解析（電子版第99頁，ISBN 9787524700302）：腎竇內有大腎盞、小腎盞、腎盂及脂肪等。腎柱是伸入相鄰腎錐之間的腎皮質，不是腎竇的內容物。",
+        "options": [
+          "小腎盞",
+          "大腎盞",
+          "腎盂",
+          "腎柱",
+          "脂肪組織"
+        ],
+        "prompt": "下列哪一構造不屬於腎竇的內容物？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/Kidney.html",
+          "https://www.cgu.edu.tw/pathology/ServerFile/GetByKindEditor/0bfc36b6-bc50-4fc9-9afd-5a1aecf53906?subjectId=14506",
+          "https://web1.cmu.edu.tw/courseinfo/Home/Course_outline?mCos_Class=A&mCos_id=22000747&mSmtr=1151"
+        ],
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "value": {
+        "explanation": "依《人體解剖學》第六版補充解析（電子版第100頁，ISBN 9787524700302）：緊貼腎臟表面的是纖維囊，外側依序是脂肪囊與腎筋膜。",
+        "options": [
+          "腎筋膜、纖維囊、脂肪囊",
+          "纖維囊、脂肪囊、腎筋膜",
+          "腎筋膜、脂肪囊、纖維囊",
+          "脂肪囊、纖維囊、腎筋膜",
+          "脂肪囊、腎筋膜、纖維囊"
+        ],
+        "prompt": "包覆腎臟的構造，由貼近腎臟表面至最外層依序為何？",
+        "references": [
+          "https://fms.hsc.edu.tw/sysdata/doc/4/46ee4c1c81ead277/pdf.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "value": {
+        "explanation": "依《人體解剖學》第六版補充解析（電子版第102頁，ISBN 9787524700302）：第二處狹窄位於小骨盆入口、輸尿管跨越髂血管之處。輸尿管斜穿膀胱壁處則是本版所列的第三處狹窄。",
+        "options": [
+          "與髂血管交叉處",
+          "與腹主動脈交叉處",
+          "與輸精管交叉處（男性）",
+          "斜穿膀胱壁處",
+          "與子宮動脈交叉處（女性）"
+        ],
+        "prompt": "依《人體解剖學》第六版的描述，輸尿管第二處狹窄位於何處？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/External%20iliac%20artery.html"
+        ],
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "value": {
+        "explanation": "依《人體解剖學》第六版補充解析（電子版第103頁，ISBN 9787524700302）：膀胱三角位於膀胱底內面，以兩側輸尿管開口和尿道內口為三個頂點。僅說位於尿道內口周圍，並未指出完整範圍。",
+        "options": [
+          "尿道內口與膀胱底之間",
+          "輸尿管間襞與膀胱尖之間",
+          "尿道內口與膀胱尖之間",
+          "尿道內口與兩側輸尿管開口之間",
+          "尿道內口周圍的三角形區域"
+        ],
+        "prompt": "膀胱三角位於何處？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/Urethra-Male.html",
+          "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=106&code=100030&q=1&s=0501&t=Q",
+          "https://fms.hsc.edu.tw/sysdata/doc/4/46ee4c1c81ead277/pdf.pdf",
+          "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf"
+        ],
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "value": {
+        "explanation": "依《人體解剖學》第六版補充解析（電子版第101頁，ISBN 9787524700302）：本版所述的典型走行是左側輸尿管在小骨盆入口跨過左總髂動脈末段的前方；右側則跨過右外髂動脈起始部的前方。",
+        "options": [
+          "左總髂動脈末段的後方",
+          "左外髂動脈的起始部",
+          "左內髂動脈的起始部",
+          "左總髂動脈末段的前方",
+          "左內髂動脈末段的前方"
+        ],
+        "prompt": "依《人體解剖學》第六版所述的典型位置，左側輸尿管在小骨盆入口處從何處跨越？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/External%20iliac%20artery.html",
+          "https://www.nhi.gov.tw/ch/dl-80737-2243d326b3504507995f8c35c93b85ff-1.pdf"
+        ],
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "value": {
+        "explanation": "依《人體解剖學》第六版補充解析（電子版第99頁，ISBN 9787524700302）：本版記載右側腎蒂比左側短，因此「右側腎蒂比左側長」是錯誤敘述。腎蒂指由結締組織包成一束的腎門出入構造，不單指腎動脈或腎靜脈。",
+        "options": [
+          "腎臟是外形似蠶豆的實質性器官",
+          "腎臟內側緣的凹陷是腎門",
+          "腎門是腎臟的血管、淋巴管、神經和腎盂出入的部位",
+          "右側腎蒂比左側長",
+          "出入腎門的構造由結締組織包束，稱為腎蒂"
+        ],
+        "prompt": "依《人體解剖學》第六版的描述，下列關於腎臟形態的敘述何者錯誤？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/Kidney.html"
+        ],
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "شرح إضافي استنادًا إلى الطبعة السادسة الصينية من «تشريح الإنسان»، ص. 99: تتجه قاعدة الهرم الكلوي نحو القشرة، أما قمته فتتجه نحو الجيب الكلوي، لا نحو القشرة. ويذكر الكتاب أن قمم هرمين أو ثلاثة تتّحد لتكوّن حليمة كلوية واحدة. تتكوّن القشرة السطحية أساسًا من الجسيمات والنبيبات الكلوية، وتُسمّى امتداداتها بين الأهرامات الأعمدة الكلوية. ويورد هذا الإصدار أن اللب العميق يتكوّن من 15 إلى 20 هرمًا.",
+        "options": [
+          "ينقسم إلى قسمين: القشرة الكلوية واللب الكلوي.",
+          "تقع القشرة في الطبقة السطحية، وتتكوّن من الجسيمات الكلوية والنبيبات الكلوية.",
+          "يقع اللب في الجزء العميق، ويتكوّن من 15 إلى 20 هرمًا كلويًا.",
+          "تتجه قمة الهرم الكلوي نحو القشرة، وتُسمّى الحليمة الكلوية.",
+          "تُسمّى امتدادات القشرة بين الأهرامات الكلوية الأعمدة الكلوية."
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب «تشريح الإنسان» بالصينية، أيّ العبارات الآتية عن المتن الكلوي غير صحيحة؟",
+        "references": [
+          "https://spu.edu.sy/downloads/files/1557946668_Lecture%206.pdf",
+          "https://www.manara.edu.sy/downloads/files/1727775824_Urinarystones.pdf"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "شرح إضافي استنادًا إلى الطبعة السادسة الصينية من «تشريح الإنسان»، ص. 103: تقع هذه المنطقة المثلثة على السطح الداخلي لقاعدة المثانة، وتحدّد زواياها فتحتا الحالبين والفتحة الداخلية للإحليل. تفتقر المنطقة إلى طبقة تحت المخاطية، لذا تتصل الغلالة المخاطية مباشرة بالغلالة العضلية اتصالًا وثيقًا، وتظل ملساء سواء كانت المثانة ممتلئة أم فارغة. كما تصفها هذه الطبعة بأنها موضع شائع لأورام المثانة وسلّها؛ هذا وصف وارد في الطبعة وليس تقديرًا وبائيًا حديثًا.",
+        "options": [
+          "هو موضع يشيع فيه حدوث أورام المثانة وسلّها.",
+          "يقع على السطح الداخلي لقاعدة المثانة.",
+          "يفتقر إلى طبقة تحت المخاطية.",
+          "يقع داخل المثلث الذي ترسمه الخطوط الواصلة بين فتحتي الحالبين والفتحة الداخلية للإحليل.",
+          "ترتبط الغلالة المخاطية بالغلالة العضلية ارتباطًا رخوًا."
+        ],
+        "prompt": "وفقًا للطبعة السادسة من كتاب «تشريح الإنسان» بالصينية، أيّ العبارات الآتية عن مثلث المثانة غير صحيحة؟",
+        "references": [
+          "https://manara.edu.sy/downloads/files/1645521590_11and12Done.pdf"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "Ergänzende Erläuterung nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen», S. 99: Die Basis einer Markpyramide zeigt zur Nierenrinde, ihre Spitze hingegen zum Nierensinus. Nach dieser Ausgabe vereinigen sich die Spitzen von zwei oder drei Markpyramiden zu einer Nierenpapille. Die oberflächliche Nierenrinde besteht vor allem aus Nierenkörperchen und Nierentubuli. Ihre Anteile zwischen den Pyramiden heißen Nierensäulen. Die Ausgabe nennt für das tiefer gelegene Nierenmark 15 bis 20 Markpyramiden.",
+        "options": [
+          "Es gliedert sich in Nierenrinde und Nierenmark.",
+          "Die Nierenrinde liegt oberflächlich und besteht aus Nierenkörperchen und Nierentubuli.",
+          "Das Nierenmark liegt in der Tiefe und besteht aus 15 bis 20 Markpyramiden.",
+          "Die Spitze einer Markpyramide zeigt zur Nierenrinde und wird Nierenpapille genannt.",
+          "Die zwischen die Markpyramiden reichenden Anteile der Nierenrinde heißen Nierensäulen."
+        ],
+        "prompt": "Welche Aussage über das Nierenparenchym ist nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen» falsch?",
+        "references": [
+          "https://www.klinikum.uni-heidelberg.de/fileadmin/klinikschule/Dateien/Vortrag_2_Neph_Erkrankungen_Kinder__Jugendliche_Umgang_in_Schule_14-5-2019f.pdf",
+          "https://openscience.ub.uni-mainz.de/server/api/core/bitstreams/13470f67-610d-449c-bb32-d47553c689ff/content"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "Ergänzende Erläuterung nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen», S. 103: Das Dreieck liegt an der Innenseite des Harnblasengrunds. Seine Eckpunkte sind die beiden Harnleitermündungen und die innere Harnröhrenöffnung. Ohne Submukosa ist die Schleimhaut direkt und fest mit der Muskelschicht verbunden; sie bleibt bei gefüllter wie bei leerer Blase glatt. Die bevorzugte Lokalisation von Harnblasentumoren und Blasentuberkulose gibt den Text dieser Ausgabe wieder, keine aktuelle epidemiologische Bewertung.",
+        "options": [
+          "Es ist eine bevorzugte Lokalisation von Harnblasentumoren und Blasentuberkulose.",
+          "Es liegt an der Innenseite des Harnblasengrunds.",
+          "Ihm fehlt die Submukosa.",
+          "Es liegt im Dreieck, das durch die Verbindungslinien zwischen den beiden Harnleitermündungen und der inneren Harnröhrenöffnung begrenzt wird.",
+          "Die Schleimhaut ist locker mit der Muskelschicht verbunden."
+        ],
+        "prompt": "Welche Aussage über das Harnblasendreieck (Trigonum vesicae) ist nach der sechsten Auflage des chinesischen Lehrbuchs «Anatomie des Menschen» falsch?",
+        "references": [
+          "https://lehre.charite.de/course/index.php?categoryid=2333",
+          "https://freidok.uni-freiburg.de/data/258748"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "Supplemental explanation (Chinese textbook, sixth edition, electronic p. 99): The base of each renal pyramid faces the cortex, whereas its apex points toward the renal sinus. This edition describes two or three pyramidal apices joining to form one renal papilla.",
+        "options": [
+          "It is divided into the renal cortex and renal medulla.",
+          "The cortex is superficial and is composed of renal corpuscles and renal tubules.",
+          "The medulla lies deep to the cortex and consists of 15–20 renal pyramids.",
+          "The apex of a renal pyramid points toward the cortex and is called the renal papilla.",
+          "Extensions of the cortex between renal pyramids are called renal columns."
+        ],
+        "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the renal parenchyma is incorrect?",
+        "references": [
+          "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf",
+          "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "Supplemental explanation (Chinese textbook, sixth edition, electronic p. 103): The mucosa and the muscular layer are firmly attached at the trigone, not loosely attached. In the terminology of this edition, the region lacks intervening submucosal tissue.",
+        "options": [
+          "It is a site where bladder tumors and tuberculosis commonly occur.",
+          "It is on the inner surface of the base of the bladder.",
+          "It lacks a submucosal layer.",
+          "It is the triangular area bounded by the two ureteric openings and the internal urethral opening.",
+          "The mucosa is loosely attached to the muscular layer."
+        ],
+        "prompt": "According to the sixth edition of the Chinese textbook Human Anatomy, which statement about the trigone of the bladder is incorrect?",
+        "references": [
+          "https://static1.squarespace.com/static/669598fd52f64700fa511b29/t/682391df99ade47653587c90/1747161568735/FIPAT-TA2-Part-3.pdf",
+          "https://anatomy.ttuhscep.edu/schemes/urinary_tables.html"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "Explicación complementaria (manual chino, sexta edición, edición electrónica, p. 99): La base de cada pirámide renal mira hacia la corteza; el vértice se orienta hacia el seno renal. Esta edición describe la unión de dos o tres vértices de pirámides para formar una papila renal.",
+        "options": [
+          "Se divide en corteza renal y médula renal.",
+          "La corteza es superficial y está constituida por corpúsculos renales y túbulos renales.",
+          "La médula es profunda y está formada por 15–20 pirámides renales.",
+          "El vértice de la pirámide renal se orienta hacia la corteza y se denomina papila renal.",
+          "Las prolongaciones de la corteza entre las pirámides se denominan columnas renales."
+        ],
+        "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el parénquima renal es incorrecta?",
+        "references": [
+          "https://saluddigital.facmed.unam.mx/microscopio/imagen_11.php",
+          "https://tesiunamdocumentos.dgb.unam.mx/ptd2018/abril/0773582/0773582.pdf"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "Explicación complementaria (manual chino, sexta edición, edición electrónica, p. 103): En el trígono, la mucosa está firmemente unida a la capa muscular. Según la nomenclatura de esta edición, no hay tejido submucoso interpuesto.",
+        "options": [
+          "Es una localización frecuente de tumores y de tuberculosis de la vejiga.",
+          "Se encuentra en la cara interna de la base de la vejiga.",
+          "Carece de capa submucosa.",
+          "Es la región triangular delimitada por los dos orificios ureterales y el orificio uretral interno.",
+          "La mucosa está unida de forma laxa a la capa muscular."
+        ],
+        "prompt": "Según la sexta edición del manual chino Anatomía humana, ¿qué afirmación sobre el trígono vesical es incorrecta?",
+        "references": [
+          "https://bct.facmed.unam.mx/wp-content/uploads/2018/08/NOTAS-DE-HISTOLOGIA-2017.pdf"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 99 de l’édition électronique, ISBN 9787524700302) : la base des pyramides est tournée vers le cortex, tandis que leur sommet se dirige vers le sinus rénal. Le manuel décrit aussi les colonnes rénales comme du cortex qui s’étend entre les pyramides. C’est donc l’orientation indiquée en D qui est erronée.",
+        "options": [
+          "Il comprend deux parties : le cortex rénal et la médulla rénale.",
+          "Le cortex est superficiel et comporte des corpuscules rénaux et des tubules rénaux.",
+          "La médulla est profonde et se compose de 15 à 20 pyramides rénales.",
+          "Le sommet des pyramides rénales est dirigé vers le cortex et porte le nom de papille rénale.",
+          "Les prolongements du cortex entre les pyramides sont appelés colonnes rénales."
+        ],
+        "prompt": "D’après la 6e édition chinoise du manuel, quelle affirmation sur le parenchyme rénal est fausse ?",
+        "references": [
+          "https://moodle.univ-lyon1.fr/pluginfile.php/3145499/mod_folder/content/0/Poly_briancon_marjollet_rein_chap3_2026-2027.pdf",
+          "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/histologie-et-embryologie-medicales/enseignement/histologie6/site/html/1.html"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 103 de l’édition électronique, ISBN 9787524700302) : dans le trigone, la muqueuse adhère directement et étroitement à la couche musculaire, sans sous-muqueuse interposée. Elle reste donc lisse, que la vessie soit vide ou pleine. Le manuel cite aussi les tumeurs de la vessie et la tuberculose vésicale parmi les affections qui siègent préférentiellement dans cette région ; l’item porte sur cette description, et non sur une généralisation clinique.",
+        "options": [
+          "C’est un siège de prédilection des tumeurs de la vessie et de la tuberculose vésicale.",
+          "Il se situe sur la face interne du fond de la vessie.",
+          "Il est dépourvu de sous-muqueuse.",
+          "Il est délimité par les lignes qui relient les deux orifices urétéraux et l’orifice interne de l’urètre.",
+          "La muqueuse n’est que lâchement unie à la couche musculaire."
+        ],
+        "prompt": "D’après la description du trigone vésical dans la 6e édition chinoise du manuel, quelle affirmation est fausse ?",
+        "references": [
+          "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/histologie-et-embryologie-medicales/enseignement/embryo_13/site/html/2_5.html",
+          "https://archives.uness.fr/sites/unf3s/media/paces/Grenoble_1112/chaffanjon_philippe/chaffanjon_philippe_p21/chaffanjon_philippe_p21.pdf"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版99頁、ISBN 9787524700302）：腎皮質を向くのは腎錐体の底であり、頂点は腎洞側に向く。同版では、2～3個の腎錐体の頂点が合わさって1つの腎乳頭を形成するとしている。",
+        "options": [
+          "腎皮質と腎髄質に分かれる。",
+          "腎皮質は表層にあり、腎小体と尿細管からなる。",
+          "腎髄質は深層にあり、15～20個の腎錐体からなる。",
+          "腎錐体の頂点は腎皮質を向き、腎乳頭と呼ばれる。",
+          "腎錐体の間に入り込んだ腎皮質を腎柱と呼ぶ。"
+        ],
+        "prompt": "中国語原典『人体解剖学』第6版の記載によると、腎実質について誤っているのはどれか。",
+        "references": [
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "補足解説（中国語原典『人体解剖学』第6版、電子版103頁、ISBN 9787524700302）：同版によると、膀胱三角には粘膜下組織がなく、粘膜は筋層と直接密に結合する。そのため、膀胱が満たされていても空でも、粘膜は平滑に保たれる。選択肢Aの好発部位という記述も同版に基づく。",
+        "options": [
+          "膀胱腫瘍や膀胱結核の好発部位である。",
+          "膀胱底の内面にある。",
+          "粘膜下層を欠く。",
+          "左右の尿管口と内尿道口を結ぶ線で囲まれる。",
+          "粘膜と筋層は疎に結合している。"
+        ],
+        "prompt": "中国語原典『人体解剖学』第6版の記載によると、膀胱三角について誤っているのはどれか。",
+        "references": [
+          "https://www.anatomy.or.jp/file/pdf/yougo/kaibo5.pdf"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 99쪽, ISBN 9787524700302): 콩팥겉질을 향하는 쪽은 콩팥피라미드의 바닥이며, 꼭대기는 콩팥동굴 쪽을 향한다. 이 교재에서는 콩팥피라미드 2~3개의 꼭대기가 모여 하나의 콩팥유두를 이룬다고 설명한다.",
+        "options": [
+          "콩팥겉질과 콩팥속질로 나뉜다.",
+          "콩팥겉질은 표층에 있으며 콩팥소체와 콩팥세관으로 이루어진다.",
+          "콩팥속질은 깊은 곳에 있으며 15~20개의 콩팥피라미드로 이루어진다.",
+          "콩팥피라미드의 꼭대기는 콩팥겉질을 향하며 콩팥유두라고 한다.",
+          "콩팥피라미드 사이로 뻗어 들어간 콩팥겉질을 콩팥기둥이라고 한다."
+        ],
+        "prompt": "중국어 교재 『인체해부학』 제6판의 설명에 따르면, 콩팥실질에 관한 설명 중 옳지 않은 것은 무엇인가?",
+        "references": [
+          "https://www.ksn.or.kr/general/disease/index.php",
+          "https://hansung.ac.kr/sites/edubank/contents/files/000002/%EC%9D%B8%EC%B2%B4%EC%83%9D%EB%A6%AC%ED%95%99.pdf"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "교재에 근거한 보충 해설(중국어 교재 『인체해부학』 제6판 전자본 103쪽, ISBN 9787524700302): 이 교재에 따르면 방광삼각에는 점막밑조직이 없고 점막이 근육층과 직접 단단히 결합해 있다. 따라서 방광이 차 있든 비어 있든 이 부위의 점막은 매끈하다. 선택지 A의 호발 부위에 관한 설명도 이 교재의 기술을 따른 것이다.",
+        "options": [
+          "방광 종양과 방광 결핵이 잘 발생하는 부위이다.",
+          "방광바닥의 안쪽 면에 있다.",
+          "점막밑층이 없다.",
+          "양쪽 요관구멍과 속요도구멍을 잇는 선으로 둘러싸인다.",
+          "점막과 근육층이 느슨하게 결합한다."
+        ],
+        "prompt": "중국어 교재 『인체해부학』 제6판의 설명에 따르면, 방광삼각에 관한 설명 중 옳지 않은 것은 무엇인가?",
+        "references": [
+          "https://www.gachon.ac.kr/bbs/healthcare/829/65682/download.do",
+          "https://contents2.kocw.or.kr/KOCW/document/2018/konyang/kimpyunghwan1014/1.pdf"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 99 da edição eletrônica, ISBN 9787524700302): a base das pirâmides está voltada para o córtex, enquanto o ápice se dirige ao seio renal. O livro também descreve as colunas renais como prolongamentos do córtex entre as pirâmides. Por isso, a orientação indicada em D está incorreta.",
+        "options": [
+          "Divide-se em duas partes: o córtex renal e a medula renal.",
+          "O córtex é superficial e contém corpúsculos renais e túbulos renais.",
+          "A medula é profunda e é formada por 15 a 20 pirâmides renais.",
+          "O ápice das pirâmides renais aponta para o córtex e recebe o nome de papila renal.",
+          "As extensões do córtex entre as pirâmides são chamadas de colunas renais."
+        ],
+        "prompt": "Segundo a 6ª edição chinesa do livro-texto, qual afirmação sobre o parênquima renal está incorreta?",
+        "references": [
+          "https://midia.atp.usp.br/plc/plc0032/impressos/plc0032_04.pdf",
+          "https://mol.icb.usp.br/index.php/19-14-aparelho-urinario/"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "Explicação complementar baseada na 6ª edição chinesa do livro-texto (p. 103 da edição eletrônica, ISBN 9787524700302): no trígono, a mucosa adere diretamente à camada muscular, sem submucosa entre elas. Assim, permanece lisa, esteja a bexiga vazia ou cheia. O livro inclui tumores da bexiga e tuberculose vesical entre as afecções com predileção por essa região; a questão trata da descrição desta edição, não de uma afirmação clínica geral.",
+        "options": [
+          "É um local de predileção de tumores da bexiga e da tuberculose vesical.",
+          "Situa-se na superfície interna do fundo da bexiga.",
+          "Não possui camada submucosa.",
+          "É delimitado pelas linhas que unem os dois óstios ureterais e o óstio interno da uretra.",
+          "A mucosa está frouxamente unida à camada muscular."
+        ],
+        "prompt": "Segundo a descrição do trígono da bexiga na 6ª edição chinesa do livro-texto, qual afirmação está incorreta?",
+        "references": [
+          "https://teses.usp.br/teses/disponiveis/42/42131/tde-30052008-122009/publico/GiseleReisdoerfer_Mestrado.pdf",
+          "https://sigarq.uffs.edu.br/arquivos/2023096188e8f32326735b95459274005/Sistema_Urinrio.pdf"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 99 электронной версии). К корковому веществу обращено основание пирамиды, а её верхушка направлена к почечной пазухе. В этом издании указано, что верхушки двух-трёх пирамид образуют один почечный сосочек. Корковое вещество лежит поверхностно и представлено главным образом почечными тельцами и канальцами; его участки между пирамидами образуют почечные столбы. Мозговое вещество лежит глубже; в этой книге описано 15–20 пирамид.",
+        "options": [
+          "Паренхима почки состоит из коркового и мозгового вещества",
+          "Корковое вещество лежит поверхностно и образовано почечными тельцами и канальцами",
+          "Мозговое вещество лежит глубже и состоит из 15–20 почечных пирамид",
+          "Верхушка почечной пирамиды обращена к корковому веществу и называется почечным сосочком",
+          "Участки коркового вещества, заходящие между почечными пирамидами, называются почечными столбами"
+        ],
+        "prompt": "Какое утверждение о паренхиме почки неверно согласно 6-му изданию учебника «Анатомия человека»?",
+        "references": [
+          "https://www.nsmu.ru/student/faculty/faculty/im/raspisanie/RP_Anatomia_SD.pdf",
+          "https://e-lib.unn.ru/MegaPro/Download/MObject/553"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "Дополнительное пояснение по 6-му изданию учебника (с. 103 электронной версии). В мочепузырном треугольнике нет подслизистой основы, и слизистая оболочка плотно прилежит к мышечной. Поэтому она остаётся гладкой и при наполненном, и при пустом мочевом пузыре. Треугольник расположен на внутренней поверхности дна; его вершины — два устья мочеточников и внутреннее отверстие мочеиспускательного канала. Вариант A передаёт характеристику из этого издания, а не современную оценку частоты заболеваний.",
+        "options": [
+          "Это типичное место развития опухолей мочевого пузыря и туберкулёза мочевого пузыря",
+          "Расположен на внутренней поверхности дна мочевого пузыря",
+          "В этой области нет подслизистого слоя",
+          "Границы треугольника образуют линии, соединяющие два устья мочеточников и внутреннее отверстие мочеиспускательного канала",
+          "Слизистая оболочка рыхло соединена с мышечной оболочкой"
+        ],
+        "prompt": "Какое утверждение о мочепузырном треугольнике неверно согласно 6-му изданию учебника «Анатомия человека»?",
+        "references": [
+          "https://elar.ssmu.ru/bitstream/20.500.12701/3984/1/tut_ssmu-2024-4.pdf"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "adad27201c444dd4e938dc661770a8265d43ff2fef27e9fdaeb1f596f12ad704",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:247",
+      "value": {
+        "explanation": "依第六版電子教材第 99 頁補充：腎錐的底部朝向腎皮質，尖端則伸向腎竇。本版記載，兩到三個腎錐的尖端合成一個腎乳頭。腎皮質在淺層，主要由腎小體與腎小管構成，伸入腎錐之間形成腎柱；腎髓質在深層，本版記載由 15～20 個腎錐構成。",
+        "options": [
+          "腎實質分為腎皮質與腎髓質兩部分",
+          "腎皮質位於淺層，由腎小體與腎小管構成",
+          "腎髓質位於深層，由 15～20 個腎錐構成",
+          "腎錐的尖端朝向腎皮質，稱為腎乳頭",
+          "伸入腎錐之間的腎皮質稱為腎柱"
+        ],
+        "prompt": "依邵水金《人體解剖學》第六版，下列關於腎實質的敘述，何者錯誤？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/Kidney.html",
+          "https://web1.cmu.edu.tw/courseinfo/Home/Course_outline?mCos_Class=A&mCos_id=22000747&mSmtr=1151"
+        ],
+        "sourceDigest": "d0d6d0d2f22681565c691e10ea9c4ba63c1a487f5edc6b1bc5671e5fea983586"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionFingerprint": "7c0715ab91839bc32a3dc1dc5ae7ac0c088001e98427728847d756c5c0cb5d9a",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:249",
+      "value": {
+        "explanation": "依第六版電子教材第 103 頁補充：膀胱三角缺少黏膜下組織，黏膜與肌層直接緊密相連，膀胱無論充盈或空虛，這裡的黏膜都保持平滑。膀胱三角位於膀胱底的內面，以兩個輸尿管開口與尿道內口為三個頂點。A 反映的是本版教材的描述，不是當代疾病發生率的判斷。",
+        "options": [
+          "是膀胱腫瘤與膀胱結核的好發部位",
+          "位於膀胱底的內面",
+          "缺少黏膜下層",
+          "位於兩個輸尿管開口與尿道內口連線所圍成的區域",
+          "黏膜與肌層的連接較鬆散"
+        ],
+        "prompt": "依邵水金《人體解剖學》第六版，下列關於膀胱三角的敘述，何者錯誤？",
+        "references": [
+          "https://anatomy.kmu.edu.tw/vapp/Urethra-Male.html",
+          "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=106&code=100030&q=1&s=0501&t=Q"
+        ],
+        "sourceDigest": "574a5ce2a464b29a765a061d58bc2710b4979b359556cef091e3b7697eb313f7"
+      }
+    }
+  ],
+  "version": 1
+}

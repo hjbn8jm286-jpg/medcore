@@ -1,0 +1,114 @@
+{
+  "205": {
+    "prompt": "依邵水金《人體解剖學》第六版，腮腺管開口於何處？",
+    "options": [
+      "上顎第二大臼齒的顎側牙齦",
+      "上顎第一大臼齒的頰側牙齦",
+      "與上顎第二大臼齒相對的頰黏膜",
+      "與上顎第一大臼齒相對的頰黏膜",
+      "以上皆非"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "電子教材第 74–75 頁：腮腺管沿咬肌表面向前，在咬肌前緣轉向內側，穿過頰肌，開口於與上顎第二大臼齒相對的頰黏膜，而非牙齦。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Tongue%20Muscles.html"
+    ]
+  },
+  "211": {
+    "prompt": "依邵水金《人體解剖學》第六版，胃分成哪些部分？",
+    "options": [
+      "賁門部、胃底、胃體和胃大彎",
+      "賁門部、胃底、胃體和胃小彎",
+      "賁門部、胃底、胃體和幽門部",
+      "賁門部、胃底、胃體和幽門竇",
+      "幽門部、胃底、胃體和胃大彎"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "explanation": "電子教材第 77 頁：胃大彎和胃小彎是胃的邊緣，不是分部。幽門竇是幽門部的一部分。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Omentum.html"
+    ]
+  },
+  "225": {
+    "prompt": "依邵水金《人體解剖學》第六版，喉的軟骨支架中，哪一個軟骨形成唯一完整的環？",
+    "options": [
+      "會厭軟骨",
+      "甲狀軟骨",
+      "杓狀軟骨",
+      "環狀軟骨",
+      "小角軟骨"
+    ],
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "explanation": "電子教材第 90 頁：環狀軟骨是喉軟骨中唯一完整的環，前方低而窄的是軟骨弓，後方高而寬的是軟骨板。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Anterior%20Triangle%20of%20Neck%20-%20Muscles.html"
+    ]
+  },
+  "264": {
+    "prompt": "依邵水金《人體解剖學》第六版，攝護腺底直接鄰接哪個構造？",
+    "options": [
+      "泌尿生殖膈",
+      "直腸後壁",
+      "精囊外側緣",
+      "膀胱尖",
+      "膀胱頸"
+    ],
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "explanation": "電子教材第 106 頁：攝護腺寬大的上端稱為攝護腺底，鄰接膀胱頸；下端的攝護腺尖鄰接泌尿生殖膈。直腸鄰近的是攝護腺體的後面。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Urethra-Male.html"
+    ]
+  },
+  "277": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列哪些構造圍成咽峽（咽門）？",
+    "options": [
+      "懸雍垂",
+      "顎扁桃腺",
+      "左、右顎舌弓",
+      "舌根",
+      "左、右顎咽弓"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "電子教材第 72, 75 頁：咽峽由懸雍垂、兩側顎舌弓和舌根圍成。顎扁桃腺位於顎舌弓與顎咽弓之間的扁桃腺窩，不構成咽峽的邊界。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Tongue%20Muscles.html"
+    ]
+  },
+  "279": {
+    "prompt": "依邵水金《人體解剖學》第六版，下列哪些構造形成咽峽的邊界，或位於口咽側壁的扁桃腺窩內？",
+    "options": [
+      "懸雍垂",
+      "顎舌弓",
+      "咽隱窩",
+      "顎扁桃腺",
+      "梨狀隱窩"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "電子教材第 72, 75 頁：懸雍垂和顎舌弓可在咽峽邊界辨認；顎扁桃腺位於口咽側壁的扁桃腺窩。梨狀隱窩位於喉咽，咽隱窩位於鼻咽。",
+    "references": [
+      "https://anatomy.kmu.edu.tw/vapp/Tongue%20Muscles.html"
+    ]
+  }
+}

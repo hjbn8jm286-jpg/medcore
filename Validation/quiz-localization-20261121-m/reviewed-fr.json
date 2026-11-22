@@ -1,0 +1,105 @@
+{
+  "280": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles parties appartiennent à la plèvre pariétale ?",
+    "options": [
+      "Plèvre pulmonaire",
+      "Plèvre diaphragmatique",
+      "Plèvre costale",
+      "Plèvre médiastinale",
+      "Dôme pleural"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 95–96 de l’édition électronique, ISBN 9787524700302) : La plèvre pariétale comprend les parties diaphragmatique, costale et médiastinale ainsi que le dôme pleural. La plèvre pulmonaire recouvre directement le poumon : c’est la plèvre viscérale.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "281": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quels plis muqueux ou récessus latéraux se trouvent sur la paroi latérale de la cavité laryngée ?",
+    "options": [
+      "Fente vestibulaire",
+      "Fente glottique",
+      "Pli vestibulaire",
+      "Pli vocal",
+      "Ventricule du larynx"
+    ],
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 92 de l’édition électronique, ISBN 9787524700302) : Les plis vestibulaire et vocal sont des replis muqueux de la paroi latérale. Le ventricule du larynx correspond au récessus latéral entre ces plis. Les fentes vestibulaire et glottique sont des espaces entre les structures droite et gauche correspondantes, non des récessus latéraux.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "282": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles affirmations sur la cavité pleurale sont exactes ?",
+    "options": [
+      "Il n’en existe qu’une",
+      "La pression y est normalement négative",
+      "Elle ne communique pas avec la cavité péricardique",
+      "Elle communique avec le cou par l’ouverture supérieure du thorax",
+      "Elle est délimitée par la plèvre viscérale et la plèvre pariétale"
+    ],
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 95 et 128 de l’édition électronique, ISBN 9787524700302) : Chaque poumon est entouré d’une cavité pleurale fermée où les deux feuillets pleuraux se rejoignent à la racine pulmonaire. En conditions physiologiques habituelles, la pression y est négative. La cavité péricardique est distincte et ne communique pas avec les cavités pleurales.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "283": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quels cartilages appartiennent au larynx ?",
+    "options": [
+      "Cartilage thyroïde",
+      "Cartilage piriforme",
+      "Cartilage épiglottique",
+      "Cartilage aryténoïde",
+      "Cartilage cricoïde"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 90 de l’édition électronique, ISBN 9787524700302) : Les cartilages principaux décrits comprennent les cartilages thyroïde, cricoïde, épiglottique et aryténoïdes. Le « cartilage piriforme » ne désigne pas un cartilage laryngé.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  },
+  "284": {
+    "prompt": "D’après la 6e édition chinoise du manuel, quelles structures participent à la constitution de la racine du poumon ?",
+    "options": [
+      "Bronche principale",
+      "Artère pulmonaire",
+      "Nerfs du poumon",
+      "Vaisseaux lymphatiques",
+      "Veine porte hépatique"
+    ],
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Explication complémentaire d’après la 6e édition chinoise du manuel (p. 94 de l’édition électronique, ISBN 9787524700302) : La bronche principale, l’artère et les veines pulmonaires, les nerfs et les vaisseaux lymphatiques passent par le hile. Le tissu conjonctif et la plèvre les entourent pour former la racine du poumon. La veine porte hépatique n’en fait pas partie.",
+    "references": [
+      "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/orl/enseignement/dyspnee/site/html/1.html"
+    ]
+  }
+}
