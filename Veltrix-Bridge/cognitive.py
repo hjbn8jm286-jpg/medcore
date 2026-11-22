@@ -44,6 +44,7 @@ INTENTS = {
     'analyze': {'ai': 'deepseek', 'fallback': None, 'systems': ['mac']},
     'build': {'ai': 'codex', 'fallback': 'deepseek', 'systems': ['fedora', 'opensuse', 'mac']},
     'test': {'ai': None, 'fallback': None, 'systems': ['opensuse', 'fedora', 'mac']},
+    'diagnose': {'ai': None, 'fallback': None, 'systems': ['arch', 'opensuse', 'fedora', 'mac']},
 }
 
 INTENT_WORDS = [
@@ -53,6 +54,7 @@ INTENT_WORDS = [
     ('analyze', ('分析', '评估', '诊断', '排查', '定位')),
     ('build', ('构建', '编译', 'build', '打包', '安装依赖')),
     ('test', ('测试', '验证', 'test', '回归', '验收')),
+    ('diagnose', ('巡检', '健康检查', '系统状态', '磁盘', '内存', '网络状态')),
 ]
 
 # 高风险关键词：仅做「需要明确授权」的标记，不自动执行、不假装已批准
@@ -161,6 +163,8 @@ def parse_goal(goal):
         chain += ['review', 'test']
     elif 'build' in intents:
         chain += ['build', 'test']
+    elif 'diagnose' in intents:
+        chain += ['diagnose']
     else:
         chain += ['analyze', 'test']
     steps = []
@@ -274,6 +278,13 @@ def run_cognitive_plan(plan, test_command='true', timeout=300, parallelism=2, ap
         if step['intent'] == 'test' and not step.get('ai'):
             sched_steps.append({'key': step['key'], 'kind': 'command',
                                 'command': test_command, 'needs': step['needs']})
+        elif step['intent'] == 'diagnose' and not step.get('ai'):
+            nodes = Path(__file__).resolve().parent / 'nodes.py'
+            diag = "uname -sm; free -m | head -2; df -h / | tail -1"
+            command = (sys.executable + ' ' + str(nodes) + ' exec --node '
+                       + str(step.get('system') or 'mac') + " --command '" + diag + "'")
+            sched_steps.append({'key': step['key'], 'kind': 'command',
+                                'command': command, 'needs': step['needs']})
         else:
             sched_steps.append({'key': step['key'], 'kind': 'provider',
                                 'provider': step['ai'] or 'codex',
