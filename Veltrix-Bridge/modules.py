@@ -17,11 +17,11 @@ BASE = Path(__file__).resolve().parent
 
 MODULES = {
     'forge': {'name': 'Forge', 'desc': '代码生产（三 AI 适配）',
-              'impl': ['ai_hub.py', 'tri_ai.py']},
+              'impl': ['forge.py', 'ai_hub.py']},
     'lab': {'name': 'Lab', 'desc': '自我演进实验室',
             'impl': ['evolution.py']},
     'flow': {'name': 'Flow', 'desc': '任务编排与调度',
-             'impl': ['tri_scheduler.py', 'cognitive.py', 'tri_workflow.py']},
+             'impl': ['flow.py', 'cognitive.py']},
     'search': {'name': 'Search', 'desc': '代码/知识检索',
                'impl': ['search.py']},
     'memory': {'name': 'Memory', 'desc': '项目长期记忆',
@@ -48,6 +48,8 @@ MODULES = {
     'medcore': {'name': 'MedCore', 'desc': '中医题库接入（8902 题）', 'impl': ['medcore.py']},
     'fleet': {'name': 'Fleet', 'desc': '跨节点迁移与能力矩阵', 'impl': ['migrate.py', 'buildmatrix.py', 'compat.py']},
     'resources': {'name': 'Resources', 'desc': '资源闸门与调度决策', 'impl': ['resources.py']},
+    'portal': {'name': 'Portal', 'desc': '应用门户（启动/状态/日志/停止）', 'impl': ['portal.py']},
+    'veltrix': {'name': 'Veltrix', 'desc': '目标编排入口', 'impl': ['veltrix.py']},
     'goals': {'name': 'Goals', 'desc': '长期目标引擎', 'impl': ['goals.py']},
 }
 
