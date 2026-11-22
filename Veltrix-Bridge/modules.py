@@ -17,11 +17,11 @@ BASE = Path(__file__).resolve().parent
 
 MODULES = {
     'forge': {'name': 'Forge', 'desc': '代码生产（三 AI 适配）',
-              'impl': ['forge.py', 'ai_hub.py']},
+              'impl': ['forge.py', 'ai_hub.py', 'tri_ai.py']},
     'lab': {'name': 'Lab', 'desc': '自我演进实验室',
             'impl': ['evolution.py']},
     'flow': {'name': 'Flow', 'desc': '任务编排与调度',
-             'impl': ['flow.py', 'cognitive.py']},
+             'impl': ['flow.py', 'cognitive.py', 'tri_scheduler.py']},
     'search': {'name': 'Search', 'desc': '代码/知识检索',
                'impl': ['search.py']},
     'memory': {'name': 'Memory', 'desc': '项目长期记忆',
