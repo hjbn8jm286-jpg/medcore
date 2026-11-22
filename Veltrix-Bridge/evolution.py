@@ -160,6 +160,29 @@ def run(lab, test_command='python3 -m py_compile $(git -C . ls-files "*.py")'):
     return lab
 
 
+def vmtest(lab_id, node, test_command="python3 -m py_compile $(find . -name '*.py' -type f)"):
+    """把实验室副本流式同步到指定 VM 并在 VM 内执行测试（真实 VM 测试）。"""
+    lab = load(lab_id)
+    repo = Path(lab['repo'])
+    archive = subprocess.run(['tar', '-C', str(repo), '-czf', '-',
+                              '--exclude=.git', '--exclude=__pycache__', '.'],
+                             capture_output=True, timeout=120)
+    if archive.returncode != 0:
+        raise RuntimeError('打包失败：' + archive.stderr.decode('utf-8', 'ignore')[:200])
+    target = '/tmp/evo-' + lab_id[:8]
+    remote = ('rm -rf ' + target + ' && mkdir -p ' + target
+              + ' && tar -xzf - -C ' + target + ' && cd ' + target + ' && ' + test_command)
+    result = subprocess.run(['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10',
+                             node, remote], input=archive.stdout,
+                            capture_output=True, timeout=300)
+    output = (result.stdout + result.stderr).decode('utf-8', 'ignore')[-2000:]
+    lab['steps']['vmtest'] = {'node': node,
+                              'status': 'completed' if result.returncode == 0 else 'failed',
+                              'exit_code': result.returncode, 'output': output}
+    save(lab)
+    return lab['steps']['vmtest']
+
+
 def handoff(lab_id, target='test'):
     """候选版本交给 Flow + Shield：部署任务默认进 WAITING_APPROVAL，不自动部署。"""
     import flow
@@ -199,6 +222,10 @@ def main(argv=None):
     handoff_p = sub.add_parser('handoff')
     handoff_p.add_argument('--id', required=True)
     handoff_p.add_argument('--target', default='test')
+    vm = sub.add_parser('vmtest')
+    vm.add_argument('--id', required=True)
+    vm.add_argument('--node', required=True)
+    vm.add_argument('--test', default="python3 -m py_compile $(find . -name '*.py' -type f)")
     a = parser.parse_args(argv)
 
     if a.action == 'create':
@@ -218,6 +245,9 @@ def main(argv=None):
         save(lab)
         policy.audit({'kind': 'evolution_approve', 'target': lab['id'], 'branch': lab['branch']})
         print(json.dumps({'id': lab['id'], 'status': 'approved'}, ensure_ascii=False))
+        return 0
+    if a.action == 'vmtest':
+        print(json.dumps(vmtest(a.id, a.node, a.test), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'handoff':
         print(json.dumps(handoff(a.id, a.target), ensure_ascii=False))
