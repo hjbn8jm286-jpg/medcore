@@ -144,6 +144,47 @@ def classify_fault(text):
     return 'task_failure'
 
 
+DR_ROOT = WORK / 'dr'
+
+
+def _external_volumes():
+    root = Path('/Volumes')
+    if not root.is_dir():
+        return []
+    return [str(p) for p in root.iterdir() if p.is_dir() and p.name != 'Macintosh HD']
+
+
+def disaster(tag, dest=None):
+    """构建灾难恢复包：加密备份 + 密钥 + 恢复脚本；无外置介质时明确标注非 DR。"""
+    DR_ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
+    bundle = DR_ROOT / ('dr-' + tag)
+    bundle.mkdir(parents=True, exist_ok=True, mode=0o700)
+    sealed = seal(tag, dest)
+    import shutil as _sh
+    sealed_src = Path(sealed['sealed'])
+    sealed_copy = bundle / sealed_src.name
+    _sh.copy2(sealed_src, sealed_copy)
+    key_copy = bundle / 'RESTORE-KEY.txt'
+    key_copy.write_text(_vault_key().read_text(encoding='utf-8') + '\n', encoding='utf-8')
+    key_copy.chmod(0o600)
+    script = bundle / 'restore.sh'
+    script.write_text('#!/bin/sh\nset -e\nTARGET="${1:-./restored}"\nmkdir -p "$TARGET"\nopenssl enc -d -aes-256-cbc -pbkdf2 -pass file:./RESTORE-KEY.txt < %s | tar -xzf - -C "$TARGET"\n' % sealed_copy.name,
+                      encoding='utf-8')
+    script.chmod(0o755)
+    snap = subprocess.run(['tmutil', 'localsnapshot'], capture_output=True, text=True, timeout=120)
+    snapshot_created = snap.returncode == 0
+    volumes = _external_volumes()
+    bundle.joinpath('MANIFEST.json').write_text(json.dumps(
+        {'tag': tag, 'created_at': now(), 'sealed': sealed_copy.name, 'encrypted': True,
+         'apfs_snapshot': snapshot_created, 'external_volumes': volumes,
+         'disaster_recovery': bool(volumes)}, ensure_ascii=False, indent=2), encoding='utf-8')
+    return {'tag': tag, 'bundle': str(bundle), 'sha256': sha256(sealed_copy),
+            'apfs_snapshot': snapshot_created, 'external_volumes': volumes,
+            'disaster_recovery_ready': bool(volumes),
+            'note': ('已检测到外部介质，可复制到外部实现灾难恢复' if volumes
+                     else '无外部介质：本包仍是本机备份，设备损坏不可恢复；请复制到外部磁盘/NAS')}
+
+
 def faults():
     return {'faults': FAULTS, 'note': '所有恢复动作有最大重试上限；high 风险类不自动执行'}
 
@@ -374,6 +415,8 @@ def main(argv=None):
     sub.add_parser('monitor')
     sub.add_parser('snapshots')
     sub.add_parser('faults')
+    dr = sub.add_parser('disaster')
+    dr.add_argument('--tag', required=True)
     cf = sub.add_parser('classify')
     cf.add_argument('--text', required=True)
     pg = sub.add_parser('ping')
@@ -401,6 +444,9 @@ def main(argv=None):
     a = parser.parse_args(argv)
     if a.action == 'monitor':
         print(json.dumps(monitor(), ensure_ascii=False, indent=2))
+        return 0
+    if a.action == 'disaster':
+        print(json.dumps(disaster(a.tag), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'faults':
         print(json.dumps(faults(), ensure_ascii=False, indent=2))
