@@ -21,9 +21,12 @@ STORE = Path.home() / 'Veltrix-Workspace' / 'fabric' / 'registry.json'
 NODE_IDS = ('mac', 'windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
 
 TOOL_PROBE = ('gcc', 'clang', 'swift', 'python3', 'node', 'go', 'rustc',
-              'make', 'cmake', 'git', 'docker', 'xcodebuild')
+              'make', 'cmake', 'git', 'docker', 'xcodebuild',
+              'winget', 'dotnet', 'msbuild', 'powershell')
 LANGUAGE_FOR = {'gcc': 'c/c++', 'clang': 'c/c++', 'swift': 'swift', 'python3': 'python',
-                'node': 'javascript', 'go': 'go', 'rustc': 'rust', 'xcodebuild': 'swift'}
+                'node': 'javascript', 'go': 'go', 'rustc': 'rust', 'xcodebuild': 'swift',
+                'winget': 'windows-package', 'dotnet': '.net', 'msbuild': '.net',
+                'powershell': 'powershell'}
 
 PROBE = ('uname -m; (. /etc/os-release 2>/dev/null && echo "$PRETTY_NAME") '
          '|| sw_vers -productVersion 2>/dev/null; '
@@ -65,13 +68,21 @@ def probe_node(node_id, client=None):
     except Exception:
         address = None
     if node_id == 'windows':
-        result = nodes.exec_command('windows', 'Write-Output $PSVersionTable.PSVersion.ToString(); '
-                                              'Get-CimInstance Win32_OperatingSystem | Select-Object Caption,OSArchitecture',
-                                   timeout=30, client=client)
-        entry = {'node': node_id, 'family': 'windows',
-                 'online': result['status'] == 'completed',
-                 'raw': (result.get('output') or '')[:500], 'arch': 'arm64', 'os': 'Windows 11 ARM'}
-        return entry
+        command = ('foreach ($t in @("winget","dotnet","msbuild","python","python3","node","git","go",'
+                   '"rustc","clang","powershell")) { $c = Get-Command $t -ErrorAction SilentlyContinue; '
+                   'if ($c) { Write-Output ($t + " " + $c.Source) } }')
+        result = nodes.exec_command('windows', command, timeout=30, client=client)
+        output = result.get('output') or ''
+        tools = []
+        for line in output.splitlines():
+            parts = line.split()
+            if parts and parts[0] in TOOL_PROBE + ('python',):
+                tools.append('python3' if parts[0] == 'python' else parts[0])
+        return {'node': node_id, 'family': 'windows',
+                'online': bool(tools),
+                'raw': output[:500], 'arch': 'arm64', 'os': 'Windows 11 ARM',
+                'toolchain': sorted(set(tools)),
+                'languages': sorted({LANGUAGE_FOR.get(t, t) for t in tools})}
     result = nodes.exec_command(node_id, PROBE, timeout=30, client=client)
     detail = parse_output(result.get('output') or '')
     return {'node': node_id, 'family': nodes.FAMILY.get(node_id, 'darwin' if node_id == 'mac' else 'linux'),
