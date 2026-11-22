@@ -222,19 +222,46 @@ def backup_list():
     return {'backups': rows}
 
 
-def resurrect(task_id):
+def resurrect(task_id, apply=False):
+    """检查任务可恢复性；--apply 时按 objective 里的节点/命令重放（非幂等禁止）。"""
+    import re as _re
     doc = flow.load()
     index = flow.find_task(doc, task_id)
     tasks = doc['tasks']
-    task = tasks[index] if isinstance(tasks, list) else tasks[index]
+    task = tasks[index]
     state = task.get('state')
-    if state not in ('FAILED', 'PAUSED', 'RUNNING', 'READY'):
-        return {'task': task_id[:8], 'state': state, 'resurrectable': False,
-                'reason': '状态无需恢复'}
-    return {'task': task_id[:8], 'state': state, 'resurrectable': True,
-            'has_output': bool(task.get('output')),
-            'attempts': task.get('attempts', 0),
-            'note': '恢复前需确认任务幂等；非幂等任务禁止自动重放'}
+    irreversible = str(task.get('irreversible', 'False')).lower() == 'true'
+    objective = task.get('objective') or ''
+    info = {'task': task_id[:8], 'state': state, 'irreversible': irreversible,
+            'attempts': task.get('attempts', 0)}
+    if irreversible:
+        return {**info, 'resurrectable': False, 'reason': '任务标记为不可逆，禁止自动重放'}
+    if state == 'COMPLETED':
+        return {**info, 'resurrectable': False, 'reason': '已完成，无需恢复'}
+    match = _re.search(r'在 (\S+) 执行：(.+)', objective)
+    if not match:
+        return {**info, 'resurrectable': False, 'reason': 'objective 未包含节点与命令'}
+    node, command = match.group(1), match.group(2).strip()
+    if not apply:
+        return {**info, 'resurrectable': True, 'node': node, 'command': command,
+                'note': 'dry-run，确认后加 --apply 执行'}
+    result = nodes.exec_command(node, command, timeout=120)
+    history = task.get('history') or []
+    if isinstance(history, str):
+        try:
+            history = json.loads(history)
+        except ValueError:
+            history = []
+    history.append({'from': state, 'to': 'RUNNING' if result['status'] == 'completed' else 'FAILED',
+                    'at': now(), 'note': 'phoenix resurrect'})
+    task['history'] = history
+    task['output'] = (result.get('output') or '')[:2000]
+    task['state'] = 'COMPLETED' if result['status'] == 'completed' else 'FAILED'
+    task['updated_at'] = now()
+    flow.save(doc)
+    return {**info, 'resurrectable': True, 'node': node, 'command': command,
+            'status': result['status'], 'exit': result.get('exit_code'),
+            'new_state': task['state'], 'output': task['output'][:200]}
 
 
 def main(argv=None):
@@ -258,6 +285,7 @@ def main(argv=None):
     sub.add_parser('backups')
     res = sub.add_parser('resurrect')
     res.add_argument('--task', required=True)
+    res.add_argument('--apply', action='store_true')
     a = parser.parse_args(argv)
     if a.action == 'monitor':
         print(json.dumps(monitor(), ensure_ascii=False, indent=2))
@@ -281,7 +309,7 @@ def main(argv=None):
         print(json.dumps(backup_list(), ensure_ascii=False, indent=2))
         return 0
     if a.action == 'resurrect':
-        print(json.dumps(resurrect(a.task), ensure_ascii=False, indent=2))
+        print(json.dumps(resurrect(a.task, a.apply), ensure_ascii=False, indent=2))
         return 0
 
 
