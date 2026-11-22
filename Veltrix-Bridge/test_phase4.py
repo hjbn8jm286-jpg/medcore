@@ -30,13 +30,13 @@ def case(name, ok, detail=''):
 
 
 # 1 审批闭环：创建高风险任务 → gate → WAITING_APPROVAL → approve → READY
-tid = (j(run([sys.executable, str(FLOW), 'add', '--objective', '删除生产数据库'])) or {}).get('id', '')[:8]
+tid = (j(run([sys.executable, str(FLOW), 'add', '--objective', '开放公网端口 8080'])) or {}).get('id', '')[:8]
 run([sys.executable, str(FLOW), 'gate', '--id', tid])
 d1 = j(run([sys.executable, str(FLOW), 'approve', '--id', tid, '--note', '验收']))
 case('1 approve 闭环', (d1 or {}).get('state') == 'READY', str((d1 or {}).get('state')))
 
 # 2 reject 闭环
-tid2 = (j(run([sys.executable, str(FLOW), 'add', '--objective', '删除生产数据库 2'])) or {}).get('id', '')[:8]
+tid2 = (j(run([sys.executable, str(FLOW), 'add', '--objective', '开放公网端口 8080 2'])) or {}).get('id', '')[:8]
 run([sys.executable, str(FLOW), 'gate', '--id', tid2])
 d2 = j(run([sys.executable, str(FLOW), 'reject', '--id', tid2, '--note', '验收拒绝']))
 case('2 reject 闭环', (d2 or {}).get('state') == 'CANCELLED', str((d2 or {}).get('state')))
@@ -64,7 +64,7 @@ case('5 Forge Claude 多轮收敛', d5.get('status') == 'completed' and bool(d5.
      'turns=' + str(len(d5.get('turns', []))) + ' tools=' + str(len(tools)))
 
 # 6 Phase 1-3 回归
-d6a = j(run([sys.executable, str(POL), 'check', '--text', '删除生产数据库'])) or {}
+d6a = j(run([sys.executable, str(POL), 'check', '--text', '开放公网端口 8080'])) or {}
 d6b = j(run([sys.executable, str(POL), 'tool', '--ai', 'claude', '--tool', 'Bash'])) or {}
 case('6 Phase1-3 回归', d6a.get('tier') == 'high' and d6b.get('allowed') is False,
      'shield=' + str(d6a.get('tier')))

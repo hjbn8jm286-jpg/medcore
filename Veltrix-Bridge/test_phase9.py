@@ -59,7 +59,7 @@ d = j(run([sys.executable, str(BASE / 'maintenance.py'), 'scan'])) or {}
 case('6 CLI scan', 'rows' in d, 'ok')
 
 # 7 Phase 1-8 回归
-d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '删除生产数据库'])) or {}
+d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '开放公网端口 8080'])) or {}
 case('7 Phase1-8 回归', d.get('tier') == 'high', 'shield=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)

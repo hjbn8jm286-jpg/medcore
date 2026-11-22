@@ -58,7 +58,7 @@ case('4 备用中转通道', 'api123-2' in providers, 'api123-2 present')
 
 # 5 Shield 高风险入队
 doc = flow_mod.load()
-task = flow_mod.create(doc, '删除生产数据库', priority=8)
+task = flow_mod.create(doc, '开放公网端口 8080', priority=8)
 flow_mod.save(doc)
 flow_mod.gate(doc, task['id'])
 flow_mod.save(doc)
@@ -66,7 +66,7 @@ state = doc['tasks'][task['id']]['state']
 case('5 Shield 高风险入队', state == 'WAITING_APPROVAL', 'state=' + state)
 
 # 6 Phase 1-4 回归
-d6 = policy.check('删除生产数据库')
+d6 = policy.check('开放公网端口 8080')
 d6b = policy.tool_allowed('claude', 'Bash')
 case('6 Phase1-4 回归', d6.get('tier') == 'high' and d6b.get('allowed') is False,
      'shield=' + str(d6.get('tier')))

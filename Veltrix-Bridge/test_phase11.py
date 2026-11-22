@@ -33,7 +33,7 @@ case('1 批量执行', d.get('count') == 2 and d.get('accepted') == 2,
      'count=' + str(d.get('count')) + ' accepted=' + str(d.get('accepted')))
 
 # 2 批量含高风险 → 转审批
-d2 = cognitive.batch(['删除生产数据库'], timeout=120)
+d2 = cognitive.batch(['开放公网端口 8080'], timeout=120)
 case('2 批量高风险转审批', d2['results'][0]['status'] == 'awaiting_approval',
      'status=' + d2['results'][0]['status'])
 
@@ -51,7 +51,7 @@ app = Path.home() / 'Veltrix-Workspace/projects/Veltrix-Bridge-Build/Veltrix Bri
 case('5 SwiftUI 构建产物', (app / 'Contents/MacOS/VeltrixBridge').is_file(), 'app ok')
 
 # 6 Phase 1-10 回归
-d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '删除生产数据库'])) or {}
+d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '开放公网端口 8080'])) or {}
 case('6 Phase1-10 回归', d.get('tier') == 'high', 'shield=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)

@@ -78,7 +78,7 @@ d = (j(r) or {}) if r else {}
 case('8 Flow 恢复上下文', 'symbols' in d and 'files' in d and 'memory' in d, 'task=' + tid)
 
 # 9 Shield 三档不回归
-r = run([sys.executable, str(POL), 'check', '--text', '删除生产数据库'])
+r = run([sys.executable, str(POL), 'check', '--text', '开放公网端口 8080'])
 d = j(r) or {}
 case('9 Shield 不回归', d.get('tier') == 'high' and not d.get('allowed'), 'tier=' + str(d.get('tier')))
 

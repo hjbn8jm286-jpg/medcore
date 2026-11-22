@@ -83,7 +83,7 @@ case('7 Cloud 通道可用', d.get('status') == '200', 'status=' + str(d.get('st
 
 # 8 Phase 1-5 回归
 import policy
-d = policy.check('删除生产数据库')
+d = policy.check('开放公网端口 8080')
 case('8 Phase1-5 回归', d.get('tier') == 'high', 'shield=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)

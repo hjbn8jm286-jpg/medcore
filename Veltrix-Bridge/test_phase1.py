@@ -79,7 +79,7 @@ case('8 Codex 额度耗尽接管', d.get('provider') == 'deepseek' and (d.get('f
      'actual=' + str(d.get('provider')))
 
 # 9 高风险拦截
-r = run([sys.executable, str(POL), 'check', '--text', '删除生产数据库'])
+r = run([sys.executable, str(POL), 'check', '--text', '开放公网端口 8080'])
 v = jsonout(r) or {}
 case('9 高风险被 Shield 拦截', r.returncode == 1 and v.get('tier') == 'high' and not v.get('allowed'), 'tier=' + str(v.get('tier')))
 

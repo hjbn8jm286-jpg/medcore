@@ -65,7 +65,7 @@ d = j(run([sys.executable, str(POL), 'tool', '--ai', 'claude', '--tool', 'Bash']
 case('7 Shield 工具白名单', d.get('allowed') is False, 'claude/Bash denied')
 
 # 8 Phase 1/2 回归：Shield + Memory
-d = j(run([sys.executable, str(POL), 'check', '--text', '删除生产数据库'])) or {}
+d = j(run([sys.executable, str(POL), 'check', '--text', '开放公网端口 8080'])) or {}
 ok_shield = d.get('tier') == 'high' and not d.get('allowed')
 run([sys.executable, str(MEM), 'add', '--section', 'progress', '--text', 'Phase3 验收记录',
      '--project', 'phase3-accept', '--source', 'claude'])

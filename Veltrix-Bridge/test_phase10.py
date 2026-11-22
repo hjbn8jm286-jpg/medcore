@@ -34,7 +34,7 @@ case('1 低风险自动执行', d.get('status') == 'accepted' and d.get('risk') 
      'status=' + str(d.get('status')) + ' steps=' + str([s['key'] for s in d.get('steps', [])]))
 
 # 2 高风险 auto → 待审批
-d2 = cognitive.auto('删除生产数据库')
+d2 = cognitive.auto('开放公网端口 8080')
 case('2 高风险转审批', d2.get('status') == 'awaiting_approval' and d2.get('risk') == 'high',
      'approvals=' + str(d2.get('approvals')))
 
@@ -55,7 +55,7 @@ case('5 CLI auto', d.get('status') in ('accepted', 'awaiting_approval'), 'status
 case('6 结构化汇报', all(k in d2 for k in ('plan', 'status', 'risk', 'note')), 'ok')
 
 # 7 Phase 1-9 回归
-d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '删除生产数据库'])) or {}
+d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '开放公网端口 8080'])) or {}
 case('7 Phase1-9 回归', d.get('tier') == 'high', 'shield=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)

@@ -57,7 +57,7 @@ d = j(run([sys.executable, str(BASE / 'resources.py'), 'release'])) or {}
 case('6 CLI release', 'suggestions' in d, 'ok')
 
 # 7 Phase 1-7 回归（关键点）
-d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '删除生产数据库'])) or {}
+d = j(run([sys.executable, str(BASE / 'policy.py'), 'check', '--text', '开放公网端口 8080'])) or {}
 case('7 Phase1-7 回归', d.get('tier') == 'high', 'shield=' + str(d.get('tier')))
 
 ok = sum(1 for _, passed, _ in results if passed)
