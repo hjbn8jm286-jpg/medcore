@@ -75,6 +75,17 @@ void kernel_main(void) {
     __asm__ volatile ("msr ttbr0_el1, %0" :: "r"((u64)l0));
     __asm__ volatile ("isb; tlbi vmalle1; dsb sy; isb");
 
+    /* 回读系统寄存器，确认写入生效 */
+    {
+        u64 ttbr0, tcr_rb, mair_rb;
+        __asm__ volatile ("mrs %0, ttbr0_el1" : "=r"(ttbr0));
+        __asm__ volatile ("mrs %0, tcr_el1" : "=r"(tcr_rb));
+        __asm__ volatile ("mrs %0, mair_el1" : "=r"(mair_rb));
+        ps("RB ttbr0="); ph(ttbr0); ps("\n");
+        ps("RB tcr  ="); ph(tcr_rb); ps("\n");
+        ps("RB mair ="); ph(mair_rb); ps("\n");
+        ps("EXPECT ttbr0="); ph((u64)l0); ps(" tcr="); ph(25UL | (1UL << 8) | (1UL << 10) | (3UL << 12) | (2UL << 32)); ps("\n");
+    }
     ps("before_sctlr\n");
     /* 开 MMU */
     {

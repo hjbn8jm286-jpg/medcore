@@ -58,6 +58,23 @@ before_sctlr
 4. **QEMU virt 的 0x40000000 是否真是普通 RAM** —— 用 `-machine dumpdtb` 解析设备树确认
 5. **是否该改用 4KB 页（L3 级）** 而非 2MB 块
 
+## 第三轮：寄存器回读（关键证据）
+
+```
+.pagetables   00005000  0000000040002000  2**12     ← 段 VMA 正确
+RB ttbr0=0000000040006000   EXPECT 0000000040006000   ✅ 写入生效
+RB tcr  =0000000200003519   EXPECT 0000000200003519   ✅ 写入生效
+RB mair =000000000000ff00                             ✅ 写入生效
+before_sctlr
+<静默死>
+```
+
+**结论：页表地址正确、TTBR0/TCR/MAIR 全部写入生效，但使能 MMU 后仍立即 fault。**
+
+这把范围压到两处：
+1. **页表描述符编码** —— L2 块描述符的 `SH`/`AttrIndx`/`AF` 位
+2. **QEMU virt / cortex-a53 的特定约束**
+
 ## 建议的下一步
 
 在开 MMU 前，**回读并打印 TTBR0_EL1 / TCR_EL1 / MAIR_EL1 的值**，确认写入生效；
