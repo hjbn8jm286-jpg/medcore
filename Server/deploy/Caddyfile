@@ -48,6 +48,13 @@ getmedcore.com {
         header Content-Disposition attachment
         file_server
     }
+    @static {
+        method GET HEAD
+        path /assets/*
+    }
+    handle @static {
+        file_server
+    }
     handle {
         respond 404
     }
