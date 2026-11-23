@@ -76,7 +76,15 @@ sh scripts/verify-all.sh            # 同上但跳过 iOS（约 1 分钟）
 ```
 
 单跑某一项仍可用：`MedCoreChecks --offline-regression`、`Server` 下的 unittest、
-`scripts/e2e-sync.sh`、`scripts/check-site-artifacts.sh`。
+`scripts/e2e-sync.sh`、`scripts/check-site-artifacts.sh`、`scripts/check-deploy-bundle.sh`。
+
+排障时可无界面导出诊断报告：
+
+```sh
+MedCore --export-diagnostics /tmp/diag.json
+```
+
+报告只含版本、系统、计数与固定事件名（无题目/笔记/账号/令牌/路径）。
 
 ## 5. 更新清单（D3）
 

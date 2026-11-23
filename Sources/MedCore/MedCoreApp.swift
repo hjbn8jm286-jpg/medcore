@@ -152,6 +152,25 @@ struct MedCoreApp: App {
         if let output=CommandLine.arguments.first(where:{$0.hasPrefix("--export-interface-localizations=")}) {try InterfaceLanguage.export(to:URL(fileURLWithPath:String(output.dropFirst("--export-interface-localizations=".count))));return}
         if CommandLine.arguments.contains("--reader-real-layout-checks") { do { try await checkReaderRealLayout(allowBackgroundWindow: CommandLine.arguments.contains("--reader-background-preview")) } catch { print("READER_LAYOUT_FAILED",error); exit(2) }; return }
         if CommandLine.arguments.contains("--responsive-reader-checks") { try checkResponsiveReaderLayout(); try checkReaderPageMetrics(); try checkTextbookChapterNavigation(); return }
+        // 无界面导出诊断报告：便于在用户机器上排障（报告不含用户内容）。
+        if let index = CommandLine.arguments.firstIndex(of: "--export-diagnostics"), index + 1 < CommandLine.arguments.count {
+            let path = CommandLine.arguments[index + 1]
+            do {
+                let store = try await PrivateSyncRuntime.currentLibrary()
+                let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "dev"
+                let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "0"
+                let report = try await store.diagnosticsReport(
+                    appVersion: version, build: build,
+                    macOS: ProcessInfo.processInfo.operatingSystemVersionString,
+                    locale: Locale.preferredLanguages.first ?? "zh-Hans")
+                try report.text.write(to: URL(fileURLWithPath: path), atomically: true, encoding: .utf8)
+                print("DIAGNOSTICS_OK path=\(path) bytes=\(report.text.utf8.count)")
+            } catch {
+                print("DIAGNOSTICS_FAILED \(error)")
+                exit(2)
+            }
+            return
+        }
         if CommandLine.arguments.contains("--exam-resume-checks") { try await checkExamResume(); return }
         if CommandLine.arguments.contains("--hidden-exam-timer-checks") { try await checkHiddenExamTimer(); return }
         if CommandLine.arguments.contains("--local-saved-paper-visibility-checks") { try await checkLocalSavedPaperVisibility(); return }
