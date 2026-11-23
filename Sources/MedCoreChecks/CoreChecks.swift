@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--vector-only") {
+            try questionVectorStoreChecks()
+            return
+        }
         if CommandLine.arguments.contains("--search-bench-only") {
             try await searchBenchmarkChecks()
             return
@@ -61,6 +65,7 @@ import Foundation
         try translationCacheStorageChecks()
         try await resourceStabilityChecks()
         try searchIndexChecks()
+        try questionVectorStoreChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
