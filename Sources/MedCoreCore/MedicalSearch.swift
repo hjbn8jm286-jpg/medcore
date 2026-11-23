@@ -63,7 +63,10 @@ public enum MedicalSearch {
     }
 
     // Compile each space-separated keyword to bound alternatives once per query.
-    static func predicate(_ query: String, context: String, field: String, first: Int, visibility: String) -> (String, [String]) {
+    /// - Parameter includeSemantic: 是否在 SQL 里加入逐行 `semantic_*` 分支。
+    ///   该分支对未命中的每一行都要求值，实测 2 万题罕见词查询 230 秒；
+    ///   大库检索应传 false，改由调用方在候选集上用向量重排（见 `Store.browse`）。
+    static func predicate(_ query: String, context: String, field: String, first: Int, visibility: String, includeSemantic: Bool = true) -> (String, [String]) {
         var values: [String] = []
         let input = query.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         if input.count >= 2, (input.first == "\"" && input.last == "\"") || (input.first == "“" && input.last == "”") {
@@ -111,6 +114,9 @@ public enum MedicalSearch {
         if input.count < 4 && words.count == 1 && words[0] == input { return (segmented, values) }
         values.append(input)
         let param = "?"+String(first + values.count - 1)
+        if !includeSemantic {
+            return ("(instr(\(field),\(param))>0 OR (\(segmented)))", values)
+        }
         return ("(instr(\(field),\(param))>0 OR (\(segmented)) OR semantic_\(visibility)(\(param),\(field)))", values)
     }
 }

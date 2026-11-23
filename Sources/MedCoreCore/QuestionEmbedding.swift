@@ -15,6 +15,35 @@ public enum QuestionEmbedding {
     /// 模型修订号。换模型后旧向量必须整体失效，因此随向量一起持久化。
     public static var revision: String? { ModelBox.shared.get().map { String($0.revision) } }
 
+    /// 查询向量缓存：同一查询在翻页时会被反复用到，重算一次约 40ms，必须缓存。
+    private final class QueryCache: @unchecked Sendable {
+        static let shared = QueryCache()
+        private let lock = NSLock()
+        private var storage: [String: [Float]] = [:]
+        private let capacity = 16
+
+        func value(_ key: String) -> [Float]? {
+            lock.lock(); defer { lock.unlock() }
+            return storage[key]
+        }
+
+        func store(_ key: String, _ vector: [Float]) {
+            lock.lock(); defer { lock.unlock() }
+            if storage.count >= capacity { storage.removeAll(keepingCapacity: true) }
+            storage[key] = vector
+        }
+    }
+
+    /// 查询侧向量（带缓存）。
+    public static func queryVector(for text: String) -> [Float]? {
+        let key = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !key.isEmpty else { return nil }
+        if let cached = QueryCache.shared.value(key) { return cached }
+        guard let vector = vector(for: key) else { return nil }
+        QueryCache.shared.store(key, vector)
+        return vector
+    }
+
     /// 计算一条文本的向量；失败返回 nil。向量已做 L2 归一化，检索端只需点积。
     public static func vector(for text: String) -> [Float]? {
         guard let model = ModelBox.shared.get() else { return nil }

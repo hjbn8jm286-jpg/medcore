@@ -26,6 +26,9 @@ func vectorPrewarmChecks() async throws {
         }
         try verify(try await store.importQuestions(records) == count)
 
+        // 0. 记录重排前的结果集：向量重排只允许改变顺序，不允许改变召回集合。
+        let beforeRerank = try await store.browse(textbook: textbook, search: "膝关节")
+
         // 1. 分批预计算：每批 10 条，直到没有新增。
         var total = 0
         let started = Date()
@@ -45,6 +48,10 @@ func vectorPrewarmChecks() async throws {
         try verify(coverage.total == count && coverage.embedded == count)
         let repeatBatch = try await store.prewarmVectors(textbook: textbook, limit: 10)
         try verify(repeatBatch.embedded == 0)
+
+        // 2.5 有向量后检索会走语义重排：结果集合必须与重排前完全一致。
+        let afterRerank = try await store.browse(textbook: textbook, search: "膝关节")
+        try verify(Set(beforeRerank.map(\.id)) == Set(afterRerank.map(\.id)))
     }
 
     // 3. 持久化：重新打开 Store 后向量仍在（侧库文件落盘）。

@@ -218,7 +218,9 @@ public actor Store {
         if favorites { conditions += " AND EXISTS(SELECT 1 FROM annotations a WHERE a.question_id=\(reference) AND a.favorite=1)" }
         if pendingOnly { conditions += " AND NOT EXISTS(SELECT 1 FROM annotations a WHERE a.question_id=\(reference) AND a.mastered=1)" }
         let facets = isPrivate ? "coalesce(json_extract(q.payload,'$.chapter'),'')||' '||\(Self.privateTopicNames)||' '||coalesce(json_extract(q.payload,'$.kind'),'')" : "q.chapter||' '||\(tag)||' '||q.kind"
-        let searchPlan = MedicalSearch.predicate(search, context: textbook, field: "lower(q.prompt||' '||q.explanation||' '||" + facets + ")", first: 7, visibility: isPrivate ? "personal" : "published")
+        // 逐行 semantic_* 在大库上是灾难（2 万题 230 秒），SQL 只做字面召回，
+        // 语义改为在候选集上重排（见 browse）。
+        let searchPlan = MedicalSearch.predicate(search, context: textbook, field: "lower(q.prompt||' '||q.explanation||' '||" + facets + ")", first: 7, visibility: isPrivate ? "personal" : "published", includeSemantic: false)
         conditions += " AND " + searchPlan.0
         let chapterColumn = isPrivate ? "coalesce(json_extract(q.payload,'$.chapter'),'')" : "review_value(q.stem_hash,2,q.chapter)"
         let difficultyColumn = isPrivate ? "coalesce(json_extract(q.payload,'$.difficulty'),1)" : "review_value(q.stem_hash,0,q.difficulty)"
@@ -307,6 +309,24 @@ public actor Store {
             status = sqlite3_step(s)
         }
         guard status == SQLITE_DONE else { throw StoreError.invalidInput }
+        // 语义重排（C）：只在已召回的候选集上算余弦，成本随候选数增长。
+        // 没有预计算向量时保持原顺序，不额外引入开销。
+        let trimmedSearch = search.trimmingCharacters(in: .whitespacesAndNewlines)
+        // 没有已建向量的库不做重排：避免为每次查询白算一次 512 字向量。
+        if !trimmedSearch.isEmpty, rows.count > 1,
+           let store = vectorStore(), store.count > 0,
+           let queryVector = QuestionEmbedding.queryVector(for: trimmedSearch) {
+            let scored: [(index: Int, score: Float)] = rows.enumerated().map { index, question in
+                guard let vector = store.vector(for: question.id), vector.count == queryVector.count else {
+                    return (index, -1)
+                }
+                return (index, zip(vector, queryVector).reduce(Float(0)) { $0 + $1.0 * $1.1 })
+            }
+            if scored.contains(where: { $0.score >= 0 }) {
+                rows = scored.sorted { $0.score != $1.score ? $0.score > $1.score : $0.index < $1.index }
+                    .map { rows[$0.index] }
+            }
+        }
         return rows
     }
     // MARK: - 语义向量预计算（B）
