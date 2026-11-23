@@ -91,6 +91,25 @@ func similarQuestionChecks() async throws {
     try verify(hits.allSatisfy { $0.prompt != unrelated })
     try verify(hits[0].similarity >= hits.last!.similarity)
 
+    // 6. 投稿入口的相似题预检：改写题被拦、无关题放行。
+    let privateTextbook = "投稿预检"
+    _ = try await store.importQuestions([
+        ExchangeQuestion(textbook: privateTextbook, prompt: punctuated, options: ["对", "错"], answer: 0, explanation: "解析"),
+        ExchangeQuestion(textbook: privateTextbook, prompt: "中药学中四气指寒热温凉四种药性", options: ["对", "错"], answer: 0, explanation: "解析")
+    ])
+    let privateRows = try await store.page(textbook: "私人 · " + privateTextbook)
+    try verify(privateRows.count == 2)
+    guard let duplicate = privateRows.first(where: { $0.prompt == punctuated }),
+          let unrelatedQuestion = privateRows.first(where: { $0.prompt.hasPrefix("中药学") }) else {
+        throw NSError(domain: "SimilarQuestionCheck", code: 2, userInfo: [NSLocalizedDescriptionKey: "私有题导入失败"])
+    }
+    var blocked = false
+    do { _ = try await store.prepareContribution(duplicate, source: "本人原创", rightsConfirmed: true) }
+    catch { blocked = true }
+    try verify(blocked)
+    let draft = try await store.prepareContribution(unrelatedQuestion, source: "本人原创", rightsConfirmed: true)
+    try verify(!draft.isEmpty)
+
     print(String(format: "PASS: similar questions (normalization, exact 1.00 / paraphrase %.2f / reorder %.2f / unrelated %.2f, index recall + Levenshtein)",
                  nearScore, reorderScore, unrelatedScore))
 }

@@ -30,6 +30,11 @@ extension Store {
         snapshot.knowledge = text(6)
         try snapshot.validate()
         guard !snapshot.explanation.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { throw ExchangeError.invalid("投稿必须提供答案解析。") }
+        // 本机相似题预检：服务器只按精确哈希判重（409），挡不住改写与标点差异。
+        // 索引未就绪时 findSimilarQuestions 返回空，此处自然跳过，不阻塞投稿。
+        if let match = try? findSimilarQuestions(prompt: snapshot.prompt, limit: 1), let existing = match.first {
+            throw ExchangeError.invalid("题库中已有高度相似题目，请核对后改投或补充差异：\(existing.prompt)")
+        }
         let bytes = try JSONEncoder().encode(snapshot)
         sqlite3_finalize(s); s = nil
         let id = UUID().uuidString
