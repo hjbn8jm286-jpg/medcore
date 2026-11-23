@@ -48,6 +48,19 @@ MEDCORE_NOTARY_PROFILE=medcore sh scripts/release.sh 1.0.0 200
 未公证的构建 `spctl` 会判为 `Unnotarized Developer ID`：本机双击可开（没有 quarantine 标记），
 但**用户从网上下载会被 Gatekeeper 拦截**，所以对外分发必须走这一步。
 
+## 3.5 生成下载页
+
+```sh
+sh scripts/build-download-site.sh 1.0.0 200 /private/tmp/MedCoreRelease/MedCore-1.0.0-200.zip
+```
+
+会做四件事：读安装包真实架构（`lipo`，不是靠文件名猜）、渲染
+`Server/deploy/public-mac/index.html`、把下载路径加入 Caddy 白名单
+`downloads.caddy`、更新 `website/releases.json` 版本历史。
+arm64 专用包会在页面显式提示 Intel 用户继续用旧版。
+
+部署时把整个 `Server/deploy/public-mac/` 同步到服务器的 `/srv/medcore-public`。
+
 ## 4. 发布前自检
 
 ```sh
