@@ -79,6 +79,7 @@ extension FixedExam {
     }
 }
 
+#if os(macOS)
 func checkExportInterfaceLocalization() throws {
     let row = ExchangeQuestion(textbook: "原版教材α", prompt: "照抄题干β", options: ["原选项γ","原选项δ"], answer: 1, explanation: "解析原字ε")
     for language in InterfaceLanguage.codes {
@@ -112,3 +113,4 @@ func checkExportInterfaceLocalization() throws {
     }
     print("Export localization: 11 presentation locales and 33 canonical in-memory round trips checked; stable TXT headings")
 }
+#endif

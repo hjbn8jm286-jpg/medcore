@@ -12,6 +12,11 @@ struct MobileRoot: View {
     @AppStorage("account.apple.userID") private var account = ""
     @AppStorage("account.apple.origin") private var origin = ""
     @AppStorage("sync.endpoint") private var endpoint = MedCoreRuntimeProfile.defaultEndpoint
+    @AppStorage(StudyLanguage.preference) private var language = MobileLanguage.resolved
+    private func t(_ key: String) -> String { MobileStrings.text(key, language) }
+    private func fmt(_ key: String, _ args: CVarArg...) -> String {
+        String(format: t(key), locale: Locale(identifier: language), arguments: args)
+    }
     @State private var sessionGeneration = 0
     @State private var email = ""
     @State private var password = ""
@@ -32,26 +37,26 @@ struct MobileRoot: View {
         Group {
             if let store, token != nil, ready, !account.isEmpty, endpoint == origin {
                 TabView {
-                    booksTab(store: store).tabItem { Label("题库",systemImage:"books.vertical") }
-                    NavigationStack { DocumentLibraryView().navigationTitle("私人云空间") }.tabItem { Label("私人云空间",systemImage:"icloud") }
+                    booksTab(store: store).tabItem { Label(t("题库"),systemImage:"books.vertical") }
+                    NavigationStack { DocumentLibraryView().navigationTitle(t("私人云空间")) }.tabItem { Label(t("私人云空间"),systemImage:"icloud") }
                     NavigationStack { Form {
                         LabeledContent("用户 ID",value:account)
                         AccountMethodsView()
                         Text(syncMessage)
-                        Button("退出登录",role:.destructive) { Task { await logout() } }
+                        Button(t("退出登录"),role:.destructive) { Task { await logout() } }
                     }.frame(maxWidth: 640).frame(maxWidth: .infinity)
-                        .navigationTitle("账号") }.tabItem { Label("账号",systemImage:"person") }
+                        .navigationTitle(t("账号")) }.tabItem { Label(t("账号"),systemImage:"person") }
                 }
             } else if !account.isEmpty && !ready { ProgressView("正在打开学习空间") }
             else { NavigationStack { Form {
-                Section("邮箱登录") {
-                    TextField("邮箱",text:$email).textContentType(.emailAddress).textInputAutocapitalization(.never)
-                    Picker("验证方式",selection:$useCode) { Text("密码").tag(false); Text("验证码").tag(true) }.pickerStyle(.segmented)
+                Section(t("邮箱登录")) {
+                    TextField(t("邮箱"),text:$email).textContentType(.emailAddress).textInputAutocapitalization(.never)
+                    Picker(t("验证方式"),selection:$useCode) { Text(t("密码")).tag(false); Text(t("验证码")).tag(true) }.pickerStyle(.segmented)
                     if useCode {
-                        TextField("六位验证码",text:$code).keyboardType(.numberPad).textContentType(.oneTimeCode)
-                        Button("发送验证码") { Task { await login("email/code/request") } }
-                    } else { SecureField("密码",text:$password).textContentType(.password) }
-                    Button(useCode ? "验证并登录" : "登录") { Task { await login(useCode ? "email/code" : "email/password") } }
+                        TextField(t("六位验证码"),text:$code).keyboardType(.numberPad).textContentType(.oneTimeCode)
+                        Button(t("发送验证码")) { Task { await login("email/code/request") } }
+                    } else { SecureField(t("密码"),text:$password).textContentType(.password) }
+                    Button(useCode ? t("验证并登录") : t("登录")) { Task { await login(useCode ? "email/code" : "email/password") } }
                 }
                 AppleAccountView()
                 if !status.isEmpty { Text(status) }
@@ -71,13 +76,13 @@ struct MobileRoot: View {
                     List(books, id: \.self, selection: $selectedBook) { book in
                         Text(book).tag(book)
                     }
-                    .navigationTitle("题库")
+                    .navigationTitle(t("题库"))
                     .toolbar { importToolbar(store: store) }
                 } detail: {
                     if let selectedBook {
                         MobilePractice(store: store, book: selectedBook)
                     } else {
-                        ContentUnavailableView("选择一本教材", systemImage: "books.vertical")
+                        ContentUnavailableView(t("选择一本教材"), systemImage: "books.vertical")
                     }
                 }
             } else {
@@ -85,7 +90,7 @@ struct MobileRoot: View {
                     List(books, id: \.self) { book in
                         NavigationLink(book) { MobilePractice(store: store, book: book) }
                     }
-                    .navigationTitle("题库")
+                    .navigationTitle(t("题库"))
                     .toolbar { importToolbar(store: store) }
                 }
             }
@@ -96,8 +101,8 @@ struct MobileRoot: View {
                           allowsMultipleSelection: false) { result in
                 Task { await importFile(result, store: store) }
             }
-            .alert("题库导入", isPresented: Binding(get: { !importNote.isEmpty }, set: { if !$0 { importNote = "" } })) {
-                Button("好") { importNote = "" }
+            .alert(t("题库导入"), isPresented: Binding(get: { !importNote.isEmpty }, set: { if !$0 { importNote = "" } })) {
+                Button(t("好")) { importNote = "" }
             } message: { Text(importNote) }
     }
 
@@ -122,9 +127,9 @@ struct MobileRoot: View {
             let inserted = try await store.importQuestions(parsed)
             books = try await store.textbooks()
             if selectedBook == nil { selectedBook = books.last }
-            importNote = "已导入 \(inserted) 题。"
+            importNote = fmt("已导入 %lld 题。", inserted)
         } catch {
-            importNote = "导入失败：请确认文件为 JSON / CSV / TSV 格式。"
+            importNote = t("导入失败：请确认文件为 JSON / CSV / TSV 格式。")
         }
     }
 
@@ -219,6 +224,8 @@ struct ShareSheet: UIViewControllerRepresentable {
 
 struct MobilePractice: View {
     let store: Store, book: String
+    @AppStorage(StudyLanguage.preference) private var language = MobileLanguage.resolved
+    private func t(_ key: String) -> String { MobileStrings.text(key, language) }
     @State private var rows: [Question] = []
     @State private var exporting = false
     @State private var shareURL: URL?
@@ -243,20 +250,20 @@ struct MobilePractice: View {
                             Label(q.options[i], systemImage: choices.contains(i) ? "checkmark.circle.fill" : "circle")
                         }.disabled(graded || busy)
                     }
-                    Button("提交答案") { Task { await submit(q) } }.disabled(choices.isEmpty || graded || busy || q.needsAnswerKey)
+                    Button(t("提交答案")) { Task { await submit(q) } }.disabled(choices.isEmpty || graded || busy || q.needsAnswerKey)
                 } else {
-                    TextField("我的作答", text:$response, axis:.vertical).disabled(graded || busy)
+                    TextField(t("我的作答"), text:$response, axis:.vertical).disabled(graded || busy)
                     if !response.isEmpty {
                         Text(q.answerText ?? q.explanation)
-                        Button("自评正确") { Task { await submit(q, review:true) } }
+                        Button(t("自评正确")) { Task { await submit(q, review:true) } }
                             .disabled(graded || busy)
-                        Button("自评错误") { Task { await submit(q, review:false) } }
+                        Button(t("自评错误")) { Task { await submit(q, review:false) } }
                             .disabled(graded || busy)
                     }
                 }
                 if !feedback.isEmpty { Text(feedback) }
                 if graded { Text(q.explanation) }
-                Button("下一题") { Task {
+                Button(t("下一题")) { Task {
                     busy = true
                     defer { busy = false }
                     do {
@@ -265,7 +272,7 @@ struct MobilePractice: View {
                         index += 1; choices = []; response = ""; feedback = ""; graded = false; started = Date()
                     } catch { feedback = "题目读取失败，请重试。" }
                 } }.disabled(busy)
-            } else { Text(feedback.isEmpty ? "当前教材暂无题目" : feedback) }
+            } else { Text(feedback.isEmpty ? t("当前教材暂无题目") : feedback) }
         }
         .navigationTitle(book)
         .task { do { rows = try await store.page(textbook:book) } catch { feedback = "题目读取失败" } }
@@ -273,7 +280,7 @@ struct MobilePractice: View {
             ToolbarItem(placement: .primaryAction) {
                 Button { Task { await exportPDF() } } label: { Image(systemName: "square.and.arrow.up") }
                     .disabled(exporting || rows.isEmpty)
-                    .accessibilityLabel("导出 PDF")
+                    .accessibilityLabel(t("导出 PDF"))
             }
         }
         .sheet(isPresented: Binding(get: { shareURL != nil }, set: { if !$0 { shareURL = nil } })) {

@@ -14,6 +14,23 @@ final class LibraryUITests: XCTestCase {
         XCTAssertFalse(app.buttons["私人云空间"].exists)
     }
 
+    func testEnglishLoginLabels() {
+        let app = XCUIApplication()
+        // -study.language 通过 NSArgumentDomain 覆盖 @AppStorage 默认值。
+        app.launchArguments = ["-sync.endpoint", "https://medcore-qa.local:54381",
+                               "-AppleLanguages", "(en)", "-study.language", "en"]
+        app.launch()
+        XCTAssertTrue(app.textFields["Email"].waitForExistence(timeout: 20), "英文登录页应显示 Email")
+        XCTAssertTrue(app.buttons["Sign in with Apple"].exists || app.staticTexts["Sign in with Apple"].exists,
+                      "英文界面应显示 Sign in with Apple")
+        XCTAssertTrue(app.secureTextFields["Password"].exists, "默认应为密码模式")
+        // 分段控件的子元素在不同系统版本上暴露类型不一致，按索引点击更稳。
+        let segments = app.segmentedControls.firstMatch.buttons
+        XCTAssertTrue(segments.count >= 2, "应有两个登录方式分段")
+        segments.element(boundBy: 1).tap()
+        XCTAssertTrue(app.buttons["Send code"].waitForExistence(timeout: 5), "验证码模式应显示 Send code")
+    }
+
     func testPrivateLibraryRestore() throws { try checkLibrary(pageNumber: 2, fontSize: 21) }
     func testEditReadingProgress() throws { try checkLibrary(pageNumber: 2, fontSize: 21, edit: true) }
     func testRestoreEditedProgress() throws { try checkLibrary(pageNumber: 3, fontSize: 22) }

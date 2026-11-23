@@ -26,6 +26,7 @@ enum SettingsMainStrings {
     }()
 }
 
+#if os(macOS)
 @MainActor func checkSettingsLanguage() throws {
     let required = [
         "设置", "学习偏好", "全智能模式", "语言与外观", "账号与同步", "通知与权限", "关于 MedCore",
@@ -52,3 +53,4 @@ enum SettingsMainStrings {
     }
     print("Settings localisation: six sections, representative controls and dynamic messages in all 11 languages")
 }
+#endif

@@ -14,7 +14,12 @@ enum InterfaceLanguage {
     static func text(_ key:String,_ language:String)->String {
         if language == "zh-Hans" {return key}
         if let translated=entries[key]?[language] {return translated}
-        return CatalogLanguage.format(key,language)
+        let fallback = CatalogLanguage.format(key,language)
+        // 缺少繁体条目时按字形转换，避免繁体用户看到简体原文。
+        if fallback == key, language == "zh-Hant" {
+            return key.applyingTransform(StringTransform("Hans-Hant"), reverse: false) ?? key
+        }
+        return fallback
     }
     static func format(_ key:String,_ language:String,_ arguments:CVarArg...)->String {
         String(format:text(key,language),locale:Locale(identifier:language),arguments:arguments)
@@ -31,6 +36,7 @@ enum InterfaceLanguage {
     }
 }
 
+#if os(macOS)
 func checkInterfaceLanguage() throws {
     func tokens(_ value:String)->[String] {
         let pattern = #"%(?:[0-9]+\$)?(?:lld|ld|d|@|\.\df|f)"#
@@ -50,3 +56,4 @@ func checkInterfaceLanguage() throws {
     guard InterfaceLanguage.pageNumber("١١١")==111,InterfaceLanguage.pageNumber("１２")==12,InterfaceLanguage.pageNumber("12x")==nil else {throw OriginalTextError.invalid("Localized page parsing")}
     print("Interface: \(entries.count) keys across 11 UI languages; nonempty translations and format placeholders verified; no machine translation or content writes")
 }
+#endif

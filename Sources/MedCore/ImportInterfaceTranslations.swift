@@ -37,6 +37,7 @@ enum ImportDiagnosticPresentation {
   InterfaceLanguage.text("操作未完成",language)+"\n"+InterfaceLanguage.format("原始诊断：%@",language,raw)
  }
 }
+#if os(macOS)
 func checkImportDiagnosticPresentation() throws {
  let raw="Synthetic service detail E42 — 数据未改"
  for code in InterfaceLanguage.codes {
@@ -45,3 +46,4 @@ func checkImportDiagnosticPresentation() throws {
  }
  print("Import diagnostics: original details preserved in all 11 wrappers; no file/service operation")
 }
+#endif

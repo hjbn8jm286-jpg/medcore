@@ -29,14 +29,14 @@ struct StudyTranslation<Content: View>: View {
             content(source.applyingTransform(StringTransform("Hans-Hant"), reverse:false) ?? source)
         } else if language == "en" {
             content(BuiltInEnglish.translation(source) ?? source)
-        } else if #available(macOS 15.0, *), language != "zh-Hans", !source.isEmpty {
+        } else if #available(macOS 15.0, iOS 18.0, *), language != "zh-Hans", !source.isEmpty {
             TranslatedStudyString(source: source, language: language, content: content)
                 .id(language + "\u{0}" + source)
         } else { content(source) }
     }
 }
 
-@available(macOS 15.0, *)
+@available(macOS 15.0, iOS 18.0, *)
 private struct TranslatedStudyString<Content: View>: View {
     let source: String
     let language: String
