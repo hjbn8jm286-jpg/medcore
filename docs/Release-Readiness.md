@@ -53,6 +53,23 @@
    配置后要求 `latest.json` + `.sig` 验签。
 6. **诊断报告**不含用户内容（有测试锁定），因此排障时看不到具体题目——这是隐私取舍。
 
+## 四点五、干净安装验证（2026-11-23 已实测）
+
+把发布 zip 解压到全新目录并按真实下载形态验证：
+
+| 检查 | 结果 |
+|---|---|
+| `ditto -x -k` 解压 | 成功，61 MB |
+| 版本 | 1.0.0 (200) |
+| `codesign --verify --deep --strict` | ✅ 通过 |
+| 签名身份 | Developer ID Application: Zihao Dang (3P3Y8A46T6)，`flags=0x10000(runtime)` |
+| 本地构建的 quarantine | 无（直接运行不受阻） |
+| **打上隔离属性（模拟下载）** | `spctl` 判为 **rejected / Unnotarized Developer ID** |
+
+结论：**未公证的包一旦从网络下载就会被 Gatekeeper 拦截**——这不是代码问题，
+而是没有完成 D2c 公证。公证凭据到位后，同样的 zip 会被判定为
+`accepted / Notarized Developer ID`。
+
 ## 五、发版前人工检查表
 
 - [ ] 在干净机器上安装 zip，确认首次启动无 Gatekeeper 拦截（公证后）
