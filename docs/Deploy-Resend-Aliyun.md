@@ -97,6 +97,26 @@ cp production.env.resend production.env
    ```
 4. 两家都登记成功后，正式发信才会放行（`EMAIL_REQUIRE_VERIFIED_PROVIDERS=1`）。
 
+## 4.5 部署包自检（不联网、不需要 Docker）
+
+```sh
+sh scripts/check-deploy-bundle.sh
+```
+
+四步：模块导入（漏拷文件会在这里暴露）、Dockerfile 覆盖、
+`production.env.resend` + 占位密钥过 preflight、用 gunicorn 起真实进程验证
+`/healthz` 与未鉴权 401（模拟容器 CMD）。
+
+实测输出：
+
+```
+✅ account / email_delivery / verification / mail_policy / mail_admin
+✅ 所有非测试模块都会被拷入镜像
+✅ Offline checks passed.
+✅ /healthz -> {"status":"ok"}
+✅ 未鉴权同步请求被拒（401）
+```
+
 ## 5. 起服务
 
 ```sh
