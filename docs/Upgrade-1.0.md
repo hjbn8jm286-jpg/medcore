@@ -21,7 +21,7 @@
 
 | 阻塞 | 影响 | 解除方式 |
 |---|---|---|
-| **未安装完整 Xcode**（`xcode-select -p` 指向 CommandLineTools） | `Mobile/MedCore.xcodeproj` 无法编译；`export-notarized-macos.sh` 无法公证 → **D/E 全部卡住** | 从 App Store 安装 Xcode 后 `sudo xcode-select -s /Applications/Xcode.app` |
+| ~~未安装完整 Xcode~~ **已解除**（2026-11-23） | `/Applications/Xcode.app` **27.2** 已存在且完整（Swift 6.4.2、iOS 27.2 SDK、notarytool 就位） | 仅剩系统级切换需一次性密码：`sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`；在此之前用 `DEVELOPER_DIR=…` 即可 |
 | 云同步服务端未定型 | C 阶段无法验收双设备 | 确定 `Server/` 部署形态与认证方案 |
 | 内容授权与医学审校 | 正式题库上线的法律与质量前提 | 内容运营侧决策，非工程可解 |
 | APNs 证书 | 远程公告投递 | 需付费开发者账号配置 |
@@ -99,16 +99,26 @@
 
 **验收标准**：干净机器双击安装、首次启动无 Gatekeeper 拦截、崩溃可上报、隐私政策可访问。
 
-- [ ] **D0 安装 Xcode**（前置，解除 D/E 阻塞）
+- [x] **D0 Xcode 可用**（2026-11-23）
+  `/Applications/Xcode.app` 27.2 / build 27B52，含 macOS 27.2 与 iOS 27.2 SDK、iOS 模拟器运行时、
+  `notarytool`。项目已用 Xcode 工具链（Swift 6.4.2）完整构建通过。
+  系统级切换需管理员密码：`sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
+  （未切换时用 `DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer` 等效）。
 - [ ] **D1 打包链路**：`scripts/build-app.sh` → `export-notarized-macos.sh` 全链路跑通。
 - [x] **D2a Developer ID 重签并替换安装**（0.2.100 / build 117，2026-11-23）
   签名身份 `Developer ID Application: Zihao Dang (3P3Y8A46T6)`，与旧版同 TeamIdentifier，
   Keychain 中已存的 API Key 不受影响。旧版备份在 `~/Applications/MedCore-0.2.99.app.bak`。
   实测：80,015 个平铺缓存文件全部迁入 256 个分桶（单目录最多 360 个），
   启动期一次性工作量结束后**空闲 CPU 0.0%（连续 2 分钟采样）**，RSS 315MB。
-- [ ] **D2b 公证**：当前签名 `flags=0x0(none)`，**未启用加固运行时**，`spctl` 判为
-  "Unnotarized Developer ID"。公证前需在 `build-app.sh` 的非 WEB 分支补 `--options runtime`，
-  再用 `xcrun notarytool` 提交（需要完整 Xcode，与 D0 同源阻塞）。
+- [x] **D2b 加固运行时**（2026-11-23）
+  `build-app.sh` 非 WEB 分支已补 `--options runtime --timestamp`（ad-hoc 签名不打扰时间戳），
+  0.2.101（build 118）实测 `flags=0x10000(runtime)`、`Timestamp=Nov 23, 2026`。
+- [ ] **D2c 公证与装订（staple）**：`spctl` 仍判 "Unnotarized Developer ID"。
+  需一次性凭据（**不经过对话传递**）：
+  ```sh
+  xcrun notarytool store-credentials medcore --apple-id <AppleID> --team-id 3P3Y8A46T6 --password <App 专用密码>
+  ```
+  之后执行：`xcrun notarytool submit <zip> --keychain-profile medcore --wait` → `xcrun stapler staple MedCore.app`。
   ⚠️ 本机 `security find-identity` 有 3 张证书（两张 Apple Development、一张 **Developer ID Application: Zihao Dang (3P3Y8A46T6)**），
   而 `scripts/build-app.sh` 只在"Apple Development 恰好一张"时才自动选用，否则静默退化为 ad-hoc 签名。
   ad-hoc 签名会改变 TeamIdentifier，导致 **Keychain 里已存的 DeepSeek API Key 无法读取**。
@@ -123,7 +133,8 @@
 **验收标准**：iPad 上完成一次完整练习 + 组卷 + 导出；与 macOS 共享同一套 Core，无 AppKit 依赖。
 
 - [ ] **E1 Core 去 UI 化审计**：`ContentTranslationCache` 这类设备缓存应下沉 `MedCoreCore`（A1 已开始），列出剩余 AppKit 依赖。
-- [ ] **E2 Xcode 工程验证**：`Mobile/MedCore.xcodeproj` 编译、真机运行。
+- [x] **E2 iOS 工程编译**（2026-11-23）：`xcodebuild -scheme MedCoreMobile -sdk iphonesimulator`
+  **BUILD SUCCEEDED**；targets：MedCoreMobile、MedCoreUITests；仅剩真机验证与交互适配。
 - [ ] **E3 交互适配**：触控目标、分栏、文件导入、打印替代为 PDF 导出。
 
 ## F. 内容与题库工程

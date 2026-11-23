@@ -187,7 +187,12 @@ else
         # Reuse the local development identity so Keychain can recognize subsequent builds.
         identity=$(security find-identity -v -p codesigning | awk '/"Apple Development:/ { found=$2; n++ } END { if (n == 1) print found }')
     fi
-    codesign --force --entitlements "$ENTITLEMENTS" --sign "${identity:--}" "$APP_PATH"
+    # 公证要求加固运行时；ad-hoc 签名（"-"）无法打时间戳。
+    if [ -z "$identity" ]; then
+        codesign --force --options runtime --entitlements "$ENTITLEMENTS" --sign - "$APP_PATH"
+    else
+        codesign --force --options runtime --timestamp --entitlements "$ENTITLEMENTS" --sign "$identity" "$APP_PATH"
+    fi
 fi
 plutil -lint "$APP_PATH/Contents/Info.plist"
 codesign --verify --strict "$APP_PATH"
