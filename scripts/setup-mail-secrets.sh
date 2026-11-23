@@ -9,9 +9,9 @@ set -eu
 DIR="$(mktemp -d /tmp/medcore-mail-XXXXXX)"
 chmod 700 "$DIR"
 
-printf '发信地址（直接回车用 verify@mail.getmedcore.com）: '
+printf '发信地址（直接回车用 noreply@mail.getmedcore.com）: '
 IFS= read -r SENDER
-[ -n "$SENDER" ] || SENDER='verify@mail.getmedcore.com'
+[ -n "$SENDER" ] || SENDER='noreply@mail.getmedcore.com'
 
 printf '该地址的 SMTP 密码: '
 stty -echo 2>/dev/null || true

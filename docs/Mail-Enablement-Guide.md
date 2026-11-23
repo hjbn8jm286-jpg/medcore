@@ -1,6 +1,6 @@
 # 邮箱登录打通操作步骤
 
-目标：让 `verify@getmedcore.com` 能真实发信，从而恢复**邮箱验证码登录**（新用户注册的唯一非 Apple 入口）。
+目标：让 `noreply@mail.getmedcore.com` 能真实发信，从而恢复**邮箱验证码登录**（新用户注册的唯一非 Apple 入口）。
 
 预计耗时：DNS 配置 30 分钟，等待生效 10 分钟–2 小时，服务器切换 10 分钟。
 
@@ -10,7 +10,13 @@
 
 | 项 | 现状 |
 |---|---|
-| `TXT getmedcore.com`（SPF） | **不存在** |
+| 发信域名 | `mail.getmedcore.com`（子域），四条记录**均已验证通过** |
+| 发信地址 | `noreply@mail.getmedcore.com`（触发邮件，状态正常） |
+| `TXT mail.getmedcore.com`（SPF） | ✅ `v=spf1 include:spf1.dm.aliyun.com -all` |
+| `TXT aliyun-cn-hangzhou._domainkey.mail` | ✅ DKIM 已验证 |
+| `TXT _dmarc.mail` | ✅ `v=DMARC1;p=none;rua=…` |
+| `MX mail.getmedcore.com` | ✅ `mx01.dm.aliyun.com` |
+| `TXT getmedcore.com`（根域 SPF） | 不存在（发信走子域，不影响） |
 | `TXT _dmarc.getmedcore.com` | **不存在** |
 | `MX getmedcore.com` | **不存在** |
 | `TXT resend._domainkey…` | **不存在** |
@@ -62,7 +68,7 @@
    | MX | `@` | 可选，用于退信接收 |
 
 4. 回到发信域名页面点 **验证**，状态变为**已验证**
-5. **邮件设置 → 发信地址** → 新建 → `verify@getmedcore.com` → 设置 **SMTP 密码**（8 位以上，自己定，记下来）
+5. **邮件设置 → 发信地址** → 新建 → `noreply@mail.getmedcore.com` → 点「SMTP 设置」设密码（8 位以上，2 分钟生效）
 
 ---
 
@@ -154,13 +160,13 @@ cd ~/Documents/ChatGPT/MedCore && sh scripts/setup-mail-secrets.sh
 EMAIL_PROVIDERS=aliyun,resend
 EMAIL_PROVIDER_PER_MINUTE=30
 EMAIL_REQUIRE_VERIFIED_PROVIDERS=0     # 先设为 0，两家验证通过后再改 1
-SMTP_FROM=verify@getmedcore.com
+SMTP_FROM=noreply@mail.getmedcore.com
 ALIYUN_DM_SMTP_HOST=smtpdm.aliyun.com
 ALIYUN_DM_SMTP_PORT=465
 ALIYUN_DM_SMTP_SECURITY=ssl
-ALIYUN_DM_USER=verify@getmedcore.com
-ALIYUN_DM_FROM=verify@getmedcore.com
-RESEND_FROM=verify@getmedcore.com
+ALIYUN_DM_USER=noreply@mail.getmedcore.com
+ALIYUN_DM_FROM=noreply@mail.getmedcore.com
+RESEND_FROM=noreply@mail.getmedcore.com
 
 # 3. compose 增加两个 secret 挂载与环境变量
 # 4. 重启 api，跑 mail-policy 与投递验证
