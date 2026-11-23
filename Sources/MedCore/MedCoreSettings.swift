@@ -1,4 +1,6 @@
 import SwiftUI
+import AppKit
+import UniformTypeIdentifiers
 import MedCoreCore
 
 enum SearchHistory {
@@ -49,6 +51,8 @@ struct MedCoreSettings: View {
     @State private var connection = Connectivity.shared.interface
     @AppStorage("packages.updateStatus") private var updateStatus = ""
     @State private var shortcutsOpen = false
+    @State private var exportingDiagnostics = false
+    @State private var diagnosticsNote = ""
     @State private var testing = false
     @State private var address = ""
     @State private var feedback: CloudInterfaceMessage = .key("")
@@ -157,6 +161,35 @@ struct MedCoreSettings: View {
                 LabeledContent(t("构建号")) { Text(verbatim: build) }
                 AppUpdateControl(installedBuild: Int(build) ?? 0, language: language)
             }
+            Button(t("导出诊断报告…")) { Task { await exportDiagnostics() } }
+                .disabled(exportingDiagnostics)
+            if !diagnosticsNote.isEmpty {
+                Text(verbatim: diagnosticsNote).font(.caption).foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    /// 导出诊断报告：只含版本、系统、计数与固定事件名，不含题目/笔记/账号/令牌。
+    @MainActor private func exportDiagnostics() async {
+        guard !exportingDiagnostics else { return }
+        exportingDiagnostics = true
+        defer { exportingDiagnostics = false }
+        do {
+            let store = try await PrivateSyncRuntime.currentLibrary()
+            let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "dev"
+            let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "0"
+            let report = try await store.diagnosticsReport(
+                appVersion: version, build: build,
+                macOS: ProcessInfo.processInfo.operatingSystemVersionString,
+                locale: language)
+            let panel = NSSavePanel()
+            panel.allowedContentTypes = [.json]
+            panel.nameFieldStringValue = "MedCore-诊断报告-\(version).json"
+            guard panel.runModal() == .OK, let url = panel.url else { return }
+            try report.text.write(to: url, atomically: true, encoding: .utf8)
+            diagnosticsNote = "已导出：\(url.lastPathComponent)"
+        } catch {
+            diagnosticsNote = "导出失败，请稍后重试。"
         }
     }
 
