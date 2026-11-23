@@ -179,3 +179,7 @@ MEDCORE_E2E_SYNC_URL=https://api.getmedcore.com sh scripts/e2e-sync.sh
 | 验证码收不到 | Resend 域名是否 Verified、SPF/DKIM 是否 pass、是否进了垃圾箱 |
 | 客户端报 `insecureURL` | 地址必须 `https://`（只有本地回环允许 http，且需显式环境变量） |
 | 同步 403 | 设备未登记；客户端正常流程会自动 `POST /v1/auth/device` |
+
+---
+
+逐步操作（含 DNS 记录、验证命令、故障排查）见 `docs/Mail-Enablement-Guide.md`。
