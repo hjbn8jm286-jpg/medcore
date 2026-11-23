@@ -41,7 +41,7 @@ then
     printf '%s' "$ALIYUN_PW" > "$DIR/aliyun_dm_password"
     printf '%s' "$SENDER" > "$DIR/sender"
     chmod 600 "$DIR"/*
-    echo "✅ 已写入 $DIR（发信地址 $SENDER，密码 ${#ALIYUN_PW} 位）"
+    echo "✅ 已写入 ${DIR}（发信地址 $SENDER，密码 ${#ALIYUN_PW} 位）"
     echo "把这个路径告诉我，我上传并启用阿里云通道。"
     echo "Resend 暂不配置；要配的话以后再跑一次。"
 else
