@@ -47,6 +47,8 @@ public actor Store {
     var activePackageSchema = 1
     var activeDevelopmentOnly = false
     var activeMedicallyReviewed = false
+    /// 语义向量的侧库（B）。按模型修订号隔离，模型不可用时为 nil。
+    private var vectorIndex: QuestionVectorStore?
     public init(directory: URL? = nil) throws {
         let folder = try directory ?? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true).appendingPathComponent(MedCoreRuntimeProfile.applicationSupportName)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
@@ -307,6 +309,60 @@ public actor Store {
         guard status == SQLITE_DONE else { throw StoreError.invalidInput }
         return rows
     }
+    // MARK: - 语义向量预计算（B）
+
+    public struct VectorPrewarmBatch: Sendable {
+        public var embedded: Int
+        public var scanned: Int
+        public var revision: String?
+    }
+
+    private func vectorStore() -> QuestionVectorStore? {
+        if let vectorIndex { return vectorIndex }
+        guard let revision = QuestionEmbedding.revision else { return nil }
+        vectorIndex = try? QuestionVectorStore(directory: folder, revision: revision)
+        return vectorIndex
+    }
+
+    /// 语义向量覆盖率（已建向量 / 可见题目数），用于界面提示后台进度。
+    public func vectorCoverage(textbook: String) throws -> (embedded: Int, total: Int) {
+        guard let store = vectorStore() else { return (0, 0) }
+        var total = 0, embedded = 0
+        var cursor: Int64 = 0
+        while true {
+            let page = try browse(textbook: textbook, after: cursor)
+            if page.isEmpty { break }
+            total += page.count
+            for question in page where store.vector(for: question.id) != nil { embedded += 1 }
+            cursor = page.last!.localID
+        }
+        return (embedded, total)
+    }
+
+    /// 后台分批预计算向量：每调用一次最多处理 `limit` 条，可反复调用直到 `embedded == 0`。
+    /// 已存在向量的题目直接跳过，因此天然可续跑。
+    public func prewarmVectors(textbook: String, limit: Int = 200) throws -> VectorPrewarmBatch {
+        guard limit > 0, let store = vectorStore(), let revision = QuestionEmbedding.revision else {
+            return VectorPrewarmBatch(embedded: 0, scanned: 0, revision: nil)
+        }
+        var embedded = 0, scanned = 0
+        var cursor: Int64 = 0
+        while embedded < limit {
+            let page = try browse(textbook: textbook, after: cursor)
+            if page.isEmpty { break }
+            for question in page {
+                scanned += 1
+                if embedded >= limit { break }
+                guard store.vector(for: question.id) == nil else { continue }
+                guard let vector = QuestionEmbedding.vector(for: question.prompt + " " + question.explanation) else { continue }
+                try store.upsert(reference: question.id, vector: vector)
+                embedded += 1
+            }
+            cursor = page.last!.localID
+        }
+        return VectorPrewarmBatch(embedded: embedded, scanned: scanned, revision: revision)
+    }
+
     // Reservoir sampling bounds memory to requested paper size across paged input.
     public func paper(textbook: String, count: Int, mistakes: Bool) throws -> [Question] {
         try paper(textbook: textbook, count: count, mistakes: mistakes, chapter: "", topicID: "")

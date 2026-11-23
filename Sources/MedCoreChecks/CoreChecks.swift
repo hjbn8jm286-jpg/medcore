@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--prewarm-only") {
+            try await vectorPrewarmChecks()
+            return
+        }
         if CommandLine.arguments.contains("--vector-only") {
             try questionVectorStoreChecks()
             return
@@ -66,6 +70,7 @@ import Foundation
         try await resourceStabilityChecks()
         try searchIndexChecks()
         try questionVectorStoreChecks()
+        try await vectorPrewarmChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
