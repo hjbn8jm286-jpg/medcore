@@ -133,10 +133,22 @@
 
 **验收标准**：双设备 1000 次编辑无丢失；断网 24 小时后恢复不丢事件；冲突可解释、可回滚。
 
-- [ ] **C1 服务端定型**：`Server/` 与 `docs/Private-Sync-API.md` 已有协议草案，需确定部署与认证。
-- [ ] **C2 outbox 真上传**：`SyncEngine.start()` 已轮询，当前 outbox 只记不发。
-- [ ] **C3 冲突与幂等**：事件 UUID 幂等、备注版本号、删除 tombstone 的端到端验证。
-- [ ] **C4 密钥与凭据**：DeepSeek 双密钥已进 Keychain，需补同步服务凭据与吊销流程。
+- [x] **C1 服务端**（2026-11-23 本地验证）
+  Flask 应用 `Server/account.py`，16 个测试文件 **62 个测试全过（6.8s）**，覆盖账号/Apple/Google 登录、
+  会话续期、SMTP、投稿审核、私人库、私人同步、同步加固、协议升级、重启恢复、公告。
+  复现方法见 `docs/Sync-Verification.md`（须用系统 python 建 venv，DSH 自带 python 会因
+  第三方 `.so` 签名冲突无法加载 cryptography）。
+- [x] **C2 客户端链路**
+  `PrivateSyncRuntime` 已装配完整：keychain token → 设备注册 → capabilities → v1/v2 分命名空间
+  → `SyncEngine` + `HTTPSyncTransport` + `SyncRunner` 轮询（30s 成功 / 指数退避至 3600s），
+  私人库文件同步并行。outbox 与 ledger 分离，失败不清空。
+- [x] **C3 冲突与幂等**（离线仿真已验证）
+  `resolve` 支持 cloud/local/both（both 生成冲突副本）；离线套件覆盖两设备仿真、增量游标、
+  stale-ack、等时冲突、账号隔离、225 条离线编辑跨页上传、崩溃重放幂等。
+- [ ] **C4 凭据与部署**（外部依赖）：域名 + TLS + `MEDCORE_AUTH_SECRET`、SMTP、Apple 私钥、
+  `Server/deploy/` 的 Caddy/Docker compose 落位。
+- [ ] **C5 真实端到端联测**：需要测试专用登录通道（测试模式回显验证码），
+  然后跑"真客户端 ↔ 本地服务端"的自动化联测。这是 C 阶段唯一还能在本机推进的工程项。
 
 ## D. 发布与分发
 
