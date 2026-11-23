@@ -1,0 +1,99 @@
+# MedCore 1.0 升级路线
+
+本文件是升级期间的**唯一进度基准**。每次推进后更新勾选状态与验收记录；没有实测证据的条目不得勾选。
+
+分支：`upgrade/1.0`（基线 `e593cb1`）
+
+## 现状基线（2026-11-23 实测）
+
+| 指标 | 当前 | 目标（1.0） |
+|---|---|---|
+| Swift 代码 | 31,006 行 / 282 文件 | — |
+| 空载 CPU | **0%**（修复前 98% 常驻） | < 2% |
+| 常驻内存 | 302 MB | < 350 MB |
+| 调试构建 | 66 s（`--scratch-path /private/tmp/...`） | — |
+| 自检套件 | `--offline-regression` 全绿 | 全绿 + 覆盖率门禁 |
+| 翻译缓存 | 80,001 条 / 单目录 | 分桶存储，单目录 < 1,000 |
+| 未跟踪验证快照 | 54 个目录 / 913 MB | 移出仓库或忽略 |
+| 分发 | 仅 Apple Development 签名，无公证 | Developer ID + 公证 |
+
+## 已知阻塞项
+
+| 阻塞 | 影响 | 解除方式 |
+|---|---|---|
+| **未安装完整 Xcode**（`xcode-select -p` 指向 CommandLineTools） | `Mobile/MedCore.xcodeproj` 无法编译；`export-notarized-macos.sh` 无法公证 → **D/E 全部卡住** | 从 App Store 安装 Xcode 后 `sudo xcode-select -s /Applications/Xcode.app` |
+| 云同步服务端未定型 | C 阶段无法验收双设备 | 确定 `Server/` 部署形态与认证方案 |
+| 内容授权与医学审校 | 正式题库上线的法律与质量前提 | 内容运营侧决策，非工程可解 |
+| APNs 证书 | 远程公告投递 | 需付费开发者账号配置 |
+
+## A. 稳定性与性能
+
+**验收标准**：空载 CPU < 2%；冷启动到可交互 < 1.5 s；10 万题检索 P95 < 200 ms；连续 2 小时交互无泄漏（RSS 波动 < 10%）。
+
+- [x] **A1 缓存巡检扫描风暴**（`63fa048`）
+  缓存卡在 100,001 条时每次写入都全量枚举 10 万文件。改为 80% 清理目标 + 时间节流 + 可测试策略对象。现场 CPU 98% → 0%，11 条回归断言，全量自检通过。
+- [ ] **A2 缓存分桶存储**：10 万个小文件挤在单目录，APFS 枚举本身就是性能缺陷。按 key 前两位拆 256 个子目录，同时把 `maximumEntries` 降到 20,000（显示缓存无需百万条）。
+- [ ] **A3 巡检移出写入路径**：`auditCapacity()` 目前在 actor 内同步执行，会串行阻塞翻译写入。改为低频后台任务。
+- [ ] **A4 性能基准固化**：扩展 `scripts/benchmark-storage.py`，补 CPU 占用、启动耗时、检索延迟三项，纳入 CI 门禁。
+- [ ] **A5 泄漏与句柄**：`Task`/`FileHandle`/`DispatchSource` 生命周期审计，补 Instruments 报告。
+
+## B. 学习功能闭环
+
+**验收标准**：百万题规模下组卷 P95 < 500 ms；考试强制退出后能恢复到原题序与计时；相似题召回率与误报率有实测数据。
+
+- [ ] **B1 FTS5 全文索引**：`docs/Architecture.md` 已规划，题库目前仍靠 `LIKE`/游标分页。
+- [ ] **B2 试卷快照与中断恢复**：`PersonalExamArchive` 已有存档骨架，缺中断恢复与计时持久化。
+- [ ] **B3 相似题识别与去重**：题干归一化（去标点/数字/空白）+ 精确哈希已建，相似检索未实现。
+- [ ] **B4 难度/题型筛选 UI**：字段与复合索引已建，界面未接。
+- [ ] **B5 完整备份导入**：当前备份覆盖题库与答题，学习记录是否完整待定。
+
+## C. 云同步与账号
+
+**验收标准**：双设备 1000 次编辑无丢失；断网 24 小时后恢复不丢事件；冲突可解释、可回滚。
+
+- [ ] **C1 服务端定型**：`Server/` 与 `docs/Private-Sync-API.md` 已有协议草案，需确定部署与认证。
+- [ ] **C2 outbox 真上传**：`SyncEngine.start()` 已轮询，当前 outbox 只记不发。
+- [ ] **C3 冲突与幂等**：事件 UUID 幂等、备注版本号、删除 tombstone 的端到端验证。
+- [ ] **C4 密钥与凭据**：DeepSeek 双密钥已进 Keychain，需补同步服务凭据与吊销流程。
+
+## D. 发布与分发
+
+**验收标准**：干净机器双击安装、首次启动无 Gatekeeper 拦截、崩溃可上报、隐私政策可访问。
+
+- [ ] **D0 安装 Xcode**（前置，解除 D/E 阻塞）
+- [ ] **D1 打包链路**：`scripts/build-app.sh` → `export-notarized-macos.sh` 全链路跑通。
+- [ ] **D2 签名与公证**：Developer ID + 公证 + 装订（staple）。
+- [ ] **D3 自动更新**：Sparkle 或自建增量更新，带回滚。
+- [ ] **D4 崩溃上报与遥测**：仅匿名、可关闭，写入隐私政策。
+- [ ] **D5 版本策略**：0.2.99（116）→ 1.0.0，建立 tag 与发布说明流程。
+
+## E. 跨端 iOS / iPadOS
+
+**验收标准**：iPad 上完成一次完整练习 + 组卷 + 导出；与 macOS 共享同一套 Core，无 AppKit 依赖。
+
+- [ ] **E1 Core 去 UI 化审计**：`ContentTranslationCache` 这类设备缓存应下沉 `MedCoreCore`（A1 已开始），列出剩余 AppKit 依赖。
+- [ ] **E2 Xcode 工程验证**：`Mobile/MedCore.xcodeproj` 编译、真机运行。
+- [ ] **E3 交互适配**：触控目标、分栏、文件导入、打印替代为 PDF 导出。
+
+## F. 内容与题库工程
+
+**验收标准**：教材包可增量下载并验签；组卷在百万题量下不做全表扫描；贡献件有可审计的审核痕迹。
+
+- [ ] **F1 教材包签名与增量**：`PackageInstaller` 已支持签名安装，缺增量与只读连接。
+- [ ] **F2 分桶候选索引**：替代"遍历当前范围"的抽样实现。
+- [ ] **F3 贡献审核流水线**：`ContributionChecks` 已有草稿/查重/快照，缺人工审核状态机。
+- [ ] **F4 医学内容审校**：流程与责任人，工程侧只提供工具与留痕。
+
+## 工程约定
+
+- **构建**：必须带 scratch path，仓库位于云同步目录，默认 `.build` 会报 `build.db: disk I/O error`。
+  ```sh
+  swift build --scratch-path /private/tmp/medcore-upgrade -c debug
+  ```
+- **自检**：提交前跑全量
+  ```sh
+  /private/tmp/medcore-upgrade/debug/MedCoreChecks --offline-regression
+  ```
+- **单点自检**：`--cache-policy-only`、`--google-oauth-only` 等定向开关。
+- **提交**：Conventional Commits + 中文正文，说明"为什么"与实测证据。
+- **仓库卫生**：`Validation/` 下 54 个未跟踪快照（913 MB）应移出工作树或整体忽略；`build/` 已忽略。
