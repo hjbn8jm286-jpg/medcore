@@ -279,7 +279,9 @@ struct ExchangeView: View {
                 List(Array(preview.prefix(30).enumerated()), id: \.offset) { index, q in
                     VStack(alignment: .leading, spacing: 4) {
                         Text("\(index + 1). \(q.prompt)").lineLimit(2)
-                        HStack { CatalogLabel(q.textbook); CatalogLabel(q.kind ?? "单选"); Text(verbatim:NavigationInterfaceTranslations.difficultyLabel(q.difficulty ?? 1, language)) }.font(.caption).foregroundStyle(.secondary)
+                        HStack { CatalogLabel(q.textbook); CatalogLabel(q.kind ?? "单选"); Text(verbatim:NavigationInterfaceTranslations.difficultyLabel(q.difficulty ?? 1, language)) }
+                            .font(.caption).foregroundStyle(.secondary)
+                            .help(IntelliLevel.assess(prompt: q.prompt, options: q.options, kind: q.kind ?? "单选").reasonText)
                     }.padding(.vertical, 4)
                 }.frame(height: 240)
                 Text("展示前 30 题；重复题干在入库时跳过，已有题目保持不变。").font(.caption).foregroundStyle(.secondary)

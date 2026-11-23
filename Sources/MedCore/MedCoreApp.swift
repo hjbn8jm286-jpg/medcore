@@ -2,6 +2,13 @@ import MedCoreCore
 import SwiftUI
 import AppKit
 
+struct IntelliLevelInput: Decodable {
+    let textbook: String
+    let prompt: String
+    let options: [String]
+    let kind: String?
+}
+
 struct MedCoreApp: App {
     @NSApplicationDelegateAdaptor(NoteImportService.self) private var noteService
     @AppStorage(StudyLanguage.preference) private var language = "zh-Hans"
@@ -9,7 +16,7 @@ struct MedCoreApp: App {
     @AppStorage("account.apple.origin") private var origin = ""
     var body: some Scene {
         WindowGroup {
-            LoginGate(showsWelcome: true) { StudyView().id([origin, accountID]) }.buttonStyle(PointerButtonStyle(.automatic)).background(NativeMenuLocalization(language:language)).textSelection(.enabled).environment(\.locale, Locale(identifier:language)).environment(\.layoutDirection, language == "ar" ? .rightToLeft : .leftToRight)
+            LoginGate(showsWelcome: true) { StudyView().id([origin, accountID]) }.buttonStyle(PointerButtonStyle(.automatic)).background(NativeMenuLocalization(language:language)).textSelection(.enabled).environment(\.locale, Locale(identifier:language)).environment(\.layoutDirection, language == "ar" ? .rightToLeft : .leftToRight).tint(AppPalette.accent)
                 .task {
                     // Starting the monitor also enables retries after an offline sign-out.
                     await Connectivity.shared.waitForInitialPath()
@@ -32,7 +39,7 @@ struct MedCoreApp: App {
                 NavigationMenu()
 
             }
-        Settings { LoginGate { MedCoreSettings().id([origin, accountID]) }.buttonStyle(PointerButtonStyle(.automatic)).background(NativeMenuLocalization(language:language)).textSelection(.enabled).background(LocalizedWindowTitle(title: "MedCore · " + CatalogLanguage.title("设置", language))).environment(\.locale, Locale(identifier:language)).environment(\.layoutDirection, language == "ar" ? .rightToLeft : .leftToRight) }
+        Settings { LoginGate { MedCoreSettings().id([origin, accountID]) }.buttonStyle(PointerButtonStyle(.automatic)).background(NativeMenuLocalization(language:language)).textSelection(.enabled).background(LocalizedWindowTitle(title: "MedCore · " + CatalogLanguage.title("设置", language))).environment(\.locale, Locale(identifier:language)).environment(\.layoutDirection, language == "ar" ? .rightToLeft : .leftToRight).tint(AppPalette.accent) }
     }
 }
 
@@ -167,6 +174,31 @@ struct MedCoreApp: App {
                 print("DIAGNOSTICS_OK path=\(path) bytes=\(report.text.utf8.count)")
             } catch {
                 print("DIAGNOSTICS_FAILED \(error)")
+                exit(2)
+            }
+            return
+        }
+        // 批量难度分级：读 JSON（[{textbook,prompt,options,kind}]），输出带分级结果的 JSON。
+        if let index = CommandLine.arguments.firstIndex(of: "--intellilevel-report"), index + 1 < CommandLine.arguments.count {
+            let input = CommandLine.arguments[index + 1]
+            let output = CommandLine.arguments.count > index + 2 ? CommandLine.arguments[index + 2] : input + ".leveled.json"
+            do {
+                let rows = try JSONDecoder().decode([IntelliLevelInput].self, from: Data(contentsOf: URL(fileURLWithPath: input)))
+                var distribution = [Int: Int]()
+                var results: [[String: Any]] = []
+                for row in rows {
+                    let a = IntelliLevel.assess(prompt: row.prompt, options: row.options, kind: row.kind ?? "单选")
+                    distribution[a.level, default: 0] += 1
+                    results.append(["textbook": row.textbook, "prompt": row.prompt, "kind": row.kind ?? "单选",
+                                    "level": a.level, "score": a.score, "confidence": a.confidence,
+                                    "provisional": a.provisional, "reason": a.reasonText,
+                                    "version": IntelliLevel.version])
+                }
+                let data = try JSONSerialization.data(withJSONObject: results, options: [.prettyPrinted, .sortedKeys])
+                try data.write(to: URL(fileURLWithPath: output))
+                print("INTELLILEVEL_OK count=\(rows.count) distribution=\(distribution.sorted { $0.key < $1.key })")
+            } catch {
+                print("INTELLILEVEL_FAILED \(error)")
                 exit(2)
             }
             return
