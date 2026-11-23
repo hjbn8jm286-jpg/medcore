@@ -93,6 +93,7 @@
 | 解压后签名 | `codesign --verify` 通过，版本 1.0.0 |
 | 数据卷 | 保留，账号表与备份正常 |
 | 每日备份 | 已装 cron（03:20），手动执行一次成功 |
+| 中国大陆可达性 | iPhone 5G 直连下载页正常（非 IP 级封锁） |
 
 运维细节见 `docs/Server-Deployment-Log.md`。
 
