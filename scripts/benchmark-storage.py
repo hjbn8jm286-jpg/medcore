@@ -37,6 +37,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--pid", type=int, default=None, help="采样该进程的 CPU 占用")
 parser.add_argument("--rows", type=int, default=1_000_000)
 parser.add_argument("--skip-build", action="store_true", help="复用上次数据库（调试用）")
+parser.add_argument("--fts", action="store_true", help="额外测量 FTS5 trigram 索引的建索引成本与检索收益")
 args = parser.parse_args()
 
 root = pathlib.Path(tempfile.mkdtemp(prefix="medcore-million-"))
@@ -108,6 +109,33 @@ fresh.execute(page_sql, (0,)).fetchall()
 open_ms = (time.perf_counter() - open_started) * 1000
 fresh.close()
 
+fts = None
+if args.fts:
+    base_bytes = db_path.stat().st_size
+    index_started = time.perf_counter()
+    db.execute("CREATE VIRTUAL TABLE IF NOT EXISTS search_fts USING fts5(prompt, tokenize='trigram')")
+    db.execute("INSERT INTO search_fts(rowid, prompt) SELECT id, prompt FROM questions")
+    db.commit()
+    build_ms = (time.perf_counter() - index_started) * 1000
+    # 罕见词：只命中一行，instr 必须扫完全表，最能体现索引价值。
+    rare = f"题目 {max(1, args.rows // 3)}"
+    fts_query = "SELECT rowid FROM search_fts WHERE search_fts MATCH ? LIMIT 50"
+    instr_query = search_sql
+    rare_instr = measure(instr_query, [(rare,)] * 20)
+    rare_fts = measure(fts_query, [(f'"{rare}"',)] * 20)
+    total = db.execute("SELECT count(*) FROM search_fts").fetchone()[0]
+    fts = {
+        "build_ms": round(build_ms, 1),
+        "indexed_rows": total,
+        "rare_term": rare,
+        "instr": rare_instr,
+        "trigram": rare_fts,
+        "speedup_p95": round(rare_instr["p95_ms"] / max(rare_fts["p95_ms"], 0.001), 1),
+        "database_bytes_with_index": db_path.stat().st_size,
+        # 索引体积会显著影响包体积，必须可观测。
+        "index_overhead_bytes": db_path.stat().st_size - base_bytes,
+    }
+
 cpu = None
 if args.pid:
     samples = []
@@ -143,6 +171,7 @@ report = {
     "search_200_queries": search,
     "open_ms": results["open_ms"],
     "idle_cpu": cpu,
+    "fts": fts,
     "gates": GATES,
     "gate_results": results,
     "gate_passed": not failures,
