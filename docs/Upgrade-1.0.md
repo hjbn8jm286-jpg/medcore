@@ -145,8 +145,15 @@
 - [x] **C3 冲突与幂等**（离线仿真已验证）
   `resolve` 支持 cloud/local/both（both 生成冲突副本）；离线套件覆盖两设备仿真、增量游标、
   stale-ack、等时冲突、账号隔离、225 条离线编辑跨页上传、崩溃重放幂等。
-- [ ] **C4 凭据与部署**（外部依赖）：域名 + TLS + `MEDCORE_AUTH_SECRET`、SMTP、Apple 私钥、
-  `Server/deploy/` 的 Caddy/Docker compose 落位。
+- [ ] **C4 凭据与部署**（进行中）
+  已定：DNS 在**阿里云**（`dns15/16.hichina.com`），API 用 `api.getmedcore.com`（已解析到 43.131.245.138），
+  发信走 **Resend**（`smtp.resend.com:465` SSL，用户名 `resend`，密码为 API Key，发件人 `verify@getmedcore.com`）。
+  - [x] 非敏感配置落盘 `Server/deploy/production.env.resend`，并用 `preflight.py` 验证：
+    除 ACME 邮箱占位符外全部通过。
+  - [x] 部署手册 `docs/Deploy-Resend-Aliyun.md`：Resend 域名验证 → 阿里云 DNS（DKIM/SPF/DMARC）→
+    服务器 secrets（UID 10001 可读）→ compose 起服务 → 健康检查/证书/发信验证 → 客户端接线与排查。
+  - [ ] 仍缺：服务器 SSH 目标、ACME 通知邮箱确认、Resend API Key（放服务器 secret）、
+    Resend 控制台生成的三条 DNS 记录值（需在阿里云逐条添加）。
 - [x] **C5 真实端到端联测**（2026-11-23 通过）
   - 服务端加测试通道：`MEDCORE_TEST_LOGIN=1` 时验证码直接回显、不投递邮件（生产不设此变量即无差别）；
   - 客户端加 `TransportPolicy`：生产仅 HTTPS；`MEDCORE_SYNC_ALLOW_INSECURE_LOOPBACK=1` **且**目标为回环地址
