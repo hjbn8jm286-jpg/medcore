@@ -67,7 +67,7 @@ cat > "$MANIFEST" <<JSON
 JSON
 
 if [ -n "${MEDCORE_NOTARY_PROFILE:-}" ]; then
-    echo "==> 公证（$MEDCORE_NOTARY_PROFILE）"
+    echo "==> 公证（${MEDCORE_NOTARY_PROFILE}）"
     xcrun notarytool submit "$ZIP" --keychain-profile "$MEDCORE_NOTARY_PROFILE" --wait
     xcrun stapler staple "$APP"
     xcrun stapler validate "$APP"

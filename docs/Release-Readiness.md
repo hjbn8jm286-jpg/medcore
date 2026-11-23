@@ -94,6 +94,9 @@
 | 数据卷 | 保留，账号表与备份正常 |
 | 每日备份 | 已装 cron（03:20），手动执行一次成功 |
 | 中国大陆可达性 | iPhone 5G 直连下载页正常（非 IP 级封锁） |
+| 公证 | **Accepted**（提交 080dc56a），装订并验证通过 |
+| 公证产物复检 | 带 `com.apple.quarantine` 模拟下载 → `accepted / Notarized Developer ID` |
+| 线上安装包 | 24,272,926 字节，SHA-256 与页面/清单一致 |
 
 运维细节见 `docs/Server-Deployment-Log.md`。
 

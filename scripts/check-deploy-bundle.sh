@@ -82,7 +82,7 @@ code=$(curl -sS -m 3 -o /dev/null -w '%{http_code}' -X POST "http://127.0.0.1:$P
 if [ "$code" = "401" ]; then
     echo "  ✅ 未鉴权同步请求被拒（401）"
 else
-    echo "  ❌ 未鉴权请求返回 $code（预期 401）"; fail=1
+    echo "  ❌ 未鉴权请求返回 ${code}（预期 401）"; fail=1
 fi
 kill $GPID 2>/dev/null; wait $GPID 2>/dev/null
 

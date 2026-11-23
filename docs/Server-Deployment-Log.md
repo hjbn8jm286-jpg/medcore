@@ -122,6 +122,12 @@ docker compose ... exec -T api flask --app account mail-policy
 启用双通道前必须在阿里云 DNS 补齐 SPF/DKIM/DMARC，并把两家密钥放进
 `/etc/medcore/secrets/`，然后在 `production.env` 设 `EMAIL_PROVIDERS=aliyun,resend`。
 
+## 安装包
+
+- 线上：`MedCore-1.0.0-201.zip`（已公证并装订，24,272,926 字节）
+- 白名单：`/srv/medcore-public/downloads.caddy` 只列 201 与历史 0.2.93；
+  未公证的构建 200 已从白名单和服务器删除，避免用户下到会被 Gatekeeper 拦的包。
+
 ## 回滚
 
 ```sh

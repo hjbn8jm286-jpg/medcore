@@ -1,6 +1,17 @@
 [
   {
     "version": "1.0.0",
+    "build": 201,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "248fe40ba22d05f4c442ecda4f08950fc00e92fad2d5a2125ff7f8166ba475c5",
+    "bytes": 24272926,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
     "build": 200,
     "published": "2026-11-23",
     "architectures": "Apple 芯片（arm64）",

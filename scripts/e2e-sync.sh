@@ -10,8 +10,8 @@ VENV="${MEDCORE_SERVER_VENV:-/private/tmp/medcore-server-venv2}"
 CHECKS="${MEDCORE_CHECKS_BIN:-/private/tmp/medcore-upgrade/debug/MedCoreChecks}"
 DB="/tmp/medcore-e2e-$PORT.sqlite"
 
-[ -x "$VENV/bin/python" ] || { echo "缺少服务端 venv：$VENV（用 /usr/bin/python3 建 venv 并安装 Server/requirements.txt）" >&2; exit 1; }
-[ -x "$CHECKS" ] || { echo "缺少 MedCoreChecks 可执行文件：$CHECKS（先 swift build）" >&2; exit 1; }
+[ -x "$VENV/bin/python" ] || { echo "缺少服务端 venv：${VENV}（用 /usr/bin/python3 建 venv 并安装 Server/requirements.txt）" >&2; exit 1; }
+[ -x "$CHECKS" ] || { echo "缺少 MedCoreChecks 可执行文件：${CHECKS}（先 swift build）" >&2; exit 1; }
 rm -f "$DB"
 cd "$ROOT/Server"
 
