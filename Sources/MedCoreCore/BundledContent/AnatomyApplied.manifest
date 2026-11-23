@@ -4,10 +4,10 @@
   "chapterID": "0E64E27D-0EFA-4076-AC6B-0DF4F86E1C04",
   "catalogEditionID": "9787524700302",
   "title": "人体解剖学",
-  "chapterTitle": "神经系统",
+  "chapterTitle": "全书精选",
   "schemaVersion": 2,
-  "contentVersion": 2,
-  "questionCount": 293,
-  "sha256": "2bf596bf39b4b63a2717ad3ab72e62e356caadc359d2d67cac9794ce2533463a",
+  "contentVersion": 3,
+  "questionCount": 432,
+  "sha256": "66797552c41f74c267ecff73b0b02f94dbc969094c48fa9a115722825640409d",
   "knowledgeCount": 0
 }
