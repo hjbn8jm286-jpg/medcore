@@ -208,9 +208,20 @@ struct MobileRoot: View {
     }
 }
 
+/// 系统分享面板：PDF 可存到文件、发送，或交给「打印」。
+struct ShareSheet: UIViewControllerRepresentable {
+    let url: URL
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        UIActivityViewController(activityItems: [url], applicationActivities: nil)
+    }
+    func updateUIViewController(_ controller: UIActivityViewController, context: Context) {}
+}
+
 struct MobilePractice: View {
     let store: Store, book: String
     @State private var rows: [Question] = []
+    @State private var exporting = false
+    @State private var shareURL: URL?
     @State private var index = 0
     @State private var choices: Set<Int> = []
     @State private var response = ""
@@ -255,7 +266,41 @@ struct MobilePractice: View {
                     } catch { feedback = "题目读取失败，请重试。" }
                 } }.disabled(busy)
             } else { Text(feedback.isEmpty ? "当前教材暂无题目" : feedback) }
-        }.navigationTitle(book).task { do { rows = try await store.page(textbook:book) } catch { feedback = "题目读取失败" } }
+        }
+        .navigationTitle(book)
+        .task { do { rows = try await store.page(textbook:book) } catch { feedback = "题目读取失败" } }
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                Button { Task { await exportPDF() } } label: { Image(systemName: "square.and.arrow.up") }
+                    .disabled(exporting || rows.isEmpty)
+                    .accessibilityLabel("导出 PDF")
+            }
+        }
+        .sheet(isPresented: Binding(get: { shareURL != nil }, set: { if !$0 { shareURL = nil } })) {
+            if let shareURL { ShareSheet(url: shareURL) }
+        }
+    }
+    /// iOS 没有 NSPrintOperation：整本题目渲染成 PDF，再走系统分享/打印。
+    private func exportPDF() async {
+        guard !exporting else { return }
+        exporting = true; defer { exporting = false }
+        do {
+            var all = rows
+            var cursor = rows.last?.localID ?? 0
+            while true {
+                let page = try await store.page(textbook: book, after: cursor)
+                if page.isEmpty { break }
+                all += page
+                cursor = page.last!.localID
+            }
+            let data = QuestionPDF.render(book: book, questions: all)
+            let safeName = book.replacingOccurrences(of: "/", with: "-")
+            let url = FileManager.default.temporaryDirectory.appendingPathComponent("\(safeName).pdf")
+            try data.write(to: url, options: .atomic)
+            shareURL = url
+        } catch {
+            feedback = "导出 PDF 失败，请重试。"
+        }
     }
     private func submit(_ question: Question, review: Bool? = nil) async {
         guard !graded, !busy else { return }

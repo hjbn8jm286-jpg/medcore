@@ -242,7 +242,12 @@
     读取使用 security-scoped 资源，结束时释放。
   - **表单宽度**：登录页在 iPad 上限制 560pt 并居中，不再横跨整屏（模拟器截图确认）。
   - 验证：iPhone 15.6s UI 测试通过；iPad mini 模拟器实机渲染正常。
-  - [ ] **E4b 打印替代**：iOS 暂无 `NSPrintOperation`，需用 `UIGraphicsPDFRenderer` 导出 PDF。
+  - [x] **E4b 打印替代 → PDF 导出**（2026-11-23）
+    `QuestionPDF`（`MedCoreCore`）用 CoreGraphics + CoreText 渲染，macOS/iOS 共用；
+    整本题目拼成属性字符串后用 `CTFramesetter` 逐页取可见范围分页，中文断行交给 CoreText。
+    iOS 练习页新增"导出 PDF"：取全本题目 → 渲染 → 写临时文件 → 系统分享面板
+    （可存文件、发送或交给系统打印）。
+    自检：单题 1 页、60 题 9 页、空教材也产出合法 PDF；样例 PDF 转图人工确认中文无豆腐块。
   - [ ] **E4c 分栏可视化验收**：需要已登录账号（本地服务端 + 真实账号）才能进入题库页验证。
 
 
