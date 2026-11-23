@@ -65,6 +65,7 @@ import Foundation
         if CommandLine.arguments.contains("--similar-only") {
             try await similarQuestionChecks()
         try intelliLevelChecks()
+        try await questionLevelChecks()
             return
         }
         if CommandLine.arguments.contains("--fts-scale-only") {
@@ -111,6 +112,7 @@ import Foundation
         try await searchIndexIntegrationChecks()
         try await similarQuestionChecks()
         try intelliLevelChecks()
+        try await questionLevelChecks()
         try appUpdateChecks()
         try questionPDFChecks()
         try await chapterSyncChecks()

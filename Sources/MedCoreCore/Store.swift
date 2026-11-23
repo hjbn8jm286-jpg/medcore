@@ -84,6 +84,30 @@ public actor Store {
         CREATE TABLE IF NOT EXISTS packages(name TEXT PRIMARY KEY, filename TEXT NOT NULL UNIQUE);
         CREATE TABLE IF NOT EXISTS migration_log(name TEXT PRIMARY KEY);
         """)
+        // IntelliLevel：难度评估与个性化难度的持久层。只追加，不改写 questions.difficulty。
+        try Self.execute(db, """
+        CREATE TABLE IF NOT EXISTS question_level(
+            stem_hash TEXT PRIMARY KEY,
+            standard INTEGER NOT NULL,
+            score REAL NOT NULL,
+            confidence REAL NOT NULL,
+            reason TEXT NOT NULL,
+            model_version TEXT NOT NULL,
+            provisional INTEGER NOT NULL DEFAULT 0,
+            quality TEXT NOT NULL DEFAULT '',
+            source TEXT NOT NULL DEFAULT 'rules',
+            calibrated_at REAL,
+            updated REAL NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS question_level_standard ON question_level(standard);
+        CREATE TABLE IF NOT EXISTS personal_level(
+            stem_hash TEXT PRIMARY KEY,
+            level INTEGER NOT NULL,
+            correct INTEGER NOT NULL,
+            attempts INTEGER NOT NULL,
+            updated REAL NOT NULL
+        );
+        """)
         // Preserve prior prototype records; the original database remains an untouched backup.
         let legacy = folder.appendingPathComponent("medcore.sqlite")
         if FileManager.default.fileExists(atPath: legacy.path) {

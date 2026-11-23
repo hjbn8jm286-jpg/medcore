@@ -84,7 +84,7 @@ public enum IntelliLevel {
 
     public static func assess(prompt: String, options: [String], kind: String) -> Assessment {
         let f = features(prompt: prompt, options: options, kind: kind)
-        var score = 2.0
+        var score = 1.7
         var reasons: [String] = []
         var signals = 0
 
@@ -97,6 +97,10 @@ public enum IntelliLevel {
         if f.distractor > 0 { score += 0.3; reasons.append("干扰项同质"); signals += 1 }
         if f.recallOnly { score -= 0.8; reasons.append("直接识记"); signals += 1 }
         if f.kindWeight != 0 { score += f.kindWeight; reasons.append("题型：\(kind)"); signals += 1 }
+
+        // 组合信号：单看某一项都不足以进综合级，组合出现才提升
+        if f.clinical && f.multiCondition { score += 0.5; reasons.append("病例+多条件（组合）") }
+        if f.clinical && f.negation && f.span >= 2 { score += 0.4; reasons.append("病例+鉴别+否定（组合）") }
 
         // 长度只做微调，且明确标注，不单独决定等级
         if f.length > 160 { score += 0.1; reasons.append("长题干（仅微调）") }

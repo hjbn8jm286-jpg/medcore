@@ -37,6 +37,23 @@ func intelliLevelChecks() throws {
     let negated = level("下列关于脊髓的描述，错误的是（　）", ["位于椎管内", "上端连延髓", "下端平第3腰椎"])
     try verify(negated.level >= plain.level, file: #fileID, line: #line)
 
+    // 组卷模板配额：总数必须精确，且难度重心随模板上移
+    for total in [10, 50, 100] {
+        for template in PaperBlueprint.allCases {
+            let quotas = template.quotas(total: total)
+            let sum = quotas.values.reduce(0, +)
+            try verify(sum == total, file: #fileID, line: #line)
+            try verify(quotas.keys.allSatisfy { (1...5).contains($0) }, file: #fileID, line: #line)
+        }
+    }
+    func weightedMean(_ template: PaperBlueprint) -> Double {
+        let quotas = template.quotas(total: 100)
+        let total = Double(quotas.values.reduce(0, +))
+        return quotas.reduce(0.0) { $0 + Double($1.key) * Double($1.value) } / total
+    }
+    try verify(weightedMean(.foundation) < weightedMean(.balanced), file: #fileID, line: #line)
+    try verify(weightedMean(.balanced) < weightedMean(.challenge), file: #fileID, line: #line)
+
     // 版本号必须固定，便于日后重算
     try verify(!IntelliLevel.version.isEmpty, file: #fileID, line: #line)
 

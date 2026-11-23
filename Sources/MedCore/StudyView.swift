@@ -214,7 +214,9 @@ struct StudyView: View {
         return "\(chapterQuestions)|\(book)|\(scope.rawValue)|\(query)|\(chapter)|\(difficulty)|\(pendingOnly)|\(topicID)|\(excludedKindsText)|\(showArchived)|\(browsingKinds)|\(selectedKind)|\(homeRequests[.study]?.uuidString ?? "")" }
     private var layout: some View {
         NavigationSplitView(columnVisibility: $columns) {
-            sidebar.textSelection(.disabled).navigationSplitViewColumnWidth(min: 175, ideal: 192, max: 240)
+            sidebar.textSelection(.disabled)
+                .background(AppPalette.sidebar)
+                .navigationSplitViewColumnWidth(min: 175, ideal: 192, max: 240)
         } detail: {
             ZStack {
                 VStack(spacing: 0) {
@@ -341,7 +343,11 @@ struct StudyView: View {
                         _ = try await value.installAnatomyDevelopmentChapter(copied)
                     }
                 } else {
-                    do { try await value.installBundledAnatomyPractice() }
+                    do {
+                        try await value.installBundledAnatomyPractice()
+                        // IntelliLevel：为尚未分级的公共题补算（人工与已校准记录不覆盖）
+                        _ = try await value.populateQuestionLevels()
+                    }
                     catch { self.error = error.localizedDescription }
                 }
                 store = value; installedBooks = try await value.installedResources(); books = try await value.textbooks(); book = books.first ?? ""
