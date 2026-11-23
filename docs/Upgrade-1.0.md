@@ -83,12 +83,19 @@
 
 - [ ] **D0 安装 Xcode**（前置，解除 D/E 阻塞）
 - [ ] **D1 打包链路**：`scripts/build-app.sh` → `export-notarized-macos.sh` 全链路跑通。
-- [ ] **D2 签名与公证**：Developer ID + 公证 + 装订（staple）。
+- [x] **D2a Developer ID 重签并替换安装**（0.2.100 / build 117，2026-11-23）
+  签名身份 `Developer ID Application: Zihao Dang (3P3Y8A46T6)`，与旧版同 TeamIdentifier，
+  Keychain 中已存的 API Key 不受影响。旧版备份在 `~/Applications/MedCore-0.2.99.app.bak`。
+  实测：80,015 个平铺缓存文件全部迁入 256 个分桶（单目录最多 360 个），
+  启动期一次性工作量结束后**空闲 CPU 0.0%（连续 2 分钟采样）**，RSS 315MB。
+- [ ] **D2b 公证**：当前签名 `flags=0x0(none)`，**未启用加固运行时**，`spctl` 判为
+  "Unnotarized Developer ID"。公证前需在 `build-app.sh` 的非 WEB 分支补 `--options runtime`，
+  再用 `xcrun notarytool` 提交（需要完整 Xcode，与 D0 同源阻塞）。
   ⚠️ 本机 `security find-identity` 有 3 张证书（两张 Apple Development、一张 **Developer ID Application: Zihao Dang (3P3Y8A46T6)**），
   而 `scripts/build-app.sh` 只在"Apple Development 恰好一张"时才自动选用，否则静默退化为 ad-hoc 签名。
   ad-hoc 签名会改变 TeamIdentifier，导致 **Keychain 里已存的 DeepSeek API Key 无法读取**。
-  因此替换已安装版本时必须显式传 `MEDCORE_SIGNING_IDENTITY="Developer ID Application: Zihao Dang (3P3Y8A46T6)"`，
-  与现装 0.2.99 保持同一签名身份。
+  因此替换已安装版本时必须显式传 `MEDCORE_SIGNING_IDENTITY="Developer ID Application: Zihao Dang (3P3Y8A46T6)"`。
+  已按此方式完成 D2a 替换。
 - [ ] **D3 自动更新**：Sparkle 或自建增量更新，带回滚。
 - [ ] **D4 崩溃上报与遥测**：仅匿名、可关闭，写入隐私政策。
 - [ ] **D5 版本策略**：0.2.99（116）→ 1.0.0，建立 tag 与发布说明流程。
