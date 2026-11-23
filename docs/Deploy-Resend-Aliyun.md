@@ -48,11 +48,25 @@
 
 实例已知信息：`43.131.245.138`，首尔二区，2 核 / 2GB / 40GB SSD。
 
-**必须先做两件事，否则从外网什么都连不上**（实测 22/80/443 均不可达）：
+**必须做三件事，否则从外网什么都连不上**。实测过一轮：控制台放行后
+ICMP 能通（318ms）而 TCP 22/80/443 仍超时——说明拦截在**实例操作系统自己**的防火墙上。
 
-1. 控制台 → 轻量应用服务器 → **防火墙** → 放行 TCP 22 / 80 / 443
-   （22 建议限制来源 IP）。
-2. 把部署公钥加入服务器（控制台「SSH 密钥」绑定，或在 OrcaTerm 里写 `authorized_keys`）。
+1. 控制台 → 轻量应用服务器 → **防火墙** → 放行 TCP 22 / 80 / 443（22 建议限制来源 IP）。
+2. **OS 级防火墙**（在 OrcaTerm 里执行）：
+   ```sh
+   firewall-cmd --permanent --add-port=22/tcp
+   firewall-cmd --permanent --add-port=80/tcp
+   firewall-cmd --permanent --add-port=443/tcp
+   firewall-cmd --reload
+   firewall-cmd --list-ports
+   ```
+   若 `firewall-cmd` 不存在，先看 `ss -lntp | grep :22` 与 `systemctl is-active sshd`。
+3. 把部署公钥加入服务器（控制台「SSH 密钥」绑定，或在 OrcaTerm 里写 `authorized_keys`）。
+
+两层防火墙都放行后，从构建机验证：
+```sh
+nc -vz -G 5 43.131.245.138 22 && ssh -i ~/.ssh/medcore_deploy root@43.131.245.138 'echo SSH_OK'
+```
 
 然后在服务器上（OrcaTerm 里整段粘贴）执行初始化：
 
