@@ -8,10 +8,11 @@ struct AppleAccountView: View {
     var didChange: () -> Void = {}
     #if os(macOS)
     @AppStorage(StudyLanguage.preference) private var language = "zh-Hans"
-    private func t(_ key: String) -> String { InterfaceLanguage.text(key, language) }
     #else
-    private func t(_ key: String) -> String { key }
+    // iOS 跟随系统语言；macOS 保持既有默认（简体中文）。
+    @AppStorage(StudyLanguage.preference) private var language = MobileLanguage.resolved
     #endif
+    private func t(_ key: String) -> String { InterfaceLanguage.text(key, language) }
     @AppStorage("sync.endpoint") private var endpoint = MedCoreRuntimeProfile.defaultEndpoint
     @AppStorage("account.apple.userID") private var userID = ""
     @AppStorage("account.apple.origin") private var origin = ""
@@ -22,6 +23,10 @@ struct AppleAccountView: View {
     #if os(macOS)
     @Environment(\.webAuthenticationSession) private var browserSession
     private var usesBrowser: Bool { Bundle.main.object(forInfoDictionaryKey: "MedCoreAppleWebLogin") as? Bool == true }
+    /// Services ID 由打包时注入，避免改一次标识符就要改代码。
+    private var webClientID: String {
+        Bundle.main.object(forInfoDictionaryKey: "MedCoreAppleWebClient") as? String ?? "app.medcore.web"
+    }
     @State private var status: CloudInterfaceMessage = .key("")
     #else
     @State private var status = ""
@@ -90,7 +95,7 @@ struct AppleAccountView: View {
                 let state = UUID().uuidString
                 var auth = URLComponents(string: "https://appleid.apple.com/auth/authorize")!
                 auth.queryItems = [
-                    URLQueryItem(name:"client_id", value:"app.medcore.web"),
+                    URLQueryItem(name:"client_id", value:webClientID),
                     URLQueryItem(name:"redirect_uri", value:"https://api.getmedcore.com/v1/auth/apple/web/callback"),
                     URLQueryItem(name:"response_type", value:"code"),
                     URLQueryItem(name:"response_mode", value:"form_post"),

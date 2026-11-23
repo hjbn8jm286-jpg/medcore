@@ -180,6 +180,7 @@ if [ "${MEDCORE_WEB_RELEASE:-0}" = 1 ]; then
     xattr -dr com.apple.FinderInfo "$APP_PATH"
     xattr -dr com.apple.ResourceFork "$APP_PATH"
     plutil -replace MedCoreAppleWebLogin -bool YES "$APP_PATH/Contents/Info.plist"
+    plutil -replace MedCoreAppleWebClient -string "${MEDCORE_APPLE_WEB_CLIENT:-app.medcore.web}" "$APP_PATH/Contents/Info.plist"
     codesign --force --options runtime --timestamp --entitlements "$ENTITLEMENTS" --sign "${MEDCORE_SIGNING_IDENTITY:?Developer ID Application identity required}" "$APP_PATH"
 else
     identity="${MEDCORE_SIGNING_IDENTITY:-}"
