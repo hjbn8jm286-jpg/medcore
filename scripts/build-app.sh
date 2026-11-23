@@ -36,12 +36,18 @@ elif [ -e "$APP_PATH/Contents/Resources/PublicKnowledgeImages" ]; then
     printf 'Missing source public images; use a clean stage.\n' >&2
     exit 1
 fi
-if [ "${MEDCORE_CONFIGURATION:-debug}" = release ] && [ "${MEDCORE_BATCH_OPTIMIZATION:-0}" = 1 ]; then
-    swift build -c release --jobs 4 --scratch-path "$BUILD_PATH" --product MedCore -Xswiftc -no-whole-module-optimization
+if [ -n "${MEDCORE_PREBUILT_BIN:-}" ]; then
+    # 使用预编译的通用二进制（arm64 + x86_64），跳过单架构编译
+    BIN_PATH="$(cd "$(dirname "$MEDCORE_PREBUILT_BIN")" && pwd)"
+    test -f "$MEDCORE_PREBUILT_BIN"
 else
-    swift build -c "${MEDCORE_CONFIGURATION:-debug}" --jobs 2 --scratch-path "$BUILD_PATH" --product MedCore
+    if [ "${MEDCORE_CONFIGURATION:-debug}" = release ] && [ "${MEDCORE_BATCH_OPTIMIZATION:-0}" = 1 ]; then
+        swift build -c release --jobs 4 --scratch-path "$BUILD_PATH" --product MedCore -Xswiftc -no-whole-module-optimization
+    else
+        swift build -c "${MEDCORE_CONFIGURATION:-debug}" --jobs 2 --scratch-path "$BUILD_PATH" --product MedCore
+    fi
+    BIN_PATH="$(swift build -c "${MEDCORE_CONFIGURATION:-debug}" --jobs 2 --scratch-path "$BUILD_PATH" --show-bin-path)"
 fi
-BIN_PATH="$(swift build -c "${MEDCORE_CONFIGURATION:-debug}" --jobs 2 --scratch-path "$BUILD_PATH" --show-bin-path)"
 mkdir -p "$APP_PATH/Contents/MacOS" "$APP_PATH/Contents/Resources"
 cp "$BIN_PATH/MedCore" "$APP_PATH/Contents/MacOS/MedCore"
 ditto "$BIN_PATH/MedCore_MedCoreCore.bundle" "$APP_PATH/Contents/Resources/MedCore_MedCoreCore.bundle"
