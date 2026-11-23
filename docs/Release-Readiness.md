@@ -82,6 +82,20 @@
 - [ ] 导出一次 PDF 与一份诊断报告，确认可读
 - [ ] `spctl -a -vvv -t exec MedCore.app` 为 `accepted / Notarized Developer ID`
 
+## 五点五、线上部署（2026-11-23）
+
+| 检查 | 结果 |
+|---|---|
+| `https://api.getmedcore.com/healthz` | 200 `{"status":"ok"}` |
+| 未鉴权同步请求 | 401 |
+| `https://getmedcore.com/` | 200，页面已是 1.0.0（构建 200） |
+| 安装包下载 | 24,249,584 字节，SHA-256 与页面一致 |
+| 解压后签名 | `codesign --verify` 通过，版本 1.0.0 |
+| 数据卷 | 保留，账号表与备份正常 |
+| 每日备份 | 已装 cron（03:20），手动执行一次成功 |
+
+运维细节见 `docs/Server-Deployment-Log.md`。
+
 ## 六、复验记录（2026-11-23，产物与脚本调整后）
 
 把安装包移出 git、新增站点校验与仓库清理脚本之后再跑一遍，确认没有漂移：
