@@ -1,43 +1,52 @@
 #!/bin/sh
-# 在本机录入两家邮件服务商的密钥，写入临时目录，供上传到服务器。
+# 录入阿里云 DirectMail（可选 Resend）密钥，并在本机验证 SMTP 能否登录。
 #
 # 用法：sh scripts/setup-mail-secrets.sh
 #
-# 输入时不会回显（连星号都没有），值只落在本机临时文件里，
-# 不会出现在终端历史、也不会进对话。上传后请删除该目录。
+# 输入不回显；写入临时目录；上传后请删除该目录。
 set -eu
 
 DIR="$(mktemp -d /tmp/medcore-mail-XXXXXX)"
 chmod 700 "$DIR"
 
-printf 'Resend API Key（re_ 开头；先不配可直接回车跳过）: '
-stty -echo 2>/dev/null || true
-IFS= read -r RESEND_KEY
-stty echo 2>/dev/null || true
-printf '\n'
+printf '发信地址（直接回车用 verify@mail.getmedcore.com）: '
+IFS= read -r SENDER
+[ -n "$SENDER" ] || SENDER='verify@mail.getmedcore.com'
 
-printf '阿里云 DirectMail SMTP 密码: '
+printf '该地址的 SMTP 密码: '
 stty -echo 2>/dev/null || true
 IFS= read -r ALIYUN_PW
 stty echo 2>/dev/null || true
 printf '\n'
 
-if [ -n "$RESEND_KEY" ]; then
-    case "$RESEND_KEY" in
-        re_*) ;;
-        *) echo "⚠️ Resend Key 通常以 re_ 开头，请确认没有粘错" >&2 ;;
-    esac
+[ "${#ALIYUN_PW}" -ge 8 ] || { echo "❌ 密码过短（DirectMail 要求 8 位以上），未写入" >&2; exit 1; }
+
+echo "正在向 smtpdm.aliyun.com 验证登录…"
+if /usr/bin/python3 - "$SENDER" "$ALIYUN_PW" <<'PY'
+import smtplib, ssl, sys
+user, password = sys.argv[1], sys.argv[2]
+try:
+    with smtplib.SMTP_SSL("smtpdm.aliyun.com", 465, context=ssl.create_default_context(), timeout=20) as s:
+        s.login(user, password)
+    print("  认证成功")
+except smtplib.SMTPAuthenticationError as e:
+    print(f"  认证失败：{e.smtp_code} {str(e.smtp_error)[:60]}", file=sys.stderr)
+    print("  常见原因：密码不是该发信地址的 SMTP 密码；或发信地址与已验证域名不一致。", file=sys.stderr)
+    sys.exit(1)
+except Exception as e:
+    print(f"  连接异常：{type(e).__name__} {str(e)[:60]}", file=sys.stderr)
+    sys.exit(1)
+PY
+then
+    printf '%s' "$ALIYUN_PW" > "$DIR/aliyun_dm_password"
+    printf '%s' "$SENDER" > "$DIR/sender"
+    chmod 600 "$DIR"/*
+    echo "✅ 已写入 $DIR（发信地址 $SENDER，密码 ${#ALIYUN_PW} 位）"
+    echo "把这个路径告诉我，我上传并启用阿里云通道。"
+    echo "Resend 暂不配置；要配的话以后再跑一次。"
 else
-    echo "  已跳过 Resend（仅启用阿里云通道）"
+    echo "❌ 未写入任何文件。请到 DirectMail 控制台 → 发信地址 → SMTP 设置，确认地址并重置密码后重试。" >&2
+    rmdir "$DIR" 2>/dev/null || rm -rf "$DIR"
+    exit 1
 fi
-[ "${#ALIYUN_PW}" -ge 8 ] || { echo "⚠️ SMTP 密码看起来过短（DirectMail 通常 8 位以上）" >&2; }
-
-[ -n "$RESEND_KEY" ] && printf '%s' "$RESEND_KEY" > "$DIR/resend_api_key" || true
-printf '%s' "$ALIYUN_PW" > "$DIR/aliyun_dm_password"
-chmod 600 "$DIR"/*
-unset RESEND_KEY ALIYUN_PW
-
-echo
-echo "已写入：$DIR"
-echo "把这个目录路径告诉我，我负责上传到服务器并重启服务。"
-echo "上传完成后请删除：rm -rf $DIR"
+unset ALIYUN_PW
