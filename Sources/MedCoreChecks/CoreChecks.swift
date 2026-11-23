@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--search-bench-only") {
+            try await searchBenchmarkChecks()
+            return
+        }
         if CommandLine.arguments.contains("--search-index-only") {
             try searchIndexChecks()
             return
