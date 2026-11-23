@@ -12,8 +12,8 @@
 | 空载 CPU | **0%**（修复前 98% 常驻） | < 2% |
 | 常驻内存 | 302 MB | < 350 MB |
 | 调试构建 | 66 s（`--scratch-path /private/tmp/...`） | — |
-| 自检套件 | `--offline-regression` 全绿 | 全绿 + 覆盖率门禁 |
-| 翻译缓存 | 80,001 条 / 单目录 | 分桶存储，单目录 < 1,000 |
+| 自检套件 | `--offline-regression` 45 组全绿 + 3 组缓存专项 | 全绿 + 覆盖率门禁 |
+| 翻译缓存 | 256 分桶 / 单目录约 320 条（原 80,001 条平铺） | 单目录 < 1,000 |
 | 未跟踪验证快照 | 54 个目录 / 913 MB | 移出仓库或忽略 |
 | 分发 | 仅 Apple Development 签名，无公证 | Developer ID + 公证 |
 
@@ -65,6 +65,11 @@
 - [ ] **D0 安装 Xcode**（前置，解除 D/E 阻塞）
 - [ ] **D1 打包链路**：`scripts/build-app.sh` → `export-notarized-macos.sh` 全链路跑通。
 - [ ] **D2 签名与公证**：Developer ID + 公证 + 装订（staple）。
+  ⚠️ 本机 `security find-identity` 有 3 张证书（两张 Apple Development、一张 **Developer ID Application: Zihao Dang (3P3Y8A46T6)**），
+  而 `scripts/build-app.sh` 只在"Apple Development 恰好一张"时才自动选用，否则静默退化为 ad-hoc 签名。
+  ad-hoc 签名会改变 TeamIdentifier，导致 **Keychain 里已存的 DeepSeek API Key 无法读取**。
+  因此替换已安装版本时必须显式传 `MEDCORE_SIGNING_IDENTITY="Developer ID Application: Zihao Dang (3P3Y8A46T6)"`，
+  与现装 0.2.99 保持同一签名身份。
 - [ ] **D3 自动更新**：Sparkle 或自建增量更新，带回滚。
 - [ ] **D4 崩溃上报与遥测**：仅匿名、可关闭，写入隐私政策。
 - [ ] **D5 版本策略**：0.2.99（116）→ 1.0.0，建立 tag 与发布说明流程。
