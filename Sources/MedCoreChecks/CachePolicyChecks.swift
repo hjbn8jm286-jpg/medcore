@@ -71,3 +71,107 @@ func cacheCapacityPolicyChecks() throws {
 
     print("PASS: cache capacity policy (hysteresis, overload/routine throttling, trim targets)")
 }
+
+/// 分桶布局的回归检查。
+///
+/// 10 万条缓存平铺在单目录时，任何一次枚举都要走 10 万个目录项；
+/// 分桶后单目录条目数降到 1/256。这里锁定映射规则与旧版路径兼容性。
+func translationCacheLayoutChecks() throws {
+    let key = String(repeating: "ab", count: 32)   // 64 位小写十六进制
+    try verify(TranslationCacheLayout.isKey(key))
+    try verify(!TranslationCacheLayout.isKey(String(key.dropLast())))
+    try verify(!TranslationCacheLayout.isKey(key.uppercased()))
+    try verify(!TranslationCacheLayout.isKey(key.replacingOccurrences(of: "ab", with: "zz", options: [], range: key.startIndex..<key.index(key.startIndex, offsetBy: 2))))
+
+    // 分桶名 = key 前两位。
+    try verify(TranslationCacheLayout.shard(for: key) == "ab")
+    try verify(TranslationCacheLayout.relativePath(for: key) == "ab/\(key).json")
+    try verify(TranslationCacheLayout.legacyRelativePath(for: key) == "\(key).json")
+
+    // 非法 key 不得生成路径，避免写到缓存根目录之外。
+    try verify(TranslationCacheLayout.relativePath(for: "../../etc/passwd") == nil)
+    try verify(TranslationCacheLayout.legacyRelativePath(for: "not-a-key") == nil)
+    try verify(TranslationCacheLayout.shard(for: "") == nil)
+
+    // 256 个分桶互不重复，且各自是两位十六进制。
+    let shards = TranslationCacheLayout.allShards
+    try verify(shards.count == TranslationCacheLayout.shardCount)
+    try verify(Set(shards).count == 256)
+    try verify(shards.allSatisfy { $0.count == 2 && Int($0, radix: 16) != nil })
+
+    print("PASS: translation cache layout (256 shards, path mapping, legacy fallback, invalid key rejection)")
+}
+
+/// 分桶存储的端到端检查（真实临时目录，不是桩）。
+///
+/// 覆盖三件事：新写入落到分桶目录、旧版平铺文件仍能读且会被巡检搬迁、
+/// 超限时按最旧优先清理到 trim 目标。
+func translationCacheStorageChecks() throws {
+    let fm = FileManager.default
+    let root = fm.temporaryDirectory.appendingPathComponent("medcore-cache-\(UUID().uuidString)", isDirectory: true)
+    try fm.createDirectory(at: root, withIntermediateDirectories: true)
+    defer { try? fm.removeItem(at: root) }
+    let storage = TranslationCacheStorage(root: root)
+    let limits = CacheCapacityPolicy.Limits(maximumEntries: 1_000, maximumBytes: 10_000_000)
+
+    // 1. 新写入落到分桶目录，且不再在根目录留平铺副本。
+    let key = String(repeating: "cd", count: 32)
+    let written = try storage.write(output: "翻译结果", key: key, method: "machine")
+    try verify(written > 0)
+    let sharded = root.appendingPathComponent("cd/\(key).json")
+    try verify(fm.fileExists(atPath: sharded.path))
+    try verify(!fm.fileExists(atPath: root.appendingPathComponent("\(key).json").path))
+    try verify(storage.read(key: key) == "翻译结果")
+    try verify(storage.read(key: String(repeating: "cd", count: 31)) == nil)
+
+    // 2. 旧版平铺文件仍可读取（向后兼容），巡检时搬进分桶目录。
+    let legacyKey = String(repeating: "ef", count: 32)
+    let legacyURL = root.appendingPathComponent("\(legacyKey).json")
+    let legacyEntry = TranslationCacheStorage.Entry(version: 1, key: legacyKey, output: "旧版缓存", completed: true, method: "machine")
+    try JSONEncoder().encode(legacyEntry).write(to: legacyURL)
+    try verify(storage.read(key: legacyKey) == "旧版缓存")
+    let migrated = storage.audit(limits: limits)
+    try verify(migrated.migrated == 1)
+    try verify(!fm.fileExists(atPath: legacyURL.path))
+    try verify(fm.fileExists(atPath: root.appendingPathComponent("ef/\(legacyKey).json").path))
+    try verify(storage.read(key: legacyKey) == "旧版缓存")
+
+    // 3. 超限时清理到 80%，且保留最新的条目。
+    let tight = CacheCapacityPolicy.Limits(maximumEntries: 10, maximumBytes: 10_000_000)
+    var keys: [String] = []
+    for index in 0..<14 {
+        let k = String(format: "%064x", index + 0x1000)
+        keys.append(k)
+        _ = try storage.write(output: "内容\(index)", key: k, method: "script")
+        let url = storage.fileURL(key: k)!
+        try fm.setAttributes([.modificationDate: Date(timeIntervalSince1970: 1_700_000_000 + Double(index))],
+                             ofItemAtPath: url.path)
+    }
+    let trimmed = storage.audit(limits: tight)
+    try verify(trimmed.entries == 8)                    // 10 * 0.8
+    try verify(storage.read(key: keys.last!) == "内容13") // 最新保留
+    try verify(storage.read(key: keys.first!) == nil)     // 最旧被清理
+    for shard in TranslationCacheLayout.allShards {
+        let count = (try? fm.contentsOfDirectory(atPath: root.appendingPathComponent(shard).path).count) ?? 0
+        try verify(count <= 8)
+    }
+
+    // 4. 非法 key / 非法 method 一律拒绝写入。
+    var rejectedKey = false
+    do { _ = try storage.write(output: "x", key: "../../etc/passwd", method: "machine") } catch { rejectedKey = true }
+    try verify(rejectedKey)
+    var rejectedMethod = false
+    do { _ = try storage.write(output: "x", key: String(repeating: "ab", count: 32), method: "user") } catch { rejectedMethod = true }
+    try verify(rejectedMethod)
+
+    // 5. 损坏或 key 不匹配的记录不得被当成命中。
+    let goodKey = String(repeating: "12", count: 32)
+    let wrongKey = String(repeating: "34", count: 32)
+    let wrongEntry = TranslationCacheStorage.Entry(version: 1, key: wrongKey, output: "冒名", completed: true, method: "machine")
+    let goodURL = storage.fileURL(key: goodKey)!
+    try fm.createDirectory(at: goodURL.deletingLastPathComponent(), withIntermediateDirectories: true)
+    try JSONEncoder().encode(wrongEntry).write(to: goodURL)
+    try verify(storage.read(key: goodKey) == nil)
+
+    print("PASS: translation cache storage (sharding, legacy migration, trim to 80%, invalid input rejection)")
+}

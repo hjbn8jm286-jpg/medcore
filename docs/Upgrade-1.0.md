@@ -32,8 +32,10 @@
 
 - [x] **A1 缓存巡检扫描风暴**（`63fa048`）
   缓存卡在 100,001 条时每次写入都全量枚举 10 万文件。改为 80% 清理目标 + 时间节流 + 可测试策略对象。现场 CPU 98% → 0%，11 条回归断言，全量自检通过。
-- [ ] **A2 缓存分桶存储**：10 万个小文件挤在单目录，APFS 枚举本身就是性能缺陷。按 key 前两位拆 256 个子目录，同时把 `maximumEntries` 降到 20,000（显示缓存无需百万条）。
-- [ ] **A3 巡检移出写入路径**：`auditCapacity()` 目前在 actor 内同步执行，会串行阻塞翻译写入。改为低频后台任务。
+- [x] **A2 缓存分桶存储**（`TranslationCacheLayout` / `TranslationCacheStorage`）
+  按 key 前两位拆 256 个子目录，单目录条目数降到 1/256；旧版平铺文件读取时回落兼容、巡检时每次最多搬迁 10,000 个。条目上限维持 100,000（分桶后单目录仅约 400 条，无需下调，避免淘汰抖动引起重复翻译）。
+- [x] **A3 巡检移出写入路径**
+  `auditCapacity()` → detached 任务里的 `TranslationCacheStorage.audit(limits:)`，写入路径不再被目录枚举阻塞；同一时刻最多一个巡检任务。存储层同时下沉到 `MedCoreCore`，不再依赖 App target，可被自检直接覆盖。
 - [ ] **A4 性能基准固化**：扩展 `scripts/benchmark-storage.py`，补 CPU 占用、启动耗时、检索延迟三项，纳入 CI 门禁。
 - [ ] **A5 泄漏与句柄**：`Task`/`FileHandle`/`DispatchSource` 生命周期审计，补 Instruments 报告。
 

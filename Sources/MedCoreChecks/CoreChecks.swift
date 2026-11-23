@@ -28,11 +28,25 @@ import Foundation
             try googleOAuthChecks()
             return
         }
+        // 运维入口：对指定缓存目录执行一次巡检（搬迁 + 清理），返回真实耗时。
+        if let index = CommandLine.arguments.firstIndex(of: "--cache-audit"), index + 1 < CommandLine.arguments.count {
+            let root = URL(fileURLWithPath: CommandLine.arguments[index + 1], isDirectory: true)
+            let limits = CacheCapacityPolicy.Limits(maximumEntries: 100_000, maximumBytes: 268_435_456)
+            let started = Date()
+            let result = TranslationCacheStorage(root: root).audit(limits: limits)
+            let elapsed = String(format: "%.2f", Date().timeIntervalSince(started))
+            print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
+            return
+        }
         if CommandLine.arguments.contains("--cache-policy-only") {
             try cacheCapacityPolicyChecks()
+            try translationCacheLayoutChecks()
+            try translationCacheStorageChecks()
             return
         }
         try cacheCapacityPolicyChecks()
+        try translationCacheLayoutChecks()
+        try translationCacheStorageChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()

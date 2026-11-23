@@ -26,7 +26,6 @@ actor ContentTranslationCache {
         })
     }
     enum Failure: Error { case invalidInput, invalidOutput, queueFull }
-    private struct Entry: Codable { let version: Int; let key: String; let output: String; let completed: Bool; let method: String }
     private final class Job {
         let key: String, text: String, target: String, source: String
         var waiters: [UUID: CheckedContinuation<String, Error>] = [:]
@@ -35,6 +34,7 @@ actor ContentTranslationCache {
         }
     }
     nonisolated private let root: URL
+    nonisolated private let storage: TranslationCacheStorage
     private let translator: Translator
     private var jobs: [String: Job] = [:]
     private var queue: [Job] = []
@@ -44,9 +44,14 @@ actor ContentTranslationCache {
     private var auditedBytes = 0
     private var auditedCount = 0
     private var lastAudit: Date?
+    private var auditTask: Task<Void, Never>?
     private let capacity = CacheCapacityPolicy.Limits(maximumEntries: 100_000, maximumBytes: 268_435_456)
     private let languages: Set<String> = ["zh-Hans","zh-Hant","en","fr","ar","ru","es","pt","ja","ko","de"]
-    init(root: URL, translator: @escaping Translator) { self.root = root; self.translator = translator }
+    init(root: URL, translator: @escaping Translator) {
+        self.root = root
+        self.storage = TranslationCacheStorage(root: root)
+        self.translator = translator
+    }
 
     func translate(texts: [String], target: String, source: String = "zh-Hans") async throws -> [String] {
         try Task.checkCancellation()
@@ -73,16 +78,11 @@ actor ContentTranslationCache {
         let allowed: Set<String> = ["zh-Hans","zh-Hant","en","fr","ar","ru","es","pt","ja","ko","de"]
         guard allowed.contains(source), allowed.contains(target) else { return 0 }
         let root = defaultRoot
+        if let ok = RootSafety.shared.cached(root.path), !ok { return 0 }
         return texts.filter { text in
             guard !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return false }
             let key = cacheKey(text, target, source)
-            if let ok = RootSafety.shared.cached(root.path), !ok { return false }
-            let url = root.appendingPathComponent(key + ".json")
-            guard let attrs = try? FileManager.default.attributesOfItem(atPath: url.path), attrs[.type] as? FileAttributeType == .typeRegular,
-                  let size = attrs[.size] as? NSNumber, size.intValue <= 128_000,
-                  let data = try? Data(contentsOf: url), let value = try? JSONDecoder().decode(Entry.self, from: data),
-                  value.version == 1, value.key == key, value.completed, ["script", "machine"].contains(value.method), !value.output.isEmpty, value.output.utf8.count <= 96_000 else { return false }
-            return true
+            return TranslationCacheStorage(root: root).read(key: key) != nil
         }.count
     }
     private nonisolated static let hexDigits = Array("0123456789abcdef".utf8)
@@ -177,58 +177,38 @@ actor ContentTranslationCache {
     }
     nonisolated private func read(_ key: String) -> String? {
         guard safeRoot(create: false) else { return nil }
-        let url = root.appendingPathComponent(key + ".json")
-        guard let attrs = try? FileManager.default.attributesOfItem(atPath: url.path), attrs[.type] as? FileAttributeType == .typeRegular,
-              let size = attrs[.size] as? NSNumber, size.intValue <= 128_000,
-              let data = try? Data(contentsOf: url), let value = try? JSONDecoder().decode(Entry.self, from: data),
-              value.version == 1, value.key == key, value.completed, ["script", "machine"].contains(value.method), !value.output.isEmpty, value.output.utf8.count <= 96_000 else { return nil }
-        return value.output
+        return storage.read(key: key)
     }
     private func write(_ output: String, key: String, method: String) {
-        guard safeRoot(create: true), let data = try? JSONEncoder().encode(Entry(version: 1, key: key, output: output, completed: true, method: method)) else { return }
-        let url = root.appendingPathComponent(key + ".json")
-        if let attrs = try? FileManager.default.attributesOfItem(atPath: url.path), attrs[.type] as? FileAttributeType != .typeRegular { return }
+        guard safeRoot(create: true) else { return }
         do {
-            try data.write(to: url, options: .atomic)
-            try FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: url.path)
+            // 分桶目录创建、旧版平铺副本清理、校验规则都在 Core 的存储层里。
+            let bytes = try storage.write(output: output, key: key, method: method)
             writesSinceAudit += 1
-            auditedBytes += data.count
+            auditedBytes += bytes
             auditedCount += 1
             let snapshot = CacheCapacityPolicy.Snapshot(entries: auditedCount, bytes: auditedBytes, writesSinceAudit: writesSinceAudit)
             if CacheCapacityPolicy.shouldAudit(snapshot: snapshot, limits: capacity, lastAudit: lastAudit, now: Date()) {
-                auditCapacity()
+                scheduleAudit()
             }
         } catch { /* Display remains usable if the optional local cache cannot be written. */ }
     }
-    private func auditCapacity() {
-        let fm = FileManager.default
-        let files = (try? fm.contentsOfDirectory(at: root, includingPropertiesForKeys: [.isRegularFileKey, .isSymbolicLinkKey, .fileSizeKey, .contentModificationDateKey], options: [.skipsHiddenFiles])) ?? []
-        var records: [(URL, Int, Date)] = []
-        for file in files {
-            let name = file.deletingPathExtension().lastPathComponent
-            guard file.pathExtension == "json", name.count == 64, name.allSatisfy({ $0.isHexDigit }),
-                  let info = try? file.resourceValues(forKeys: [.isRegularFileKey, .isSymbolicLinkKey, .fileSizeKey, .contentModificationDateKey]),
-                  info.isRegularFile == true, info.isSymbolicLink != true else { continue }
-            records.append((file, info.fileSize ?? 0, info.contentModificationDate ?? .distantPast))
-        }
-        auditedCount = records.count; auditedBytes = records.reduce(0) { $0 + $1.1 }
-        writesSinceAudit = 0
-        lastAudit = Date()
-        // 清理到上限的 trimFraction 处，留出头寸，避免删一个涨一个的临界抖动。
-        guard CacheCapacityPolicy.needsTrim(entries: auditedCount, bytes: auditedBytes, limits: capacity) else { return }
-        let targets = CacheCapacityPolicy.trimTargets(limits: capacity)
-        // 连续删除失败（例如文件被占用或被策略保护）时提前放弃，避免反复扫盘。
-        var failures = 0
-        for record in records.sorted(by: { $0.2 < $1.2 }) {
-            guard auditedCount > targets.entries || auditedBytes > targets.bytes else { break }
-            do {
-                try fm.removeItem(at: record.0)
-                auditedCount -= 1; auditedBytes -= record.1
-            } catch {
-                failures += 1
-                if failures >= 32 { break }
-            }
+    // MARK: - 容量巡检
+
+    /// 巡检放到 detached 任务执行：写入路径不再被 10 万文件的目录枚举阻塞。
+    private func scheduleAudit() {
+        guard auditTask == nil else { return }
+        let storage = self.storage, limits = self.capacity
+        auditTask = Task.detached(priority: .utility) { [weak self] in
+            let result = storage.audit(limits: limits)
+            await self?.applyAudit(result)
         }
     }
-
+    private func applyAudit(_ result: TranslationCacheStorage.AuditResult) {
+        auditedCount = result.entries
+        auditedBytes = result.bytes
+        writesSinceAudit = 0
+        lastAudit = Date()
+        auditTask = nil
+    }
 }
