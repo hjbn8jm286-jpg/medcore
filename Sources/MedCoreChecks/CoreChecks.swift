@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--paper-bench-only") {
+            try await paperBenchmarkChecks()
+            return
+        }
         if CommandLine.arguments.contains("--pdf-only") {
             try questionPDFChecks()
             return

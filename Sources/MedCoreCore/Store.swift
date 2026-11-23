@@ -396,12 +396,54 @@ public actor Store {
         return VectorPrewarmBatch(embedded: embedded, scanned: scanned, revision: revision)
     }
 
+    /// 随机 id 起点采样：每次从随机位置读一页（走 id 索引，O(log n + 页大小)）。
+    /// 返回去重后的题目；不足 `need` 时由调用方决定是否回退。
+    private func randomStartSample(textbook: String, need: Int, chapter: String, topicID: String) throws -> [Question]? {
+        guard need > 0 else { return [] }
+        let isPrivate = textbook.hasPrefix("私人 · ")
+        if !isPrivate { try activate(textbook) }
+        let table = isPrivate ? "main.private_questions" : "publicbank.questions"
+        var statement: OpaquePointer?
+        defer { sqlite3_finalize(statement) }
+        let sql = "SELECT coalesce(max(id),0) FROM \(table) WHERE textbook=?"
+        guard sqlite3_prepare_v2(db, sql, -1, &statement, nil) == SQLITE_OK else { return nil }
+        sqlite3_bind_text(statement, 1, textbook, -1, unsafeBitCast(-1, to: sqlite3_destructor_type.self))
+        guard sqlite3_step(statement) == SQLITE_ROW else { return nil }
+        let maximum = sqlite3_column_int64(statement, 0)
+        sqlite3_finalize(statement); statement = nil
+        guard maximum > 0 else { return [] }
+
+        var collected: [Int64: Question] = [:]
+        var emptyStreak = 0
+        var attempts = 0
+        // 上限按需求条数放大；稀疏范围会触发空页，连续空页则提前放弃并回退。
+        while collected.count < need, attempts < need * 6, emptyStreak < 10 {
+            attempts += 1
+            let start = Int64.random(in: 0...maximum)
+            let page = try browse(textbook: textbook, after: start, mistakes: false, chapter: chapter,
+                                  topicID: topicID, hideArchived: true, kind: "单选")
+            if page.isEmpty { emptyStreak += 1; continue }
+            emptyStreak = 0
+            for question in page where question.kind == "单选" && !question.needsAnswerKey {
+                collected[question.localID] = question
+            }
+        }
+        return Array(collected.values)
+    }
+
     // Reservoir sampling bounds memory to requested paper size across paged input.
     public func paper(textbook: String, count: Int, mistakes: Bool) throws -> [Question] {
         try paper(textbook: textbook, count: count, mistakes: mistakes, chapter: "", topicID: "")
     }
     public func paper(textbook: String, count: Int, mistakes: Bool, chapter: String, topicID: String) throws -> [Question] {
         guard (1...200).contains(count) else { throw StoreError.invalidInput }
+        // 快速路径：按随机 id 起点取样，成本与"取多少题"相关，而不是与题库总行数相关。
+        // 取不够（范围稀疏、错题集很小）时回退到全量蓄水池，保证结果正确。
+        if !mistakes, let fast = try randomStartSample(textbook: textbook, need: count * 2,
+                                                      chapter: chapter, topicID: topicID),
+           fast.count >= count {
+            return Array(fast.shuffled().prefix(count))
+        }
         var result: [Question] = []
         let candidateLimit = mistakes ? 4 * count : count
         var seen = 0
