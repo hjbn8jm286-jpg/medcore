@@ -234,8 +234,18 @@
   导致 `MedCoreCore` 在 x86_64 上解析失败、测试直接 build 失败。已在六个构建配置加入
   `EXCLUDED_ARCHS[sdk=iphonesimulator*] = x86_64`，修复后**不带任何命令行架构参数即可测试**。
   iOS 端实现并非空壳：`MobileApp.swift` 已有登录、题库/私人云空间/账号三个 Tab、练习页与同步接线。
-- [ ] **E4 交互适配**：iPad 分栏、触控目标尺寸、文件导入、打印替代为 PDF 导出。
-- [ ] **E5 真机验证**：需要开发者证书与设备。
+- [x] **E4 交互适配（部分）**（2026-11-23）
+  - **iPad 分栏**：题库页按 `horizontalSizeClass` 切换——常规宽度用 `NavigationSplitView`
+    （侧栏选教材、右侧练习），紧凑宽度仍是 `NavigationStack` 堆栈。
+  - **文件导入**：题库页工具栏新增导入按钮，`.fileImporter` 支持 JSON/CSV/TSV/纯文本，
+    走共享 `QuestionExchange.decode` + `store.importQuestions`，导入后刷新教材列表；
+    读取使用 security-scoped 资源，结束时释放。
+  - **表单宽度**：登录页在 iPad 上限制 560pt 并居中，不再横跨整屏（模拟器截图确认）。
+  - 验证：iPhone 15.6s UI 测试通过；iPad mini 模拟器实机渲染正常。
+  - [ ] **E4b 打印替代**：iOS 暂无 `NSPrintOperation`，需用 `UIGraphicsPDFRenderer` 导出 PDF。
+  - [ ] **E4c 分栏可视化验收**：需要已登录账号（本地服务端 + 真实账号）才能进入题库页验证。
+
+
 - [ ] **E3 交互适配**：触控目标、分栏、文件导入、打印替代为 PDF 导出。
 
 ## F. 内容与题库工程

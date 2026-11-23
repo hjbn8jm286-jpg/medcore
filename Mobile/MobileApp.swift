@@ -1,4 +1,5 @@
 import AuthenticationServices
+import UniformTypeIdentifiers
 import CryptoKit
 import MedCoreCore
 import SwiftUI
@@ -23,18 +24,23 @@ struct MobileRoot: View {
     @State private var ready = false
     @State private var syncMessage = ""
     @State private var books: [String] = []
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var selectedBook: String?
+    @State private var importing = false
+    @State private var importNote = ""
     var body: some View {
         Group {
             if let store, token != nil, ready, !account.isEmpty, endpoint == origin {
                 TabView {
-                    NavigationStack { List(books,id:\.self) { book in NavigationLink(book) { MobilePractice(store:store,book:book) } }.navigationTitle("题库") }.tabItem { Label("题库",systemImage:"books.vertical") }
+                    booksTab(store: store).tabItem { Label("题库",systemImage:"books.vertical") }
                     NavigationStack { DocumentLibraryView().navigationTitle("私人云空间") }.tabItem { Label("私人云空间",systemImage:"icloud") }
                     NavigationStack { Form {
                         LabeledContent("用户 ID",value:account)
                         AccountMethodsView()
                         Text(syncMessage)
                         Button("退出登录",role:.destructive) { Task { await logout() } }
-                    }.navigationTitle("账号") }.tabItem { Label("账号",systemImage:"person") }
+                    }.frame(maxWidth: 640).frame(maxWidth: .infinity)
+                        .navigationTitle("账号") }.tabItem { Label("账号",systemImage:"person") }
                 }
             } else if !account.isEmpty && !ready { ProgressView("正在打开学习空间") }
             else { NavigationStack { Form {
@@ -49,9 +55,79 @@ struct MobileRoot: View {
                 }
                 AppleAccountView()
                 if !status.isEmpty { Text(status) }
-            }.disabled(busy).navigationTitle("MedCore") } }
+            }.disabled(busy)
+                // 常规宽度（iPad）下限制表单宽度并居中，避免横跨整屏。
+                .frame(maxWidth: 560)
+                .frame(maxWidth: .infinity, alignment: .center)
+                .navigationTitle("MedCore") } }
         }.modifier(AppleAuthorizationMonitor()).onReceive(NotificationCenter.default.publisher(for: Notification.Name("MedCore.syncProtocolChanged"))) { _ in sessionGeneration += 1 }.task(id: account+"|"+endpoint+String(sessionGeneration)) { await connect() }
     }
+    /// 题库页：iPad 横屏用分栏，iPhone 用导航堆栈；两者都支持导入题库文件。
+    @ViewBuilder
+    private func booksTab(store: Store) -> some View {
+        let content = Group {
+            if sizeClass == .regular {
+                NavigationSplitView {
+                    List(books, id: \.self, selection: $selectedBook) { book in
+                        Text(book).tag(book)
+                    }
+                    .navigationTitle("题库")
+                    .toolbar { importToolbar(store: store) }
+                } detail: {
+                    if let selectedBook {
+                        MobilePractice(store: store, book: selectedBook)
+                    } else {
+                        ContentUnavailableView("选择一本教材", systemImage: "books.vertical")
+                    }
+                }
+            } else {
+                NavigationStack {
+                    List(books, id: \.self) { book in
+                        NavigationLink(book) { MobilePractice(store: store, book: book) }
+                    }
+                    .navigationTitle("题库")
+                    .toolbar { importToolbar(store: store) }
+                }
+            }
+        }
+        return content
+            .fileImporter(isPresented: $importing,
+                          allowedContentTypes: [.json, .commaSeparatedText, .tabSeparatedText, .plainText],
+                          allowsMultipleSelection: false) { result in
+                Task { await importFile(result, store: store) }
+            }
+            .alert("题库导入", isPresented: Binding(get: { !importNote.isEmpty }, set: { if !$0 { importNote = "" } })) {
+                Button("好") { importNote = "" }
+            } message: { Text(importNote) }
+    }
+
+    @ToolbarContentBuilder
+    private func importToolbar(store: Store) -> some ToolbarContent {
+        ToolbarItem(placement: .primaryAction) {
+            Button { importing = true } label: { Image(systemName: "square.and.arrow.down") }
+                .accessibilityLabel("导入题库文件")
+        }
+    }
+
+    private func importFile(_ result: Result<[URL], Error>, store: Store) async {
+        guard case .success(let urls) = result, let url = urls.first else { return }
+        // 文件来自其他 App 时必须在作用域内读取。
+        let scoped = url.startAccessingSecurityScopedResource()
+        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        do {
+            let data = try Data(contentsOf: url)
+            let ext = url.pathExtension.lowercased()
+            let format: QuestionExchange.Format = ext == "csv" ? .csv : (ext == "tsv" ? .tsv : .json)
+            let parsed = try QuestionExchange.decode(data, format: format)
+            let inserted = try await store.importQuestions(parsed)
+            books = try await store.textbooks()
+            if selectedBook == nil { selectedBook = books.last }
+            importNote = "已导入 \(inserted) 题。"
+        } catch {
+            importNote = "导入失败：请确认文件为 JSON / CSV / TSV 格式。"
+        }
+    }
+
     private func login(_ path: String) async {
         guard !busy, let url = URL(string:endpoint), HTTPSyncTransport.accepts(endpoint:url) else { return }
         busy = true; defer { busy = false }
