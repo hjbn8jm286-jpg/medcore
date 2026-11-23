@@ -52,9 +52,8 @@
 5. **更新检查**：未配置 `update.publicKey` 时仍走未签名的 `latest.json`（保持既有发布流程）；
    配置后要求 `latest.json` + `.sig` 验签。
 6. **诊断报告**不含用户内容（有测试锁定），因此排障时看不到具体题目——这是隐私取舍。
-7. **iOS 界面仅中文**：macOS 支持 13 种语言，iOS 端是中文硬编码。
-   评估见 `docs/IOS-Localization-Assessment.md`（约 2–3 个工作日，需先拆 `CatalogLanguage`/`LocalAssets` 耦合）；
-   按"1.0 只面向中文用户"发布时，应把语言限制写进商店描述。
+7. **iOS 与 macOS 均为 11 种界面语言**（`ar de en es fr ja ko pt ru zh-Hans zh-Hant`）。
+   iOS 跟随系统首选语言；iOS 专属界面文案提供中/英，繁体按字形转换。
 8. **iOS 应用图标沿用 macOS 图标的造型**（已拍平为不透明方图）；如需专门的 iOS 图标设计需另做。
 
 ## 四点五、干净安装验证（2026-11-23 已实测）
@@ -94,7 +93,12 @@
 | 端到端同步 | PASS |
 | iOS UI 测试 | 10.7s 通过 |
 | 站点产物校验 | 2/2 OK（含 sha256 比对） |
+| 部署包自检 | 导入 / Dockerfile 覆盖 / preflight / gunicorn 冒烟全过 |
+| 诊断导出 | 565 字节，不含路径/令牌/URL |
+| 无障碍标签 | 所有纯图标按钮均有 VoiceOver 标签 |
 | 验证快照 dry-run | 6 个目录 / 约 23 MB（未删除） |
+| iOS 深色模式 | 模拟器切换 dark 后截图确认：卡片、文字、强调色对比正常 |
 
+本地一键验收：`sh scripts/verify-all.sh --full`（九步）。
 运维流程见 `docs/Ops-Runbook.md`（发版、部署、回滚、排障、应急）；
 用户文档见 `docs/User-Guide.md`；一键验收 `sh scripts/verify-all.sh --full`。

@@ -26,6 +26,7 @@ struct SearchCompletions: View {
                                 Divider()
                                 Button("清空搜索历史") { SearchHistory.remove() }
                             } label: { Image(systemName:"clock.arrow.circlepath") }
+                                .accessibilityLabel("移除这条搜索历史")
                             .fixedSize().help("管理搜索历史")
                         }
                         ForEach(words,id: \.self) { term in

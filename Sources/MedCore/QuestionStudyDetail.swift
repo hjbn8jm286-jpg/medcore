@@ -76,7 +76,7 @@ struct QuestionStudyDetail: View {
                 Spacer()
                 if smartEnabled { DeepSeekModelPicker.answerMenu }
                 Button(action: onExpand) { Image(systemName: expanded ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right") }.help(expanded ? "还原答题区" : "展开答题区").accessibilityLabel(expanded ? "还原答题区" : "展开答题区")
-                Button { annotation.favorite.toggle(); save() } label: { Image(systemName: annotation.favorite ? "star.fill" : "star") }.foregroundStyle(annotation.favorite ? Color.orange : .secondary).studyShortcut("收藏题目").help("收藏题目").disabled(!loaded)
+                Button { annotation.favorite.toggle(); save() } label: { Image(systemName: annotation.favorite ? "star.fill" : "star") }.foregroundStyle(annotation.favorite ? Color.orange : .secondary).studyShortcut("收藏题目").help("收藏题目").accessibilityLabel("收藏题目").disabled(!loaded)
                 Menu {
                     Button("答案更正预览") { correctionPreview = true }.disabled(!["单选", "多选", "判断"].contains(question.kind))
                     Button("归档此题", systemImage: "archivebox", action: onArchive)
@@ -90,7 +90,7 @@ struct QuestionStudyDetail: View {
                         }
                     }.disabled(!loaded)
                     Button(annotation.mastered ? "标记为待复习" : "标记为已掌握") { annotation.mastered.toggle(); save() }
-                } label: { Image(systemName: "ellipsis") }.menuStyle(.borderlessButton).frame(width: 24)
+                } label: { Image(systemName: "ellipsis") }.menuStyle(.borderlessButton).frame(width: 24).help("更多操作").accessibilityLabel("更多操作")
             }.buttonStyle(PointerButtonStyle(.borderless)).padding(.horizontal, 18).padding(.vertical, 14)
             Divider()
             ScrollView {

@@ -182,6 +182,50 @@ class SmtpProviderTests(unittest.TestCase):
         self.assertEqual(sent["From"], "verify@getmedcore.com")
         self.assertIn("445566", sent.get_content())
 
+    def test_starttls_order_before_auth(self):
+        calls = []
+
+        class RecordingSmtp:
+            def __enter__(self): return self
+            def __exit__(self, *exc): return False
+            def ehlo(self): calls.append("ehlo")
+            def starttls(self, context=None): calls.append("starttls")
+            def login(self, user, password): calls.append("login")
+            def send_message(self, message): calls.append("send_message")
+
+        provider = SmtpProvider("aliyun", "smtp.example.com", 587, "starttls",
+                                "u", "p", "from@x.com",
+                                smtp_factory=lambda provider, context, timeout: RecordingSmtp())
+        provider.send(message())
+        self.assertEqual(calls, ["ehlo", "starttls", "ehlo", "login", "send_message"])
+
+    def test_rejects_header_injection(self):
+        provider = SmtpProvider("aliyun", "smtp.example.com", 465, "ssl",
+                                "u", "p", "from@x.com")
+        bad = OutgoingEmail(to="a@example.com\r\nBcc: evil@example.com",
+                            subject="s", text="t", purpose="login")
+        with self.assertRaises(ProviderError) as context:
+            provider.send(bad)
+        self.assertEqual(context.exception.kind, ErrorKind.CONFIG)
+
+    def test_tls_failure_never_authenticates(self):
+        logged = []
+
+        class BrokenTls:
+            def __enter__(self): return self
+            def __exit__(self, *exc): return False
+            def ehlo(self): pass
+            def starttls(self, context=None): raise OSError("tls handshake failed")
+            def login(self, user, password): logged.append("login")
+            def send_message(self, message): logged.append("send")
+
+        provider = SmtpProvider("aliyun", "smtp.example.com", 587, "starttls",
+                                "u", "p", "from@x.com",
+                                smtp_factory=lambda provider, context, timeout: BrokenTls())
+        with self.assertRaises(ProviderError):
+            provider.send(message())
+        self.assertEqual(logged, [])       # TLS 失败绝不应走到认证
+
     def test_rejects_plaintext_security(self):
         with self.assertRaises(ProviderError):
             SmtpProvider("aliyun", "h", 25, "plain", "u", "p", "f@x.com")

@@ -85,6 +85,11 @@ class SmtpProvider:
         self._smtp_factory = smtp_factory
 
     def send(self, email: OutgoingEmail, timeout: float = 12) -> None:
+        # 表头注入（CR/LF）必须在构造消息时就拦住；email 库会抛 ValueError，
+        # 这里统一映射成 CONFIG 错误，调用方按"不重试、换通道"处理。
+        for value in (self.from_addr, email.to, email.subject):
+            if "\r" in value or "\n" in value:
+                raise ProviderError(ErrorKind.CONFIG, "header injection rejected")
         message = EmailMessage()
         message["From"], message["To"], message["Subject"] = self.from_addr, email.to, email.subject
         message.set_content(email.text)

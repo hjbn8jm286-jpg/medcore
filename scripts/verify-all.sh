@@ -17,7 +17,7 @@ step() { printf '\n=== %s ===\n' "$1"; }
 ok()   { echo "  ✅ $1"; }
 bad()  { echo "  ❌ $1"; fail=1; }
 
-step "1/8 构建"
+step "1/9 构建"
 if swift build --scratch-path "$SCRATCH" -c debug >/tmp/verify-build.log 2>&1; then
     warnings=$(grep -c "was deprecated" /tmp/verify-build.log || true)
     ok "构建通过（弃用警告 ${warnings:-0} 条）"
@@ -25,14 +25,14 @@ else
     bad "构建失败，见 /tmp/verify-build.log"; tail -5 /tmp/verify-build.log
 fi
 
-step "2/8 macOS 自检套件"
+step "2/9 macOS 自检套件"
 if "$CHECKS" --offline-regression >/tmp/verify-macos.log 2>&1; then
     ok "PASS 组数 $(grep -c '^PASS' /tmp/verify-macos.log)"
 else
     bad "自检失败"; tail -5 /tmp/verify-macos.log
 fi
 
-step "3/8 服务端测试"
+step "3/9 服务端测试"
 if [ -x "$SERVER_VENV/bin/python" ]; then
     if (cd Server && "$SERVER_VENV/bin/python" -m unittest discover -p "test_*.py" >/tmp/verify-server.log 2>&1); then
         ok "$(tail -3 /tmp/verify-server.log | grep -oE 'Ran [0-9]+ tests' || echo '服务端测试') 通过"
@@ -43,7 +43,7 @@ else
     echo "  ⚠️ 跳过：找不到服务端 venv（见 docs/Sync-Verification.md）"
 fi
 
-step "4/8 端到端同步"
+step "4/9 端到端同步"
 # 机器刚从休眠恢复时网络路径可能还没就绪（NSURLError -1009），重试一次。
 e2e_ok=0
 for attempt in 1 2; do
@@ -56,21 +56,21 @@ else
     bad "端到端同步失败"; tail -5 /tmp/verify-e2e.log
 fi
 
-step "5/8 站点产物"
+step "5/9 站点产物"
 if sh scripts/check-site-artifacts.sh >/tmp/verify-site.log 2>&1; then
     ok "$(tail -1 /tmp/verify-site.log)"
 else
     bad "站点产物校验失败"; tail -5 /tmp/verify-site.log
 fi
 
-step "6/8 部署包自检"
+step "6/9 部署包自检"
 if sh scripts/check-deploy-bundle.sh >/tmp/verify-bundle.log 2>&1; then
     ok "$(tail -1 /tmp/verify-bundle.log)"
 else
     bad "部署包自检失败"; tail -6 /tmp/verify-bundle.log
 fi
 
-step "7/8 诊断报告导出"
+step "7/9 诊断报告导出"
 DIAG=/tmp/verify-diagnostics.json
 rm -f "$DIAG"
 if "$SCRATCH/debug/MedCore" --export-diagnostics "$DIAG" >/tmp/verify-diag.log 2>&1 && [ -s "$DIAG" ]; then
@@ -84,8 +84,15 @@ else
     bad "诊断导出失败"; tail -3 /tmp/verify-diag.log
 fi
 
+step "8/9 无障碍标签"
+if sh scripts/check-a11y-labels.sh >/tmp/verify-a11y.log 2>&1; then
+    ok "$(tail -1 /tmp/verify-a11y.log)"
+else
+    bad "存在缺少 VoiceOver 标签的图标按钮"; tail -6 /tmp/verify-a11y.log
+fi
+
 if [ "$MODE" = "--full" ]; then
-    step "8/8 iOS 构建 + UI 测试"
+    step "9/9 iOS 构建 + UI 测试"
     if xcodebuild test -project Mobile/MedCore.xcodeproj -scheme MedCoreMobile \
          -destination 'platform=iOS Simulator,name=iPhone 18 Pro' \
          -derivedDataPath /private/tmp/medcore-ios-verify \
@@ -96,7 +103,7 @@ if [ "$MODE" = "--full" ]; then
         bad "iOS 测试失败"; tail -8 /tmp/verify-ios.log
     fi
 else
-    step "8/8 iOS 测试已跳过（--fast）"
+    step "9/9 iOS 测试已跳过（--fast）"
 fi
 
 printf '\n'

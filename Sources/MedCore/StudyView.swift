@@ -780,6 +780,7 @@ struct StudyView: View {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
                     Button { openSubject(nil) } label: { Image(systemName: "chevron.left") }
+                        .accessibilityLabel("返回学科列表")
                         .accessibilityLabel("返回题库")
                     CatalogLabel(SubjectResourcePlan.builtIn.first { $0.title == subject }?.displayTitle ?? subject).font(.headline)
                     Spacer()
@@ -837,6 +838,7 @@ struct StudyView: View {
                 TextField(navText("查找章节"), text: $directoryQuery).textFieldStyle(.plain)
                 if !directoryQuery.isEmpty {
                     Button { directoryQuery = "" } label: { Image(systemName: "xmark.circle.fill") }
+                        .accessibilityLabel("清空目录搜索")
                         .buttonStyle(HoverButtonStyle()).foregroundStyle(.secondary).accessibilityLabel(Text(navText("清空搜索")))
                 }
             }

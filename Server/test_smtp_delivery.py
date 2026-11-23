@@ -1,41 +1,34 @@
+"""`setting()` 的密钥来源规则：支持 *_FILE，拒绝同时提供明文与文件。"""
 import os
 import tempfile
 import unittest
-from unittest.mock import MagicMock, patch
+from unittest.mock import patch
+
 import smtp_delivery
 
-BASE = dict(SMTP_HOST='smtp.invalid',SMTP_FROM='medcore@example.com',SMTP_USER='user',SMTP_PASSWORD='test-only-password')
 
-class SMTPDeliveryTest(unittest.TestCase):
-    def test_implicit_tls_and_message(self):
-        with patch.dict(os.environ, BASE, clear=True), patch.object(smtp_delivery.smtplib,'SMTP_SSL') as cls:
-            smtp_delivery.send_code('reader@example.com','123456')
-            cls.assert_called_once()
-            self.assertEqual(cls.call_args.args, ('smtp.invalid',465))
-            self.assertIsNotNone(cls.call_args.kwargs['context'])
-            smtp=cls.return_value.__enter__.return_value
-            smtp.login.assert_called_once_with('user','test-only-password')
-            self.assertEqual(smtp.send_message.call_args.args[0]['To'],'reader@example.com')
-    def test_starttls_precedes_auth(self):
-        with patch.dict(os.environ, {**BASE,'SMTP_SECURITY':'starttls'}, clear=True), patch.object(smtp_delivery.smtplib,'SMTP') as cls:
-            smtp_delivery.send_code('reader@example.com','123456')
-            smtp=cls.return_value.__enter__.return_value
-            self.assertEqual([c[0] for c in smtp.method_calls], ['ehlo','starttls','ehlo','login','send_message'])
-    def test_plaintext_and_header_injection_rejected(self):
-        for extra in [{'SMTP_SECURITY':'plain'},{'SMTP_FROM':'a\r\nBcc:evil@example.com'},{'SMTP_PORT':'0'}]:
-            with patch.dict(os.environ,{**BASE,**extra},clear=True), patch.object(smtp_delivery.smtplib,'SMTP') as cls:
-                with self.assertRaises(ValueError): smtp_delivery.send_code('reader@example.com','123456')
-                cls.assert_not_called()
-    def test_mounted_secret_no_env_dual_source(self):
-        with tempfile.NamedTemporaryFile(mode='w') as file:
-            file.write('test-only\n'); file.flush()
-            with patch.dict(os.environ,{'SMTP_PASSWORD_FILE':file.name},clear=True):
-                self.assertEqual(smtp_delivery.setting('SMTP_PASSWORD'),'test-only')
-                os.environ['SMTP_PASSWORD']='second'
-                with self.assertRaises(ValueError):smtp_delivery.setting('SMTP_PASSWORD')
-    def test_tls_failure_never_authenticates(self):
-        with patch.dict(os.environ,{**BASE,'SMTP_SECURITY':'starttls'},clear=True), patch.object(smtp_delivery.smtplib,'SMTP') as cls:
-            smtp=cls.return_value.__enter__.return_value
-            smtp.starttls.side_effect=OSError('test-only TLS failure')
-            with self.assertRaises(OSError):smtp_delivery.send_code('reader@example.com','123456')
-            smtp.login.assert_not_called(); smtp.send_message.assert_not_called()
+class SettingTest(unittest.TestCase):
+    def test_mounted_secret_does_not_require_env_value(self):
+        with tempfile.NamedTemporaryFile("w", delete=False) as handle:
+            handle.write("test-only\n")
+        try:
+            with patch.dict(os.environ, {"SMTP_PASSWORD_FILE": handle.name}, clear=True):
+                self.assertEqual(smtp_delivery.setting("SMTP_PASSWORD"), "test-only")
+            # 同时提供明文与文件视为配置错误（必须放在同一个环境里）
+            with patch.dict(os.environ, {"SMTP_PASSWORD_FILE": handle.name, "SMTP_PASSWORD": "plain"}, clear=True):
+                with self.assertRaises(ValueError):
+                    smtp_delivery.setting("SMTP_PASSWORD")
+        finally:
+            os.remove(handle.name)
+
+    def test_missing_and_multiline_rejected(self):
+        with patch.dict(os.environ, {}, clear=True):
+            with self.assertRaises(ValueError):
+                smtp_delivery.setting("SMTP_PASSWORD")
+        with patch.dict(os.environ, {"SMTP_PASSWORD": "a\nb"}, clear=True):
+            with self.assertRaises(ValueError):
+                smtp_delivery.setting("SMTP_PASSWORD")
+
+
+if __name__ == "__main__":
+    unittest.main()

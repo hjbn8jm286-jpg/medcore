@@ -194,8 +194,8 @@ struct QuestionCamera: View {
                     .resizable().scaledToFit().rotationEffect(.degrees(Double(turns * 90)))
                     .frame(width: 340, height: 340)
                 HStack {
-                    Button { turns = (turns + 3) % 4 } label: { Image(systemName: "rotate.left") }.help("向左旋转")
-                    Button { turns = (turns + 1) % 4 } label: { Image(systemName: "rotate.right") }.help("向右旋转")
+                    Button { turns = (turns + 3) % 4 } label: { Image(systemName: "rotate.left") }.help("向左旋转").accessibilityLabel("向左旋转")
+                    Button { turns = (turns + 1) % 4 } label: { Image(systemName: "rotate.right") }.help("向右旋转").accessibilityLabel("向右旋转")
                     Button("重拍") {
                         self.photo = nil; self.preview = nil
                         if nearby { listen() } else { ready = !selected.isEmpty }
