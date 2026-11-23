@@ -257,7 +257,17 @@
 
 **验收标准**：教材包可增量下载并验签；组卷在百万题量下不做全表扫描；贡献件有可审计的审核痕迹。
 
-- [ ] **F1 教材包签名与增量**：`PackageInstaller` 已支持签名安装，缺增量与只读连接。
+- [x] **F1 章节资源目录：比对 + 下载 + 验签安装**（2026-11-23）
+  教材按章节独立发布（每章独立 packageID / contentVersion / 签名 / 文件），
+  因此"增量"的正确粒度是章，而不是字节级 diff。
+  - `ChapterPlanner.plan(catalog:installed:)`：纯计算，产出 install / upgrade / current；
+    目录未声明版本时只判断"是否已装"，不猜测升级。
+  - `ChapterInstaller`：下载 manifest / 签名 / 数据库（各自有大小上限）→ 校验清单 packageID
+    与目录一致 → 落临时文件 → 走既有 `installPackage` 验签与哈希 → 清理临时文件。
+  - 自检：目录唯一性与 https 校验；已装 v2 + 目录 v3 → upgrade；新章 → install；同版 → current；
+    目录把别的包塞进来 → `packageMismatch`；数据库被篡改 → 拒绝且原包不变。
+  - 仍未做：远程目录的**服务端发布流程**（生成 catalog.json 与分章包）、下载进度 UI、
+    断点续传与磁盘配额。
 - [x] **F2 组卷抽样改为随机起点采样**（2026-11-23）
   旧实现分页遍历整个范围并逐条解码题干 JSON：10 万题 **0.88s**，百万题约 9s
   （路线图目标是 <500ms，差 18 倍）。

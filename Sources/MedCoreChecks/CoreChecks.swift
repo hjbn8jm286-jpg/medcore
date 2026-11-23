@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--chapter-sync-only") {
+            try await chapterSyncChecks()
+            return
+        }
         if CommandLine.arguments.contains("--paper-bench-only") {
             try await paperBenchmarkChecks()
             return
@@ -107,6 +111,7 @@ import Foundation
         try await similarQuestionChecks()
         try appUpdateChecks()
         try questionPDFChecks()
+        try await chapterSyncChecks()
         try await diagnosticsChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
