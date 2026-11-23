@@ -1,0 +1,15 @@
+{
+  "packageID": "E1CB0010-0000-4000-8000-000000000011",
+  "title": "人体解剖学",
+  "questionCount": 89,
+  "sha256": "22a66a8a88f57f57ad42a05c78497bd74a5950bf7a9dbe3904654999d72746fd",
+  "schemaVersion": 2,
+  "contentVersion": 3,
+  "chapterTitle": "循环系统",
+  "chapterID": "E1CB0011-0000-4000-8000-000000000011",
+  "knowledgeCount": 0,
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "developmentOnly": false,
+  "medicallyReviewed": true,
+  "originDevelopmentOnly": true
+}

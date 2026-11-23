@@ -277,7 +277,7 @@ extension DocumentBridge {
         let resources = try await store.installedResources()
         guard let book = ApprovedTextbook.books["人体解剖学"]?.first(where: { $0.isbn == "9787524700302" }),
               let pack = resources.first(where: { $0.chapterTitle == "标本与应用练习" }),
-              editionMatches(pack, book), !pack.developmentOnly, pack.questionCount == 10 else { throw StoreError.invalidInput }
+              editionMatches(pack, book), !pack.developmentOnly, pack.questionCount >= 100 else { throw StoreError.invalidInput }
         let rows = try await store.page(textbook: pack.displayTitle)
         guard rows.count == 10, rows.allSatisfy({ $0.sourceReference?.contains("原图") == true }),
               rows.prefix(8).map({ ExchangeQuestion(question: $0).displayAnswer }) == ["C","B","D","C","A","B","D","A、C、E"],

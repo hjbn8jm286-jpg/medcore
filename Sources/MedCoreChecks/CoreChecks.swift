@@ -96,6 +96,10 @@ import Foundation
             try await resourceStabilityChecks()
             return
         }
+        if CommandLine.arguments.contains("--package-diagnose") {
+            try await packageDiagnose()
+            return
+        }
         if CommandLine.arguments.contains("--cache-policy-only") {
             try cacheCapacityPolicyChecks()
             try translationCacheLayoutChecks()

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "developmentOnly": false,
+  "knowledgeCount": 0,
+  "title": "人体解剖学",
+  "contentVersion": 3,
+  "sha256": "fe08192747bf1026447d72252d5bc4ee9b818fe6316bbcc2b8b6b26722aa7020",
+  "packageID": "E1CB0021-0000-4000-8000-000000000001",
+  "medicallyReviewed": false,
+  "chapterID": "E1CB0021-0000-4000-8000-000000000003",
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "questionCount": 12,
+  "chapterTitle": "泌尿系统·修订练习",
+  "originDevelopmentOnly": true
+}

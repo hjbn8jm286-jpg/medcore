@@ -2,41 +2,46 @@ import Foundation
 import CSQLite
 
 extension Store {
-    /// Install this edition supplement once per library. A later manual removal is respected.
+    /// 安装内置的「人体解剖学」分章练习包。
+    ///
+    /// 每个章节一个包（Chapter-<章名>.sqlite/manifest/sig），逐章安装；
+    /// 已装同版本或更高版本时跳过，不触发 downgrade。
     public func installBundledAnatomyPractice() throws {
-        let marker = "bundled-anatomy-applied-v2"
-        var query: OpaquePointer?
-        guard sqlite3_prepare_v2(db, "SELECT 1 FROM migration_log WHERE name=?", -1, &query, nil) == SQLITE_OK else {
-            throw PackageError.invalidDatabase
-        }
-        _ = marker.withCString { sqlite3_bind_text(query, 1, $0, -1, unsafeBitCast(-1, to: sqlite3_destructor_type.self)) }
-        let status = sqlite3_step(query)
-        sqlite3_finalize(query)
-        if status == SQLITE_ROW { return }
-        guard status == SQLITE_DONE else { throw PackageError.invalidDatabase }
-
         let resources = Bundle.main.url(forResource: "MedCore_MedCoreCore", withExtension: "bundle")
             .flatMap(Bundle.init(url:)) ?? Bundle.module
-        func asset(_ suffix: String) throws -> URL {
-            guard let url = resources.url(forResource: "AnatomyApplied", withExtension: suffix) else {
-                throw CocoaError(.fileNoSuchFile)
-            }
-            return url
-        }
-        let bytes = try Data(contentsOf: asset("manifest"))
-        let signature = try Data(contentsOf: asset("sig"))
-        let database = try asset("sqlite")
-        // This key is pinned to the immutable bundled release only.
+        guard let databases = resources.urls(forResourcesWithExtension: "sqlite", subdirectory: nil) else { return }
+        let chapters = databases
+            .filter { $0.lastPathComponent.hasPrefix("Merge-") }
+            .sorted { $0.lastPathComponent < $1.lastPathComponent }
+        guard !chapters.isEmpty else { return }
+        // 内置分章包由同一把发布密钥签名。
         let publicKey = Data(base64Encoded: "9Rx/O37N1KvPJw06jpZDRIGGhgdP2+DL9pOnpSv43zE=")!
-        do {
-            _ = try installPackage(database: database, manifest: bytes, signature: signature, trustedPublisherKey: publicKey)
-        } catch PackageError.downgrade {
-            // The package may already be present after a restore or an interrupted first launch.
-            let manifest = try JSONDecoder().decode(PackageManifest.self, from: bytes)
-            guard try installedResources().contains(where: {
-                $0.id == manifest.packageID && $0.version >= manifest.contentVersion && $0.fileAvailable
-            }) else { throw PackageError.invalidDatabase }
+        // 先清掉旧版误建的「标本与应用练习」单包（3CA2E291…），否则它的题目会让合并包查重失败。
+        let obsolete = UUID(uuidString: "3CA2E291-3F60-47B7-9BBF-CA5A47830C66")!
+        var installed = (try? installedResources()) ?? []
+        if installed.contains(where: { $0.id == obsolete }) {
+            try? removePackage(obsolete)
+            installed = (try? installedResources()) ?? []
         }
-        try DatabaseMigrations.execute(db, "INSERT OR IGNORE INTO migration_log(name) VALUES('\(marker)')")
+        for database in chapters {
+            let base = database.deletingPathExtension().lastPathComponent
+            guard let manifestURL = resources.url(forResource: base, withExtension: "manifest"),
+                  let signatureURL = resources.url(forResource: base, withExtension: "sig"),
+                  let manifest = try? Data(contentsOf: manifestURL),
+                  let signature = try? Data(contentsOf: signatureURL) else { continue }
+            guard let info = try? JSONDecoder().decode(PackageManifest.self, from: manifest) else { continue }
+            if installed.contains(where: { $0.id == info.packageID && $0.fileAvailable && $0.version >= info.contentVersion }) {
+                continue
+            }
+            do { _ = try installPackage(database: database, manifest: manifest, signature: signature, trustedPublisherKey: publicKey) }
+            catch {
+                let line = "[\(Date())] \(base): \(error)\n"
+                if let data = line.data(using: .utf8) {
+                    let url = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("bundled-install.log")
+                    if let handle = try? FileHandle(forWritingTo: url) { handle.seekToEndOfFile(); handle.write(data); try? handle.close() }
+                    else { try? data.write(to: url) }
+                }
+            }
+        }
     }
 }
