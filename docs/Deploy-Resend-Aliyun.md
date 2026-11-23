@@ -44,6 +44,24 @@
 控制台 → [API Keys](https://resend.com/api-keys) → 新建，权限选 **Sending access**，
 域名限定为 `getmedcore.com`。得到的 `re_...` 字符串**只放在服务器**上。
 
+## 3.5 服务器初始化（腾讯云轻量实测）
+
+实例已知信息：`43.131.245.138`，首尔二区，2 核 / 2GB / 40GB SSD。
+
+**必须先做两件事，否则从外网什么都连不上**（实测 22/80/443 均不可达）：
+
+1. 控制台 → 轻量应用服务器 → **防火墙** → 放行 TCP 22 / 80 / 443
+   （22 建议限制来源 IP）。
+2. 把部署公钥加入服务器（控制台「SSH 密钥」绑定，或在 OrcaTerm 里写 `authorized_keys`）。
+
+然后在服务器上（OrcaTerm 里整段粘贴）执行初始化：
+
+```sh
+sh scripts/server-bootstrap.sh
+```
+
+它会装 Docker 与 compose 插件、加 **2GB swap**（2GB 内存跑镜像构建偏紧）、建 `/srv/medcore`。
+
 ## 4. 服务器准备
 
 ```sh

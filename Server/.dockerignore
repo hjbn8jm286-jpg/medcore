@@ -1,10 +1,7 @@
-__pycache__
-*.sqlite*
-.env*
+# 构建上下文是 Server/。测试、缓存与本地密钥都不应进镜像。
+test_*.py
+__pycache__/
+*.pyc
+deploy/secrets/
 deploy/production.env
-deploy/secrets
-*.pem
-*.p8
-*.key
-
-deploy/mac-releases
+deploy/mac-releases/
