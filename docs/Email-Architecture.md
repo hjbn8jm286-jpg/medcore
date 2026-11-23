@@ -75,6 +75,20 @@ flask --app account email-provider-verify resend you@example.com --send
 `email-provider-verify` 默认 dry-run，必须显式 `--send` 才会真的发信；
 发送成功才写入 `email_provider_verification`。
 
+## 测试覆盖（21 个，全部离线）
+
+`test_email_platform.py`（15）：
+- 故障切换保内容、切换不重新生成验证码、认证错误不重试、全失败分类、Provider 限流、审计脱敏；
+- 验证码一次性/过期/锁定/purpose 隔离/审计不含码；
+- SPF 缺失、多条 SPF、+all、provider include 缺失、DKIM 缺失、DMARC 缺省与 p=none。
+
+`test_email_integration.py`（6，真实 socket）：
+- Resend 适配器打本地 HTTP 服务：Authorization 头、JSON 体、from/to/正文；
+- 429 → `rate_limited` 分类；401 不重试直接切换；SMTP 失败后切到 Resend；
+- SMTP 适配器的消息头与登录参数；明文安全模式被拒。
+
+运行：`cd Server && python -m unittest discover -p "test_*.py"`（当前共 83 个）。
+
 ## 启用正式发送的前置
 
 1. 两家服务商各自完成域名验证（Resend 后台生成 DNS 记录，阿里云 DirectMail 同理）。
