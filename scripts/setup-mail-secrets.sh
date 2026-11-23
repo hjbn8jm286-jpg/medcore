@@ -10,7 +10,7 @@ set -eu
 DIR="$(mktemp -d /tmp/medcore-mail-XXXXXX)"
 chmod 700 "$DIR"
 
-printf 'Resend API Key（re_ 开头）: '
+printf 'Resend API Key（re_ 开头；先不配可直接回车跳过）: '
 stty -echo 2>/dev/null || true
 IFS= read -r RESEND_KEY
 stty echo 2>/dev/null || true
@@ -22,13 +22,17 @@ IFS= read -r ALIYUN_PW
 stty echo 2>/dev/null || true
 printf '\n'
 
-case "$RESEND_KEY" in
-    re_*) ;;
-    *) echo "⚠️ Resend Key 通常以 re_ 开头，请确认没有粘错" >&2 ;;
-esac
+if [ -n "$RESEND_KEY" ]; then
+    case "$RESEND_KEY" in
+        re_*) ;;
+        *) echo "⚠️ Resend Key 通常以 re_ 开头，请确认没有粘错" >&2 ;;
+    esac
+else
+    echo "  已跳过 Resend（仅启用阿里云通道）"
+fi
 [ "${#ALIYUN_PW}" -ge 8 ] || { echo "⚠️ SMTP 密码看起来过短（DirectMail 通常 8 位以上）" >&2; }
 
-printf '%s' "$RESEND_KEY" > "$DIR/resend_api_key"
+[ -n "$RESEND_KEY" ] && printf '%s' "$RESEND_KEY" > "$DIR/resend_api_key" || true
 printf '%s' "$ALIYUN_PW" > "$DIR/aliyun_dm_password"
 chmod 600 "$DIR"/*
 unset RESEND_KEY ALIYUN_PW
