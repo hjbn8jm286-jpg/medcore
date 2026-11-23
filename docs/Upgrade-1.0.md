@@ -185,9 +185,21 @@
   ad-hoc 签名会改变 TeamIdentifier，导致 **Keychain 里已存的 DeepSeek API Key 无法读取**。
   因此替换已安装版本时必须显式传 `MEDCORE_SIGNING_IDENTITY="Developer ID Application: Zihao Dang (3P3Y8A46T6)"`。
   已按此方式完成 D2a 替换。
-- [ ] **D3 自动更新**：Sparkle 或自建增量更新，带回滚。
+- [x] **D3 更新检查**（2026-11-23，检查版）
+  `AppUpdateManifest` + `AppUpdateChecker`：清单必须带 **Ed25519 签名**且用编译期信任的公钥验证，
+  先验签再解析；拒绝 http 地址、坏摘要、非三段式版本；同版本/更高版本一律判"已是最新"（防降级）；
+  系统版本低于 `minimumOS` 时返回明确结论。
+  **只检查、不自动安装**——下载仍由用户手动完成并过 Gatekeeper，避免把自替换、回滚、
+  失败恢复一并绑进 1.0。
+  自检：签名篡改、错误密钥、缺信任锚、http 地址、坏摘要、坏版本号全部被拒。
+  - [ ] **D3b 界面入口**：设置页"检查更新"按钮 + 清单地址/公钥配置项（需发布侧先产出签名清单）。
 - [ ] **D4 崩溃上报与遥测**：仅匿名、可关闭，写入隐私政策。
-- [ ] **D5 版本策略**：0.2.99（116）→ 1.0.0，建立 tag 与发布说明流程。
+- [x] **D5 发布流水线**（2026-11-23）
+  `scripts/release.sh <版本> <构建号>`：构建 → 严格验签 → 加固运行时检查 → 打包 → SHA-256/体积 →
+  清单 JSON；带 `MEDCORE_NOTARY_PROFILE` 时自动公证、装订、`spctl` 验证并重新打包更新摘要。
+  实测产出 `1.0.0 (200)`：Developer ID + runtime、zip 完整性通过、清单摘要一致。
+  发布步骤见 `docs/Release-Checklist.md`。
+  - [ ] **D5b Git tag 与发布说明**：版本号与 tag 的对账脚本。
 
 ## E. 跨端 iOS / iPadOS
 

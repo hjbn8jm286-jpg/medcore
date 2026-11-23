@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--app-update-only") {
+            try appUpdateChecks()
+            return
+        }
         if CommandLine.arguments.contains("--e2e-sync-only") {
             try await e2eSyncChecks()
             return
@@ -89,6 +93,7 @@ import Foundation
         try await vectorPrewarmChecks()
         try await searchIndexIntegrationChecks()
         try await similarQuestionChecks()
+        try appUpdateChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
