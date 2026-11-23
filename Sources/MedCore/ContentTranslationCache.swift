@@ -1,6 +1,7 @@
 import Foundation
 import CryptoKit
 import Darwin
+import MedCoreCore
 
 /// Device-local display cache. Never part of a book, question store, export or sync payload.
 actor ContentTranslationCache {
@@ -39,11 +40,11 @@ actor ContentTranslationCache {
     private var queue: [Job] = []
     private var active: Job?
     private var worker: Task<Void, Never>?
-    private var writesSinceAudit = 4095
+    private var writesSinceAudit = 0
     private var auditedBytes = 0
     private var auditedCount = 0
-    private let maximumEntries = 100_000
-    private let maximumBytes = 268_435_456
+    private var lastAudit: Date?
+    private let capacity = CacheCapacityPolicy.Limits(maximumEntries: 100_000, maximumBytes: 268_435_456)
     private let languages: Set<String> = ["zh-Hans","zh-Hant","en","fr","ar","ru","es","pt","ja","ko","de"]
     init(root: URL, translator: @escaping Translator) { self.root = root; self.translator = translator }
 
@@ -193,7 +194,8 @@ actor ContentTranslationCache {
             writesSinceAudit += 1
             auditedBytes += data.count
             auditedCount += 1
-            if writesSinceAudit >= 4096 || auditedBytes > maximumBytes || auditedCount > maximumEntries {
+            let snapshot = CacheCapacityPolicy.Snapshot(entries: auditedCount, bytes: auditedBytes, writesSinceAudit: writesSinceAudit)
+            if CacheCapacityPolicy.shouldAudit(snapshot: snapshot, limits: capacity, lastAudit: lastAudit, now: Date()) {
                 auditCapacity()
             }
         } catch { /* Display remains usable if the optional local cache cannot be written. */ }
@@ -209,12 +211,23 @@ actor ContentTranslationCache {
                   info.isRegularFile == true, info.isSymbolicLink != true else { continue }
             records.append((file, info.fileSize ?? 0, info.contentModificationDate ?? .distantPast))
         }
-        auditedCount = records.count; auditedBytes = records.reduce(0) { $0 + $1.1 }; writesSinceAudit = 0
-        guard auditedCount > maximumEntries || auditedBytes > maximumBytes else { return }
+        auditedCount = records.count; auditedBytes = records.reduce(0) { $0 + $1.1 }
+        writesSinceAudit = 0
+        lastAudit = Date()
+        // 清理到上限的 trimFraction 处，留出头寸，避免删一个涨一个的临界抖动。
+        guard CacheCapacityPolicy.needsTrim(entries: auditedCount, bytes: auditedBytes, limits: capacity) else { return }
+        let targets = CacheCapacityPolicy.trimTargets(limits: capacity)
+        // 连续删除失败（例如文件被占用或被策略保护）时提前放弃，避免反复扫盘。
+        var failures = 0
         for record in records.sorted(by: { $0.2 < $1.2 }) {
-            guard auditedCount > maximumEntries || auditedBytes > maximumBytes else { break }
-            do { try fm.removeItem(at: record.0); auditedCount -= 1; auditedBytes -= record.1 }
-            catch { }
+            guard auditedCount > targets.entries || auditedBytes > targets.bytes else { break }
+            do {
+                try fm.removeItem(at: record.0)
+                auditedCount -= 1; auditedBytes -= record.1
+            } catch {
+                failures += 1
+                if failures >= 32 { break }
+            }
         }
     }
 

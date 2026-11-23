@@ -28,6 +28,11 @@ import Foundation
             try googleOAuthChecks()
             return
         }
+        if CommandLine.arguments.contains("--cache-policy-only") {
+            try cacheCapacityPolicyChecks()
+            return
+        }
+        try cacheCapacityPolicyChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
