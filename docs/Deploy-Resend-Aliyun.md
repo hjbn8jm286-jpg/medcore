@@ -50,22 +50,34 @@
 # 目录（按你的实际路径调整）
 cd /srv/medcore && git clone <仓库> . && cd Server/deploy
 
-# 两个 secret 文件（不要提交、不要贴到对话）
+# 三个 secret 文件（不要提交、不要贴到对话）
 mkdir -p secrets
-openssl rand -hex 32 > secrets/auth_secret     # 32+ 字节强随机，且必须跨重启保持稳定
-printf '%s' 're_你的APIKey' > secrets/smtp_password
-chmod 600 secrets/auth_secret secrets/smtp_password
+openssl rand -hex 32 > secrets/auth_secret          # 32+ 字节强随机，且必须跨重启保持稳定
+printf '%s' 're_你的ResendKey' > secrets/resend_api_key
+printf '%s' '你的DirectMail密码' > secrets/aliyun_dm_password
+chmod 600 secrets/auth_secret secrets/resend_api_key secrets/aliyun_dm_password
 
 # 容器以 UID 10001 运行，secret 需对其可读
-chown 10001:10001 secrets/auth_secret secrets/smtp_password
+chown 10001:10001 secrets/auth_secret secrets/resend_api_key secrets/aliyun_dm_password
 
 # 非敏感配置
 cp production.env.resend production.env
 # 编辑 production.env，把 ACME_EMAIL 改成真实运维邮箱
 ```
 
-> `MEDCORE_AUTH_SECRET` 轮换会让所有会话与同步游标失效；`smtp_password` 是 Resend API Key，
-> 泄露等同允许他人用你的域名发信，发现泄漏立刻在 Resend 撤销并重建。
+> `MEDCORE_AUTH_SECRET` 轮换会让所有会话与同步游标失效。两个发信密钥泄露都等同允许他人
+> 用你的域名发信，发现泄漏立刻在对应服务商后台撤销并重建。
+
+## 4.5 双通道启用顺序
+
+1. 两家分别完成域名验证（阿里云 DirectMail 控制台 + Resend 控制台各生成一套 DNS 记录）。
+2. `flask --app account mail-policy` 无 error（SPF 需同时包含两家的 include）。
+3. 分别做一次真实投递测试（默认 dry-run，必须加 `--send`）：
+   ```sh
+   flask --app account email-provider-verify aliyun 你的邮箱 --send
+   flask --app account email-provider-verify resend 你的邮箱 --send
+   ```
+4. 两家都登记成功后，正式发信才会放行（`EMAIL_REQUIRE_VERIFIED_PROVIDERS=1`）。
 
 ## 5. 起服务
 

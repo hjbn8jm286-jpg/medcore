@@ -23,7 +23,10 @@ app.config["MAX_CONTENT_LENGTH"] = 16384
 if os.getenv("MEDCORE_BEHIND_PROXY") == "1":
     from werkzeug.middleware.proxy_fix import ProxyFix
     app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
-from smtp_delivery import setting, send_code
+from smtp_delivery import setting
+from email_delivery import (EmailDeliveryError, OutgoingEmail, ProviderError,
+                            build_email_service)
+from verification import VerificationService, VerifyOutcome
 secret = setting("MEDCORE_AUTH_SECRET").encode()
 if len(secret) < 32:
     raise RuntimeError("MEDCORE_AUTH_SECRET must contain at least 32 bytes")
@@ -60,6 +63,13 @@ with app.app_context():
     CREATE TABLE IF NOT EXISTS sessions(hashed TEXT PRIMARY KEY,account TEXT NOT NULL REFERENCES accounts(id),expires INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS limits(bucket TEXT PRIMARY KEY,n INTEGER NOT NULL,expires INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS apple_used(code TEXT PRIMARY KEY,expires INTEGER NOT NULL);
+    CREATE TABLE IF NOT EXISTS email_audit(id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER NOT NULL,
+        purpose TEXT NOT NULL, provider TEXT NOT NULL, attempt INTEGER NOT NULL, outcome TEXT NOT NULL,
+        error_kind TEXT NOT NULL DEFAULT '', latency_ms INTEGER NOT NULL DEFAULT 0, recipient TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS verification_audit(id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER NOT NULL,
+        purpose TEXT NOT NULL, outcome TEXT NOT NULL, recipient TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS email_provider_verification(provider TEXT PRIMARY KEY,
+        verified_at INTEGER NOT NULL, recipient TEXT NOT NULL);
     """)
 
 
@@ -106,8 +116,55 @@ def limit(scope, maximum, seconds):
         abort(429)
 
 
+def verification_service():
+    """登录、注册、找回密码共用同一个验证码服务。"""
+    return VerificationService(
+        connection=db,
+        digest=digest,
+        audit=lambda purpose, outcome, recipient: db().execute(
+            "INSERT INTO verification_audit(ts,purpose,outcome,recipient) VALUES(?,?,?,?)",
+            (int(time.time()), purpose, outcome, recipient)),
+        recipient_hash=lambda value: digest("audit:" + value),
+    )
+
+
+def verified_providers():
+    return {row[0] for row in db().execute("SELECT provider FROM email_provider_verification")}
+
+
+def record_email_audit(row):
+    """审计只落用途/通道/结果/耗时/收件人哈希，绝不落验证码或密钥。"""
+    db().execute(
+        "INSERT INTO email_audit(ts,purpose,provider,attempt,outcome,error_kind,latency_ms,recipient)"
+        " VALUES(?,?,?,?,?,?,?,?)",
+        (int(time.time()), row.purpose, row.provider, row.attempt, row.outcome,
+         row.error_kind, row.latency_ms, row.recipient))
+
+
+def email_service():
+    return build_email_service(
+        audit=record_email_audit,
+        recipient_hash=lambda value: digest("mail:" + value),
+        verified=verified_providers(),
+    )
+
+
+def deliver(address, code, purpose):
+    label = "密码重置" if purpose == "reset" else "登录"
+    email_service().send(OutgoingEmail(
+        to=address,
+        subject=f"MedCore {label}验证码",
+        text=f"本次{label}验证码为 {code}，十分钟内有效。非本人操作请忽略。",
+        purpose=purpose,
+    ))
+
+
 def send_mail(address, code, **options):
-    send_code(address, code, **options)
+    deliver(address, code, options.get("purpose") or ("reset" if options.get("reset") else "login"))
+
+
+def send_code(address, code, **options):
+    send_mail(address, code, **options)
 
 
 @app.post("/v1/auth/email/code/request")
@@ -124,23 +181,24 @@ def issue_code(reset):
     address = mailbox()
     limit("mail-ip:"+str(request.remote_addr), 20, 3600)
     limit("mail:"+address, 1, 60)
-    code = f"{secrets.randbelow(1000000):06d}"
     if reset and not db().execute("SELECT 1 FROM accounts WHERE email=?", (address,)).fetchone():
         return "", 204
-    identity = ("reset:" if reset else "") + address
-    hashed = digest(identity+"\0"+code)
-    db().execute("INSERT OR REPLACE INTO challenges VALUES(?,?,?,5)", (identity, hashed, int(time.time())+600))
+    purpose = "reset" if reset else "login"
+    # 验证码只生成一次：后续无论切换多少条发信通道都不会重新生成。
+    code = verification_service().issue(address, purpose)
     # 仅联测环境：不投递邮件，直接把验证码回显给调用方。
     # 生产部署绝不设置 MEDCORE_TEST_LOGIN，锁死外部不可用。
     if os.environ.get("MEDCORE_TEST_LOGIN") == "1":
         return jsonify(email=address, testCode=code), 200
     try:
+        # 保留 reset 走 send_code 的既有分工，测试与监控依赖这个区分。
         if reset:
-            send_code(address, code, reset=True)
+            send_code(address, code, reset=True, purpose=purpose)
         else:
-            send_mail(address, code)
-    except (OSError, smtplib.SMTPException, KeyError, ValueError):
-        db().execute("DELETE FROM challenges WHERE email=? AND hashed=?", (identity, hashed))
+            send_mail(address, code, purpose=purpose)
+    except (EmailDeliveryError, ProviderError, OSError, smtplib.SMTPException, KeyError, ValueError):
+        # 所有通道都失败：丢弃本次验证码，让用户可以重新申请（与旧行为一致）。
+        verification_service().discard(address, purpose)
         abort(503)
     return "", 204
 
@@ -197,12 +255,10 @@ def verify_code(reset):
     if password is not None and (not isinstance(password, str) or not 8 <= len(password) <= 256):
         abort(400)
     limit("code-ip:"+str(request.remote_addr), 50, 600)
-    identity = ("reset:" if reset else "") + address
+    purpose = "reset" if reset else "login"
     with transaction():
-        row = db().execute("SELECT * FROM challenges WHERE email=? AND remaining>0 AND expires>?", (identity,time.time())).fetchone()
-        success = row and hmac.compare_digest(row["hashed"],digest(identity+"\0"+code))
-        if success:
-            db().execute("DELETE FROM challenges WHERE email=?", (identity,))
+        outcome = verification_service().verify(address, purpose, code)
+        if outcome is VerifyOutcome.OK:
             existing = db().execute("SELECT id,password FROM accounts WHERE email=?", (address,)).fetchone()
             if reset and not existing:
                 abort(401)
@@ -216,8 +272,6 @@ def verify_code(reset):
                 db().execute("DELETE FROM challenges WHERE email=?", (address,))
                 return "", 204
             return session(db().execute("SELECT id FROM accounts WHERE email=?", (address,)).fetchone()[0])
-        if row:
-            db().execute("UPDATE challenges SET remaining=remaining-1 WHERE email=?", (identity,))
     abort(401)
 
 
@@ -424,6 +478,8 @@ register_community(app, db, transaction, digest, limit)
 
 from announcements import register as register_announcements
 register_announcements(app, db, transaction, digest, limit)
+from mail_admin import register as register_mail_admin
+register_mail_admin(app, db, transaction, digest, limit)
 
 from private_sync import register as register_private_sync
 register_private_sync(app, db, transaction, digest, limit)

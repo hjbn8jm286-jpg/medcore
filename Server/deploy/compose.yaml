@@ -9,8 +9,9 @@ services:
       MEDCORE_AUTH_DB: /data/accounts.sqlite
       MEDCORE_BEHIND_PROXY: "1"
       MEDCORE_AUTH_SECRET_FILE: /run/secrets/auth_secret
-      SMTP_PASSWORD_FILE: /run/secrets/smtp_password
-    secrets: [auth_secret, smtp_password]
+      ALIYUN_DM_PASSWORD_FILE: /run/secrets/aliyun_dm_password
+      RESEND_API_KEY_FILE: /run/secrets/resend_api_key
+    secrets: [auth_secret, aliyun_dm_password, resend_api_key]
     volumes: [private_data:/data]
     read_only: true
     tmpfs: [/tmp]
@@ -44,8 +45,10 @@ services:
 secrets:
   auth_secret:
     file: ./secrets/auth_secret
-  smtp_password:
-    file: ./secrets/smtp_password
+  aliyun_dm_password:
+    file: ./secrets/aliyun_dm_password
+  resend_api_key:
+    file: ./secrets/resend_api_key
 volumes:
   private_data:
   caddy_data:

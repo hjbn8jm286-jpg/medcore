@@ -29,11 +29,31 @@ def validate():
     check('MEDCORE_DOMAIN', lambda s: bool(re.fullmatch(r'(?=.{1,253}$)(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}', s)) and not s.lower().endswith(('.invalid','.example','.test','.local','.localhost','.internal','.onion','.lan','.home','.corp','.arpa','.example.com','.example.net','.example.org')) and s.lower() not in ('example.com','example.net','example.org','localhost'),
           'Set a real public MEDCORE_DOMAIN; point DNS to the production server.')
     check('ACME_EMAIL',valid_mailbox,'Set a valid ACME_EMAIL contact; value not printed.')
-    check('SMTP_FROM',valid_mailbox,'Set a valid verified SMTP_FROM sender; value not printed.')
-    for key in ('SMTP_HOST', 'SMTP_FROM', 'SMTP_USER', 'SMTP_PASSWORD'):
-        check(key, lambda s: not any(x in s for x in ('REPLACE', 'example.com', 'example.invalid', '<', '>')), 'Configure '+key+' (value not printed).')
-    check('SMTP_SECURITY', lambda s: s in ('ssl','starttls'), 'SMTP_SECURITY must be ssl or starttls.')
-    check('SMTP_PORT', lambda s: s.isascii() and s.isdigit() and 1 <= int(s) <= 65535, 'SMTP_PORT must be 1–65535.')
+    # 双通道（EMAIL_PROVIDERS）优先；未设置时保留旧的单 SMTP 校验以便平滑过渡。
+    providers = [item.strip().lower() for item in os.getenv('EMAIL_PROVIDERS', '').split(',') if item.strip()]
+    placeholder = lambda s: not any(x in s for x in ('REPLACE', 'example.com', 'example.invalid', '<', '>'))
+    if providers:
+        for name in providers:
+            if name == 'aliyun':
+                check('ALIYUN_DM_SMTP_HOST', placeholder, 'Configure ALIYUN_DM_SMTP_HOST.')
+                check('ALIYUN_DM_USER', placeholder, 'Configure ALIYUN_DM_USER.')
+                check('ALIYUN_DM_FROM', valid_mailbox, 'Set a valid ALIYUN_DM_FROM sender.')
+                check('ALIYUN_DM_PASSWORD', lambda s: len(s) >= 8, 'Provide ALIYUN_DM_PASSWORD or its _FILE secret.')
+                check('ALIYUN_DM_SMTP_SECURITY', lambda s: s in ('ssl', 'starttls'), 'ALIYUN_DM_SMTP_SECURITY must be ssl or starttls.')
+                check('ALIYUN_DM_SMTP_PORT', lambda s: s.isascii() and s.isdigit() and 1 <= int(s) <= 65535, 'ALIYUN_DM_SMTP_PORT must be 1–65535.')
+            elif name == 'resend':
+                check('RESEND_API_KEY', lambda s: len(s) >= 12, 'Provide RESEND_API_KEY or its _FILE secret.')
+                check('RESEND_FROM', valid_mailbox, 'Set a valid RESEND_FROM sender.')
+            else:
+                errors.append('Unknown email provider: ' + name)
+        check('EMAIL_REQUIRE_VERIFIED_PROVIDERS', lambda s: s in ('0', '1'), 'EMAIL_REQUIRE_VERIFIED_PROVIDERS must be 0 or 1.')
+        check('EMAIL_PROVIDER_PER_MINUTE', lambda s: s.isascii() and s.isdigit() and int(s) >= 1, 'EMAIL_PROVIDER_PER_MINUTE must be a positive integer.')
+    else:
+        check('SMTP_FROM',valid_mailbox,'Set a valid verified SMTP_FROM sender; value not printed.')
+        for key in ('SMTP_HOST', 'SMTP_FROM', 'SMTP_USER', 'SMTP_PASSWORD'):
+            check(key, placeholder, 'Configure '+key+' (value not printed).')
+        check('SMTP_SECURITY', lambda s: s in ('ssl','starttls'), 'SMTP_SECURITY must be ssl or starttls.')
+        check('SMTP_PORT', lambda s: s.isascii() and s.isdigit() and 1 <= int(s) <= 65535, 'SMTP_PORT must be 1–65535.')
     check('MEDCORE_AUTH_DB', lambda s: s.startswith('/data/') and '..' not in Path(s).parts, 'MEDCORE_AUTH_DB must be inside the persistent /data volume.')
     google_client = os.getenv("MEDCORE_GOOGLE_DESKTOP_CLIENT_ID", "")
     if google_client:

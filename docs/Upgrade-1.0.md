@@ -152,8 +152,12 @@
     除 ACME 邮箱占位符外全部通过。
   - [x] 部署手册 `docs/Deploy-Resend-Aliyun.md`：Resend 域名验证 → 阿里云 DNS（DKIM/SPF/DMARC）→
     服务器 secrets（UID 10001 可读）→ compose 起服务 → 健康检查/证书/发信验证 → 客户端接线与排查。
-  - [ ] 仍缺：服务器 SSH 目标、ACME 通知邮箱确认、Resend API Key（放服务器 secret）、
-    Resend 控制台生成的三条 DNS 记录值（需在阿里云逐条添加）。
+  - [x] **双通道邮件架构**（2026-11-23）：阿里云 DirectMail 国内优先 + Resend 海外/兜底，
+    统一 Provider 接口（SMTP / HTTP API 适配器）、通道内重试与跨通道切换、
+    切换不重新生成验证码、Provider 级限流、SPF/DKIM/DMARC 检查、审计与「未验证不发信」守卫。
+    详见 `docs/Email-Architecture.md`；服务端测试 77 个全过（原 62 + 新增 15）。
+  - [ ] 仍缺：服务器 SSH 目标、ACME 通知邮箱确认、两家发信密钥（放服务器 secret）、
+    两家服务商各自生成的 DNS 记录值（需在阿里云逐条添加）。
 - [x] **C5 真实端到端联测**（2026-11-23 通过）
   - 服务端加测试通道：`MEDCORE_TEST_LOGIN=1` 时验证码直接回显、不投递邮件（生产不设此变量即无差别）；
   - 客户端加 `TransportPolicy`：生产仅 HTTPS；`MEDCORE_SYNC_ALLOW_INSECURE_LOOPBACK=1` **且**目标为回环地址
