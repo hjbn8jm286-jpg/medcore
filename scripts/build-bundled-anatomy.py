@@ -59,6 +59,11 @@ def main():
     max_id = db.execute("SELECT COALESCE(MAX(id),0) FROM questions").fetchone()[0]
     for q in questions:
         kind = q["kind"]
+        # 主观题：把「解析：」从参考答案里拆出来，答案待定时用 -1（与公共库既有约定一致）
+        if kind not in ("单选", "多选", "判断") and isinstance(q.get("answerText"), str) and "解析：" in q["answerText"]:
+            head, tail = q["answerText"].split("解析：", 1)
+            q["answerText"] = head.strip()
+            if not q.get("explanation"): q["explanation"] = tail.strip()
         options = q.get("options") or []
         if kind == "单选":
             idx = [q["answer"]]
@@ -66,13 +71,15 @@ def main():
             idx = q["answerIndices"]
         else:
             idx = []
+        # 主观题沿用公共库约定：answer=-1 表示答案待定，参考答案放在 payload.answerText
+        stored_answer = idx[0] if idx else -1
         h = stem_hash(kind, q["prompt"], options)
         if h in existing:
             skipped += 1
             continue
         payload = {
             "textbook": "人体解剖学", "prompt": q["prompt"], "options": options,
-            "answer": idx[0] if idx else 0, "answerIndices": idx,
+            "answer": stored_answer, "answerIndices": idx,
             "explanation": q["explanation"], "kind": kind,
             "chapter": q["chapter"], "knowledge": q["knowledge"],
             "difficulty": 3, "catalogEditionID": "9787524700302",
@@ -82,7 +89,7 @@ def main():
         max_id += 1
         db.execute("INSERT INTO questions VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
                    (max_id, "人体解剖学", q["prompt"], json.dumps(options, ensure_ascii=False),
-                    idx[0] if idx else 0, q["explanation"], q["chapter"], q["knowledge"],
+                    stored_answer, q["explanation"], q["chapter"], q["knowledge"],
                     kind, 3, h, json.dumps(payload, ensure_ascii=False)))
         existing.add(h); added += 1
     db.commit()

@@ -345,11 +345,15 @@ struct StudyView: View {
                 } else {
                     do {
                         try await value.installBundledAnatomyPractice()
-                        // IntelliLevel：为尚未分级的公共题补算（人工与已校准记录不覆盖）
-                        _ = try await value.populateQuestionLevels()
                     }
                     catch { self.error = error.localizedDescription }
                 }
+                // 无论走哪条迁移分支，都要补装内置公共包并为缺记录的题目补算难度。
+                // installBundledAnatomyPractice 依据 migration_log 幂等，重复调用只做版本检查。
+                do {
+                    try await value.installBundledAnatomyPractice()
+                    _ = try await value.populateQuestionLevels()
+                } catch { self.error = error.localizedDescription }
                 store = value; installedBooks = try await value.installedResources(); books = try await value.textbooks(); book = books.first ?? ""
                 if let initialWorkspace { workspace = initialWorkspace }
                 openNotificationPage()
