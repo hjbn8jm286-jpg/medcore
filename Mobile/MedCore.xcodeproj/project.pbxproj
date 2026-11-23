@@ -125,6 +125,8 @@
 		<dict>
 			<key>buildSettings</key>
 			<dict>
+				<key>EXCLUDED_ARCHS[sdk=iphonesimulator*]</key>
+				<string>x86_64</string>
 				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
 				<string>17.0</string>
 				<key>SDKROOT</key>
@@ -141,6 +143,8 @@
 		<dict>
 			<key>buildSettings</key>
 			<dict>
+				<key>EXCLUDED_ARCHS[sdk=iphonesimulator*]</key>
+				<string>x86_64</string>
 				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
 				<string>17.0</string>
 				<key>SDKROOT</key>
@@ -223,6 +227,8 @@
 				<string>1</string>
 				<key>DEVELOPMENT_TEAM</key>
 				<string>3P3Y8A46T6</string>
+				<key>EXCLUDED_ARCHS[sdk=iphonesimulator*]</key>
+				<string>x86_64</string>
 				<key>GENERATE_INFOPLIST_FILE</key>
 				<string>YES</string>
 				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
@@ -257,6 +263,8 @@
 				<string>1</string>
 				<key>DEVELOPMENT_TEAM</key>
 				<string>3P3Y8A46T6</string>
+				<key>EXCLUDED_ARCHS[sdk=iphonesimulator*]</key>
+				<string>x86_64</string>
 				<key>GENERATE_INFOPLIST_FILE</key>
 				<string>YES</string>
 				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
@@ -524,6 +532,8 @@
 		<dict>
 			<key>buildSettings</key>
 			<dict>
+				<key>EXCLUDED_ARCHS[sdk=iphonesimulator*]</key>
+				<string>x86_64</string>
 				<key>GENERATE_INFOPLIST_FILE</key>
 				<string>YES</string>
 				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
@@ -546,6 +556,8 @@
 		<dict>
 			<key>buildSettings</key>
 			<dict>
+				<key>EXCLUDED_ARCHS[sdk=iphonesimulator*]</key>
+				<string>x86_64</string>
 				<key>GENERATE_INFOPLIST_FILE</key>
 				<string>YES</string>
 				<key>PRODUCT_BUNDLE_IDENTIFIER</key>

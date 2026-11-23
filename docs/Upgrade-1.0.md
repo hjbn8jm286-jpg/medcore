@@ -214,8 +214,17 @@
 **验收标准**：iPad 上完成一次完整练习 + 组卷 + 导出；与 macOS 共享同一套 Core，无 AppKit 依赖。
 
 - [ ] **E1 Core 去 UI 化审计**：`ContentTranslationCache` 这类设备缓存应下沉 `MedCoreCore`（A1 已开始），列出剩余 AppKit 依赖。
-- [x] **E2 iOS 工程编译**（2026-11-23）：`xcodebuild -scheme MedCoreMobile -sdk iphonesimulator`
-  **BUILD SUCCEEDED**；targets：MedCoreMobile、MedCoreUITests；仅剩真机验证与交互适配。
+- [x] **E2 iOS 工程编译**（2026-11-23）：**BUILD SUCCEEDED**；targets：MedCoreMobile、MedCoreUITests。
+- [x] **E3 模拟器实跑 + UI 测试**（2026-11-23）
+  `xcodebuild test -scheme MedCoreMobile -destination 'platform=iOS Simulator,name=iPhone 18 Pro'`
+  跑通 `testSignedOutLoginMethods`：应用在模拟器启动，登录页渲染出邮箱/密码/Apple 登录/验证码四个入口，
+  按钮状态正确（19 秒）。
+  过程中发现并修掉一个工程级缺陷：`project.pbxproj` 没有排除 x86_64 模拟器切片，
+  导致 `MedCoreCore` 在 x86_64 上解析失败、测试直接 build 失败。已在六个构建配置加入
+  `EXCLUDED_ARCHS[sdk=iphonesimulator*] = x86_64`，修复后**不带任何命令行架构参数即可测试**。
+  iOS 端实现并非空壳：`MobileApp.swift` 已有登录、题库/私人云空间/账号三个 Tab、练习页与同步接线。
+- [ ] **E4 交互适配**：iPad 分栏、触控目标尺寸、文件导入、打印替代为 PDF 导出。
+- [ ] **E5 真机验证**：需要开发者证书与设备。
 - [ ] **E3 交互适配**：触控目标、分栏、文件导入、打印替代为 PDF 导出。
 
 ## F. 内容与题库工程
