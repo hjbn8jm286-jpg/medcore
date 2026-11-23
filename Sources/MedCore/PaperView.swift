@@ -119,8 +119,9 @@ struct PaperView: View {
             rules.name = rules.book + (mistakes ? "错题专项" : "模拟卷")
             rules.minutes = minutes; rules.counts = ["单选": count]
             reloadShelf()
-            if let interrupted = attempts.first(where: { !$0.recorded }), let paper = papers.first(where: { $0.id == interrupted.paperID }) {
-                draft = paper; attempt = interrupted
+            // 逐条向后找"未完成且试卷仍在"的记录：试卷被删的记录不得挡住后续恢复。
+            if let resumed = ExamResume.interrupted(attempts: attempts, papers: papers) {
+                draft = resumed.paper; attempt = resumed.attempt
             }
             ready = true
         }

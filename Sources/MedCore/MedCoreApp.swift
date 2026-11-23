@@ -152,6 +152,7 @@ struct MedCoreApp: App {
         if let output=CommandLine.arguments.first(where:{$0.hasPrefix("--export-interface-localizations=")}) {try InterfaceLanguage.export(to:URL(fileURLWithPath:String(output.dropFirst("--export-interface-localizations=".count))));return}
         if CommandLine.arguments.contains("--reader-real-layout-checks") { do { try await checkReaderRealLayout(allowBackgroundWindow: CommandLine.arguments.contains("--reader-background-preview")) } catch { print("READER_LAYOUT_FAILED",error); exit(2) }; return }
         if CommandLine.arguments.contains("--responsive-reader-checks") { try checkResponsiveReaderLayout(); try checkReaderPageMetrics(); try checkTextbookChapterNavigation(); return }
+        if CommandLine.arguments.contains("--exam-resume-checks") { try await checkExamResume(); return }
         if CommandLine.arguments.contains("--hidden-exam-timer-checks") { try await checkHiddenExamTimer(); return }
         if CommandLine.arguments.contains("--local-saved-paper-visibility-checks") { try await checkLocalSavedPaperVisibility(); return }
         if CommandLine.arguments.contains("--inline-exam-persistence-checks") { try await checkInlineExamPersistence(); try checkHiddenExamKeys(); return }
