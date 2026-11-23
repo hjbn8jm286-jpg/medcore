@@ -38,6 +38,14 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--fts-scale-only") {
+            try await searchIndexScaleChecks()
+            return
+        }
+        if CommandLine.arguments.contains("--fts-only") {
+            try await searchIndexIntegrationChecks()
+            return
+        }
         if CommandLine.arguments.contains("--prewarm-only") {
             try await vectorPrewarmChecks()
             return
@@ -71,6 +79,7 @@ import Foundation
         try searchIndexChecks()
         try questionVectorStoreChecks()
         try await vectorPrewarmChecks()
+        try await searchIndexIntegrationChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()

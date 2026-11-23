@@ -66,12 +66,22 @@ public enum MedicalSearch {
     /// - Parameter includeSemantic: 是否在 SQL 里加入逐行 `semantic_*` 分支。
     ///   该分支对未命中的每一行都要求值，实测 2 万题罕见词查询 230 秒；
     ///   大库检索应传 false，改由调用方在候选集上用向量重排（见 `Store.browse`）。
-    static func predicate(_ query: String, context: String, field: String, first: Int, visibility: String, includeSemantic: Bool = true) -> (String, [String]) {
+    static func predicate(_ query: String, context: String, field: String, first: Int, visibility: String,
+                          includeSemantic: Bool = true, index: String? = nil) -> (String, [String]) {
         var values: [String] = []
+        // 有全文索引时，满足 trigram 长度的词改走 MATCH；不足 3 字的词仍用 instr。
+        func comparison(_ value: String) -> String {
+            if let index, let expression = SearchIndex.matchExpression(keywordGroups: [[value]]) {
+                values.append(expression)
+                return "q.id IN (SELECT rowid FROM \(index) WHERE \(index) MATCH ?\(first + values.count - 1))"
+            }
+            values.append(value)
+            return "instr(\(field),?\(first + values.count - 1))>0"
+        }
         let input = query.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         if input.count >= 2, (input.first == "\"" && input.last == "\"") || (input.first == "“" && input.last == "”") {
             let phrase = String(input.dropFirst().dropLast())
-            return phrase.isEmpty ? ("0", []) : ("instr(\(field),?\(first))>0", [phrase])
+            return phrase.isEmpty ? ("0", []) : (comparison(phrase), values)
         }
         guard !input.isEmpty else { return ("1", []) }
         let tokenizer = NLTokenizer(unit: .word)
@@ -105,18 +115,15 @@ public enum MedicalSearch {
             let expanded = exact.isEmpty && latin ? Array(matches.prefix(5)) : exact
             var seen = Set<String>()
             let options = ([word] + expanded.flatMap(\.names)).filter { seen.insert($0).inserted }
-            return "(" + options.map { value in
-                values.append(value)
-                return "instr(\(field),?\(first + values.count - 1))>0"
-            }.joined(separator: " OR ") + ")"
+            return "(" + options.map { comparison($0) }.joined(separator: " OR ") + ")"
         }
         let segmented = clauses.joined(separator: " AND ")
         if input.count < 4 && words.count == 1 && words[0] == input { return (segmented, values) }
-        values.append(input)
+        let fullCondition = comparison(input)
         let param = "?"+String(first + values.count - 1)
         if !includeSemantic {
-            return ("(instr(\(field),\(param))>0 OR (\(segmented)))", values)
+            return ("((\(fullCondition)) OR (\(segmented)))", values)
         }
-        return ("(instr(\(field),\(param))>0 OR (\(segmented)) OR semantic_\(visibility)(\(param),\(field)))", values)
+        return ("((\(fullCondition)) OR (\(segmented)) OR semantic_\(visibility)(\(param),\(field)))", values)
     }
 }

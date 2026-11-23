@@ -49,6 +49,10 @@ public actor Store {
     var activeMedicallyReviewed = false
     /// 语义向量的侧库（B）。按模型修订号隔离，模型不可用时为 nil。
     private var vectorIndex: QuestionVectorStore?
+    /// 全文索引表名；nil 表示当前包索引未就绪，检索回落 instr。
+    var searchIndexTableName: String?
+    /// 后台建索引任务（同一时刻只允许一个）。
+    var indexBuildTask: Task<Void, Never>?
     public init(directory: URL? = nil) throws {
         let folder = try directory ?? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true).appendingPathComponent(MedCoreRuntimeProfile.applicationSupportName)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
@@ -166,6 +170,10 @@ public actor Store {
         let path = (folder.appendingPathComponent(filename).absoluteString + "?mode=ro").replacingOccurrences(of: "'", with: "''")
         try Self.execute(db, "ATTACH DATABASE '\(path)' AS publicbank")
         activeBook = textbook
+        // 换包后索引可能失效：刷新就绪标记；未就绪时后台补齐，检索先回落 instr。
+        if let status = try? searchIndexStatus(), !status.ready {
+            scheduleSearchIndexBuild()
+        }
     }
 
     private static func execute(_ db: OpaquePointer?, _ sql: String) throws {
@@ -220,7 +228,8 @@ public actor Store {
         let facets = isPrivate ? "coalesce(json_extract(q.payload,'$.chapter'),'')||' '||\(Self.privateTopicNames)||' '||coalesce(json_extract(q.payload,'$.kind'),'')" : "q.chapter||' '||\(tag)||' '||q.kind"
         // 逐行 semantic_* 在大库上是灾难（2 万题 230 秒），SQL 只做字面召回，
         // 语义改为在候选集上重排（见 browse）。
-        let searchPlan = MedicalSearch.predicate(search, context: textbook, field: "lower(q.prompt||' '||q.explanation||' '||" + facets + ")", first: 7, visibility: isPrivate ? "personal" : "published", includeSemantic: false)
+        let indexTable = isPrivate ? nil : usableSearchIndex
+        let searchPlan = MedicalSearch.predicate(search, context: textbook, field: "lower(q.prompt||' '||q.explanation||' '||" + facets + ")", first: 7, visibility: isPrivate ? "personal" : "published", includeSemantic: false, index: indexTable)
         conditions += " AND " + searchPlan.0
         let chapterColumn = isPrivate ? "coalesce(json_extract(q.payload,'$.chapter'),'')" : "review_value(q.stem_hash,2,q.chapter)"
         let difficultyColumn = isPrivate ? "coalesce(json_extract(q.payload,'$.difficulty'),1)" : "review_value(q.stem_hash,0,q.difficulty)"
@@ -235,7 +244,11 @@ public actor Store {
         case .identities:
             let columns = isPrivate || (installed && activePackageSchema >= 2) ? "q.stem_hash,NULL,NULL" : "NULL,q.prompt,q.options"
             sql = "SELECT \(kindColumn),\(columns) FROM \(table) q WHERE \(conditions)"
-        case .questions: sql = MedicalSearch.ordered(base,cursor:"?2",emptyCursor:"0",id:"q.id",terms:searchPlan.1,first:7,fields:[(chapterColumn,10),(keywords,7),("q.prompt",5),("q.explanation",2)],bonus:bonus)
+        case .questions:
+            // 走全文索引时不再用 instr 打分（参数已被换成 MATCH 表达式，无法复用），
+            // 排序交给 browse 的语义重排。
+            let rankingTerms = indexTable == nil ? searchPlan.1 : []
+            sql = MedicalSearch.ordered(base,cursor:"?2",emptyCursor:"0",id:"q.id",terms:rankingTerms,first:7,fields:[(chapterColumn,10),(keywords,7),("q.prompt",5),("q.explanation",2)],bonus:bonus)
         }
         var s: OpaquePointer?
         guard sqlite3_prepare_v2(db, sql, -1, &s, nil) == SQLITE_OK else { throw CocoaError(.fileReadCorruptFile) }
