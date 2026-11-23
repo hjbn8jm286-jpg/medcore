@@ -71,12 +71,12 @@ sh scripts/check-site-artifacts.sh   # 缺文件或摘要不符会以非 0 退�
 ## 4. 发布前自检
 
 ```sh
-swift build --scratch-path /private/tmp/medcore-upgrade -c debug
-/private/tmp/medcore-upgrade/debug/MedCoreChecks --offline-regression     # 52 组
-/private/tmp/medcore-upgrade/debug/MedCore <各项应用内检查>              # 见 docs/Upgrade-1.0.md
-cd Server && ../venv/bin/python -m unittest discover -p "test_*.py"        # 62 个
-sh scripts/e2e-sync.sh                                                    # 端到端同步
+sh scripts/verify-all.sh --full     # 构建 + macOS 自检 + 服务端 + 端到端同步 + 站点产物 + iOS
+sh scripts/verify-all.sh            # 同上但跳过 iOS（约 1 分钟）
 ```
+
+单跑某一项仍可用：`MedCoreChecks --offline-regression`、`Server` 下的 unittest、
+`scripts/e2e-sync.sh`、`scripts/check-site-artifacts.sh`。
 
 ## 5. 更新清单（D3）
 

@@ -5,13 +5,8 @@
 ## 一、发版（本机）
 
 ```sh
-export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
-
 # 1. 跑全量自检（任一失败就不要发）
-swift build --scratch-path /private/tmp/medcore-upgrade -c debug
-/private/tmp/medcore-upgrade/debug/MedCoreChecks --offline-regression
-cd Server && python -m unittest discover -p "test_*.py" && cd ..
-sh scripts/e2e-sync.sh
+sh scripts/verify-all.sh --full
 
 # 2. 构建 + 签名（+ 公证）
 sh scripts/release.sh 1.0.0 200
