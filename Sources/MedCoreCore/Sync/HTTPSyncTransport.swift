@@ -7,7 +7,8 @@ public struct HTTPSyncTransport:PrivateSyncTransport {
     private let bearerToken:Data?
     private let protocolVersion:Int
     public static func accepts(endpoint: URL) -> Bool {
-        endpoint.scheme?.lowercased() == "https" && endpoint.host?.isEmpty == false &&
+        // 生产只允许 HTTPS；本地联测可在 TransportPolicy 的显式门控下使用回环 http。
+        TransportPolicy.accepts(endpoint) && endpoint.host?.isEmpty == false &&
         endpoint.user == nil && endpoint.password == nil && endpoint.query == nil && endpoint.fragment == nil
     }
     public init(endpoint:URL,keys:KeychainStore,client:NetworkClient=NetworkClient(),bearerToken:Data?=nil,protocolVersion:Int=1)throws{

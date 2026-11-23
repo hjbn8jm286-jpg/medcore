@@ -54,11 +54,30 @@ mapping process and mapped file (non-platform) have different Team IDs
 - 编码字节分批上传、超大单条拒绝；
 - 知识点 keep-both 冲突、崩溃重放幂等。
 
+## 真实端到端联测（已通过）
+
+```sh
+sh scripts/e2e-sync.sh          # 默认 8791 端口
+sh scripts/e2e-sync.sh 8793     # 换端口
+```
+
+脚本会：起本地 Flask（临时密钥与库）→ 等就绪 → 跑 `MedCoreChecks --e2e-sync-only` → 清理进程。
+
+覆盖链路：登录（验证码→会话令牌）→ 设备登记 → 设备 A 推送 → 设备 B 拉取（内容与 revision 一致）
+→ 设备 B 用陈旧版本并发写（不得静默覆盖）→ 无效令牌被拒。
+
+两条为联测专设、生产不生效的开关：
+
+| 开关 | 作用 | 生产安全性 |
+|---|---|---|
+| `MEDCORE_TEST_LOGIN=1` | 验证码回显、跳过邮件 | 不设置即完全不生效 |
+| `MEDCORE_SYNC_ALLOW_INSECURE_LOOPBACK=1` | 允许回环地址走 http | 需同时满足"环境变量 + 回环地址"，公网地址仍强制 HTTPS |
+
 ## 距离发布还差什么
 
 | 缺口 | 性质 | 说明 |
 |---|---|---|
-| **真实端到端验证** | 工程 | 现在只有两端各自的测试，没有"真客户端 ↔ 真服务端"的联测。需要一条测试专用登录通道（验证码在测试模式下回显）才能自动化。 |
+| ~~真实端到端验证~~ **已通过** | — | `scripts/e2e-sync.sh` 覆盖登录→设备登记→推送→跨设备拉取→并发写→无效令牌。 |
 | **服务端部署** | 运维 | `Server/deploy/` 已有 Caddyfile、Dockerfile、compose（含 apple / private-library 两套）。需要域名、TLS、环境变量（`MEDCORE_AUTH_SECRET`、SMTP、Apple 私钥）。 |
 | **账号凭据** | 外部 | 邮件验证码需要 SMTP 服务；Apple 登录需要 App ID 与服务端私钥。 |
 | **协议文档同步** | 工程 | `docs/Private-Sync-API.md` 需与 v2 实现逐条对齐复核。 |

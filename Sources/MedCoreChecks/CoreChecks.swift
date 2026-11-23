@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--e2e-sync-only") {
+            try await e2eSyncChecks()
+            return
+        }
         if CommandLine.arguments.contains("--similar-only") {
             try await similarQuestionChecks()
             return

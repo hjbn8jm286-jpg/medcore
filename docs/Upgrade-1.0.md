@@ -147,8 +147,14 @@
   stale-ack、等时冲突、账号隔离、225 条离线编辑跨页上传、崩溃重放幂等。
 - [ ] **C4 凭据与部署**（外部依赖）：域名 + TLS + `MEDCORE_AUTH_SECRET`、SMTP、Apple 私钥、
   `Server/deploy/` 的 Caddy/Docker compose 落位。
-- [ ] **C5 真实端到端联测**：需要测试专用登录通道（测试模式回显验证码），
-  然后跑"真客户端 ↔ 本地服务端"的自动化联测。这是 C 阶段唯一还能在本机推进的工程项。
+- [x] **C5 真实端到端联测**（2026-11-23 通过）
+  - 服务端加测试通道：`MEDCORE_TEST_LOGIN=1` 时验证码直接回显、不投递邮件（生产不设此变量即无差别）；
+  - 客户端加 `TransportPolicy`：生产仅 HTTPS；`MEDCORE_SYNC_ALLOW_INSECURE_LOOPBACK=1` **且**目标为回环地址
+    时才放行 http，供本地联测用；
+  - `scripts/e2e-sync.sh`：起本地 Flask → 等就绪 → 跑 `MedCoreChecks --e2e-sync-only` → 清理。
+  - 实测链路：**登录（验证码→会话）→ 设备登记 → 推送 → 跨设备拉取（内容与 revision 一致）
+    → 并发写不静默覆盖 → 无效令牌被拒**，全部通过。
+  - 回归：服务端 62 个测试全过；客户端离线套件 51 组全绿。
 
 ## D. 发布与分发
 

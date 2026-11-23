@@ -130,6 +130,10 @@ def issue_code(reset):
     identity = ("reset:" if reset else "") + address
     hashed = digest(identity+"\0"+code)
     db().execute("INSERT OR REPLACE INTO challenges VALUES(?,?,?,5)", (identity, hashed, int(time.time())+600))
+    # 仅联测环境：不投递邮件，直接把验证码回显给调用方。
+    # 生产部署绝不设置 MEDCORE_TEST_LOGIN，锁死外部不可用。
+    if os.environ.get("MEDCORE_TEST_LOGIN") == "1":
+        return jsonify(email=address, testCode=code), 200
     try:
         if reset:
             send_code(address, code, reset=True)

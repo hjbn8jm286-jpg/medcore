@@ -17,7 +17,7 @@ public struct NetworkClient: Sendable {
     }
     public func data(for request: URLRequest, maximumBytes: Int = 10_000_000) async throws -> Data {
         guard maximumBytes > 0 else { throw NetworkError.invalidLimit }
-        guard request.url?.scheme?.lowercased() == "https" else { throw NetworkError.insecureURL }
+        guard TransportPolicy.accepts(request.url) else { throw NetworkError.insecureURL }
         await Connectivity.shared.waitForInitialPath()
         try Task.checkCancellation()
         try Connectivity.shared.requireOnline()
@@ -26,7 +26,7 @@ public struct NetworkClient: Sendable {
         let (bytes, response) = try await session.bytes(for: request, delegate: session.delegate as? URLSessionTaskDelegate)
         guard let response = response as? HTTPURLResponse else { throw NetworkError.invalidResponse }
         // Also reject a redirect that ends on plaintext transport.
-        guard response.url?.scheme?.lowercased() == "https" else { throw NetworkError.insecureURL }
+        guard TransportPolicy.accepts(response.url) else { throw NetworkError.insecureURL }
         guard (200..<300).contains(response.statusCode) else { throw NetworkError.status(response.statusCode) }
         guard response.expectedContentLength <= Int64(maximumBytes) else { throw NetworkError.responseTooLarge }
         var result = Data()
