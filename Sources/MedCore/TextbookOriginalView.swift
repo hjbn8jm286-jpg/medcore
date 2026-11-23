@@ -365,7 +365,7 @@ struct TextbookOriginalView: View {
                 }
                     .coordinateSpace(name: "original-pages")
                     .background(ReaderPanSurface(enabled: handTool))
-                    .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+                    .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { _, size in readerHeight = size.height; onViewportObservation?(size) } })
                     .onPreferenceChange(OriginalPageFrames.self) { frames in
                         // Reflow can temporarily expose the preceding page before
                         // the NSClipView resize notification arrives. Keep the

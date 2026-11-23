@@ -9,6 +9,16 @@ struct NoteActions: View {
     @Binding var text: String
     @State private var error: String?
     @State private var notice: String?
+    @State private var sharePicker: NSSharingServicePicker?
+
+    /// 在窗口中央弹出系统共享面板；菜单关闭后调用，锚点用内容视图即可。
+    private func presentSharePicker() {
+        let picker = NSSharingServicePicker(items: [document])
+        sharePicker = picker
+        guard let view = NSApp.keyWindow?.contentView else { return }
+        picker.show(relativeTo: NSRect(x: view.bounds.midX, y: view.bounds.midY, width: 1, height: 1),
+                    of: view, preferredEdge: .minY)
+    }
     private var document: String { [title, context, text].filter { !$0.isEmpty }.joined(separator: "\n\n") }
     private struct Target {
         let name: String
@@ -35,14 +45,13 @@ struct NoteActions: View {
             }
             Button("从笔记文件插入…") { Task { await insertFile() } }
             Divider()
-            let services = NSSharingService.sharingServices(forItems: [document])
             let notes = NSSharingService(named: .init("com.apple.Notes.SharingExtension"))
-            if let notes, notes.canPerform(withItems: [document]), !services.contains(where: { $0.title == notes.title }) {
+            if let notes, notes.canPerform(withItems: [document]) {
                 Button(notes.title) { notes.perform(withItems: [document]) }.disabled(text.isEmpty)
             }
-            ForEach(services, id: \.title) { service in
-                Button(service.title) { service.perform(withItems: [document]) }.disabled(text.isEmpty)
-            }
+            // sharingServices(forItems:) 在 macOS 13 起弃用；改用 NSSharingServicePicker，
+            // 由系统菜单列出全部可用目标，避免自己枚举已弃用的服务列表。
+            Button("共享到其他 App…") { presentSharePicker() }.disabled(text.isEmpty)
             ForEach(targets, id: \.name) { target in
                 if let app = target.app {
                     Button(target.name + (["Obsidian","Bear"].contains(target.name) ? " · 新建笔记" : " · 传送文件")) {
