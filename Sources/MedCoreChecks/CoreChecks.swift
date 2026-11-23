@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--resource-only") {
+            try await resourceStabilityChecks()
+            return
+        }
         if CommandLine.arguments.contains("--cache-policy-only") {
             try cacheCapacityPolicyChecks()
             try translationCacheLayoutChecks()
@@ -47,6 +51,7 @@ import Foundation
         try cacheCapacityPolicyChecks()
         try translationCacheLayoutChecks()
         try translationCacheStorageChecks()
+        try await resourceStabilityChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
