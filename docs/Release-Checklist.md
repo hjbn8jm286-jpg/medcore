@@ -59,7 +59,14 @@ sh scripts/build-download-site.sh 1.0.0 200 /private/tmp/MedCoreRelease/MedCore-
 `downloads.caddy`、更新 `website/releases.json` 版本历史。
 arm64 专用包会在页面显式提示 Intel 用户继续用旧版。
 
-部署时把整个 `Server/deploy/public-mac/` 同步到服务器的 `/srv/medcore-public`。
+**安装包不再提交进 git**（只留在构建机的 `Server/deploy/public-mac/downloads/`）。
+部署前先校验页面引用的包都在且摘要一致：
+
+```sh
+sh scripts/check-site-artifacts.sh   # 缺文件或摘要不符会以非 0 退出
+```
+
+然后把 `Server/deploy/public-mac/`（含 downloads/）同步到服务器 `/srv/medcore-public`。
 
 ## 4. 发布前自检
 

@@ -20,6 +20,14 @@
   可安全删除，约 23 MB。
 - `build/`（962 MB）与 `.build/` 已在 `.gitignore` 中，不会入库。
 
+## 安装包移出 git（2026-11-23 已执行）
+
+- `git rm --cached` 移除了 1.0.0 zip 与 0.2.93 tar.xz 的跟踪（文件仍留在构建机磁盘上）；
+- `.gitignore` 增加 `Server/deploy/public-mac/downloads/*`；
+- 新增 `scripts/check-site-artifacts.sh`：校验下载页引用的每个包都存在且与
+  `releases.json` 的 sha256 一致，缺失或摘要不符即非 0 退出（已实测能拦住缺失场景）。
+- 注意：历史里的旧 blob 不会因此消失，clone 体积不变；真正的瘦身需要重写历史。
+
 ## 已做的改动
 
 1. `.gitignore` 只忽略**未跟踪**的快照前缀（`quiz-localization-*`、`desktop-language*`、`desktop-*`），

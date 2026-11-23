@@ -10,4 +10,8 @@ build/
 # 审核证据，已被跟踪的文件不受 .gitignore 影响，需要保留。
 /Validation/quiz-localization-*/
 /Validation/desktop-language*/
-/Validation/desktop-*/
+/Validation/desktop-*
+
+# 安装包不进 git：由 scripts/release.sh 产出、部署时上传到服务器 /srv/medcore-public/downloads。
+# 仓库只保留下载页、白名单与 releases.json。
+/Server/deploy/public-mac/downloads/*
