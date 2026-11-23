@@ -34,7 +34,9 @@ def register(app, db, transaction, digest, limit):
         resolver = dns_resolver()
         if resolver is None:
             raise click.ClickException("缺少 DNS 解析依赖：请安装 requirements.txt 中的 dnspython")
-        issues = MailPolicy(resolver).check(domain, expected_providers=("aliyun", "resend"))
+        # 期望通道取自当前配置：只配了阿里云时，SPF 里没有 resend 不应报错。
+        providers = tuple(provider.name for provider in configured_providers())
+        issues = MailPolicy(resolver).check(domain, expected_providers=providers)
         for issue in issues:
             click.echo(f"[{issue.level}] {issue.code}: {issue.message}")
         if not issues:

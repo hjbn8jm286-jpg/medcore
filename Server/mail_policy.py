@@ -9,6 +9,7 @@ DNS 解析器通过参数注入，测试不需要真实网络。
 
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 
 
@@ -39,9 +40,9 @@ def dns_resolver():
 
 
 class MailPolicy:
-    def __init__(self, resolver, dkim_selectors=("resend", "aliyun", "default", "s1", "s2")):
+    def __init__(self, resolver, dkim_selectors=None):
         self._resolve = resolver
-        self._selectors = tuple(dkim_selectors)
+        self._selectors = tuple(dkim_selectors or _default_selectors())
 
     def check(self, domain: str, expected_providers: tuple[str, ...] = ()) -> list[PolicyIssue]:
         issues: list[PolicyIssue] = []
@@ -83,3 +84,12 @@ class MailPolicy:
     @staticmethod
     def blocking(issues) -> bool:
         return any(issue.level == "error" for issue in issues)
+
+
+def _default_selectors() -> tuple[str, ...]:
+    """DKIM 选择器：可用 DKIM_SELECTORS 覆盖；默认覆盖 Resend 与阿里云各区域的命名。"""
+    raw = os.getenv("DKIM_SELECTORS", "")
+    if raw.strip():
+        return tuple(item.strip() for item in raw.split(",") if item.strip())
+    return ("resend", "aliyun", "aliyun-cn-hangzhou", "aliyun-cn-shanghai",
+            "aliyun-cn-beijing", "aliyun-ap-southeast-1", "default", "s1", "s2")

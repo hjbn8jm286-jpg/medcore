@@ -1,5 +1,8 @@
 # 邮箱登录打通操作步骤
 
+> **状态：已打通（2026-11-23）**。阿里云单通道生效，实测：投递成功 → 通道登记为已验证
+> → 验证码登录返回 200 并创建账号。下文保留完整流程，供新增通道或迁移时参考。
+
 目标：让 `noreply@mail.getmedcore.com` 能真实发信，从而恢复**邮箱验证码登录**（新用户注册的唯一非 Apple 入口）。
 
 预计耗时：DNS 配置 30 分钟，等待生效 10 分钟–2 小时，服务器切换 10 分钟。
@@ -241,3 +244,32 @@ SELECT provider, purpose, outcome, created FROM email_audit ORDER BY created DES
 | DNS 记录 | 免费 |
 
 个人/小团队规模基本不会有实际支出。
+
+---
+
+## 十二、实际结果与经验（2026-11-23）
+
+| 项 | 结果 |
+|---|---|
+| 发信域名 | `mail.getmedcore.com`（子域，四条记录早已验证通过） |
+| 发信地址 | `noreply@mail.getmedcore.com`（触发邮件） |
+| 通道 | 阿里云单通道（Resend 暂未启用） |
+| 真实投递 | ✅ `aliyun 投递成功，已登记为已验证通道` |
+| 验证码登录 | ✅ `POST /v1/auth/email/code` → 200，返回 accessToken/userID |
+| 发信审计 | `email_audit`: aliyun / login / sent |
+
+### 踩过的三个坑
+
+1. **只允许已验证通道的开关默认开启**
+   `EMAIL_REQUIRE_VERIFIED_PROVIDERS` 默认 `1`，旧部署没设这个变量，升级到新代码后
+   所有通道被过滤掉，发信直接 503。首次部署新代码时必须显式设为 `0`，
+   完成真实投递后再改回 `1`。
+
+2. **改了控制台密码会让旧密码失效**
+   重置 SMTP 密码后，服务器上保存的旧密码立刻不可用（实测 535 `@ud010201`）。
+   改密码后必须同步更新 `/etc/medcore/secrets/`。
+
+3. **策略检查与配置不一致会误报**
+   `mail-policy` 原先硬编码期望通道 `("aliyun","resend")`、DKIM 选择器列表里没有
+   `aliyun-cn-hangzhou`，导致只配阿里云时误报 `spf-provider-missing` 与 `dkim-missing`。
+   已改为按 `EMAIL_PROVIDERS` 取期望通道，并支持 `DKIM_SELECTORS` 覆盖。

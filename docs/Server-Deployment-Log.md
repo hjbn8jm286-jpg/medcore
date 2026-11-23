@@ -108,7 +108,22 @@ docker compose ... exec -T api flask --app account mail-policy
 /opt/medcore/backups/accounts-20261123-134432.sqlite
 ```
 
-## 当前邮件配置
+## 当前邮件配置（2026-11-23 已启用）
+
+阿里云 DirectMail 单通道已启用并完成真实投递验证：
+
+```
+EMAIL_PROVIDERS=aliyun
+EMAIL_REQUIRE_VERIFIED_PROVIDERS=1
+SMTP_FROM=noreply@mail.getmedcore.com
+ALIYUN_DM_SMTP_HOST=smtpdm.aliyun.com  / PORT=465 / SECURITY=ssl
+ALIYUN_DM_USER=noreply@mail.getmedcore.com
+```
+
+密钥：`/etc/medcore/secrets/aliyun_dm_password`（10001:10001, 0400）。
+Resend 未启用，补上后设 `EMAIL_PROVIDERS=aliyun,resend` 即自动双通道。
+
+## 历史邮件配置
 
 沿用旧部署的**传统 SMTP**（`smtp_password` 密钥），双通道代码已上线但未启用
 （缺 Resend / 阿里云 DirectMail 密钥）。`mail-policy` 实测结果：

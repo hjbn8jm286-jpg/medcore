@@ -7,13 +7,16 @@
 """
 
 import json
+import os
 import threading
 import unittest
+from unittest.mock import patch
 from email.message import EmailMessage
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from email_delivery import (ErrorKind, EmailService, OutgoingEmail, ProviderError, ResendApiProvider,
                             SmtpProvider)
+from mail_policy import MailPolicy
 
 
 class RecordingServer:
@@ -233,3 +236,41 @@ class SmtpProviderTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MailPolicyAlignmentTests(unittest.TestCase):
+    """策略检查必须与"实际配置的通道/选择器"对齐，否则会误报。"""
+
+    class _Resolver:
+        def __init__(self, records):
+            self.records = records
+
+        def __call__(self, name, rtype):
+            return self.records.get((name, rtype), [])
+
+    def test_aliyun_only_spf_does_not_complain_about_resend(self):
+        resolver = self._Resolver({
+            ("mail.example.test", "TXT"): ["v=spf1 include:spf1.dm.aliyun.com -all"],
+            ("aliyun-cn-hangzhou._domainkey.mail.example.test", "TXT"): ["v=DKIM1; k=rsa; p=abc"],
+            ("_dmarc.mail.example.test", "TXT"): ["v=DMARC1; p=none"],
+        })
+        issues = MailPolicy(resolver).check("mail.example.test", expected_providers=("aliyun",))
+        codes = {issue.code for issue in issues}
+        self.assertNotIn("spf-provider-missing", codes)
+        self.assertNotIn("dkim-missing", codes)
+
+    def test_missing_provider_still_reported(self):
+        resolver = self._Resolver({
+            ("mail.example.test", "TXT"): ["v=spf1 include:spf1.dm.aliyun.com -all"],
+            ("aliyun-cn-hangzhou._domainkey.mail.example.test", "TXT"): ["v=DKIM1; k=rsa; p=abc"],
+        })
+        issues = MailPolicy(resolver).check("mail.example.test", expected_providers=("resend",))
+        self.assertIn("spf-provider-missing", {issue.code for issue in issues})
+
+    def test_selectors_can_be_overridden_by_env(self):
+        resolver = self._Resolver({
+            ("custom._domainkey.example.test", "TXT"): ["v=DKIM1; k=rsa; p=abc"],
+        })
+        with patch.dict(os.environ, {"DKIM_SELECTORS": "custom"}, clear=False):
+            issues = MailPolicy(resolver).check("example.test")
+        self.assertNotIn("dkim-missing", {issue.code for issue in issues})
