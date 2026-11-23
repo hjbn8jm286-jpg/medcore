@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--search-index-only") {
+            try searchIndexChecks()
+            return
+        }
         if CommandLine.arguments.contains("--resource-only") {
             try await resourceStabilityChecks()
             return
@@ -52,6 +56,7 @@ import Foundation
         try translationCacheLayoutChecks()
         try translationCacheStorageChecks()
         try await resourceStabilityChecks()
+        try searchIndexChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
