@@ -113,7 +113,16 @@
     试卷被删的记录跳过且不阻塞后续、超时判定与剩余时间。
   验证：新检查 PASS；既有 `--hidden-exam-timer-checks`、`--inline-exam-persistence-checks`、
   `--local-saved-paper-visibility-checks` 全部通过；核心套件 50 组全绿。
-- [ ] **B3 相似题识别与去重**：题干归一化（去标点/数字/空白）+ 精确哈希已建，相似检索未实现。
+- [x] **B3 相似题识别**（2026-11-23，核心已落地）
+  度量选型实测：标点/虚词改写，3-gram Jaccard 0.50、Dice 0.67、**归一化 Levenshtein 0.86**；
+  语序重排 Levenshtein 0.36 —— 区分度最好，故选它做精排，候选召回复用 trigram 全文索引。
+  - `SimilarQuestionFinder`：归一化（去空白/标点/数字、折叠全半角）、Levenshtein 相似度、候选 MATCH 表达式；
+  - `Store.findSimilarQuestions(prompt:limit:threshold:)`：索引召回 ≤400 候选 → 精排 → 阈值过滤；
+    索引未就绪返回空（不做全表扫描）。
+  - 默认阈值 0.82：能把「标点/虚词改写」判为重复，把「语序重排」排除在自动去重之外。
+  - 自检：合成包（含近重复题）实测 exact 1.00 / paraphrase 0.86 / reorder 0.36 / unrelated 0.00，
+    近重复排第一、无关题不召回、结果降序。51 组全绿。
+  - [ ] **B3b 界面接入**：投稿与导入预览处提示"已有相似题"，需人工确认后才允许提交。
 - [ ] **B4 难度/题型筛选 UI**：字段与复合索引已建，界面未接。
 - [ ] **B5 完整备份导入**：当前备份覆盖题库与答题，学习记录是否完整待定。
 

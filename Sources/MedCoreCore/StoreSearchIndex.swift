@@ -168,3 +168,48 @@ extension Store {
 
     private func escape(_ value: String) -> String { value.replacingOccurrences(of: "'", with: "''") }
 }
+
+extension Store {
+    public struct SimilarQuestionHit: Sendable {
+        public var reference: String
+        public var prompt: String
+        public var similarity: Double
+    }
+
+    /// 按题干查找相似题：全文索引召回候选，再用字符 3-gram 的 Jaccard 相似度精排。
+    ///
+    /// 索引未就绪时返回空数组（调用方应提示"索引构建中"），不做全表扫描——
+    /// 百万题库上的全表比对不可接受。
+    public func findSimilarQuestions(prompt: String, limit: Int = 5,
+                                     threshold: Double = SimilarQuestionFinder.defaultThreshold) throws -> [SimilarQuestionHit] {
+        guard limit > 0, let table = usableSearchIndex,
+              let expression = SimilarQuestionFinder.candidateExpression(prompt) else { return [] }
+        var statement: OpaquePointer?
+        guard sqlite3_prepare_v2(db, "SELECT rowid FROM \(table) WHERE \(table) MATCH ? LIMIT 400", -1, &statement, nil) == SQLITE_OK else {
+            throw StoreError.invalidInput
+        }
+        defer { sqlite3_finalize(statement) }
+        sqlite3_bind_text(statement, 1, expression, -1, unsafeBitCast(-1, to: sqlite3_destructor_type.self))
+        var ids: [Int64] = []
+        while sqlite3_step(statement) == SQLITE_ROW { ids.append(sqlite3_column_int64(statement, 0)) }
+        guard !ids.isEmpty else { return [] }
+
+        // 用题目原文字段比对，而不是索引里的拼接正文（正文含解析/章节会稀释相似度）。
+        let list = ids.map(String.init).joined(separator: ",")
+        var fetch: OpaquePointer?
+        guard sqlite3_prepare_v2(db, "SELECT id,prompt FROM publicbank.questions WHERE id IN (\(list))", -1, &fetch, nil) == SQLITE_OK else {
+            throw StoreError.invalidInput
+        }
+        defer { sqlite3_finalize(fetch) }
+        var hits: [SimilarQuestionHit] = []
+        while sqlite3_step(fetch) == SQLITE_ROW {
+            let identifier = sqlite3_column_int64(fetch, 0)
+            let text = String(cString: sqlite3_column_text(fetch, 1))
+            let score = SimilarQuestionFinder.similarity(prompt, text)
+            guard score >= threshold else { continue }
+            let reference = activeNamespace.map { "\($0):\(identifier)" } ?? QuestionIdentity.reference(package: activeBook ?? "", localID: identifier)
+            hits.append(SimilarQuestionHit(reference: reference, prompt: text, similarity: score))
+        }
+        return hits.sorted { $0.similarity > $1.similarity }.prefix(limit).map { $0 }
+    }
+}

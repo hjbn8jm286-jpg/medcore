@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--similar-only") {
+            try await similarQuestionChecks()
+            return
+        }
         if CommandLine.arguments.contains("--fts-scale-only") {
             try await searchIndexScaleChecks()
             return
@@ -80,6 +84,7 @@ import Foundation
         try questionVectorStoreChecks()
         try await vectorPrewarmChecks()
         try await searchIndexIntegrationChecks()
+        try await similarQuestionChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
