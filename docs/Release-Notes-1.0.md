@@ -61,6 +61,11 @@
 - 签名身份与旧版一致（TeamIdentifier `3P3Y8A46T6`），**Keychain 中已保存的 API Key 继续可用**。
 - 首次启动会把旧的内存缓存迁移到分桶目录（一次性，约数秒），期间 CPU 可能短暂升高。
 
+## 文档
+
+- 使用手册：`docs/User-Guide.md`（安装、五个工作区、组卷模考、导入导出、同步、备份、iOS 差异、常见问题）
+- 隐私说明：`docs/Privacy-Policy.md`
+
 ## 验证状态
 
 完整的验收证据、性能基线与待办外部输入见 `docs/Release-Readiness.md`。
