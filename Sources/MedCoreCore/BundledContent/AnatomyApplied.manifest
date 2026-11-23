@@ -4,9 +4,10 @@
   "chapterID": "0E64E27D-0EFA-4076-AC6B-0DF4F86E1C04",
   "catalogEditionID": "9787524700302",
   "title": "人体解剖学",
-  "chapterTitle": "标本与应用练习",
+  "chapterTitle": "神经系统",
   "schemaVersion": 2,
-  "contentVersion": 1,
-  "questionCount": 10,
-  "sha256": "fa75879961a82ddcbd06ce17504828d636a43f2c0c3db6cab3694de6650edd8c"
+  "contentVersion": 2,
+  "questionCount": 293,
+  "sha256": "2bf596bf39b4b63a2717ad3ab72e62e356caadc359d2d67cac9794ce2533463a",
+  "knowledgeCount": 0
 }

@@ -4,7 +4,7 @@ import CSQLite
 extension Store {
     /// Install this edition supplement once per library. A later manual removal is respected.
     public func installBundledAnatomyPractice() throws {
-        let marker = "bundled-anatomy-applied-v1"
+        let marker = "bundled-anatomy-applied-v2"
         var query: OpaquePointer?
         guard sqlite3_prepare_v2(db, "SELECT 1 FROM migration_log WHERE name=?", -1, &query, nil) == SQLITE_OK else {
             throw PackageError.invalidDatabase
@@ -27,7 +27,7 @@ extension Store {
         let signature = try Data(contentsOf: asset("sig"))
         let database = try asset("sqlite")
         // This key is pinned to the immutable bundled release only.
-        let publicKey = Data(base64Encoded: "ldMsP/gpbWS9EVM2mIVFairiwFhbLrKFhlIX9NWfZCQ=")!
+        let publicKey = Data(base64Encoded: "9Rx/O37N1KvPJw06jpZDRIGGhgdP2+DL9pOnpSv43zE=")!
         do {
             _ = try installPackage(database: database, manifest: bytes, signature: signature, trustedPublisherKey: publicKey)
         } catch PackageError.downgrade {
