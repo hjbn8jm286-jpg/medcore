@@ -38,6 +38,10 @@ import Foundation
             print("audit entries=\(result.entries) bytes=\(result.bytes) migrated=\(result.migrated) elapsed=\(elapsed)s")
             return
         }
+        if CommandLine.arguments.contains("--diagnostics-only") {
+            try await diagnosticsChecks()
+            return
+        }
         if CommandLine.arguments.contains("--app-update-only") {
             try appUpdateChecks()
             return
@@ -94,6 +98,7 @@ import Foundation
         try await searchIndexIntegrationChecks()
         try await similarQuestionChecks()
         try appUpdateChecks()
+        try await diagnosticsChecks()
         try googleOAuthChecks()
         try await answerValidationChecks()
         try await materialQuizChecks()
