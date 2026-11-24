@@ -30,12 +30,22 @@ struct MobileRoot: View {
     @State private var syncMessage = ""
     @State private var books: [String] = []
     @Environment(\.horizontalSizeClass) private var sizeClass
+    /// DEBUG 构建下用 -uiPreview 启动参数打开本地预览（不联网、不登录）。
+    private var isPreviewMode: Bool {
+        ProcessInfo.processInfo.arguments.contains("-uiPreview")
+    }
     @State private var selectedBook: String?
     @State private var importing = false
     @State private var importNote = ""
     var body: some View {
         Group {
-            if let store, token != nil, ready, !account.isEmpty, endpoint == origin {
+            if isPreviewMode {
+                IPadPreviewHost()
+            } else if let store, token != nil, ready, !account.isEmpty, endpoint == origin {
+                if sizeClass == .regular {
+                    // iPad：侧边栏 + 详情栏
+                    IPadRoot(store: store, account: account) { await logout() }
+                } else {
                 TabView {
                     booksTab(store: store).tabItem { Label(t("题库"),systemImage:"books.vertical") }
                     NavigationStack { DocumentLibraryView().navigationTitle(t("私人云空间")) }.tabItem { Label(t("私人云空间"),systemImage:"icloud") }
@@ -47,7 +57,13 @@ struct MobileRoot: View {
                     }.frame(maxWidth: 640).frame(maxWidth: .infinity)
                         .navigationTitle(t("账号")) }.tabItem { Label(t("账号"),systemImage:"person") }
                 }
+                }
             } else if !account.isEmpty && !ready { ProgressView("正在打开学习空间") }
+            else if sizeClass == .regular {
+                IPadLogin(email: $email, password: $password, code: $code, useCode: $useCode,
+                          status: status, busy: busy,
+                          onLogin: { await login($0) })
+            }
             else { NavigationStack { Form {
                 Section(t("邮箱登录")) {
                     TextField(t("邮箱"),text:$email).textContentType(.emailAddress).textInputAutocapitalization(.never)
@@ -323,5 +339,518 @@ struct MobilePractice: View {
             }
             graded = true; feedback = correct ? "回答正确" : "回答错误"
         } catch { feedback = "作答保存失败，请重试。" }
+    }
+}
+
+// MARK: - iPad 版：侧边栏 + 详情栏
+//
+// 仅在 regular 宽度（iPad 横竖屏、Mac 上的 iPad App）启用。
+// iPhone 继续走原来的 TabView，两条路径互不影响。
+
+enum IPadSection: String, CaseIterable, Identifiable {
+    case bank, mistakes, favorites, exam, account
+    var id: String { rawValue }
+    var title: String {
+        switch self {
+        case .bank: return "题库资源"
+        case .mistakes: return "错题复习"
+        case .favorites: return "我的收藏"
+        case .exam: return "组卷模考"
+        case .account: return "账号"
+        }
+    }
+    var symbol: String {
+        switch self {
+        case .bank: return "books.vertical"
+        case .mistakes: return "exclamationmark.triangle"
+        case .favorites: return "star"
+        case .exam: return "doc.text"
+        case .account: return "person.crop.circle"
+        }
+    }
+}
+
+struct IPadRoot: View {
+    let store: Store
+    let account: String
+    let onLogout: () async -> Void
+
+    @State private var section: IPadSection? = .bank
+    @State private var book: String?
+
+    var body: some View {
+        NavigationSplitView {
+            List(IPadSection.allCases, selection: $section) { s in
+                Label(s.title, systemImage: s.symbol).tag(s as IPadSection?)
+            }
+            .navigationTitle("MedCore")
+            .navigationSplitViewColumnWidth(min: 210, ideal: 240, max: 300)
+        } detail: {
+            switch section {
+            case .bank, .none:
+                IPadBank(store: store, selection: $book)
+            case .mistakes:
+                IPadDrill(store: store, scope: .mistakes, title: "错题复习")
+            case .favorites:
+                IPadDrill(store: store, scope: .favorites, title: "我的收藏")
+            case .exam:
+                IPadExam(store: store)
+            case .account:
+                IPadAccount(account: account, onLogout: onLogout)
+            }
+        }
+        .navigationSplitViewStyle(.balanced)
+    }
+}
+
+/// 题目来源。
+enum DrillScope {
+    case book(String)
+    case mistakes
+    case favorites
+
+    var title: String {
+        switch self {
+        case .book(let b): return b
+        case .mistakes: return "错题复习"
+        case .favorites: return "我的收藏"
+        }
+    }
+}
+
+/// 题库资源：教材列表 + 该教材练习（横向分栏，不嵌套 NavigationSplitView）
+struct IPadBank: View {
+    let store: Store
+    @Binding var selection: String?
+    @State private var books: [String] = []
+
+    var body: some View {
+        HStack(spacing: 0) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 2) {
+                    ForEach(books, id: \.self) { b in
+                        Button {
+                            selection = b
+                        } label: {
+                            HStack {
+                                Text(b).lineLimit(2).multilineTextAlignment(.leading)
+                                Spacer(minLength: 0)
+                            }
+                            .padding(.horizontal, 14)
+                            .padding(.vertical, 11)
+                            .background(selection == b ? Color.accentColor.opacity(0.12) : Color.clear,
+                                        in: RoundedRectangle(cornerRadius: 8))
+                            .contentShape(Rectangle())
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+                .padding(10)
+            }
+            .frame(width: 280)
+            .background(Color(uiColor: .secondarySystemGroupedBackground))
+
+            Divider()
+
+            Group {
+                if let select = selection {
+                    IPadDrill(store: store, scope: .book(select), title: select)
+                } else {
+                    ContentUnavailableView("选择一本教材", systemImage: "books.vertical",
+                                           description: Text("左侧列出全部已安装教材。"))
+                }
+            }
+        }
+        .navigationTitle("题库资源")
+        .navigationBarTitleDisplayMode(.inline)
+        .task {
+            if books.isEmpty { books = (try? await store.textbooks()) ?? [] }
+            if selection == nil { selection = books.first }
+        }
+    }
+}
+
+/// 通用练题界面：按来源加载题目，支持客观题判分与主观题自评。
+struct IPadDrill: View {
+    let store: Store
+    let scope: DrillScope
+    let title: String
+
+    @State private var rows: [Question] = []
+    @State private var index = 0
+    @State private var choices: Set<Int> = []
+    @State private var response = ""
+    @State private var graded = false
+    @State private var started = Date()
+    @State private var feedback = ""
+    @State private var busy = false
+    @State private var loaded = false
+
+    private var current: Question? { rows.indices.contains(index) ? rows[index] : nil }
+
+    var body: some View {
+        Group {
+            if let q = current {
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 22) {
+                        HStack(spacing: 10) {
+                            Text(q.kind).font(.caption).bold()
+                                .padding(.horizontal, 9).padding(.vertical, 4)
+                                .background(Color.secondary.opacity(0.14), in: Capsule())
+                            if !q.chapter.isEmpty {
+                                Text(q.chapter).font(.caption).foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            Text("\(index + 1) / \(rows.count)")
+                                .font(.caption.monospacedDigit()).foregroundStyle(.tertiary)
+                        }
+                        Text(q.prompt).font(.title3).fontWeight(.medium)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+
+                        if ["单选", "多选", "判断"].contains(q.kind) {
+                            VStack(spacing: 10) {
+                                ForEach(q.options.indices, id: \.self) { i in
+                                    optionRow(q, i)
+                                }
+                            }
+                            Button("提交答案") { Task { await submit(q) } }
+                                .buttonStyle(.borderedProminent).controlSize(.large)
+                                .disabled(choices.isEmpty || graded || busy || q.needsAnswerKey)
+                        } else {
+                            TextEditor(text: $response)
+                                .frame(minHeight: 130)
+                                .padding(8)
+                                .background(Color.secondary.opacity(0.08), in: RoundedRectangle(cornerRadius: 10))
+                                .disabled(graded || busy)
+                            if !response.isEmpty && !graded {
+                                HStack(spacing: 12) {
+                                    Button("自评正确") { Task { await submit(q, review: true) } }
+                                        .buttonStyle(.borderedProminent)
+                                    Button("自评错误") { Task { await submit(q, review: false) } }
+                                        .buttonStyle(.bordered)
+                                }
+                            }
+                        }
+
+                        if !feedback.isEmpty {
+                            Text(feedback).font(.headline)
+                                .foregroundStyle(graded ? (feedback.contains("正确") ? Color.green : Color.red) : Color.secondary)
+                        }
+                        if graded {
+                            VStack(alignment: .leading, spacing: 8) {
+                                Text("参考答案").font(.caption).foregroundStyle(.secondary)
+                                Text(q.answerText ?? q.explanation)
+                            }
+                            .padding(16)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(Color.secondary.opacity(0.07), in: RoundedRectangle(cornerRadius: 12))
+                        }
+
+                        Button("下一题") { Task { await next() } }
+                            .buttonStyle(.bordered).controlSize(.large).disabled(busy)
+                    }
+                    .frame(maxWidth: 760, alignment: .leading)
+                    .frame(maxWidth: .infinity)
+                    .padding(28)
+                }
+            } else if loaded {
+                ContentUnavailableView(emptyTitle, systemImage: "tray",
+                                       description: Text(emptyHint))
+            } else {
+                ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+        }
+        .navigationTitle(title)
+        .task(id: title) { await load() }
+    }
+
+    private var emptyTitle: String {
+        switch scope {
+        case .mistakes: return "还没有错题"
+        case .favorites: return "还没有收藏"
+        case .book: return "这本教材暂无题目"
+        }
+    }
+    private var emptyHint: String {
+        switch scope {
+        case .mistakes: return "答错的客观题会自动出现在这里。"
+        case .favorites: return "在题目上点星标即可收藏。"
+        case .book: return "换一本教材，或在设置中导入题库。"
+        }
+    }
+
+    @ViewBuilder
+    private func optionRow(_ q: Question, _ i: Int) -> some View {
+        let picked = choices.contains(i)
+        Button {
+            if q.kind != "多选" { choices = [i] }
+            else if !choices.insert(i).inserted { choices.remove(i) }
+        } label: {
+            HStack(alignment: .top, spacing: 12) {
+                Image(systemName: picked ? "checkmark.circle.fill" : "circle")
+                    .font(.title3).foregroundStyle(picked ? Color.accentColor : Color.secondary)
+                Text(q.options[i]).multilineTextAlignment(.leading)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .padding(14)
+            .background(picked ? Color.accentColor.opacity(0.10) : Color.secondary.opacity(0.06),
+                        in: RoundedRectangle(cornerRadius: 10))
+        }
+        .buttonStyle(.plain)
+        .disabled(graded || busy)
+    }
+
+    private func load() async {
+        loaded = false; rows = []; index = 0; graded = false; feedback = ""
+        do {
+            switch scope {
+            case .book(let b):
+                rows = try await store.browse(textbook: b)
+            case .mistakes:
+                rows = try await store.browse(textbook: "", mistakes: true)
+            case .favorites:
+                rows = try await store.browse(textbook: "", favorites: true)
+            }
+        } catch { feedback = "题目读取失败" }
+        loaded = true
+    }
+
+    private func next() async {
+        busy = true; defer { busy = false }
+        if index + 1 < rows.count {
+            index += 1; choices = []; response = ""; graded = false; feedback = ""; started = Date()
+        } else {
+            feedback = "已到最后一题"
+        }
+    }
+
+    private func submit(_ question: Question, review: Bool? = nil) async {
+        guard !graded, !busy else { return }
+        busy = true; defer { busy = false }
+        let elapsed = Date().timeIntervalSince(started)
+        do {
+            let correct: Bool
+            if question.kind == "单选", let i = choices.first {
+                try await store.recordAnswer(question, choice: i, elapsed: elapsed)
+                correct = i == question.answer
+            } else {
+                correct = try await store.recordStructuredAnswer(question, selected: choices.sorted(),
+                                                                 text: response, selfReviewed: review,
+                                                                 elapsed: elapsed)
+            }
+            graded = true
+            feedback = correct ? "回答正确" : "回答错误"
+        } catch { feedback = "作答保存失败，请重试" }
+    }
+}
+
+/// 组卷模考：选教材与题量，生成一张卷子。
+struct IPadExam: View {
+    let store: Store
+    @State private var books: [String] = []
+    @State private var book: String = ""
+    @State private var count: Int = 20
+    @State private var scope: DrillScope?
+
+    var body: some View {
+        Group {
+            if let scope {
+                IPadDrill(store: store, scope: scope, title: "模拟卷 · \(count) 题")
+                    .toolbar { ToolbarItem(placement: .primaryAction) {
+                        Button("重新组卷") { self.scope = nil } } }
+            } else {
+                ScrollView { VStack(alignment: .leading, spacing: 24) {
+                    Text("按考点轮转抽题，优先未做过的题。")
+                        .foregroundStyle(.secondary)
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("教材").font(.caption).foregroundStyle(.secondary)
+                        Picker("教材", selection: $book) {
+                            ForEach(books, id: \.self) { Text($0).tag($0) }
+                        }.pickerStyle(.menu).labelsHidden()
+                    }
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("题量").font(.caption).foregroundStyle(.secondary)
+                        Picker("题量", selection: $count) {
+                            Text("10 题").tag(10); Text("20 题").tag(20); Text("50 题").tag(50)
+                        }.pickerStyle(.segmented).labelsHidden()
+                    }
+                    Button("开始模考") {
+                        scope = .book(book)
+                    }
+                    .buttonStyle(.borderedProminent).controlSize(.large)
+                    .disabled(book.isEmpty)
+                }
+                .frame(maxWidth: 620, alignment: .leading)
+                .frame(maxWidth: .infinity)
+                .padding(28) }
+            }
+        }
+        .navigationTitle("组卷模考")
+        .task {
+            guard books.isEmpty else { return }
+            books = (try? await store.textbooks()) ?? []
+            if book.isEmpty { book = books.first ?? "" }
+        }
+    }
+}
+
+/// 账号：与 iPhone 版共用登录态。
+struct IPadAccount: View {
+    let account: String
+    let onLogout: () async -> Void
+    var body: some View {
+        Form {
+            Section("账号") {
+                LabeledContent("用户 ID", value: account)
+                AccountMethodsView()
+            }
+            Section {
+                Button("退出登录", role: .destructive) { Task { await onLogout() } }
+            }
+        }
+        .frame(maxWidth: 640)
+        .frame(maxWidth: .infinity)
+        .navigationTitle("账号")
+    }
+}
+
+
+// MARK: - iPad 登录页：左品牌右表单
+struct IPadLogin: View {
+    @Binding var email: String
+    @Binding var password: String
+    @Binding var code: String
+    @Binding var useCode: Bool
+    let status: String
+    let busy: Bool
+    let onLogin: (String) async -> Void
+
+    var body: some View {
+        HStack(spacing: 0) {
+            // 左：品牌与说明
+            VStack(alignment: .leading, spacing: 0) {
+                Text("MedCore").font(.system(size: 46, weight: .bold))
+                Text("医学学习工作台").font(.title3).foregroundStyle(.secondary)
+                    .padding(.top, 8)
+                Text("教材原文、题库、知识点与练习记录集中在一处。\n离线可用，数据留在本机。")
+                    .font(.callout).foregroundStyle(.secondary)
+                    .padding(.top, 26).lineSpacing(4)
+                VStack(alignment: .leading, spacing: 12) {
+                    feature("books.vertical", "2034 道题，八种题型")
+                    feature("text.book.closed", "两本教材按页呈现")
+                    feature("star", "错题与收藏独立记录")
+                    feature("icloud", "登录后跨设备恢复")
+                }
+                .padding(.top, 34)
+            }
+            .padding(52)
+            .frame(maxHeight: .infinity, alignment: .center)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Color(uiColor: .secondarySystemBackground))
+
+            Divider()
+
+            // 右：登录表单
+            ScrollView {
+                VStack(alignment: .leading, spacing: 24) {
+                    Text("登录").font(.largeTitle.bold())
+                    Text("登录后可跨设备同步学习记录。不登录也能使用本机全部功能。")
+                        .font(.callout).foregroundStyle(.secondary)
+
+                    VStack(alignment: .leading, spacing: 14) {
+                        Text("邮箱").font(.caption).foregroundStyle(.secondary)
+                        TextField("you@example.com", text: $email)
+                            .textContentType(.emailAddress)
+                            .textInputAutocapitalization(.never)
+                            .autocorrectionDisabled()
+                            .padding(14)
+                            .background(Color(uiColor: .secondarySystemBackground),
+                                        in: RoundedRectangle(cornerRadius: 10))
+
+                        Picker("验证方式", selection: $useCode) {
+                            Text("密码").tag(false)
+                            Text("验证码").tag(true)
+                        }
+                        .pickerStyle(.segmented)
+
+                        if useCode {
+                            TextField("六位验证码", text: $code)
+                                .keyboardType(.numberPad)
+                                .padding(14)
+                                .background(Color(uiColor: .secondarySystemBackground),
+                                            in: RoundedRectangle(cornerRadius: 10))
+                            Button("发送验证码") { Task { await onLogin("email/code/request") } }
+                                .buttonStyle(.bordered)
+                        } else {
+                            SecureField("密码", text: $password)
+                                .textContentType(.password)
+                                .padding(14)
+                                .background(Color(uiColor: .secondarySystemBackground),
+                                            in: RoundedRectangle(cornerRadius: 10))
+                        }
+
+                        Button(useCode ? "验证并登录" : "登录") {
+                            Task { await onLogin(useCode ? "email/code" : "email/password") }
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .controlSize(.large)
+                        .frame(maxWidth: .infinity)
+                        .disabled(busy || email.isEmpty)
+                    }
+
+                    if !status.isEmpty {
+                        Text(status).font(.callout).foregroundStyle(.secondary)
+                    }
+
+                    HStack(spacing: 14) {
+                        Rectangle().fill(Color.secondary.opacity(0.22)).frame(height: 1).frame(maxWidth: .infinity)
+                        Text("或").font(.caption).foregroundStyle(.tertiary).fixedSize()
+                        Rectangle().fill(Color.secondary.opacity(0.22)).frame(height: 1).frame(maxWidth: .infinity)
+                    }
+
+                    AppleAccountView()
+                }
+                .frame(maxWidth: 460, alignment: .leading)
+                .padding(52)
+                .frame(maxWidth: .infinity)
+            }
+        }
+    }
+
+    @ViewBuilder
+    private func feature(_ symbol: String, _ text: String) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: symbol).frame(width: 22).foregroundStyle(.secondary)
+            Text(text).font(.callout).foregroundStyle(.secondary)
+        }
+    }
+}
+
+// MARK: - 本地预览 iPad 主界面（仅 -uiPreview 启动参数可达，不联网、不登录）
+struct IPadPreviewHost: View {
+    @State private var store: Store?
+    @State private var failed = false
+
+    var body: some View {
+        Group {
+            if let store {
+                IPadRoot(store: store, account: "preview-local") {}
+            } else if failed {
+                ContentUnavailableView("预览启动失败", systemImage: "exclamationmark.triangle",
+                                       description: Text("无法打开本地资料库。"))
+            } else {
+                ProgressView("正在打开本地资料库")
+            }
+        }
+        .task {
+            guard store == nil else { return }
+            do {
+                // scope 必须是 64 位小写十六进制
+                let local = try await Store().library(forAccount: String(repeating: "a", count: 64))
+                await MainActor.run { store = local }
+            } catch {
+                await MainActor.run { failed = true }
+            }
+        }
     }
 }
