@@ -110,9 +110,18 @@ def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True, auto=Fals
 
     # 6) Verify（逐项真实检查，不靠计数）
     checks = []
+    # 按层级判定：常驻/保护层离线算失败；按需/冷备层离线属正常（可随时上电）
+    try:
+        import standby
+        profile = standby.load_profile()
+        strict = set(profile.get('always', [])) | set(profile.get('protected', []))
+    except (ImportError, OSError, ValueError):
+        strict = set()
     for node in (planned.get('offline') or []):
         probe = phoenix.ping(node, 1, 0.2)
+        required = (node in strict) or (not strict)   # 无配置时退回「全部必需」
         checks.append({'check': 'node_reachable', 'node': node,
+                       'required': required,
                        'ok': bool(probe.get('ok')),
                        'evidence': (probe.get('attempts') or [{}])[0].get('detail', '')[:80]})
     for entry in executed:
@@ -127,8 +136,10 @@ def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True, auto=Fals
         checks.append({'check': 'backup_integrity', 'ok': False, 'evidence': str(exc)[:80]})
     # 有 "node_reachable" 的就以它为准；否则看 backup
     reachable_checks = [c for c in checks if c['check'] == 'node_reachable']
+    required_checks = [c for c in reachable_checks if c.get('required')]
     if reachable_checks:
-        verified = all(c['ok'] for c in reachable_checks)
+        # 只看「本应在线」的节点；按需层离线不判失败
+        verified = all(c['ok'] for c in required_checks) if required_checks else True
     else:
         verified = all(c['ok'] for c in checks)
     trace['steps'].append({'step': 'verify', 'checks': checks, 'ok': verified,
