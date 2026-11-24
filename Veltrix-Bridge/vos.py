@@ -270,6 +270,10 @@ pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;ma
 <span class="tab" data-t="apps">应用</span>
 </div>
 <div class="card" id="status"><div class="dim">加载中…</div></div>
+<div class="card">
+  <div class="k" style="margin-bottom:6px">七系统（逐台真实可达）</div>
+  <div id="nodes" class="dim">加载中…</div>
+</div>
 <div class="card hide" id="term">
   <div class="k">VOS 终端（命令路由到模块，非裸 shell）</div>
   <input id="tcmd" placeholder="status / cycle / backup / verify / monitor / modules / medcore / factory / help">
@@ -376,7 +380,34 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   if(t==='files'&&!cur) ls();
   if(t==='apps'&&!document.getElementById('alist').dataset.done){ loadApps(); document.getElementById('alist').dataset.done='1'; }
 });
-pull();setInterval(pull,10000);
+async function loadNodes(){
+  try{
+    const r=await fetch('/api/nodes'); const d=await r.json();
+    const box=document.getElementById('nodes'); box.innerHTML='';
+    (d.nodes||[]).forEach(n=>{
+      const row=document.createElement('div'); row.className='entry';
+      const dot=n.online?'<span class=ok>●</span>':'<span class=bad>●</span>';
+      row.innerHTML=`<span>${dot} ${n.node} <span class="dim">${n.family}</span></span>`;
+      const right=document.createElement('span');
+      if(n.online){ right.className='dim'; right.textContent='在线'; }
+      else if(n.is_vm){
+        const b=document.createElement('button');
+        b.textContent='启动'; b.style.padding='3px 10px'; b.style.fontSize='11px';
+        b.onclick=async()=>{
+          b.disabled=true; b.textContent='启动中…';
+          const r2=await fetch('/api/power',{method:'POST',body:JSON.stringify({node:n.node})});
+          const d2=await r2.json();
+          b.textContent = d2.ok ? '已发送' : (d2.reason || d2.error || '失败');
+          setTimeout(loadNodes, 8000);
+        };
+        right.appendChild(b);
+      } else { right.className='dim'; right.textContent='离线'; }
+      row.appendChild(right);
+      box.appendChild(row);
+    });
+  }catch(e){ document.getElementById('nodes').textContent='无法读取节点'; }
+}
+pull();loadNodes();setInterval(pull,10000);setInterval(loadNodes,20000);
 </script></body></html>"""
 
 
@@ -412,6 +443,40 @@ def read_feed(path=FEED_PATH):
         return json.loads(target.read_text(encoding='utf-8'))
     except (OSError, ValueError):
         return None
+
+
+FAMILY = {'mac': 'darwin', 'macos-vm': 'darwin', 'windows': 'win',
+          'ubuntu': 'linux', 'fedora': 'linux', 'opensuse': 'linux', 'arch': 'linux'}
+VM_NODES = ('macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
+
+
+def node_status():
+    """逐节点真实可达性（SSH echo），不读缓存。"""
+    rows = []
+    for node in FAMILY:
+        r = _run('nodes.py', ['exec', '--node', node, '--command', 'echo NODE_OK'], timeout=25)
+        online = r.get('status') == 'completed' and 'NODE_OK' in (r.get('output') or '')
+        rows.append({'node': node, 'family': FAMILY[node], 'online': online,
+                     'is_vm': node in VM_NODES})
+    return {'nodes': rows, 'online': sum(1 for r in rows if r['online']), 'total': len(rows)}
+
+
+def power_on(node, wait_seconds=120):
+    """上电一台 VM。以 SSH 实测可达为准，不信启动命令的返回值。"""
+    if node not in VM_NODES:
+        return {'ok': False, 'error': '不是可管理的虚拟机：' + node}
+    started = _run('pool.py', ['start', '--node', node, '--apply'], timeout=180) or {}
+    deadline = time.time() + wait_seconds
+    while time.time() < deadline:
+        probe = _run('nodes.py', ['exec', '--node', node, '--command', 'echo PWR_OK'], timeout=20)
+        if probe.get('status') == 'completed' and 'PWR_OK' in (probe.get('output') or ''):
+            return {'node': node, 'ok': True, 'reachable': True,
+                    'method': started.get('method'), 'note': 'SSH 已验证可达'}
+        time.sleep(5)
+    return {'node': node, 'ok': False, 'reachable': False,
+            'method': started.get('method'),
+            'reason': ('启动命令返回：' + str(started.get('clicked') or started.get('reason') or '失败')),
+            'note': '%d 秒内 SSH 未可达' % wait_seconds}
 
 
 def app_list(limit=200):
@@ -491,6 +556,8 @@ def web(port=8800, hub=None):
             if self.path.startswith('/api/status'):
                 state['snapshot'] = snapshot(hub)
                 self._send(200, json.dumps(state['snapshot'], ensure_ascii=False))
+            elif self.path.startswith('/api/nodes'):
+                self._send(200, json.dumps(node_status(), ensure_ascii=False))
             elif self.path.startswith('/api/apps'):
                 self._send(200, json.dumps(app_list(), ensure_ascii=False))
             elif self.path.startswith('/api/fs'):
@@ -515,6 +582,14 @@ def web(port=8800, hub=None):
                 self._send(404, '{"error":"not found"}')
 
         def do_POST(self):
+            if self.path.startswith('/api/power'):
+                length = int(self.headers.get('Content-Length') or 0)
+                try:
+                    payload = json.loads(self.rfile.read(length) or b'{}')
+                except ValueError:
+                    payload = {}
+                self._send(200, json.dumps(power_on(payload.get('node') or ''), ensure_ascii=False))
+                return
             if self.path.startswith('/api/launch'):
                 length = int(self.headers.get('Content-Length') or 0)
                 try:
