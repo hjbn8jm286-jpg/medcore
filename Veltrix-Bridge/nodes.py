@@ -141,9 +141,22 @@ def exec_command(node, command, timeout=60, client=None):
     else:
         command_text = command
     result = submit(client, node, command_text, timeout=timeout)
+    if result['status'] == 'completed':
+        _touch_activity(node)   # 供 standby 判断空闲
     return {'node': node, 'status': result['status'], 'exit_code': result.get('exit_code'),
             'output': (result.get('output') or '')[-4000:], 'error': result.get('error'),
             'task_id': result['id']}
+
+
+def _touch_activity(node):
+    """轻量标记：记录节点最近被使用的时间（供 standby 空闲释放判断）。"""
+    try:
+        d = Path.home() / '.veltrix-activity'
+        d.mkdir(parents=True, exist_ok=True, mode=0o700)
+        import time as _t
+        (d / node).write_text(str(int(_t.time())), encoding='utf-8')
+    except OSError:
+        pass
 
 
 def monitor(node, client=None):
