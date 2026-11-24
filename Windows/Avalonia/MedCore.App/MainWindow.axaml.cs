@@ -24,6 +24,8 @@ public partial class MainWindow : Window
             "library" => new LibraryView(),
             "textbook" => new TextbookView(),
             "private" => new PrivateBankView(),
+            "exam" => new ExamView(),
+            "dedup" => new DedupView(),
             _ => new PracticeView()
         };
     }

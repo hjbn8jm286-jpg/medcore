@@ -228,6 +228,17 @@ public sealed class BankStore : IDisposable
         return written;
     }
 
+    /// <summary>做过的题目 ID 集合，用于组卷时优先抽新题。</summary>
+    public IReadOnlySet<string> AttemptedIds()
+    {
+        var set = new HashSet<string>(StringComparer.Ordinal);
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT DISTINCT question_id FROM attempts";
+        using var r = cmd.ExecuteReader();
+        while (r.Read()) set.Add(r.GetString(0));
+        return set;
+    }
+
     /// <summary>私人题库访问器，共用同一连接。</summary>
     public PrivateBank Private => _private ??= new PrivateBank(_db);
     private PrivateBank? _private;
