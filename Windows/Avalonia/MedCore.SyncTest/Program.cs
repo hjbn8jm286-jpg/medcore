@@ -2,10 +2,12 @@ using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
 using MedCore.Core.Data;
+using MedCore.Core.Models;
 
 // 用法:
 //   MedCore.SyncTest <email> <code>            端到端验证：登录 → 注册 → 上传 → 拉取
 //   MedCore.SyncTest <email> <code> --cleanup  清理测试数据：拉取 → 标记删除 → 推送
+//   MedCore.SyncTest <email> <code> --contrib  验证社区投稿：拉取我的投稿 + 非法提交应被拒
 if (args.Length < 2)
 {
     Console.WriteLine("用法: MedCore.SyncTest <email> <code> [--cleanup]");
@@ -31,6 +33,7 @@ try
     Console.WriteLine("      OK");
 
     if (cleanup) return await CleanupAsync(session);
+    if (args.Contains("--contrib")) return await VerifyContribAsync(session);
 
     Console.WriteLine("[3/4] 构造本地记录");
     store.SetFavorite("synctest:q1", true);
@@ -144,6 +147,37 @@ async Task<int> CleanupAsync(SessionInfo session)
     Console.WriteLine($"      OK  确认 {result.Pushed}，冲突 {result.Competing}");
     Console.WriteLine();
     Console.WriteLine("清理完成");
+    return 0;
+}
+
+async Task<int> VerifyContribAsync(SessionInfo session)
+{
+    var svc = new ContributionService();
+    Console.WriteLine("[3/4] 拉取我的投稿（无副作用）");
+    var mine = await svc.MineAsync(session.AccessToken);
+    Console.WriteLine($"      OK  共 {mine.Count} 条");
+    foreach (var item in mine.Take(10))
+        Console.WriteLine($"      {ContributionService.StateLabel(item.State),-10} {item.Title}");
+
+    Console.WriteLine("[4/4] 提交非法内容，验证服务端校验");
+    var bad = new MedCore.Core.Models.Question
+    {
+        Id = "contribtest", Textbook = "测试", Chapter = "",
+        Prompt = "这条不会被接受", Options = new[] { "A" }, AnswerIndices = new[] { 0 },
+        Explanation = "", Kind = "单选"
+    };
+    try
+    {
+        await svc.SubmitQuestionAsync(session.AccessToken, bad, "");
+        Console.WriteLine("      意外：非法内容被接受了");
+        return 1;
+    }
+    catch (InvalidOperationException ex) when (ex.Message.Contains("HTTP 400"))
+    {
+        Console.WriteLine("      OK  服务端正确拒绝（HTTP 400），校验生效且未产生记录");
+    }
+    Console.WriteLine();
+    Console.WriteLine("投稿链路验证通过（未创建任何真实投稿）");
     return 0;
 }
 
