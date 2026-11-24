@@ -34,6 +34,16 @@ struct MobileRoot: View {
     private var isPreviewMode: Bool {
         ProcessInfo.processInfo.arguments.contains("-uiPreview")
     }
+
+    /// 验收用：-loginToken=<t> -loginUser=<uid> 直接写入会话并登录。
+    private var bootstrapCredentials: (token: String, user: String)? {
+        var t = "", u = ""
+        for a in ProcessInfo.processInfo.arguments {
+            if a.hasPrefix("-loginToken=") { t = String(a.dropFirst("-loginToken=".count)) }
+            if a.hasPrefix("-loginUser=") { u = String(a.dropFirst("-loginUser=".count)) }
+        }
+        return (t.isEmpty || u.isEmpty) ? nil : (t, u)
+    }
     @State private var selectedBook: String?
     @State private var importing = false
     @State private var importNote = ""
@@ -179,6 +189,12 @@ struct MobileRoot: View {
         } catch { syncMessage = "退出失败，请重试。" }
     }
     private func connect() async {
+        if let c = bootstrapCredentials, account.isEmpty {
+            try? await KeychainStore().write(Data(c.token.utf8), name: "sync-token:" + c.user)
+            UserDefaults.standard.set("email", forKey: "account.method")
+            origin = endpoint; account = c.user
+            return
+        }
         store = nil; token = nil; ready = false; books = []
         let user = account
         guard !user.isEmpty, origin == endpoint, let url = URL(string:origin), HTTPSyncTransport.accepts(endpoint:url) else { ready = true; return }
@@ -225,7 +241,12 @@ struct MobileRoot: View {
                 catch { if !Task.isCancelled { syncMessage = "私人文件待同步，请在私人云空间查看。" } }
                 try await Task.sleep(for:.seconds(30))
             }
-        } catch { if !Task.isCancelled { status = "无法打开账号学习空间。"; ready = true } }
+        } catch {
+            if !Task.isCancelled {
+                status = "无法打开账号学习空间：" + String(describing: error)
+                ready = true
+            }
+        }
     }
 }
 
