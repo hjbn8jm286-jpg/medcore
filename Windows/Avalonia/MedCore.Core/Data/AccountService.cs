@@ -25,10 +25,14 @@ public sealed class AccountService
 
     public SessionInfo? Session { get; private set; }
 
+    /// <summary>Google 登录接口保留但 Windows 界面不暴露（见 GoogleSignInProvider.EnabledInUi）。</summary>
+    public GoogleSignInProvider Google { get; }
+
     public AccountService(string dataDirectory, string baseUrl = DefaultBaseUrl)
     {
         _tokenPath = Path.Combine(dataDirectory, "session.json");
         _http = new HttpClient { BaseAddress = new Uri(baseUrl), Timeout = TimeSpan.FromSeconds(30) };
+        Google = new GoogleSignInProvider(baseUrl);
         Load();
     }
 
