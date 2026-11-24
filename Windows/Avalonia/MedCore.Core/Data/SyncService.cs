@@ -68,13 +68,15 @@ public sealed class SyncService
         foreach (var (questionId, favorite, mastered, note) in store.AllAnnotations())
         {
             var payload = JsonSerializer.SerializeToUtf8Bytes(new { note, favorite, mastered });
-            records.Add(new SyncRecord("annotation", questionId, now, 1, false,
+            // 新记录的 syncVersion 必须为 0：服务端以 stored.server_version 为基线，
+            // 首次上报时基线为 0，send 1 会被 baseline != current 判为 400。
+            records.Add(new SyncRecord("annotation", questionId, now, 0, false,
                 Convert.ToBase64String(payload), Guid.NewGuid().ToString(), true));
         }
         foreach (var (questionId, updated) in store.AllMistakes())
         {
             var payload = JsonSerializer.SerializeToUtf8Bytes(new { updated });
-            records.Add(new SyncRecord("mistake", questionId, updated, 1, false,
+            records.Add(new SyncRecord("mistake", questionId, updated, 0, false,
                 Convert.ToBase64String(payload), Guid.NewGuid().ToString(), true));
         }
         foreach (var q in store.Private.All())
@@ -85,7 +87,7 @@ public sealed class SyncService
                 answer = q.AnswerIndices.Count > 0 ? q.AnswerIndices[0] : -1,
                 explanation = q.Explanation
             });
-            records.Add(new SyncRecord("privateQuestion", q.Id, now, 1, false,
+            records.Add(new SyncRecord("privateQuestion", q.Id, now, 0, false,
                 Convert.ToBase64String(payload), Guid.NewGuid().ToString(), true));
         }
         return records;
