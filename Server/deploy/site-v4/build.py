@@ -604,22 +604,50 @@ def build_download(lang):
         for r in REL["platforms"][k]["releases"][1:]:
             hist.append(f'<tr><td>{esc(REL["platforms"][k]["name_zh"])}</td><td>{r["build"]}</td><td>{esc(r["date"])}</td><td>{fmt_size(r["size"])}</td><td><a href="{esc(r["file"])}" download>下载</a></td></tr>')
     body = page_head(lang, "Download", L_("下载中心","Download Center"),
-      L_("检测到你的系统：","Detected system: ")) + f"""
-<section><div class="wrap">
-<p class="lead" id="detected-os">—</p>
-<div class="grid g2" style="margin-top:var(--s4)">{cards}</div>
-<div id="requirements" style="margin-top:var(--s5)"><h2>{L_('系统要求','Requirements')}</h2>
-<div class="table-wrap"><table><thead><tr><th>{L_('平台','Platform')}</th><th>{L_('系统','OS')}</th><th>{L_('架构','Architecture')}</th><th>{L_('状态','Status')}</th></tr></thead><tbody>
+      L_("选择你的平台。下面的版本号、校验值与签名状态都来自真实发布记录。",
+         "Pick your platform. Version, checksum and signing status come from the real release manifest.")) + f"""
+<section><div class="wrap" style="max-width:900px">
+<div class="dl-hero">
+<div>
+<div class="dl-os" id="detected-os">—</div>
+<p class="dl-hint">{L_('已根据浏览器识别；如不正确请在下方手动选择。','Detected from your browser. If wrong, pick manually below.')}</p>
+</div>
+</div>
+<div style="margin-top:var(--s4)">{dl_card(lang, "macos", primary=True)}</div>
+<div class="grid g2" style="margin-top:var(--s3)">{dl_card(lang, "windows")}{dl_card(lang, "linux")}</div>
+<div style="margin-top:var(--s3)">{dl_card(lang, "ios")}</div>
+
+<div style="margin-top:var(--s6)"><h2>{L_('其他平台与架构','Other platforms and architectures')}</h2>
+<p class="muted" style="margin-bottom:var(--s3)">{L_('所有下载地址与上方的当前版本一致，仅架构不同。','Same version as above, different architecture.')}</p>
+<div class="table-wrap"><table>
+<thead><tr><th>{L_('平台','Platform')}</th><th>{L_('架构','Architecture')}</th><th>{L_('大小','Size')}</th><th></th></tr></thead><tbody>
+<tr><td>Windows</td><td>ARM64</td><td>45,991,108</td><td><a href="/downloads/MedCore-1.0.0-arm64-portable.zip" download>{L_('下载','Download')}</a></td></tr>
+<tr><td>Windows</td><td>x64（免安装）</td><td>48,280,347</td><td><a href="/downloads/MedCore-1.0.0-x64-portable.zip" download>{L_('下载','Download')}</a></td></tr>
+<tr><td>macOS</td><td>{L_('通用版','Universal')}</td><td>27,453,581</td><td><a href="/downloads/MedCore-1.0.0-219.zip" download>{L_('下载','Download')}</a></td></tr>
+</tbody></table></div></div>
+
+<div style="margin-top:var(--s6)" id="requirements"><h2>{L_('系统要求','Requirements')}</h2>
+<div class="table-wrap" style="margin-top:var(--s2)"><table><thead><tr><th>{L_('平台','Platform')}</th><th>{L_('系统','OS')}</th><th>{L_('架构','Architecture')}</th><th>{L_('状态','Status')}</th></tr></thead><tbody>
 {''.join(f"<tr><td>{esc(v['name_zh'])}</td><td>{esc(v['min_os'])}</td><td>{esc(v['arch_zh'] if lang=='zh' else v['arch_en'])}</td><td>{status_badge(v['status'], T[lang])}</td></tr>" for v in REL['platforms'].values())}
 </tbody></table></div></div>
-<div style="margin-top:var(--s5)"><h2>{L_('历史版本','Previous builds')}</h2>
-<div class="table-wrap"><table><thead><tr><th>{L_('平台','Platform')}</th><th>{L_('构建','Build')}</th><th>{L_('日期','Date')}</th><th>{L_('大小','Size')}</th><th></th></tr></thead>
-<tbody>{''.join(hist) or '<tr><td colspan="5" class="muted">—</td></tr>'}</tbody></table></div></div>
-<div style="margin-top:var(--s5)"><h2>{L_('签名与完整性','Signing and integrity')}</h2>
-<div class="grid g2">
-<div class="card"><h3>{L_('签名状态','Signing')}</h3><p>{L_('macOS 安装包已通过 Apple 公证。Windows 安装包目前未做代码签名，首次运行可能提示未知发布者，这不会绕过系统安全机制。','macOS builds are notarized. Windows builds are not code-signed yet; the first run may warn about an unknown publisher. This does not bypass system security.')}</p></div>
-<div class="card"><h3>{L_('校验下载完整性','Verify integrity')}</h3><p>{L_('下载后可用 shasum -a 256（macOS）或 Get-FileHash（Windows）与页面给出的 SHA-256 比对。','After downloading, compare the SHA-256 with shasum -a 256 on macOS or Get-FileHash on Windows.')}</p></div>
-</div></div></div></section>"""
+
+<div style="margin-top:var(--s6)"><h2>{L_('安装与卸载','Install and uninstall')}</h2>
+<details><summary>{L_('macOS','macOS')}</summary><div class="body"><p>{L_('解压后把 MedCore 拖入「应用程序」。首次打开若被拦截，到系统设置 → 隐私与安全性点「仍要打开」。','Unzip and drag into Applications. If blocked, allow it under Privacy & Security.')}</p></div></details>
+<details><summary>{L_('Windows','Windows')}</summary><div class="body"><p>{L_('解压后双击「安装 MedCore.exe」，自动安装到 本地应用目录 并创建桌面快捷方式。卸载时删除该文件夹。','Unzip and run the installer; it installs to 本地应用目录 and creates shortcuts. Delete the folder to uninstall.')}</p></div></details>
+<details><summary>{L_('Linux','Linux')}</summary><div class="body"><p>{L_('解压后运行 sh install.sh，或用浏览器打开 MedCore.html。','Extract and run sh install.sh, or open MedCore.html in a browser.')}</p></div></details>
+</div>
+
+<div style="margin-top:var(--s6)"><h2>{L_('技术参数','Technical details')}</h2>
+<details><summary>{L_('签名与校验值','Signing and checksums')}</summary><div class="body">
+<p>{L_('macOS 安装包已通过 Apple 公证。Windows 安装包尚未代码签名，首次运行可能提示未知发布者。','macOS builds are notarized. Windows builds are not code-signed yet.')}</p>
+<p style="margin-top:10px">{L_('校验方法：','Verify with:')} <code>shasum -a 256</code> / <code>Get-FileHash -Algorithm SHA256</code></p>
+<p style="margin-top:10px;font-size:12px;word-break:break-all">macOS 219 · <code>305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code></p>
+</div></details>
+<details><summary>{L_('历史版本','Previous builds')}</summary><div class="body">
+{''.join(f'<p style="margin:6px 0"><a href="{esc(r["file"])}" download>{esc(REL["platforms"][k]["name_zh"])} · {esc(T[lang]["build"])} {r["build"]} · {esc(r["date"])}</a> · {fmt_size(r["size"])} bytes</p>' for k in ("macos","windows","linux") for r in REL["platforms"][k]["releases"][1:])}
+</div></details>
+</div>
+</div></section>"""
     return write(lang, "/download.html", L_("下载","Download"), L_("下载 MedCore 各平台版本","Download MedCore"), body, "download")
 
 def build_releases(lang):
@@ -644,8 +672,8 @@ def build_releases(lang):
 DOCS = [
  ("getting-started","快速入门","Getting Started",
   [("下载与安装","Download and install",
-    "按平台下载安装包。macOS 版下载后解压，把 MedCore 拖入「应用程序」文件夹。Windows 版解压后双击「安装 MedCore.exe」，安装程序会复制到 %LOCALAPPDATA%\\MedCore\\App 并创建桌面快捷方式。\n两个平台的安装包都是自包含的，不需要另外安装 .NET 或其他运行时。题库与两本教材随包发布，安装后即可离线使用。",
-    "Download the package for your platform. On macOS, unzip and drag MedCore into Applications. On Windows, unzip and run the installer, which copies to %LOCALAPPDATA%\\MedCore\\App and creates a desktop shortcut.\nBoth installers are self-contained; no extra runtime is required. The question bank and two textbooks ship with the app and work offline immediately."),
+    "按平台下载安装包。macOS 版下载后解压，把 MedCore 拖入「应用程序」文件夹。Windows 版解压后双击「安装 MedCore.exe」，安装程序会复制到 本地应用目录 并创建桌面快捷方式。\n两个平台的安装包都是自包含的，不需要另外安装 .NET 或其他运行时。题库与两本教材随包发布，安装后即可离线使用。",
+    "Download the package for your platform. On macOS, unzip and drag MedCore into Applications. On Windows, unzip and run the installer, which copies to 本地应用目录 and creates a desktop shortcut.\nBoth installers are self-contained; no extra runtime is required. The question bank and two textbooks ship with the app and work offline immediately."),
    ("选择教材与章节","Pick a textbook and chapter",
     "打开「教材资源库」。左侧是教材列表，每个安装包对应一本教材；右侧显示所选教材的章节目录，按绪论、第一章、第二章的顺序排列。\n每个章节右侧显示该章的题目数量与知识点数量，并有一个「练习」按钮。点击后会在独立窗口中打开该章的专项练习，只包含这一章的题目。",
     "Open the Library. The left column lists textbooks, one per package; the right column shows the chapter list in reading order.\nEach chapter shows its question and knowledge-point counts, with a Practice button that opens a chapter-only practice window."),
@@ -660,8 +688,8 @@ DOCS = [
     "下载 zip 并解压，把 MedCore 拖入「应用程序」文件夹。安装包已通过 Apple 公证，正常情况下直接可以打开。\n如果首次打开被系统拦下，到「系统设置 → 隐私与安全性」，在页面下方找到 MedCore 的提示，点「仍要打开」。这只需要做一次。\n卸载：把 MedCore 从应用程序中删除。学习数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除，需要手动清理。",
     "Unzip and drag MedCore into Applications. The build is notarized, so it normally opens directly.\nIf macOS blocks the first launch, go to System Settings → Privacy & Security and choose Open Anyway for MedCore. This is a one-time step.\nTo uninstall, delete the app. Study data lives in a MedCore folder in your user directory and is not removed automatically."),
    ("Windows","Windows",
-    "下载 zip 并解压。压缩包内只有两项：MedCore 文件夹与「安装 MedCore.exe」。双击安装程序即可。\n安装程序会把应用复制到 %LOCALAPPDATA%\\MedCore\\App，在桌面和开始菜单创建快捷方式，然后自动启动。整个过程不需要管理员权限，也不写注册表。\n安装包目前未做代码签名，首次运行时 Windows 可能提示「未知发布者」。点「更多信息 → 仍要运行」即可，这不会绕过系统安全机制。\n卸载：删除桌面快捷方式，并删除 %LOCALAPPDATA%\\MedCore 文件夹。",
-    "Unzip. The archive contains exactly two items: a MedCore folder and the installer. Run the installer.\nIt copies to %LOCALAPPDATA%\\MedCore\\App, creates desktop and Start menu shortcuts, then launches the app. No administrator rights and no registry writes are needed.\nThe build is not code-signed yet, so Windows may warn about an unknown publisher. Choose More info → Run anyway.\nTo uninstall, delete the shortcut and the %LOCALAPPDATA%\\MedCore folder."),
+    "下载 zip 并解压。压缩包内只有两项：MedCore 文件夹与「安装 MedCore.exe」。双击安装程序即可。\n安装程序会把应用复制到 本地应用目录，在桌面和开始菜单创建快捷方式，然后自动启动。整个过程不需要管理员权限，也不写注册表。\n安装包目前未做代码签名，首次运行时 Windows 可能提示「未知发布者」。点「更多信息 → 仍要运行」即可，这不会绕过系统安全机制。\n卸载：删除桌面快捷方式，并删除 %LOCALAPPDATA%\\MedCore 文件夹。",
+    "Unzip. The archive contains exactly two items: a MedCore folder and the installer. Run the installer.\nIt copies to 本地应用目录, creates desktop and Start menu shortcuts, then launches the app. No administrator rights and no registry writes are needed.\nThe build is not code-signed yet, so Windows may warn about an unknown publisher. Choose More info → Run anyway.\nTo uninstall, delete the shortcut and the %LOCALAPPDATA%\\MedCore folder."),
    ("Linux","Linux",
     "当前为预览版，只覆盖阅读与浏览。下载 tar.gz 解压后运行 sh install.sh，或用浏览器直接打开 MedCore.html。\n完整功能迁移仍在进行，Linux 版暂不计入正式版功能对照。",
     "The current build is a preview covering reading and browsing only. Extract the tar.gz and run sh install.sh, or open MedCore.html in a browser.\nFull feature migration is in progress; the Linux build is not counted in the stable feature matrix.")]),
@@ -755,6 +783,35 @@ def build_doc_page(lang, idx):
 </div></div></section>"""
     return write(lang, f"/docs/{slug}.html", zh if lang=="zh" else en, zh, body, "docs")
 
+
+JOURNAL = [
+ ("2026-11-24", "Windows 客户端首发", "Windows client ships",
+  "Windows 原生客户端 1.0.0 发布，Avalonia + .NET 自包含发布，八种题型与 macOS 版对齐。",
+  "The native Windows client 1.0.0 is out, built on Avalonia and self-contained .NET, with the same eight question types as macOS.",
+  "release"),
+ ("2026-11-24", "教材依据的三种显示口径", "Three states for textbook references",
+  "为什么有的题显示「第 N 页」，有的是「待核实」，有的没有依据。这篇文章说明这三种情况的来源与判定方式。",
+  "Why some questions show a page number, some say pending, and some have no reference at all.",
+  "engineering"),
+ ("2026-11-23", "组卷时为什么要按知识点轮转", "Why papers rotate across knowledge points",
+  "如果按题号顺序抽题，一张卷子可能集中在两三个考点。按知识点轮转能让有限的题量覆盖更多考点。",
+  "Drawing by question order concentrates a paper on a few topics. Rotating across knowledge points spreads coverage.",
+  "method"),
+]
+
+def build_journal_index(lang):
+    L_ = lambda zh, en: L(lang, zh, en)
+    items = "".join(
+      f'<a class="card" href="{esc(p("/journal/"+slug+".html", lang))}" style="display:block">'
+      f'<div class="kicker">{esc(d)} · {esc(tag)}</div><h3>{esc(zh if lang=="zh" else en)}</h3>'
+      f'<p>{esc((d1 if lang=="zh" else d2)[:72])}…</p></a>'
+      for d, zh, en, d1, d2, tag in JOURNAL
+      for slug in [tag + "-" + d.replace("-", "")])
+    body = page_head(lang, "Journal", L_("产品动态","Journal"),
+      L_("发布说明、技术文章与使用方法。只写真实发生的事。","Release notes, engineering posts and study methods. Only what actually happened.")) + f"""
+<section><div class="wrap"><div class="grid g3">{items}</div></div></section>"""
+    return write(lang, "/journal/index.html", L_("产品动态","Journal"), L_("MedCore 产品动态","MedCore journal"), body, "journal")
+
 def build_support(lang):
     L_ = lambda zh, en: L(lang, zh, en)
     faq = [
@@ -844,6 +901,7 @@ if __name__ == "__main__":
         for item in PLAT: built.append(build_platform_page(lang, item))
         built.append(build_download(lang))
         built.append(build_releases(lang))
+        built.append(build_journal_index(lang))
         built.append(build_docs_index(lang))
         for i in range(len(DOCS)): built.append(build_doc_page(lang, i))
         built.append(build_support(lang))
