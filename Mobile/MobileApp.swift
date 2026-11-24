@@ -1132,20 +1132,23 @@ struct IPadReaderBody: View {
         .task(id: book) { await load() }
     }
 
+    /// Question.id 形如 "<packageNamespace>:<localID>"，与依据的 questionID 同构，
+    /// 因此直接用「该教材的题目 id 集合」精确过滤依据。
     private func load() async {
         loaded = false
         defer { loaded = true }
-        let resources = (try? await store.installedResources()) ?? []
-        var byID: [String: String] = [:]
-        for r in resources {
-            byID[r.textbookID.uuidString.uppercased()] = r.displayTitle
+        var ids = Set<String>()
+        var cursor: Int64 = 0
+        while true {
+            let page = (try? await store.page(textbook: book, after: cursor)) ?? []
+            if page.isEmpty { break }
+            for q in page { ids.insert(q.id) }
+            cursor = page.last!.localID
+            if ids.count > 20000 { break }
         }
-        func prefix(_ link: IPadTextbookLink) -> String {
-            String(link.questionID.split(separator: ":").first ?? "").uppercased()
-        }
-        let matched = iPadAllTextbookLinks.filter { byID[prefix($0)] == book }
+        let matched = iPadAllTextbookLinks.filter { ids.contains($0.questionID) }
         totalForBook = matched.count
-        // 若没有 UUID 映射（数据来源不同），退化为显示全量并提示
+        // 该教材没有依据时，显示全量并提示，不假装有数据
         links = matched.isEmpty ? iPadAllTextbookLinks : matched
     }
 
