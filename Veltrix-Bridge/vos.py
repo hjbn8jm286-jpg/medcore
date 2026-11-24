@@ -269,6 +269,7 @@ pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;ma
 <span class="tab" data-t="term">终端</span>
 <span class="tab" data-t="apps">应用</span>
 <span class="tab" data-t="dir">调度</span>
+<span class="tab" data-t="tasks">任务</span>
 </div>
 <div class="card" id="status"><div class="dim">加载中…</div></div>
 <div class="card">
@@ -283,6 +284,12 @@ pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;ma
 <div class="card hide" id="apps">
   <div class="row"><span class="k">七系统应用</span><span id="acount" class="dim">-</span></div>
   <div id="alist" class="dim">加载中…</div>
+</div>
+<div class="card hide" id="tasks">
+  <div class="k" style="margin-bottom:6px">开发任务总览</div>
+  <div id="taskres" class="dim">加载中…</div>
+  <button onclick="runSelftest()" style="margin-top:10px">运行自测</button>
+  <pre id="selftest"></pre>
 </div>
 <div class="card hide" id="dir">
   <div class="k" style="margin-bottom:6px">Resource Director</div>
@@ -386,8 +393,31 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   if(t==='files'&&!cur) ls();
   if(t==='apps'&&!document.getElementById('alist').dataset.done){ loadApps(); document.getElementById('alist').dataset.done='1'; }
   document.getElementById('dir').classList.toggle('hide',t!=='dir');
+  document.getElementById('tasks').classList.toggle('hide',t!=='tasks');
   if(t==='dir') loadDirector();
+  if(t==='tasks') loadTasks();
 });
+async function loadTasks(){
+  try{
+    const r=await fetch('/api/tasks'); const d=await r.json();
+    const inv=d.inventory||{}, q=d.queue||{};
+    const flow=inv.flow||{}, states=flow.states||{}, fac=inv.factory||{}, auto=inv.autonomy||{};
+    document.getElementById('taskres').innerHTML=`
+      <div class="row"><span class="k">Flow 任务</span><span>${flow.total??'?'}（${Object.entries(states).map(([k,v])=>k+':'+v).join(' ')||'-'}）</span></div>
+      <div class="row"><span class="k">工厂项目</span><span>${fac.total??'?'}</span></div>
+      <div class="row"><span class="k">自主闭环</span><span>${auto.cycles??'?'} 轮｜最近 verify: ${auto.last_ok===true?'✅':(auto.last_ok===false?'❌':'?')}</span></div>
+      <div class="row"><span class="k">待处理</span><span>${q.count??0} 项</span></div>`;
+  }catch(e){ document.getElementById('taskres').textContent='无法读取任务'; }
+}
+async function runSelftest(){
+  const box=document.getElementById('selftest'); box.textContent='运行中…（约 30 秒）';
+  try{
+    const r=await fetch('/api/selftest'); const d=await r.json();
+    if(d.error){ box.textContent=d.error; return; }
+    box.textContent=`${d.passed} pass / ${d.failed} fail / ${d.skipped} skip\n`+
+      (d.results||[]).map(x=>`${x.status==='pass'?'✅':(x.status==='skip'?'⏭️':'❌')} ${x.name}  ${x.note||''}`).join('\n');
+  }catch(e){ box.textContent='自测失败: '+e; }
+}
 async function loadDirector(){
   try{
     const r=await fetch('/api/director'); const d=await r.json();
@@ -573,7 +603,7 @@ def fs_read(path, limit=200000):
 
 
 def web(port=8800, hub=None):
-    from http.server import BaseHTTPRequestHandler, HTTPServer
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
     import threading
     state = {'snapshot': snapshot(hub)}
 
@@ -593,6 +623,13 @@ def web(port=8800, hub=None):
             if self.path.startswith('/api/status'):
                 state['snapshot'] = snapshot(hub)
                 self._send(200, json.dumps(state['snapshot'], ensure_ascii=False))
+            elif self.path.startswith('/api/tasks'):
+                out = _run('orchestrator.py', ['inventory'], timeout=180)
+                q = _run('orchestrator.py', ['queue'], timeout=120)
+                self._send(200, json.dumps({'inventory': out or {}, 'queue': q or {}}, ensure_ascii=False))
+            elif self.path.startswith('/api/selftest'):
+                out = _run('selftest.py', ['run', '--fast'], timeout=180)
+                self._send(200, json.dumps(out or {'error': '自测未返回'}, ensure_ascii=False))
             elif self.path.startswith('/api/director'):
                 out = _run('standby.py', ['director'], timeout=120)
                 self._send(200, json.dumps(out or {'error': '无法读取'}, ensure_ascii=False))
@@ -651,7 +688,7 @@ def web(port=8800, hub=None):
             result, _ = command(cmd)
             self._send(200, json.dumps({'cmd': cmd, 'result': result}, ensure_ascii=False))
 
-    server = HTTPServer(('127.0.0.1', port), Handler)
+    server = ThreadingHTTPServer(('127.0.0.1', port), Handler)  # 多线程：避免自测请求自己时死锁
     print('VOS web -> http://127.0.0.1:%d' % port)
     threading.Timer(1.0, lambda: None).start()
     server.serve_forever()
