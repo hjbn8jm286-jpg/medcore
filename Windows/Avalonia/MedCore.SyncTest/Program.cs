@@ -9,9 +9,16 @@ using MedCore.Core.Models;
 //   MedCore.SyncTest <email> <code> --cleanup  清理测试数据：拉取 → 标记删除 → 推送
 //   MedCore.SyncTest <email> <code> --contrib  验证社区投稿：拉取我的投稿 + 非法提交应被拒
 //   MedCore.SyncTest <email> <code> --restore  验证换机复原：A 上传 → B（全新库）登录拉取 → 检查本地
+//   MedCore.SyncTest --ai <apiKey>             验证全部 AI 能力（无需登录）
+if (args.Length >= 2 && args[0] == "--ai")
+{
+    return await VerifyAiAsync(args[1]);
+}
+
 if (args.Length < 2)
 {
-    Console.WriteLine("用法: MedCore.SyncTest <email> <code> [--cleanup]");
+    Console.WriteLine("用法: MedCore.SyncTest <email> <code> [--cleanup|--restore|--contrib]");
+    Console.WriteLine("      MedCore.SyncTest --ai <apiKey>");
     return 2;
 }
 var email = args[0];
@@ -153,6 +160,45 @@ async Task<int> CleanupAsync(SessionInfo session)
 }
 
 /// <summary>换机复原验证：模拟两台机器，A 上传后 B 用全新库登录拉取，检查本地是否真的有数据。</summary>
+async Task<int> VerifyAiAsync(string apiKey)
+{
+    var dir = Path.Combine(Path.GetTempPath(), "medcore-ai-" + Guid.NewGuid().ToString("N")[..8]);
+    Directory.CreateDirectory(dir);
+    var ai = new AiService(dir);
+    ai.SaveKey(apiKey);
+    Console.WriteLine($"模型 {ai.Model} · Key {(ai.Ready ? "已设置" : "缺失")}");
+
+    var excerpt = "膈肌起自胸廓下口周缘，止于中心腱。膈有三个裂孔：主动脉裂孔平第12胸椎，" +
+                  "有主动脉和胸导管通过；食管裂孔平第10胸椎，有食管和迷走神经通过；" +
+                  "腔静脉孔平第8胸椎，有下腔静脉通过。膈的运动神经是膈神经（C3–C5）。";
+
+    async Task Check(string name, Func<Task<AiReply>> f)
+    {
+        try
+        {
+            var r = await f();
+            var preview = r.Content.Replace("\n", " ").Trim();
+            if (preview.Length > 110) preview = preview[..110] + "…";
+            Console.WriteLine($"  [OK]   {name,-10} {preview}");
+        }
+        catch (Exception ex) { Console.WriteLine($"  [FAIL] {name,-10} {ex.Message}"); }
+    }
+
+    Console.WriteLine("=== 7 项 AI 能力 ===");
+    await Check("问答", () => ai.AskAsync("膈有几个裂孔？各平第几胸椎？", excerpt));
+    await Check("出题", () => ai.GenerateQuizAsync(excerpt));
+    await Check("解析", () => ai.ExplainQuestionAsync("膈的主动脉裂孔平第几胸椎？",
+        new[] { "第8胸椎", "第10胸椎", "第12胸椎", "第6胸椎" }, new[] { 2 }, "主动脉裂孔平第12胸椎"));
+    await Check("组卷建议", () => ai.SuggestExamAsync("人体解剖学", "第三章 呼吸系统", 50));
+    await Check("章节匹配", () => ai.MatchChapterAsync("膈的裂孔", new[] { "第一章 运动系统", "第三章 呼吸系统", "第六章 循环系统" }));
+    await Check("审稿", () => ai.ReviewContributionAsync("膈的主动脉裂孔平第几胸椎？",
+        new[] { "第8胸椎", "第10胸椎", "第12胸椎" }, 2, "主动脉裂孔平第12胸椎，有主动脉和胸导管通过。"));
+    await Check("证据核查", () => ai.CheckEvidenceAsync("膈有几个裂孔？", excerpt));
+
+    try { Directory.Delete(dir, true); } catch { }
+    return 0;
+}
+
 async Task<int> VerifyRestoreAsync(SessionInfo session)
 {
     const string device = "restore-probe-q1";

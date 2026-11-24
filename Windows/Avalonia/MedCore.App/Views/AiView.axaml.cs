@@ -23,8 +23,9 @@ public partial class AiView : UserControl
             : "尚未设置 Key。前往 platform.deepseek.com 获取后填入。";
     }
 
-    private static string Mask(string key) =>
-        key.Length <= 8 ? "****" : key[..4] + "…" + key[^4..];
+    private static string Mask(string key) => key.Length <= 8 ? "****" : key[..4] + "…" + key[^4..];
+    private string T(string name) => this.FindControl<TextBox>(name)!.Text?.Trim() ?? "";
+    private void Say(string text) => this.FindControl<TextBlock>("Answer")!.Text = text;
 
     private void OnSaveKey(object? sender, RoutedEventArgs e)
     {
@@ -33,43 +34,79 @@ public partial class AiView : UserControl
         UpdateStatus();
     }
 
-    private void OnClearKey(object? sender, RoutedEventArgs e)
-    {
-        App.Ai.SaveKey("");
-        UpdateStatus();
-    }
+    private void OnClearKey(object? sender, RoutedEventArgs e) { App.Ai.SaveKey(""); UpdateStatus(); }
 
     private void OnModelChanged(object? sender, SelectionChangedEventArgs e)
     {
         if (this.FindControl<ComboBox>("ModelBox")!.SelectedItem is string m) App.Ai.Model = m;
     }
 
-    private void OnFillFromQuestion(object? sender, RoutedEventArgs e)
+    private async Task Run(Func<Task<AiReply>> action)
     {
-        var q = App.Bank.FirstOrDefault();
-        if (q is null) return;
-        this.FindControl<TextBox>("ContextBox")!.Text =
-            $"题干：{q.Prompt}\n选项：{string.Join("；", q.Options)}\n解析：{q.Explanation}";
-        this.FindControl<TextBox>("QuestionBox")!.Text = "请解释这道题的考点，并指出错误选项为什么错。";
+        if (!App.Ai.Ready) { Say("请先设置 API Key。"); return; }
+        Say("正在生成…");
+        this.FindControl<TextBlock>("Usage")!.Text = "";
+        try
+        {
+            var r = await action();
+            Say(r.Content);
+            this.FindControl<TextBlock>("Usage")!.Text =
+                $"{r.Model} · 输入 {r.PromptTokens} / 输出 {r.CompletionTokens} tokens";
+        }
+        catch (Exception ex) { Say(ex.Message); }
     }
 
     private async void OnAsk(object? sender, RoutedEventArgs e)
     {
-        var question = this.FindControl<TextBox>("QuestionBox")!.Text?.Trim() ?? "";
-        if (question.Length == 0) { this.FindControl<TextBlock>("Answer")!.Text = "请先填写问题。"; return; }
-        var context = this.FindControl<TextBox>("ContextBox")!.Text;
-        this.FindControl<TextBlock>("Answer")!.Text = "正在生成…";
-        this.FindControl<TextBlock>("Usage")!.Text = "";
-        try
-        {
-            var reply = await App.Ai.AskAsync(question, context);
-            this.FindControl<TextBlock>("Answer")!.Text = reply.Content;
-            this.FindControl<TextBlock>("Usage")!.Text =
-                $"{reply.Model} · 输入 {reply.PromptTokens} / 输出 {reply.CompletionTokens} tokens";
-        }
-        catch (Exception ex)
-        {
-            this.FindControl<TextBlock>("Answer")!.Text = ex.Message;
-        }
+        var q = T("AskQuestion");
+        if (q.Length == 0) { Say("请填写问题。"); return; }
+        await Run(() => App.Ai.AskAsync(q, T("AskContext")));
+    }
+
+    private async void OnQuiz(object? sender, RoutedEventArgs e)
+    {
+        var ex = T("QuizExcerpt");
+        if (ex.Length == 0) { Say("请填写教材片段。"); return; }
+        await Run(() => App.Ai.GenerateQuizAsync(ex, T("QuizRequirement")));
+    }
+
+    private async void OnExplain(object? sender, RoutedEventArgs e)
+    {
+        var opts = T("ExpOptions").Split('|', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+        if (opts.Length < 2) { Say("至少两个选项，用 | 分隔。"); return; }
+        if (!int.TryParse(T("ExpAnswer"), out var a) || a < 0 || a >= opts.Length) { Say("答案序号超出范围。"); return; }
+        await Run(() => App.Ai.ExplainQuestionAsync(T("ExpPrompt"), opts, new[] { a }, T("ExpEvidence")));
+    }
+
+    private async void OnSuggestExam(object? sender, RoutedEventArgs e)
+    {
+        var book = T("ExamTextbook");
+        var chapter = T("ExamChapter");
+        var available = App.Bank.Count(q => (book.Length == 0 || q.Textbook == book) &&
+                                            (chapter.Length == 0 || q.Chapter == chapter));
+        await Run(() => App.Ai.SuggestExamAsync(book.Length == 0 ? "全部教材" : book,
+                                                chapter.Length == 0 ? "全部章节" : chapter, available));
+    }
+
+    private async void OnMatchChapter(object? sender, RoutedEventArgs e)
+    {
+        var point = T("MatchPoint");
+        if (point.Length == 0) { Say("请填写知识点。"); return; }
+        var chapters = App.Bank.Select(q => q.Chapter).Where(c => c.Length > 0).Distinct().ToList();
+        await Run(() => App.Ai.MatchChapterAsync(point, chapters));
+    }
+
+    private async void OnReview(object? sender, RoutedEventArgs e)
+    {
+        var opts = T("RevOptions").Split('|', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+        if (opts.Length < 2) { Say("至少两个选项。"); return; }
+        int.TryParse(T("RevAnswer"), out var a);
+        await Run(() => App.Ai.ReviewContributionAsync(T("RevPrompt"), opts, a, T("RevExplain")));
+    }
+
+    private async void OnEvidence(object? sender, RoutedEventArgs e)
+    {
+        if (T("EvPrompt").Length == 0 || T("EvText").Length == 0) { Say("请填写题干与教材原文。"); return; }
+        await Run(() => App.Ai.CheckEvidenceAsync(T("EvPrompt"), T("EvText")));
     }
 }
