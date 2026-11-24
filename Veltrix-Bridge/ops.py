@@ -21,6 +21,7 @@ import phoenix
 STORE = Path.home() / 'Veltrix-Workspace' / 'ops'
 DECISIONS = Path.home() / 'Veltrix-Workspace' / 'logs' / 'resources-decisions.jsonl'
 NODES = ('mac', 'windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
+VM_NODES = ('macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
 
 
 def now():
@@ -72,6 +73,11 @@ def plan(simulate=None):
     for node in offline:
         tasks.append({'kind': 'reconnect', 'node': node, 'risk': 'low',
                       'reason': '节点不可达', 'action': '有限重试（最多 3 次）'})
+        # VM 关机（而非网络抖动）时，重连没意义，需要上电
+        if node in VM_NODES:
+            tasks.append({'kind': 'power_on', 'node': node, 'risk': 'medium',
+                          'reason': '虚拟机可能已关机（重连无效）',
+                          'action': 'pool.start 上电（需确认，可能影响内存）'})
     try:
         verify = phoenix.verify('daily')
         if not verify.get('ok'):
