@@ -331,6 +331,15 @@ def build_home(lang):
 <p class="center" style="margin-top:var(--s4)"><a class="btn btn-ghost" href="{esc(p('/trust.html', lang))}">{L_('进入信任中心','Visit the trust centre')}</a></p>
 </div></section>
 
+
+<section class="section-soft"><div class="wrap">
+<div class="center section-intro"><div class="eyebrow">{L_('支持','Support')}</div>
+<h2>{L_('遇到问题从哪里开始','Where to start when something breaks')}</h2></div>
+<div class="grid g3">
+<div class="card"><h3>{L_('快速入门','Getting started')}</h3><p>{L_('安装、选教材、开始练习，三步走完。','Install, pick a textbook, start practising.')}</p><p style="margin-top:10px"><a href="{esc(p('/docs/getting-started.html', lang))}">{L_('阅读','Read')} →</a></p></div>
+<div class="card"><h3>{L_('安装指南','Installation')}</h3><p>{L_('三个平台的安装、卸载与首次运行提示。','Install, uninstall and first-run prompts for all three platforms.')}</p><p style="margin-top:10px"><a href="{esc(p('/docs/installation.html', lang))}">{L_('阅读','Read')} →</a></p></div>
+<div class="card"><h3>{L_('问题反馈','Feedback')}</h3><p>{L_('邮件反馈，请附平台、版本与复现步骤。','Email us with platform, version and reproduction steps.')}</p><p style="margin-top:10px"><a href="mailto:support@getmedcore.com">support@getmedcore.com</a></p></div>
+</div></div></section>
 <section><div class="wrap center">
 <div class="eyebrow">{L_('开始使用','Get started')}</div>
 <h2>{L_('下载并在一分钟内开始','Download and start in a minute')}</h2>
@@ -515,6 +524,28 @@ TECH = [
   ["教材原文以「第 N 页」分页解析","练目到页码的映射来自人工审核的链接数据","每条链接含页码、标练、锚点原文与段落哈希"],["Pages parsed from per-page markers","Mapping comes from human-reviewed link data","Each link carries page, heading, anchor and paragraph hash"],
   ["三种显示口径：已核实、推断待核实、无定位","不编造页码"],["Three display states: verified, inferred, none","Pages are never invented"],
   ["覆盖范围与练库不完全重合"],["Coverage does not yet match the whole bank"]),
+ ("cross-platform-data","Cross-Platform Data","跨平台数据架构","Cross-platform data architecture",
+  "同一套表结构与同步协议，让 macOS 与 Windows 读写同一份学习数据。","One schema and sync protocol so macOS and Windows share the same study data.",
+  ["两端使用同构的本地表：attempts、mistakes、annotations、private_questions、private_knowledge",
+   "同步记录含 entity / id / modifiedAt / syncVersion / payload / revision",
+   "新记录以 syncVersion 0 提交，冲突按服务端最新版本重试，删除基于最高版本提交"],
+  ["Both clients use the same tables: attempts, mistakes, annotations, private_questions, private_knowledge",
+   "Records carry entity, id, modifiedAt, syncVersion, payload and revision",
+   "New records submit with syncVersion 0; conflicts retry against the latest version"],
+  ["跨设备恢复已端到端验证","增量同步，不重传全量","删除操作有版本保护"],
+  ["Cross-device restore verified end to end","Incremental sync, no full re-upload","Deletions are version-protected"],
+  ["暂不支持多端同时编辑同一条记录的自动合并"],["No automatic merge when two devices edit the same record"]),
+ ("ai-assistance","AI Assistance","AI 学习辅助","AI assistance",
+  "把模型能力限定在用户选中的片段内，用于出题、解析与审稿。","Model assistance bounded to the excerpt you select.",
+  ["请求只包含当前显示的片段与问题，不含整本教材、历史或身份",
+   "system prompt 要求「只依据片段回答，缺依据时明说」",
+   "API Key 仅存本机，不参与同步"],
+  ["Requests contain only the visible excerpt and your question",
+   "The system prompt requires answers grounded in the excerpt only",
+   "API keys stay on the device and are never synced"],
+  ["七种用途：问答、出题、解析、组卷建议、章节匹配、审稿、证据核查","用户自备 Key，不产生服务端成本"],
+  ["Seven uses: ask, generate, explain, blueprint, chapter match, review, evidence check","User-supplied keys; no server-side cost"],
+  ["输出仅供参考，必须人工核对","依赖第三方模型可用性"],["Output is advisory and must be verified","Depends on third-party model availability"]),
  ("learning-analytics","Learning Analytics", "学习分析","Learning analytics",
   "把作答记录变成可读的薄弱点清单。","Turn answer records into a readable list of weak spots.",
   ["统计每次作答的正确与否与耗时","按章节聚合正确率并升序排列","错练、收藏、掌握状态分开记录"],["Records correctness and elapsed time per attempt","Aggregates accuracy per chapter, ascending","Misses, favourites and mastery tracked separately"],
@@ -621,9 +652,9 @@ def build_download(lang):
 <p class="muted" style="margin-bottom:var(--s3)">{L_('所有下载地址与上方的当前版本一致，仅架构不同。','Same version as above, different architecture.')}</p>
 <div class="table-wrap"><table>
 <thead><tr><th>{L_('平台','Platform')}</th><th>{L_('架构','Architecture')}</th><th>{L_('大小','Size')}</th><th></th></tr></thead><tbody>
-<tr><td>Windows</td><td>ARM64</td><td>45,991,108</td><td><a href="/downloads/MedCore-1.0.0-arm64-portable.zip" download>{L_('下载','Download')}</a></td></tr>
-<tr><td>Windows</td><td>x64（免安装）</td><td>48,280,347</td><td><a href="/downloads/MedCore-1.0.0-x64-portable.zip" download>{L_('下载','Download')}</a></td></tr>
-<tr><td>macOS</td><td>{L_('通用版','Universal')}</td><td>27,453,581</td><td><a href="/downloads/MedCore-1.0.0-219.zip" download>{L_('下载','Download')}</a></td></tr>
+<tr><td>Windows</td><td>ARM64</td><td>{fmt_size(45991108)}</td><td><a href="/downloads/MedCore-1.0.0-arm64-portable.zip" download>{L_('下载','Download')}</a></td></tr>
+<tr><td>Windows</td><td>x64（免安装）</td><td>{fmt_size(48280347)}</td><td><a href="/downloads/MedCore-1.0.0-x64-portable.zip" download>{L_('下载','Download')}</a></td></tr>
+<tr><td>macOS</td><td>{L_('通用版','Universal')}</td><td>{fmt_size(27453581)}</td><td><a href="/downloads/MedCore-1.0.0-219.zip" download>{L_('下载','Download')}</a></td></tr>
 </tbody></table></div></div>
 
 <div style="margin-top:var(--s6)" id="requirements"><h2>{L_('系统要求','Requirements')}</h2>
@@ -1003,6 +1034,18 @@ if __name__ == "__main__":
           ("六、协议变更与联系" if lang=="zh" else "6. Changes and contact",
            "本协议更新时会在本页标注新的更新日期，继续使用即视为接受更新后的条款。协议问题请联系 support@getmedcore.com。" if lang=="zh" else "Updates are dated on this page; continued use means acceptance. Contact support@getmedcore.com."),
         ]))
+        built.append(build_legal(lang, "license", "版权与许可", "Copyright and Licences", [
+          ("教材与题库版权" if lang=="zh" else "Textbook and bank copyright",
+           "应用内置的《人体解剖学》与《中医基础理论》教材原文、公共题库与教材依据数据，版权归各自权利人所有。这些内容仅授权你在本产品内用于个人学习，不得复制、导出分发或用于任何商业用途。" if lang=="zh" else "The bundled textbook text, public question bank and reference data remain the property of their rights holders. They are licensed for personal study inside this product only, and may not be copied, redistributed or used commercially."),
+          ("你创建的内容" if lang=="zh" else "Content you create",
+           "你自行录入的私人题目、私人知识点、笔记与收藏归你所有。你可以随时通过导入导出功能取回这些数据的 JSON 副本。" if lang=="zh" else "Private questions, private knowledge points, notes and favourites you create are yours. You can export them as JSON at any time."),
+          ("社区投稿" if lang=="zh" else "Community submissions",
+           "你通过社区投稿提交的题目，视为授权本项目在公共题库中审核、编辑与使用。投稿内容必须是你的原创，或你拥有相应授权。" if lang=="zh" else "Questions submitted through community submission may be reviewed, edited and used in the public bank. Submissions must be your own work or properly licensed."),
+          ("开源组件" if lang=="zh" else "Open source components",
+           "客户端使用 Avalonia、SkiaSharp、Microsoft.Data.Sqlite 等开源组件，各组件遵循其各自的许可证。完整许可证清单随安装包一同发布，也可通过邮件索取。" if lang=="zh" else "The client uses open source components including Avalonia, SkiaSharp and Microsoft.Data.Sqlite, each under its own licence. The full licence list ships with the installer and is available on request."),
+          ("商标" if lang=="zh" else "Trademarks",
+           "MedCore 名称与标识为本项目所有。文中出现的其他产品名称与商标归各自所有者所有，仅用于说明用途。" if lang=="zh" else "The MedCore name and mark belong to this project. Other product names and trademarks belong to their owners and are used for identification only."),
+        ]))
         built.append(build_legal(lang, "security", "安全与验证", "Security", [
           ("签名与公证状态" if lang=="zh" else "Signing and notarization",
            "macOS 安装包已通过 Apple 公证。Windows 安装包目前未做代码签名，首次运行时系统可能提示未知发布者。我们不会要求你关闭系统安全机制，只提供「更多信息 → 仍要运行」这一常规路径。" if lang=="zh" else "macOS builds are notarized. Windows builds are not code-signed yet, so the system may warn on first run. We never ask you to disable system security; only the standard More info → Run anyway path."),
@@ -1012,8 +1055,36 @@ if __name__ == "__main__":
            "所有本机数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除。备份时复制该文件夹即可。" if lang=="zh" else "All local data lives in a MedCore folder in your user directory and survives uninstall. Copy that folder to back up."),
           ("传输安全" if lang=="zh" else "Transport",
            "账号与同步请求全部通过 HTTPS 传输。客户端不包含任何明文凭据。AI Key 仅保存在本机，不参与同步。" if lang=="zh" else "Account and sync traffic uses HTTPS only. The client embeds no plaintext credentials. AI keys stay on the device and are not synced."),
+          ("安全问题报告" if lang=="zh" else "Reporting a vulnerability",
+           "如果你发现安全漏洞，请发送邮件至 security@getmedcore.com，说明复现步骤与影响范围。请不要公开披露，也不要附带真实用户数据。我们会在确认后回复处理计划。" if lang=="zh" else "If you find a vulnerability, email security@getmedcore.com with reproduction steps and impact. Please do not disclose publicly, and do not include real user data. We will reply with a plan once confirmed."),
           ("第三方服务" if lang=="zh" else "Third parties",
            "本项目仅使用两个第三方服务：邮件发送（用于登录验证码）与模型推理（用于 AI 功能，需你自备 Key）。除此之外不接入第三方统计、广告或追踪服务。" if lang=="zh" else "Only two third parties are used: email delivery for sign-in codes, and model inference for AI features with your own key. No third-party analytics, advertising or tracking."),
         ]))
+    # 全部页面生成后扫描 dist 重建搜索索引
+    import json as _json
+    for lg in ("zh", "en"):
+        base = DIST / ("en" if lg == "en" else "")
+        items = []
+        for f in sorted(base.rglob("*.html")):
+            if "variants" in f.parts:
+                continue
+            if lg == "zh" and "en" in f.relative_to(DIST).parts:
+                continue
+            txt = f.read_text(encoding="utf-8")
+            m = re.search(r"<title>(.*?) — MedCore</title>", txt, re.S)
+            title = html.unescape(m.group(1)).strip() if m else f.stem
+            bodym = re.search(r'<main id="main">(.*?)</main>', txt, re.S)
+            body = bodym.group(1) if bodym else txt
+            body = re.sub(r"<script.*?</script>", " ", body, flags=re.S)
+            body = re.sub(r"<[^>]+>", " ", body)
+            body = re.sub(r"\s+", " ", html.unescape(body)).strip()
+            rel = "/" + str(f.relative_to(base))
+            if rel.endswith("/index.html"):
+                rel = rel[: -len("index.html")]
+            items.append({"p": rel, "t": title, "b": body[:400]})
+        (base / "search-index.json").write_text(
+            _json.dumps(items, ensure_ascii=False), encoding="utf-8")
+        print(f"  索引 {lg}: {len(items)} 条")
+
     print(f"生成 {len(built)} 个页面")
 
