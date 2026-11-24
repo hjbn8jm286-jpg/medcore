@@ -199,13 +199,16 @@ def director():
                      'lease_remaining': state.get('remaining_seconds'),
                      'idle_minutes': round((time.time() - used) / 60, 1) if used else None})
     history = []
-    path = STORE / 'history.jsonl'
-    if path.is_file():
+    # 合并 standby 自身历史 + 租约历史（两者都在 Veltrix-Workspace 下）
+    for path in (STORE / 'history.jsonl', Path.home() / 'Veltrix-Workspace' / 'leases' / 'history.jsonl'):
+        if not path.is_file():
+            continue
         try:
             lines = path.read_text(encoding='utf-8').strip().splitlines()[-10:]
-            history = [json.loads(line) for line in lines if line.strip()]
+            history.extend(json.loads(line) for line in lines if line.strip())
         except (OSError, ValueError):
-            history = []
+            pass
+    history = sorted(history, key=lambda x: x.get('at') or '')[-10:]
     return {'pressure': pressure, 'disk': rc.get('disk'), 'load': rc.get('load'),
             'profile': profile, 'nodes': rows, 'history': history,
             'online': sum(1 for r in rows if r['online']), 'total': len(rows)}
