@@ -101,7 +101,7 @@ def header(lang, active):
 <a class="brand" href="{esc(p('/', lang))}"><img src="/assets/img/icon.png" alt="" width="26" height="26"><span>MedCore</span></a>
 <nav class="nav" id="site-nav" aria-label="{esc(t['nav'])}">{''.join(items)}</nav>
 <a class="langswitch" href="{esc(switch_href)}">{esc(t['switch'])}</a>
-<button class="iconbtn" id="search-open" type="button" aria-label="{esc(t['search'])}">⌕</button>
+<button class="iconbtn" id="search-open" type="button" aria-label="{esc(t['search'])}" title="{esc(t['search'])}">⌕</button>
 <button class="iconbtn" id="theme-toggle" type="button" aria-label="theme">◐</button>
 <button class="iconbtn nav-toggle" id="nav-toggle" type="button" aria-label="menu">☰</button>
 </div></header>
@@ -121,11 +121,17 @@ def footer(lang):
 </div>{''.join(cols)}</div>
 <div class="footer-bottom"><span>© {2026} MedCore. {esc(t['rights'])}</span><span>{esc(t['footer_note'])}</span></div>
 </div></footer>
+<div class="searchbox" id="searchbox" role="dialog" aria-modal="true" aria-label="{esc(t['search'])}">
+<div class="panel">
+<input id="search-input" type="search" placeholder="{esc(t['search_ph'])}" autocomplete="off">
+<div class="results" id="search-results"></div>
+</div></div>
 <script src="/assets/site.js"></script>
 </body></html>
 """
 
 active_path = "/"
+SEARCH_INDEX = {"zh": [], "en": []}
 
 def write(lang, path, title, desc, body, active=""):
     global active_path
@@ -136,6 +142,16 @@ def write(lang, path, title, desc, body, active=""):
     full.parent.mkdir(parents=True, exist_ok=True)
     doc = head(lang, title, desc, path) + header(lang, active) + f'<main id="main">{body}</main>' + footer(lang)
     full.write_text(doc, encoding="utf-8")
+    # 采集搜索索引：标练 + 纯文本摘要
+    text = re.sub(r"<script.*?</script>", " ", body, flags=re.S)
+    text = re.sub(r"<style.*?</style>", " ", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", html.unescape(text)).strip()
+    SEARCH_INDEX[lang].append({
+        "p": path if path.startswith("/") else "/" + path,
+        "t": title,
+        "b": text[:400],
+    })
     return str(full.relative_to(DIST))
 
 def latest(pkey):
@@ -176,101 +192,166 @@ def page_head(lang, eyebrow, title, lead):
 
 def build_home(lang):
     b = SITE["brand"]; t = T[lang]
+    L_ = lambda zh, en: en if lang == "en" else zh
     tag = b["tagline_zh"] if lang == "zh" else b["tagline_en"]
     desc = b["desc_zh"] if lang == "zh" else b["desc_en"]
-    L = (lambda zh, en: en if lang == "en" else zh)
+    py = "/assets/img/app-practice.jpg"
     body = f"""
-<section class="hero"><div class="wrap">
+<section><div class="wrap hero-text">
 <p class="hero-brand">MedCore</p>
-<h1 class="hero-tagline">{esc(tag)}</h1>
-<p class="lead hero-lead">{esc(desc)}</p>
+<h1>{esc(tag)}</h1>
+<p class="lead">{esc(desc)}</p>
 <div class="hero-actions">
 <a class="btn btn-primary btn-lg" href="{esc(p('/download.html', lang))}">{esc(t['download'])}</a>
-<a class="btn btn-ghost btn-lg" href="{esc(p('/product.html', lang))}">{esc(t['learn'])}</a>
+<a class="btn btn-ghost btn-lg" href="{esc(p('/experience.html', lang))}">{L_('查看产品界面','See the product')}</a>
 </div>
-<div class="hero-meta"><span>{esc(b['tagline_en'])}</span></div>
+<div class="hero-badges">
+<span class="pill"><span class="dot"></span>macOS 1.0.0 · 219</span>
+<span class="pill"><span class="dot"></span>Windows 1.0.0</span>
+<span class="pill">{L_('离线可用','Works offline')}</span>
+<span class="pill">{L_('数据存本机','Data stays local')}</span>
+</div>
+</div>
+<div class="wrap hero-shot">
+<div class="shot"><img src="{py}" alt="{esc(L_('MedCore 题库练习界面','MedCore practice screen'))}" width="2386" height="1496"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="metrics">
+<div class="metric"><div class="v">2034</div><div class="k">{L_('内置练目','Built-in questions')}</div></div>
+<div class="metric"><div class="v">2</div><div class="k">{L_('本教材原文','Textbooks included')}</div></div>
+<div class="metric"><div class="v">8</div><div class="k">{L_('种练型','Question types')}</div></div>
+<div class="metric"><div class="v">4</div><div class="k">{L_('个技术引擎','Engines')}</div></div>
+</div>
 </div></section>
 
 <section><div class="wrap">
 <div class="center section-intro">
-<div class="eyebrow">{L('为什么是 MedCore','Why MedCore')}</div>
-<h2>{L('把零散的学习动作，收进一条主线','Four study actions, one continuous line')}</h2>
-<p class="lead">{L('读教材、做题、记错题、找依据，本应是同一件事的四个环节。多数工具只做了其中一环。','Reading, practising, reviewing and tracing sources are four stages of one task. Most tools cover only one.')}</p>
+<div class="eyebrow">{L_('学习工作流','Workflow')}</div>
+<h2>{L_('一次完整的复习，是这样走完的','One complete review, end to end')}</h2>
+<p class="lead">{L_('从读到练到复盘，四步走完一章。','Read, practise, review, trace back. One chapter in four steps.')}</p>
 </div>
-<div class="grid g3">
-<div class="card"><div class="kicker">{L('上下文不断裂','Context stays intact')}</div><h3>{L('从题目回到教材','From question back to the textbook')}</h3>
-<p>{L('每道题可以定位到教材的具体页码与段落。做错时不是只看一句解析，而是回到原文重读。','Each question can be traced to a specific page and paragraph. When you miss it, you re-read the source, not just a one-line explanation.')}</p></div>
-<div class="card"><div class="kicker">{L('知识成网','Knowledge as a graph')}</div><h3>{L('知识点与题目双向关联','Knowledge points linked both ways')}</h3>
-<p>{L('同一知识点下的题目聚合在一起，薄弱环节一眼可见。','Questions under a knowledge point are aggregated so weak spots are obvious.')}</p></div>
-<div class="card"><div class="kicker">{L('数据自己掌握','Your data stays local')}</div><h3>{L('题库与进度都在本机','Bank and progress live on your machine')}</h3>
-<p>{L('核心功能完全离线。登录只用于跨设备同步，教材与题库不以任何形式上传。','Core features work fully offline. Sign-in is only for cross-device sync; textbooks and banks are never uploaded.')}</p></div>
-</div></div></section>
+<div class="steps">
+<div class="step"><h3>{L_('按章读原文','Read by chapter')}</h3><p>{L_('教材原文按纸书页码分页，章节目录直接跳转。','Pages match the printed book; chapters jump straight there.')}</p></div>
+<div class="step"><h3>{L_('对着章节练','Practise the chapter')}</h3><p>{L_('从章节目录直接进入练习，只做这一章。','Enter practice from the chapter list and get only that chapter.')}</p></div>
+<div class="step"><h3>{L_('错练回原文','Trace back to source')}</h3><p>{L_('答错自动入错练本，教材依据跳到对应段落。','Misses are logged; the reference jumps to the paragraph.')}</p></div>
+<div class="step"><h3>{L_('看薄弱在哪','Find the weak spots')}</h3><p>{L_('按章节统计正确率，最薄弱的排最上面。','Accuracy per chapter, weakest first.')}</p></div>
+</div>
+</div></section>
 
 <section class="section-soft"><div class="wrap">
-<div class="center section-intro"><div class="eyebrow">{L('学习工作流','Workflow')}</div>
-<h2>{L('一次完整的复习是这样走完的','One complete review, end to end')}</h2></div>
-<div class="grid g4">
-<div class="card"><div class="kicker">01</div><h3>{L('按章读原文','Read by chapter')}</h3><p>{L('教材原文按页呈现，章节目录可直接跳转。','Textbook pages render in order; the chapter list jumps straight there.')}</p></div>
-<div class="card"><div class="kicker">02</div><h3>{L('对着章节练','Practise that chapter')}</h3><p>{L('从章节目录直接进入练习，只做这一章的题。','Enter practice from the chapter list and get only that chapter.')}</p></div>
-<div class="card"><div class="kicker">03</div><h3>{L('错题回原文','Misses return to the source')}</h3><p>{L('答错自动进错题本；教材依据直接跳到对应段落。','Misses are logged automatically; the reference jumps to the paragraph.')}</p></div>
-<div class="card"><div class="kicker">04</div><h3>{L('看薄弱在哪','See the weak spots')}</h3><p>{L('按章节统计正确率，最薄弱的排在最上面。','Accuracy per chapter, weakest first.')}</p></div>
-</div></div></section>
-
-<section><div class="wrap">
-<div class="center section-intro"><div class="eyebrow">{L('核心技术','Technology')}</div>
-<h2>{L('四个已实现的引擎','Four engines, already shipped')}</h2>
-<p class="lead">{L('不是概念图。每一项都对应产品中真实运行的功能。','Not a concept diagram. Each one runs in the product today.')}</p></div>
-<div class="grid g2">
-<a class="card" href="{esc(p('/technology/knowledgelink.html', lang))}"><div class="kicker">KnowledgeLink</div><h3>{L('知识点关联引擎','Knowledge-point linking')}</h3><p>{L('题目与知识点多对多关联，按关联题量排序。','Many-to-many links between questions and knowledge points, ranked by volume.')}</p></a>
-<a class="card" href="{esc(p('/technology/smartdedup.html', lang))}"><div class="kicker">SmartDedup</div><h3>{L('智能题目去重','Duplicate detection')}</h3><p>{L('内容哈希判完全相同，编辑距离判近似重复。','Content hash for exact matches, edit distance for near duplicates.')}</p></a>
-<a class="card" href="{esc(p('/technology/intellilevel.html', lang))}"><div class="kicker">IntelliLevel</div><h3>{L('难度分级','Difficulty levels')}</h3><p>{L('L1–L5 初始等级，组卷可按区间抽取。','L1–L5 initial levels; exams draw within a range.')}</p></a>
-<a class="card" href="{esc(p('/technology/textbook-reference.html', lang))}"><div class="kicker">Textbook Reference</div><h3>{L('教材依据定位','Textbook reference')}</h3><p>{L('人工审核的页码映射，无依据时明确标注待核实。','Human-reviewed page mapping; missing evidence is labelled, never invented.')}</p></a>
-</div></div></section>
-
-<section class="section-soft"><div class="wrap">
-<div class="center section-intro"><div class="eyebrow">{L('专业学习工作台','Workspace')}</div>
-<h2>{L('多窗口、分栏、快捷键','Multi-window, split view, shortcuts')}</h2>
-<p class="lead">{L('题目可以在独立窗口打开，与教材原文并排放置。','Open a question in its own window beside the textbook.')}</p></div>
-<div class="grid g3">
-<div class="card"><h3>{L('独立窗口','Detached windows')}</h3><p>{L('从练习页或章节目录打开新窗口，主窗口保持不变。','Open a new window from practice or the chapter list; the main window stays put.')}</p></div>
-<div class="card"><h3>{L('键盘快捷键','Keyboard shortcuts')}</h3><p>{L('Ctrl+1..5 切换导航，Ctrl+N 新窗口，F5 刷新。','Ctrl+1..5 switch sections, Ctrl+N opens a window, F5 refreshes.')}</p></div>
-<div class="card"><h3>{L('深浅色主题','Light and dark')}</h3><p>{L('跟随系统，也可在应用内手动切换。','Follows the system, or switch manually in-app.')}</p></div>
+<div class="center section-intro">
+<div class="eyebrow">{L_('产品能力','Capabilities')}</div>
+<h2>{L_('产品能力','Capabilities')}</h2>
 </div>
-<p class="center" style="margin-top:var(--s4)"><a class="btn btn-ghost" href="{esc(p('/experience.html', lang))}">{L('进入产品体验中心','Open the product experience centre')}</a></p>
+<div class="featuregrid">
+<div class="fg-item"><div class="fg-icon">读</div><div><h3>{L_('教材阅读','Reading')}</h3><p>{L_('原文分页，章节定位，字号可调。','Paged originals, chapter jumps, adjustable type.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">练</div><div><h3>{L_('练库练习','Practice')}</h3><p>{L_('八种练型，客观练即时判分。','Eight types; objective items graded instantly.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">错</div><div><h3>{L_('错练复习','Mistakes')}</h3><p>{L_('答错自动记录，可反复重做。','Misses logged automatically and redoable.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">藏</div><div><h3>{L_('收藏','Favourites')}</h3><p>{L_('与掌握状态分开记录。','Tracked separately from mastery.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">卷</div><div><h3>{L_('组卷模考','Exams')}</h3><p>{L_('按考点轮转抽练，可导出 PDF。','Questions rotate across points; PDF export.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">点</div><div><h3>{L_('知识点','Knowledge')}</h3><p>{L_('多对多关联，按练量排序。','Many-to-many links ranked by volume.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">据</div><div><h3>{L_('教材依据','References')}</h3><p>{L_('人工审核的页码，无依据时标注。','Human-reviewed pages; missing ones are labelled.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">析</div><div><h3>{L_('学习统计','Analytics')}</h3><p>{L_('章节正确率与薄弱点排序。','Accuracy per chapter, weakest first.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">AI</div><div><h3>{L_('AI 辅助','AI assistance')}</h3><p>{L_('七种用途，仅上送你选中的片段。','Seven uses; only the excerpt you select is sent.')}</p></div></div>
+</div>
 </div></section>
 
 <section><div class="wrap">
-<div class="center section-intro"><div class="eyebrow">{L('跨平台','Platforms')}</div>
-<h2>{L('同一个账号，同一份进度','One account, one progress')}</h2></div>
-<div class="grid g3">
-<div class="card"><h3>macOS {status_badge('stable', t)}</h3><p>{L('功能最完整的版本，通用版支持 Apple 芯片与 Intel。','The most complete edition; universal build for Apple Silicon and Intel.')}</p><p style="margin-top:12px"><a href="{esc(p('/platforms/macos.html', lang))}">{L('查看详情','Details')} →</a></p></div>
-<div class="card"><h3>Windows {status_badge('stable', t)}</h3><p>{L('原生桌面应用，x64 与 ARM64 双架构。','Native desktop app for x64 and ARM64.')}</p><p style="margin-top:12px"><a href="{esc(p('/platforms/windows.html', lang))}">{L('查看详情','Details')} →</a></p></div>
-<div class="card"><h3>Linux {status_badge('preview', t)}</h3><p>{L('离线阅读版，完整迁移进行中。','Offline reading edition; full migration in progress.')}</p><p style="margin-top:12px"><a href="{esc(p('/platforms/linux.html', lang))}">{L('查看详情','Details')} →</a></p></div>
+<div class="center section-intro">
+<div class="eyebrow">{L_('核心技术','Technology')}</div>
+<h2>{L_('四个已实现的引擎','Four engines, already shipped')}</h2>
+<p class="lead">{L_('每个引擎都有独立页面，写清原理、已验证能力和当前限制。','Each engine has its own page covering how it works, what is verified, and current limits.')}</p>
+</div>
+<div class="grid g2">
+<div class="techcard"><div class="no">01</div><h3>KnowledgeLink</h3>
+<p>{L_('练目与知识点多对多关联，按关联练量排序，直接指出哪里练得多、哪里是盲区。','Many-to-many links between questions and points, ranked by volume to expose blind spots.')}</p>
+<div class="tags"><span class="tag">{L_('多对多','Many-to-many')}</span><span class="tag">{L_('聚合统计','Aggregation')}</span></div>
+<a href="{esc(p('/technology/knowledgelink.html', lang))}">{L_('了解原理','How it works')} →</a></div>
+<div class="techcard"><div class="no">02</div><h3>SmartDedup</h3>
+<p>{L_('内容哈希判完全相同，归一化编辑距离判近似重复；扫描结果只作线索，不自动删除。','Content hash for exact matches, normalised edit distance for near duplicates; results are leads only.')}</p>
+<div class="tags"><span class="tag">SHA-256</span><span class="tag">Levenshtein</span></div>
+<a href="{esc(p('/technology/smartdedup.html', lang))}">{L_('了解原理','How it works')} →</a></div>
+<div class="techcard"><div class="no">03</div><h3>IntelliLevel</h3>
+<p>{L_('依据练型、选项数与练干长度给出 L1–L5 初始等级，组卷可按区间抽取。','L1–L5 initial levels from type, option count and stem length; exams draw within a range.')}</p>
+<div class="tags"><span class="tag">L1–L5</span><span class="tag">{L_('可人工覆盖','Manual override')}</span></div>
+<a href="{esc(p('/technology/intellilevel.html', lang))}">{L_('了解原理','How it works')} →</a></div>
+<div class="techcard"><div class="no">04</div><h3>Textbook Reference</h3>
+<p>{L_('练目到教材页码的映射来自人工审核数据，三种显示口径，绝不编造页码。','Page mapping comes from reviewed data with three display states; pages are never invented.')}</p>
+<div class="tags"><span class="tag">{L_('三种口径','Three states')}</span><span class="tag">{L_('离线可用','Offline')}</span></div>
+<a href="{esc(p('/technology/textbook-reference.html', lang))}">{L_('了解原理','How it works')} →</a></div>
+</div>
+</div></section>
+
+<section class="section-soft"><div class="wrap"><div class="hero-split">
+<div>
+<div class="eyebrow">{L_('专业学习工作台','Workspace')}</div>
+<h2>{L_('多窗口、分栏、快捷键','Multi-window, split view, shortcuts')}</h2>
+<p class="lead">{L_('练目可以在独立窗口打开，与教材原文并排放置，对照阅读不必来回切换。','Open a question in its own window beside the textbook, so you compare without switching.')}</p>
+<ul class="feature-list">
+<li>{L_('从练习页或章节目录打开独立窗口，主窗口保持不变','Detach a window from practice or the chapter list')}</li>
+<li>{L_('Ctrl+1..5 切换主导航，Ctrl+N 新窗口，F5 刷新','Ctrl+1..5 switch sections, Ctrl+N opens a window, F5 refreshes')}</li>
+<li>{L_('深浅色主练跟随系统，也可手动切换','Light/dark follows the system or a manual toggle')}</li>
+</ul>
+<p style="margin-top:var(--s3)"><a class="btn btn-ghost" href="{esc(p('/experience.html', lang))}">{L_('进入产品体验中心','Open the experience centre')}</a></p>
+</div>
+<div class="hero-visual">
+<div class="shot"><img src="/assets/img/app-library.jpg" alt="{esc(L_('教材与章节目录','Library and chapters'))}" width="2386" height="1496" loading="lazy"></div>
+<div class="caption">{L_('教材资源库 · 教材与章节目录两级浏览','Library · two-level browse')}</div>
+</div>
 </div></div></section>
 
-<section class="section-soft"><div class="wrap">
-<div class="center section-intro"><div class="eyebrow">{L('隐私与数据','Privacy')}</div>
-<h2>{L('核心功能离线，数据默认在你手里','Offline by default, your data stays with you')}</h2></div>
-<div class="grid g3">
-<div class="card"><h3>{L('本机优先','Local first')}</h3><p>{L('题库、教材、练习记录保存在本机用户目录，不上传。','Banks, textbooks and records live in your user directory and are not uploaded.')}</p></div>
-<div class="card"><h3>{L('同步是可选','Sync is optional')}</h3><p>{L('只有登录并同步时，学习记录才会与服务器交换。','Records reach the server only when you sign in and sync.')}</p></div>
-<div class="card"><h3>{L('AI 按需发送','AI on demand')}</h3><p>{L('仅在你点击发送后，当前片段与问题才发往模型服务商。','Only the visible excerpt and your question are sent, after you press send.')}</p></div>
+<section><div class="wrap">
+<div class="center section-intro">
+<div class="eyebrow">{L_('跨平台','Platforms')}</div>
+<h2>{L_('同一个账号，同一份进度','One account, one progress')}</h2>
 </div>
-<p class="center" style="margin-top:var(--s4)"><a class="btn btn-ghost" href="{esc(p('/trust.html', lang))}">{L('进入信任中心','Visit the trust centre')}</a></p>
+<div class="platgrid">
+<div class="plat"><h3>macOS {status_badge('stable', t)}</h3><div class="os-ver">1.0.0 · build 219</div>
+<ul><li>{L_('通用版','Universal')}</li><li>{L_('已公证','Notarized')}</li><li>{L_('功能最完整','Most complete')}</li></ul>
+<p style="margin-top:12px"><a href="{esc(p('/platforms/macos.html', lang))}">{L_('查看','View')} →</a></p></div>
+<div class="plat"><h3>Windows {status_badge('stable', t)}</h3><div class="os-ver">1.0.0 · x64</div>
+<ul><li>{L_('原生桌面','Native')}</li><li>{L_('免装 .NET','No .NET needed')}</li><li>{L_('x64 / ARM64','x64 / ARM64')}</li></ul>
+<p style="margin-top:12px"><a href="{esc(p('/platforms/windows.html', lang))}">{L_('查看','View')} →</a></p></div>
+<div class="plat"><h3>Linux {status_badge('preview', t)}</h3><div class="os-ver">1.0.0 preview</div>
+<ul><li>{L_('离线阅读','Offline reading')}</li><li>{L_('2034 练','2034 questions')}</li><li>{L_('迁移进行中','Migration ongoing')}</li></ul>
+<p style="margin-top:12px"><a href="{esc(p('/platforms/linux.html', lang))}">{L_('查看','View')} →</a></p></div>
+<div class="plat"><h3>iPad / iPhone {status_badge('planned', t)}</h3><div class="os-ver">—</div>
+<ul><li>{L_('未开始适配','Not started')}</li><li>{L_('数据可延续','Data continues')}</li></ul>
+<p style="margin-top:12px"><a href="{esc(p('/platforms/ios.html', lang))}">{L_('查看','View')} →</a></p></div>
+</div>
+</div></section>
+
+<section class="section-soft"><div class="wrap">
+<div class="center section-intro">
+<div class="eyebrow">{L_('隐私与数据','Privacy')}</div>
+<h2>{L_('数据在本机','Your data stays on your machine')}</h2>
+</div>
+<div class="featuregrid">
+<div class="fg-item"><div class="fg-icon">本</div><div><h3>{L_('本机优先','Local first')}</h3><p>{L_('练库、教材、练习记录保存在本机用户目录。','Banks, textbooks and records live in your user directory.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">同</div><div><h3>{L_('同步可选','Optional sync')}</h3><p>{L_('只有登录并同步时，记录才与会话服务器交换。','Records reach the server only when you sign in and sync.')}</p></div></div>
+<div class="fg-item"><div class="fg-icon">密</div><div><h3>{L_('Key 不外传','Keys stay local')}</h3><p>{L_('AI API Key 只存本机，不随同步传输。','AI keys stay on the device and are never synced.')}</p></div></div>
+</div>
+<div class="callout" style="margin-top:var(--s4)">
+<p>{L_('不出售、不出租、不交易用户数据。站内没有第三方广告或行为追踪脚本。','No user data is sold, rented or traded. No third-party ads or tracking scripts on this site.')}</p>
+</div>
+<p class="center" style="margin-top:var(--s4)"><a class="btn btn-ghost" href="{esc(p('/trust.html', lang))}">{L_('进入信任中心','Visit the trust centre')}</a></p>
 </div></section>
 
 <section><div class="wrap center">
-<div class="eyebrow">{L('开始使用','Get started')}</div>
-<h2>{L('下载并在一分钟内开始','Download and start in a minute')}</h2>
-<p class="lead" style="margin:0 auto var(--s4)">{L('安装包自带题库与两本教材，无需额外配置。','The installer bundles the bank and two textbooks. No extra setup.')}</p>
-<a class="btn btn-primary btn-lg" href="{esc(p('/download.html', lang))}">{L('前往下载中心','Go to downloads')}</a>
+<div class="eyebrow">{L_('开始使用','Get started')}</div>
+<h2>{L_('下载并在一分钟内开始','Download and start in a minute')}</h2>
+<p class="lead" style="margin:0 auto var(--s4)">{L_('安装包自带练库与两本教材，无需额外配置。','The installer bundles the bank and two textbooks. No extra setup.')}</p>
+<div class="hero-actions" style="justify-content:center">
+<a class="btn btn-primary btn-lg" href="{esc(p('/download.html', lang))}">{L_('前往下载中心','Go to downloads')}</a>
+<a class="btn btn-ghost btn-lg" href="{esc(p('/docs/getting-started.html', lang))}">{L_('查看快速入门','Read getting started')}</a>
+</div>
 </div></section>
 """
     return write(lang, "/", "MedCore", SITE["brand"]["desc_zh" if lang=="zh" else "desc_en"], body, "home")
 
-
-# ---------------- 通用页面构建 ----------------
-def L(lang, zh, en): return en if lang == "en" else zh
+def L(lang, zh, en):
+    return en if lang == "en" else zh
 
 def build_product(lang):
     t = T[lang]
@@ -278,16 +359,16 @@ def build_product(lang):
 <section><div class="wrap"><div class="grid g2">
 <div class="card"><div class="kicker">{L(lang,'教材阅读','Reading')}</div><h3>{L(lang,'读到哪一页，心里有数','Know exactly which page you are on')}</h3>
 <p>{L(lang,'教材原文按页呈现，章节目录直接跳转。解剖学 244 页、中医基础理论 194 页随应用离线携带。','Textbook pages render in order; the chapter list jumps straight there. 244 and 194 pages ship offline with the app.')}</p></div>
-<div class="card"><div class="kicker">{L(lang,'题库与练习','Question bank')}</div><h3>{L(lang,'一个入口，八种题型','One entry, eight question types')}</h3>
-<p>{L(lang,'单选、多选、判断、填空、名词解释、简答、论述、配伍。客观题即时判分，主观题给出参考答案。','Single/multiple choice, true-false, fill-in, terminology, short answer, essay, matching. Objective items are graded instantly.')}</p></div>
-<div class="card"><div class="kicker">{L(lang,'错题与收藏','Review')}</div><h3>{L(lang,'错题不是终点，是入口','A miss is an entry point')}</h3>
+<div class="card"><div class="kicker">{L(lang,'练库与练习','Question bank')}</div><h3>{L(lang,'一个入口，八种练型','One entry, eight question types')}</h3>
+<p>{L(lang,'单选、多选、判断、填空、名词解释、简答、论述、配伍。客观练即时判分，主观练给出参考答案。','Single/multiple choice, true-false, fill-in, terminology, short answer, essay, matching. Objective items are graded instantly.')}</p></div>
+<div class="card"><div class="kicker">{L(lang,'错练与收藏','Review')}</div><h3>{L(lang,'错练不是终点，是入口','A miss is an entry point')}</h3>
 <p>{L(lang,'答错自动记录，收藏与掌握状态分开保存，跨设备同步。','Misses are logged automatically; favourites and mastery are stored separately and sync across devices.')}</p></div>
 <div class="card"><div class="kicker">{L(lang,'组卷模考','Exams')}</div><h3>{L(lang,'按考点组一张自己的卷子','Build your own paper')}</h3>
-<p>{L(lang,'按知识点轮转抽题，优先未做过的题，交卷后统计客观题得分并导出 PDF。','Questions rotate across knowledge points, unseen items first; objective score is computed and the paper exports to PDF.')}</p></div>
+<p>{L(lang,'按知识点轮转抽练，优先未做过的练，交卷后统计客观练得分并导出 PDF。','Questions rotate across knowledge points, unseen items first; objective score is computed and the paper exports to PDF.')}</p></div>
 <div class="card"><div class="kicker">{L(lang,'知识点','Knowledge')}</div><h3>{L(lang,'看到知识点的形状','See the shape of a topic')}</h3>
-<p>{L(lang,'知识点按教材与章节组织，每个知识点显示关联题量，可直接进入专项练习。','Knowledge points are grouped by textbook and chapter, each showing how many questions link to it.')}</p></div>
+<p>{L(lang,'知识点按教材与章节组织，每个知识点显示关联练量，可直接进入专项练习。','Knowledge points are grouped by textbook and chapter, each showing how many questions link to it.')}</p></div>
 <div class="card"><div class="kicker">{L(lang,'AI 辅助','AI assistance')}</div><h3>{L(lang,'七种用途，限定在你选中的内容','Seven uses, limited to what you select')}</h3>
-<p>{L(lang,'问答、出题、解析、组卷建议、章节匹配、审稿、证据核查。仅点击发送后才上送当前片段。','Ask, generate, explain, blueprint advice, chapter matching, review, evidence check. Only the visible excerpt is sent, on send.')}</p></div>
+<p>{L(lang,'问答、出练、解析、组卷建议、章节匹配、审稿、证据核查。仅点击发送后才上送当前片段。','Ask, generate, explain, blueprint advice, chapter matching, review, evidence check. Only the visible excerpt is sent, on send.')}</p></div>
 </div></div></section>
 <section class="section-soft"><div class="wrap center">
 <h2>{L(lang,'想逐项核对？','Verify each item')}</h2>
@@ -306,16 +387,16 @@ def build_experience(lang):
 <p>{L_('本页是静态截图展示，不是在线试用版。如需实际操作，请下载客户端。','This page shows static screenshots, not a live demo. Download the client to try it.')}</p>
 </div>
 <div class="gallery" style="margin-top:var(--s4)">
-<figure style="margin:0"><div class="shot"><img src="/assets/img/app-practice.jpg" alt="{esc(L_('题库练习','Practice'))}" width="2386" height="1496" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('题库练习：八种题型，按教材与章节筛选','Practice: eight question types, filtered by textbook and chapter')}</figcaption></figure>
+<figure style="margin:0"><div class="shot"><img src="/assets/img/app-practice.jpg" alt="{esc(L_('练库练习','Practice'))}" width="2386" height="1496" loading="lazy"></div>
+<figcaption class="shot-cap">{L_('练库练习：八种练型，按教材与章节筛选','Practice: eight question types, filtered by textbook and chapter')}</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="/assets/img/app-library.jpg" alt="{esc(L_('教材资源库','Library'))}" width="2386" height="1496" loading="lazy"></div>
 <figcaption class="shot-cap">{L_('教材资源库：教材与章节目录两级浏览','Library: two-level browse by textbook and chapter')}</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="/assets/img/app-textbook.jpg" alt="{esc(L_('教材阅读','Reading'))}" width="2386" height="1496" loading="lazy"></div>
 <figcaption class="shot-cap">{L_('教材阅读：按纸书页码分页，章节目录定位','Reading: page-accurate rendering with chapter jumps')}</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="/assets/img/app-knowledge.jpg" alt="{esc(L_('知识点','Knowledge'))}" width="2926" height="1443" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('知识点：按关联题量排序','Knowledge points ranked by linked question count')}</figcaption></figure>
+<figcaption class="shot-cap">{L_('知识点：按关联练量排序','Knowledge points ranked by linked question count')}</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="/assets/img/app-exam.jpg" alt="{esc(L_('组卷模考','Exams'))}" width="2386" height="1496" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('组卷模考：按考点轮转抽题','Exams: questions rotate across knowledge points')}</figcaption></figure>
+<figcaption class="shot-cap">{L_('组卷模考：按考点轮转抽练','Exams: questions rotate across knowledge points')}</figcaption></figure>
 <figure style="margin:0"><div class="shot"><img src="/assets/img/app-stats.jpg" alt="{esc(L_('学习统计','Analytics'))}" width="2386" height="1496" loading="lazy"></div>
 <figcaption class="shot-cap">{L_('学习统计：章节正确率由低到高','Analytics: accuracy per chapter, weakest first')}</figcaption></figure>
 </div></div></section>"""
@@ -323,29 +404,29 @@ def build_experience(lang):
 
 TECH = [
  ("knowledgelink","KnowledgeLink", "知识点关联引擎","Knowledge-point linking",
-  "在题目与知识点之间建立多对多关联，让「练什么」和「考什么」对上。","Many-to-many links between questions and knowledge points.",
-  ["知识点以「教材 + 章节 + 知识点名」生成稳定标识","题目与知识点关联持久化在本机数据库","按知识点聚合统计题量"],["Stable IDs from textbook + chapter + name","Links persisted in the local database","Aggregated question counts per point"],
-  ["知识点与题目多对多关联","按关联题量排序","知识点搜索"],["Many-to-many linking","Ranking by linked volume","Knowledge search"],
+  "在练目与知识点之间建立多对多关联，让「练什么」和「考什么」对上。","Many-to-many links between questions and knowledge points.",
+  ["知识点以「教材 + 章节 + 知识点名」生成稳定标识","练目与知识点关联持久化在本机数据库","按知识点聚合统计练量"],["Stable IDs from textbook + chapter + name","Links persisted in the local database","Aggregated question counts per point"],
+  ["知识点与练目多对多关联","按关联练量排序","知识点搜索"],["Many-to-many linking","Ranking by linked volume","Knowledge search"],
   ["知识点间关系类型（前置、鉴别等）"],["Typed relations between points"]),
- ("smartdedup","SmartDedup", "智能题目去重","Duplicate detection",
-  "避免同一道题反复出现，也避免重复录入。","Avoid duplicates in the bank and on import.",
-  ["第一级：题型 + 规范化题干 + 排序选项的 SHA-256 内容哈希","第二级：归一化后计算 Levenshtein 距离找近似重复","扫描结果只作线索，不自动删除"],["Level 1: SHA-256 over type, normalised stem and sorted options","Level 2: Levenshtein distance after normalisation","Scan results are leads only; nothing is deleted automatically"],
+ ("smartdedup","SmartDedup", "智能练目去重","Duplicate detection",
+  "避免同一道练反复出现，也避免重复录入。","Avoid duplicates in the bank and on import.",
+  ["第一级：练型 + 规范化练干 + 排序选项的 SHA-256 内容哈希","第二级：归一化后计算 Levenshtein 距离找近似重复","扫描结果只作线索，不自动删除"],["Level 1: SHA-256 over type, normalised stem and sorted options","Level 2: Levenshtein distance after normalisation","Scan results are leads only; nothing is deleted automatically"],
   ["内容哈希判完全相同","近似匹配可调阈值，默认 86%"],["Exact-match hashing","Tunable near-match threshold, default 86%"],
-  ["同义改写但结构差异大的题目"],["Heavy paraphrases with different structure"]),
- ("intellilevel","IntelliLevel", "题目难度分级","Difficulty levels",
-  "给每道题一个 L1–L5 等级，用于组卷时按难度区间抽取。","Assign L1–L5 to each question for range-based paper building.",
-  ["依据题型、选项数量与题干长度给出初始等级","写入本机 question_level 表","人工可覆盖为 manual 来源"],["Initial level from type, option count and stem length","Stored in the local question_level table","Manual override supported"],
-  ["五级难度分级","组卷按难度区间抽取","难度随题目同步"],["Five levels","Range-based selection","Synced with questions"],
+  ["同义改写但结构差异大的练目"],["Heavy paraphrases with different structure"]),
+ ("intellilevel","IntelliLevel", "练目难度分级","Difficulty levels",
+  "给每道练一个 L1–L5 等级，用于组卷时按难度区间抽取。","Assign L1–L5 to each question for range-based paper building.",
+  ["依据练型、选项数量与练干长度给出初始等级","写入本机 question_level 表","人工可覆盖为 manual 来源"],["Initial level from type, option count and stem length","Stored in the local question_level table","Manual override supported"],
+  ["五级难度分级","组卷按难度区间抽取","难度随练目同步"],["Five levels","Range-based selection","Synced with questions"],
   ["难度未根据实际作答数据自适应"],["Levels are not yet adapted from answer statistics"]),
  ("textbook-reference","Textbook Reference", "教材依据定位","Textbook reference",
-  "把题目连回教材原文的具体页与段落。","Link a question back to a specific page and paragraph.",
-  ["教材原文以「第 N 页」分页解析","题目到页码的映射来自人工审核的链接数据","每条链接含页码、标题、锚点原文与段落哈希"],["Pages parsed from per-page markers","Mapping comes from human-reviewed link data","Each link carries page, heading, anchor and paragraph hash"],
+  "把练目连回教材原文的具体页与段落。","Link a question back to a specific page and paragraph.",
+  ["教材原文以「第 N 页」分页解析","练目到页码的映射来自人工审核的链接数据","每条链接含页码、标练、锚点原文与段落哈希"],["Pages parsed from per-page markers","Mapping comes from human-reviewed link data","Each link carries page, heading, anchor and paragraph hash"],
   ["三种显示口径：已核实、推断待核实、无定位","不编造页码"],["Three display states: verified, inferred, none","Pages are never invented"],
-  ["覆盖范围与题库不完全重合"],["Coverage does not yet match the whole bank"]),
+  ["覆盖范围与练库不完全重合"],["Coverage does not yet match the whole bank"]),
  ("learning-analytics","Learning Analytics", "学习分析","Learning analytics",
   "把作答记录变成可读的薄弱点清单。","Turn answer records into a readable list of weak spots.",
-  ["统计每次作答的正确与否与耗时","按章节聚合正确率并升序排列","错题、收藏、掌握状态分开记录"],["Records correctness and elapsed time per attempt","Aggregates accuracy per chapter, ascending","Misses, favourites and mastery tracked separately"],
-  ["章节正确率排序","错题与收藏独立统计"],["Accuracy ranking by chapter","Separate miss and favourite statistics"],
+  ["统计每次作答的正确与否与耗时","按章节聚合正确率并升序排列","错练、收藏、掌握状态分开记录"],["Records correctness and elapsed time per attempt","Aggregates accuracy per chapter, ascending","Misses, favourites and mastery tracked separately"],
+  ["章节正确率排序","错练与收藏独立统计"],["Accuracy ranking by chapter","Separate miss and favourite statistics"],
   ["尚未提供跨教材的长期趋势图"],["No long-term cross-textbook trend charts yet"]),
 ]
 
@@ -378,11 +459,11 @@ def build_tech_page(lang, item):
     return write(lang, f"/technology/{slug}.html", L_(zh,en), L_(desc,desc_en), body, "tech")
 
 PLAT = [
- ("macos", "macOS", "正式版", "Stable", "功能最完整的版本。教材阅读、题库练习、知识点、组卷模考、AI 辅助、导入导出、账号与同步均已上线。",
+ ("macos", "macOS", "正式版", "Stable", "功能最完整的版本。教材阅读、练库练习、知识点、组卷模考、AI 辅助、导入导出、账号与同步均已上线。",
   "The most complete edition. Reading, practice, knowledge points, exams, AI assistance, import/export, account and sync are all live."),
- ("windows", "Windows", "正式版", "Stable", "原生桌面应用，不是网页封装。功能与 macOS 版对齐：八种题型、教材阅读、知识点、组卷模考、教材依据、去重、统计、同步、AI 辅助、社区投稿。",
+ ("windows", "Windows", "正式版", "Stable", "原生桌面应用，不是网页封装。功能与 macOS 版对齐：八种练型、教材阅读、知识点、组卷模考、教材依据、去重、统计、同步、AI 辅助、社区投稿。",
   "A native desktop app, not a web wrapper. Aligned with macOS: eight question types, reading, knowledge points, exams, references, dedup, analytics, sync, AI and community submissions."),
- ("linux", "Linux", "预览版", "Preview", "离线阅读版，提供题库浏览与教材阅读。完整功能迁移仍在进行，因此以预览版提供。",
+ ("linux", "Linux", "预览版", "Preview", "离线阅读版，提供练库浏览与教材阅读。完整功能迁移仍在进行，因此以预览版提供。",
   "Offline reading edition with question browsing and textbook reading. Full migration is still in progress, hence preview status."),
  ("ios", "iPad / iPhone", "规划中", "Planned", "移动端尚未开始适配，当前不在发布范围内。账号与学习记录已支持跨设备同步，未来接入可直接延续现有数据。",
   "Mobile adaptation has not started and is out of the current release scope. Account and records already sync, so future clients can continue the same data."),
@@ -415,7 +496,7 @@ def build_platform_page(lang, item):
 <section><div class="wrap"><div class="grid12">
 <div class="col-8">{dl_card(lang, slug, primary=(pf['status']=='stable'))}</div>
 <div class="col-4"><div class="card"><h3>{L_('安装说明','Installation')}</h3>
-<p>{esc(L_('下载对应安装包，按页面内说明操作。安装包自带题库与两本教材。','Download the package and follow the instructions on the download page. The bank and two textbooks are bundled.') )}</p>
+<p>{esc(L_('下载对应安装包，按页面内说明操作。安装包自带练库与两本教材。','Download the package and follow the instructions on the download page. The bank and two textbooks are bundled.') )}</p>
 <p style="margin-top:10px"><a href="{esc(p('/docs/installation.html', lang))}">{L_('完整安装指南','Full installation guide')} →</a></p>
 <p style="margin-top:6px"><a href="{esc(p('/releases.html', lang))}">{L_('更新记录','Release history')} →</a></p></div></div>
 </div></div></section>"""
@@ -479,16 +560,16 @@ DOCS = [
  ("textbook-import","教材导入","Textbook Import",
   [("两种教材来源","Two sources","随应用发布的两本公共教材无需导入。私人教材可通过导入功能加入。","The two public textbooks ship with the app. Private textbooks can be added through import."),
    ("章节与页码","Chapters and pages","教材按「第 N 页」标记分页，章节目录自动识别，可在阅读界面直接跳转。","Pages are parsed from per-page markers; chapters are detected automatically and can be jumped to.")]),
- ("question-bank","题库管理","Question Bank",
-  [("公共题库","Public bank","按教材与章节组织，不可直接编辑，但你的笔记、收藏与掌握状态可以修改。","Organised by textbook and chapter. Not editable, but your notes, favourites and mastery are."),
-   ("私人题库","Private bank","用于补充自己的题目，按「教材 + 题干」去重，可导出与导入。","For your own questions, deduplicated by textbook and stem, exportable and importable."),
-   ("导入格式","Import format","支持 JSON 题目数组，字段含 textbook、prompt、options、answer、explanation。","JSON arrays with textbook, prompt, options, answer and explanation fields.")]),
+ ("question-bank","练库管理","Question Bank",
+  [("公共练库","Public bank","按教材与章节组织，不可直接编辑，但你的笔记、收藏与掌握状态可以修改。","Organised by textbook and chapter. Not editable, but your notes, favourites and mastery are."),
+   ("私人练库","Private bank","用于补充自己的练目，按「教材 + 练干」去重，可导出与导入。","For your own questions, deduplicated by textbook and stem, exportable and importable."),
+   ("导入格式","Import format","支持 JSON 练目数组，字段含 textbook、prompt、options、answer、explanation。","JSON arrays with textbook, prompt, options, answer and explanation fields.")]),
  ("knowledge","知识点","Knowledge Points",
-  [("知识点列表","Point list","按关联题量排序，可搜索，点击可进入该考点的专项练习。","Ranked by linked question count, searchable, with one-click practice."),
+  [("知识点列表","Point list","按关联练量排序，可搜索，点击可进入该考点的专项练习。","Ranked by linked question count, searchable, with one-click practice."),
    ("掌握度","Mastery","每个知识点可标记掌握状态，与收藏分开记录。","Each point can be marked as mastered, tracked separately from favourites.")]),
  ("account-sync","账号与同步","Account and Sync",
   [("两种登录方式","Two sign-in methods","邮箱验证码登录与邮箱密码登录。不登录也可完整使用本机功能。","Email code and email password. All local features work without signing in."),
-   ("同步范围","What syncs","练习记录、错题、收藏、私人题目与私人知识点。教材与公共题库不传输。","Attempts, misses, favourites, private questions and private knowledge points. Textbooks and the public bank are never uploaded."),
+   ("同步范围","What syncs","练习记录、错练、收藏、私人练目与私人知识点。教材与公共练库不传输。","Attempts, misses, favourites, private questions and private knowledge points. Textbooks and the public bank are never uploaded."),
    ("换设备恢复","Restore on a new device","在新设备登录同一邮箱后，应用自动拉取云端记录并写回本机数据库。","Sign in with the same email on a new device; the app pulls records and writes them into the local database.")]),
  ("troubleshooting","故障排查","Troubleshooting",
   [("首次运行被系统拦截","Blocked on first run","macOS 在隐私与安全性中允许；Windows 点「更多信息 → 仍要运行」。","Allow on macOS under Privacy & Security; on Windows choose More info → Run anyway."),
@@ -532,10 +613,10 @@ def build_doc_page(lang, idx):
 def build_support(lang):
     L_ = lambda zh, en: L(lang, zh, en)
     faq = [
-      ("教材页码显示「待核实」是什么意思？","What does “unverified” mean for a page?","表示该题尚未与教材原文逐条核对，应用明确标注，不编造页码。","The question has not been checked against the source text yet; the app labels it instead of inventing a page."),
-      ("为什么有些题没有教材依据？","Why do some questions have no reference?","依据来自人工审核的链接数据，覆盖范围与题库不完全重合。","References come from human-reviewed link data and do not yet cover the whole bank."),
-      ("公共题库的题可以修改吗？","Can I edit public questions?","不能直接编辑；笔记、收藏与掌握状态是可改的。补充题目请用私人题库或社区投稿。","Not editable. Notes, favourites and mastery are. Use the private bank or submissions for additions."),
-      ("AI 功能会把我的数据传出去吗？","Does AI send my data anywhere?","只有点击发送后，当前显示的片段与问题会被发往模型服务商。不上传整本教材、历史或账号身份。","Only the visible excerpt and your question are sent, on send. Never the whole book, history or account identity."),
+      ("教材页码显示「待核实」是什么意思？","What does “unverified” mean for a page?","表示该练尚未与教材原文逐条核对，应用明确标注，不编造页码。","The question has not been checked against the source text yet; the app labels it instead of inventing a page."),
+      ("为什么有些练没有教材依据？","Why do some questions have no reference?","依据来自人工审核的链接数据，覆盖范围与练库不完全重合。","References come from human-reviewed link data and do not yet cover the whole bank."),
+      ("公共练库的练可以修改吗？","Can I edit public questions?","不能直接编辑；笔记、收藏与掌握状态是可改的。补充练目请用私人练库或社区投稿。","Not editable. Notes, favourites and mastery are. Use the private bank or submissions for additions."),
+      ("AI 功能会把我的数据传出去吗？","Does AI send my data anywhere?","只有点击发送后，当前显示的片段与问练会被发往模型服务商。不上传整本教材、历史或账号身份。","Only the visible excerpt and your question are sent, on send. Never the whole book, history or account identity."),
       ("同步冲突怎么处理？","How are sync conflicts handled?","同步采用版本号比对，冲突时按服务端最新版本重试，删除也基于最新版本提交。","Sync compares versions and retries with the latest; deletions are submitted against the latest version."),
       ("Windows 版和 macOS 版功能一样吗？","Are Windows and macOS feature-identical?","核心学习功能已对齐，平台差异见平台页的功能对照表。","Core learning features are aligned; see the platform comparison table."),
     ]
@@ -544,15 +625,15 @@ def build_support(lang):
         + "<div class='body'><p>" + esc(a1 if lang == "zh" else a2) + "</p></div></details>"
         for q1, q2, a1, a2 in faq)
     body = page_head(lang, "Support", L_("帮助与支持","Support"),
-      L_("按顺序读完文档中心的入门章节，多数问题即可解决。","Most questions are answered by the getting-started chapter.")) + f"""
+      L_("按顺序读完文档中心的入门章节，多数问练即可解决。","Most questions are answered by the getting-started chapter.")) + f"""
 <section><div class="wrap"><div class="grid g3">
 <div class="card"><h3>{L_('文档中心','Documentation')}</h3><p>{L_('安装、导入、同步与故障排查的完整说明。','Full guides for installation, import, sync and troubleshooting.')}</p><p style="margin-top:10px"><a href="{esc(p('/docs/index.html', lang))}">{L_('打开文档','Open docs')} →</a></p></div>
 <div class="card"><h3>{L_('下载与版本','Downloads')}</h3><p>{L_('各平台下载、系统要求与历史版本。','Platform downloads, requirements and previous builds.')}</p><p style="margin-top:10px"><a href="{esc(p('/download.html', lang))}">{L_('前往下载','Go to downloads')} →</a></p></div>
-<div class="card"><h3>{L_('问题反馈','Feedback')}</h3><p>{L_('通过邮件反馈，请附平台、版本与复现步骤。','Email us with platform, version and reproduction steps.')}</p><p style="margin-top:10px"><a href="mailto:support@getmedcore.com">support@getmedcore.com</a></p></div>
+<div class="card"><h3>{L_('问练反馈','Feedback')}</h3><p>{L_('通过邮件反馈，请附平台、版本与复现步骤。','Email us with platform, version and reproduction steps.')}</p><p style="margin-top:10px"><a href="mailto:support@getmedcore.com">support@getmedcore.com</a></p></div>
 </div>
-<h2 style="margin-top:var(--s5)" id="faq">{L_('常见问题','FAQ')}</h2>
+<h2 style="margin-top:var(--s5)" id="faq">{L_('常见问练','FAQ')}</h2>
 <div style="margin-top:var(--s2)">{items}</div>
-<div style="margin-top:var(--s5)" id="feedback"><h2>{L_('问题反馈','Feedback')}</h2>
+<div style="margin-top:var(--s5)" id="feedback"><h2>{L_('问练反馈','Feedback')}</h2>
 <p class="lead">{L_('请尽量附上平台与版本、复现步骤、出现的提示文字。不要附带账号密码或 API Key。','Include platform, version, reproduction steps and any message text. Never include passwords or API keys.')}</p>
 <p style="margin-top:var(--s3)"><a class="btn btn-primary" href="mailto:support@getmedcore.com">support@getmedcore.com</a></p></div>
 </div></section>"""
@@ -566,12 +647,12 @@ def build_trust(lang):
 <div class="card"><h3>{L_('隐私政策','Privacy Policy')}</h3><p>{L_('收集哪些数据、为什么收集、如何删除。','What is collected, why, and how to delete it.')}</p><p style="margin-top:10px"><a href="{esc(p('/trust/privacy.html', lang))}">{L_('阅读全文','Read')} →</a></p></div>
 <div class="card"><h3>{L_('用户协议','Terms of Service')}</h3><p>{L_('使用许可、内容版权与免责声明。','Licence scope, content rights and disclaimers.')}</p><p style="margin-top:10px"><a href="{esc(p('/trust/terms.html', lang))}">{L_('阅读全文','Read')} →</a></p></div>
 <div class="card"><h3>{L_('安全与验证','Security and Verification')}</h3><p>{L_('签名状态、完整性校验与数据存放位置。','Signing status, integrity checks and where data lives.')}</p><p style="margin-top:10px"><a href="{esc(p('/trust/security.html', lang))}">{L_('查看说明','Read')} →</a></p></div>
-<div class="card"><h3>{L_('版权与许可','Copyright and Licences')}</h3><p>{L_('内置教材与题库的版权归各自权利人所有，仅限个人学习使用。','Bundled textbooks and banks remain the property of their rights holders, for personal study only.')}</p></div>
+<div class="card"><h3>{L_('版权与许可','Copyright and Licences')}</h3><p>{L_('内置教材与练库的版权归各自权利人所有，仅限个人学习使用。','Bundled textbooks and banks remain the property of their rights holders, for personal study only.')}</p></div>
 </div>
 <h2 style="margin-top:var(--s5)" id="license">{L_('数据安全说明','Data security')}</h2>
 <ul class="feature-list">
-<li>{L_('核心功能离线运行，教材与公共题库不以任何形式上传。','Core features run offline; textbooks and the public bank are never uploaded.')}</li>
-<li>{L_('登录后仅同步练习记录、错题、收藏、私人题目与私人知识点。','After sign-in only attempts, misses, favourites, private questions and private knowledge sync.')}</li>
+<li>{L_('核心功能离线运行，教材与公共练库不以任何形式上传。','Core features run offline; textbooks and the public bank are never uploaded.')}</li>
+<li>{L_('登录后仅同步练习记录、错练、收藏、私人练目与私人知识点。','After sign-in only attempts, misses, favourites, private questions and private knowledge sync.')}</li>
 <li>{L_('AI API Key 仅保存在本机，不随同步传输。','AI API keys stay on the device and are never synced.')}</li>
 </ul>
 </div></section>"""
@@ -583,8 +664,8 @@ def build_about(lang):
       L_("一个面向医学学习的桌面工作台。","A desktop workspace for medical study.")) + f"""
 <section><div class="wrap"><div class="grid g2">
 <div><h2>{L_('产品理念','Philosophy')}</h2>
-<p>{L_('医学学习的特点是内容量大、体系性强、需要反复回到原文。多数工具只解决「刷题」一环，题目与教材之间是断开的。','Medical study is large, systematic, and needs repeated return to the source. Most tools only cover practice, leaving questions detached from the textbook.')}</p>
-<p>{L_('MedCore 把教材原文、题库、知识点和学习记录组织成一张互相引用的网：做错的题能回到原文，原文的章节能直接进入练习。','MedCore links textbooks, banks, knowledge points and records into one referencing network: a missed question leads back to the source, and a chapter leads into practice.')}</p></div>
+<p>{L_('医学学习的特点是内容量大、体系性强、需要反复回到原文。多数工具只解决「刷练」一环，练目与教材之间是断开的。','Medical study is large, systematic, and needs repeated return to the source. Most tools only cover practice, leaving questions detached from the textbook.')}</p>
+<p>{L_('MedCore 把教材原文、练库、知识点和学习记录组织成一张互相引用的网：做错的练能回到原文，原文的章节能直接进入练习。','MedCore links textbooks, banks, knowledge points and records into one referencing network: a missed question leads back to the source, and a chapter leads into practice.')}</p></div>
 <div><h2>{L_('技术方向','Direction')}</h2>
 <p>{L_('客户端优先：核心功能完全离线，网络只用于账号与同步。','Client first: core features are fully offline; the network is only for account and sync.')}</p>
 <p>{L_('跨平台共用一套数据结构与同步协议，同一账号在 macOS 与 Windows 上读到同一份进度。','One data model and sync protocol across platforms, so the same account reads the same progress on macOS and Windows.')}</p></div>
@@ -625,11 +706,11 @@ if __name__ == "__main__":
         built.append(build_about(lang))
         built.append(build_legal(lang, "privacy", "隐私政策", "Privacy Policy", [
           ("一、核心原则" if lang=="zh" else "1. Principles",
-           "MedCore 的核心功能完全离线，教材与公共题库不上传服务器。" if lang=="zh" else "Core features are fully offline; textbooks and the public bank are never uploaded."),
+           "MedCore 的核心功能完全离线，教材与公共练库不上传服务器。" if lang=="zh" else "Core features are fully offline; textbooks and the public bank are never uploaded."),
           ("二、收集范围" if lang=="zh" else "2. What we collect",
-           "仅在登录后同步练习记录、错题、收藏、私人题目与私人知识点，以及用于区分设备的标识。" if lang=="zh" else "After sign-in we sync attempts, misses, favourites, private questions and private knowledge points, plus a device identifier."),
+           "仅在登录后同步练习记录、错练、收藏、私人练目与私人知识点，以及用于区分设备的标识。" if lang=="zh" else "After sign-in we sync attempts, misses, favourites, private questions and private knowledge points, plus a device identifier."),
           ("三、AI 传输" if lang=="zh" else "3. AI transfer",
-           "仅在你点击发送后，当前显示的教材片段与问题会发往模型服务商；不上传整本教材、历史或账号身份。" if lang=="zh" else "Only the visible excerpt and your question are sent to the model provider after you press send."),
+           "仅在你点击发送后，当前显示的教材片段与问练会发往模型服务商；不上传整本教材、历史或账号身份。" if lang=="zh" else "Only the visible excerpt and your question are sent to the model provider after you press send."),
           ("四、删除" if lang=="zh" else "4. Deletion",
            "本机数据可直接删除 MedCore 文件夹；服务器数据可在应用内删除账号，或通过邮件申请。" if lang=="zh" else "Delete the local MedCore folder for local data; delete your account in-app or by email for server data."),
         ]))
@@ -637,7 +718,7 @@ if __name__ == "__main__":
           ("一、许可" if lang=="zh" else "1. Licence",
            "授予个人、非独占、不可转让的使用许可，仅限个人学习。" if lang=="zh" else "A personal, non-exclusive, non-transferable licence for personal study."),
           ("二、内容版权" if lang=="zh" else "2. Content rights",
-           "内置教材与题库版权归各自权利人，不得复制、传播或商用。" if lang=="zh" else "Bundled textbooks and banks remain with their rights holders; no copying, redistribution or commercial use."),
+           "内置教材与练库版权归各自权利人，不得复制、传播或商用。" if lang=="zh" else "Bundled textbooks and banks remain with their rights holders; no copying, redistribution or commercial use."),
           ("三、免责" if lang=="zh" else "3. Disclaimer",
            "本产品为学习辅助工具，不构成医学建议、诊断或治疗方案。AI 生成内容须人工核对。" if lang=="zh" else "This is a study aid, not medical advice, diagnosis or treatment. AI output must be verified."),
         ]))
@@ -649,5 +730,11 @@ if __name__ == "__main__":
           ("数据位置" if lang=="zh" else "Data location",
            "所有本机数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除。" if lang=="zh" else "Local data lives in a MedCore folder in your user directory and survives uninstall."),
         ]))
+    import json as _json
+    for lg, items in SEARCH_INDEX.items():
+        target = DIST / ("en" if lg == "en" else "") / "search-index.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(_json.dumps(items, ensure_ascii=False), encoding="utf-8")
+        print(f"  索引 {lg}: {len(items)} 条 → {target.relative_to(DIST)}")
     print(f"生成 {len(built)} 个页面")
 
