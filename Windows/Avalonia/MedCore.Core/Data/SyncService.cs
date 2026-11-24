@@ -128,6 +128,44 @@ public sealed class SyncService
         return new SyncResult(pushed, 0, competing, "");
     }
 
+    /// <summary>拉取并落库：连续翻页直到取尽，然后把记录写回本地库。
+    /// 这是「换机器登录同一邮箱后数据复原」的执行入口。</summary>
+    public async Task<SyncApply.Applied> PullAndApplyAsync(string accessToken, string userId, BankStore store,
+                                                           CancellationToken ct = default)
+    {
+        var all = new List<JsonElement>();
+        var cursor = "";
+        for (var round = 0; round < 100; round++)
+        {
+            var (items, next) = await PullPageAsync(accessToken, userId, cursor, ct);
+            if (items.Count == 0) break;
+            all.AddRange(items);
+            if (next == cursor || next.Length == 0) break;
+            cursor = next;
+        }
+        return SyncApply.Apply(store, all);
+    }
+
+    /// <summary>单页拉取，返回原始记录（供落库使用）。</summary>
+    public async Task<(List<JsonElement> Items, string Next)> PullPageAsync(
+        string accessToken, string userId, string cursor, CancellationToken ct = default)
+    {
+        var body = new { userID = userId, deviceID = DeviceId, cursor, limit = MaxBatch };
+        using var req = new HttpRequestMessage(HttpMethod.Post, "/v1/private-sync/pull")
+        { Content = JsonContent.Create(body) };
+        req.Headers.Authorization = new("Bearer", accessToken);
+        var resp = await _http.SendAsync(req, ct);
+        var text = await resp.Content.ReadAsStringAsync(ct);
+        if (!resp.IsSuccessStatusCode)
+            throw new InvalidOperationException($"拉取失败：HTTP {(int)resp.StatusCode} {Truncate(text)}");
+        using var doc = JsonDocument.Parse(text);
+        var items = new List<JsonElement>();
+        if (doc.RootElement.TryGetProperty("records", out var recs))
+            foreach (var r in recs.EnumerateArray()) items.Add(r.Clone());
+        var next = doc.RootElement.TryGetProperty("cursor", out var c) ? c.GetString() ?? cursor : cursor;
+        return (items, next);
+    }
+
     public async Task<SyncResult> PullAsync(string accessToken, string userId, string cursor,
                                             CancellationToken ct = default)
     {

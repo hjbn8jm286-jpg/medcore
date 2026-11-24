@@ -52,6 +52,13 @@ public sealed class BankStore : IDisposable
             UNIQUE(textbook,stem_hash));
         CREATE TABLE IF NOT EXISTS question_archive(
             reference TEXT PRIMARY KEY, prompt TEXT NOT NULL);
+        CREATE TABLE IF NOT EXISTS private_knowledge(
+            id TEXT PRIMARY KEY, title TEXT NOT NULL, body TEXT NOT NULL,
+            textbook TEXT NOT NULL, chapter TEXT NOT NULL,
+            question_refs TEXT NOT NULL CHECK(json_valid(question_refs)),
+            origin TEXT NOT NULL, updated REAL NOT NULL,
+            deleted INTEGER NOT NULL DEFAULT 0 CHECK(deleted IN (0,1)),
+            revision INTEGER NOT NULL DEFAULT 1, edition_id TEXT);
         CREATE TABLE IF NOT EXISTS question_level(
             stem_hash TEXT PRIMARY KEY, level INTEGER NOT NULL,
             source TEXT NOT NULL DEFAULT 'auto', updated REAL NOT NULL);
@@ -270,6 +277,131 @@ public sealed class BankStore : IDisposable
         using var r = cmd.ExecuteReader();
         while (r.Read()) set.Add(r.GetString(0));
         return set;
+    }
+
+    // ---------- 云端同步落库（换机复原的关键） ----------
+
+    public void ApplyAnnotation(string questionId, string note, bool favorite, bool mastered)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            "INSERT INTO annotations(question_id,note,favorite,mastered) VALUES($q,$n,$f,$m) " +
+            "ON CONFLICT(question_id) DO UPDATE SET note=excluded.note,favorite=excluded.favorite,mastered=excluded.mastered";
+        cmd.Parameters.AddWithValue("$q", questionId);
+        cmd.Parameters.AddWithValue("$n", note);
+        cmd.Parameters.AddWithValue("$f", favorite ? 1 : 0);
+        cmd.Parameters.AddWithValue("$m", mastered ? 1 : 0);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyDeletedAnnotation(string questionId)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "DELETE FROM annotations WHERE question_id=$q";
+        cmd.Parameters.AddWithValue("$q", questionId);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyMistake(string questionId, double updated)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            "INSERT INTO mistakes(question_id,updated) VALUES($q,$t) " +
+            "ON CONFLICT(question_id) DO UPDATE SET updated=excluded.updated";
+        cmd.Parameters.AddWithValue("$q", questionId);
+        cmd.Parameters.AddWithValue("$t", updated);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyDeletedMistake(string questionId)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "DELETE FROM mistakes WHERE question_id=$q";
+        cmd.Parameters.AddWithValue("$q", questionId);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyPrivateQuestion(PrivateQuestionRow row)
+    {
+        var q = new Question
+        {
+            Id = "sync", Textbook = row.Textbook, Prompt = row.Prompt,
+            Options = row.Options, AnswerIndices = new[] { row.Answer }, Explanation = row.Explanation
+        };
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            "INSERT OR IGNORE INTO private_questions(textbook,prompt,options,answer,explanation,stem_hash) " +
+            "VALUES($t,$p,$o,$a,$e,$h)";
+        cmd.Parameters.AddWithValue("$t", row.Textbook);
+        cmd.Parameters.AddWithValue("$p", row.Prompt);
+        cmd.Parameters.AddWithValue("$o", System.Text.Json.JsonSerializer.Serialize(row.Options));
+        cmd.Parameters.AddWithValue("$a", row.Answer);
+        cmd.Parameters.AddWithValue("$e", row.Explanation);
+        cmd.Parameters.AddWithValue("$h", q.ContentHash);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyDeletedPrivateQuestion(string id)
+    {
+        if (!id.StartsWith("private:", StringComparison.Ordinal)) return;
+        if (!long.TryParse(id.AsSpan("private:".Length), out var rowid)) return;
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "DELETE FROM private_questions WHERE id=$id";
+        cmd.Parameters.AddWithValue("$id", rowid);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyAttempt(string id, string payloadJson)
+    {
+        double created = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() / 1000.0;
+        try
+        {
+            using var d = System.Text.Json.JsonDocument.Parse(payloadJson);
+            if (d.RootElement.TryGetProperty("created", out var c) && c.ValueKind == System.Text.Json.JsonValueKind.Number)
+                created = c.GetDouble();
+        }
+        catch { }
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            "INSERT OR IGNORE INTO attempts(id,question_id,choice,correct,created,elapsed) " +
+            "VALUES($id,$q,0,0,$t,0)";
+        cmd.Parameters.AddWithValue("$id", id);
+        cmd.Parameters.AddWithValue("$q", id);
+        cmd.Parameters.AddWithValue("$t", created);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyDeletedAttempt(string id)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "DELETE FROM attempts WHERE id=$id";
+        cmd.Parameters.AddWithValue("$id", id);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyPrivateKnowledge(PrivateKnowledgeRow row)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            "INSERT OR REPLACE INTO private_knowledge(id,title,body,textbook,chapter,question_refs,origin,updated,deleted,revision) " +
+            "VALUES($id,$ti,$b,$tb,$ch,'[]','manual',$u,0,1)";
+        var id = "k_" + Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(
+            System.Text.Encoding.UTF8.GetBytes(row.Textbook + "\u001f" + row.Title)))[..16].ToLowerInvariant();
+        cmd.Parameters.AddWithValue("$id", id);
+        cmd.Parameters.AddWithValue("$ti", row.Title);
+        cmd.Parameters.AddWithValue("$b", row.Body);
+        cmd.Parameters.AddWithValue("$tb", row.Textbook);
+        cmd.Parameters.AddWithValue("$ch", row.Chapter);
+        cmd.Parameters.AddWithValue("$u", DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() / 1000.0);
+        cmd.ExecuteNonQuery();
+    }
+
+    public void ApplyDeletedPrivateKnowledge(string id)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "DELETE FROM private_knowledge WHERE id=$id";
+        cmd.Parameters.AddWithValue("$id", id);
+        cmd.ExecuteNonQuery();
     }
 
     /// <summary>私人题库访问器，共用同一连接。</summary>

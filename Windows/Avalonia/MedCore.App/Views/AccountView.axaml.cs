@@ -72,6 +72,7 @@ public partial class AccountView : UserControl
         {
             await App.Account.LoginWithCodeAsync(email, code);
             Refresh();
+            await AutoRestoreAsync();
         }
         catch (Exception ex) { Say(ex.Message); }
     }
@@ -86,8 +87,25 @@ public partial class AccountView : UserControl
         {
             await App.Account.LoginWithPasswordAsync(email, password);
             Refresh();
+            await AutoRestoreAsync();
         }
         catch (Exception ex) { Say(ex.Message); }
+    }
+
+    /// <summary>登录成功后立即注册设备并拉取云端数据写回本地，实现「登录即复原」。</summary>
+    private async Task AutoRestoreAsync()
+    {
+        var session = App.Account.Session;
+        if (session is null) return;
+        var msg = this.FindControl<TextBlock>("SyncMessage")!;
+        try
+        {
+            msg.Text = "正在从云端恢复数据…";
+            await App.Sync.RegisterDeviceAsync(session.AccessToken);
+            var applied = await App.Sync.PullAndApplyAsync(session.AccessToken, session.UserId, App.Store);
+            msg.Text = "已从云端恢复：" + applied.Describe();
+        }
+        catch (Exception ex) { msg.Text = "自动恢复失败：" + ex.Message; }
     }
 
     private async void OnRefresh(object? sender, RoutedEventArgs e) => await LoadOverviewAsync();
@@ -124,9 +142,8 @@ public partial class AccountView : UserControl
         if (session is null) { Say("请先登录。"); return; }
         try
         {
-            var result = await App.Sync.PullAsync(session.AccessToken, session.UserId, "");
-            this.FindControl<TextBlock>("SyncMessage")!.Text =
-                $"拉取完成：收到 {result.Pulled} 条记录，游标 {(result.Cursor.Length == 0 ? "(空)" : result.Cursor)}。";
+            var applied = await App.Sync.PullAndApplyAsync(session.AccessToken, session.UserId, App.Store);
+            this.FindControl<TextBlock>("SyncMessage")!.Text = "拉取完成并已写回本地：" + applied.Describe();
         }
         catch (Exception ex) { this.FindControl<TextBlock>("SyncMessage")!.Text = ex.Message; }
     }

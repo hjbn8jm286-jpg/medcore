@@ -8,6 +8,7 @@ using MedCore.Core.Models;
 //   MedCore.SyncTest <email> <code>            端到端验证：登录 → 注册 → 上传 → 拉取
 //   MedCore.SyncTest <email> <code> --cleanup  清理测试数据：拉取 → 标记删除 → 推送
 //   MedCore.SyncTest <email> <code> --contrib  验证社区投稿：拉取我的投稿 + 非法提交应被拒
+//   MedCore.SyncTest <email> <code> --restore  验证换机复原：A 上传 → B（全新库）登录拉取 → 检查本地
 if (args.Length < 2)
 {
     Console.WriteLine("用法: MedCore.SyncTest <email> <code> [--cleanup]");
@@ -34,6 +35,7 @@ try
 
     if (cleanup) return await CleanupAsync(session);
     if (args.Contains("--contrib")) return await VerifyContribAsync(session);
+    if (args.Contains("--restore")) return await VerifyRestoreAsync(session);
 
     Console.WriteLine("[3/4] 构造本地记录");
     store.SetFavorite("synctest:q1", true);
@@ -148,6 +150,38 @@ async Task<int> CleanupAsync(SessionInfo session)
     Console.WriteLine();
     Console.WriteLine("清理完成");
     return 0;
+}
+
+/// <summary>换机复原验证：模拟两台机器，A 上传后 B 用全新库登录拉取，检查本地是否真的有数据。</summary>
+async Task<int> VerifyRestoreAsync(SessionInfo session)
+{
+    const string device = "restore-probe-q1";
+    Console.WriteLine("[3/5] 机器 A：写入并上传一条收藏");
+    store.SetFavorite(device, true);
+    var recs = SyncService.BuildRecords(store, session.UserId, sync.DeviceId);
+    var pushedA = await sync.PushAsync(session.AccessToken, session.UserId, recs);
+    Console.WriteLine($"      OK  确认 {pushedA.Pushed} 条");
+
+    Console.WriteLine("[4/5] 机器 B：全新数据目录，登录并自动拉取落库");
+    var dirB = Path.Combine(Path.GetTempPath(), "medcore-machineB-" + Guid.NewGuid().ToString("N")[..8]);
+    Directory.CreateDirectory(dirB);
+    var storeB = new BankStore(dirB);
+    var syncB = new SyncService(dirB);
+    var accountB = new AccountService(dirB);
+    var sessionB = accountB.Session ?? session;
+    await syncB.RegisterDeviceAsync(sessionB.AccessToken);
+    var applied = await syncB.PullAndApplyAsync(sessionB.AccessToken, session.UserId, storeB);
+    Console.WriteLine($"      OK  落库：收藏/笔记 {applied.Annotations}，错题 {applied.Mistakes}，" +
+                      $"私人题 {applied.PrivateQuestions}，作答 {applied.Attempts}，删除 {applied.Deleted}");
+
+    Console.WriteLine("[5/5] 检查机器 B 本地库");
+    var favB = storeB.Annotation(device);
+    Console.WriteLine($"      机器 B 上该条收藏 = {favB.Favorite}");
+    var ok = favB.Favorite;
+
+    Console.WriteLine();
+    Console.WriteLine(ok ? "换机复原验证通过：B 的全新库拿到了 A 上传的数据" : "换机复原验证失败：B 的本地库没有数据");
+    return ok ? 0 : 1;
 }
 
 async Task<int> VerifyContribAsync(SessionInfo session)
