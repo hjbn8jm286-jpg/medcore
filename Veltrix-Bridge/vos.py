@@ -268,6 +268,7 @@ pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;ma
 <span class="tab" data-t="files">文件</span>
 <span class="tab" data-t="term">终端</span>
 <span class="tab" data-t="apps">应用</span>
+<span class="tab" data-t="dir">调度</span>
 </div>
 <div class="card" id="status"><div class="dim">加载中…</div></div>
 <div class="card">
@@ -282,6 +283,11 @@ pre{white-space:pre-wrap;word-break:break-all;color:var(--dim);font-size:12px;ma
 <div class="card hide" id="apps">
   <div class="row"><span class="k">七系统应用</span><span id="acount" class="dim">-</span></div>
   <div id="alist" class="dim">加载中…</div>
+</div>
+<div class="card hide" id="dir">
+  <div class="k" style="margin-bottom:6px">Resource Director</div>
+  <div id="dirres" class="dim">加载中…</div>
+  <pre id="dirhist"></pre>
 </div>
 <div class="card hide" id="files">
   <div class="row"><span class="k">路径</span><span id="fpath" class="dim">-</span></div>
@@ -379,7 +385,32 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   document.getElementById('apps').classList.toggle('hide',t!=='apps');
   if(t==='files'&&!cur) ls();
   if(t==='apps'&&!document.getElementById('alist').dataset.done){ loadApps(); document.getElementById('alist').dataset.done='1'; }
+  document.getElementById('dir').classList.toggle('hide',t!=='dir');
+  if(t==='dir') loadDirector();
 });
+async function loadDirector(){
+  try{
+    const r=await fetch('/api/director'); const d=await r.json();
+    const p=d.pressure||{}, dk=d.disk||{}, ld=d.load||{};
+    const col=p.level==='ok'?'ok':(p.level==='warn'?'':'bad');
+    document.getElementById('dirres').innerHTML=`
+      <div class="row"><span class="k">内存压力</span><span class="${col}">${p.level||'?'}</span></div>
+      <div class="row"><span class="k">详情</span><span class="dim">${p.reason||''}</span></div>
+      <div class="row"><span class="k">磁盘</span><span>${dk.free_gb??'?'} / ${dk.total_gb??'?'} GB (${dk.free_percent??'?'}%)</span></div>
+      <div class="row"><span class="k">负载</span><span>${ld['1m']??'?'} / ${ld['5m']??'?'} / ${ld['15m']??'?'}</span></div>
+      <div class="row"><span class="k">在线</span><span>${d.online??'?'} / ${d.total??'?'}</span></div>`;
+    const box=document.createElement('div');
+    (d.nodes||[]).forEach(n=>{
+      const row=document.createElement('div'); row.className='entry';
+      const lease = n.protected ? `<span class="ok">租约 ${n.lease_owner} (${Math.round((n.lease_remaining||0)/60)}m)</span>` : '<span class="dim">-</span>';
+      row.innerHTML=`<span>${n.online?'<span class=ok>●</span>':'<span class=dim>○</span>'} ${n.node} <span class="dim">${n.layer}</span></span>${lease}`;
+      box.appendChild(row);
+    });
+    document.getElementById('dirres').appendChild(box);
+    const h=(d.history||[]).slice(-6).map(x=>`${x.at||''} ${x.action} ${x.node||''}`).join('\n');
+    document.getElementById('dirhist').textContent=h?('历史：\n'+h):'';
+  }catch(e){ document.getElementById('dirres').textContent='无法读取调度状态'; }
+}
 async function loadNodes(){
   try{
     const r=await fetch('/api/nodes'); const d=await r.json();
@@ -562,6 +593,9 @@ def web(port=8800, hub=None):
             if self.path.startswith('/api/status'):
                 state['snapshot'] = snapshot(hub)
                 self._send(200, json.dumps(state['snapshot'], ensure_ascii=False))
+            elif self.path.startswith('/api/director'):
+                out = _run('standby.py', ['director'], timeout=120)
+                self._send(200, json.dumps(out or {'error': '无法读取'}, ensure_ascii=False))
             elif self.path.startswith('/api/nodes'):
                 self._send(200, json.dumps(node_status(), ensure_ascii=False))
             elif self.path.startswith('/api/apps'):

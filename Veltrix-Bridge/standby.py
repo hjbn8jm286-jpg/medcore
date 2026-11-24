@@ -114,6 +114,29 @@ def _suspend(node):
     return {'ok': proc.returncode == 0, 'error': (proc.stderr or '')[:120], 'mode': 'shutdown'}
 
 
+# 用可执行文件名精确匹配（避免 pip 误中 pipewire 这类）
+BUSY_EXECUTABLES = ('cc1', 'cc1plus', 'gcc', 'cc', 'clang', 'clang-18', 'ld', 'as',
+                    'swiftc', 'swift-frontend', 'swift-build',
+                    'make', 'ninja', 'cargo', 'rustc', 'javac', 'dotnet', 'msbuild',
+                    'npm', 'yarn', 'pnpm', 'pip', 'pip3', 'apt', 'apt-get', 'dnf',
+                    'pacman', 'zypper', 'rsync', 'scp', 'tar', 'git', 'curl', 'wget',
+                    'pytest', 'python3', 'node', 'qemu-img')
+
+
+def busy(node, threshold=1):
+    """关机前检查：节点上是否有长时间任务在跑（编译/测试/下载/传输）。"""
+    pattern = '|'.join(BUSY_EXECUTABLES)
+    # 兼容 Linux/Windows：优先用可执行名精确匹配
+    script = ("(ps -Ao comm= 2>/dev/null || ps -Ao args=) | grep -xE '%s' | wc -l" % pattern)
+    try:
+        result = nodes.exec_command(node, script, timeout=15, touch=False)
+        count = int((result.get('output') or '0').strip() or 0)
+    except (OSError, ValueError):
+        return {'busy': None, 'count': None, 'note': '无法检测'}
+    return {'busy': count >= threshold, 'count': count,
+            'note': ('有 %d 个疑似长任务在跑' % count) if count else '空闲'}
+
+
 def _qemu_running(node):
     """虚拟机进程是否还活着（哪怕是暂停态——暂停仍占内存）。"""
     name = UTM_NAMES.get(node)
@@ -124,6 +147,68 @@ def _qemu_running(node):
         return ('-name ' + name) in out
     except (OSError, subprocess.SubprocessError):
         return False
+
+
+def _disk_cpu():
+    """磁盘剩余 + CPU 负载（用于综合调度判断）。"""
+    disk = None
+    try:
+        out = subprocess.run(['df', '-k', '/'], capture_output=True, text=True, timeout=10).stdout
+        line = out.strip().splitlines()[-1].split()
+        if len(line) >= 4:
+            total, avail = int(line[1]), int(line[3])
+            disk = {'total_gb': round(total / 1048576, 1), 'free_gb': round(avail / 1048576, 1),
+                    'free_percent': round(avail / total * 100, 1) if total else None}
+    except (OSError, ValueError, subprocess.SubprocessError):
+        disk = None
+    load = None
+    try:
+        raw = subprocess.run(['sysctl', '-n', 'vm.loadavg'], capture_output=True, text=True, timeout=10).stdout
+        parts = raw.replace('{', '').replace('}', '').split()
+        if parts:
+            load = {'1m': float(parts[0]), '5m': float(parts[1]) if len(parts) > 1 else None,
+                    '15m': float(parts[2]) if len(parts) > 2 else None}
+    except (OSError, ValueError, subprocess.SubprocessError):
+        load = None
+    return {'disk': disk, 'load': load}
+
+
+def director():
+    """Resource Director 总览：资源 + 每节点层/租约/忙碌/空闲 + 调度历史。"""
+    try:
+        import resources
+        pressure = resources.pressure()
+    except (ImportError, OSError, ValueError):
+        pressure = {}
+    rc = _disk_cpu()
+    profile = load_profile()
+    rows = []
+    for node in profile['always'] + profile.get('protected', []) + profile['ondemand'] + profile['cold']:
+        layer = ('always' if node in profile['always']
+                 else 'protected' if node in profile.get('protected', [])
+                 else 'cold' if node in profile['cold'] else 'ondemand')
+        try:
+            import lease
+            state = lease.check(node)
+        except (ImportError, OSError, ValueError):
+            state = {'leased': False, 'protected': False}
+        used = last_used(node)
+        rows.append({'node': node, 'layer': layer, 'online': online(node),
+                     'leased': state.get('leased'), 'protected': state.get('protected'),
+                     'lease_owner': state.get('owner'),
+                     'lease_remaining': state.get('remaining_seconds'),
+                     'idle_minutes': round((time.time() - used) / 60, 1) if used else None})
+    history = []
+    path = STORE / 'history.jsonl'
+    if path.is_file():
+        try:
+            lines = path.read_text(encoding='utf-8').strip().splitlines()[-10:]
+            history = [json.loads(line) for line in lines if line.strip()]
+        except (OSError, ValueError):
+            history = []
+    return {'pressure': pressure, 'disk': rc.get('disk'), 'load': rc.get('load'),
+            'profile': profile, 'nodes': rows, 'history': history,
+            'online': sum(1 for r in rows if r['online']), 'total': len(rows)}
 
 
 def status():
@@ -190,7 +275,15 @@ def idle(apply=False):
                             'reason': '未超时'})
             continue
         if not apply:
-            actions.append({'node': node, 'action': 'suspend(dry-run)', 'idle_minutes': round(idle_min, 1)})
+            b = busy(node)
+            actions.append({'node': node, 'action': 'suspend(dry-run)', 'idle_minutes': round(idle_min, 1),
+                            'busy': b.get('busy'), 'busy_note': b.get('note')})
+            continue
+        # 关机前检查：有长任务在跑就不动
+        b = busy(node)
+        if b.get('busy'):
+            actions.append({'node': node, 'action': 'skip', 'idle_minutes': round(idle_min, 1),
+                            'reason': '有关键任务在跑：' + str(b.get('note'))})
             continue
         result = _suspend(node)
         actions.append({'node': node, 'action': 'suspend', 'ok': result.get('ok'),
@@ -235,6 +328,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='action', required=True)
     sub.add_parser('status')
+    sub.add_parser('director')
     sub.add_parser('config')
     t = sub.add_parser('touch')
     t.add_argument('--node', required=True)
@@ -246,6 +340,9 @@ def main(argv=None):
     s.add_argument('--node', required=True)
     s.add_argument('--layer', required=True, choices=('always', 'ondemand', 'cold'))
     a = parser.parse_args(argv)
+    if a.action == 'director':
+        print(json.dumps(director(), ensure_ascii=False, indent=2))
+        return 0
     if a.action == 'status':
         print(json.dumps(status(), ensure_ascii=False, indent=2))
         return 0
