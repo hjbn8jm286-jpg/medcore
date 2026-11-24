@@ -1,6 +1,7 @@
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
+using MedCore.Core.Data;
 
 namespace MedCore.App.Views;
 
@@ -25,6 +26,7 @@ public partial class AccountView : UserControl
         {
             this.FindControl<TextBlock>("AccountLabel")!.Text = $"账号 ID：{session!.UserId}";
             this.FindControl<TextBlock>("AccountEmail")!.Text = "正在获取邮箱…";
+            this.FindControl<TextBlock>("DeviceLabel")!.Text = $"本机设备 ID：{App.Sync.DeviceId}";
             _ = LoadOverviewAsync();
         }
     }
@@ -89,6 +91,45 @@ public partial class AccountView : UserControl
     }
 
     private async void OnRefresh(object? sender, RoutedEventArgs e) => await LoadOverviewAsync();
+
+    private async void OnRegisterDevice(object? sender, RoutedEventArgs e)
+    {
+        var session = App.Account.Session;
+        if (session is null) { Say("请先登录。"); return; }
+        try
+        {
+            await App.Sync.RegisterDeviceAsync(session.AccessToken);
+            this.FindControl<TextBlock>("SyncMessage")!.Text = "本机设备注册成功，可以开始同步。";
+        }
+        catch (Exception ex) { this.FindControl<TextBlock>("SyncMessage")!.Text = ex.Message; }
+    }
+
+    private async void OnPush(object? sender, RoutedEventArgs e)
+    {
+        var session = App.Account.Session;
+        if (session is null) { Say("请先登录。"); return; }
+        try
+        {
+            var records = SyncService.BuildRecords(App.Store, session.UserId, App.Sync.DeviceId);
+            var result = await App.Sync.PushAsync(session.AccessToken, session.UserId, records);
+            this.FindControl<TextBlock>("SyncMessage")!.Text =
+                $"上传完成：提交 {records.Count} 条，服务端确认 {result.Pushed} 条，冲突 {result.Competing} 条。";
+        }
+        catch (Exception ex) { this.FindControl<TextBlock>("SyncMessage")!.Text = ex.Message; }
+    }
+
+    private async void OnPull(object? sender, RoutedEventArgs e)
+    {
+        var session = App.Account.Session;
+        if (session is null) { Say("请先登录。"); return; }
+        try
+        {
+            var result = await App.Sync.PullAsync(session.AccessToken, session.UserId, "");
+            this.FindControl<TextBlock>("SyncMessage")!.Text =
+                $"拉取完成：收到 {result.Pulled} 条记录，游标 {(result.Cursor.Length == 0 ? "(空)" : result.Cursor)}。";
+        }
+        catch (Exception ex) { this.FindControl<TextBlock>("SyncMessage")!.Text = ex.Message; }
+    }
 
     private async void OnLogout(object? sender, RoutedEventArgs e)
     {

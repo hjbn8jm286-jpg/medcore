@@ -228,6 +228,28 @@ public sealed class BankStore : IDisposable
         return written;
     }
 
+    /// <summary>全部收藏/掌握/备注记录，供同步使用。</summary>
+    public IReadOnlyList<(string QuestionId, bool Favorite, bool Mastered, string Note)> AllAnnotations()
+    {
+        var list = new List<(string, bool, bool, string)>();
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT question_id,favorite,mastered,note FROM annotations";
+        using var r = cmd.ExecuteReader();
+        while (r.Read()) list.Add((r.GetString(0), r.GetInt32(1) == 1, r.GetInt32(2) == 1, r.GetString(3)));
+        return list;
+    }
+
+    /// <summary>全部错题记录，供同步使用。</summary>
+    public IReadOnlyList<(string QuestionId, double Updated)> AllMistakes()
+    {
+        var list = new List<(string, double)>();
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT question_id,updated FROM mistakes";
+        using var r = cmd.ExecuteReader();
+        while (r.Read()) list.Add((r.GetString(0), r.GetDouble(1)));
+        return list;
+    }
+
     /// <summary>全部作答记录（题目 ID + 是否正确），供统计使用。</summary>
     public IReadOnlyList<(string QuestionId, bool Correct)> AttemptRows()
     {

@@ -30,8 +30,13 @@
       <StackPanel x:Name="SignedPanel" Spacing="10" IsVisible="False">
         <TextBlock x:Name="AccountLabel" FontWeight="SemiBold"/>
         <TextBlock x:Name="AccountEmail" Foreground="Gray"/>
+        <TextBlock x:Name="DeviceLabel" Foreground="Gray"/>
+        <TextBlock x:Name="SyncMessage" Foreground="SteelBlue" TextWrapping="Wrap"/>
         <StackPanel Orientation="Horizontal" Spacing="10">
           <Button Content="刷新账号信息" Click="OnRefresh"/>
+          <Button Content="注册本机设备" Click="OnRegisterDevice"/>
+          <Button Content="上传本地改动" Click="OnPush"/>
+          <Button Content="拉取云端数据" Click="OnPull"/>
           <Button Content="退出登录" Click="OnLogout"/>
         </StackPanel>
       </StackPanel>
