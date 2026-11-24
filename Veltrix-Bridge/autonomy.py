@@ -142,8 +142,13 @@ def cycle(simulate=None, ai='deepseek', reviewer='claude', apply=True, auto=Fals
         verified = all(c['ok'] for c in required_checks) if required_checks else True
     else:
         verified = all(c['ok'] for c in checks)
+    required_pass = sum(1 for c in required_checks if c['ok'])
+    total_pass = sum(1 for c in checks if c['ok'])
+    detail = ('必需 %d/%d 通过（按需层离线不计）；合计 %d 项，%d 通过'
+              % (required_pass, len(required_checks), len(checks), total_pass))
     trace['steps'].append({'step': 'verify', 'checks': checks, 'ok': verified,
-                           'detail': '%d 项检查，%d 通过' % (len(checks), sum(1 for c in checks if c['ok']))})
+                           'required_total': len(required_checks),
+                           'required_pass': required_pass, 'detail': detail})
     still_offline = [c['node'] for c in reachable_checks if not c['ok']]
 
     # 7) Learn（写 Memory + 审计）
