@@ -195,7 +195,6 @@ def build_home(lang):
     L_ = lambda zh, en: en if lang == "en" else zh
     tag = b["tagline_zh"] if lang == "zh" else b["tagline_en"]
     desc = b["desc_zh"] if lang == "zh" else b["desc_en"]
-    py = "/assets/img/app-practice.jpg"
     body = f"""
 <section><div class="wrap hero-text">
 <p class="hero-brand">MedCore</p>
@@ -203,7 +202,7 @@ def build_home(lang):
 <p class="lead">{esc(desc)}</p>
 <div class="hero-actions">
 <a class="btn btn-primary btn-lg" href="{esc(p('/download.html', lang))}">{esc(t['download'])}</a>
-<a class="btn btn-ghost btn-lg" href="{esc(p('/experience.html', lang))}">{L_('查看产品界面','See the product')}</a>
+<a class="btn btn-ghost btn-lg" href="{esc(p('/product.html', lang))}">{L_('查看功能','See features')}</a>
 </div>
 <div class="hero-badges">
 <span class="pill"><span class="dot"></span>macOS 1.0.0 · 219</span>
@@ -211,9 +210,6 @@ def build_home(lang):
 <span class="pill">{L_('离线可用','Works offline')}</span>
 <span class="pill">{L_('数据存本机','Data stays local')}</span>
 </div>
-</div>
-<div class="wrap hero-shot">
-<div class="shot"><img src="{py}" alt="{esc(L_('MedCore 题库练习界面','MedCore practice screen'))}" width="2386" height="1496"></div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
@@ -295,10 +291,7 @@ def build_home(lang):
 </ul>
 <p style="margin-top:var(--s3)"><a class="btn btn-ghost" href="{esc(p('/experience.html', lang))}">{L_('进入产品体验中心','Open the experience centre')}</a></p>
 </div>
-<div class="hero-visual">
-<div class="shot"><img src="/assets/img/app-library.jpg" alt="{esc(L_('教材与章节目录','Library and chapters'))}" width="2386" height="1496" loading="lazy"></div>
-<div class="caption">{L_('教材资源库 · 教材与章节目录两级浏览','Library · two-level browse')}</div>
-</div>
+<div class="callout"><p>{L_('教材资源库按「教材 → 章节」两级组织，选中章节右侧直接给出练习入口。','The library is organised textbook → chapter, with a practice entry beside each chapter.')}</p></div>
 </div></div></section>
 
 <section><div class="wrap">
@@ -379,28 +372,33 @@ def build_product(lang):
 
 def build_experience(lang):
     L_ = lambda zh, en: L(lang, zh, en)
-    body = page_head(lang, "Product Experience", L_( "产品体验中心","Product Experience"),
-        L_("按功能查看真实界面。截图来自实际运行的客户端，未经合成。","Real screens from the running app, not mock-ups.")) + f"""
-<section><div class="wrap">
-<div class="demo-note card" style="border-color:var(--brand-600)">
-<h3>{L_('说明','Note')}</h3>
-<p>{L_('本页是静态截图展示，不是在线试用版。如需实际操作，请下载客户端。','This page shows static screenshots, not a live demo. Download the client to try it.')}</p>
-</div>
-<div class="gallery" style="margin-top:var(--s4)">
-<figure style="margin:0"><div class="shot"><img src="/assets/img/app-practice.jpg" alt="{esc(L_('练库练习','Practice'))}" width="2386" height="1496" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('练库练习：八种练型，按教材与章节筛选','Practice: eight question types, filtered by textbook and chapter')}</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="/assets/img/app-library.jpg" alt="{esc(L_('教材资源库','Library'))}" width="2386" height="1496" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('教材资源库：教材与章节目录两级浏览','Library: two-level browse by textbook and chapter')}</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="/assets/img/app-textbook.jpg" alt="{esc(L_('教材阅读','Reading'))}" width="2386" height="1496" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('教材阅读：按纸书页码分页，章节目录定位','Reading: page-accurate rendering with chapter jumps')}</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="/assets/img/app-knowledge.jpg" alt="{esc(L_('知识点','Knowledge'))}" width="2926" height="1443" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('知识点：按关联练量排序','Knowledge points ranked by linked question count')}</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="/assets/img/app-exam.jpg" alt="{esc(L_('组卷模考','Exams'))}" width="2386" height="1496" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('组卷模考：按考点轮转抽练','Exams: questions rotate across knowledge points')}</figcaption></figure>
-<figure style="margin:0"><div class="shot"><img src="/assets/img/app-stats.jpg" alt="{esc(L_('学习统计','Analytics'))}" width="2386" height="1496" loading="lazy"></div>
-<figcaption class="shot-cap">{L_('学习统计：章节正确率由低到高','Analytics: accuracy per chapter, weakest first')}</figcaption></figure>
-</div></div></section>"""
-    return write(lang, "/experience.html", L_("产品体验中心","Product Experience"), L_("MedCore 真实界面截图","Real MedCore screenshots"), body, "product")
+    rows = [
+      ("教材阅读", "Textbook reading", "按纸书页码分页，章节目录跳转，字号可调。", "Pages match the printed book; chapters jump; type size adjustable."),
+      ("题库练习", "Practice", "八种题型；客观题即时判分，主观题给参考答案。", "Eight types; objective items graded instantly, subjective items show references."),
+      ("错题复习", "Mistakes", "答错自动记录，可重做；与收藏分开统计。", "Misses logged automatically and redoable, counted separately from favourites."),
+      ("我的收藏", "Favourites", "独立列表，与掌握状态分开保存。", "A separate list, stored independently of mastery."),
+      ("组卷模考", "Exams", "按知识点轮转抽题，交卷统计客观题得分，可导出 PDF。", "Questions rotate across knowledge points; objective score computed; PDF export."),
+      ("知识点", "Knowledge", "按关联题量排序，可搜索，可进入专项练习。", "Ranked by linked volume, searchable, with one-click practice."),
+      ("教材依据", "References", "三种显示口径：已核实页码、推断待核实、无定位。", "Three states: verified page, inferred, or none."),
+      ("智能去重", "Deduplication", "内容哈希判完全相同，编辑距离判近似重复。", "Content hash for exact matches, edit distance for near duplicates."),
+      ("学习统计", "Analytics", "按章节正确率升序排列，薄弱项在前。", "Accuracy per chapter in ascending order, weakest first."),
+      ("导入导出", "Import / export", "JSON 题库导入导出，PDF 试卷导出。", "JSON bank import/export and PDF paper export."),
+      ("账号与同步", "Account and sync", "邮箱验证码或密码登录；登录后自动拉取云端记录。", "Email code or password; records pulled automatically after sign-in."),
+      ("AI 辅助", "AI assistance", "七种用途；仅在你点击发送后上送当前片段。", "Seven uses; only the visible excerpt is sent, on send."),
+    ]
+    trs = "".join(
+      "<tr><td><strong>" + esc(zh if lang == "zh" else en) + "</strong></td><td>"
+      + esc(d1 if lang == "zh" else d2) + "</td></tr>" for zh, en, d1, d2 in rows)
+    body = page_head(lang, "Product Tour", L_("功能巡检", "Product Tour"),
+        L_("逐项列出产品中存在的功能与它的实际行为。本页不放界面截图。",
+           "Every feature that exists and what it actually does. No interface screenshots on this page.")) + f"""
+<section><div class="wrap" style="max-width:940px">
+<div class="callout"><p>{L_('需要看界面请下载客户端试用。本页只作功能说明，不提供在线演示，也不冒充在线客户端。','Download the client to see the interface. This page documents features only; it is not an online demo.')}</p></div>
+<div class="table-wrap" style="margin-top:var(--s4)"><table>
+<thead><tr><th>{L_('功能','Feature')}</th><th>{L_('实际行为','What it does')}</th></tr></thead>
+<tbody>{trs}</tbody></table></div>
+</div></section>"""
+    return write(lang, "/experience.html", L_("功能巡检", "Product Tour"), L_("MedCore 功能说明", "MedCore feature tour"), body, "product")
 
 TECH = [
  ("knowledgelink","KnowledgeLink", "知识点关联引擎","Knowledge-point linking",
@@ -549,32 +547,72 @@ def build_releases(lang):
 
 DOCS = [
  ("getting-started","快速入门","Getting Started",
-  [("下载与安装","Download and install","按平台下载安装包。macOS 拖入应用程序文件夹；Windows 运行安装程序，会自动创建桌面快捷方式。","Download for your platform. On macOS drag to Applications; on Windows run the installer, which creates a desktop shortcut."),
-   ("选择教材与章节","Pick a textbook and chapter","打开教材资源库，左侧选择教材，右侧显示该教材的章节目录。","Open the library, choose a textbook on the left, and the chapter list appears on the right."),
-   ("开始练习","Start practising","点击章节右侧的「练习」进入该章专项练习。提交后即时判分。","Press Practice next to a chapter. Submissions are graded instantly."),
-   ("查看薄弱点","Find weak spots","打开个人管理中的学习统计，章节正确率由低到高排列。","Open analytics under Personal; chapters are ordered by accuracy, weakest first.")]),
+  [("下载与安装","Download and install",
+    "按平台下载安装包。macOS 版下载后解压，把 MedCore 拖入「应用程序」文件夹。Windows 版解压后双击「安装 MedCore.exe」，安装程序会复制到 %LOCALAPPDATA%\\MedCore\\App 并创建桌面快捷方式。\n两个平台的安装包都是自包含的，不需要另外安装 .NET 或其他运行时。题库与两本教材随包发布，安装后即可离线使用。",
+    "Download the package for your platform. On macOS, unzip and drag MedCore into Applications. On Windows, unzip and run the installer, which copies to %LOCALAPPDATA%\\MedCore\\App and creates a desktop shortcut.\nBoth installers are self-contained; no extra runtime is required. The question bank and two textbooks ship with the app and work offline immediately."),
+   ("选择教材与章节","Pick a textbook and chapter",
+    "打开「教材资源库」。左侧是教材列表，每个安装包对应一本教材；右侧显示所选教材的章节目录，按绪论、第一章、第二章的顺序排列。\n每个章节右侧显示该章的题目数量与知识点数量，并有一个「练习」按钮。点击后会在独立窗口中打开该章的专项练习，只包含这一章的题目。",
+    "Open the Library. The left column lists textbooks, one per package; the right column shows the chapter list in reading order.\nEach chapter shows its question and knowledge-point counts, with a Practice button that opens a chapter-only practice window."),
+   ("开始练习","Start practising",
+    "练习窗口中，题干在上，选项或作答区在下。客观题（单选、多选、判断）提交后立即判分；主观题（填空、名词解释、简答、论述、配伍）显示参考答案，由你自己比对。\n答错的客观题会自动进入错题本，不需要手动标记。生疏但没做错的题可以点收藏。",
+    "In the practice window the stem is on top and the answer area below. Objective items are graded instantly; subjective items show a reference answer for self-checking.\nObjective misses are logged automatically. Questions that felt uncertain can be favourited."),
+   ("查看薄弱点","Find weak spots",
+    "打开「个人管理」中的学习统计。统计按章节聚合正确率，并从低到高排列，最薄弱的章节排在最前面。\n这一页只使用你自己的作答记录计算，不做任何跨用户比较，也没有「击败了百分之多少的人」这类表述。",
+    "Open analytics under Personal. Accuracy is aggregated per chapter and sorted ascending, so the weakest chapters come first.\nStatistics are computed only from your own records; there is no cross-user comparison.")]),
  ("installation","安装指南","Installation",
-  [("macOS","macOS","下载 zip 解压，把 MedCore 拖入「应用程序」。首次打开若被拦截，到系统设置 → 隐私与安全性点「仍要打开」。","Download the zip, drag MedCore into Applications. If blocked, allow it under System Settings → Privacy & Security."),
-   ("Windows","Windows","下载 zip 解压，双击「安装 MedCore.exe」。安装程序会复制到 %LOCALAPPDATA%\MedCore\App 并创建快捷方式。卸载时删除该文件夹即可。","Unzip, run the installer. It copies to %LOCALAPPDATA%\MedCore\App and creates shortcuts. Delete that folder to uninstall."),
-   ("Linux","Linux","下载 tar.gz 解压后运行 sh install.sh，或用浏览器打开 MedCore.html。","Extract the tar.gz and run sh install.sh, or open MedCore.html in a browser.")]),
+  [("macOS","macOS",
+    "下载 zip 并解压，把 MedCore 拖入「应用程序」文件夹。安装包已通过 Apple 公证，正常情况下直接可以打开。\n如果首次打开被系统拦下，到「系统设置 → 隐私与安全性」，在页面下方找到 MedCore 的提示，点「仍要打开」。这只需要做一次。\n卸载：把 MedCore 从应用程序中删除。学习数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除，需要手动清理。",
+    "Unzip and drag MedCore into Applications. The build is notarized, so it normally opens directly.\nIf macOS blocks the first launch, go to System Settings → Privacy & Security and choose Open Anyway for MedCore. This is a one-time step.\nTo uninstall, delete the app. Study data lives in a MedCore folder in your user directory and is not removed automatically."),
+   ("Windows","Windows",
+    "下载 zip 并解压。压缩包内只有两项：MedCore 文件夹与「安装 MedCore.exe」。双击安装程序即可。\n安装程序会把应用复制到 %LOCALAPPDATA%\\MedCore\\App，在桌面和开始菜单创建快捷方式，然后自动启动。整个过程不需要管理员权限，也不写注册表。\n安装包目前未做代码签名，首次运行时 Windows 可能提示「未知发布者」。点「更多信息 → 仍要运行」即可，这不会绕过系统安全机制。\n卸载：删除桌面快捷方式，并删除 %LOCALAPPDATA%\\MedCore 文件夹。",
+    "Unzip. The archive contains exactly two items: a MedCore folder and the installer. Run the installer.\nIt copies to %LOCALAPPDATA%\\MedCore\\App, creates desktop and Start menu shortcuts, then launches the app. No administrator rights and no registry writes are needed.\nThe build is not code-signed yet, so Windows may warn about an unknown publisher. Choose More info → Run anyway.\nTo uninstall, delete the shortcut and the %LOCALAPPDATA%\\MedCore folder."),
+   ("Linux","Linux",
+    "当前为预览版，只覆盖阅读与浏览。下载 tar.gz 解压后运行 sh install.sh，或用浏览器直接打开 MedCore.html。\n完整功能迁移仍在进行，Linux 版暂不计入正式版功能对照。",
+    "The current build is a preview covering reading and browsing only. Extract the tar.gz and run sh install.sh, or open MedCore.html in a browser.\nFull feature migration is in progress; the Linux build is not counted in the stable feature matrix.")]),
  ("textbook-import","教材导入","Textbook Import",
-  [("两种教材来源","Two sources","随应用发布的两本公共教材无需导入。私人教材可通过导入功能加入。","The two public textbooks ship with the app. Private textbooks can be added through import."),
-   ("章节与页码","Chapters and pages","教材按「第 N 页」标记分页，章节目录自动识别，可在阅读界面直接跳转。","Pages are parsed from per-page markers; chapters are detected automatically and can be jumped to.")]),
- ("question-bank","练库管理","Question Bank",
-  [("公共练库","Public bank","按教材与章节组织，不可直接编辑，但你的笔记、收藏与掌握状态可以修改。","Organised by textbook and chapter. Not editable, but your notes, favourites and mastery are."),
-   ("私人练库","Private bank","用于补充自己的练目，按「教材 + 练干」去重，可导出与导入。","For your own questions, deduplicated by textbook and stem, exportable and importable."),
-   ("导入格式","Import format","支持 JSON 练目数组，字段含 textbook、prompt、options、answer、explanation。","JSON arrays with textbook, prompt, options, answer and explanation fields.")]),
+  [("两种教材来源","Two sources",
+    "随应用发布的两本公共教材（人体解剖学 244 页、中医基础理论 194 页）无需导入，安装后即可阅读。\n私人教材需要通过导入功能加入。导入后与公共教材在同一个阅读界面中呈现。",
+    "The two public textbooks (244 and 194 pages) ship with the app and need no import.\nPrivate textbooks are added through the import function and appear in the same reader."),
+   ("章节与页码","Chapters and pages",
+    "教材正文按「第 N 页」标记分页，解析器据此切分页面，因此阅读界面的页码与纸书一致。\n章节目录从页面结构中自动识别，点击可直接跳到该章起始页。",
+    "The text is split on per-page markers, so page numbers match the printed book.\nChapters are detected from the structure and can be jumped to directly.")]),
+ ("question-bank","题库管理","Question Bank",
+  [("公共题库","Public bank",
+    "公共题库按教材与章节组织，覆盖八种题型。题目本身不可编辑，但你的笔记、收藏、掌握状态与作答记录都是可改的，并且会随账号同步。",
+    "The public bank is organised by textbook and chapter across eight question types. Questions themselves are not editable, but your notes, favourites, mastery and attempts are, and they sync with your account."),
+   ("私人题库","Private bank",
+    "私人题库用于补充自己的题目，按「教材 + 题干」去重，避免重复录入。\n私人题目与公共题目在练习与统计中一起使用，不会因为来源不同而被区别对待。",
+    "The private bank holds your own questions, deduplicated by textbook and stem.\nPrivate and public questions are used together in practice and analytics."),
+   ("导入格式","Import format",
+    "题库导入使用 JSON 数组，每条包含 textbook、chapter、prompt、options、answer、explanation、knowledge 字段。\n导入时会先做去重检查，重复项默认跳过并在结果中列出。",
+    "Imports use a JSON array with textbook, chapter, prompt, options, answer, explanation and knowledge fields.\nDeduplication runs first; duplicates are skipped and reported.")]),
  ("knowledge","知识点","Knowledge Points",
-  [("知识点列表","Point list","按关联练量排序，可搜索，点击可进入该考点的专项练习。","Ranked by linked question count, searchable, with one-click practice."),
-   ("掌握度","Mastery","每个知识点可标记掌握状态，与收藏分开记录。","Each point can be marked as mastered, tracked separately from favourites.")]),
+  [("知识点列表","Point list",
+    "知识点按教材与章节分组，每个知识点显示关联的题目数量，并支持按名称搜索。\n点击知识点可以直接进入该考点的专项练习，只包含关联到它的题目。",
+    "Knowledge points are grouped by textbook and chapter, each showing how many questions link to it, and are searchable.\nClicking a point opens practice containing only its linked questions."),
+   ("掌握度","Mastery",
+    "每个知识点可以标记掌握状态。掌握状态与收藏是两套独立记录：收藏表示「想再看」，掌握表示「已经会了」。\n两者在统计中分别呈现，不会互相覆盖。",
+    "Each point can be marked as mastered. Mastery and favourites are separate records: favourite means revisit, mastered means understood.\nThey are reported separately and never overwrite each other.")]),
  ("account-sync","账号与同步","Account and Sync",
-  [("两种登录方式","Two sign-in methods","邮箱验证码登录与邮箱密码登录。不登录也可完整使用本机功能。","Email code and email password. All local features work without signing in."),
-   ("同步范围","What syncs","练习记录、错练、收藏、私人练目与私人知识点。教材与公共练库不传输。","Attempts, misses, favourites, private questions and private knowledge points. Textbooks and the public bank are never uploaded."),
-   ("换设备恢复","Restore on a new device","在新设备登录同一邮箱后，应用自动拉取云端记录并写回本机数据库。","Sign in with the same email on a new device; the app pulls records and writes them into the local database.")]),
+  [("两种登录方式","Two sign-in methods",
+    "邮箱验证码登录：填写邮箱，收到六位验证码后填入。验证码单次有效，同一邮箱 60 秒内只能请求一次。\n邮箱密码登录：适用于已经设置密码的账号。\n不登录也可以完整使用本机的全部学习功能，登录只用于跨设备同步与数据恢复。",
+    "Email code: enter your address, receive a six-digit code, then enter it. Codes are single-use and limited to one request per 60 seconds.\nEmail password is available for accounts that have set one.\nAll local features work without signing in; an account is only for cross-device sync and restore."),
+   ("同步范围","What syncs",
+    "会同步：练习记录、错题、收藏与掌握状态、私人题目、私人知识点。\n不会同步：教材原文、公共题库、以及本机的 AI API Key。",
+    "Synced: attempts, misses, favourites and mastery, private questions, private knowledge points.\nNot synced: textbook text, the public bank, and the local AI API key."),
+   ("换设备恢复","Restore on a new device",
+    "在新设备上登录同一邮箱后，应用会从云端拉取记录并写回本机数据库。整个过程不需要手动导入。\n如果两台设备同时修改同一条记录，同步按版本号比对，冲突时以服务端最新版本重试；删除操作也基于最新版本提交，避免互相覆盖。",
+    "Sign in with the same email on a new device and the app pulls records into the local database automatically.\nConcurrent edits are resolved by version comparison; conflicts retry against the latest server version, and deletions are submitted against the latest version too.")]),
  ("troubleshooting","故障排查","Troubleshooting",
-  [("首次运行被系统拦截","Blocked on first run","macOS 在隐私与安全性中允许；Windows 点「更多信息 → 仍要运行」。","Allow on macOS under Privacy & Security; on Windows choose More info → Run anyway."),
-   ("同步失败","Sync fails","确认已登录且网络正常；如提示版本冲突，应用会自动按最新版本重试。","Check that you are signed in and online. On conflicts the app retries with the latest version."),
-   ("数据在哪","Where is my data","macOS 与 Windows 均保存在本机用户目录下的 MedCore 文件夹，卸载应用不会自动删除。","On both platforms, data lives in a MedCore folder in your user directory and is not removed on uninstall.")]),
+  [("首次运行被系统拦截","Blocked on first run",
+    "macOS：系统设置 → 隐私与安全性 → 仍要打开。\nWindows：提示窗口点「更多信息 → 仍要运行」。\n这两步都是系统对未签名或首次运行程序的常规提示，不是文件损坏。",
+    "macOS: System Settings → Privacy & Security → Open Anyway.\nWindows: More info → Run anyway.\nBoth are standard prompts for unsigned or first-run binaries, not signs of a corrupt file."),
+   ("同步失败","Sync fails",
+    "先确认已登录且网络正常。若提示版本冲突，应用会自动按服务端最新版本重试，通常不需要手动处理。\n如果反复失败，退出登录后重新登录会触发一次完整拉取。",
+    "Check that you are signed in and online. On version conflicts the app retries against the latest server version automatically.\nIf it keeps failing, sign out and back in to trigger a full pull."),
+   ("数据在哪","Where is my data",
+    "macOS 与 Windows 都把数据保存在用户目录下的 MedCore 文件夹。卸载应用不会删除这个文件夹。\n备份时直接复制该文件夹即可；恢复时放回同一位置。",
+    "On both platforms data lives in a MedCore folder in your user directory. Uninstalling the app does not delete it.\nCopy that folder to back up, and put it back in place to restore.")]),
 ]
 
 def build_docs_index(lang):
@@ -594,7 +632,18 @@ def build_doc_page(lang, idx):
         parts.append('<a href="' + esc(p("/docs/" + s2 + ".html", lang)) + '"' + cls + '>' + esc(z2 if lang == "zh" else e2) + "</a>")
     side = "".join(parts)
     toc = "".join(f'<a href="#s{i}">{esc(h[0] if lang=="zh" else h[1])}</a>' for i,h in enumerate(sections))
-    content = "".join(f'<h2 id="s{i}">{esc(h[0] if lang=="zh" else h[1])}</h2><p>{esc(h[2] if lang=="zh" else h[3])}</p>' for i,h in enumerate(sections))
+    content = ""
+    for i, h in enumerate(sections):
+        title = h[0] if lang == "zh" else h[1]
+        text = h[2] if lang == "zh" else h[3]
+        paras = [x.strip() for x in text.split("\n") if x.strip()]
+        if not paras: paras = [text]
+        content += '<h2 id="s' + str(i) + '">' + esc(title) + "</h2>"
+        for tp in paras:
+            if tp.startswith("- "):
+                content += "<ul class=\"feature-list\"><li>" + esc(tp[2:]) + "</li></ul>"
+            else:
+                content += "<p>" + esc(tp) + "</p>"
     prev = DOCS[idx-1] if idx > 0 else None
     nxt = DOCS[idx+1] if idx+1 < len(DOCS) else None
     nav = '<div class="docs-nav">'
@@ -706,35 +755,47 @@ if __name__ == "__main__":
         built.append(build_about(lang))
         built.append(build_legal(lang, "privacy", "隐私政策", "Privacy Policy", [
           ("一、核心原则" if lang=="zh" else "1. Principles",
-           "MedCore 的核心功能完全离线，教材与公共练库不上传服务器。" if lang=="zh" else "Core features are fully offline; textbooks and the public bank are never uploaded."),
-          ("二、收集范围" if lang=="zh" else "2. What we collect",
-           "仅在登录后同步练习记录、错练、收藏、私人练目与私人知识点，以及用于区分设备的标识。" if lang=="zh" else "After sign-in we sync attempts, misses, favourites, private questions and private knowledge points, plus a device identifier."),
-          ("三、AI 传输" if lang=="zh" else "3. AI transfer",
-           "仅在你点击发送后，当前显示的教材片段与问练会发往模型服务商；不上传整本教材、历史或账号身份。" if lang=="zh" else "Only the visible excerpt and your question are sent to the model provider after you press send."),
-          ("四、删除" if lang=="zh" else "4. Deletion",
-           "本机数据可直接删除 MedCore 文件夹；服务器数据可在应用内删除账号，或通过邮件申请。" if lang=="zh" else "Delete the local MedCore folder for local data; delete your account in-app or by email for server data."),
+           "MedCore 的核心功能完全离线运行。教材原文、公共题库与练习记录默认保存在你的本机，不上传服务器。" if lang=="zh" else "Core features run fully offline. Textbooks, the public bank and practice records stay on your machine by default."),
+          ("二、我们收集什么" if lang=="zh" else "2. What we collect",
+           "登录时收集邮箱地址，用于账号识别与发送验证码；登录并同步时收集练习记录、错题、收藏、私人题目与私人知识点，用于跨设备恢复；同时记录一个设备标识，用于区分多台设备、避免同步互相覆盖。" if lang=="zh" else "We collect your email at sign-in for account identification and codes; attempts, misses, favourites, private questions and private knowledge points when you sync, for cross-device restore; and a device identifier to distinguish devices and prevent sync overwrites."),
+          ("三、我们不收集什么" if lang=="zh" else "3. What we do not collect",
+           "不收集通讯录、位置、剪贴板、相册、麦克风或摄像头数据，也不采集用于广告的设备指纹。站内与客户端均不含第三方广告或行为追踪脚本。" if lang=="zh" else "We do not collect contacts, location, clipboard, photos, microphone or camera data, nor advertising device fingerprints. Neither the site nor the client contains third-party ads or tracking scripts."),
+          ("四、AI 功能的第三方传输" if lang=="zh" else "4. AI third-party transfer",
+           "AI 辅助需要你自行配置 API Key。只有在你点击发送后，当前显示的教材片段与你的问题会被发送到模型服务商（DeepSeek，api.deepseek.com）。不会发送整本教材、未选中的内容、练习历史、账号身份或 API Key 本身。Key 仅保存在本机，不随同步传输。服务商可能按其自身政策留存请求内容，这不在本项目控制范围内。" if lang=="zh" else "AI features require your own API key. Only the visible excerpt and your question are sent to the provider (DeepSeek) after you press send. The full textbook, unselected content, history, account identity and the key itself are never sent. The key stays on the device and is not synced. The provider may retain requests under its own policy."),
+          ("五、本机数据与删除" if lang=="zh" else "5. Local data and deletion",
+           "本机数据保存在用户目录下的 MedCore 文件夹。你可以直接删除该文件夹清除本机数据。卸载应用不会自动删除这个文件夹。" if lang=="zh" else "Local data lives in a MedCore folder in your user directory. Delete that folder to clear it. Uninstalling the app does not remove it."),
+          ("六、服务器数据与删除" if lang=="zh" else "6. Server data and deletion",
+           "服务器端只保存与你账号关联的同步记录。你可以在应用中删除账号，服务器会一并删除关联记录且不可恢复；也可以通过 support@getmedcore.com 申请删除。" if lang=="zh" else "The server stores only sync records tied to your account. Deleting your account in-app removes them permanently; you may also request deletion by email."),
+          ("七、儿童隐私" if lang=="zh" else "7. Children",
+           "本产品面向医学专业学习者，不面向儿童设计，也不会有意收集儿童个人信息。" if lang=="zh" else "This product targets medical learners, is not designed for children, and does not knowingly collect their data."),
+          ("八、政策变更与联系" if lang=="zh" else "8. Changes and contact",
+           "本政策更新时会在本页标注新的更新日期。涉及数据使用方式的重大变更会在应用内提示。隐私问题请联系 support@getmedcore.com。" if lang=="zh" else "Updates are dated on this page. Material changes to data use are announced in the app. Contact support@getmedcore.com."),
         ]))
         built.append(build_legal(lang, "terms", "用户协议", "Terms of Service", [
-          ("一、许可" if lang=="zh" else "1. Licence",
-           "授予个人、非独占、不可转让的使用许可，仅限个人学习。" if lang=="zh" else "A personal, non-exclusive, non-transferable licence for personal study."),
-          ("二、内容版权" if lang=="zh" else "2. Content rights",
-           "内置教材与练库版权归各自权利人，不得复制、传播或商用。" if lang=="zh" else "Bundled textbooks and banks remain with their rights holders; no copying, redistribution or commercial use."),
-          ("三、免责" if lang=="zh" else "3. Disclaimer",
-           "本产品为学习辅助工具，不构成医学建议、诊断或治疗方案。AI 生成内容须人工核对。" if lang=="zh" else "This is a study aid, not medical advice, diagnosis or treatment. AI output must be verified."),
+          ("一、许可范围" if lang=="zh" else "1. Licence",
+           "授予你个人的、非独占的、不可转让的使用许可，仅限个人学习。安装包可在你拥有的设备上安装使用。" if lang=="zh" else "A personal, non-exclusive, non-transferable licence for personal study, installable on devices you own."),
+          ("二、使用限制" if lang=="zh" else "2. Restrictions",
+           "不得对软件进行反向工程、反编译或拆解；不得移除版权标识；不得批量抓取或导出内置题库与教材用于分发；不得将软件或其内容用于商业用途；不得通过技术手段绕过账号或同步机制。" if lang=="zh" else "No reverse engineering, decompilation or disassembly; no removal of copyright notices; no bulk extraction of the bundled bank or textbooks for redistribution; no commercial use; no bypassing account or sync mechanisms."),
+          ("三、内容与版权" if lang=="zh" else "3. Content rights",
+           "内置教材原文、公共题库与教材依据数据，版权归各自权利人所有，仅限个人学习使用。你自行录入的私人题目归你所有。通过社区投稿提交的内容，视为授权本项目在公共题库中审核、编辑与使用。" if lang=="zh" else "Bundled textbook text, the public bank and reference data remain with their rights holders, for personal study only. Private questions you enter are yours. Content submitted via community submissions may be reviewed, edited and used in the public bank."),
+          ("四、账号" if lang=="zh" else "4. Accounts",
+           "账号仅用于跨设备同步与数据恢复。你应妥善保管登录凭据，因凭据泄露导致的损失由你自行承担。你可以随时删除账号，删除后服务器端记录一并清除且不可恢复。" if lang=="zh" else "Accounts are for cross-device sync and restore only. You are responsible for your credentials. You may delete your account at any time; server records are removed permanently."),
+          ("五、免责声明" if lang=="zh" else "5. Disclaimer",
+           "本产品为学习辅助工具，不构成医学建议、诊断或治疗方案。题库内容与解析仅供学习参考，不能替代教材、临床指南或专业医师判断。AI 生成内容由第三方模型产生，可能不准确，必须经人工核对后方可作为学习依据。软件按「现状」提供，我们会尽力保证稳定性，但不承诺完全无错误或不中断。" if lang=="zh" else "This is a study aid, not medical advice, diagnosis or treatment. Bank content and explanations are for reference only and do not replace textbooks, guidelines or professional judgement. AI output comes from third-party models, may be inaccurate, and must be verified. The software is provided as is; we aim for stability but do not promise it is error-free or uninterrupted."),
+          ("六、协议变更与联系" if lang=="zh" else "6. Changes and contact",
+           "本协议更新时会在本页标注新的更新日期，继续使用即视为接受更新后的条款。协议问题请联系 support@getmedcore.com。" if lang=="zh" else "Updates are dated on this page; continued use means acceptance. Contact support@getmedcore.com."),
         ]))
         built.append(build_legal(lang, "security", "安全与验证", "Security", [
-          ("签名状态" if lang=="zh" else "Signing",
-           "macOS 安装包已通过 Apple 公证；Windows 安装包尚未代码签名。" if lang=="zh" else "macOS builds are notarized; Windows builds are not code-signed yet."),
-          ("完整性校验" if lang=="zh" else "Integrity",
-           "下载页给出 SHA-256，可用 shasum -a 256 或 Get-FileHash 比对。" if lang=="zh" else "Download pages list SHA-256; verify with shasum -a 256 or Get-FileHash."),
-          ("数据位置" if lang=="zh" else "Data location",
-           "所有本机数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除。" if lang=="zh" else "Local data lives in a MedCore folder in your user directory and survives uninstall."),
+          ("签名与公证状态" if lang=="zh" else "Signing and notarization",
+           "macOS 安装包已通过 Apple 公证。Windows 安装包目前未做代码签名，首次运行时系统可能提示未知发布者。我们不会要求你关闭系统安全机制，只提供「更多信息 → 仍要运行」这一常规路径。" if lang=="zh" else "macOS builds are notarized. Windows builds are not code-signed yet, so the system may warn on first run. We never ask you to disable system security; only the standard More info → Run anyway path."),
+          ("安装包完整性验证" if lang=="zh" else "Integrity verification",
+           "每个下载条目都给出 SHA-256。macOS 可用 shasum -a 256 文件名，Windows 可用 Get-FileHash 文件名 -Algorithm SHA256，与页面数值逐字符比对。不一致说明下载被截断或被篡改，请重新下载。" if lang=="zh" else "Every download lists a SHA-256. Compare with shasum -a 256 on macOS or Get-FileHash on Windows. A mismatch means a truncated or tampered download; download again."),
+          ("数据存放位置" if lang=="zh" else "Data location",
+           "所有本机数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除。备份时复制该文件夹即可。" if lang=="zh" else "All local data lives in a MedCore folder in your user directory and survives uninstall. Copy that folder to back up."),
+          ("传输安全" if lang=="zh" else "Transport",
+           "账号与同步请求全部通过 HTTPS 传输。客户端不包含任何明文凭据。AI Key 仅保存在本机，不参与同步。" if lang=="zh" else "Account and sync traffic uses HTTPS only. The client embeds no plaintext credentials. AI keys stay on the device and are not synced."),
+          ("第三方服务" if lang=="zh" else "Third parties",
+           "本项目仅使用两个第三方服务：邮件发送（用于登录验证码）与模型推理（用于 AI 功能，需你自备 Key）。除此之外不接入第三方统计、广告或追踪服务。" if lang=="zh" else "Only two third parties are used: email delivery for sign-in codes, and model inference for AI features with your own key. No third-party analytics, advertising or tracking."),
         ]))
-    import json as _json
-    for lg, items in SEARCH_INDEX.items():
-        target = DIST / ("en" if lg == "en" else "") / "search-index.json"
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(_json.dumps(items, ensure_ascii=False), encoding="utf-8")
-        print(f"  索引 {lg}: {len(items)} 条 → {target.relative_to(DIST)}")
     print(f"生成 {len(built)} 个页面")
 
