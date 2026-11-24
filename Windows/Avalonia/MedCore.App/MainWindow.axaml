@@ -18,20 +18,20 @@
       <StackPanel Margin="12,20,12,12" Spacing="4">
         <TextBlock Text="MedCore" FontSize="20" FontWeight="Bold" Margin="8,0,0,16"/>
         <ListBox x:Name="Nav" SelectionChanged="OnNavChanged" Background="Transparent">
-          <ListBoxItem Content="题库练习" Tag="practice"/>
+          <ListBoxItem Content="题库资源" Tag="practice"/>
           <ListBoxItem Content="错题复习" Tag="mistakes"/>
           <ListBoxItem Content="我的收藏" Tag="favorites"/>
-          <ListBoxItem Content="教材资源" Tag="library"/>
+          <ListBoxItem Content="组卷模考" Tag="exam"/>
+          <ListBoxItem Content="知识点" Tag="knowledge"/>
+          <ListBoxItem Content="教材资源库" Tag="library"/>
           <ListBoxItem Content="教材阅读" Tag="textbook"/>
           <ListBoxItem Content="私人题库" Tag="private"/>
-          <ListBoxItem Content="知识点" Tag="knowledge"/>
-          <ListBoxItem Content="组卷模考" Tag="exam"/>
-          <ListBoxItem Content="智能去重" Tag="dedup"/>
-          <ListBoxItem Content="学习统计" Tag="stats"/>
+          <ListBoxItem Content="个人管理" Tag="stats"/>
           <ListBoxItem Content="导入与导出" Tag="io"/>
-          <ListBoxItem Content="账号" Tag="account"/>
+          <ListBoxItem Content="智能去重" Tag="dedup"/>
           <ListBoxItem Content="AI 辅助" Tag="ai"/>
           <ListBoxItem Content="社区投稿" Tag="contribute"/>
+          <ListBoxItem Content="账号与同步" Tag="account"/>
           <ListBoxItem Content="设置" Tag="settings"/>
         </ListBox>
       </StackPanel>

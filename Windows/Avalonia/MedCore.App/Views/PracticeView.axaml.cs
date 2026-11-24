@@ -18,10 +18,26 @@ public partial class PracticeView : UserControl
 
     private readonly List<CheckBox> _checks = new();
 
-    public PracticeView()
+    public PracticeView() : this(null, null) { }
+
+    /// <summary>按教材与章节定向练习（从章节目录进入时使用）。</summary>
+    public PracticeView(string? textbook, string? chapter)
     {
         AvaloniaXamlLoader.Load(this);
         BuildFilters();
+        if (!string.IsNullOrEmpty(textbook))
+        {
+            var tb = this.FindControl<ComboBox>("TextbookBox")!;
+            var i = (tb.ItemsSource as IEnumerable<string>)?.ToList().IndexOf(textbook) ?? -1;
+            if (i > 0) tb.SelectedIndex = i;
+            RefreshChapters();
+            if (!string.IsNullOrEmpty(chapter))
+            {
+                var cb = this.FindControl<ComboBox>("ChapterBox")!;
+                var j = (cb.ItemsSource as IEnumerable<string>)?.ToList().IndexOf(chapter) ?? -1;
+                if (j > 0) cb.SelectedIndex = j;
+            }
+        }
         ApplyFilter();
     }
 
