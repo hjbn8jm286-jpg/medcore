@@ -348,7 +348,8 @@ struct MobilePractice: View {
 // iPhone 继续走原来的 TabView，两条路径互不影响。
 
 enum IPadSection: String, CaseIterable, Identifiable {
-    case bank, mistakes, favorites, exam, account
+    case bank, mistakes, favorites, exam, knowledge, resources, reader,
+         privateBank, stats, io, dedup, ai, contribute, account, settings
     var id: String { rawValue }
     var title: String {
         switch self {
@@ -356,7 +357,17 @@ enum IPadSection: String, CaseIterable, Identifiable {
         case .mistakes: return "错题复习"
         case .favorites: return "我的收藏"
         case .exam: return "组卷模考"
+        case .knowledge: return "知识点"
+        case .resources: return "教材资源库"
+        case .reader: return "教材阅读"
+        case .privateBank: return "私人题库"
+        case .stats: return "个人管理"
+        case .io: return "导入与导出"
+        case .dedup: return "智能去重"
+        case .ai: return "AI 辅助"
+        case .contribute: return "社区投稿"
         case .account: return "账号"
+        case .settings: return "设置"
         }
     }
     var symbol: String {
@@ -365,7 +376,17 @@ enum IPadSection: String, CaseIterable, Identifiable {
         case .mistakes: return "exclamationmark.triangle"
         case .favorites: return "star"
         case .exam: return "doc.text"
+        case .knowledge: return "lightbulb"
+        case .resources: return "shippingbox"
+        case .reader: return "text.book.closed"
+        case .privateBank: return "tray.full"
+        case .stats: return "chart.bar"
+        case .io: return "arrow.up.arrow.down"
+        case .dedup: return "doc.on.doc"
+        case .ai: return "sparkles"
+        case .contribute: return "paperplane"
         case .account: return "person.crop.circle"
+        case .settings: return "gearshape"
         }
     }
 }
@@ -395,8 +416,28 @@ struct IPadRoot: View {
                 IPadDrill(store: store, scope: .favorites, title: "我的收藏")
             case .exam:
                 IPadExam(store: store)
+            case .knowledge:
+                IPadKnowledge(store: store)
+            case .resources:
+                IPadResources(store: store)
+            case .reader:
+                IPadReader(store: store)
+            case .privateBank:
+                IPadPrivate(store: store)
+            case .stats:
+                IPadStats(store: store)
+            case .io:
+                IPadIO(store: store)
+            case .dedup:
+                IPadDedup(store: store)
+            case .ai:
+                IPadAI()
+            case .contribute:
+                IPadContribute(store: store)
             case .account:
                 IPadAccount(account: account, onLogout: onLogout)
+            case .settings:
+                IPadSettings()
             }
         }
         .navigationSplitViewStyle(.balanced)
@@ -851,6 +892,526 @@ struct IPadPreviewHost: View {
             } catch {
                 await MainActor.run { failed = true }
             }
+        }
+    }
+}
+
+// MARK: - iPad：知识点
+struct IPadKnowledge: View {
+    let store: Store
+    @State private var points: [KnowledgePoint] = []
+    @State private var search = ""
+    @State private var loaded = false
+
+    var body: some View {
+        Group {
+            if loaded && points.isEmpty {
+                ContentUnavailableView("暂无知识点", systemImage: "lightbulb",
+                                       description: Text("导入教材包或自行新增知识点后会显示在这里。"))
+            } else if !loaded {
+                ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else {
+                ScrollView {
+                    LazyVStack(alignment: .leading, spacing: 12) {
+                        ForEach(points) { p in
+                            VStack(alignment: .leading, spacing: 8) {
+                                HStack {
+                                    Text(p.title).font(.headline)
+                                    Spacer()
+                                    Text("\(p.questionReferences.count) 题")
+                                        .font(.caption).foregroundStyle(.secondary)
+                                }
+                                if !p.chapter.isEmpty {
+                                    Text("\(p.textbook) · \(p.chapter)")
+                                        .font(.caption).foregroundStyle(.secondary)
+                                }
+                                if !p.body.isEmpty {
+                                    Text(p.body).font(.callout).foregroundStyle(.secondary).lineLimit(4)
+                                }
+                            }
+                            .padding(16)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(Color(uiColor: .secondarySystemGroupedBackground),
+                                        in: RoundedRectangle(cornerRadius: 12))
+                        }
+                    }
+                    .frame(maxWidth: 820)
+                    .frame(maxWidth: .infinity)
+                    .padding(20)
+                }
+            }
+        }
+        .navigationTitle("知识点")
+        .searchable(text: $search, prompt: "搜索知识点")
+        .task(id: search) { await load() }
+    }
+    private func load() async {
+        loaded = false
+        points = (try? await store.privateKnowledge(search: search)) ?? []
+        loaded = true
+    }
+}
+
+// MARK: - iPad：教材资源库
+struct IPadResources: View {
+    let store: Store
+    @State private var items: [InstalledResource] = []
+    @State private var counts: [String: Int] = [:]
+    @State private var loaded = false
+
+    var body: some View {
+        Group {
+            if loaded && items.isEmpty {
+                ContentUnavailableView("未安装教材", systemImage: "shippingbox",
+                                       description: Text("在设置中导入教材包。"))
+            } else if !loaded {
+                ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else {
+                List {
+                    Section("已安装 \(items.count) 本 · 共 \(counts.values.reduce(0,+)) 题") {
+                        ForEach(items) { r in
+                            VStack(alignment: .leading, spacing: 6) {
+                                HStack {
+                                    Text(r.displayTitle).font(.headline)
+                                    Spacer()
+                                    Text("\(r.questionCount) 题").font(.caption).foregroundStyle(.secondary)
+                                }
+                                HStack(spacing: 10) {
+                                    if let c = r.chapterTitle, !c.isEmpty { Text(c) }
+                                    Text("知识点 \(r.knowledgeCount)")
+                                    Text("v\(r.version)")
+                                    if r.medicallyReviewed { Label("已审校", systemImage: "checkmark.seal") }
+                                }
+                                .font(.caption).foregroundStyle(.secondary)
+                            }
+                            .padding(.vertical, 4)
+                        }
+                    }
+                }
+            }
+        }
+        .navigationTitle("教材资源库")
+        .task {
+            items = (try? await store.installedResources()) ?? []
+            counts = (try? await store.subjectQuestionCounts()) ?? [:]
+            loaded = true
+        }
+    }
+}
+
+// MARK: - iPad：教材阅读
+struct IPadReader: View {
+    let store: Store
+    @State private var books: [String] = []
+    @State private var selection: String?
+
+    var body: some View {
+        HStack(spacing: 0) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 2) {
+                    ForEach(books, id: \.self) { b in
+                        Button { selection = b } label: {
+                            HStack { Text(b).lineLimit(2); Spacer(minLength: 0) }
+                                .padding(.horizontal, 14).padding(.vertical, 11)
+                                .background(selection == b ? Color.accentColor.opacity(0.12) : .clear,
+                                            in: RoundedRectangle(cornerRadius: 8))
+                                .contentShape(Rectangle())
+                        }.buttonStyle(.plain)
+                    }
+                }.padding(10)
+            }
+            .frame(width: 260)
+            .background(Color(uiColor: .secondarySystemGroupedBackground))
+            Divider()
+            Group {
+                if let selection {
+                    IPadReaderBody(store: store, book: selection)
+                } else {
+                    ContentUnavailableView("选择教材", systemImage: "text.book.closed")
+                }
+            }
+        }
+        .navigationTitle("教材阅读")
+        .task { if books.isEmpty { books = (try? await store.textbooks()) ?? [] } }
+    }
+}
+
+struct IPadReaderBody: View {
+    let store: Store
+    let book: String
+    @State private var rows: [Question] = []
+    @State private var loaded = false
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                if !loaded {
+                    ProgressView()
+                } else if rows.isEmpty {
+                    Text("该教材暂无可显示内容。").foregroundStyle(.secondary)
+                } else {
+                    Text(book).font(.largeTitle.bold())
+                    Text("按章节组织的题目与考点原文。完整教材正文阅读将在后续版本接入。")
+                        .font(.callout).foregroundStyle(.secondary)
+                    ForEach(Array(rows.enumerated()), id: \.offset) { _, q in
+                        VStack(alignment: .leading, spacing: 6) {
+                            if !q.chapter.isEmpty {
+                                Text(q.chapter).font(.caption).foregroundStyle(.secondary)
+                            }
+                            Text(q.prompt)
+                            if !q.explanation.isEmpty {
+                                Text(q.explanation).font(.callout).foregroundStyle(.secondary)
+                            }
+                        }
+                        .padding(.bottom, 10)
+                    }
+                }
+            }
+            .frame(maxWidth: 760, alignment: .leading)
+            .frame(maxWidth: .infinity)
+            .padding(28)
+        }
+        .task(id: book) {
+            rows = (try? await store.browse(textbook: book)) ?? []
+            loaded = true
+        }
+    }
+}
+
+// MARK: - iPad：私人题库
+struct IPadPrivate: View {
+    let store: Store
+    @State private var summary: PersonalSummary?
+    @State private var rows: [Question] = []
+    @State private var loaded = false
+
+    var body: some View {
+        List {
+            if let s = summary {
+                Section("概况") {
+                    LabeledContent("私人题目", value: "\(s.privateQuestions)")
+                    LabeledContent("私人知识点", value: "\(s.privateKnowledge)")
+                }
+            }
+            Section("私人题目") {
+                if loaded && rows.isEmpty {
+                    Text("还没有私人题目。可通过「导入与导出」导入题库文件。")
+                        .foregroundStyle(.secondary)
+                }
+                ForEach(Array(rows.enumerated()), id: \.offset) { _, q in
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(q.prompt).lineLimit(3)
+                        Text(q.textbook + " · " + q.kind).font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        .navigationTitle("私人题库")
+        .task {
+            summary = try? await store.personalSummary()
+            rows = (try? await store.browse(textbook: "")) ?? []
+            loaded = true
+        }
+    }
+}
+
+// MARK: - iPad：个人管理（学习统计）
+struct IPadStats: View {
+    let store: Store
+    @State private var summary: PersonalSummary?
+    @State private var report: PracticeReport?
+    @State private var loaded = false
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                if let s = summary {
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
+                        stat("作答", s.attempts); stat("错题", s.mistakes)
+                        stat("收藏", s.favorites); stat("笔记", s.notes)
+                    }
+                }
+                if let r = report, !r.distribution.isEmpty {
+                    Text("薄弱考点").font(.headline)
+                    ForEach(Array(r.distribution.prefix(20).enumerated()), id: \.offset) { _, t in
+                        HStack {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(t.topic)
+                                Text(t.book).font(.caption).foregroundStyle(.secondary)
+                            }
+                            Spacer()
+                            Text("\(t.errors)/\(t.attempts)").monospacedDigit()
+                                .foregroundStyle(.secondary)
+                        }
+                        .padding(.vertical, 6)
+                    }
+                } else if loaded {
+                    Text("还没有足够的作答记录。").foregroundStyle(.secondary)
+                }
+            }
+            .frame(maxWidth: 820, alignment: .leading)
+            .frame(maxWidth: .infinity)
+            .padding(24)
+        }
+        .navigationTitle("个人管理")
+        .task {
+            summary = try? await store.personalSummary()
+            report = try? await store.practiceReport()
+            loaded = true
+        }
+    }
+    private func stat(_ k: String, _ v: Int) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text("\(v)").font(.title2.bold()).monospacedDigit()
+            Text(k).font(.caption).foregroundStyle(.secondary)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(uiColor: .secondarySystemGroupedBackground),
+                    in: RoundedRectangle(cornerRadius: 12))
+    }
+}
+
+// MARK: - iPad：社区投稿
+struct IPadContribute: View {
+    let store: Store
+    @State private var drafts: [ContributionDraft] = []
+    @State private var loaded = false
+    var body: some View {
+        Group {
+            if loaded && drafts.isEmpty {
+                ContentUnavailableView("暂无投稿草稿", systemImage: "paperplane",
+                                       description: Text("在题目上选择投稿后会出现在这里。"))
+            } else if !loaded {
+                ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else {
+                List(drafts) { d in
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(d.source).font(.headline)
+                        Text(d.questionReference).font(.caption).foregroundStyle(.secondary)
+                        Text(d.created, style: .date).font(.caption2).foregroundStyle(.tertiary)
+                    }
+                }
+            }
+        }
+        .navigationTitle("社区投稿")
+        .task { drafts = (try? await store.contributionDrafts()) ?? []; loaded = true }
+    }
+}
+
+// MARK: - iPad：设置
+struct IPadSettings: View {
+    @AppStorage(StudyLanguage.preference) private var language = MobileLanguage.resolved
+    @AppStorage("sync.endpoint") private var endpoint = MedCoreRuntimeProfile.defaultEndpoint
+    @AppStorage("reader.fontScale") private var fontScale = 1.0
+
+    var body: some View {
+        Form {
+            Section("显示") {
+                Picker("语言", selection: $language) {
+                    Text("简体中文").tag("zh-Hans"); Text("English").tag("en")
+                }
+                VStack(alignment: .leading) {
+                    Text("正文字号 \(Int(fontScale * 100))%").font(.caption).foregroundStyle(.secondary)
+                    Slider(value: $fontScale, in: 0.85...1.35, step: 0.05)
+                }
+            }
+            Section("同步") {
+                LabeledContent("服务端", value: endpoint)
+            }
+            Section("关于") {
+                LabeledContent("版本", value: appVersion())
+                LabeledContent("平台", value: "iPadOS")
+            }
+        }
+        .frame(maxWidth: 640)
+        .frame(maxWidth: .infinity)
+        .navigationTitle("设置")
+    }
+    private func appVersion() -> String {
+        let v = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0"
+        let b = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "1"
+        return "\(v) (\(b))"
+    }
+}
+
+// MARK: - iPad：导入与导出
+struct IPadIO: View {
+    let store: Store
+    @State private var note = ""
+    @State private var importing = false
+    @State private var shareURL: URL?
+    @State private var busy = false
+
+    var body: some View {
+        Form {
+            Section("导出") {
+                Button("导出全部题目为 JSON") { Task { await export() } }
+                    .disabled(busy)
+                Text("导出为 JSON 数组，可在其他设备导入。").font(.caption).foregroundStyle(.secondary)
+            }
+            Section("导入") {
+                Button("导入题库文件") { importing = true }
+                Text("支持 JSON / CSV / TSV，重复题目会自动跳过。")
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+            if !note.isEmpty { Section { Text(note) } }
+        }
+        .frame(maxWidth: 640)
+        .frame(maxWidth: .infinity)
+        .navigationTitle("导入与导出")
+        .fileImporter(isPresented: $importing,
+                      allowedContentTypes: [.json, .commaSeparatedText, .tabSeparatedText, .plainText],
+                      allowsMultipleSelection: false) { result in
+            Task { await doImport(result) }
+        }
+        .sheet(isPresented: Binding(get: { shareURL != nil }, set: { if !$0 { shareURL = nil } })) {
+            if let shareURL { ShareSheet(url: shareURL) }
+        }
+    }
+
+    private func export() async {
+        busy = true; defer { busy = false }
+        var all: [Question] = []
+        var cursor: Int64 = 0
+        while true {
+            let page = (try? await store.page(textbook: "", after: cursor)) ?? []
+            if page.isEmpty { break }
+            all += page
+            cursor = page.last!.localID
+        }
+        guard !all.isEmpty else { note = "没有可导出的题目"; return }
+        let payload = all.map { q -> [String: Any] in
+            ["textbook": q.textbook, "chapter": q.chapter, "knowledge": q.knowledge,
+             "kind": q.kind, "prompt": q.prompt, "options": q.options,
+             "answer": q.answerIndices, "explanation": q.explanation]
+        }
+        guard let data = try? JSONSerialization.data(withJSONObject: payload,
+                                                     options: [.prettyPrinted, .withoutEscapingSlashes]) else {
+            note = "导出失败"; return
+        }
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("MedCore-题库.json")
+        try? data.write(to: url, options: .atomic)
+        shareURL = url
+        note = "已导出 \(all.count) 题"
+    }
+
+    private func doImport(_ result: Result<[URL], Error>) async {
+        guard case .success(let urls) = result, let url = urls.first else { return }
+        let scoped = url.startAccessingSecurityScopedResource()
+        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        do {
+            let data = try Data(contentsOf: url)
+            let ext = url.pathExtension.lowercased()
+            let format: QuestionExchange.Format = ext == "csv" ? .csv : (ext == "tsv" ? .tsv : .json)
+            let parsed = try QuestionExchange.decode(data, format: format)
+            let inserted = try await store.importQuestions(parsed)
+            note = "已导入 \(inserted) 题"
+        } catch {
+            note = "导入失败：请确认文件为 JSON / CSV / TSV 格式"
+        }
+    }
+}
+
+// MARK: - iPad：智能去重
+struct IPadDedup: View {
+    let store: Store
+    struct Pair: Identifiable {
+        let id = UUID(); let a: Question; let b: Question; let score: Double
+    }
+    @State private var pairs: [Pair] = []
+    @State private var scanning = false
+    @State private var scanned = false
+
+    var body: some View {
+        Group {
+            if scanning {
+                ProgressView("正在扫描题库…").frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else if pairs.isEmpty {
+                VStack(spacing: 18) {
+                    ContentUnavailableView(scanned ? "未发现疑似重复" : "扫描题库查找重复题目",
+                                           systemImage: "doc.on.doc",
+                                           description: Text("按题干相似度比对，结果仅作线索，不会自动删除。"))
+                    Button("开始扫描") { Task { await scan() } }.buttonStyle(.borderedProminent)
+                }
+            } else {
+                List {
+                    Section("发现 \(pairs.count) 组疑似重复") {
+                        ForEach(pairs) { p in
+                            VStack(alignment: .leading, spacing: 8) {
+                                Text("相似度 \(Int(p.score * 100))%")
+                                    .font(.caption).foregroundStyle(.secondary)
+                                Text(p.a.prompt).lineLimit(2)
+                                Text(p.b.prompt).lineLimit(2).foregroundStyle(.secondary)
+                            }
+                            .padding(.vertical, 4)
+                        }
+                    }
+                }
+                .toolbar { ToolbarItem(placement: .primaryAction) {
+                    Button("重新扫描") { pairs = []; scanned = false } } }
+            }
+        }
+        .navigationTitle("智能去重")
+    }
+
+    private func scan() async {
+        scanning = true; defer { scanning = false; scanned = true }
+        var all: [Question] = []
+        var cursor: Int64 = 0
+        while true {
+            let page = (try? await store.page(textbook: "", after: cursor)) ?? []
+            if page.isEmpty { break }
+            all += page
+            cursor = page.last!.localID
+            if all.count > 3000 { break }
+        }
+        var found: [Pair] = []
+        let limit = min(all.count, 1200)
+        for i in 0..<limit {
+            for j in (i + 1)..<limit {
+                if found.count >= 60 { break }
+                let s = SimilarQuestionFinder.similarity(all[i].prompt, all[j].prompt)
+                if s >= 0.86 { found.append(Pair(a: all[i], b: all[j], score: s)) }
+            }
+        }
+        pairs = found.sorted { $0.score > $1.score }
+    }
+}
+
+// MARK: - iPad：AI 辅助
+struct IPadAI: View {
+    @State private var key = ""
+    @State private var saved = false
+
+    var body: some View {
+        Form {
+            Section("模型服务") {
+                SecureField("DeepSeek API Key", text: $key)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
+                Button("保存到本机") { save() }
+                if saved { Label("已保存", systemImage: "checkmark.circle").font(.caption) }
+            }
+            Section("说明") {
+                Text("Key 只保存在本机钥匙串，不随同步传输。\n仅在点击发送时，当前题目与所选教材片段会上送模型服务商。")
+                    .font(.callout).foregroundStyle(.secondary)
+            }
+            Section("可用能力") {
+                ForEach(["问答", "按片段出题", "解析", "组卷建议", "章节匹配", "审稿", "证据核查"], id: \.self) {
+                    Text($0)
+                }
+            }
+        }
+        .frame(maxWidth: 640)
+        .frame(maxWidth: .infinity)
+        .navigationTitle("AI 辅助")
+        .task { if let d = try? await KeychainStore().read("ai-key"), let t = String(data: d, encoding: .utf8) { key = t } }
+    }
+    private func save() {
+        Task {
+            try? await KeychainStore().write(Data(key.utf8), name: "ai-key")
+            await MainActor.run { saved = true }
         }
     }
 }
