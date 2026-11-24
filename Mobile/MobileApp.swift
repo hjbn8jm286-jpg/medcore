@@ -431,7 +431,7 @@ struct IPadRoot: View {
             case .dedup:
                 IPadDedup(store: store)
             case .ai:
-                IPadAI()
+                IPadAI(store: store)
             case .contribute:
                 IPadContribute(store: store)
             case .account:
@@ -1248,6 +1248,8 @@ struct IPadIO: View {
             Section("导出") {
                 Button("导出全部题目为 JSON") { Task { await export() } }
                     .disabled(busy)
+                Button("导出当前教材为 PDF") { Task { await exportPDF() } }
+                    .disabled(busy)
                 Text("导出为 JSON 数组，可在其他设备导入。").font(.caption).foregroundStyle(.secondary)
             }
             Section("导入") {
@@ -1294,6 +1296,25 @@ struct IPadIO: View {
         try? data.write(to: url, options: .atomic)
         shareURL = url
         note = "已导出 \(all.count) 题"
+    }
+
+    private func exportPDF() async {
+        busy = true; defer { busy = false }
+        var all: [Question] = []
+        var cursor: Int64 = 0
+        while true {
+            let page = (try? await store.page(textbook: "", after: cursor)) ?? []
+            if page.isEmpty { break }
+            all += page
+            cursor = page.last!.localID
+        }
+        guard !all.isEmpty else { note = "没有可导出的题目"; return }
+        let data = QuestionPDF.render(book: "MedCore 题库", questions: all)
+        guard !data.isEmpty else { note = "PDF 生成失败"; return }
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("MedCore-题库.pdf")
+        try? data.write(to: url, options: .atomic)
+        shareURL = url
+        note = "已导出 PDF：\(all.count) 题"
     }
 
     private func doImport(_ result: Result<[URL], Error>) async {
@@ -1379,39 +1400,105 @@ struct IPadDedup: View {
     }
 }
 
-// MARK: - iPad：AI 辅助
+// MARK: - iPad：AI 辅助（接入 PersonalAIProfile 真实调用）
 struct IPadAI: View {
+    let store: Store
     @State private var key = ""
     @State private var saved = false
+    @State private var prompt = ""
+    @State private var context = ""
+    @State private var output = ""
+    @State private var busy = false
+    @State private var error = ""
+    @State private var mode = 0
+
+    private let modes = ["问答", "出题", "解析", "组卷建议", "章节匹配", "审稿", "证据核查"]
+
+    private var profile: PersonalAIProfile? {
+        try? PersonalAIProfile(address: "https://api.deepseek.com/chat/completions",
+                               model: "deepseek-chat",
+                               owner: PersonalAIProfile.accountScope())
+    }
 
     var body: some View {
         Form {
             Section("模型服务") {
                 SecureField("DeepSeek API Key", text: $key)
-                    .textInputAutocapitalization(.never)
-                    .autocorrectionDisabled()
-                Button("保存到本机") { save() }
-                if saved { Label("已保存", systemImage: "checkmark.circle").font(.caption) }
+                    .textInputAutocapitalization(.never).autocorrectionDisabled()
+                HStack {
+                    Button("保存到本机") { saveKey() }
+                    if saved { Label("已保存", systemImage: "checkmark.circle")
+                        .font(.caption).foregroundStyle(.secondary) }
+                }
+                Text("Key 只存在本机钥匙串，不随同步传输。")
+                    .font(.caption).foregroundStyle(.secondary)
             }
-            Section("说明") {
-                Text("Key 只保存在本机钥匙串，不随同步传输。\n仅在点击发送时，当前题目与所选教材片段会上送模型服务商。")
-                    .font(.callout).foregroundStyle(.secondary)
-            }
-            Section("可用能力") {
-                ForEach(["问答", "按片段出题", "解析", "组卷建议", "章节匹配", "审稿", "证据核查"], id: \.self) {
-                    Text($0)
+            Section("能力") {
+                Picker("用途", selection: $mode) {
+                    ForEach(modes.indices, id: \.self) { Text(modes[$0]).tag($0) }
+                }.pickerStyle(.menu)
+                TextField(mode == 0 ? "问题" : "题干或要求", text: $prompt, axis: .vertical)
+                    .lineLimit(3...6)
+                TextField("教材片段（可选）", text: $context, axis: .vertical)
+                    .lineLimit(3...8)
+                Button("发送") { Task { await run() } }
+                    .disabled(busy || prompt.isEmpty)
+                if busy { ProgressView() }
+                if !error.isEmpty { Text(error).foregroundStyle(.red).font(.callout) }
+                if !output.isEmpty {
+                    Text(output).font(.callout)
+                        .padding(12)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(Color(uiColor: .secondarySystemGroupedBackground),
+                                    in: RoundedRectangle(cornerRadius: 10))
                 }
             }
         }
-        .frame(maxWidth: 640)
+        .frame(maxWidth: 700)
         .frame(maxWidth: .infinity)
         .navigationTitle("AI 辅助")
-        .task { if let d = try? await KeychainStore().read("ai-key"), let t = String(data: d, encoding: .utf8) { key = t } }
+        .task {
+            guard let pf = profile else { return }
+            if let d = try? await RubricReview.keys.read(pf.credential),
+               let t = String(data: d, encoding: .utf8) { key = t; saved = !t.isEmpty }
+        }
     }
-    private func save() {
+
+    private func saveKey() {
+        guard let pf = profile else { return }
         Task {
-            try? await KeychainStore().write(Data(key.utf8), name: "ai-key")
+            try? await RubricReview.keys.write(Data(key.utf8), name: pf.credential)
             await MainActor.run { saved = true }
         }
     }
+
+    private var instruction: String {
+        switch mode {
+        case 0: return "你是医学学习助手。只依据用户提供的教材片段回答；片段中没有依据时明确说明，不要编造。"
+        case 1: return "根据提供的教材片段出 1 道单项选择题，给出题干、四个选项、正确答案与解析。"
+        case 2: return "分析这道题：指出考点、正确选项依据、每个错误选项错在哪里。"
+        case 3: return "根据可用题量给出组卷建议：总题量、题型配比、难度分布。"
+        case 4: return "判断该知识点应归入教材的哪一章，并给出理由。"
+        case 5: return "审核这道题：题干是否有歧义、答案是否正确、解析是否充分，最后给出建议通过或建议修改。"
+        default: return "判断提供的教材原文是否支持该题的答案，给出结论与依据。"
+        }
+    }
+
+    private func run() async {
+        guard let pf = profile else { error = "配置不可用"; return }
+        busy = true; error = ""; output = ""
+        defer { busy = false }
+        do {
+            let input = context.isEmpty ? prompt : "教材片段：\n\(context)\n\n题目/要求：\n\(prompt)"
+            output = try await pf.complete(instruction: instruction, input: input)
+        } catch {
+            self.error = "调用失败：\(error.localizedDescription)"
+        }
+    }
 }
+
+
+
+
+
+
