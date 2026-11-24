@@ -30,6 +30,7 @@
           <ListBoxItem Content="学习统计" Tag="stats"/>
           <ListBoxItem Content="导入与导出" Tag="io"/>
           <ListBoxItem Content="账号" Tag="account"/>
+          <ListBoxItem Content="社区投稿" Tag="contribute"/>
           <ListBoxItem Content="设置" Tag="settings"/>
         </ListBox>
       </StackPanel>
