@@ -228,5 +228,9 @@ public sealed class BankStore : IDisposable
         return written;
     }
 
+    /// <summary>私人题库访问器，共用同一连接。</summary>
+    public PrivateBank Private => _private ??= new PrivateBank(_db);
+    private PrivateBank? _private;
+
     public void Dispose() => _db.Dispose();
 }

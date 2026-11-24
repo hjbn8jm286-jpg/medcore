@@ -22,6 +22,8 @@ public partial class MainWindow : Window
             "mistakes" => new QuestionListView(QuestionListView.Mode.Mistakes),
             "favorites" => new QuestionListView(QuestionListView.Mode.Favorites),
             "library" => new LibraryView(),
+            "textbook" => new TextbookView(),
+            "private" => new PrivateBankView(),
             _ => new PracticeView()
         };
     }
