@@ -675,3 +675,13 @@ th { background: var(--bg-soft); color: var(--fg-3); }
   border-radius: var(--r-md); color: var(--fg); font-size: 14px; }
 .related a:hover { border-color: var(--brand-600); text-decoration: none; }
 @media (max-width: 640px) { .related ul { grid-template-columns: 1fr; } }
+/* 通用筛选栏 */
+.filterbar { display:flex; gap:8px; flex-wrap:wrap; margin-bottom: var(--s3); }
+.filterbar button { font: inherit; font-size: 13px; padding: 7px 14px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--bg); color: var(--fg-2);
+  border-radius: var(--r-sm); }
+.filterbar button:hover { border-color: var(--brand-600); color: var(--fg); }
+.filterbar button[aria-pressed="true"] { background: var(--brand-600); border-color: var(--brand-600);
+  color: #fff; }
+[data-theme="dark"] .filterbar button[aria-pressed="true"] { color: #10181F; }
+[hidden] { display: none !important; }

@@ -159,3 +159,24 @@
     });
   });
 })();
+
+/* ---------- 通用筛选栏（发布记录 / 动态分类） ---------- */
+(function () {
+  'use strict';
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.filterbar').forEach(function (bar) {
+      bar.addEventListener('click', function (e) {
+        const btn = e.target.closest('button[data-filter]');
+        if (!btn) return;
+        const key = btn.dataset.filter;
+        bar.querySelectorAll('button').forEach(b =>
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+        const scope = bar.parentElement;
+        scope.querySelectorAll('[data-os],[data-cat]').forEach(function (el) {
+          const v = el.dataset.os || el.dataset.cat;
+          el.hidden = !(key === 'all' || v === key);
+        });
+      });
+    });
+  });
+})();

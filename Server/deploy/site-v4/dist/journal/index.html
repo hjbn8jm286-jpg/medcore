@@ -26,7 +26,15 @@
 <button class="iconbtn nav-toggle" id="nav-toggle" type="button" aria-label="menu">☰</button>
 </div></header>
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">Journal</div><h1>产品动态</h1><p class="lead">发布说明、技术文章与使用方法。只写真实发生的事。</p></div></div>
-<section><div class="wrap"><div class="grid g3"><a class="card" href="/journal/release-20261124.html" style="display:block"><div class="kicker">2026-11-24 · release</div><h3>Windows 客户端首发</h3><p>Windows 原生客户端 1.0.0 发布，Avalonia + .NET 自包含发布，八种题型与 macOS 版对齐。…</p></a><a class="card" href="/journal/engineering-20261124.html" style="display:block"><div class="kicker">2026-11-24 · engineering</div><h3>教材依据的三种显示口径</h3><p>为什么有的题显示「第 N 页」，有的是「待核实」，有的没有依据。这篇文章说明这三种情况的来源与判定方式。…</p></a><a class="card" href="/journal/method-20261123.html" style="display:block"><div class="kicker">2026-11-23 · method</div><h3>组卷时为什么要按知识点轮转</h3><p>如果按题号顺序抽题，一张卷子可能集中在两三个考点。按知识点轮转能让有限的题量覆盖更多考点。…</p></a></div></div></section></main><footer class="site-footer"><div class="wrap">
+<section><div class="wrap">
+<div class="filterbar" role="group" aria-label="按分类筛选">
+<button type="button" data-filter="all" aria-pressed="true">全部</button>
+<button type="button" data-filter="release" aria-pressed="false">发布</button>
+<button type="button" data-filter="engineering" aria-pressed="false">技术</button>
+<button type="button" data-filter="method" aria-pressed="false">方法</button>
+</div>
+<div class="grid g3" id="journal-list"><a class="card" data-cat="release" href="/journal/release-20261124.html" style="display:block"><div class="kicker">2026-11-24 · 发布</div><h3>Windows 客户端首发</h3><p>Windows 原生客户端 1.0.0 发布，Avalonia + .NET 自包含发布，八种题型与 macOS 版对齐。…</p></a><a class="card" data-cat="engineering" href="/journal/engineering-20261124.html" style="display:block"><div class="kicker">2026-11-24 · 技术</div><h3>教材依据的三种显示口径</h3><p>为什么有的题显示「第 N 页」，有的是「待核实」，有的没有依据。这篇文章说明这三种情况的来源与判定方式。…</p></a><a class="card" data-cat="method" href="/journal/method-20261123.html" style="display:block"><div class="kicker">2026-11-23 · 方法</div><h3>组卷时为什么要按知识点轮转</h3><p>如果按题号顺序抽题，一张卷子可能集中在两三个考点。按知识点轮转能让有限的题量覆盖更多考点。…</p></a></div>
+</div></section></main><footer class="site-footer"><div class="wrap">
 <div class="footer-grid"><div>
 <a class="brand" href="/"><img src="/assets/img/icon.png" alt="" width="26" height="26"><span>MedCore</span></a>
 <p class="muted" style="font-size:13px;margin-top:10px;max-width:32ch">面向医学学习的桌面工作台。教材原文、题库、知识点与学习记录集中在同一处，读、练、记、查不再割裂。</p>

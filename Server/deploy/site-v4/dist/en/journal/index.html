@@ -26,7 +26,15 @@
 <button class="iconbtn nav-toggle" id="nav-toggle" type="button" aria-label="menu">☰</button>
 </div></header>
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">Journal</div><h1>Journal</h1><p class="lead">Release notes, engineering posts and study methods. Only what actually happened.</p></div></div>
-<section><div class="wrap"><div class="grid g3"><a class="card" href="/en/journal/release-20261124.html" style="display:block"><div class="kicker">2026-11-24 · release</div><h3>Windows client ships</h3><p>The native Windows client 1.0.0 is out, built on Avalonia and self-conta…</p></a><a class="card" href="/en/journal/engineering-20261124.html" style="display:block"><div class="kicker">2026-11-24 · engineering</div><h3>Three states for textbook references</h3><p>Why some questions show a page number, some say pending, and some have n…</p></a><a class="card" href="/en/journal/method-20261123.html" style="display:block"><div class="kicker">2026-11-23 · method</div><h3>Why papers rotate across knowledge points</h3><p>Drawing by question order concentrates a paper on a few topics. Rotating…</p></a></div></div></section></main><footer class="site-footer"><div class="wrap">
+<section><div class="wrap">
+<div class="filterbar" role="group" aria-label="Filter by category">
+<button type="button" data-filter="all" aria-pressed="true">All</button>
+<button type="button" data-filter="release" aria-pressed="false">Release</button>
+<button type="button" data-filter="engineering" aria-pressed="false">Engineering</button>
+<button type="button" data-filter="method" aria-pressed="false">Method</button>
+</div>
+<div class="grid g3" id="journal-list"><a class="card" data-cat="release" href="/en/journal/release-20261124.html" style="display:block"><div class="kicker">2026-11-24 · Release</div><h3>Windows client ships</h3><p>The native Windows client 1.0.0 is out, built on Avalonia and self-conta…</p></a><a class="card" data-cat="engineering" href="/en/journal/engineering-20261124.html" style="display:block"><div class="kicker">2026-11-24 · Engineering</div><h3>Three states for textbook references</h3><p>Why some questions show a page number, some say pending, and some have n…</p></a><a class="card" data-cat="method" href="/en/journal/method-20261123.html" style="display:block"><div class="kicker">2026-11-23 · Method</div><h3>Why papers rotate across knowledge points</h3><p>Drawing by question order concentrates a paper on a few topics. Rotating…</p></a></div>
+</div></section></main><footer class="site-footer"><div class="wrap">
 <div class="footer-grid"><div>
 <a class="brand" href="/en/"><img src="/assets/img/icon.png" alt="" width="26" height="26"><span>MedCore</span></a>
 <p class="muted" style="font-size:13px;margin-top:10px;max-width:32ch">A desktop workspace for medical study. Textbook originals, question banks, knowledge points and study records live in one place.</p>

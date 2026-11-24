@@ -26,27 +26,35 @@
 <button class="iconbtn nav-toggle" id="nav-toggle" type="button" aria-label="menu">☰</button>
 </div></header>
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">Releases</div><h1>Release Center</h1><p class="lead">Real release history by platform. Unreleased builds never appear here.</p></div></div>
-<section><div class="wrap" style="max-width:900px"><details open>
+<section><div class="wrap" style="max-width:900px">
+<div class="filterbar" role="group" aria-label="Filter by platform">
+<button type="button" data-filter="all" aria-pressed="true">All</button>
+<button type="button" data-filter="macos" aria-pressed="false">macOS</button>
+<button type="button" data-filter="windows" aria-pressed="false">Windows</button>
+<button type="button" data-filter="linux" aria-pressed="false">Linux</button>
+</div>
+<div id="rel-list"><details data-os="macos" open>
 <summary>macOS · 1.0.0 · Build 219 · 2026-11-24 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>Current stable</li><li>Universal build for Apple Silicon and Intel</li><li>Fixed idle CPU usage</li><li>Faster search and paper generation</li><li>Similar-question precheck, split view, PDF export</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-219.zip" download>Download this build</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code></p></div></details><details >
+ · SHA-256 <code style="word-break:break-all;font-size:11px">305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code></p></div></details><details data-os="macos" >
 <summary>macOS · 1.0.0 · Build 216 · 2026-11-23 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>First 1.0.0 universal build</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-216.zip" download>Download this build</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">3bc1badcf1f4ff40234487210b488992109e4c07679d8794fe8a1531d2652167</code></p></div></details><details >
+ · SHA-256 <code style="word-break:break-all;font-size:11px">3bc1badcf1f4ff40234487210b488992109e4c07679d8794fe8a1531d2652167</code></p></div></details><details data-os="macos" >
 <summary>macOS · 1.0.0 · Build 215 · 2026-11-23 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>First 1.0 build</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-215.zip" download>Download this build</a>
-</p></div></details><details open>
+</p></div></details><details data-os="windows" open>
 <summary>Windows · 1.0.0 · Build 1 · 2026-11-24 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>First stable Windows release</li><li>Avalonia + .NET self-contained</li><li>Eight question types, textbook reading, knowledge points, exams, references, dedup, analytics</li><li>Account login and cloud sync with auto-restore</li><li>Seven AI capabilities</li><li>Multi-window, shortcuts, light/dark theme</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-x64-setup.zip" download>Download this build</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">2b0f62055b1fd6d71ad6463bb6053acba51c4a9bd617881d11cb915989a0985e</code></p></div></details><details open>
+ · SHA-256 <code style="word-break:break-all;font-size:11px">2b0f62055b1fd6d71ad6463bb6053acba51c4a9bd617881d11cb915989a0985e</code></p></div></details><details data-os="linux" open>
 <summary>Linux · 1.0.0 · Build 1 · 2026-11-24 <span class="badge badge-beta">Preview</span></summary>
 <div class="body"><ul class="feature-list"><li>Offline reading edition</li><li>Bundled 2034 questions and two textbooks</li><li>Feature migration in progress; reading and browsing only</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-Linux.tar.gz" download>Download this build</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">69310dd8869fde91e1f5eeb49660449bcbd7903f6c5aa00953a9b2e31c40741d</code></p></div></details></div></section></main><footer class="site-footer"><div class="wrap">
+ · SHA-256 <code style="word-break:break-all;font-size:11px">69310dd8869fde91e1f5eeb49660449bcbd7903f6c5aa00953a9b2e31c40741d</code></p></div></details></div>
+</div></section></main><footer class="site-footer"><div class="wrap">
 <div class="footer-grid"><div>
 <a class="brand" href="/en/"><img src="/assets/img/icon.png" alt="" width="26" height="26"><span>MedCore</span></a>
 <p class="muted" style="font-size:13px;margin-top:10px;max-width:32ch">A desktop workspace for medical study. Textbook originals, question banks, knowledge points and study records live in one place.</p>

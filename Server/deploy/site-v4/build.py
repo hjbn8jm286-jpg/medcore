@@ -696,14 +696,22 @@ def build_releases(lang):
         for r in pf["releases"]:
             notes = "".join(f"<li>{esc(x)}</li>" for x in (r["notes_en"] if lang=="en" else r["notes_zh"]))
             badge = status_badge("stable" if r["channel"]=="stable" else "preview", T[lang])
-            blocks.append(f"""<details {"open" if r is pf['releases'][0] else ""}>
+            blocks.append(f"""<details data-os="{k}" {"open" if r is pf['releases'][0] else ""}>
 <summary>{esc(pf['name_zh'])} · {esc(r['version'])} · {esc(T[lang]['build'])} {r['build']} · {esc(r['date'])} {badge}</summary>
 <div class="body"><ul class="feature-list">{notes}</ul>
 <p style="font-size:13px"><a href="{esc(r['file'])}" download>{L_('下载此版本','Download this build')}</a>
 {f' · SHA-256 <code style="word-break:break-all;font-size:11px">{esc(r["sha256"])}</code>' if r['sha256'] else ''}</p></div></details>""")
     body = page_head(lang, "Releases", L_("发布记录","Release Center"),
       L_("按平台归档的真实发布记录。没有发布的版本不会出现在这里。","Real release history by platform. Unreleased builds never appear here.")) + f"""
-<section><div class="wrap" style="max-width:900px">{''.join(blocks)}</div></section>"""
+<section><div class="wrap" style="max-width:900px">
+<div class="filterbar" role="group" aria-label="{L_('按平台筛选','Filter by platform')}">
+<button type="button" data-filter="all" aria-pressed="true">{L_('全部','All')}</button>
+<button type="button" data-filter="macos" aria-pressed="false">macOS</button>
+<button type="button" data-filter="windows" aria-pressed="false">Windows</button>
+<button type="button" data-filter="linux" aria-pressed="false">Linux</button>
+</div>
+<div id="rel-list">{''.join(blocks)}</div>
+</div></section>"""
     return write(lang, "/releases.html", L_("发布记录","Releases"), L_("MedCore 版本发布记录","MedCore releases"), body, "releases")
 
 DOCS = [
@@ -848,15 +856,25 @@ JOURNAL = [
 
 def build_journal_index(lang):
     L_ = lambda zh, en: L(lang, zh, en)
+    CAT = {"release": ("发布", "Release"), "engineering": ("技术", "Engineering"), "method": ("方法", "Method")}
     items = "".join(
-      f'<a class="card" href="{esc(p("/journal/"+slug+".html", lang))}" style="display:block">'
-      f'<div class="kicker">{esc(d)} · {esc(tag)}</div><h3>{esc(zh if lang=="zh" else en)}</h3>'
+      f'<a class="card" data-cat="{tag}" href="{esc(p("/journal/"+slug+".html", lang))}" style="display:block">'
+      f'<div class="kicker">{esc(d)} · {esc(CAT[tag][0] if lang=="zh" else CAT[tag][1])}</div>'
+      f'<h3>{esc(zh if lang=="zh" else en)}</h3>'
       f'<p>{esc((d1 if lang=="zh" else d2)[:72])}…</p></a>'
       for d, zh, en, d1, d2, tag in JOURNAL
       for slug in [tag + "-" + d.replace("-", "")])
     body = page_head(lang, "Journal", L_("产品动态","Journal"),
       L_("发布说明、技术文章与使用方法。只写真实发生的事。","Release notes, engineering posts and study methods. Only what actually happened.")) + f"""
-<section><div class="wrap"><div class="grid g3">{items}</div></div></section>"""
+<section><div class="wrap">
+<div class="filterbar" role="group" aria-label="{L_('按分类筛选','Filter by category')}">
+<button type="button" data-filter="all" aria-pressed="true">{L_('全部','All')}</button>
+<button type="button" data-filter="release" aria-pressed="false">{L_('发布','Release')}</button>
+<button type="button" data-filter="engineering" aria-pressed="false">{L_('技术','Engineering')}</button>
+<button type="button" data-filter="method" aria-pressed="false">{L_('方法','Method')}</button>
+</div>
+<div class="grid g3" id="journal-list">{items}</div>
+</div></section>"""
     return write(lang, "/journal/index.html", L_("产品动态","Journal"), L_("MedCore 产品动态","MedCore journal"), body, "journal")
 
 
@@ -1102,5 +1120,18 @@ if __name__ == "__main__":
             _json.dumps(items, ensure_ascii=False), encoding="utf-8")
         print(f"  索引 {lg}: {len(items)} 条")
 
+    # sitemap.xml 与 robots.txt
+    urls = sorted({"/" + str(f.relative_to(DIST)).replace("\\", "/").replace("/index.html", "/")
+                   for f in DIST.rglob("*.html") if "variants" not in f.parts})
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u in urls:
+        sm.append(f"  <url><loc>https://getmedcore.com{u}</loc></url>")
+    sm.append("</urlset>")
+    (DIST / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
+    (DIST / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\nSitemap: https://getmedcore.com/sitemap.xml\n",
+        encoding="utf-8")
+    print(f"  sitemap: {len(urls)} 条")
     print(f"生成 {len(built)} 个页面")
 
