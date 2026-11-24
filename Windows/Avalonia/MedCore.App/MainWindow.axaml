@@ -15,6 +15,7 @@
           <ListBoxItem Content="教材资源" Tag="library"/>
           <ListBoxItem Content="教材阅读" Tag="textbook"/>
           <ListBoxItem Content="私人题库" Tag="private"/>
+          <ListBoxItem Content="知识点" Tag="knowledge"/>
           <ListBoxItem Content="组卷模考" Tag="exam"/>
           <ListBoxItem Content="智能去重" Tag="dedup"/>
         </ListBox>

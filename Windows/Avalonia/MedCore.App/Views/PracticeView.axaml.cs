@@ -194,6 +194,27 @@ public partial class PracticeView : UserControl
 
     private void OnNext(object? sender, RoutedEventArgs e) => Show(_index + 1);
 
+    private void OnEvidence(object? sender, RoutedEventArgs e)
+    {
+        if (_current is null) return;
+        var list = App.Evidence.For(_current.Id);
+        var result = this.FindControl<Border>("Result")!;
+        var verdict = this.FindControl<TextBlock>("Verdict")!;
+        var explain = this.FindControl<TextBlock>("Explain")!;
+        result.IsVisible = true;
+        if (list.Count == 0)
+        {
+            verdict.Text = "教材依据：暂无";
+            verdict.Foreground = Brushes.Gray;
+            explain.Text = "该题尚未建立教材依据。按 macOS 版口径，这种情况显示「待核实（无教材定位）」，不编造页码。";
+            return;
+        }
+        verdict.Text = "教材依据";
+        verdict.Foreground = Brushes.SteelBlue;
+        explain.Text = string.Join("\n\n", list.Select(ev =>
+            $"{ev.Display}\n标题：{ev.Heading}\n锚点原文：{ev.Anchor}"));
+    }
+
     private void OnFavorite(object? sender, RoutedEventArgs e)
     {
         if (_current is null) return;
