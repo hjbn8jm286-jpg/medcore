@@ -15,7 +15,9 @@ if target.exists():
     shutil.rmtree(target)
 target.mkdir(parents=True, exist_ok=True)
 
-bank = json.loads((web / "bank.json").read_text())
+# 优先使用从已安装公共题库包导出的完整题库；没有才退回 Web 演示题库
+full = root / "Linux/bank-full.json"
+bank = json.loads((full if full.exists() else web / "bank.json").read_text())
 assert bank and all(q["prompt"] for q in bank)
 
 page = (web / "index.html").read_text().replace(
