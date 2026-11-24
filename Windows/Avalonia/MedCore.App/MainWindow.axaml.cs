@@ -85,6 +85,7 @@ public partial class MainWindow : Window
             "stats" => new StatsView(),
             "io" => new ImportExportView(),
             "account" => new AccountView(),
+            "ai" => new AiView(),
             "contribute" => new ContributionView(),
             "settings" => new SettingsView(),
             _ => new PracticeView()

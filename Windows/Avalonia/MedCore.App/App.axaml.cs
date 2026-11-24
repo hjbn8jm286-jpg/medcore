@@ -14,6 +14,7 @@ public partial class App : Application
     public static AccountService Account { get; private set; } = null!;
     public static SettingsStore Settings { get; private set; } = null!;
     public static SyncService Sync { get; private set; } = null!;
+    public static AiService Ai { get; private set; } = null!;
 
     public override void Initialize() => AvaloniaXamlLoader.Load(this);
 
@@ -37,6 +38,7 @@ public partial class App : Application
         Account = new AccountService(dataDir);
         Settings = new SettingsStore(dataDir);
         Sync = new SyncService(dataDir);
+        Ai = new AiService(dataDir);
         ApplyTheme(Settings.Current.Theme);
 
         var bankPath = Path.Combine(AppContext.BaseDirectory, "Assets", "bank.json");

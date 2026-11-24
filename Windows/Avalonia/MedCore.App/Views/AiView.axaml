@@ -1,0 +1,44 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.AiView">
+  <ScrollViewer>
+    <StackPanel Margin="24" Spacing="14" Width="820" HorizontalAlignment="Left">
+      <TextBlock Text="AI 辅助学习" FontSize="24" FontWeight="Bold"/>
+      <TextBlock Foreground="Gray" TextWrapping="Wrap"
+                 Text="仅点击发送后，将下面显示的选文与问题发往 DeepSeek（api.deepseek.com），可能产生 API 费用，服务商可能留存请求。不发送整本教材、历史记录、会话凭据或账号身份。Key 只存本机。"/>
+
+      <Border Padding="14" CornerRadius="8" Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+        <StackPanel Spacing="8">
+          <TextBlock Text="API Key（用户自备）" FontWeight="SemiBold"/>
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <TextBox x:Name="KeyBox" Width="520" PasswordChar="●" Watermark="sk-..."/>
+            <Button Content="保存" Click="OnSaveKey"/>
+            <Button Content="清除" Click="OnClearKey"/>
+          </StackPanel>
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <TextBlock Text="模型" VerticalAlignment="Center"/>
+            <ComboBox x:Name="ModelBox" Width="220" SelectionChanged="OnModelChanged"/>
+          </StackPanel>
+          <TextBlock x:Name="KeyStatus" Foreground="Gray" TextWrapping="Wrap"/>
+        </StackPanel>
+      </Border>
+
+      <TextBlock Text="提问" FontWeight="SemiBold"/>
+      <TextBox x:Name="ContextBox" Watermark="教材片段（可留空；留空则只凭常识回答，可能不准确）"
+               AcceptsReturn="True" Height="110" TextWrapping="Wrap"/>
+      <TextBox x:Name="QuestionBox" Watermark="你的问题" AcceptsReturn="True" Height="80" TextWrapping="Wrap"/>
+      <StackPanel Orientation="Horizontal" Spacing="10">
+        <Button Content="发送" Click="OnAsk"/>
+        <Button Content="填入当前选中题目" Click="OnFillFromQuestion"/>
+        <TextBlock x:Name="Usage" VerticalAlignment="Center" Foreground="Gray"/>
+      </StackPanel>
+
+      <Border Padding="14" CornerRadius="8" Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+        <StackPanel Spacing="6">
+          <TextBlock Text="回答" FontWeight="SemiBold"/>
+          <TextBlock x:Name="Answer" TextWrapping="Wrap"/>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>
