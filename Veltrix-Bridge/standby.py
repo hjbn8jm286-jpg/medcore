@@ -27,11 +27,12 @@ CONFIG = STORE / 'profile.json'
 ACTIVITY = Path.home() / '.veltrix-activity'
 
 DEFAULT_PROFILE = {
-    'always': ['mac', 'fedora'],
-    'ondemand': ['ubuntu', 'opensuse', 'arch', 'windows', 'macos-vm'],
-    'cold': [],
+    'always': ['mac'],                       # 宿主永久常驻
+    'protected': ['windows'],                # 任务保护层：有租约时不关机
+    'ondemand': ['fedora', 'ubuntu', 'opensuse', 'arch'],
+    'cold': ['macos-vm'],                    # 冷备：不自动管理
     'idle_minutes': 15,
-    'note': '常驻层永不自动暂停；按需层空闲超时自动暂停；冷备层完全关机',
+    'note': 'always=永久常驻；protected=需租约才动；ondemand=空闲按压力释放；cold=完全手动',
 }
 
 UTM_NAMES = {'ubuntu': 'Ubuntu Desktop 26.04.1 LTS',
@@ -94,10 +95,15 @@ def _suspend(node):
     所以这里用「关机」—— 代价是下次冷启动约 90 秒，收益是真释放 4GB。
     """
     if node == 'windows':
-        if not os.path.isfile(PARALLELS):
-            return {'ok': False, 'error': 'prlctl 不存在'}
-        proc = subprocess.run([PARALLELS, 'stop', 'Windows 11'], capture_output=True, text=True, timeout=180)
-        return {'ok': proc.returncode == 0, 'error': (proc.stderr or '')[:120], 'mode': 'shutdown'}
+        # Parallels Standard 不支持 prlctl stop/start，但客体内部可以优雅关机：
+        # 经 SSH 执行 shutdown /s /t 60（留 60 秒宽限，可用 shutdown /a 取消）
+        try:
+            result = nodes.exec_command('windows', 'shutdown /s /t 60 /c "VELTRIX idle release"', timeout=30)
+            ok = result.get('status') == 'completed'
+            return {'ok': ok, 'mode': 'guest-shutdown',
+                    'note': '经 SSH 触发客体关机，60 秒宽限', 'error': '' if ok else (result.get('error') or '')[:120]}
+        except (OSError, ValueError) as exc:
+            return {'ok': False, 'error': str(exc)[:120], 'mode': 'guest-shutdown'}
     if node == 'macos-vm':
         return {'ok': False, 'error': 'VirtualBuddy 无 CLI，需手动关闭', 'mode': 'manual'}
     name = UTM_NAMES.get(node)
@@ -138,9 +144,40 @@ def status():
 def idle(apply=False):
     """暂停空闲超时的按需层 VM。"""
     profile = load_profile()
-    limit = profile.get('idle_minutes', 15)
     actions = []
+    # 压力驱动：critical 时更激进，ok 时更保守
+    try:
+        import resources
+        pressure = resources.pressure()
+        level = pressure.get('level', 'warn')
+    except (ImportError, OSError, ValueError):
+        pressure, level = {}, 'warn'
+    limit = {'critical': 3, 'warn': profile.get('idle_minutes', 15), 'ok': 60}.get(level, 15)
+
+    for node in profile.get('protected', []):
+        try:
+            import lease
+            state = lease.check(node)
+        except (ImportError, OSError, ValueError):
+            state = {'protected': False}
+        if state.get('protected'):
+            actions.append({'node': node, 'action': 'protect',
+                            'reason': '租约保护（%s，剩余 %ss）' % (state.get('owner'), state.get('remaining_seconds')),
+                            'lease': state})
+        else:
+            actions.append({'node': node, 'action': 'idle-unknown',
+                            'reason': '保护层但无有效租约'})
+
     for node in profile['ondemand']:
+        try:
+            import lease
+            state = lease.check(node)
+        except (ImportError, OSError, ValueError):
+            state = {'protected': False}
+        if state.get('protected'):
+            actions.append({'node': node, 'action': 'protect',
+                            'reason': '租约保护（%s）' % state.get('owner')})
+            continue
         reachable = online(node)
         alive = _qemu_running(node)
         if not reachable and not alive:
@@ -158,7 +195,8 @@ def idle(apply=False):
         result = _suspend(node)
         actions.append({'node': node, 'action': 'suspend', 'ok': result.get('ok'),
                         'idle_minutes': round(idle_min, 1), 'error': result.get('error', '')})
-    return {'apply': apply, 'idle_limit_minutes': limit, 'actions': actions}
+    return {'apply': apply, 'idle_limit_minutes': limit, 'pressure_level': level,
+            'pressure': pressure.get('reason', ''), 'actions': actions}
 
 
 def heal(apply=False):

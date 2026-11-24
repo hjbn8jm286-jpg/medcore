@@ -465,6 +465,12 @@ def power_on(node, wait_seconds=120):
     """上电一台 VM。以 SSH 实测可达为准，不信启动命令的返回值。"""
     if node not in VM_NODES:
         return {'ok': False, 'error': '不是可管理的虚拟机：' + node}
+    if node == 'windows':
+        return {'node': node, 'ok': False, 'manual': True,
+                'note': 'Parallels Standard 不支持 CLI 启动，请在 Parallels 里手动启动 Windows'}
+    if node == 'macos-vm':
+        return {'node': node, 'ok': False, 'manual': True,
+                'note': 'VirtualBuddy 无 CLI，请在 VirtualBuddy 里手动启动'}
     started = _run('pool.py', ['start', '--node', node, '--apply'], timeout=180) or {}
     deadline = time.time() + wait_seconds
     while time.time() < deadline:
