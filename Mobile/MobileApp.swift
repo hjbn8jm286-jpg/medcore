@@ -1052,6 +1052,7 @@ struct IPadReaderBody: View {
     let book: String
     @State private var links: [IPadTextbookLink] = []
     @State private var loaded = false
+    @State private var totalForBook = 0
 
     private var pages: [(page: Int, items: [IPadTextbookLink])] {
         Dictionary(grouping: links, by: { $0.page })
@@ -1070,8 +1071,11 @@ struct IPadReaderBody: View {
                 } else {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(book).font(.largeTitle.bold())
-                        Text("已收录 \(links.count) 条教材依据，覆盖 \(pages.count) 页。")
-                            .font(.callout).foregroundStyle(.secondary)
+                        Text(totalForBook > 0
+                             ? "已收录 \(links.count) 条教材依据，覆盖 \(pages.count) 页。"
+                             : "未能按教材过滤，显示全部 \(links.count) 条依据（覆盖 \(pages.count) 页）。")
+                            .font(.callout)
+                            .foregroundStyle(totalForBook > 0 ? Color.secondary : Color.orange)
                     }
                     ForEach(pages, id: \.page) { entry in
                         VStack(alignment: .leading, spacing: 12) {
@@ -1104,12 +1108,26 @@ struct IPadReaderBody: View {
             .frame(maxWidth: .infinity)
             .padding(28)
         }
-        .task(id: book) {
-            loaded = false
-            links = iPadAllTextbookLinks
-            loaded = true
-        }
+        .task(id: book) { await load() }
     }
+
+    private func load() async {
+        loaded = false
+        defer { loaded = true }
+        let resources = (try? await store.installedResources()) ?? []
+        var byID: [String: String] = [:]
+        for r in resources {
+            byID[r.textbookID.uuidString.uppercased()] = r.displayTitle
+        }
+        func prefix(_ link: IPadTextbookLink) -> String {
+            String(link.questionID.split(separator: ":").first ?? "").uppercased()
+        }
+        let matched = iPadAllTextbookLinks.filter { byID[prefix($0)] == book }
+        totalForBook = matched.count
+        // 若没有 UUID 映射（数据来源不同），退化为显示全量并提示
+        links = matched.isEmpty ? iPadAllTextbookLinks : matched
+    }
+
 }
 
 // MARK: - iPad：私人题库
