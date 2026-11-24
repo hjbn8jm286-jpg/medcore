@@ -267,6 +267,7 @@ details.sha code{
 .side-card + .side-card{margin-top:16px}
 .badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:680;letter-spacing:.01em}
 .badge-soon{background:var(--card-2);color:var(--faint);border:1px solid var(--line)}
+.badge-ok{background:rgba(0,179,164,.10);color:#00857a;border:1px solid rgba(0,179,164,.28)}
 
 /* ---------- changelog ---------- */
 .timeline{display:grid;gap:12px;max-width:880px}
@@ -501,8 +502,9 @@ footer{border-top:1px solid var(--line-2);padding:56px 0 72px;color:var(--muted)
             <p>Windows 版本尚在开发中，暂不提供下载。请勿从非官方渠道获取安装包。</p>
           </div>
           <div class="side-card">
-            <h4>Linux <span class="badge badge-soon">待开发</span></h4>
-            <p>Linux 桌面版目前尚未开始适配，不在 1.0 发布范围内。后续是否支持将根据需求评估。</p>
+            <h4>Linux <span class="badge badge-ok">可下载</span></h4>
+            <p>Linux 离线版：解压后运行 <code>sh install.sh</code> 安装，或用浏览器直接打开 MedCore.html。</p>
+            <p><a class="btn btn-ghost" href="/downloads/MedCore-Linux.tar.gz" download>下载 Linux 版（29 KB）</a></p>
           </div>
           <div class="side-card">
             <h4>iPad / iPhone <span class="badge badge-soon">即将推出</span></h4>
