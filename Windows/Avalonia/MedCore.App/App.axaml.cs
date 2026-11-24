@@ -20,6 +20,7 @@ public partial class App : Application
 
         var bankPath = Path.Combine(AppContext.BaseDirectory, "Assets", "bank.json");
         Bank = Store.LoadBundledBank(bankPath);
+        Store.PopulateLevels(Bank);
 
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
             desktop.MainWindow = new MainWindow();

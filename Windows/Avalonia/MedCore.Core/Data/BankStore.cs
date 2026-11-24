@@ -52,6 +52,9 @@ public sealed class BankStore : IDisposable
             UNIQUE(textbook,stem_hash));
         CREATE TABLE IF NOT EXISTS question_archive(
             reference TEXT PRIMARY KEY, prompt TEXT NOT NULL);
+        CREATE TABLE IF NOT EXISTS question_level(
+            stem_hash TEXT PRIMARY KEY, level INTEGER NOT NULL,
+            source TEXT NOT NULL DEFAULT 'auto', updated REAL NOT NULL);
         """;
         cmd.ExecuteNonQuery();
     }
@@ -186,6 +189,43 @@ public sealed class BankStore : IDisposable
             return Array.Empty<int>();
         return v.EnumerateArray().Where(x => x.ValueKind == JsonValueKind.Number)
                 .Select(x => x.GetInt32()).ToList();
+    }
+
+    /// <summary>读取已保存的难度等级；没有则返回 null，由调用方用 IntelliLevel.Estimate 估算。</summary>
+    public int? LevelFor(Question q)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT level FROM question_level WHERE stem_hash=$h";
+        cmd.Parameters.AddWithValue("$h", q.ContentHash);
+        var v = cmd.ExecuteScalar();
+        return v is null or DBNull ? null : Convert.ToInt32(v);
+    }
+
+    /// <summary>写入/覆盖难度等级。source 区分 auto（算法估算）与 manual（人工指定）。</summary>
+    public void SetLevel(Question q, int level, string source = "manual")
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            "INSERT INTO question_level(stem_hash,level,source,updated) VALUES($h,$l,$s,$t) " +
+            "ON CONFLICT(stem_hash) DO UPDATE SET level=excluded.level,source=excluded.source,updated=excluded.updated";
+        cmd.Parameters.AddWithValue("$h", q.ContentHash);
+        cmd.Parameters.AddWithValue("$l", Math.Clamp(level, 1, 5));
+        cmd.Parameters.AddWithValue("$s", source);
+        cmd.Parameters.AddWithValue("$t", DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() / 1000.0);
+        cmd.ExecuteNonQuery();
+    }
+
+    /// <summary>把算法估算结果落库（幂等，只补缺失项）。</summary>
+    public int PopulateLevels(IEnumerable<Question> questions)
+    {
+        var written = 0;
+        foreach (var q in questions)
+        {
+            if (LevelFor(q) is not null) continue;
+            SetLevel(q, IntelliLevel.Estimate(q), "auto");
+            written++;
+        }
+        return written;
     }
 
     public void Dispose() => _db.Dispose();
