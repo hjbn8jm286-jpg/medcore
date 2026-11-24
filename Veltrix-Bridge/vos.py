@@ -447,7 +447,7 @@ def read_feed(path=FEED_PATH):
 
 FAMILY = {'mac': 'darwin', 'macos-vm': 'darwin', 'windows': 'win',
           'ubuntu': 'linux', 'fedora': 'linux', 'opensuse': 'linux', 'arch': 'linux'}
-VM_NODES = ('macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
+VM_NODES = ('windows', 'macos-vm', 'ubuntu', 'fedora', 'opensuse', 'arch')
 
 
 def node_status():
