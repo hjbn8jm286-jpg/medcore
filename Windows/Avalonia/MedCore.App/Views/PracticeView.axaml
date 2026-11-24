@@ -1,0 +1,27 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.PracticeView">
+  <Grid RowDefinitions="Auto,*,Auto" Margin="24">
+    <StackPanel Grid.Row="0" Spacing="6" Margin="0,0,0,16">
+      <TextBlock Text="题库练习" FontSize="24" FontWeight="Bold"/>
+      <TextBlock x:Name="Meta" Foreground="Gray"/>
+    </StackPanel>
+    <ScrollViewer Grid.Row="1">
+      <StackPanel Spacing="14">
+        <TextBlock x:Name="Prompt" TextWrapping="Wrap" FontSize="18"/>
+        <StackPanel x:Name="Options" Spacing="8"/>
+        <Border x:Name="Result" IsVisible="False" CornerRadius="6" Padding="12" Background="#1400B3A4">
+          <StackPanel Spacing="6">
+            <TextBlock x:Name="Verdict" FontWeight="Bold"/>
+            <TextBlock x:Name="Explain" TextWrapping="Wrap"/>
+          </StackPanel>
+        </Border>
+      </StackPanel>
+    </ScrollViewer>
+    <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="10" Margin="0,16,0,0">
+      <Button x:Name="Submit" Content="提交答案" Click="OnSubmit"/>
+      <Button x:Name="Next" Content="下一题" Click="OnNext"/>
+      <Button x:Name="Fav" Content="收藏" Click="OnFavorite"/>
+    </StackPanel>
+  </Grid>
+</UserControl>

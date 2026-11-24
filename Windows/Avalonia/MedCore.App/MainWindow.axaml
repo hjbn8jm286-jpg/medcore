@@ -1,0 +1,21 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MedCore.App.MainWindow"
+        Title="MedCore" Width="1180" Height="760"
+        MinWidth="900" MinHeight="600">
+  <Grid ColumnDefinitions="220,*">
+    <Border Grid.Column="0" Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
+            BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="0,0,1,0">
+      <StackPanel Margin="12,20,12,12" Spacing="4">
+        <TextBlock Text="MedCore" FontSize="20" FontWeight="Bold" Margin="8,0,0,16"/>
+        <ListBox x:Name="Nav" SelectionChanged="OnNavChanged" Background="Transparent">
+          <ListBoxItem Content="题库练习" Tag="practice"/>
+          <ListBoxItem Content="错题复习" Tag="mistakes"/>
+          <ListBoxItem Content="我的收藏" Tag="favorites"/>
+          <ListBoxItem Content="教材资源" Tag="library"/>
+        </ListBox>
+      </StackPanel>
+    </Border>
+    <ContentControl Grid.Column="1" x:Name="Host"/>
+  </Grid>
+</Window>

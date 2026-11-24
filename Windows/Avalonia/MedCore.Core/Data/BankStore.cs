@@ -1,0 +1,192 @@
+using System.Text.Json;
+using MedCore.Core.Models;
+
+namespace MedCore.Core.Data;
+
+/// <summary>
+/// 题库读写。数据规范与 macOS 版一致：
+/// 公共题库来自已安装的包（SQLite questions 表），私人题库来自 private_questions 表。
+/// </summary>
+public sealed class BankStore : IDisposable
+{
+    private readonly Microsoft.Data.Sqlite.SqliteConnection _db;
+
+    public string DataDirectory { get; }
+
+    public BankStore(string dataDirectory)
+    {
+        DataDirectory = dataDirectory;
+        Directory.CreateDirectory(dataDirectory);
+        _db = new Microsoft.Data.Sqlite.SqliteConnection(
+            new Microsoft.Data.Sqlite.SqliteConnectionStringBuilder
+            {
+                DataSource = Path.Combine(dataDirectory, "private-v2.sqlite"),
+                Mode = Microsoft.Data.Sqlite.SqliteOpenMode.ReadWriteCreate
+            }.ToString());
+        _db.Open();
+        Initialize();
+    }
+
+    /// <summary>建表：与 macOS v12 schema 中 Windows 端需要的部分保持一致。</summary>
+    private void Initialize()
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            """
+        PRAGMA journal_mode=WAL;
+        CREATE TABLE IF NOT EXISTS attempts(
+            id TEXT PRIMARY KEY, question_id TEXT NOT NULL, choice INTEGER NOT NULL,
+            correct INTEGER NOT NULL CHECK(correct IN (0,1)), created REAL NOT NULL,
+            elapsed REAL NOT NULL DEFAULT 0 CHECK(elapsed>=0),
+            response TEXT CHECK(response IS NULL OR json_valid(response)));
+        CREATE TABLE IF NOT EXISTS annotations(
+            question_id TEXT PRIMARY KEY, note TEXT NOT NULL DEFAULT '',
+            favorite INTEGER NOT NULL DEFAULT 0 CHECK(favorite IN (0,1)),
+            mastered INTEGER NOT NULL DEFAULT 0 CHECK(mastered IN (0,1)));
+        CREATE TABLE IF NOT EXISTS mistakes(
+            question_id TEXT PRIMARY KEY, updated REAL NOT NULL);
+        CREATE TABLE IF NOT EXISTS private_questions(
+            id INTEGER PRIMARY KEY AUTOINCREMENT, textbook TEXT NOT NULL, prompt TEXT NOT NULL,
+            options TEXT NOT NULL, answer INTEGER NOT NULL, explanation TEXT NOT NULL,
+            stem_hash TEXT NOT NULL, payload TEXT CHECK(payload IS NULL OR json_valid(payload)),
+            UNIQUE(textbook,stem_hash));
+        CREATE TABLE IF NOT EXISTS question_archive(
+            reference TEXT PRIMARY KEY, prompt TEXT NOT NULL);
+        """;
+        cmd.ExecuteNonQuery();
+    }
+
+    /// <summary>加载随包发布的题库（Assets/bank.json），字段与 macOS 导出格式一致。</summary>
+    public IReadOnlyList<Question> LoadBundledBank(string bankJsonPath)
+    {
+        if (!File.Exists(bankJsonPath)) return Array.Empty<Question>();
+        using var stream = File.OpenRead(bankJsonPath);
+        using var doc = JsonDocument.Parse(stream);
+        var list = new List<Question>(doc.RootElement.GetArrayLength());
+        foreach (var e in doc.RootElement.EnumerateArray())
+        {
+            list.Add(new Question
+            {
+                Id = Str(e, "id") ?? Guid.NewGuid().ToString("N"),
+                Textbook = Str(e, "textbook") ?? "",
+                Chapter = Str(e, "chapter") ?? "",
+                Knowledge = Str(e, "knowledge") ?? "",
+                Kind = Str(e, "kind") ?? "单选",
+                Prompt = Str(e, "prompt") ?? "",
+                Options = Arr(e, "options"),
+                AnswerIndices = IntArr(e, "answerIndices"),
+                AnswerText = Str(e, "answerText"),
+                Explanation = Str(e, "explanation") ?? "",
+                Difficulty = Int(e, "difficulty") ?? 3,
+                CatalogEditionID = Str(e, "catalogEditionID")
+            });
+        }
+        return list;
+    }
+
+    public void RecordAttempt(string questionId, int choice, bool correct, double elapsedSeconds = 0)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            """
+            INSERT INTO attempts(id,question_id,choice,correct,created,elapsed)
+            VALUES($id,$q,$c,$ok,$t,$e)
+            """;
+        cmd.Parameters.AddWithValue("$id", Guid.NewGuid().ToString("N"));
+        cmd.Parameters.AddWithValue("$q", questionId);
+        cmd.Parameters.AddWithValue("$c", choice);
+        cmd.Parameters.AddWithValue("$ok", correct ? 1 : 0);
+        cmd.Parameters.AddWithValue("$t", DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() / 1000.0);
+        cmd.Parameters.AddWithValue("$e", elapsedSeconds);
+        cmd.ExecuteNonQuery();
+        if (!correct) AddMistake(questionId);
+    }
+
+    private void AddMistake(string questionId)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            """
+            INSERT INTO mistakes(question_id,updated) VALUES($q,$t)
+            ON CONFLICT(question_id) DO UPDATE SET updated=excluded.updated
+            """;
+        cmd.Parameters.AddWithValue("$q", questionId);
+        cmd.Parameters.AddWithValue("$t", DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() / 1000.0);
+        cmd.ExecuteNonQuery();
+    }
+
+    public IReadOnlySet<string> MistakeIds()
+    {
+        var set = new HashSet<string>(StringComparer.Ordinal);
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT question_id FROM mistakes";
+        using var r = cmd.ExecuteReader();
+        while (r.Read()) set.Add(r.GetString(0));
+        return set;
+    }
+
+    public (int Correct, int Attempted) Stats()
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT COALESCE(SUM(correct),0), COUNT(*) FROM attempts";
+        using var r = cmd.ExecuteReader();
+        return r.Read() ? (r.GetInt32(0), r.GetInt32(1)) : (0, 0);
+    }
+
+    /// <summary>收藏与掌握状态。与 macOS annotations 表同构。</summary>
+    public (bool Favorite, bool Mastered, string Note) Annotation(string questionId)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT favorite,mastered,note FROM annotations WHERE question_id=$q";
+        cmd.Parameters.AddWithValue("$q", questionId);
+        using var r = cmd.ExecuteReader();
+        return r.Read() ? (r.GetInt32(0) == 1, r.GetInt32(1) == 1, r.GetString(2)) : (false, false, "");
+    }
+
+    public void SetFavorite(string questionId, bool value)
+    {
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText =
+            """
+            INSERT INTO annotations(question_id,favorite) VALUES($q,$v)
+            ON CONFLICT(question_id) DO UPDATE SET favorite=excluded.favorite
+            """;
+        cmd.Parameters.AddWithValue("$q", questionId);
+        cmd.Parameters.AddWithValue("$v", value ? 1 : 0);
+        cmd.ExecuteNonQuery();
+    }
+
+    public IReadOnlySet<string> FavoriteIds()
+    {
+        var set = new HashSet<string>(StringComparer.Ordinal);
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT question_id FROM annotations WHERE favorite=1";
+        using var r = cmd.ExecuteReader();
+        while (r.Read()) set.Add(r.GetString(0));
+        return set;
+    }
+
+    private static string? Str(JsonElement e, string name) =>
+        e.TryGetProperty(name, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString() : null;
+
+    private static int? Int(JsonElement e, string name) =>
+        e.TryGetProperty(name, out var v) && v.ValueKind == JsonValueKind.Number ? v.GetInt32() : null;
+
+    private static IReadOnlyList<string> Arr(JsonElement e, string name)
+    {
+        if (!e.TryGetProperty(name, out var v) || v.ValueKind != JsonValueKind.Array)
+            return Array.Empty<string>();
+        return v.EnumerateArray().Where(x => x.ValueKind == JsonValueKind.String)
+                .Select(x => x.GetString()!).ToList();
+    }
+
+    private static IReadOnlyList<int> IntArr(JsonElement e, string name)
+    {
+        if (!e.TryGetProperty(name, out var v) || v.ValueKind != JsonValueKind.Array)
+            return Array.Empty<int>();
+        return v.EnumerateArray().Where(x => x.ValueKind == JsonValueKind.Number)
+                .Select(x => x.GetInt32()).ToList();
+    }
+
+    public void Dispose() => _db.Dispose();
+}
