@@ -81,25 +81,43 @@ def last_used(node):
 
 def online(node):
     try:
-        result = nodes.exec_command(node, 'echo STANDBY_OK', timeout=12)
+        result = nodes.exec_command(node, 'echo STANDBY_OK', timeout=12, touch=False)
         return result.get('status') == 'completed' and 'STANDBY_OK' in (result.get('output') or '')
     except (OSError, ValueError):
         return False
 
 
 def _suspend(node):
-    """暂停一台 VM（保留状态，秒级恢复）。"""
+    """释放一台 VM 的内存。
+
+    实测：UTM 的 suspend 只「暂停」不释放内存（QEMU 进程仍在，RSS 不降），
+    所以这里用「关机」—— 代价是下次冷启动约 90 秒，收益是真释放 4GB。
+    """
     if node == 'windows':
         if not os.path.isfile(PARALLELS):
             return {'ok': False, 'error': 'prlctl 不存在'}
-        proc = subprocess.run([PARALLELS, 'suspend', 'Windows 11'], capture_output=True, text=True, timeout=120)
-        return {'ok': proc.returncode == 0, 'error': (proc.stderr or '')[:120]}
+        proc = subprocess.run([PARALLELS, 'stop', 'Windows 11'], capture_output=True, text=True, timeout=180)
+        return {'ok': proc.returncode == 0, 'error': (proc.stderr or '')[:120], 'mode': 'shutdown'}
+    if node == 'macos-vm':
+        return {'ok': False, 'error': 'VirtualBuddy 无 CLI，需手动关闭', 'mode': 'manual'}
     name = UTM_NAMES.get(node)
     if not name:
-        return {'ok': False, 'error': '不支持暂停：' + node}
-    proc = subprocess.run(['osascript', '-e', 'tell application "UTM" to suspend virtual machine "%s"' % name],
-                          capture_output=True, text=True, timeout=120)
-    return {'ok': proc.returncode == 0, 'error': (proc.stderr or '')[:120]}
+        return {'ok': False, 'error': '不支持释放：' + node}
+    proc = subprocess.run(['osascript', '-e', 'tell application "UTM" to stop virtual machine "%s"' % name],
+                          capture_output=True, text=True, timeout=180)
+    return {'ok': proc.returncode == 0, 'error': (proc.stderr or '')[:120], 'mode': 'shutdown'}
+
+
+def _qemu_running(node):
+    """虚拟机进程是否还活着（哪怕是暂停态——暂停仍占内存）。"""
+    name = UTM_NAMES.get(node)
+    if not name:
+        return False
+    try:
+        out = subprocess.run(['ps', '-Ao', 'command'], capture_output=True, text=True, timeout=15).stdout
+        return ('-name ' + name) in out
+    except (OSError, subprocess.SubprocessError):
+        return False
 
 
 def status():
@@ -123,7 +141,10 @@ def idle(apply=False):
     limit = profile.get('idle_minutes', 15)
     actions = []
     for node in profile['ondemand']:
-        if not online(node):
+        reachable = online(node)
+        alive = _qemu_running(node)
+        if not reachable and not alive:
+            actions.append({'node': node, 'action': 'off', 'reason': '已关机，不占内存'})
             continue
         used = last_used(node)
         idle_min = (time.time() - used) / 60 if used else None

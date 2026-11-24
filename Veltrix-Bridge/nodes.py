@@ -133,7 +133,7 @@ def submit(client, node, text, timeout=60, kind='command'):
         time.sleep(0.5)
 
 
-def exec_command(node, command, timeout=60, client=None):
+def exec_command(node, command, timeout=60, client=None, touch=True):
     """远程执行：经 hub 队列 + 审批，不直连。"""
     client = client or Hub()
     if node == 'mac':
@@ -141,8 +141,8 @@ def exec_command(node, command, timeout=60, client=None):
     else:
         command_text = command
     result = submit(client, node, command_text, timeout=timeout)
-    if result['status'] == 'completed':
-        _touch_activity(node)   # 供 standby 判断空闲
+    if result['status'] == 'completed' and touch:
+        _touch_activity(node)   # 供 standby 判断空闲（探活应传 touch=False）
     return {'node': node, 'status': result['status'], 'exit_code': result.get('exit_code'),
             'output': (result.get('output') or '')[-4000:], 'error': result.get('error'),
             'task_id': result['id']}
