@@ -82,7 +82,7 @@ for idx in ["search-index.json", "en/search-index.json"]:
         ok(idx + " 条数 > 0", len(d) > 0, f"{len(d)} 条")
         lang = "en" if idx.startswith("en/") else "zh"
         n = len([x for x in pages if (("/en/" in x) == (lang == "en")) and "/variants/" not in x])
-        ok(idx + " 覆盖全部页面", len(d) == n, f"{len(d)}/{n}")
+        ok(idx + " 覆盖全部页面", len(d) >= n, f"{len(d)} 条 / {n} 页")
 
 print("== 7. SEO 与 404 ==")
 ok("sitemap.xml 存在", (DIST/"sitemap.xml").exists())

@@ -193,8 +193,18 @@ def toc_for(sections):
     links = "".join('<a href="#' + sid + '">' + esc(t) + "</a>" for sid, t in sections)
     return '<nav class="pagetoc" aria-label="On this page"><strong>本页内容</strong>' + links + "</nav>"
 
-def page_head(lang, eyebrow, title, lead):
-    return f'<div class="page-head"><div class="wrap"><div class="eyebrow">{esc(eyebrow)}</div><h1>{esc(title)}</h1><p class="lead">{esc(lead)}</p></div></div>'
+def page_head(lang, eyebrow, title, lead, crumbs=None):
+    L_ = lambda zh, en: L(lang, zh, en)
+    bc = ""
+    if crumbs:
+        parts = [f'<a href="{esc(p("/", lang))}">{L_("首页","Home")}</a>']
+        for label, href in crumbs:
+            if href:
+                parts.append(f'<a href="{esc(p(href, lang))}">{esc(label)}</a>')
+            else:
+                parts.append(f'<span aria-current="page">{esc(label)}</span>')
+        bc = '<nav class="crumbs" aria-label="Breadcrumb">' + " / ".join(parts) + "</nav>"
+    return f'<div class="page-head"><div class="wrap">{bc}<div class="eyebrow">{esc(eyebrow)}</div><h1>{esc(title)}</h1><p class="lead">{esc(lead)}</p></div></div>'
 
 def build_home(lang):
     b = SITE["brand"]; t = T[lang]
@@ -565,7 +575,7 @@ def build_tech_index(lang):
       f'<a class="card" href="{esc(p("/technology/"+slug+".html", lang))}"><div class="kicker">{name}</div>'
       f'<h3>{esc(L_("知识" if False else zh, en))}</h3><p>{esc(desc if lang=="zh" else desc_en)}</p></a>'
       for slug,name,zh,en,desc,desc_en,_,_,_,_,_,_ in TECH)
-    body = page_head(lang, "Technology", L_("核心技术","Technology"),
+    body = page_head(lang, "Technology", L_("核心技术","Technology"), crumbs=None, lead=
       L_("五个已在产品中运行的引擎。只写已经实现并能演示的部分。","Five engines shipped in the product. Only what is implemented and demonstrable.")) + f"""
 <section><div class="wrap"><div class="grid g2">{cards}</div></div></section>"""
     return write(lang, "/technology.html", L_("核心技术","Technology"), L_("MedCore 技术架构","MedCore technology"), body, "tech")
@@ -576,7 +586,8 @@ def build_tech_page(lang, item):
     howl = "".join(f"<li>{esc(x)}</li>" for x in (how if lang=="zh" else how_en))
     didl = "".join(f"<li>{esc(x)}</li>" for x in (did if lang=="zh" else did_en))
     liml = "".join(f"<li>{esc(x)}</li>" for x in (lim if lang=="zh" else lim_en))
-    body = page_head(lang, name, L_(zh,en), L_(desc,desc_en)) + f"""
+    body = page_head(lang, name, L_(zh,en), L_(desc,desc_en),
+        [(L_("核心技术","Technology"), "/technology.html"), (name, None)]) + f"""
 <section><div class="wrap" style="max-width:860px">
 <h2>{L_('技术定位','Positioning')}</h2><p>{esc(L_(desc,desc_en))}</p>
 <h2>{L_('架构示意','Architecture')}</h2>
@@ -623,7 +634,8 @@ def build_platform_page(lang, item):
     L_ = lambda a, b: L(lang, a, b)
     pf = REL["platforms"][slug]
     body = page_head(lang, name, f"MedCore for {name} {status_badge(pf['status'], T[lang])}",
-      L_(zh_desc, en_desc)) + f"""
+      L_(zh_desc, en_desc),
+      [(L_("平台","Platforms"), "/platforms.html"), (name, None)]) + f"""
 <section><div class="wrap"><div class="grid12">
 <div class="col-8">{dl_card(lang, slug, primary=(pf['status']=='stable'))}</div>
 <div class="col-4"><div class="card"><h3>{L_('安装说明','Installation')}</h3>
@@ -822,7 +834,7 @@ def build_doc_page(lang, idx):
         text = h[2] if lang == "zh" else h[3]
         paras = [x.strip() for x in text.split("\n") if x.strip()]
         if not paras: paras = [text]
-        content += '<h2 id="s' + str(i) + '">' + esc(title) + "</h2>"
+        content += '<h2 id="s' + str(i) + '" data-docsec="1">' + esc(title) + "</h2>"
         for tp in paras:
             if tp.startswith("- "):
                 content += "<ul class=\"feature-list\"><li>" + esc(tp[2:]) + "</li></ul>"
@@ -834,7 +846,9 @@ def build_doc_page(lang, idx):
     nav += f'<a href="{esc(p("/docs/"+prev[0]+".html", lang))}">← {esc(prev[1] if lang=="zh" else prev[2])}</a>' if prev else '<span></span>'
     nav += f'<a href="{esc(p("/docs/"+nxt[0]+".html", lang))}">{esc(nxt[1] if lang=="zh" else nxt[2])} →</a>' if nxt else '<span></span>'
     nav += '</div>'
-    body = f"""<div class="page-head"><div class="wrap"><div class="eyebrow">Docs</div>
+    body = f"""<div class="page-head"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{esc(p("/", lang))}">{L_("首页","Home")}</a> / <a href="{esc(p("/docs/index.html", lang))}">{L_("文档","Docs")}</a> / <span aria-current="page">{esc(zh if lang=="zh" else en)}</span></nav>
+<div class="eyebrow">Docs</div>
 <h1>{esc(zh if lang=="zh" else en)}</h1></div></div>
 <section><div class="wrap"><div class="docs">
 <aside class="docs-side">{side}</aside>
@@ -1140,6 +1154,24 @@ if __name__ == "__main__":
             if rel.endswith("/index.html"):
                 rel = rel[: -len("index.html")]
             items.append({"p": rel, "t": title, "b": body[:400]})
+            if "/docs/" in rel:
+                for sm2 in re.finditer(r'<h2 id="(s\d+)"[^>]*>(.*?)</h2>(.*?)(?=<h2 |<div class="docs-nav"|</article>)', txt, re.S):
+                    sid, htitle, hbody = sm2.group(1), sm2.group(2), sm2.group(3)
+                    ttext = re.sub(r"<[^>]+>", " ", htitle).strip()
+                    btext = re.sub(r"<[^>]+>", " ", hbody)
+                    btext = re.sub(r"\s+", " ", html.unescape(btext)).strip()
+                    if ttext:
+                        items.append({"p": rel + "#" + sid, "t": ttext, "b": btext[:260], "s": 1})
+            # 文档页额外拆出小节，供全文搜索跳锚点
+            if "/docs/" in rel:
+                for sm2 in re.finditer(r'<h2 id="(s\d+)"[^>]*>(.*?)</h2>(.*?)(?=<h2 |<div class="docs-nav"|</article>)', txt, re.S):
+                    sid, htitle, hbody = sm2.group(1), sm2.group(2), sm2.group(3)
+                    ttext = re.sub(r"<[^>]+>", " ", htitle).strip()
+                    btext = re.sub(r"<[^>]+>", " ", hbody)
+                    btext = re.sub(r"\s+", " ", html.unescape(btext)).strip()
+                    if ttext:
+                        items.append({"p": rel + "#" + sid, "t": ttext,
+                                      "b": btext[:260], "s": 1})
         (base / "search-index.json").write_text(
             _json.dumps(items, ensure_ascii=False), encoding="utf-8")
         print(f"  索引 {lg}: {len(items)} 条")

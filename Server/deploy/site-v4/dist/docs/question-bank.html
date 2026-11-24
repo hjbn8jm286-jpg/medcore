@@ -25,7 +25,9 @@
 <button class="iconbtn" id="theme-toggle" type="button" aria-label="theme">◐</button>
 <button class="iconbtn nav-toggle" id="nav-toggle" type="button" aria-label="menu">☰</button>
 </div></header>
-<main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">Docs</div>
+<main id="main"><div class="page-head"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">首页</a> / <a href="/docs/index.html">文档</a> / <span aria-current="page">题库管理</span></nav>
+<div class="eyebrow">Docs</div>
 <h1>题库管理</h1></div></div>
 <section><div class="wrap"><div class="docs">
 <aside class="docs-side"><a href="/docs/getting-started.html">快速入门</a><a href="/docs/installation.html">安装指南</a><a href="/docs/textbook-import.html">教材导入</a><a href="/docs/question-bank.html" class="active">题库管理</a><a href="/docs/knowledge.html">知识点</a><a href="/docs/account-sync.html">账号与同步</a><a href="/docs/troubleshooting.html">故障排查</a></aside>
@@ -33,7 +35,7 @@
 <div class="docver"><span>适用版本</span>
 <select aria-label="适用版本"><option>1.0.0</option></select>
 <span>（当前仅有 1.0.0 正式版）</span></div>
-<h2 id="s0">公共题库</h2><p>公共题库按教材与章节组织，覆盖八种题型。题目本身不可编辑，但你的笔记、收藏、掌握状态与作答记录都是可改的，并且会随账号同步。</p><h2 id="s1">私人题库</h2><p>私人题库用于补充自己的题目，按「教材 + 题干」去重，避免重复录入。</p><p>私人题目与公共题目在练习与统计中一起使用，不会因为来源不同而被区别对待。</p><h2 id="s2">导入格式</h2><p>题库导入使用 JSON 数组，每条包含 textbook、chapter、prompt、options、answer、explanation、knowledge 字段。</p><p>导入时会先做去重检查，重复项默认跳过并在结果中列出。</p><div class="docs-nav"><a href="/docs/textbook-import.html">← 教材导入</a><a href="/docs/knowledge.html">知识点 →</a></div>
+<h2 id="s0" data-docsec="1">公共题库</h2><p>公共题库按教材与章节组织，覆盖八种题型。题目本身不可编辑，但你的笔记、收藏、掌握状态与作答记录都是可改的，并且会随账号同步。</p><h2 id="s1" data-docsec="1">私人题库</h2><p>私人题库用于补充自己的题目，按「教材 + 题干」去重，避免重复录入。</p><p>私人题目与公共题目在练习与统计中一起使用，不会因为来源不同而被区别对待。</p><h2 id="s2" data-docsec="1">导入格式</h2><p>题库导入使用 JSON 数组，每条包含 textbook、chapter、prompt、options、answer、explanation、knowledge 字段。</p><p>导入时会先做去重检查，重复项默认跳过并在结果中列出。</p><div class="docs-nav"><a href="/docs/textbook-import.html">← 教材导入</a><a href="/docs/knowledge.html">知识点 →</a></div>
 <div class="related"><h3>相关内容</h3><ul><li><a href="/docs/getting-started.html">快速入门</a></li><li><a href="/docs/installation.html">安装指南</a></li></ul></div>
 </article>
 <aside class="docs-toc"><strong>本页内容</strong><a href="#s0">公共题库</a><a href="#s1">私人题库</a><a href="#s2">导入格式</a></aside>

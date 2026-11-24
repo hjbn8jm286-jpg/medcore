@@ -88,7 +88,7 @@
     };
     box.innerHTML = hits.length
       ? hits.map(h => '<a href="' + h.i.p + '"><span>' + hl(h.i.t) + '</span>'
-          + '<span class="rpath">' + hl(h.i.b.slice(0, 90)) + '</span></a>').join('')
+          + '<span class="rpath">' + (h.i.s ? '§ ' : '') + hl(h.i.p) + '</span></a>').join('')
       : '<a><span>没有匹配结果</span></a>';
   }
 
@@ -216,5 +216,65 @@
     const el = document.getElementById(location.hash.slice(1));
     if (!el) return;
     el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+})();
+
+/* ---------- 阅读进度条 ---------- */
+(function () {
+  'use strict';
+  document.addEventListener('DOMContentLoaded', function () {
+    const bar = document.createElement('div');
+    bar.id = 'readbar';
+    document.body.appendChild(bar);
+    let ticking = false;
+    function update() {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+      ticking = false;
+    }
+    addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  });
+})();
+
+/* ---------- 图片放大预览 ---------- */
+(function () {
+  'use strict';
+  document.addEventListener('DOMContentLoaded', function () {
+    const targets = document.querySelectorAll('.shot img, figure img');
+    if (!targets.length) return;
+    let box = null;
+    function ensure() {
+      if (box) return box;
+      box = document.createElement('div');
+      box.className = 'lightbox';
+      box.setAttribute('role', 'dialog');
+      box.setAttribute('aria-modal', 'true');
+      box.innerHTML = '<button class="close" aria-label="Close">×</button>'
+        + '<img alt=""><div class="cap"></div>';
+      document.body.appendChild(box);
+      box.addEventListener('click', function (e) {
+        if (e.target === box || e.target.classList.contains('close')) close();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') close();
+      });
+      return box;
+    }
+    function close() { if (box) box.classList.remove('open'); document.body.style.overflow = ''; }
+    targets.forEach(function (img) {
+      img.parentElement.classList.add('zoomable');
+      img.parentElement.addEventListener('click', function () {
+        const b = ensure();
+        b.querySelector('img').src = img.src;
+        b.querySelector('img').alt = img.alt || '';
+        b.querySelector('.cap').textContent = img.alt || '';
+        b.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
   });
 })();

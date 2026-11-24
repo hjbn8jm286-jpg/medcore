@@ -25,7 +25,9 @@
 <button class="iconbtn" id="theme-toggle" type="button" aria-label="theme">◐</button>
 <button class="iconbtn nav-toggle" id="nav-toggle" type="button" aria-label="menu">☰</button>
 </div></header>
-<main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">Docs</div>
+<main id="main"><div class="page-head"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">首页</a> / <a href="/docs/index.html">文档</a> / <span aria-current="page">安装指南</span></nav>
+<div class="eyebrow">Docs</div>
 <h1>安装指南</h1></div></div>
 <section><div class="wrap"><div class="docs">
 <aside class="docs-side"><a href="/docs/getting-started.html">快速入门</a><a href="/docs/installation.html" class="active">安装指南</a><a href="/docs/textbook-import.html">教材导入</a><a href="/docs/question-bank.html">题库管理</a><a href="/docs/knowledge.html">知识点</a><a href="/docs/account-sync.html">账号与同步</a><a href="/docs/troubleshooting.html">故障排查</a></aside>
@@ -33,7 +35,7 @@
 <div class="docver"><span>适用版本</span>
 <select aria-label="适用版本"><option>1.0.0</option></select>
 <span>（当前仅有 1.0.0 正式版）</span></div>
-<h2 id="s0">macOS</h2><p>下载 zip 并解压，把 MedCore 拖入「应用程序」文件夹。安装包已通过 Apple 公证，正常情况下直接可以打开。</p><p>如果首次打开被系统拦下，到「系统设置 → 隐私与安全性」，在页面下方找到 MedCore 的提示，点「仍要打开」。这只需要做一次。</p><p>卸载：把 MedCore 从应用程序中删除。学习数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除，需要手动清理。</p><h2 id="s1">Windows</h2><p>下载 zip 并解压。压缩包内只有两项：MedCore 文件夹与「安装 MedCore.exe」。双击安装程序即可。</p><p>安装程序会把应用复制到 本地应用目录，在桌面和开始菜单创建快捷方式，然后自动启动。整个过程不需要管理员权限，也不写注册表。</p><p>安装包目前未做代码签名，首次运行时 Windows 可能提示「未知发布者」。点「更多信息 → 仍要运行」即可，这不会绕过系统安全机制。</p><p>卸载：删除桌面快捷方式，并删除 %LOCALAPPDATA%\MedCore 文件夹。</p><h2 id="s2">Linux</h2><p>当前为预览版，只覆盖阅读与浏览。下载 tar.gz 解压后运行 sh install.sh，或用浏览器直接打开 MedCore.html。</p><p>完整功能迁移仍在进行，Linux 版暂不计入正式版功能对照。</p><div class="docs-nav"><a href="/docs/getting-started.html">← 快速入门</a><a href="/docs/textbook-import.html">教材导入 →</a></div>
+<h2 id="s0" data-docsec="1">macOS</h2><p>下载 zip 并解压，把 MedCore 拖入「应用程序」文件夹。安装包已通过 Apple 公证，正常情况下直接可以打开。</p><p>如果首次打开被系统拦下，到「系统设置 → 隐私与安全性」，在页面下方找到 MedCore 的提示，点「仍要打开」。这只需要做一次。</p><p>卸载：把 MedCore 从应用程序中删除。学习数据保存在用户目录下的 MedCore 文件夹，卸载不会自动删除，需要手动清理。</p><h2 id="s1" data-docsec="1">Windows</h2><p>下载 zip 并解压。压缩包内只有两项：MedCore 文件夹与「安装 MedCore.exe」。双击安装程序即可。</p><p>安装程序会把应用复制到 本地应用目录，在桌面和开始菜单创建快捷方式，然后自动启动。整个过程不需要管理员权限，也不写注册表。</p><p>安装包目前未做代码签名，首次运行时 Windows 可能提示「未知发布者」。点「更多信息 → 仍要运行」即可，这不会绕过系统安全机制。</p><p>卸载：删除桌面快捷方式，并删除 %LOCALAPPDATA%\MedCore 文件夹。</p><h2 id="s2" data-docsec="1">Linux</h2><p>当前为预览版，只覆盖阅读与浏览。下载 tar.gz 解压后运行 sh install.sh，或用浏览器直接打开 MedCore.html。</p><p>完整功能迁移仍在进行，Linux 版暂不计入正式版功能对照。</p><div class="docs-nav"><a href="/docs/getting-started.html">← 快速入门</a><a href="/docs/textbook-import.html">教材导入 →</a></div>
 <div class="related"><h3>相关内容</h3><ul><li><a href="/docs/getting-started.html">快速入门</a></li><li><a href="/docs/textbook-import.html">教材导入</a></li></ul></div>
 </article>
 <aside class="docs-toc"><strong>本页内容</strong><a href="#s0">macOS</a><a href="#s1">Windows</a><a href="#s2">Linux</a></aside>
