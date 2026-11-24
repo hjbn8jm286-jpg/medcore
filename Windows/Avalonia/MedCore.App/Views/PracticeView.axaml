@@ -51,6 +51,7 @@
       <Button x:Name="Next" Content="下一题" Click="OnNext"/>
       <Button x:Name="Fav" Content="收藏" Click="OnFavorite"/>
       <Button x:Name="Evidence" Content="教材依据" Click="OnEvidence"/>
+      <Button Content="在独立窗口打开" Click="OnDetach"/>
     </StackPanel>
   </Grid>
 </UserControl>

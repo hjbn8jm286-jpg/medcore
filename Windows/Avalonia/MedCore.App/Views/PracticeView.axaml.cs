@@ -215,6 +215,12 @@ public partial class PracticeView : UserControl
             $"{ev.Display}\n标题：{ev.Heading}\n锚点原文：{ev.Anchor}"));
     }
 
+    private void OnDetach(object? sender, RoutedEventArgs e)
+    {
+        if (TopLevel.GetTopLevel(this) is not Window owner) return;
+        new DetachedQuestionWindow().Show(owner);
+    }
+
     private void OnFavorite(object? sender, RoutedEventArgs e)
     {
         if (_current is null) return;

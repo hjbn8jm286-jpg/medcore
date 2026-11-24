@@ -3,6 +3,15 @@
         x:Class="MedCore.App.MainWindow"
         Title="MedCore" Width="1180" Height="760"
         MinWidth="900" MinHeight="600">
+  <Window.KeyBindings>
+    <KeyBinding Gesture="Ctrl+1" Command="{Binding Nav1}"/>
+    <KeyBinding Gesture="Ctrl+2" Command="{Binding Nav2}"/>
+    <KeyBinding Gesture="Ctrl+3" Command="{Binding Nav3}"/>
+    <KeyBinding Gesture="Ctrl+4" Command="{Binding Nav4}"/>
+    <KeyBinding Gesture="Ctrl+5" Command="{Binding Nav5}"/>
+    <KeyBinding Gesture="Ctrl+N" Command="{Binding NewWindow}"/>
+    <KeyBinding Gesture="Ctrl+Q" Command="{Binding Quit}"/>
+  </Window.KeyBindings>
   <Grid ColumnDefinitions="220,*">
     <Border Grid.Column="0" Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
             BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="0,0,1,0">
