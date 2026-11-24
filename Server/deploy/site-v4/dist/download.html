@@ -30,9 +30,15 @@
 <div class="dl-hero">
 <div>
 <div class="dl-os" id="detected-os">—</div>
-<p class="dl-hint">已根据浏览器识别；如不正确请在下方手动选择。</p>
+<p class="dl-hint">已根据浏览器识别。处理器架构无法从浏览器可靠判断，请手动选择。</p>
 </div>
 </div>
+<div class="archpick" role="group" aria-label="处理器架构">
+<button type="button" data-arch="all" aria-pressed="true">全部</button>
+<button type="button" data-arch="arm64" aria-pressed="false">ARM64 / Apple 芯片</button>
+<button type="button" data-arch="x64" aria-pressed="false">x64 / Intel</button>
+</div>
+<div id="arch-note" class="dl-hint" style="margin-bottom:var(--s3)"></div>
 <div style="margin-top:var(--s4)"><div class="dl-card recommended" data-os="macos">
 <div class="os"><h3>macOS</h3><span class="badge badge-ok">正式版</span></div>
 <dl class="dl-meta">

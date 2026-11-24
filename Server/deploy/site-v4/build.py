@@ -641,9 +641,15 @@ def build_download(lang):
 <div class="dl-hero">
 <div>
 <div class="dl-os" id="detected-os">—</div>
-<p class="dl-hint">{L_('已根据浏览器识别；如不正确请在下方手动选择。','Detected from your browser. If wrong, pick manually below.')}</p>
+<p class="dl-hint">{L_('已根据浏览器识别。处理器架构无法从浏览器可靠判断，请手动选择。','Detected from your browser. CPU architecture cannot be detected reliably, so choose manually.')}</p>
 </div>
 </div>
+<div class="archpick" role="group" aria-label="{L_('处理器架构','CPU architecture')}">
+<button type="button" data-arch="all" aria-pressed="true">{L_('全部','All')}</button>
+<button type="button" data-arch="arm64" aria-pressed="false">ARM64 / Apple 芯片</button>
+<button type="button" data-arch="x64" aria-pressed="false">x64 / Intel</button>
+</div>
+<div id="arch-note" class="dl-hint" style="margin-bottom:var(--s3)"></div>
 <div style="margin-top:var(--s4)">{dl_card(lang, "macos", primary=True)}</div>
 <div class="grid g2" style="margin-top:var(--s3)">{dl_card(lang, "windows")}{dl_card(lang, "linux")}</div>
 <div style="margin-top:var(--s3)">{dl_card(lang, "ios")}</div>
@@ -787,6 +793,10 @@ def build_doc_page(lang, idx):
         parts.append('<a href="' + esc(p("/docs/" + s2 + ".html", lang)) + '"' + cls + '>' + esc(z2 if lang == "zh" else e2) + "</a>")
     side = "".join(parts)
     toc = "".join(f'<a href="#s{i}">{esc(h[0] if lang=="zh" else h[1])}</a>' for i,h in enumerate(sections))
+    rel_idx = [j for j in range(len(DOCS)) if j != idx][:2]
+    related = "".join(
+        '<li><a href="' + esc(p("/docs/" + DOCS[j][0] + ".html", lang)) + '">'
+        + esc(DOCS[j][1] if lang == "zh" else DOCS[j][2]) + "</a></li>" for j in rel_idx)
     content = ""
     for i, h in enumerate(sections):
         title = h[0] if lang == "zh" else h[1]
@@ -809,7 +819,13 @@ def build_doc_page(lang, idx):
 <h1>{esc(zh if lang=="zh" else en)}</h1></div></div>
 <section><div class="wrap"><div class="docs">
 <aside class="docs-side">{side}</aside>
-<article class="docs-body">{content}{nav}</article>
+<article class="docs-body">
+<div class="docver"><span>{L_('适用版本','Applies to')}</span>
+<select aria-label="{L_('适用版本','Applies to')}"><option>1.0.0</option></select>
+<span>{L_('（当前仅有 1.0.0 正式版）','(1.0.0 is the only stable release)')}</span></div>
+{content}{nav}
+<div class="related"><h3>{L_('相关内容','Related')}</h3><ul>{related}</ul></div>
+</article>
 <aside class="docs-toc"><strong>{esc(T[lang]['toc'])}</strong>{toc}</aside>
 </div></div></section>"""
     return write(lang, f"/docs/{slug}.html", zh if lang=="zh" else en, zh, body, "docs")

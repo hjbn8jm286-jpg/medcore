@@ -647,3 +647,31 @@ th { background: var(--bg-soft); color: var(--fg-3); }
 .dl-hero { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; }
 .dl-os { font-size:clamp(24px,3vw,34px); font-weight:700; letter-spacing:-.03em; color:var(--fg); }
 .dl-hint { margin:6px 0 0; font-size:13px; color:var(--fg-3); }
+/* 搜索结果高亮 */
+.searchbox mark { background: color-mix(in srgb, var(--brand-600) 22%, transparent);
+  color: inherit; border-radius: 2px; padding: 0 1px; }
+.searchbox .rpath { margin-top: 3px; line-height: 1.5; }
+/* 下载页架构选择 */
+.archpick { display:flex; gap:8px; flex-wrap:wrap; margin: var(--s3) 0 var(--s2); }
+.archpick button { font: inherit; font-size: 13px; padding: 7px 14px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--bg); color: var(--fg-2);
+  border-radius: var(--r-sm); }
+.archpick button:hover { border-color: var(--brand-600); color: var(--fg); }
+.archpick button[aria-pressed="true"] { background: var(--brand-600); border-color: var(--brand-600);
+  color: #fff; }
+[data-theme="dark"] .archpick button[aria-pressed="true"] { color: #10181F; }
+/* 文档版本筛选 */
+.docver { display:flex; align-items:center; gap:10px; font-size:13px; color:var(--fg-3);
+  margin-bottom: var(--s3); }
+.docver select { font: inherit; font-size:13px; padding: 6px 10px; border-radius: var(--r-sm);
+  border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+/* 相关推荐 */
+.related { margin-top: var(--s6); padding-top: var(--s3); border-top: 1px solid var(--line); }
+.related h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--fg-3); margin: 0 0 14px; font-weight: 700; }
+.related ul { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.related a { display: block; padding: 12px 14px; border: 1px solid var(--line);
+  border-radius: var(--r-md); color: var(--fg); font-size: 14px; }
+.related a:hover { border-color: var(--brand-600); text-decoration: none; }
+@media (max-width: 640px) { .related ul { grid-template-columns: 1fr; } }

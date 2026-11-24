@@ -77,9 +77,18 @@
     if (!q) { box.innerHTML = ''; return; }
     const hits = items.map(i => ({ i, s: score(i, q) }))
       .filter(x => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 12);
+    const hl = (txt) => {
+      let out = escapeHtml(txt);
+      q.split(/\s+/).filter(Boolean).forEach(w => {
+        if (w.length < 1) return;
+        const re = new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi");
+        out = out.replace(re, "<mark>$1</mark>");
+      });
+      return out;
+    };
     box.innerHTML = hits.length
-      ? hits.map(h => '<a href="' + h.i.p + '"><span>' + escapeHtml(h.i.t) + '</span>'
-          + '<span class="rpath">' + escapeHtml(h.i.p) + '</span></a>').join('')
+      ? hits.map(h => '<a href="' + h.i.p + '"><span>' + hl(h.i.t) + '</span>'
+          + '<span class="rpath">' + hl(h.i.b.slice(0, 90)) + '</span></a>').join('')
       : '<a><span>没有匹配结果</span></a>';
   }
 
@@ -107,6 +116,46 @@
     document.addEventListener('keydown', e => {
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); show(); }
       if (e.key === 'Escape') hide();
+    });
+  });
+})();
+
+/* ---------- 下载页：处理器架构手动选择 ---------- */
+(function () {
+  'use strict';
+  const NOTE = {
+    all:   { zh: '显示全部版本。', en: 'Showing all builds.' },
+  };
+  document.addEventListener('DOMContentLoaded', function () {
+    const bar = document.querySelector('.archpick');
+    if (!bar) return;
+    const note = document.getElementById('arch-note');
+    const isEn = location.pathname.startsWith('/en/');
+    const maps = {
+      arm64: {
+        zh: '已筛选 ARM64：macOS 通用版可直接使用；Windows 请选 ARM64 免安装版。',
+        en: 'Filtered to ARM64: the macOS universal build works; on Windows use the ARM64 portable.'
+      },
+      x64: {
+        zh: '已筛选 x64：macOS 通用版可直接使用；Windows 请选 x64 安装包。',
+        en: 'Filtered to x64: the macOS universal build works; on Windows use the x64 installer.'
+      },
+      all: { zh: '显示全部版本。', en: 'Showing all builds.' }
+    };
+    bar.addEventListener('click', function (e) {
+      const btn = e.target.closest('button[data-arch]');
+      if (!btn) return;
+      const arch = btn.dataset.arch;
+      bar.querySelectorAll('button').forEach(b =>
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+      const lang = isEn ? 'en' : 'zh';
+      if (note) note.textContent = maps[arch][lang];
+      // 高亮对应卡片，不隐藏内容，避免用户找不到
+      document.querySelectorAll('[data-os]').forEach(c => {
+        c.style.opacity = (arch === 'all' || c.dataset.os === 'macos' ||
+                           (arch === 'arm64' && c.dataset.os === 'windows') ||
+                           (arch === 'x64' && c.dataset.os === 'windows')) ? '1' : '.55';
+      });
     });
   });
 })();
