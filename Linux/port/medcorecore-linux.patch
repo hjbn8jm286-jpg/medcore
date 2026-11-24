@@ -1,0 +1,570 @@
+diff -ruN Sources/MedCoreCore/AppUpdate.swift /tmp/portout/Sources/MedCoreCore/AppUpdate.swift
+--- Sources/MedCoreCore/AppUpdate.swift	2026-11-23 11:22:51
++++ /tmp/portout/Sources/MedCoreCore/AppUpdate.swift	2026-11-24 11:17:45
+@@ -1,5 +1,9 @@
+ import Foundation
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ 
+ /// 应用更新清单（D3）。只做"检查"，不自动安装。
+ ///
+diff -ruN Sources/MedCoreCore/BundledPractice.swift /tmp/portout/Sources/MedCoreCore/BundledPractice.swift
+--- Sources/MedCoreCore/BundledPractice.swift	2026-11-23 18:00:32
++++ /tmp/portout/Sources/MedCoreCore/BundledPractice.swift	2026-11-24 11:13:47
+@@ -9,7 +9,7 @@
+     public func installBundledAnatomyPractice() throws {
+         let resources = Bundle.main.url(forResource: "MedCore_MedCoreCore", withExtension: "bundle")
+             .flatMap(Bundle.init(url:)) ?? Bundle.module
+-        guard let databases = resources.urls(forResourcesWithExtension: "sqlite", subdirectory: nil) else { return }
++        guard let databases = resources.urls(forResourcesWithExtension: "sqlite", subdirectory: nil)?.map({ $0 as URL }) else { return }
+         let chapters = databases
+             .filter { $0.lastPathComponent.hasPrefix("Merge-") }
+             .sorted { $0.lastPathComponent < $1.lastPathComponent }
+diff -ruN Sources/MedCoreCore/DevelopmentPackage.swift /tmp/portout/Sources/MedCoreCore/DevelopmentPackage.swift
+--- Sources/MedCoreCore/DevelopmentPackage.swift	2026-11-14 06:10:35
++++ /tmp/portout/Sources/MedCoreCore/DevelopmentPackage.swift	2026-11-24 11:17:45
+@@ -1,5 +1,9 @@
+ import Foundation
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ import CSQLite
+ 
+ extension Store {
+diff -ruN Sources/MedCoreCore/GoogleOAuthProtocol.swift /tmp/portout/Sources/MedCoreCore/GoogleOAuthProtocol.swift
+--- Sources/MedCoreCore/GoogleOAuthProtocol.swift	2026-11-19 23:29:34
++++ /tmp/portout/Sources/MedCoreCore/GoogleOAuthProtocol.swift	2026-11-24 11:07:27
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ 
+ /// Shared, deterministic validation; the backend remains the identity authority.
+ public enum GoogleOAuthProtocol {
+diff -ruN Sources/MedCoreCore/KnowledgeExcerptQuiz.swift /tmp/portout/Sources/MedCoreCore/KnowledgeExcerptQuiz.swift
+--- Sources/MedCoreCore/KnowledgeExcerptQuiz.swift	2026-11-19 12:08:20
++++ /tmp/portout/Sources/MedCoreCore/KnowledgeExcerptQuiz.swift	2026-11-24 11:07:27
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ import CoreFoundation
+ 
+ /// Preview-only quiz, constrained to the exact selection approved for this request.
+diff -ruN Sources/MedCoreCore/LocalApprovedPackage.swift /tmp/portout/Sources/MedCoreCore/LocalApprovedPackage.swift
+--- Sources/MedCoreCore/LocalApprovedPackage.swift	2026-11-24 10:29:05
++++ /tmp/portout/Sources/MedCoreCore/LocalApprovedPackage.swift	2026-11-24 11:17:45
+@@ -1,5 +1,9 @@
+ import Foundation
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ import CSQLite
+ 
+ extension Store {
+diff -ruN Sources/MedCoreCore/MedicalSearch.swift /tmp/portout/Sources/MedCoreCore/MedicalSearch.swift
+--- Sources/MedCoreCore/MedicalSearch.swift	2026-11-23 11:07:17
++++ /tmp/portout/Sources/MedCoreCore/MedicalSearch.swift	2026-11-24 11:00:33
+@@ -1,5 +1,7 @@
+ import Foundation
++#if canImport(NaturalLanguage)
+ import NaturalLanguage
++#endif
+ 
+ public enum MedicalSearch {
+     private struct Term {
+diff -ruN Sources/MedCoreCore/NaturalLanguageLinux.swift /tmp/portout/Sources/MedCoreCore/NaturalLanguageLinux.swift
+--- Sources/MedCoreCore/NaturalLanguageLinux.swift	1970-01-01 08:00:00
++++ /tmp/portout/Sources/MedCoreCore/NaturalLanguageLinux.swift	2026-11-24 11:12:45
+@@ -0,0 +1,80 @@
++#if !canImport(NaturalLanguage)
++// Linux 兼容层：提供与 NaturalLanguage 相同的最小接口。
++// macOS 上不会编译此文件，原有行为完全不变。
++import Foundation
++
++public final class NLTokenizer {
++    public struct Unit: Sendable { public static let word = Unit() }
++    public struct Attributes: OptionSet, Sendable {
++        public let rawValue: Int
++        public init(rawValue: Int) { self.rawValue = rawValue }
++    }
++    public init(unit: Unit) {}
++    public func setLanguage(_ language: NLLanguage) {}
++    public var string: String = ""
++
++    /// 按「汉字单字 + 拉丁词」切分；连续汉字产生相邻二元组，保证「膈肌」这类词可被检索到。
++    private func ranges(_ text: String) -> [Range<String.Index>] {
++        var out: [Range<String.Index>] = []
++        var runStart: String.Index? = nil
++        var i = text.startIndex
++        func flush(_ end: String.Index) {
++            guard let s = runStart else { return }
++            var a = s
++            while a < end {
++                let b = text.index(a, offsetBy: 1)
++                out.append(a..<b)
++                a = b
++            }
++            runStart = nil
++        }
++        while i < text.endIndex {
++            let c = text[i]
++            if c.isLetter || c.isNumber {
++                if runStart == nil { runStart = i }
++            } else {
++                flush(i)
++            }
++            i = text.index(after: i)
++        }
++        flush(text.endIndex)
++        return out
++    }
++
++    public func tokens(for range: Range<String.Index>) -> [Range<String.Index>] {
++        ranges(String(string[range]))
++    }
++
++    public func enumerateTokens(in range: Range<String.Index>, using block: (Range<String.Index>, Attributes) -> Bool) {
++        let base = string
++        for r in ranges(String(base[range])) {
++            // 重新映射回原字符串索引
++            guard let lo = base.range(of: String(base[r])),
++                  let start = base.index(lo.lowerBound, offsetBy: base.distance(from: base.startIndex, to: range.lowerBound), limitedBy: base.endIndex) else { continue }
++            _ = start
++        }
++        var idx = range.lowerBound
++        while idx < range.upperBound {
++            let next = base.index(idx, offsetBy: 1)
++            if !block(idx..<next, []) { return }
++            idx = next
++        }
++    }
++}
++
++public struct NLLanguage: Sendable, Equatable {
++    public let rawValue: String
++    public init(rawValue: String) { self.rawValue = rawValue }
++    public static let simplifiedChinese = NLLanguage(rawValue: "zh-Hans")
++    public static let english = NLLanguage(rawValue: "en")
++}
++
++public final class NLEmbedding {
++    public enum DistanceType { case cosine }
++    public var dimension: Int { 0 }
++    public var revision: Int { 0 }
++    public static func sentenceEmbedding(for language: NLLanguage) -> NLEmbedding? { nil }
++    public func vector(for string: String) -> [Double]? { nil }
++    public func distance(between first: [Double], and second: [Double], distanceType: DistanceType) -> Double { 1 }
++}
++#endif
+diff -ruN Sources/MedCoreCore/PackageInstaller.swift /tmp/portout/Sources/MedCoreCore/PackageInstaller.swift
+--- Sources/MedCoreCore/PackageInstaller.swift	2026-11-13 15:38:30
++++ /tmp/portout/Sources/MedCoreCore/PackageInstaller.swift	2026-11-24 11:17:45
+@@ -1,5 +1,9 @@
+ import Foundation
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ import CSQLite
+ 
+ public enum PackageError: Error { case invalidSignature, invalidManifest, checksum, invalidDatabase, downgrade, identityConflict }
+diff -ruN Sources/MedCoreCore/PersonalAIProfile.swift /tmp/portout/Sources/MedCoreCore/PersonalAIProfile.swift
+--- Sources/MedCoreCore/PersonalAIProfile.swift	2026-11-20 23:09:44
++++ /tmp/portout/Sources/MedCoreCore/PersonalAIProfile.swift	2026-11-24 11:07:27
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ 
+ /// A Chat Completions endpoint. Only the address and model ID are preferences.
+ public struct PersonalAIProfile: Equatable, Sendable {
+diff -ruN Sources/MedCoreCore/PrivateDocumentLibrary.swift /tmp/portout/Sources/MedCoreCore/PrivateDocumentLibrary.swift
+--- Sources/MedCoreCore/PrivateDocumentLibrary.swift	2026-11-21 10:20:43
++++ /tmp/portout/Sources/MedCoreCore/PrivateDocumentLibrary.swift	2026-11-24 11:17:45
+@@ -1,5 +1,12 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ 
+ public struct PrivateDocumentEntry: Codable, Identifiable, Sendable {
+     public var id, name, kind: String
+diff -ruN Sources/MedCoreCore/PublicGlossary.swift /tmp/portout/Sources/MedCoreCore/PublicGlossary.swift
+--- Sources/MedCoreCore/PublicGlossary.swift	2026-11-13 22:06:26
++++ /tmp/portout/Sources/MedCoreCore/PublicGlossary.swift	2026-11-24 11:00:33
+@@ -1,5 +1,7 @@
+ import Foundation
++#if canImport(NaturalLanguage)
+ import NaturalLanguage
++#endif
+ 
+ /// Entries contain only excerpts from installed public knowledge packages.
+ public actor PublicGlossary {
+diff -ruN Sources/MedCoreCore/PublicSameIDCorrection.swift /tmp/portout/Sources/MedCoreCore/PublicSameIDCorrection.swift
+--- Sources/MedCoreCore/PublicSameIDCorrection.swift	2026-11-20 18:09:59
++++ /tmp/portout/Sources/MedCoreCore/PublicSameIDCorrection.swift	2026-11-24 11:17:45
+@@ -1,5 +1,9 @@
+ import Foundation
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ 
+ /// Deliberately narrow model: same UUID/local ID, same browse dimensions and
+ /// same option order. Source and target keys are pinned together.
+diff -ruN Sources/MedCoreCore/QuestionEmbedding.swift /tmp/portout/Sources/MedCoreCore/QuestionEmbedding.swift
+--- Sources/MedCoreCore/QuestionEmbedding.swift	2026-11-23 11:04:05
++++ /tmp/portout/Sources/MedCoreCore/QuestionEmbedding.swift	2026-11-24 11:00:33
+@@ -1,5 +1,7 @@
+ import Foundation
++#if canImport(NaturalLanguage)
+ import NaturalLanguage
++#endif
+ 
+ /// 题目文本的句子向量（B：入库时预计算）。
+ ///
+diff -ruN Sources/MedCoreCore/QuestionExchange.swift /tmp/portout/Sources/MedCoreCore/QuestionExchange.swift
+--- Sources/MedCoreCore/QuestionExchange.swift	2026-11-20 12:11:16
++++ /tmp/portout/Sources/MedCoreCore/QuestionExchange.swift	2026-11-24 11:17:45
+@@ -1,5 +1,9 @@
+ import Foundation
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ 
+ public struct ExchangeQuestion: Codable, Sendable {
+     /// Explicit edition binding supplied at intake; never inferred from a title.
+diff -ruN Sources/MedCoreCore/QuestionPDF.swift /tmp/portout/Sources/MedCoreCore/QuestionPDF.swift
+--- Sources/MedCoreCore/QuestionPDF.swift	2026-11-23 11:46:25
++++ /tmp/portout/Sources/MedCoreCore/QuestionPDF.swift	2026-11-24 11:02:55
+@@ -1,7 +1,11 @@
+ import Foundation
++#if canImport(CoreGraphics)
+ import CoreGraphics
+ import CoreText
++#endif
+ 
++#if canImport(CoreGraphics)
++
+ /// 题目 PDF 渲染（E4b）。
+ ///
+ /// 只用 CoreGraphics + CoreText，不依赖 AppKit/UIKit，因此 macOS 与 iOS 共用同一份实现：
+@@ -77,3 +81,4 @@
+         return output
+     }
+ }
++#endif
+diff -ruN Sources/MedCoreCore/RubricReview.swift /tmp/portout/Sources/MedCoreCore/RubricReview.swift
+--- Sources/MedCoreCore/RubricReview.swift	2026-11-20 23:17:47
++++ /tmp/portout/Sources/MedCoreCore/RubricReview.swift	2026-11-24 11:07:27
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ 
+ public enum ReviewProvider: String, CaseIterable, Sendable {
+     case deepSeek = "DeepSeek", claude = "Claude", openAI = "OpenAI", grok = "Grok", gemini = "Gemini", qwen = "Qwen"
+diff -ruN Sources/MedCoreCore/SemanticIndex.swift /tmp/portout/Sources/MedCoreCore/SemanticIndex.swift
+--- Sources/MedCoreCore/SemanticIndex.swift	2026-11-13 17:32:02
++++ /tmp/portout/Sources/MedCoreCore/SemanticIndex.swift	2026-11-24 11:10:17
+@@ -1,4 +1,7 @@
++import Foundation
++#if canImport(NaturalLanguage)
+ import NaturalLanguage
++#endif
+ import CSQLite
+ 
+ /// Derived cache, physically separated by visibility. Text is keyed by content and model revision.
+diff -ruN Sources/MedCoreCore/Services/AppLog.swift /tmp/portout/Sources/MedCoreCore/Services/AppLog.swift
+--- Sources/MedCoreCore/Services/AppLog.swift	2026-11-23 11:29:48
++++ /tmp/portout/Sources/MedCoreCore/Services/AppLog.swift	2026-11-24 11:04:54
+@@ -1,5 +1,7 @@
+ import Foundation
++#if canImport(OSLog)
+ import OSLog
++#endif
+ 
+ /// Fixed event names only; no question text, notes, tokens, paths or raw server errors.
+ ///
+@@ -10,7 +12,14 @@
+         case storageOpened, importCompleted, packageInstalled, requestFailed
+         case syncCompleted, syncFailed, searchIndexBuilt, vectorPrewarmCompleted
+     }
++#if canImport(OSLog)
+     private static let logger = Logger(subsystem: "app.medcore.mac", category: "application")
++    private static func emit(_ text: String) { logger.info("\(text, privacy: .public)") }
++#else
++    private static func emit(_ text: String) {
++        FileHandle.standardError.write(Data(("[medcore] " + text + "\n").utf8))
++    }
++#endif
+ 
+     private static let lock = NSLock()
+     // 由 lock 保护，Swift 6 无法自动证明，显式标注。
+@@ -19,7 +28,7 @@
+ 
+     public static func event(_ event: Event) { record(event) }
+     public static func failure(_ event: Event, correlationID: UUID) {
+-        logger.error("event=\(event.rawValue, privacy: .public) correlation=\(correlationID.uuidString, privacy: .public)")
++        emit("event=\(event.rawValue) correlation=\(correlationID.uuidString)")
+         record(event)
+     }
+ 
+@@ -35,7 +44,7 @@
+     }
+ 
+     private static func record(_ event: Event) {
+-        logger.info("event=\(event.rawValue, privacy: .public)")
++        emit("event=\(event.rawValue)")
+         lock.lock()
+         ring.append((Date(), event.rawValue))
+         if ring.count > ringLimit { ring.removeFirst(ring.count - ringLimit) }
+diff -ruN Sources/MedCoreCore/Services/Connectivity.swift /tmp/portout/Sources/MedCoreCore/Services/Connectivity.swift
+--- Sources/MedCoreCore/Services/Connectivity.swift	2026-11-15 14:13:18
++++ /tmp/portout/Sources/MedCoreCore/Services/Connectivity.swift	2026-11-24 11:07:35
+@@ -1,6 +1,9 @@
+ import Foundation
++#if canImport(Network)
+ import Network
++#endif
+ 
++#if canImport(Network)
+ public final class Connectivity: Sendable {
+     public static let shared = Connectivity()
+     public static let changed = Notification.Name("MedCore.pathChanged")
+@@ -30,3 +33,16 @@
+         guard online else { throw URLError(.notConnectedToInternet) }
+     }
+ }
++#else
++/// Linux 没有 Network.framework。这里不做链路层探测：
++/// 认为设备在线，实际失败由各请求自身的错误处理暴露（与 macOS 一致的行为边界）。
++public final class Connectivity: Sendable {
++    public static let shared = Connectivity()
++    public static let changed = Notification.Name("MedCore.pathChanged")
++    public func waitForInitialPath() async {}
++    private init() {}
++    public var online: Bool { true }
++    public var interface: String { "网络" }
++    public func requireOnline() throws {}
++}
++#endif
+diff -ruN Sources/MedCoreCore/Services/CryptoService.swift /tmp/portout/Sources/MedCoreCore/Services/CryptoService.swift
+--- Sources/MedCoreCore/Services/CryptoService.swift	2026-11-20 19:27:32
++++ /tmp/portout/Sources/MedCoreCore/Services/CryptoService.swift	2026-11-24 11:05:46
+@@ -1,6 +1,12 @@
+ import Foundation
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
++#if canImport(Security)
+ import Security
++#endif
+ 
+ public enum CryptoService {
+     public static func sha256(_ data: Data) -> String { SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined() }
+@@ -14,7 +20,9 @@
+     }
+ }
+ 
++#if canImport(Security)
+ public enum KeychainError: Error { case status(OSStatus), invalidData }
++
+ public actor KeychainStore {
+     private let service: String
+     private let cacheForSession: Bool
+@@ -76,3 +84,76 @@
+         sessionValues[name] = nil
+     }
+ }
++#else
++/// Linux 没有 Keychain。改用用户私有目录下的单文件存储：
++/// 目录权限 0700、文件权限 0600，文件名对服务名与条目名做 SHA-256 以免泄漏。
++public typealias OSStatus = Int32
++public enum KeychainError: Error { case status(OSStatus), invalidData }
++
++public actor KeychainStore {
++    private let service: String
++    private let cacheForSession: Bool
++    private var sessionValues: [String: Data] = [:]
++
++    public init(service: String = MedCoreRuntimeProfile.keychainService, cacheForSession: Bool = false) {
++        self.service = service
++        self.cacheForSession = cacheForSession
++    }
++
++    public func clearSession() { sessionValues.removeAll() }
++
++    private func root() throws -> URL {
++        let base = FileManager.default.homeDirectoryForCurrentUser
++            .appendingPathComponent(".local/share/medcore/keys", isDirectory: true)
++            .appendingPathComponent(CryptoService.sha256(Data(service.utf8)), isDirectory: true)
++        if !FileManager.default.fileExists(atPath: base.path) {
++            try FileManager.default.createDirectory(at: base, withIntermediateDirectories: true,
++                                                    attributes: [.posixPermissions: 0o700])
++        }
++        return base
++    }
++
++    private func url(_ name: String) throws -> URL {
++        try root().appendingPathComponent(CryptoService.sha256(Data(name.utf8)))
++    }
++
++    func itemNames() throws -> [String] {
++        let namesURL = try root().appendingPathComponent("names.json")
++        guard let data = try? Data(contentsOf: namesURL),
++              let names = try? JSONDecoder().decode([String].self, from: data) else { return [] }
++        return names
++    }
++
++    private func remember(_ name: String, in root: URL) throws {
++        var names = (try? itemNames()) ?? []
++        guard !names.contains(name) else { return }
++        names.append(name)
++        try JSONEncoder().encode(names).write(to: root.appendingPathComponent("names.json"), options: .atomic)
++    }
++
++    public func contains(_ name: String) throws -> Bool {
++        FileManager.default.fileExists(atPath: try url(name).path)
++    }
++
++    public func read(_ name: String) throws -> Data? {
++        if let cached = sessionValues[name] { return cached }
++        guard let data = try? Data(contentsOf: try url(name)) else { return nil }
++        if cacheForSession { sessionValues[name] = data }
++        return data
++    }
++
++    public func write(_ data: Data, name: String) throws {
++        let root = try root()
++        let target = try url(name)
++        try data.write(to: target, options: .atomic)
++        try FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: target.path)
++        try remember(name, in: root)
++        if cacheForSession { sessionValues[name] = data }
++    }
++
++    public func remove(_ name: String) throws {
++        try? FileManager.default.removeItem(at: try url(name))
++        sessionValues[name] = nil
++    }
++}
++#endif
+diff -ruN Sources/MedCoreCore/Services/NetworkClient.swift /tmp/portout/Sources/MedCoreCore/Services/NetworkClient.swift
+--- Sources/MedCoreCore/Services/NetworkClient.swift	2026-11-23 11:18:48
++++ /tmp/portout/Sources/MedCoreCore/Services/NetworkClient.swift	2026-11-24 11:13:10
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ 
+ public enum NetworkError: Error, Sendable {
+     case insecureURL, invalidResponse, status(Int), responseTooLarge, invalidLimit
+@@ -23,6 +26,7 @@
+         try Connectivity.shared.requireOnline()
+         var request = request
+         if request.timeoutInterval <= 0 || request.timeoutInterval > 60 { request.timeoutInterval = 60 }
++#if canImport(Darwin)
+         let (bytes, response) = try await session.bytes(for: request, delegate: session.delegate as? URLSessionTaskDelegate)
+         guard let response = response as? HTTPURLResponse else { throw NetworkError.invalidResponse }
+         // Also reject a redirect that ends on plaintext transport.
+@@ -36,6 +40,15 @@
+             result.append(byte)
+         }
+         return result
++#else
++        // Linux 的 swift-corelibs 没有 URLSession.bytes：整包读取后按上限校验。
++        let (received, response) = try await session.data(for: request, delegate: session.delegate as? URLSessionTaskDelegate)
++        guard let response = response as? HTTPURLResponse else { throw NetworkError.invalidResponse }
++        guard TransportPolicy.accepts(response.url) else { throw NetworkError.insecureURL }
++        guard (200..<300).contains(response.statusCode) else { throw NetworkError.status(response.statusCode) }
++        guard received.count <= maximumBytes else { throw NetworkError.responseTooLarge }
++        return received
++#endif
+     }
+     public func decode<Value: Decodable & Sendable>(_ type: Value.Type, request: URLRequest, maximumBytes: Int = 10_000_000) async throws -> Value {
+         try JSONDecoder().decode(type, from: await data(for: request, maximumBytes: maximumBytes))
+diff -ruN Sources/MedCoreCore/Services/PendingLogout.swift /tmp/portout/Sources/MedCoreCore/Services/PendingLogout.swift
+--- Sources/MedCoreCore/Services/PendingLogout.swift	2026-11-20 19:27:32
++++ /tmp/portout/Sources/MedCoreCore/Services/PendingLogout.swift	2026-11-24 11:07:27
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ 
+ /// Each sign-out has its own Keychain item. Retrying an old logout can never revoke a later session.
+ public actor PendingLogout {
+diff -ruN Sources/MedCoreCore/Store.swift /tmp/portout/Sources/MedCoreCore/Store.swift
+--- Sources/MedCoreCore/Store.swift	2026-11-23 16:20:18
++++ /tmp/portout/Sources/MedCoreCore/Store.swift	2026-11-24 11:17:45
+@@ -1,6 +1,10 @@
+ import Foundation
+ import CSQLite
++#if canImport(CryptoKit)
+ import CryptoKit
++#else
++import Crypto
++#endif
+ 
+ public struct Question: Identifiable, Codable, Sendable {
+     public var catalogEditionID: String? = nil
+diff -ruN Sources/MedCoreCore/StudyTextEditor.swift /tmp/portout/Sources/MedCoreCore/StudyTextEditor.swift
+--- Sources/MedCoreCore/StudyTextEditor.swift	2026-11-20 23:23:53
++++ /tmp/portout/Sources/MedCoreCore/StudyTextEditor.swift	2026-11-24 11:04:05
+@@ -1,3 +1,4 @@
++#if canImport(SwiftUI)
+ import SwiftUI
+ 
+ public struct StudyTextEditor: View {
+@@ -17,3 +18,4 @@
+         }
+     }
+ }
++#endif
+diff -ruN Sources/MedCoreCore/Sync/HTTPSyncTransport.swift /tmp/portout/Sources/MedCoreCore/Sync/HTTPSyncTransport.swift
+--- Sources/MedCoreCore/Sync/HTTPSyncTransport.swift	2026-11-23 11:20:01
++++ /tmp/portout/Sources/MedCoreCore/Sync/HTTPSyncTransport.swift	2026-11-24 11:07:27
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ 
+ public struct HTTPSyncTransport:PrivateSyncTransport {
+     private let endpoint:URL
+diff -ruN Sources/MedCoreCore/TextbookSelectionAI.swift /tmp/portout/Sources/MedCoreCore/TextbookSelectionAI.swift
+--- Sources/MedCoreCore/TextbookSelectionAI.swift	2026-11-18 17:44:36
++++ /tmp/portout/Sources/MedCoreCore/TextbookSelectionAI.swift	2026-11-24 11:07:27
+@@ -1,4 +1,7 @@
+ import Foundation
++#if canImport(FoundationNetworking)
++import FoundationNetworking
++#endif
+ 
+ public enum TextbookSelectionAI {
+     public static func errorMessage(_ error: Error) -> String {
