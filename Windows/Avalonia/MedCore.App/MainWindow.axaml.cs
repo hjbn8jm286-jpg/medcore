@@ -27,6 +27,8 @@ public partial class MainWindow : Window
             "exam" => new ExamView(),
             "knowledge" => new KnowledgeView(),
             "dedup" => new DedupView(),
+            "stats" => new StatsView(),
+            "io" => new ImportExportView(),
             _ => new PracticeView()
         };
     }

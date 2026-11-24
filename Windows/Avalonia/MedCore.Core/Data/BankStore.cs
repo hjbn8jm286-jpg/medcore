@@ -228,6 +228,17 @@ public sealed class BankStore : IDisposable
         return written;
     }
 
+    /// <summary>全部作答记录（题目 ID + 是否正确），供统计使用。</summary>
+    public IReadOnlyList<(string QuestionId, bool Correct)> AttemptRows()
+    {
+        var list = new List<(string, bool)>();
+        using var cmd = _db.CreateCommand();
+        cmd.CommandText = "SELECT question_id, correct FROM attempts";
+        using var r = cmd.ExecuteReader();
+        while (r.Read()) list.Add((r.GetString(0), r.GetInt32(1) == 1));
+        return list;
+    }
+
     /// <summary>做过的题目 ID 集合，用于组卷时优先抽新题。</summary>
     public IReadOnlySet<string> AttemptedIds()
     {

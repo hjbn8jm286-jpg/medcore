@@ -18,6 +18,8 @@
           <ListBoxItem Content="知识点" Tag="knowledge"/>
           <ListBoxItem Content="组卷模考" Tag="exam"/>
           <ListBoxItem Content="智能去重" Tag="dedup"/>
+          <ListBoxItem Content="学习统计" Tag="stats"/>
+          <ListBoxItem Content="导入与导出" Tag="io"/>
         </ListBox>
       </StackPanel>
     </Border>
