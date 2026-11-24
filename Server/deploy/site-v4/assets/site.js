@@ -172,11 +172,49 @@
         bar.querySelectorAll('button').forEach(b =>
           b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
         const scope = bar.parentElement;
+        const key2 = bar.dataset.key || "1";
         scope.querySelectorAll('[data-os],[data-cat]').forEach(function (el) {
-          const v = el.dataset.os || el.dataset.cat;
-          el.hidden = !(key === 'all' || v === key);
+          if (bar.dataset.mode === "chan") {
+            if (key === "all") el.dataset._chan = "1";
+            else if (el.dataset.chan !== key) el.dataset._chan = "0";
+            else el.dataset._chan = "1";
+          } else {
+            if (key === "all") el.dataset._plat = "1";
+            else if ((el.dataset.os || el.dataset.cat) !== key) el.dataset._plat = "0";
+            else el.dataset._plat = "1";
+          }
+          el.hidden = (el.dataset._plat === "0") || (el.dataset._chan === "0");
         });
       });
     });
+  });
+})();
+
+/* ---------- 内容渐入（尊重 reduced-motion） ---------- */
+(function () {
+  'use strict';
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  document.addEventListener('DOMContentLoaded', function () {
+    const els = document.querySelectorAll('section > .wrap, .card, .step, .techcard, .plat');
+    if (!els.length) return;
+    els.forEach(el => el.classList.add('reveal'));
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -60px 0px', threshold: 0.05 });
+    els.forEach(el => io.observe(el));
+  });
+})();
+
+/* ---------- 页内锚点平滑定位并高亮目标 ---------- */
+(function () {
+  'use strict';
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!location.hash) return;
+    const el = document.getElementById(location.hash.slice(1));
+    if (!el) return;
+    el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   });
 })();

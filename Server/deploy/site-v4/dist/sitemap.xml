@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://getmedcore.com/404.html</loc></url>
   <url><loc>https://getmedcore.com/about.html</loc></url>
   <url><loc>https://getmedcore.com/docs/</loc></url>
   <url><loc>https://getmedcore.com/docs/account-sync.html</loc></url>
@@ -11,6 +12,7 @@
   <url><loc>https://getmedcore.com/docs/troubleshooting.html</loc></url>
   <url><loc>https://getmedcore.com/download.html</loc></url>
   <url><loc>https://getmedcore.com/en/</loc></url>
+  <url><loc>https://getmedcore.com/en/404.html</loc></url>
   <url><loc>https://getmedcore.com/en/about.html</loc></url>
   <url><loc>https://getmedcore.com/en/docs/</loc></url>
   <url><loc>https://getmedcore.com/en/docs/account-sync.html</loc></url>

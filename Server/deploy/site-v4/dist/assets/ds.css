@@ -685,3 +685,17 @@ th { background: var(--bg-soft); color: var(--fg-3); }
   color: #fff; }
 [data-theme="dark"] .filterbar button[aria-pressed="true"] { color: #10181F; }
 [hidden] { display: none !important; }
+/* 页内目录 */
+.pagetoc { position: sticky; top: 80px; float: right; width: 190px; margin: 0 0 var(--s3) var(--s3);
+  font-size: 12.5px; display: none; }
+.pagetoc strong { display: block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--fg-3); margin-bottom: 10px; }
+.pagetoc a { display: block; padding: 5px 0; color: var(--fg-3); }
+.pagetoc a:hover { color: var(--brand-600); }
+@media (min-width: 1200px) { .pagetoc { display: block; } }
+/* 内容渐入 */
+.reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+}

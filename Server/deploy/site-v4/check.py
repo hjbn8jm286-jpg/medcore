@@ -84,6 +84,15 @@ for idx in ["search-index.json", "en/search-index.json"]:
         n = len([x for x in pages if (("/en/" in x) == (lang == "en")) and "/variants/" not in x])
         ok(idx + " 覆盖全部页面", len(d) == n, f"{len(d)}/{n}")
 
+print("== 7. SEO 与 404 ==")
+ok("sitemap.xml 存在", (DIST/"sitemap.xml").exists())
+ok("robots.txt 存在", (DIST/"robots.txt").exists())
+ok("404 页存在", (DIST/"404.html").exists() and (DIST/"en/404.html").exists())
+sm = (DIST/"sitemap.xml").read_text(encoding="utf-8")
+site_pages = [x for x in pages if "/variants/" not in x]
+ok("sitemap 覆盖全部站点页面", sm.count("<url>") >= len(site_pages),
+   f"{sm.count('<url>')} 条 / {len(site_pages)} 页")
+
 print()
 if fail:
     print(f"门禁未通过：{len(fail)} 项")

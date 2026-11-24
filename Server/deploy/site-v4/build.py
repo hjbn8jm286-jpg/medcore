@@ -187,6 +187,12 @@ def dl_card(lang, pkey, primary=False):
 <a class="btn btn-primary" href="{esc(r['file'])}" download>{esc(t['download_btn'])} {esc(name)}</a>
 </div>"""
 
+def toc_for(sections):
+    """从 (title, html) 列表生成页内目录"""
+    if len(sections) < 3: return ""
+    links = "".join('<a href="#' + sid + '">' + esc(t) + "</a>" for sid, t in sections)
+    return '<nav class="pagetoc" aria-label="On this page"><strong>本页内容</strong>' + links + "</nav>"
+
 def page_head(lang, eyebrow, title, lead):
     return f'<div class="page-head"><div class="wrap"><div class="eyebrow">{esc(eyebrow)}</div><h1>{esc(title)}</h1><p class="lead">{esc(lead)}</p></div></div>'
 
@@ -696,7 +702,7 @@ def build_releases(lang):
         for r in pf["releases"]:
             notes = "".join(f"<li>{esc(x)}</li>" for x in (r["notes_en"] if lang=="en" else r["notes_zh"]))
             badge = status_badge("stable" if r["channel"]=="stable" else "preview", T[lang])
-            blocks.append(f"""<details data-os="{k}" {"open" if r is pf['releases'][0] else ""}>
+            blocks.append(f"""<details data-os="{k}" data-chan="{r['channel']}" {"open" if r is pf['releases'][0] else ""}>
 <summary>{esc(pf['name_zh'])} · {esc(r['version'])} · {esc(T[lang]['build'])} {r['build']} · {esc(r['date'])} {badge}</summary>
 <div class="body"><ul class="feature-list">{notes}</ul>
 <p style="font-size:13px"><a href="{esc(r['file'])}" download>{L_('下载此版本','Download this build')}</a>
@@ -709,6 +715,11 @@ def build_releases(lang):
 <button type="button" data-filter="macos" aria-pressed="false">macOS</button>
 <button type="button" data-filter="windows" aria-pressed="false">Windows</button>
 <button type="button" data-filter="linux" aria-pressed="false">Linux</button>
+</div>
+<div class="filterbar" data-mode="chan" role="group" aria-label="{L_('按版本通道筛选','Filter by channel')}">
+<button type="button" data-filter="all" aria-pressed="true">{L_('全部版本','All versions')}</button>
+<button type="button" data-filter="stable" aria-pressed="false">{L_('正式版','Stable')}</button>
+<button type="button" data-filter="preview" aria-pressed="false">{L_('预览版','Preview')}</button>
 </div>
 <div id="rel-list">{''.join(blocks)}</div>
 </div></section>"""
@@ -940,6 +951,18 @@ def build_journal_article(lang, slug):
 </div></section>"""
     return write(lang, f"/journal/{slug}.html", title, title, body, "journal")
 
+def build_404(lang):
+    L_ = lambda zh, en: L(lang, zh, en)
+    body = f"""<section><div class="wrap center" style="padding:var(--s8) 0">
+<div class="eyebrow">404</div>
+<h1>{L_('找不到这个页面','Page not found')}</h1>
+<p class="lead" style="margin:16px auto var(--s4)">{L_('链接可能已失效，或地址输入有误。','The link may be outdated, or the address mistyped.')}</p>
+<div class="hero-actions" style="justify-content:center">
+<a class="btn btn-primary" href="{esc(p('/', lang))}">{L_('返回首页','Back to home')}</a>
+<a class="btn btn-ghost" href="{esc(p('/docs/index.html', lang))}">{L_('查看文档','Browse docs')}</a>
+</div></div></section>"""
+    return write(lang, "/404.html", "404", L_("页面不存在","Not found"), body, "")
+
 def build_support(lang):
     L_ = lambda zh, en: L(lang, zh, en)
     faq = [
@@ -1033,6 +1056,7 @@ if __name__ == "__main__":
         for slug in ARTICLES: built.append(build_journal_article(lang, slug))
         built.append(build_docs_index(lang))
         for i in range(len(DOCS)): built.append(build_doc_page(lang, i))
+        built.append(build_404(lang))
         built.append(build_support(lang))
         built.append(build_trust(lang))
         built.append(build_about(lang))

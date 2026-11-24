@@ -33,23 +33,28 @@
 <button type="button" data-filter="windows" aria-pressed="false">Windows</button>
 <button type="button" data-filter="linux" aria-pressed="false">Linux</button>
 </div>
-<div id="rel-list"><details data-os="macos" open>
+<div class="filterbar" data-mode="chan" role="group" aria-label="Filter by channel">
+<button type="button" data-filter="all" aria-pressed="true">All versions</button>
+<button type="button" data-filter="stable" aria-pressed="false">Stable</button>
+<button type="button" data-filter="preview" aria-pressed="false">Preview</button>
+</div>
+<div id="rel-list"><details data-os="macos" data-chan="stable" open>
 <summary>macOS · 1.0.0 · Build 219 · 2026-11-24 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>Current stable</li><li>Universal build for Apple Silicon and Intel</li><li>Fixed idle CPU usage</li><li>Faster search and paper generation</li><li>Similar-question precheck, split view, PDF export</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-219.zip" download>Download this build</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code></p></div></details><details data-os="macos" >
+ · SHA-256 <code style="word-break:break-all;font-size:11px">305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code></p></div></details><details data-os="macos" data-chan="stable" >
 <summary>macOS · 1.0.0 · Build 216 · 2026-11-23 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>First 1.0.0 universal build</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-216.zip" download>Download this build</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">3bc1badcf1f4ff40234487210b488992109e4c07679d8794fe8a1531d2652167</code></p></div></details><details data-os="macos" >
+ · SHA-256 <code style="word-break:break-all;font-size:11px">3bc1badcf1f4ff40234487210b488992109e4c07679d8794fe8a1531d2652167</code></p></div></details><details data-os="macos" data-chan="stable" >
 <summary>macOS · 1.0.0 · Build 215 · 2026-11-23 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>First 1.0 build</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-215.zip" download>Download this build</a>
-</p></div></details><details data-os="windows" open>
+</p></div></details><details data-os="windows" data-chan="stable" open>
 <summary>Windows · 1.0.0 · Build 1 · 2026-11-24 <span class="badge badge-ok">Stable</span></summary>
 <div class="body"><ul class="feature-list"><li>First stable Windows release</li><li>Avalonia + .NET self-contained</li><li>Eight question types, textbook reading, knowledge points, exams, references, dedup, analytics</li><li>Account login and cloud sync with auto-restore</li><li>Seven AI capabilities</li><li>Multi-window, shortcuts, light/dark theme</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-x64-setup.zip" download>Download this build</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">2b0f62055b1fd6d71ad6463bb6053acba51c4a9bd617881d11cb915989a0985e</code></p></div></details><details data-os="linux" open>
+ · SHA-256 <code style="word-break:break-all;font-size:11px">2b0f62055b1fd6d71ad6463bb6053acba51c4a9bd617881d11cb915989a0985e</code></p></div></details><details data-os="linux" data-chan="preview" open>
 <summary>Linux · 1.0.0 · Build 1 · 2026-11-24 <span class="badge badge-beta">Preview</span></summary>
 <div class="body"><ul class="feature-list"><li>Offline reading edition</li><li>Bundled 2034 questions and two textbooks</li><li>Feature migration in progress; reading and browsing only</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-Linux.tar.gz" download>Download this build</a>

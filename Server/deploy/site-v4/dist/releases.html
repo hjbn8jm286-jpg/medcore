@@ -33,23 +33,28 @@
 <button type="button" data-filter="windows" aria-pressed="false">Windows</button>
 <button type="button" data-filter="linux" aria-pressed="false">Linux</button>
 </div>
-<div id="rel-list"><details data-os="macos" open>
+<div class="filterbar" data-mode="chan" role="group" aria-label="按版本通道筛选">
+<button type="button" data-filter="all" aria-pressed="true">全部版本</button>
+<button type="button" data-filter="stable" aria-pressed="false">正式版</button>
+<button type="button" data-filter="preview" aria-pressed="false">预览版</button>
+</div>
+<div id="rel-list"><details data-os="macos" data-chan="stable" open>
 <summary>macOS · 1.0.0 · 构建 219 · 2026-11-24 <span class="badge badge-ok">正式版</span></summary>
 <div class="body"><ul class="feature-list"><li>当前正式版</li><li>通用版，Apple 芯片与 Intel 同一安装包</li><li>修复空闲 CPU 占用</li><li>检索与组卷速度优化</li><li>新增相似题预检、分栏与 PDF 导出</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-219.zip" download>下载此版本</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code></p></div></details><details data-os="macos" >
+ · SHA-256 <code style="word-break:break-all;font-size:11px">305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code></p></div></details><details data-os="macos" data-chan="stable" >
 <summary>macOS · 1.0.0 · 构建 216 · 2026-11-23 <span class="badge badge-ok">正式版</span></summary>
 <div class="body"><ul class="feature-list"><li>首个 1.0.0 通用版</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-216.zip" download>下载此版本</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">3bc1badcf1f4ff40234487210b488992109e4c07679d8794fe8a1531d2652167</code></p></div></details><details data-os="macos" >
+ · SHA-256 <code style="word-break:break-all;font-size:11px">3bc1badcf1f4ff40234487210b488992109e4c07679d8794fe8a1531d2652167</code></p></div></details><details data-os="macos" data-chan="stable" >
 <summary>macOS · 1.0.0 · 构建 215 · 2026-11-23 <span class="badge badge-ok">正式版</span></summary>
 <div class="body"><ul class="feature-list"><li>正式版 1.0 首个构建</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-215.zip" download>下载此版本</a>
-</p></div></details><details data-os="windows" open>
+</p></div></details><details data-os="windows" data-chan="stable" open>
 <summary>Windows · 1.0.0 · 构建 1 · 2026-11-24 <span class="badge badge-ok">正式版</span></summary>
 <div class="body"><ul class="feature-list"><li>Windows 原生客户端首个正式版</li><li>Avalonia + .NET 自包含，无需安装运行时</li><li>八种题型、教材阅读、知识点、组卷模考、教材依据、去重、统计</li><li>账号登录与云端同步，登录后自动恢复</li><li>AI 辅助七项能力</li><li>多窗口、快捷键、深浅色主题</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-1.0.0-x64-setup.zip" download>下载此版本</a>
- · SHA-256 <code style="word-break:break-all;font-size:11px">2b0f62055b1fd6d71ad6463bb6053acba51c4a9bd617881d11cb915989a0985e</code></p></div></details><details data-os="linux" open>
+ · SHA-256 <code style="word-break:break-all;font-size:11px">2b0f62055b1fd6d71ad6463bb6053acba51c4a9bd617881d11cb915989a0985e</code></p></div></details><details data-os="linux" data-chan="preview" open>
 <summary>Linux · 1.0.0 · 构建 1 · 2026-11-24 <span class="badge badge-beta">预览版</span></summary>
 <div class="body"><ul class="feature-list"><li>离线阅读版</li><li>内置 2034 道题与两本教材原文</li><li>完整功能迁移进行中，当前仅覆盖阅读与浏览</li></ul>
 <p style="font-size:13px"><a href="/downloads/MedCore-Linux.tar.gz" download>下载此版本</a>
