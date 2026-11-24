@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下载 — MedCore</title>
+<meta name="description" content="下载 MedCore：macOS 正式版、Windows x64 与 ARM64、Linux 预览版。含系统要求、安装说明与 SHA-256 校验值。">
+<meta property="og:title" content="下载 — MedCore">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/ds.css">
+</head>
+<body>
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <div class="eyebrow">Download</div>
+    <h1>下载 MedCore</h1>
+    <p class="lead">检测到你的系统：<strong id="detected-os">—</strong>。下列版本均为真实发布文件，版本号与校验值来自发布记录。</p>
+  </div></div>
+
+  <section>
+    <div class="wrap">
+      <div class="grid g2">
+
+        <div class="dl-card" data-os="macos" id="macos">
+          <div class="os"><h3>macOS</h3><span class="badge badge-ok">正式版</span></div>
+          <p class="muted" style="margin:0 0 12px">通用版，Apple 芯片与 Intel 使用同一安装包。</p>
+          <dl class="dl-meta">
+            <dt>版本</dt><dd>1.0.0 · 构建 219</dd>
+            <dt>大小</dt><dd>27,453,581 字节（约 26.2 MB）</dd>
+            <dt>系统要求</dt><dd>macOS 14.0 及以上</dd>
+            <dt>签名</dt><dd>已通过 Apple 公证</dd>
+            <dt>发布日期</dt><dd>2026-11-24</dd>
+          </dl>
+          <a class="btn btn-primary" href="/downloads/MedCore-1.0.0-219.zip" download>下载 macOS 版</a>
+          <details style="margin-top:16px">
+            <summary>安装说明与 SHA-256</summary>
+            <div class="body">
+              <p>下载后解压，把 MedCore 拖入「应用程序」文件夹。首次打开若提示，请到「系统设置 → 隐私与安全性」允许。</p>
+              <p>SHA-256：</p>
+              <code style="display:block;word-break:break-all">305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code>
+            </div>
+          </details>
+        </div>
+
+        <div class="dl-card" data-os="windows" id="windows">
+          <div class="os"><h3>Windows</h3><span class="badge badge-ok">正式版</span></div>
+          <p class="muted" style="margin:0 0 12px">原生桌面应用。下载后解压，双击「安装 MedCore.exe」，会自动安装并创建桌面快捷方式。</p>
+          <dl class="dl-meta">
+            <dt>版本</dt><dd>1.0.0（x64 安装包）</dd>
+            <dt>大小</dt><dd>84,090,424 字节（约 80.2 MB）</dd>
+            <dt>系统要求</dt><dd>Windows 10 1809 及以上</dd>
+            <dt>运行时</dt><dd>自包含，无需安装 .NET</dd>
+            <dt>安装位置</dt><dd>%LOCALAPPDATA%\MedCore\App</dd>
+          </dl>
+          <a class="btn btn-primary" href="/downloads/MedCore-1.0.0-x64-setup.zip" download>下载 Windows 版</a>
+          <details style="margin-top:16px">
+            <summary>ARM64 设备与免安装版本</summary>
+            <div class="body">
+              <p>Surface Pro X、骁龙本等 ARM64 设备可使用免安装版：解压后直接运行 MedCore.exe，不写入安装目录。</p>
+              <p><a href="/downloads/MedCore-1.0.0-arm64-portable.zip" download>Windows ARM64 免安装版（45,991,108 字节）</a></p>
+              <p><a href="/downloads/MedCore-1.0.0-x64-portable.zip" download>Windows x64 免安装版（48,280,347 字节）</a></p>
+            </div>
+          </details>
+        </div>
+
+        <div class="dl-card" data-os="linux" id="linux">
+          <div class="os"><h3>Linux</h3><span class="badge badge-beta">预览版</span></div>
+          <p class="muted" style="margin:0 0 12px">离线阅读版，内置 2034 道题与两本教材原文。完整功能迁移进行中。</p>
+          <dl class="dl-meta">
+            <dt>版本</dt><dd>1.0.0 预览</dd>
+            <dt>大小</dt><dd>298,993 字节（约 292 KB）</dd>
+            <dt>系统要求</dt><dd>主流 Linux 发行版，浏览器或桌面环境</dd>
+            <dt>状态</dt><dd>仅含阅读与浏览功能</dd>
+          </dl>
+          <a class="btn btn-ghost" href="/downloads/MedCore-Linux.tar.gz" download>下载 Linux 预览版</a>
+          <details style="margin-top:16px">
+            <summary>SHA-256</summary>
+            <div class="body"><code style="word-break:break-all">69310dd8869fde91e1f5eeb49660449bcbd7903f6c5aa00953a9b2e31c40741d</code></div>
+          </details>
+        </div>
+
+        <div class="dl-card" id="ios">
+          <div class="os"><h3>iPad / iPhone</h3><span class="badge badge-wip">规划中</span></div>
+          <p class="muted" style="margin:0 0 12px">移动端尚未开始适配，当前不在发布范围内。</p>
+          <dl class="dl-meta">
+            <dt>状态</dt><dd>未开始适配</dd>
+            <dt>建议</dt><dd>使用 macOS 或 Windows 版</dd>
+          </dl>
+        </div>
+
+      </div>
+
+      <div style="margin-top:var(--s5)" id="requirements">
+        <h2>系统要求汇总</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>平台</th><th>最低系统</th><th>架构</th><th>运行时依赖</th></tr></thead>
+            <tbody>
+              <tr><td>macOS</td><td>macOS 14.0</td><td>Apple 芯片 / Intel（通用版）</td><td>无</td></tr>
+              <tr><td>Windows</td><td>Windows 10 1809</td><td>x64 / ARM64</td><td>无（自包含）</td></tr>
+              <tr><td>Linux</td><td>主流发行版</td><td>通用压缩包</td><td>无</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="margin-top:var(--s5)">
+        <h2>历史版本</h2>
+        <p class="muted">早期构建保留用于回退与查验。一般情况下请使用上面的当前版本。</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>平台</th><th>构建</th><th>大小</th><th>下载</th></tr></thead>
+            <tbody>
+              <tr><td>macOS</td><td>219</td><td>27,453,581 字节</td><td><a href="/downloads/MedCore-1.0.0-219.zip" download>下载</a></td></tr>
+              <tr><td>macOS</td><td>218</td><td>27,442,945 字节</td><td><a href="/downloads/MedCore-1.0.0-218.zip" download>下载</a></td></tr>
+              <tr><td>macOS</td><td>217</td><td>27,354,907 字节</td><td><a href="/downloads/MedCore-1.0.0-217.zip" download>下载</a></td></tr>
+              <tr><td>macOS</td><td>216</td><td>27,336,609 字节</td><td><a href="/downloads/MedCore-1.0.0-216.zip" download>下载</a></td></tr>
+              <tr><td>macOS</td><td>215</td><td>24,802,277 字节</td><td><a href="/downloads/MedCore-1.0.0-215.zip" download>下载</a></td></tr>
+              <tr><td>macOS</td><td>0.2.93（110）</td><td>19,414,896 字节</td><td><a href="/downloads/MedCore-0.2.93-110-universal.tar.xz" download>下载</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="margin-top:var(--s5)">
+        <h2>安全说明</h2>
+        <div class="grid g2">
+          <div class="card">
+            <h3>签名状态</h3>
+            <p>macOS 安装包已通过 Apple 公证。Windows 安装包目前未做代码签名，首次运行可能提示「未知发布者」，选择「更多信息 → 仍要运行」即可；这不会绕过系统安全机制。</p>
+          </div>
+          <div class="card">
+            <h3>校验下载完整性</h3>
+            <p>下载后可自行计算 SHA-256 与页面给出的值比对。macOS 可用 <code>shasum -a 256 文件</code>，Windows 可用 <code>Get-FileHash 文件</code>。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>
