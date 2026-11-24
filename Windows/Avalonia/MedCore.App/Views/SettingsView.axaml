@@ -1,0 +1,53 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.SettingsView">
+  <ScrollViewer>
+    <StackPanel Margin="24" Spacing="18" Width="640" HorizontalAlignment="Left">
+      <TextBlock Text="设置" FontSize="24" FontWeight="Bold"/>
+
+      <StackPanel Spacing="6">
+        <TextBlock Text="外观主题" FontWeight="SemiBold"/>
+        <ComboBox x:Name="ThemeBox" HorizontalAlignment="Left" Width="220" SelectionChanged="OnThemeChanged">
+          <ComboBoxItem Content="跟随系统"/>
+          <ComboBoxItem Content="浅色"/>
+          <ComboBoxItem Content="深色"/>
+        </ComboBox>
+      </StackPanel>
+
+      <StackPanel Spacing="6">
+        <TextBlock Text="答题输入框字号" FontWeight="SemiBold"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+          <Slider x:Name="EditorSize" Minimum="10" Maximum="32" Width="300" TickFrequency="1"
+                  IsSnapToTickEnabled="True" ValueChanged="OnEditorSizeChanged"/>
+          <TextBlock x:Name="EditorSizeLabel" VerticalAlignment="Center"/>
+        </StackPanel>
+      </StackPanel>
+
+      <StackPanel Spacing="6">
+        <TextBlock Text="教材正文字号" FontWeight="SemiBold"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+          <Slider x:Name="TextbookSize" Minimum="10" Maximum="32" Width="300" TickFrequency="1"
+                  IsSnapToTickEnabled="True" ValueChanged="OnTextbookSizeChanged"/>
+          <TextBlock x:Name="TextbookSizeLabel" VerticalAlignment="Center"/>
+        </StackPanel>
+      </StackPanel>
+
+      <StackPanel Spacing="6">
+        <TextBlock Text="默认组卷题量" FontWeight="SemiBold"/>
+        <NumericUpDown x:Name="ExamCount" Minimum="5" Maximum="200" Increment="5" Width="160"
+                       HorizontalAlignment="Left" ValueChanged="OnExamCountChanged"/>
+      </StackPanel>
+
+      <StackPanel Orientation="Horizontal" Spacing="10">
+        <Button Content="保存设置" Click="OnSave"/>
+        <TextBlock x:Name="Message" VerticalAlignment="Center" Foreground="Gray"/>
+      </StackPanel>
+
+      <Separator/>
+      <StackPanel Spacing="6">
+        <TextBlock Text="数据位置" FontWeight="SemiBold"/>
+        <TextBlock x:Name="DataPath" Foreground="Gray" TextWrapping="Wrap"/>
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

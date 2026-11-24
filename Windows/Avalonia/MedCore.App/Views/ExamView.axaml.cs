@@ -36,6 +36,7 @@ public partial class ExamView : UserControl
             $"{_paper.Title} · {_paper.Questions.Count} 题 · 生成于 {_paper.Created:HH:mm}";
         this.FindControl<TextBlock>("Score")!.Text = "";
         this.FindControl<Button>("Submit")!.IsEnabled = _paper.Questions.Count > 0;
+        this.FindControl<Button>("ExportPdf")!.IsEnabled = _paper.Questions.Count > 0;
         Render();
     }
 
@@ -87,6 +88,28 @@ public partial class ExamView : UserControl
             _answers.Add((q, () => picked));
             panel.Children.Add(block);
         }
+    }
+
+    private async void OnExportPdf(object? sender, RoutedEventArgs e)
+    {
+        if (_paper is null) return;
+        var top = TopLevel.GetTopLevel(this) as Window;
+        if (top is null) return;
+        var file = await top.StorageProvider.SaveFilePickerAsync(new Avalonia.Platform.Storage.FilePickerSaveOptions
+        {
+            Title = "导出试卷 PDF",
+            SuggestedFileName = "medcore-exam.pdf",
+            DefaultExtension = "pdf",
+            FileTypeChoices = new[]
+            {
+                new Avalonia.Platform.Storage.FilePickerFileType("PDF") { Patterns = new[] { "*.pdf" } }
+            }
+        });
+        if (file is null) return;
+        var bytes = MedCore.Core.Data.PdfExport.Export(_paper.Title, _paper.Questions);
+        await using var stream = await file.OpenWriteAsync();
+        await stream.WriteAsync(bytes);
+        this.FindControl<TextBlock>("Meta")!.Text += $"   · 已导出 PDF（{bytes.Length} 字节）";
     }
 
     private void OnSubmit(object? sender, RoutedEventArgs e)

@@ -30,6 +30,7 @@ public partial class MainWindow : Window
             "stats" => new StatsView(),
             "io" => new ImportExportView(),
             "account" => new AccountView(),
+            "settings" => new SettingsView(),
             _ => new PracticeView()
         };
     }

@@ -12,8 +12,21 @@ public partial class App : Application
     public static KnowledgeGraph Graph { get; private set; } = new();
     public static TextbookEvidenceIndex Evidence { get; private set; } = null!;
     public static AccountService Account { get; private set; } = null!;
+    public static SettingsStore Settings { get; private set; } = null!;
 
     public override void Initialize() => AvaloniaXamlLoader.Load(this);
+
+    public static void ApplyTheme(AppTheme theme)
+    {
+        var app = Current as App;
+        if (app is null) return;
+        app.RequestedThemeVariant = theme switch
+        {
+            AppTheme.Light => Avalonia.Styling.ThemeVariant.Light,
+            AppTheme.Dark => Avalonia.Styling.ThemeVariant.Dark,
+            _ => Avalonia.Styling.ThemeVariant.Default
+        };
+    }
 
     public override void OnFrameworkInitializationCompleted()
     {
@@ -21,6 +34,8 @@ public partial class App : Application
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MedCore");
         Store = new BankStore(dataDir);
         Account = new AccountService(dataDir);
+        Settings = new SettingsStore(dataDir);
+        ApplyTheme(Settings.Current.Theme);
 
         var bankPath = Path.Combine(AppContext.BaseDirectory, "Assets", "bank.json");
         Bank = Store.LoadBundledBank(bankPath);
