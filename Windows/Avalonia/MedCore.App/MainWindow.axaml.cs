@@ -29,6 +29,7 @@ public partial class MainWindow : Window
             "dedup" => new DedupView(),
             "stats" => new StatsView(),
             "io" => new ImportExportView(),
+            "account" => new AccountView(),
             _ => new PracticeView()
         };
     }

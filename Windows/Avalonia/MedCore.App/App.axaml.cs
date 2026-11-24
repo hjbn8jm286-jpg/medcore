@@ -11,6 +11,7 @@ public partial class App : Application
     public static IReadOnlyList<Core.Models.Question> Bank { get; private set; } = Array.Empty<Core.Models.Question>();
     public static KnowledgeGraph Graph { get; private set; } = new();
     public static TextbookEvidenceIndex Evidence { get; private set; } = null!;
+    public static AccountService Account { get; private set; } = null!;
 
     public override void Initialize() => AvaloniaXamlLoader.Load(this);
 
@@ -19,6 +20,7 @@ public partial class App : Application
         var dataDir = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MedCore");
         Store = new BankStore(dataDir);
+        Account = new AccountService(dataDir);
 
         var bankPath = Path.Combine(AppContext.BaseDirectory, "Assets", "bank.json");
         Bank = Store.LoadBundledBank(bankPath);
