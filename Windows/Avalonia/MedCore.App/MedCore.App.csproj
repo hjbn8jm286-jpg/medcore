@@ -7,6 +7,13 @@
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+    <ApplicationIcon>Assets\medcore.ico</ApplicationIcon>
+    <AssemblyName>MedCore</AssemblyName>
+    <RootNamespace>MedCore.App</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>MedCore</Product>
+    <AssemblyTitle>MedCore</AssemblyTitle>
+    <Company>MedCore</Company>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Avalonia" Version="11.3.23" />
@@ -16,6 +23,8 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="../MedCore.Core/MedCore.Core.csproj" />
+    <!-- 窗口图标必须作为 AvaloniaResource 嵌入，否则 Icon="/Assets/medcore.ico" 解析失败并抛 FileNotFoundException -->
+    <AvaloniaResource Include="Assets\medcore.ico" />
     <None Update="Assets\**\*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
   </ItemGroup>
 </Project>

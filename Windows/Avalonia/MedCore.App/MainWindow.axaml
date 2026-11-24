@@ -1,7 +1,7 @@
 <Window xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         x:Class="MedCore.App.MainWindow"
-        Title="MedCore" Width="1180" Height="760"
+        Title="MedCore" Icon="/Assets/medcore.ico" Width="1180" Height="760"
         MinWidth="900" MinHeight="600">
   <Window.KeyBindings>
     <KeyBinding Gesture="Ctrl+1" Command="{Binding Nav1}"/>
