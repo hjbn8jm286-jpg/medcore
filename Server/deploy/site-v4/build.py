@@ -812,6 +812,69 @@ def build_journal_index(lang):
 <section><div class="wrap"><div class="grid g3">{items}</div></div></section>"""
     return write(lang, "/journal/index.html", L_("产品动态","Journal"), L_("MedCore 产品动态","MedCore journal"), body, "journal")
 
+
+ARTICLES = {
+ "release-20261124": {
+   "date": "2026-11-24",
+   "zh": ("Windows 客户端首发", [
+     ("Windows 版上线了", "Windows 原生客户端 1.0.0 发布。它不是网页封装，而是用 Avalonia 与 .NET 写成的桌面程序，采用自包含发布，安装后不需要另外装运行时。"),
+     ("功能对齐", "题库练习支持八种题型，教材阅读按纸书页码分页，知识点、组卷模考、教材依据、智能去重、学习统计、账号与云端同步都已具备。AI 辅助的七项能力也在这一版中。"),
+     ("已知限制", "安装包目前没有代码签名，首次运行时 Windows 可能提示未知发布者，选择「更多信息 → 仍要运行」即可。Apple 登录与 Google 登录在 Windows 版中没有提供。"),
+     ("怎么装", "下载解压后双击「安装 MedCore.exe」，程序会装到本地应用目录并创建桌面快捷方式，然后自动启动。卸载时删除该目录即可。"),
+   ]),
+   "en": ("Windows client ships", [
+     ("Windows is here", "The native Windows client 1.0.0 is out. It is not a web wrapper: it is a desktop program built with Avalonia and .NET, published self-contained so no runtime install is needed."),
+     ("Feature parity", "Eight question types, page-accurate textbook reading, knowledge points, paper generation, textbook references, deduplication, analytics, account and cloud sync. All seven AI capabilities are included."),
+     ("Known limits", "The build is not code-signed yet, so Windows may warn about an unknown publisher on first run. Apple and Google sign-in are not offered on Windows."),
+     ("Installing", "Unzip and run the installer. It installs into your local app folder, creates a desktop shortcut and launches. Delete that folder to uninstall."),
+   ]),
+ },
+ "engineering-20261124": {
+   "date": "2026-11-24",
+   "zh": ("教材依据的三种显示口径", [
+     ("问题从哪来", "题目与教材之间不是天然连着的。一道题问的是教材第 80 页某一段的内容，但题库里只存了题干和选项，没有任何指向原文的信息。"),
+     ("我们补的是什么", "我们维护了一份链接数据，每条把一个题目关联到教材的具体页码、所在标题与锚点原文，并记录段落哈希用于校验。这份数据经过人工审核，不是自动抓取。"),
+     ("为什么有三种状态", "审核进度不统一。有的题已经逐条核对过，显示「第 N 页」；有的只是推断出页码但还没核对，显示「教材第 N 页（待核实）」；有的完全没有依据，显示「待核实（无教材定位）」。"),
+     ("为什么不干脆都补上", "因为编造页码比没有页码更有害。学生按错误页码翻过去什么都找不到，会浪费更多时间，也会失去对工具的信任。三种口径是诚实的代价。"),
+   ]),
+   "en": ("Three states for textbook references", [
+     ("Where the problem starts", "Questions and textbooks are not naturally connected. A question tests a paragraph on page 80, but the bank only stores the stem and options."),
+     ("What we add", "We maintain link data mapping each question to a specific page, heading and anchor text, with a paragraph hash for verification. It is human-reviewed, not scraped."),
+     ("Why three states", "Review progress differs. Some questions are verified and show a page number; some have an inferred page marked as pending; some have no reference at all. Each state is shown honestly."),
+     ("Why not fill them all in", "Inventing a page is worse than having none. Students turn to the wrong page, waste time and stop trusting the tool. The three states are the honest cost."),
+   ]),
+ },
+ "method-20261123": {
+   "date": "2026-11-23",
+   "zh": ("组卷时为什么要按知识点轮转", [
+     ("按题号抽会怎样", "如果从题库里按顺序随机抽 50 道题，很可能集中在少数几个考点上。因为题库本身分布不均，某些章节题目多，某些章节题目少。"),
+     ("轮转的做法", "组卷时先按知识点分组，再在组之间轮流抽取，直到题量满足。这样有限的题目数量能覆盖更多考点，而不是把 50 道题堆在三个章节里。"),
+     ("代价是什么", "代价是无法保证某个重点章节的题量占比。如果考试中某章占 30%，轮转法给出的比例可能偏低。"),
+     ("怎么取舍", "当前版本选择覆盖面优先，因为复习阶段的主要风险是盲区，不是某个考点练得不够。如果目标是模拟真实考试的配比，可以手动调整章节再组卷。"),
+   ]),
+   "en": ("Why papers rotate across knowledge points", [
+     ("What sequential drawing does", "If you randomly draw 50 questions in order, they often cluster in a few topics, because the bank itself is unevenly distributed."),
+     ("How rotation works", "Questions are grouped by knowledge point first, then drawn round-robin across groups until the count is filled, so limited questions cover more topics."),
+     ("The cost", "Rotation cannot guarantee a topic's share. If a chapter carries 30% of the exam, rotation may under-weight it."),
+     ("The trade-off", "This version prioritises coverage, because blind spots are the bigger risk during revision. If you need an exam-like distribution, filter by chapter before generating."),
+   ]),
+ },
+}
+
+def build_journal_article(lang, slug):
+    art = ARTICLES[slug]
+    title, sections = art[lang]
+    L_ = lambda zh, en: L(lang, zh, en)
+    paras = "".join("<h2>" + esc(h) + "</h2><p>" + esc(t) + "</p>" for h, t in sections)
+    body = f"""<div class="page-head"><div class="wrap" style="max-width:760px">
+<div class="eyebrow">{esc(art['date'])}</div>
+<h1>{esc(title)}</h1></div></div>
+<section><div class="wrap" style="max-width:760px">
+<article class="docs-body">{paras}</article>
+<div class="docs-nav"><a href="{esc(p('/journal/index.html', lang))}">← {L_('返回动态','Back to journal')}</a></div>
+</div></section>"""
+    return write(lang, f"/journal/{slug}.html", title, title, body, "journal")
+
 def build_support(lang):
     L_ = lambda zh, en: L(lang, zh, en)
     faq = [
@@ -902,6 +965,7 @@ if __name__ == "__main__":
         built.append(build_download(lang))
         built.append(build_releases(lang))
         built.append(build_journal_index(lang))
+        for slug in ARTICLES: built.append(build_journal_article(lang, slug))
         built.append(build_docs_index(lang))
         for i in range(len(DOCS)): built.append(build_doc_page(lang, i))
         built.append(build_support(lang))
