@@ -28,6 +28,25 @@
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">KnowledgeLink</div><h1>Knowledge-point linking</h1><p class="lead">Many-to-many links between questions and knowledge points.</p></div></div>
 <section><div class="wrap" style="max-width:860px">
 <h2>Positioning</h2><p>Many-to-many links between questions and knowledge points.</p>
+<h2>Architecture</h2>
+<div class="diagram">
+<svg viewBox="0 0 720 300" role="img" aria-label="KnowledgeLink 架构">
+<rect x="20" y="30" width="150" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="62" text-anchor="middle" font-size="14" fill="currentColor">题目 Question</text>
+<rect x="20" y="180" width="150" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="212" text-anchor="middle" font-size="14" fill="currentColor">知识点 Point</text>
+<rect x="270" y="100" width="170" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="355" y="128" text-anchor="middle" font-size="14" fill="currentColor">关联表</text>
+<text x="355" y="148" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">question × point</text>
+<rect x="530" y="70" width="160" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="610" y="102" text-anchor="middle" font-size="14" fill="currentColor">按题量排序</text>
+<rect x="530" y="160" width="160" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="610" y="192" text-anchor="middle" font-size="14" fill="currentColor">专项练习入口</text>
+<path d="M170 57 L270 120" stroke="currentColor" fill="none"/>
+<path d="M170 207 L270 148" stroke="currentColor" fill="none"/>
+<path d="M440 120 L530 97" stroke="currentColor" fill="none"/>
+<path d="M440 148 L530 182" stroke="currentColor" fill="none"/>
+</svg></div>
 <h2>How it works</h2><ul class="feature-list"><li>Stable IDs from textbook + chapter + name</li><li>Links persisted in the local database</li><li>Aggregated question counts per point</li></ul>
 <h2>Verified capabilities</h2><ul class="feature-list"><li>Many-to-many linking</li><li>Ranking by linked volume</li><li>Knowledge search</li></ul>
 <h2>Current limitations</h2><ul class="feature-list"><li>Typed relations between points</li></ul>

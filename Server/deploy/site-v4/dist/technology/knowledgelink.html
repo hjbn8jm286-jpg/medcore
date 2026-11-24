@@ -28,6 +28,25 @@
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">KnowledgeLink</div><h1>知识点关联引擎</h1><p class="lead">在练目与知识点之间建立多对多关联，让「练什么」和「考什么」对上。</p></div></div>
 <section><div class="wrap" style="max-width:860px">
 <h2>技术定位</h2><p>在练目与知识点之间建立多对多关联，让「练什么」和「考什么」对上。</p>
+<h2>架构示意</h2>
+<div class="diagram">
+<svg viewBox="0 0 720 300" role="img" aria-label="KnowledgeLink 架构">
+<rect x="20" y="30" width="150" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="62" text-anchor="middle" font-size="14" fill="currentColor">题目 Question</text>
+<rect x="20" y="180" width="150" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="212" text-anchor="middle" font-size="14" fill="currentColor">知识点 Point</text>
+<rect x="270" y="100" width="170" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="355" y="128" text-anchor="middle" font-size="14" fill="currentColor">关联表</text>
+<text x="355" y="148" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">question × point</text>
+<rect x="530" y="70" width="160" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="610" y="102" text-anchor="middle" font-size="14" fill="currentColor">按题量排序</text>
+<rect x="530" y="160" width="160" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="610" y="192" text-anchor="middle" font-size="14" fill="currentColor">专项练习入口</text>
+<path d="M170 57 L270 120" stroke="currentColor" fill="none"/>
+<path d="M170 207 L270 148" stroke="currentColor" fill="none"/>
+<path d="M440 120 L530 97" stroke="currentColor" fill="none"/>
+<path d="M440 148 L530 182" stroke="currentColor" fill="none"/>
+</svg></div>
 <h2>工作原理</h2><ul class="feature-list"><li>知识点以「教材 + 章节 + 知识点名」生成稳定标识</li><li>练目与知识点关联持久化在本机数据库</li><li>按知识点聚合统计练量</li></ul>
 <h2>已验证能力</h2><ul class="feature-list"><li>知识点与练目多对多关联</li><li>按关联练量排序</li><li>知识点搜索</li></ul>
 <h2>当前限制</h2><ul class="feature-list"><li>知识点间关系类型（前置、鉴别等）</li></ul>

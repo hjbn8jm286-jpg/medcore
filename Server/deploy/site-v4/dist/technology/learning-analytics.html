@@ -28,6 +28,24 @@
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">Learning Analytics</div><h1>学习分析</h1><p class="lead">把作答记录变成可读的薄弱点清单。</p></div></div>
 <section><div class="wrap" style="max-width:860px">
 <h2>技术定位</h2><p>把作答记录变成可读的薄弱点清单。</p>
+<h2>架构示意</h2>
+<div class="diagram">
+<svg viewBox="0 0 720 300" role="img" aria-label="Learning Analytics 架构">
+<rect x="20" y="110" width="150" height="70" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="140" text-anchor="middle" font-size="13" fill="currentColor">作答记录</text>
+<text x="95" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">对错 / 耗时 / 章节</text>
+<rect x="240" y="110" width="170" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="325" y="140" text-anchor="middle" font-size="13" fill="currentColor">按章节聚合</text>
+<text x="325" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">正确率升序</text>
+<rect x="480" y="40" width="210" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="585" y="76" text-anchor="middle" font-size="13" fill="currentColor">薄弱章节列表</text>
+<rect x="480" y="190" width="210" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="585" y="218" text-anchor="middle" font-size="13" fill="currentColor">错题与收藏统计</text>
+<text x="585" y="236" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">两套独立记录</text>
+<path d="M170 145 L240 145" stroke="currentColor" fill="none"/>
+<path d="M410 130 L480 80" stroke="currentColor" fill="none"/>
+<path d="M410 160 L480 210" stroke="currentColor" fill="none"/>
+</svg></div>
 <h2>工作原理</h2><ul class="feature-list"><li>统计每次作答的正确与否与耗时</li><li>按章节聚合正确率并升序排列</li><li>错练、收藏、掌握状态分开记录</li></ul>
 <h2>已验证能力</h2><ul class="feature-list"><li>章节正确率排序</li><li>错练与收藏独立统计</li></ul>
 <h2>当前限制</h2><ul class="feature-list"><li>尚未提供跨教材的长期趋势图</li></ul>

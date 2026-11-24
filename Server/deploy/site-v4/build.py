@@ -400,6 +400,100 @@ def build_experience(lang):
 </div></section>"""
     return write(lang, "/experience.html", L_("功能巡检", "Product Tour"), L_("MedCore 功能说明", "MedCore feature tour"), body, "product")
 
+
+DIAGRAMS = {
+ "knowledgelink": """
+<svg viewBox="0 0 720 300" role="img" aria-label="KnowledgeLink 架构">
+<rect x="20" y="30" width="150" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="62" text-anchor="middle" font-size="14" fill="currentColor">题目 Question</text>
+<rect x="20" y="180" width="150" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="212" text-anchor="middle" font-size="14" fill="currentColor">知识点 Point</text>
+<rect x="270" y="100" width="170" height="64" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="355" y="128" text-anchor="middle" font-size="14" fill="currentColor">关联表</text>
+<text x="355" y="148" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">question × point</text>
+<rect x="530" y="70" width="160" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="610" y="102" text-anchor="middle" font-size="14" fill="currentColor">按题量排序</text>
+<rect x="530" y="160" width="160" height="54" rx="8" fill="none" stroke="currentColor"/>
+<text x="610" y="192" text-anchor="middle" font-size="14" fill="currentColor">专项练习入口</text>
+<path d="M170 57 L270 120" stroke="currentColor" fill="none"/>
+<path d="M170 207 L270 148" stroke="currentColor" fill="none"/>
+<path d="M440 120 L530 97" stroke="currentColor" fill="none"/>
+<path d="M440 148 L530 182" stroke="currentColor" fill="none"/>
+</svg>""",
+ "smartdedup": """
+<svg viewBox="0 0 720 300" role="img" aria-label="SmartDedup 架构">
+<rect x="20" y="110" width="130" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="85" y="145" text-anchor="middle" font-size="13" fill="currentColor">题库条目</text>
+<rect x="220" y="30" width="200" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="320" y="56" text-anchor="middle" font-size="13" fill="currentColor">一级：内容哈希</text>
+<text x="320" y="76" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">题型+题干+排序选项 → SHA-256</text>
+<rect x="220" y="180" width="200" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="320" y="206" text-anchor="middle" font-size="13" fill="currentColor">二级：相似度</text>
+<text x="320" y="226" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">归一化 + Levenshtein</text>
+<rect x="500" y="30" width="190" height="66" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="595" y="70" text-anchor="middle" font-size="14" fill="currentColor">判为重复</text>
+<rect x="500" y="180" width="190" height="66" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="595" y="210" text-anchor="middle" font-size="14" fill="currentColor">疑似重复</text>
+<text x="595" y="230" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">仅作线索，不自动删除</text>
+<path d="M150 130 L220 63" stroke="currentColor" fill="none"/>
+<path d="M150 150 L220 213" stroke="currentColor" fill="none"/>
+<path d="M420 63 L500 63" stroke="currentColor" fill="none"/>
+<path d="M420 213 L500 213" stroke="currentColor" fill="none"/>
+</svg>""",
+ "intellilevel": """
+<svg viewBox="0 0 720 300" role="img" aria-label="IntelliLevel 架构">
+<rect x="20" y="110" width="150" height="70" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="140" text-anchor="middle" font-size="13" fill="currentColor">题目元数据</text>
+<text x="95" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">题型/选项数/长度</text>
+<rect x="240" y="110" width="170" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="325" y="140" text-anchor="middle" font-size="13" fill="currentColor">初始等级</text>
+<text x="325" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">L1 – L5</text>
+<rect x="470" y="40" width="200" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="570" y="76" text-anchor="middle" font-size="13" fill="currentColor">question_level 表</text>
+<rect x="470" y="190" width="200" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="570" y="218" text-anchor="middle" font-size="13" fill="currentColor">组卷按区间抽取</text>
+<text x="570" y="236" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">可与人工覆盖共存</text>
+<path d="M170 145 L240 145" stroke="currentColor" fill="none"/>
+<path d="M410 130 L470 80" stroke="currentColor" fill="none"/>
+<path d="M410 160 L470 210" stroke="currentColor" fill="none"/>
+</svg>""",
+ "textbook-reference": """
+<svg viewBox="0 0 720 300" role="img" aria-label="Textbook Reference 架构">
+<rect x="20" y="110" width="150" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="148" text-anchor="middle" font-size="13" fill="currentColor">题目</text>
+<rect x="230" y="30" width="230" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="345" y="56" text-anchor="middle" font-size="13" fill="currentColor">人工审核链接数据</text>
+<text x="345" y="76" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">页码 · 标题 · 锚点 · 段落哈希</text>
+<rect x="230" y="180" width="230" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="345" y="206" text-anchor="middle" font-size="13" fill="currentColor">教材分页解析</text>
+<text x="345" y="226" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">按「第 N 页」标记切分</text>
+<rect x="520" y="105" width="170" height="76" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="605" y="133" text-anchor="middle" font-size="13" fill="currentColor">三种显示口径</text>
+<text x="605" y="153" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">已核实 / 待核实 / 无</text>
+<path d="M170 133 L230 70" stroke="currentColor" fill="none"/>
+<path d="M170 155 L230 213" stroke="currentColor" fill="none"/>
+<path d="M460 63 L520 125" stroke="currentColor" fill="none"/>
+<path d="M460 213 L520 160" stroke="currentColor" fill="none"/>
+</svg>""",
+ "learning-analytics": """
+<svg viewBox="0 0 720 300" role="img" aria-label="Learning Analytics 架构">
+<rect x="20" y="110" width="150" height="70" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="140" text-anchor="middle" font-size="13" fill="currentColor">作答记录</text>
+<text x="95" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">对错 / 耗时 / 章节</text>
+<rect x="240" y="110" width="170" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="325" y="140" text-anchor="middle" font-size="13" fill="currentColor">按章节聚合</text>
+<text x="325" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">正确率升序</text>
+<rect x="480" y="40" width="210" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="585" y="76" text-anchor="middle" font-size="13" fill="currentColor">薄弱章节列表</text>
+<rect x="480" y="190" width="210" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="585" y="218" text-anchor="middle" font-size="13" fill="currentColor">错题与收藏统计</text>
+<text x="585" y="236" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">两套独立记录</text>
+<path d="M170 145 L240 145" stroke="currentColor" fill="none"/>
+<path d="M410 130 L480 80" stroke="currentColor" fill="none"/>
+<path d="M410 160 L480 210" stroke="currentColor" fill="none"/>
+</svg>""",
+}
+
 TECH = [
  ("knowledgelink","KnowledgeLink", "知识点关联引擎","Knowledge-point linking",
   "在练目与知识点之间建立多对多关联，让「练什么」和「考什么」对上。","Many-to-many links between questions and knowledge points.",
@@ -448,6 +542,8 @@ def build_tech_page(lang, item):
     body = page_head(lang, name, L_(zh,en), L_(desc,desc_en)) + f"""
 <section><div class="wrap" style="max-width:860px">
 <h2>{L_('技术定位','Positioning')}</h2><p>{esc(L_(desc,desc_en))}</p>
+<h2>{L_('架构示意','Architecture')}</h2>
+<div class="diagram">{DIAGRAMS.get(slug,'')}</div>
 <h2>{L_('工作原理','How it works')}</h2><ul class="feature-list">{howl}</ul>
 <h2>{L_('已验证能力','Verified capabilities')}</h2><ul class="feature-list">{didl}</ul>
 <h2>{L_('当前限制','Current limitations')}</h2><ul class="feature-list">{liml}</ul>

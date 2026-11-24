@@ -28,6 +28,25 @@
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">Textbook Reference</div><h1>教材依据定位</h1><p class="lead">把练目连回教材原文的具体页与段落。</p></div></div>
 <section><div class="wrap" style="max-width:860px">
 <h2>技术定位</h2><p>把练目连回教材原文的具体页与段落。</p>
+<h2>架构示意</h2>
+<div class="diagram">
+<svg viewBox="0 0 720 300" role="img" aria-label="Textbook Reference 架构">
+<rect x="20" y="110" width="150" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="148" text-anchor="middle" font-size="13" fill="currentColor">题目</text>
+<rect x="230" y="30" width="230" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="345" y="56" text-anchor="middle" font-size="13" fill="currentColor">人工审核链接数据</text>
+<text x="345" y="76" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">页码 · 标题 · 锚点 · 段落哈希</text>
+<rect x="230" y="180" width="230" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="345" y="206" text-anchor="middle" font-size="13" fill="currentColor">教材分页解析</text>
+<text x="345" y="226" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">按「第 N 页」标记切分</text>
+<rect x="520" y="105" width="170" height="76" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="605" y="133" text-anchor="middle" font-size="13" fill="currentColor">三种显示口径</text>
+<text x="605" y="153" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">已核实 / 待核实 / 无</text>
+<path d="M170 133 L230 70" stroke="currentColor" fill="none"/>
+<path d="M170 155 L230 213" stroke="currentColor" fill="none"/>
+<path d="M460 63 L520 125" stroke="currentColor" fill="none"/>
+<path d="M460 213 L520 160" stroke="currentColor" fill="none"/>
+</svg></div>
 <h2>工作原理</h2><ul class="feature-list"><li>教材原文以「第 N 页」分页解析</li><li>练目到页码的映射来自人工审核的链接数据</li><li>每条链接含页码、标练、锚点原文与段落哈希</li></ul>
 <h2>已验证能力</h2><ul class="feature-list"><li>三种显示口径：已核实、推断待核实、无定位</li><li>不编造页码</li></ul>
 <h2>当前限制</h2><ul class="feature-list"><li>覆盖范围与练库不完全重合</li></ul>

@@ -28,6 +28,24 @@
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">IntelliLevel</div><h1>练目难度分级</h1><p class="lead">给每道练一个 L1–L5 等级，用于组卷时按难度区间抽取。</p></div></div>
 <section><div class="wrap" style="max-width:860px">
 <h2>技术定位</h2><p>给每道练一个 L1–L5 等级，用于组卷时按难度区间抽取。</p>
+<h2>架构示意</h2>
+<div class="diagram">
+<svg viewBox="0 0 720 300" role="img" aria-label="IntelliLevel 架构">
+<rect x="20" y="110" width="150" height="70" rx="8" fill="none" stroke="currentColor"/>
+<text x="95" y="140" text-anchor="middle" font-size="13" fill="currentColor">题目元数据</text>
+<text x="95" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">题型/选项数/长度</text>
+<rect x="240" y="110" width="170" height="70" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="325" y="140" text-anchor="middle" font-size="13" fill="currentColor">初始等级</text>
+<text x="325" y="160" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">L1 – L5</text>
+<rect x="470" y="40" width="200" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="570" y="76" text-anchor="middle" font-size="13" fill="currentColor">question_level 表</text>
+<rect x="470" y="190" width="200" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="570" y="218" text-anchor="middle" font-size="13" fill="currentColor">组卷按区间抽取</text>
+<text x="570" y="236" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">可与人工覆盖共存</text>
+<path d="M170 145 L240 145" stroke="currentColor" fill="none"/>
+<path d="M410 130 L470 80" stroke="currentColor" fill="none"/>
+<path d="M410 160 L470 210" stroke="currentColor" fill="none"/>
+</svg></div>
 <h2>工作原理</h2><ul class="feature-list"><li>依据练型、选项数量与练干长度给出初始等级</li><li>写入本机 question_level 表</li><li>人工可覆盖为 manual 来源</li></ul>
 <h2>已验证能力</h2><ul class="feature-list"><li>五级难度分级</li><li>组卷按难度区间抽取</li><li>难度随练目同步</li></ul>
 <h2>当前限制</h2><ul class="feature-list"><li>难度未根据实际作答数据自适应</li></ul>

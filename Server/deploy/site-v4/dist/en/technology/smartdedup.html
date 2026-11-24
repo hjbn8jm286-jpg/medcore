@@ -28,6 +28,27 @@
 <main id="main"><div class="page-head"><div class="wrap"><div class="eyebrow">SmartDedup</div><h1>Duplicate detection</h1><p class="lead">Avoid duplicates in the bank and on import.</p></div></div>
 <section><div class="wrap" style="max-width:860px">
 <h2>Positioning</h2><p>Avoid duplicates in the bank and on import.</p>
+<h2>Architecture</h2>
+<div class="diagram">
+<svg viewBox="0 0 720 300" role="img" aria-label="SmartDedup 架构">
+<rect x="20" y="110" width="130" height="60" rx="8" fill="none" stroke="currentColor"/>
+<text x="85" y="145" text-anchor="middle" font-size="13" fill="currentColor">题库条目</text>
+<rect x="220" y="30" width="200" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="320" y="56" text-anchor="middle" font-size="13" fill="currentColor">一级：内容哈希</text>
+<text x="320" y="76" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">题型+题干+排序选项 → SHA-256</text>
+<rect x="220" y="180" width="200" height="66" rx="8" fill="none" stroke="currentColor"/>
+<text x="320" y="206" text-anchor="middle" font-size="13" fill="currentColor">二级：相似度</text>
+<text x="320" y="226" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">归一化 + Levenshtein</text>
+<rect x="500" y="30" width="190" height="66" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="595" y="70" text-anchor="middle" font-size="14" fill="currentColor">判为重复</text>
+<rect x="500" y="180" width="190" height="66" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="595" y="210" text-anchor="middle" font-size="14" fill="currentColor">疑似重复</text>
+<text x="595" y="230" text-anchor="middle" font-size="11" fill="currentColor" opacity=".65">仅作线索，不自动删除</text>
+<path d="M150 130 L220 63" stroke="currentColor" fill="none"/>
+<path d="M150 150 L220 213" stroke="currentColor" fill="none"/>
+<path d="M420 63 L500 63" stroke="currentColor" fill="none"/>
+<path d="M420 213 L500 213" stroke="currentColor" fill="none"/>
+</svg></div>
 <h2>How it works</h2><ul class="feature-list"><li>Level 1: SHA-256 over type, normalised stem and sorted options</li><li>Level 2: Levenshtein distance after normalisation</li><li>Scan results are leads only; nothing is deleted automatically</li></ul>
 <h2>Verified capabilities</h2><ul class="feature-list"><li>Exact-match hashing</li><li>Tunable near-match threshold, default 86%</li></ul>
 <h2>Current limitations</h2><ul class="feature-list"><li>Heavy paraphrases with different structure</li></ul>

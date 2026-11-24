@@ -536,3 +536,5 @@ p { line-height: 1.75; }
 @media (max-width: 600px) {
   .featuregrid { grid-template-columns: 1fr; }
 }
+.diagram svg text { font-family: var(--font-sans); }
+.diagram { color: var(--fg-2); }
