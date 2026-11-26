@@ -1,5 +1,28 @@
 [
   {
+    "version": "1.0.2",
+    "build": 229,
+    "published": "2026-11-26",
+    "architectures": "Apple 芯片和 Intel 处理器",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "dcf848159ccf04eef9215b1badcd43aca810260c364b1f3d4541af851fed72a4",
+    "bytes": 36434960,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.2-229.zip",
+    "notes": "当前 Mac 正式版：通用版（Apple 芯片与 Intel 同一安装包），已通过 Apple 公证，支持自动检查更新。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 215,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "647004c670f6c06c0d23616e59daba7ea467d984380d183a6fa94d88c56a2076",
+    "bytes": 24802277,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
     "version": "1.0.0",
     "build": 211,
     "published": "2026-11-23",

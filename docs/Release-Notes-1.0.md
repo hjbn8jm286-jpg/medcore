@@ -1,6 +1,10 @@
 # MedCore 1.0 发布说明
 
-发布日期：待定（待公证与部署）· 构建 `1.0.0 (200)`
+当前已发布的 Mac 正式版为 **1.0.2（构建 229）**，发布于 2026-11-26（上海时区）。安装包：[MedCore-1.0.2-229.zip](https://getmedcore.com/downloads/MedCore-1.0.2-229.zip)，更新源：[appcast.xml](https://getmedcore.com/releases/macos/appcast.xml)。登记细节与仍无法对齐的部分见 [Shipping-Mac-1.0.2-229.md](Shipping-Mac-1.0.2-229.md)。
+
+下文为 1.0.0（构建 200）首次正式版的功能说明，不是 229 的完整变更清单。
+
+发布日期：2026-11-23 · 构建 `1.0.0 (200)`
 
 ## 用户可见变化
 
