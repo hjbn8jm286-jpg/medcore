@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "systemic-arteries",
+      "language": "en",
+      "title": "Major Systemic Arteries",
+      "attribution": "OpenStax Anatomy and Physiology, Fig. 20.24; CC BY 3.0. Original labels; A4 layout. https://commons.wikimedia.org/wiki/File:2120_Major_Systemic_Artery.jpg",
+      "file": "arteries-en.pdf",
+      "sha256": "d53e269ac07d524de11a4a4cb0417caebf3a889fefd7f28aab0779ea958a91b9"
+    },
+    {
+      "id": "systemic-veins",
+      "language": "en",
+      "title": "Major Systemic Veins",
+      "attribution": "User-provided reference. Original publication unconfirmed; local study resource only. A4 layout; original brachiocephalic wording retained with editorial correction.",
+      "file": "veins-en.pdf",
+      "sha256": "63050e7d2c4013abda510607213a4ebe8ad97ff886ed9e7ccc4eeced716bd8f3"
+    },
+    {
+      "id": "systemic-arteries",
+      "language": "zh-Hans",
+      "title": "全身主要动脉分布图",
+      "attribution": "OpenStax《解剖学与生理学》图 20.24，CC BY 3.0；原图引线保留，简体中文标注。https://commons.wikimedia.org/wiki/File:2120_Major_Systemic_Artery.jpg",
+      "file": "arteries-zh.pdf",
+      "sha256": "f3f6ac23d348b3c5e915cd83a759e9b234f32926bb7452933e673fe3fa3376d4"
+    },
+    {
+      "id": "systemic-veins",
+      "language": "zh-Hans",
+      "title": "全身主要静脉分布图",
+      "attribution": "用户提供参考图，原出版来源未确认，仅本机学习资料。原引线保留；中文版勘正头臂静脉。",
+      "file": "veins-zh.pdf",
+      "sha256": "e360e221e8bd0df233bf7c872bdbf426fed03f4be87f3e6d778f24393b7b7a4a"
+    }
+  ]
+}

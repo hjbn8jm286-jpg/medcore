@@ -1,0 +1,444 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:22",
+    "effectiveContentHash": "40154a5d01d060a7941beebc30af12b22ab5684413052f65dd10dae46afbaf7f",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺动脉运来静脉血，在肺泡进行气体交换；支气管动脉是营养性血管。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 22,
+    "medicallyReviewed": true,
+    "options": [
+      "肋间动脉",
+      "支气管动脉作为唯一功能性血管",
+      "肺动脉和肺静脉"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺的血液供应中，完成气体交换的功能性血管是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺 · AN-0575 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:23",
+    "effectiveContentHash": "e36802543bb5ed8bfe855c6f7d125b44cf5ccb06a346812e35da37cf8df53d12",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "主动脉弓自右前向左后跨越左主支气管上方；与之相对，奇静脉弓则从后向前勾绕右主支气管（右肺根）上方注入上腔静脉。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 23,
+    "medicallyReviewed": true,
+    "options": [
+      "主动脉弓",
+      "奇静脉弓",
+      "下腔静脉",
+      "右肺动脉本干"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "从前方越过左主支气管上方的重要血管是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-1684 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:27",
+    "effectiveContentHash": "ef1cf8ecacc4a824837b0fb5fe07dc83293b020d60f54b5d13434618b26b7e1e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺尖与胸膜顶突入颈根，穿刺时需注意。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 27,
+    "medicallyReviewed": true,
+    "options": [
+      "高出锁骨内侧份和第一肋以上达颈根部",
+      "只停留在胸廓上口平面以下",
+      "不超过第2肋间隙下缘"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺尖向上突入的范围通常是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺 · AN-0576 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:32",
+    "effectiveContentHash": "cfd2aede40d13fd46bd6733c38315fcf35546bb4f5f582a50fdc7261e6cbd095",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "声门裂位于两侧声襞及杓状软骨底部之间，是喉腔最窄处。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 32,
+    "medicallyReviewed": true,
+    "options": [
+      "喉室作为更窄处",
+      "喉口",
+      "前庭裂",
+      "声门裂"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉腔最狭窄的部位通常是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-0559 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:34",
+    "effectiveContentHash": "39a487e63c4b5a5f2d66d39671779bf7b3b074c8c5fa78a700401c0c392d2c17",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "左喉返神经绕主动脉弓下缘、动脉韧带后方上行，在胸内行程较长；右侧则绕右锁骨下动脉。左侧更易被胸内病变牵拉或压迫。",
+    "kind": "单选",
+    "knowledge": "胸膜与纵隔",
+    "localID": 34,
+    "medicallyReviewed": true,
+    "options": [
+      "右锁骨下动脉",
+      "主动脉弓（动脉韧带附近）",
+      "肝门静脉",
+      "甲状颈干"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "左喉返神经钩绕哪一结构后上行，故主动脉弓动脉瘤或左纵隔淋巴结肿大时可出现声音嘶哑？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 胸膜与纵隔 · AN-1692 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:35",
+    "effectiveContentHash": "587cf7d3897231f2534b5df51f3b2d8a907bd8731f5146a04e1c62b8edd3a6b4",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "肺下界较胸膜下界约高两个肋，是穿刺定位的基础。",
+    "kind": "单选",
+    "knowledge": "胸膜与纵隔",
+    "localID": 35,
+    "medicallyReviewed": true,
+    "options": [
+      "第6、7、8肋",
+      "第8、10、11肋",
+      "第10、11、12肋一律",
+      "第4、5、6肋"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "胸膜下界在锁骨中线、腋中线和肩胛线通常分别平？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 胸膜与纵隔 · AN-0586 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:36",
+    "effectiveContentHash": "633a3654f2f8f5d0127a3ef0d70b975ba2c93eaf8573be918e5f3a7f3c80d84e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "奇静脉弓从后向前越过右肺根上方注入上腔静脉，是右肺门上方的重要毗邻，也是影像学上识别右肺门上界的标志。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 36,
+    "medicallyReviewed": true,
+    "options": [
+      "奇静脉",
+      "胸廓内静脉",
+      "胃左静脉",
+      "下腔静脉本干"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "在右肺门上方自后向前勾绕、再注入上腔静脉的结构是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺 · AN-1688 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:37",
+    "effectiveContentHash": "0155adf537b097d12e34d62e0385f11dec5bac9198c82cc32753dc5b15a8f2ec",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "右肺中叶分为外侧段和内侧段；上舌段、下舌段属于左肺上叶，尖段和后段则属于右肺上叶。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 37,
+    "medicallyReviewed": true,
+    "options": [
+      "尖段和后段",
+      "外侧段和内侧段",
+      "上舌段和下舌段",
+      "下叶上段和后底段"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "按支气管肺段的常见划分，右肺中叶包含的肺段是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺 · AN-1690 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:40",
+    "effectiveContentHash": "28ca7e874c72b2a16c3b60528d15732b4654170ce587384289c0f2ccde51179e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "膈面凹，右肺下方邻肝，左肺下方邻肝、胃和脾等。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 40,
+    "medicallyReviewed": true,
+    "options": [
+      "前列腺",
+      "硬腭",
+      "甲状腺",
+      "膈"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺的下面（膈面）与哪一结构相邻？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺 · AN-0577 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:41",
+    "effectiveContentHash": "f53ecba9f097b70dfd0a1d9a558469519461ef46db9d820b39e3889c9833c37d",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "蝶窦位于蝶骨体内，其上壁邻垂体窝，后上尚邻近视交叉，经鼻蝶窦入路手术须严防损伤这些结构。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 41,
+    "medicallyReviewed": true,
+    "options": [
+      "腮腺",
+      "垂体和视交叉",
+      "胆囊",
+      "阑尾"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "经鼻腔开放蝶窦时，最需警惕其后上壁毗邻的结构是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-1678 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:45",
+    "effectiveContentHash": "f90e230c0925fa879fa9be166e24b6d1d12559ef6ef53ae64319e058616afbc0",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "弹性圆锥自环状软骨上缘向上内，其游离上缘增厚形成声韧带，构成声带的基础；方形膜的下缘则形成前庭韧带。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 45,
+    "medicallyReviewed": true,
+    "options": [
+      "方形膜",
+      "弹性圆锥",
+      "甲状舌骨膜",
+      "喉口周围黏膜的全部增厚"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "声韧带由哪一弹性纤维膜的上缘游离增厚而成？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-1683 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:46",
+    "effectiveContentHash": "5dd0bf5392570fdd7386db763a8b219e357af136e7f8bae341ac94dbc6053c82",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "右主支气管发出上叶支气管后的一段称中间支气管，再分为右肺中叶支气管和下叶支气管。左主支气管不形成相应的中间段。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 46,
+    "medicallyReviewed": true,
+    "options": [
+      "左主支气管",
+      "中间支气管",
+      "肺段支气管",
+      "气管权"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "右主支气管分出右肺上叶支气管后，继续下行再分为中叶、下叶支气管的那一段通常称为？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-1907 · 经典考点改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:47",
+    "effectiveContentHash": "c3684279836980a38c01831e05ac2d08ef1911bd9efff0baf39002a197973f5c",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "右主支气管在进入肺门前后即分出上叶支气管，该支位于右肺动脉上方，称为动脉上支气管，是左右主支气管分支不对称的重要标志。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 47,
+    "medicallyReviewed": true,
+    "options": [
+      "多在肺门附近、右肺动脉上方发出，故又称动脉上支气管",
+      "必须进入左肺门后才发出",
+      "直接起于气管权的左侧壁",
+      "要等下叶基底段开口之后才出现"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "右肺上叶支气管发出部位的特点是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-1685 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:48",
+    "effectiveContentHash": "5ad3793c4bd3b18ccf9c741f7e5649f5cad2d2947d415914b443903d170c59ad",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "环杓后肌起于环状软骨板后面，止于杓状软骨肌突，收缩时使声带外展、声门裂开大，是维持气道通畅的关键呼吸肌。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 48,
+    "medicallyReviewed": true,
+    "options": [
+      "环甲肌",
+      "环杓后肌",
+      "环杓侧肌",
+      "甲杓肌"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉内肌中，唯一能外展声带、开大声门裂的是？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-1680 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:50",
+    "effectiveContentHash": "ca7dcf2f15a3240f4d6a66e0ed33b2d99e9a7269e1c898c2dadab79a1486010d",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "气管隆嵴是气管镜定位左右主支气管的重要标志，偏向左侧。",
+    "kind": "单选",
+    "knowledge": "肺外呼吸道",
+    "localID": 50,
+    "medicallyReviewed": true,
+    "options": [
+      "肺韧带",
+      "气管隆嵴",
+      "会厌",
+      "声带"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "气管权的腔内嵴状隆起称为？",
+    "sourceReference": "卷01.docx / 第三章 呼吸系统 / 肺外呼吸道 · AN-0562 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:220",
+    "effectiveContentHash": "78bf589b8be279ec3ab7ee87a2f5f9c650864846c87779b34cd96ac3e7281258",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "肺",
+    "localID": 220,
+    "medicallyReviewed": true,
+    "options": [
+      "主支气管",
+      "主支气管的分支",
+      "支气管动脉",
+      "支气管静脉",
+      "肺淋巴管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肺门结构不包括( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 31",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:221",
+    "effectiveContentHash": "762b5355c20523cfef4916fb81e77dfac777dfc50975d986374591b697c9988a",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第三章 呼吸系统",
+    "developmentOnly": true,
+    "explanation": "喉前庭是喉口至前庭裂以上的部分；前庭裂和声门裂之间才是喉中间腔。",
+    "kind": "单选",
+    "knowledge": "喉",
+    "localID": 221,
+    "medicallyReviewed": true,
+    "options": [
+      "喉口至前庭裂平面之间的部分",
+      "声门裂以下的喉腔部分",
+      "前庭裂以下的喉腔部分",
+      "前庭裂与声门裂之间的部分",
+      "喉中间腔向两侧延伸的部分"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "喉前庭是指( )",
+    "sourceReference": "内脏学复习（选择题）.doc /         内脏学复习（选择题）      / 一、单选题 （共80题，80分） / 原题号 32",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

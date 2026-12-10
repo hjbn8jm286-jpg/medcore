@@ -1,0 +1,107 @@
+PASS native default opens Mac-style resources workspace
+PASS 47 courses in sidebar
+PASS empty right chapter pane until selection
+PASS six groups in Mac order
+PASS Li sixth printed chapter sequence
+PASS chapter shows textbook sections on the right
+PASS open actual edition-specific chapter practice
+PASS sidebar returns to the catalog
+PASS printed zero-question chapter remains visible
+PASS does not open different ISBN when exact original is absent
+PASS zero-question chapter opens exact local original in right pane
+PASS official bank remains 2,536 questions
+PASS all 125 legacy review questions have one printed chapter and section
+PASS verified 125 chapter distribution
+PASS cross-chapter associations use only real secondary chapters
+PASS 65 anatomy circulation aliases normalize
+PASS first chapter typo normalizes
+PASS all 1577 questions tied to exact source edition and chapter 9787524700302
+PASS practice chapter picker preserves all printed chapters 9787524700302
+PASS all 804 questions tied to exact source edition and chapter 9787524703235
+PASS practice chapter picker preserves all printed chapters 9787524703235
+PASS all 155 questions tied to exact source edition and chapter 9787513269056
+PASS practice chapter picker preserves all printed chapters 9787513269056
+PASS six settings groups in Mac order
+PASS settings route renders: 学习偏好
+PASS settings route renders: 全智能模式
+PASS settings route renders: 语言与外观
+PASS settings route renders: 账号与同步
+PASS settings route renders: 通知与权限
+PASS settings route renders: 关于 MedCore
+PASS private synthetic review row inserted
+PASS review route mistakes
+PASS public and private items both visible mistakes
+PASS click opens actual practice mistakes
+PASS search narrows to private question mistakes
+PASS search preserves exact selected private question mistakes
+PASS review route favorites
+PASS public and private items both visible favorites
+PASS click opens actual practice favorites
+PASS search narrows to private question favorites
+PASS search preserves exact selected private question favorites
+PASS knowledge route uses authored workspace
+PASS published source chapter order starts at first chapter
+PASS public point opens authored body rather than a question tag
+PASS 50/100 boundary preserves earlier global order
+PASS all 362 authored points are unique and reachable
+PASS global chapter order survives every page
+PASS public and private knowledge are not combined
+PASS private authored body remains accessible
+PASS private authoring is visible in private layer
+PASS empty new note cannot be saved
+PASS new private note persists with stable ID and auto-selection
+PASS editor reopens exact saved body
+PASS Cancel preserves both body and revision
+PASS edit survives reopening storage without duplicating note
+PASS simulated concurrent database update
+PASS stale editor cannot overwrite concurrent update
+PASS JSON import/export entries present in private mode only
+PASS Swift-encoded Mac JSON retains ISBN and question link
+PASS import preview does not write records
+PASS canceling import does not write records
+PASS confirmed import saves authentic Mac record
+PASS duplicate same ID does not overwrite
+PASS malformed file cannot change existing notes
+PASS invalid batch is rejected before any insert
+PASS export has Mac-compatible shape and retains exact metadata
+PASS image entry belongs only to public knowledge
+PASS no private JSON actions on public knowledge layer
+PASS Chinese figures open from actual public knowledge entry
+PASS Chinese vein image opens and retains local-only attribution
+PASS image zoom fits to window
+PASS English figures switch to exact language and keep attribution
+PASS English vein image opens and remains local-only
+PASS traditional Chinese explicitly labels simplified figure fallback
+PASS unchecked language shows no borrowed figures
+PASS tampered figure fails closed
+PASS stable signed question retains two official source pages
+PASS exact official multi-anchor question is carried from mistakes
+PASS original selected mistake rendered
+PASS evidence dialog opens once review detail mounts
+PASS opens every exact same-edition locator plus stale fixture
+PASS first anchor resolves exact passage
+PASS second anchor resolves separately
+PASS stale anchor clears old text and does not jump
+PASS return preserves exact question and current selection
+PASS question shows only exact private links from same edition
+PASS blank reader selection cannot be saved
+PASS actual textbook selection enables capture
+PASS only selected text and source page appear in draft
+PASS cancelled textbook capture creates no note
+PASS saved clipping retains correct ISBN, chapter and page; excludes adjacent text
+PASS textbook source survives Mac JSON export format
+PASS highlight enabled only on actual text selection
+PASS native reader colors only the exact selected span
+PASS colored runs preserve every original page character
+PASS highlight leaves textbook bytes and notes untouched
+PASS adjacent page does not inherit highlight or selection
+PASS flipping back restores stored highlight
+PASS fresh reader restores native highlight from disk
+PASS highlighted text stays selectable for either removal or private notebook
+PASS overlapping selection rejected without losing existing highlight
+PASS revised page bytes do not inherit an old highlight position
+PASS explicit removal survives reopening
+PASS private highlight persistence isolated by edition and profile
+PASS fixture places an astral character before two identical phrases
+PASS only the second identical phrase is marked after native narrower reflow and zoom
+PASS second-phrase excerpt preserves exact selection and citation after zoom

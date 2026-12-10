@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:66",
+    "effectiveContentHash": "a25d959cd9fce24131b9369a693d5fbc603b15d722afcaa0a33b41ad6175f254",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认肩囊内经过的是肱二头肌长头腱。",
+    "basis": "第六版肩关节特点，标量 B；囊内不等于滑膜腔内。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:86",
+    "effectiveContentHash": "e456e0a31e818cd557bb4c2e0ad73ebf0bcfef1f7a6c84c9634bbb8f89c4289d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按上下端位置筛出肱骨下端、桡尺骨上端；排除邻腕的远端。",
+    "basis": "第六版肘关节组成，ADE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:103",
+    "effectiveContentHash": "13be871d76762286239a971f960d9f4043b76e390b0bed66e59d43d15609a1f0",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "用囊内韧带与关节唇的组合识别髋，再对应股骨头、髋臼及两个专名。",
+    "basis": "髋关节条目；第二/第三空两骨性结构未规定先后。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:67",
+    "effectiveContentHash": "4ee85077be7ee6c6509f39a9d65febbe3242fb52d273acb364e208e4bab3e8b9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆肩关节常见前下脱位方向，不需从新病例判别。",
+    "basis": "第六版肩关节特点，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:87",
+    "effectiveContentHash": "0f824a54dbc3bfc4e5c170f212ef2924defd043f416d084339ec4eb6ecf7a77d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按各关节允许的运动整组分类，肩、桡腕、髋可环转。",
+    "basis": "本版关节运动各段，ACD；肘的复合前臂旋转不等于环转。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:104",
+    "effectiveContentHash": "c66c7d70709a04f6660fdf9be9039f47d54d9d7d546f32ef35e0425a3fc68ded",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按膝关节囊周、囊内及髌骨上方三个位置归类并写专名。",
+    "basis": "第六版第34–35页膝特点；两组韧带各自名单无固定顺序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:68",
+    "effectiveContentHash": "520e87e8200941db68ec35f8685d92f1d6738e7dac8e94c9f66c943be08203f2",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接把肱骨滑车与尺骨滑车切迹配对。",
+    "basis": "肱尺关节组成 D；鹰嘴和冠突是毗邻结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:88",
+    "effectiveContentHash": "11b8ad5f0b2f1b43e78cec22742305e1d335d31271fee2dec61fce713bf6adda",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用骨盆下口的后到前周缘筛选尾骨、骶结节韧带、坐骨结节和耻骨弓。",
+    "basis": "第六版骨盆整体观，BCDE；注意骶骨与尾骨。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:105",
+    "effectiveContentHash": "a7a3c460fd5d0ef5198a05cb86c8fb5df2e17b8aad2106705c4a40900f8b387b",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "区分踝穴的胫、腓骨下端与入其中的距骨滑车，补同义踝关节。",
+    "basis": "距小腿关节条目；胫、腓二空互换无医学差异。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:69",
+    "effectiveContentHash": "a4c2e3a40ba073c5cb7d25dcfeb51d224e95894d2a5a14ccd8626d68dd878301",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分近侧腕骨中实际参与桡腕关节的手舟、月、三角，与不参与的豌豆。",
+    "basis": "第六版桡腕关节，以 D 为排除。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:89",
+    "effectiveContentHash": "9cebb1fa1673b92006de83f507f53683bf6dd51ab8a21d392b48164ca7a6e7b6",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨髋的股骨头、髂股、坐股三条与膝周的两条。",
+    "basis": "髋关节韧带段，ACE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:106",
+    "effectiveContentHash": "4e6ed5ccff714c5dab774079cb782c3ea48bf7db5cc8671b20b1a050e29c9b5a",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "辨认颞下颌关节后，连接下颌头、颞骨两关节部及分上下腔的盘。",
+    "basis": "第六版颅骨连结章按颅骨主要骨连结的教学口径；组成两空可换序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:70",
+    "effectiveContentHash": "c94b8947ef4421ab82cc7d77a8c291dab180024f18a24a998d97d38a0b85d98a",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把骨盆整体与界线分类、性差及产道关系对照，识别大上小下。",
+    "basis": "第六版骨盆整体观明言桶状女性小骨盆腔；B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:90",
+    "effectiveContentHash": "c56920eb91886f46353215cef9debd2ce89146a3c1768eb329660f059bf5c2b4",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按本版膝的关节囊周韧带与交叉韧带位置选全 BCD，排除属肘桡侧副韧带。",
+    "basis": "第六版膝特点明确髌前、胫腓两侧，即使胫侧副韧带又与囊相连。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:147",
+    "effectiveContentHash": "6d1e1b93e5480ce1112b4c5ccc02134cc1dbb3d973cd29366fc4168f254b077e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "以意识控制的组织学类别直接回忆随意肌。",
+    "basis": "骨骼肌总论，题意非询横纹外观类型。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:71",
+    "effectiveContentHash": "63cd04ad935dc1b729cdb05f86223cdeccfe8e76ec0f92db8c9a8db0c328e924",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分髋臼和闭孔、部分而非全部囊包股骨颈，并认股骨头韧带是囊内。",
+    "basis": "第六版髋关节，D；最大最复杂的是膝。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:91",
+    "effectiveContentHash": "bfb423be6105242c43c8b928b499ba37a5469404e0d447e57df77ac574c81db8",
+    "level": 2,
+    "confidence": "high",
+    "reason": "跨膝与髋分类囊内、囊周韧带，选膝前后交叉及髋股骨头韧带。",
+    "basis": "第六版髋与膝关节，ACD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:148",
+    "effectiveContentHash": "fbfe1782e304837a6d9d20eddd716fd637a7703c25777e230839bf7e5e73d2a4",
+    "level": null,
+    "confidence": "hold",
+    "reason": "教材原句同时称固定骨附着点为起点或定点，移动骨为止点或动点。全题只给定点/动点，未限定必须用运动参照专称，也未证明接纳同义答案。",
+    "basis": "第六版肌学“起点或定点”“止点或动点”；待确认判分支持可接受形式或收窄题干。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:72",
+    "effectiveContentHash": "2c71e41314ac18190cb3add7d64d997d35f4b8bdb77bd3c02bfca068677fd06a",
+    "level": 2,
+    "confidence": "high",
+    "reason": "从髋多条韧带里辨股骨头韧带为囊内，而髂、耻、坐股为囊周。",
+    "basis": "髋关节结构，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:92",
+    "effectiveContentHash": "20fd8cbb4f7f4fe2c8aec97b90b5ddaae01dffc2056d807b7b8aaf986fa6b5fb",
+    "level": 2,
+    "confidence": "high",
+    "reason": "从五个关节中辨具体囊内韧带所在髋和膝，不把肩的肌腱与韧带混同。",
+    "basis": "第六版髋和膝关节，CD。"
+  }
+]

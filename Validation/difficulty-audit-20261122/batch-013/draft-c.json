@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:549",
+    "effectiveContentHash": "175a408a47c65ff71985caee9fa4378c434da45695bf4054a8bb6d5210677e77",
+    "level": 1,
+    "reason": "直接回忆男性尿道膜部最短。",
+    "confidence": "high",
+    "basis": "解剖6版109页男性尿道，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:855",
+    "effectiveContentHash": "62e5c4697ae7550682c6634392431bd2aa1270ad2651b1678ecd3797a3acdba3",
+    "level": 2,
+    "reason": "核对肌性管道、功能、伸展性和阴道穹，区分下口和尿道外口。",
+    "confidence": "high",
+    "basis": "解剖6版113页附近阴道段，ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:567",
+    "effectiveContentHash": "fd3c7041d0ac243d9540eea579423267ba0c933e04f469e2c73cb5691fc50a9f",
+    "level": 1,
+    "reason": "直接回忆阴囊中隔划分两腔，各容相应侧睾丸、附睾。",
+    "confidence": "high",
+    "basis": "解剖6版107页阴囊，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:948",
+    "effectiveContentHash": "cbe12329a5ee6cebf0276655ace3411467ad34ac53e0f0df2773d339edbecfc1",
+    "level": 2,
+    "reason": "辨别卵巢两面两端朝向与总体形态、位置。",
+    "confidence": "high",
+    "basis": "解剖6版110页卵巢段，ABDE；C内外颠倒。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:569",
+    "effectiveContentHash": "c330764abc0e48e17274090d834e5ffbd1541b63deff436ece59bb49f97fdb68",
+    "level": 1,
+    "reason": "由病名直接识别鞘膜两层之间的积液空间，未要求影像定位。",
+    "confidence": "high",
+    "basis": "解剖6版107页睾丸鞘膜；B，病例描述不增加推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:949",
+    "effectiveContentHash": "09b611988a95dcb3da644f80307d657437243a0ede26577f54752593b8201bd2",
+    "level": 2,
+    "reason": "对照阔韧带、输卵管两端及壶腹的教材位置和长度比例。",
+    "confidence": "high",
+    "basis": "解剖6版110页输卵管，BCDE；A将阔韧带替成主韧带。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:570",
+    "effectiveContentHash": "0a6a8ee7cf39d60b817c01fcb31a6154b2ae21de4f5d7d641053f21d3270adfa",
+    "level": 1,
+    "reason": "直接回忆正常植入部位为子宫内膜。",
+    "confidence": "high",
+    "basis": "解剖6版104页女性生殖功能，A。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:68",
+    "effectiveContentHash": "306a849f9a8caf4e5ed16f4819f78cff33347a6120c3eb48c44d11f7fbbb3219",
+    "level": 2,
+    "reason": "沿教材固定交通路径区分外界与腹膜腔、伞及排卵后行程，辨认通路所产生的潜在传播关系。",
+    "confidence": "high",
+    "basis": "解剖6版84、104、110页；ABDE，E是由明确外通所得的空间关系，而非疾病诊断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:573",
+    "effectiveContentHash": "2e317b070ee3ddd288db97f264f219b3fd9fdadadf1804799315240f99198f69",
+    "level": 1,
+    "reason": "直接回忆睾丸未降入阴囊的教材名称。",
+    "confidence": "high",
+    "basis": "解剖6版105页附近睾丸及下降段，D。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:286",
+    "effectiveContentHash": "e6ced356adec4ca9edbda60f5ab4081a1aba973902641f0f7d010731a0d10ab5",
+    "level": 2,
+    "reason": "辨认精索内容，排除位于前列腺的射精管。",
+    "confidence": "high",
+    "basis": "解剖6版106页精索内容，ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:574",
+    "effectiveContentHash": "6af97b405d674feb197d305276874882a6780286008955e1e30a1252bc1bab8a",
+    "level": 1,
+    "reason": "直接回忆三部中海绵体部最长。",
+    "confidence": "high",
+    "basis": "解剖6版109页男性尿道，C。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:287",
+    "effectiveContentHash": "3d8c121efdf6e356b0f3f7a40689266bd66d163b3a737e6069fc3d657459ec28",
+    "level": 1,
+    "reason": "回忆四对韧带及盆底肌的固定装置清单。",
+    "confidence": "high",
+    "basis": "解剖6版112页子宫固定段，ABCDE；不靠全选猜测，也不要求辨每条韧带作用。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:575",
+    "effectiveContentHash": "091dd7156c0af654190fc979245b7917263fe5de27e2c616e5e9ef7d97e23d2d",
+    "level": 1,
+    "reason": "直接识记睾丸后缘为血管、神经和淋巴的出入处。",
+    "confidence": "high",
+    "basis": "解剖6版105页睾丸形态，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:576",
+    "effectiveContentHash": "2551acfff9cd1276fd1ff6a3e36a42a141c0876e496a1b32c900c1dc9c196bfc",
+    "level": 1,
+    "reason": "直接回忆子宫骶韧带止于骶骨前面。",
+    "confidence": "high",
+    "basis": "解剖6版112页子宫固定，B；路径已在题干给出。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:578",
+    "effectiveContentHash": "44e9aec64f5307f8fd8ad0b71980b6139501914e43bb8b423efaa75ebd62719f",
+    "level": 1,
+    "reason": "直接选择该版所列正常体表水平。",
+    "confidence": "high",
+    "basis": "解剖6版114页乳房位置，B；教材还列第5肋，题选无此项，不推广为绝对坐标。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:580",
+    "effectiveContentHash": "e37ece45292be45dd10ef61554ac9af42f61d695eef435b747e05ad9a1f17787",
+    "level": 1,
+    "reason": "由阴茎头腹侧中线及连接对象认出包皮系带。",
+    "confidence": "high",
+    "basis": "解剖6版108页附近阴茎段，B；无需结构推理。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:581",
+    "effectiveContentHash": "51e976d110d8a388f87dc0e88a1aefd78ee4559cd6c25335a04b356a33079827",
+    "level": 2,
+    "reason": "将教材明述的经典酒窝征与乳房悬韧带缩短牵拉联系。",
+    "confidence": "high",
+    "basis": "解剖6版115页直接举该体征；B，不是独立鉴别一例未定性肿块。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:708",
+    "effectiveContentHash": "6c34c7953870e5205111b1ecf17e4864206030d3141c3ff6f4c67692cc9bacc2",
+    "level": 2,
+    "reason": "结合阴道口两侧腺体和导管开口区分前庭大腺、尿道旁腺及非腺性组织。",
+    "confidence": "high",
+    "basis": "解剖6版114页附近女性外生殖器，B；只是教材定位辨析。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:782",
+    "effectiveContentHash": "7952a1a40155296e005cfdbcc2b257712d76f7a9d4fac13282e41c319832f93f",
+    "level": 2,
+    "reason": "区分白膜坚韧而少弹性和其位置、致密组织与后缘增厚形成纵隔。",
+    "confidence": "high",
+    "basis": "解剖6版105页白膜，C为唯一错项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:783",
+    "effectiveContentHash": "3c9ccbfc30634a391fb2cf4a104b50d65bc52bbb102d4d6fd6840f727963d97c",
+    "level": 1,
+    "reason": "直接识记生精小管之间的间质细胞分泌雄激素。",
+    "confidence": "high",
+    "basis": "解剖6版105页睾丸结构，E。"
+  }
+]

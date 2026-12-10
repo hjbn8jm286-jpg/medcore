@@ -1,0 +1,8 @@
+<Window xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MedCore.App.Views.ShortcutSettingsWindow" Title="键盘快捷键" Width="420" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner">
+  <Grid Margin="24" ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" RowSpacing="12">
+    <TextBlock Text="刷新当前页面"/><TextBlock Grid.Column="1" Text="F5"/>
+    <TextBlock Grid.Row="1" Text="关闭主窗口"/><TextBlock Grid.Row="1" Grid.Column="1" Text="Ctrl + W"/>
+  </Grid>
+</Window>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 — MedCore</title>
+<meta name="description" content="MedCore 帮助中心：快速入门、安装指南、账号登录、常见问题与问题反馈。">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/ds.css">
+</head>
+<body>
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <div class="eyebrow">Support</div>
+    <h1>帮助与支持</h1>
+    <p class="lead">按顺序读完前三节，绝大多数使用问题都能解决。</p>
+  </div></div>
+
+  <section id="start">
+    <div class="wrap">
+      <h2>快速入门</h2>
+      <div class="grid g3" style="margin-top:var(--s3)">
+        <div class="card"><div class="kicker">第一步</div><h3>下载并安装</h3>
+          <p>按平台下载安装包。macOS 拖入「应用程序」，Windows 运行安装程序。安装包自带题库与教材。</p></div>
+        <div class="card"><div class="kicker">第二步</div><h3>选择教材与章节</h3>
+          <p>打开「教材资源库」，左侧选教材，右侧是章节目录，点「练习」进入该章专项练习。</p></div>
+        <div class="card"><div class="kicker">第三步</div><h3>开始练习</h3>
+          <p>提交后即时判分；答错的题自动进入错题本。生疏的题点「收藏」留待复习。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-soft" id="install">
+    <div class="wrap">
+      <h2>安装指南</h2>
+      <div style="margin-top:var(--s3)">
+        <details open>
+          <summary>macOS</summary>
+          <div class="body">
+            <p>1. 下载 zip 并解压；2. 把 MedCore 拖入「应用程序」文件夹；3. 首次打开若被系统拦下，到「系统设置 → 隐私与安全性」点「仍要打开」。</p>
+            <p>安装包已通过 Apple 公证，正常情况下不会出现拦截提示。</p>
+          </div>
+        </details>
+        <details>
+          <summary>Windows</summary>
+          <div class="body">
+            <p>1. 下载 zip 并解压；2. 双击「安装 MedCore.exe」；3. 安装程序会把应用装到 <code>%LOCALAPPDATA%\MedCore\App</code>，创建桌面快捷方式并自动启动。</p>
+            <p>如提示「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」。安装包目前未做代码签名，这是预期的系统提示，并非文件损坏。</p>
+            <p>卸载：删除桌面快捷方式，并删除 <code>%LOCALAPPDATA%\MedCore</code> 文件夹即可。</p>
+          </div>
+        </details>
+        <details>
+          <summary>Linux</summary>
+          <div class="body">
+            <p>下载 tar.gz 解压后运行 <code>sh install.sh</code>，或用浏览器直接打开 <code>MedCore.html</code>。当前为预览版，仅含阅读与浏览功能。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="account">
+    <div class="wrap">
+      <h2>账号与登录</h2>
+      <div class="grid g2" style="margin-top:var(--s3)">
+        <div class="card"><h3>两种登录方式</h3>
+          <p>邮箱验证码登录：填写邮箱，收到 6 位验证码后填入。邮箱密码登录：适用于已设置密码的账号。</p></div>
+        <div class="card"><h3>不登录也能用</h3>
+          <p>题库、教材、练习记录全部存在本机，不登录也可以完整使用。登录只用于跨设备同步与数据恢复。</p></div>
+        <div class="card"><h3>换设备如何恢复</h3>
+          <p>在新设备登录同一邮箱后，应用会自动从云端拉取练习记录、错题、收藏、私人题与私人知识点，写回本机数据库。</p></div>
+        <div class="card"><h3>数据在哪</h3>
+          <p>macOS 与 Windows 均保存在本机用户目录下的 MedCore 文件夹。卸载应用不会自动删除这些记录。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-soft" id="faq">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <div style="margin-top:var(--s3)">
+        <details><summary>教材页码显示「待核实」是什么意思？</summary>
+          <div class="body">表示该题尚未与教材原文逐条核对。应用明确标注，不会编造页码。已核实的题会直接显示「第 N 页」。</div></details>
+        <details><summary>为什么有些题没有教材依据？</summary>
+          <div class="body">教材依据来自人工审核的链接数据，覆盖范围与题库并不完全重合。没有依据时显示「待核实（无教材定位）」。</div></details>
+        <details><summary>题库里的题可以修改吗？</summary>
+          <div class="body">公共题库随应用发布，不可直接编辑；你的笔记、收藏与掌握状态是可改的。要补充题目请使用「私人题库」，或通过「社区投稿」提交。</div></details>
+        <details><summary>AI 功能会把我的数据传出去吗？</summary>
+          <div class="body">只有你点击「发送」后，当前页面上显示的教材片段与问题会被发往模型服务商。不会上传整本教材、练习历史、账号身份或 API Key。Key 只保存在本机。</div></details>
+        <details><summary>同步冲突怎么处理？</summary>
+          <div class="body">同步采用版本号比对。若两台设备同时修改同一条记录，服务端返回当前版本，客户端按最新版本重试；删除操作基于最新版本提交，避免互相覆盖。</div></details>
+        <details><summary>Windows 版和 macOS 版功能一样吗？</summary>
+          <div class="body">核心学习功能已对齐：8 种题型、教材阅读、知识点、组卷模考、教材依据、去重、统计、同步与 AI 辅助。平台差异见「平台」页的功能对照表。</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <h2>问题反馈</h2>
+      <p class="lead">遇到问题时，请尽量附上：平台与版本、复现步骤、出现的提示文字。不要附带账号密码或 API Key。</p>
+      <p style="margin-top:var(--s3)">反馈邮箱：<a href="mailto:support@getmedcore.com">support@getmedcore.com</a></p>
+      <p class="muted" style="font-size:13px">公开问题请勿在邮件中包含私人题目的完整内容或个人信息。</p>
+    </div>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>

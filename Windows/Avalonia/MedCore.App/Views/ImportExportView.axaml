@@ -1,0 +1,49 @@
+<UserControl xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="MedCore.App.Views.ImportExportView">
+  <Grid RowDefinitions="Auto,*,Auto" Margin="24">
+    <StackPanel Spacing="4" Margin="0,0,0,12">
+      <TextBlock Text="文件工作台" FontSize="24" FontWeight="Bold"/>
+      <TextBlock x:Name="Status" Foreground="Gray"/>
+    </StackPanel>
+    <TabControl Grid.Row="1" x:Name="Modes">
+      <TabItem Header="导入题目">
+        <ScrollViewer><StackPanel Spacing="10" Margin="4,14">
+          <WrapPanel>
+            <Button Content="选择题库或文档…" Click="OnChooseDocument" Margin="0,0,8,4"/>
+            <Button Content="粘贴题目" Click="OnImportClipboard" Margin="0,0,8,4"/>
+          </WrapPanel>
+          <TextBlock Text="支持 Word（DOCX）、PDF、TXT 和题库 JSON。可以在下方校对识别出的内容。" TextWrapping="Wrap"/>
+          <TextBox x:Name="PasteBox" Height="225" AcceptsReturn="True" TextWrapping="Wrap" TextChanged="OnDraftChanged"
+                   Watermark="题干、A. 和 B. 选项各占一行，可附答案和解析。也可以粘贴 MedCore 教师版文档模板。"/>
+          <TextBlock x:Name="PreviewSummary" TextWrapping="Wrap"/>
+          <StackPanel Orientation="Horizontal" Spacing="10">
+            <Button Content="预览导入" Click="OnPreview"/>
+            <Button x:Name="ConfirmImport" Content="确认导入私人题库" IsEnabled="False" Click="OnConfirm"/>
+          </StackPanel>
+        </StackPanel></ScrollViewer>
+      </TabItem>
+      <TabItem Header="导出与编辑">
+        <ScrollViewer><StackPanel Spacing="12" Margin="4,14">
+          <TextBlock Text="输出范围"/>
+          <ComboBox x:Name="Scope" SelectedIndex="0">
+            <ComboBoxItem Content="私人题库"/><ComboBoxItem Content="公共题库"/><ComboBoxItem Content="全部题库"/>
+          </ComboBox>
+          <TextBlock Text="内容版本"/>
+          <ComboBox x:Name="Version" SelectedIndex="0">
+            <ComboBoxItem Content="学生版 · 无答案"/><ComboBoxItem Content="教师版 · 含解析"/>
+          </ComboBox>
+          <WrapPanel>
+            <Button Content="导出 Word…" Tag="docx" Click="OnExportDocument" Margin="0,0,8,4"/>
+            <Button Content="导出 PDF…" Tag="pdf" Click="OnExportDocument" Margin="0,0,8,4"/>
+          </WrapPanel>
+          <TextBlock Text="题库 JSON 包含答案与解析，可用于重新导入。" TextWrapping="Wrap"/>
+          <WrapPanel>
+            <Button Content="导出私人题库到文件" Click="OnExportPrivate" Margin="0,0,8,4"/>
+            <Button Content="导出全部题库到文件" Click="OnExportAll" Margin="0,0,8,4"/>
+            <Button Content="智能去重" Click="OnOpenDedup" Margin="0,0,8,4"/>
+          </WrapPanel>
+        </StackPanel></ScrollViewer>
+      </TabItem>
+    </TabControl>
+    <TextBlock x:Name="Log" Grid.Row="2" Margin="0,12,0,0" TextWrapping="Wrap"/>
+  </Grid>
+</UserControl>

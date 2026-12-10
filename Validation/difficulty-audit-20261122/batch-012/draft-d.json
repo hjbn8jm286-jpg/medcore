@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:102",
+    "effectiveContentHash": "9efdc39c2c0cfd3072f496880de4d7d2e0afa0872afecedf66d47ba76a95efc4",
+    "level": 1,
+    "reason": "吸入自然界清气是肃降直接列出的作用。",
+    "confidence": "high",
+    "basis": "肺的生理特性：宣发与肃降"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:146",
+    "effectiveContentHash": "eab0df00dab0e8a3113fa31c767f5f1fa83726b2e5eab91ac677b60c1ba681eb",
+    "level": 1,
+    "reason": "直接复认心主通明、心火宜降两条教材特性；不需要评价心主血脉的运行。",
+    "confidence": "high",
+    "basis": "五脏·心的生理特性"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:565",
+    "effectiveContentHash": "a3b3933ba70ab087b9284684245326271648c4caa3b42ffee72f97bc6ba45e52",
+    "level": 2,
+    "reason": "按两组复述肝经肝血肝气和亏虚、风热、内动所见，均在同一教材段落；没有新病例推理。",
+    "confidence": "high",
+    "basis": "第57页“肝在窍为目”核答文"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:103",
+    "effectiveContentHash": "ed349a353c4fa51d7b1eb57a689a7c837f7a53c4fbea7020da3f6426f1b6d4dc",
+    "level": 2,
+    "reason": "在四项宣发作用与肺朝百脉中的血液会聚之间鉴别。",
+    "confidence": "high",
+    "basis": "五脏·肺宣发与肺朝百脉"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:147",
+    "effectiveContentHash": "89ed6fa81ae5489d88edc56f27bbe0b8a5a62b56a70beb1c5ce5ddc43ae93dde",
+    "level": 2,
+    "reason": "区分肝失疏泄的抑郁、易怒两向及其他情志。",
+    "confidence": "high",
+    "basis": "五脏·肝主疏泄、调畅情志"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:104",
+    "effectiveContentHash": "f7bb8655e87117f34ca13f0a9f071588a6d424fe1401641822422e0192dfb673",
+    "level": 1,
+    "reason": "主治节直接对应肺。",
+    "confidence": "high",
+    "basis": "五脏·肺主治节"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:148",
+    "effectiveContentHash": "49c14fd840b7b7c8323b8009c188caf38121c45576f9fa07d1c7a88343d13503",
+    "level": 2,
+    "reason": "同时对照齿为骨之余、发为血之余与正确近项；肾荣齿、精养发不改变教材固定术语。",
+    "confidence": "high",
+    "basis": "五脏·心主脉、肝华在爪、肾荣齿其华在发"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:105",
+    "effectiveContentHash": "b1983565a71ab2ee75605a175be610d6a90ff2441eebfcc8b419e82f9692fc3f",
+    "level": 2,
+    "reason": "将脾气统摄血液与气的固摄作用对应，不以推动等其他作用代替。",
+    "confidence": "high",
+    "basis": "五脏·脾主统血及气的固摄作用"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:149",
+    "effectiveContentHash": "0ff95da07e6978783666858b9d1a66a8e1951311bc38d3893dfcb63d4b97abd1",
+    "level": null,
+    "reason": "教材大肠传导专段只并列胃通降、肺肃降、脾运化、肾气推动固摄；C肝疏泄可间接影响脾胃升降，但不足以评分为大肠传导的主要直接因素。D把推动写为蒸化，也不宜静默等同。",
+    "confidence": "hold",
+    "basis": "第64–65页大肠主传导糟粕；肝主疏泄·协调脾升胃降"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:106",
+    "effectiveContentHash": "6b9c2bed964928d97f6e95c92054e9a330edd52affbf4265849663db96ccc29d",
+    "level": 2,
+    "reason": "需把受纳、运化和上下气机协调理解为合起来的课内概括，不能取单一脾胃功能。",
+    "confidence": "high",
+    "basis": "藏象·脾胃关系，纳运相得、升降相因"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:150",
+    "effectiveContentHash": "1cbd4f5898452897bac6cb3b951480a1474bb8d3a1687983bed8eed5dc41ff0f",
+    "level": null,
+    "reason": "指定教材心脾两虚原段支持心悸、腹胀、面色无华，但不明列气短；心气不足可气短是间接旁证，不能静默当作该教材组的明确评分依据；需要限定习题册口径或改词。",
+    "confidence": "hold",
+    "basis": "藏象·心与脾的关系；第141页七情内伤；心气不足段参照"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:107",
+    "effectiveContentHash": "b479e27c18c66a4a09ee1a22cc028cabcc514c16c2f8a7184f151494a2b3dec7",
+    "level": 1,
+    "reason": "直接再认脾喜燥恶湿。",
+    "confidence": "high",
+    "basis": "五脏·脾的生理特性"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:151",
+    "effectiveContentHash": "84dc7b60d0cedd5a29772c2384e50767177c5138e88f29e23c6d89efe277dfff",
+    "level": 2,
+    "reason": "按以五脏为中心的关联框架选择官窍、情志、功能协调和应时，并排除单独形态描述。",
+    "confidence": "high",
+    "basis": "藏象·藏象学说的特点"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:108",
+    "effectiveContentHash": "35989710097d74312ec387eca54b63c475e429356ad1b5a962c77af901b3411b",
+    "level": 3,
+    "reason": "由慢性尿血与气虚表征归入脾气虚不能统血；这是题内归因，不作现实诊断。",
+    "confidence": "high",
+    "basis": "五脏·脾主统血的病机表现"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:152",
+    "effectiveContentHash": "6d312c969157a3648d09bd2565f8df4ad7fe4ab6680660f6741fff98e1527daa",
+    "level": 1,
+    "reason": "三条基本条件为教材一句内的固定清单，直接复认。",
+    "confidence": "high",
+    "basis": "五脏·心主血脉"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:109",
+    "effectiveContentHash": "bc3ab36a9729cc5203fd306e91f17ae175a027497d636e914e2e99e5761abba8",
+    "level": 1,
+    "reason": "五志固定对应肝为怒；魂不是五志。",
+    "confidence": "high",
+    "basis": "五脏·肝在志为怒"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:153",
+    "effectiveContentHash": "6ad9e53e9e67cdd07843b11794111c0c8c2c424e51b4b5b1cb66c83b966ce036",
+    "level": 2,
+    "reason": "区分直接的闭藏、摄纳体现与肾精支持骨髓脑的下游作用。",
+    "confidence": "high",
+    "basis": "五脏·肾主蛰藏"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:110",
+    "effectiveContentHash": "9b3d5bb9fcbca48c7da759f8b71bd22c43aed3c993e7f8029cd2261533cf9426",
+    "level": 1,
+    "reason": "大怒伤肝及所联系的疏泄为课内固定再认，无新线索。",
+    "confidence": "high",
+    "basis": "五脏·肝及七情内伤段"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:154",
+    "effectiveContentHash": "357dd07d3c3d6267be64b0a768599af53ee4cf094273376785f754e92c881ea9",
+    "level": 1,
+    "reason": "三称并列见教材原句；身之本指精，娇脏指肺。",
+    "confidence": "high",
+    "basis": "五脏·心的生理；人体之精与肺相关段"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:111",
+    "effectiveContentHash": "6fee1aacf1614d2e80529d6d0ccd96e02e70a528c8e753d0e529e651a25fac9c",
+    "level": 1,
+    "reason": "“肾为气之根”直接指纳气并维持呼吸深度。",
+    "confidence": "high",
+    "basis": "五脏·肾主纳气与肺肾联系"
+  }
+]

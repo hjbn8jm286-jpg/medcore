@@ -1,0 +1,257 @@
+{
+  "en": [
+    {
+      "prompt": "关于膈的结构与功能，下列说法正确的有（　）",
+      "options": [
+        "膈有三个裂孔：主动脉裂孔、食管裂孔、腔静脉孔",
+        "腔静脉孔位于第8胸椎水平，有下腔静脉和右膈神经通过",
+        "食管裂孔位于第10胸椎水平，有食管和迷走神经前后干通过",
+        "主动脉裂孔位于第12胸椎水平，有主动脉和胸导管通过",
+        "膈由肋间神经支配"
+      ],
+      "explanation": "膈的运动神经是膈神经（C3–C5），不是肋间神经，所以E错。三个裂孔相关的椎体水平可以记作“8、10、12”：腔静脉孔T8、食管裂孔T10、主动脉裂孔T12。",
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK519558/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK513325/"
+      ],
+      "translation": [
+        "Which statements about the structure and function of the diaphragm are correct?",
+        "The diaphragm has three major openings: the aortic hiatus, the oesophageal hiatus and the caval foramen.",
+        "The inferior vena cava and fibres of the right phrenic nerve pass through the caval foramen at T8.",
+        "The oesophagus and the anterior and posterior vagal trunks pass through the oesophageal hiatus at T10.",
+        "The aorta and thoracic duct pass through the aortic hiatus at T12.",
+        "The intercostal nerves provide motor innervation to the diaphragm.",
+        "The phrenic nerves (C3–C5) supply the diaphragm’s motor innervation, so E is incorrect. The caval foramen, oesophageal hiatus and aortic hiatus are at T8, T10 and T12, respectively."
+      ]
+    },
+    {
+      "prompt": "成人腰髓节段大约平对哪些椎骨？",
+      "options": [
+        "第1～5腰椎椎体",
+        "全部骶椎",
+        "第10～12胸椎",
+        "第3～7颈椎"
+      ],
+      "explanation": "由于脊髓短于椎管，腰髓节约平对第10～12胸椎，骶、尾髓节约平对第1腰椎，故不能按同序数椎骨来理解腰骶节段的位置。",
+      "references": [
+        "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/Review-of-NEUROANATOMY_SPinal-cord.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/23649511/"
+      ],
+      "translation": [
+        "At approximately which vertebral levels are the lumbar spinal cord segments located in adults?",
+        "Vertebral bodies of L1–L5",
+        "All sacral vertebrae",
+        "T10–T12",
+        "C3–C7",
+        "The spinal cord is shorter than the vertebral canal. Its lumbar segments lie approximately opposite T10–T12, and its sacral and coccygeal segments lie near L1. Vertebrae and spinal cord segments with the same number therefore lie at different levels in this region."
+      ]
+    },
+    {
+      "prompt": "腰穿通常选择下腰椎间隙，其主要解剖依据是？",
+      "options": [
+        "硬膜囊终止于T12",
+        "成人脊髓已在较高处终止",
+        "该处没有血管",
+        "成人无马尾"
+      ],
+      "explanation": "下腰部蛛网膜下隙内主要为马尾及脑脊液，操作需专业执行。",
+      "references": [
+        "https://nba.uth.tmc.edu/neuroanatomy/L2/Lab02p05_index.html"
+      ],
+      "translation": [
+        "Why is lumbar puncture usually performed through a lower lumbar interspace?",
+        "The dural sac ends at T12.",
+        "In adults, the spinal cord ends at a higher level.",
+        "There are no blood vessels at this site.",
+        "Adults have no cauda equina.",
+        "The lower lumbar subarachnoid space contains cerebrospinal fluid and the nerve roots of the cauda equina. Lumbar puncture requires a trained clinician."
+      ]
+    },
+    {
+      "prompt": "胸段脊髓横断面上，后索只有薄束而没有明显楔束，是因为？",
+      "options": [
+        "楔束主要传导上肢和上胸部的本体感觉，低位胸段以下尚无楔束汇入",
+        "薄束只存在于颈膨大"
+      ],
+      "explanation": "下半身纤维在薄束，上半身在楔束。",
+      "references": [
+        "https://www.neuroanatomy.wisc.edu/coursebook/webcord.pdf"
+      ],
+      "translation": [
+        "Why might a transverse section of the thoracic spinal cord show a gracile fasciculus but no distinct cuneate fasciculus in the posterior column?",
+        "The cuneate fasciculus carries proprioceptive signals from the upper limb and upper thorax. Its fibres have not yet joined the posterior column at lower thoracic levels.",
+        "The gracile fasciculus is present only in the cervical enlargement.",
+        "Fibres from the lower body ascend in the gracile fasciculus. Those from the upper body ascend in the cuneate fasciculus."
+      ]
+    },
+    {
+      "prompt": "右肺通常有多少个支气管肺段？",
+      "options": [
+        "20个",
+        "2个",
+        "5个",
+        "10个"
+      ],
+      "explanation": "右肺一般10段；左肺因部分段合并常为8–10段。",
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK537353/"
+      ],
+      "translation": [
+        "How many bronchopulmonary segments does the right lung usually have?",
+        "20",
+        "2",
+        "5",
+        "10",
+        "The right lung usually has 10 segments. The left has 8 to 10 because some segments may be fused."
+      ]
+    },
+    {
+      "prompt": "蝶窦通常开口于？",
+      "options": [
+        "下鼻道",
+        "蝶筛隐窝",
+        "咽隐窝",
+        "中鼻道"
+      ],
+      "explanation": "蝶筛隐窝位于上鼻甲后上方。",
+      "references": [
+        "https://learning.medicine.wsu.edu/wp-content/uploads/sites/4/2023/04/PDF-Lab-20.pdf"
+      ],
+      "translation": [
+        "Where does the sphenoid sinus usually open?",
+        "Inferior nasal meatus",
+        "Sphenoethmoidal recess",
+        "Pharyngeal recess",
+        "Middle nasal meatus",
+        "The sphenoethmoidal recess lies above and behind the superior nasal concha."
+      ]
+    }
+  ],
+  "fr": [
+    {
+      "prompt": "关于膈的结构与功能，下列说法正确的有（　）",
+      "options": [
+        "膈有三个裂孔：主动脉裂孔、食管裂孔、腔静脉孔",
+        "腔静脉孔位于第8胸椎水平，有下腔静脉和右膈神经通过",
+        "食管裂孔位于第10胸椎水平，有食管和迷走神经前后干通过",
+        "主动脉裂孔位于第12胸椎水平，有主动脉和胸导管通过",
+        "膈由肋间神经支配"
+      ],
+      "explanation": "膈的运动神经是膈神经（C3–C5），不是肋间神经，所以E错。三个裂孔相关的椎体水平可以记作“8、10、12”：腔静脉孔T8、食管裂孔T10、主动脉裂孔T12。",
+      "references": [
+        "https://anatomie-fmpm.uca.ma/wp-content/uploads/2022/06/Diaphragme.pdf",
+        "https://academie-medecine.fr/le-dictionnaire/index.php?q=hiatus+aortique"
+      ],
+      "translation": [
+        "Quelles propositions concernant la structure et la fonction du diaphragme sont exactes ?",
+        "Les trois principaux orifices du diaphragme sont le hiatus aortique, le hiatus œsophagien et le foramen de la veine cave inférieure.",
+        "La veine cave inférieure et des branches du nerf phrénique droit traversent le foramen de la veine cave inférieure au niveau de T8.",
+        "L’œsophage et les troncs vagaux antérieur et postérieur traversent le hiatus œsophagien au niveau de T10.",
+        "L’aorte et le conduit thoracique traversent le hiatus aortique au niveau de T12.",
+        "Les nerfs intercostaux assurent l’innervation motrice du diaphragme.",
+        "Les nerfs phréniques (C3 à C5) assurent l’innervation motrice du diaphragme. La proposition E est donc fausse. Repères : foramen de la veine cave inférieure à T8, hiatus œsophagien à T10 et hiatus aortique à T12."
+      ]
+    },
+    {
+      "prompt": "腰穿通常选择下腰椎间隙，其主要解剖依据是？",
+      "options": [
+        "硬膜囊终止于T12",
+        "成人脊髓已在较高处终止",
+        "该处没有血管",
+        "成人无马尾"
+      ],
+      "explanation": "下腰部蛛网膜下隙内主要为马尾及脑脊液，操作需专业执行。",
+      "references": [
+        "https://nba.uth.tmc.edu/neuroanatomy/L2/Lab02p05_index.html"
+      ],
+      "translation": [
+        "Pourquoi choisit-on habituellement un espace intervertébral lombaire inférieur pour une ponction lombaire ?",
+        "Le sac dural se termine en T12.",
+        "Chez l’adulte, la moelle spinale se termine plus haut.",
+        "Il n’y a aucun vaisseau sanguin à cet endroit.",
+        "La queue de cheval est absente chez l’adulte.",
+        "Dans la région lombaire inférieure, l’espace subarachnoïdien contient du liquide cérébrospinal et les racines de la queue de cheval. La ponction doit être réalisée par un professionnel formé."
+      ]
+    },
+    {
+      "prompt": "胸段脊髓横断面上，后索只有薄束而没有明显楔束，是因为？",
+      "options": [
+        "楔束主要传导上肢和上胸部的本体感觉，低位胸段以下尚无楔束汇入",
+        "薄束只存在于颈膨大"
+      ],
+      "explanation": "下半身纤维在薄束，上半身在楔束。",
+      "references": [
+        "https://www.neuroanatomy.wisc.edu/coursebook/webcord.pdf"
+      ],
+      "translation": [
+        "Pourquoi une coupe transversale de la moelle thoracique peut-elle montrer un faisceau gracile sans faisceau cunéiforme distinct dans le cordon postérieur ?",
+        "Le faisceau cunéiforme véhicule les informations proprioceptives du membre supérieur et de la partie supérieure du thorax. Ses fibres n’ont pas encore rejoint le cordon postérieur aux niveaux thoraciques inférieurs.",
+        "Le faisceau gracile n’existe que dans le renflement cervical.",
+        "Les fibres issues de la moitié inférieure du corps montent dans le faisceau gracile. Celles de la moitié supérieure montent dans le faisceau cunéiforme."
+      ]
+    },
+    {
+      "prompt": "成人腰髓节段大约平对哪些椎骨？",
+      "options": [
+        "第1～5腰椎椎体",
+        "全部骶椎",
+        "第10～12胸椎",
+        "第3～7颈椎"
+      ],
+      "explanation": "由于脊髓短于椎管，腰髓节约平对第10～12胸椎，骶、尾髓节约平对第1腰椎，故不能按同序数椎骨来理解腰骶节段的位置。",
+      "references": [
+        "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/Review-of-NEUROANATOMY_SPinal-cord.pdf"
+      ],
+      "translation": [
+        "À hauteur de quelles vertèbres les segments lombaires de la moelle spinale se situent-ils approximativement chez l’adulte ?",
+        "Corps vertébraux de L1 à L5",
+        "Toutes les vertèbres sacrales",
+        "Vertèbres thoraciques T10 à T12",
+        "Vertèbres cervicales C3 à C7",
+        "La moelle spinale est plus courte que le canal vertébral. Ses segments lombaires se situent approximativement en regard de T10 à T12, et ses segments sacraux et coccygien près de L1. Les numéros des vertèbres ne permettent donc pas de déduire directement la position des segments lombosacraux."
+      ]
+    },
+    {
+      "prompt": "右肺通常有多少个支气管肺段？",
+      "options": [
+        "20个",
+        "2个",
+        "5个",
+        "10个"
+      ],
+      "explanation": "右肺一般10段；左肺因部分段合并常为8–10段。",
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK537353/"
+      ],
+      "translation": [
+        "Combien de segments bronchopulmonaires le poumon droit comporte-t-il habituellement ?",
+        "20",
+        "2",
+        "5",
+        "10",
+        "Le poumon droit comporte habituellement 10 segments. Le poumon gauche en compte 8 à 10, certains segments pouvant être fusionnés."
+      ]
+    },
+    {
+      "prompt": "蝶窦通常开口于？",
+      "options": [
+        "下鼻道",
+        "蝶筛隐窝",
+        "咽隐窝",
+        "中鼻道"
+      ],
+      "explanation": "蝶筛隐窝位于上鼻甲后上方。",
+      "references": [
+        "https://learning.medicine.wsu.edu/wp-content/uploads/sites/4/2023/04/PDF-Lab-20.pdf"
+      ],
+      "translation": [
+        "Où s’ouvre habituellement le sinus sphénoïdal ?",
+        "Méat nasal inférieur",
+        "Récessus sphéno-ethmoïdal",
+        "Récessus pharyngien",
+        "Méat nasal moyen",
+        "Le récessus sphéno-ethmoïdal se situe au-dessus et en arrière du cornet nasal supérieur."
+      ]
+    }
+  ]
+}

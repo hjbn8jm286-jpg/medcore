@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:414",
+    "effectiveContentHash": "472f61d665a865b11a89d61d28f4dc6112bb703ac9dc46ce598b0ab57a64b74d",
+    "level": 1,
+    "reason": "按延髓锥体交叉、中脑大脑脚和四叠体直接配伍。",
+    "confidence": "high",
+    "basis": "解剖6版脑干各分部外形段；完整键C、A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:439",
+    "effectiveContentHash": "edec29ec930db4c4a75f793572e41c81b136e26daf4b837aa5a1f90e29f3ae58",
+    "level": 1,
+    "reason": "直接复述三叉神经节位置、假单极胞体、感觉根与三支，区分运动根。",
+    "confidence": "high",
+    "basis": "解剖6版三叉神经段明确给出相关固定定义及感觉性质。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:438",
+    "effectiveContentHash": "dda6f804a3411998595adcc032a75854ffb9d105ace82bf2cd8b10653069fd2b",
+    "level": 1,
+    "reason": "依次回忆五大终支，再各写一个固定支配范围。",
+    "confidence": "high",
+    "basis": "解剖6版臂丛各主要分支；可选择运动或感觉例，不要求从损伤反推。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:96",
+    "effectiveContentHash": "561445c7401618aae4dcd641e92f4cbb9c8138592c046e6c42869d9adedb0912",
+    "level": 2,
+    "reason": "配对四海的固定称谓，尤其辨清肺主气与膻中称气海。",
+    "confidence": "high",
+    "basis": "中基6版藏象相关称谓；按教材四海语境，错误C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:98",
+    "effectiveContentHash": "f5c63ed4ba8f6f214e8afac763ae9033b7f7a1207ed1aa50a58262ee9ca8dd7e",
+    "level": 2,
+    "reason": "区分多组脏腑升降关系，认出脾升胃降才共同构成枢纽。",
+    "confidence": "high",
+    "basis": "中基6版第63、73页，D唯一。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:559",
+    "effectiveContentHash": "fb2a4ad78f4e4728f45543f3f40aeabdcc38c455039afcc313a1d4a11dc8d8b8",
+    "level": 1,
+    "reason": "直接复述天癸的物质性质、肾精来源和生殖功能。",
+    "confidence": "high",
+    "basis": "中基6版第59页；定义边界明示。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:190",
+    "effectiveContentHash": "f70f9ef03db06f1fda8ec3a3b6c489f1ed44474ef087a78e5a4cea52d62732c2",
+    "level": 2,
+    "reason": "从分布、渗入血脉及滋润三点区分清稀的津与稠厚的液。",
+    "confidence": "high",
+    "basis": "中基6版津液概念段，D唯一；不是按新病例判津液亏损。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:473",
+    "effectiveContentHash": "5723d61d917c2d99ea84289526019ba46ac3e7c371ad216ca9531009f63cd73a",
+    "level": 1,
+    "reason": "直接回忆贯心脉行气血对应宗气。",
+    "confidence": "high",
+    "basis": "中基6版第83页宗气功能。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:44",
+    "effectiveContentHash": "3a29574844ae0ded383db1c4cfb07c1596f8d25d0039d4faaf6eae7d31e8f85f",
+    "level": null,
+    "reason": "一般垂体前叶激素项能排除A，但题目明确追问远侧部嗜碱性细胞，教材未建立细胞染色类与激素的对应。",
+    "confidence": "hold",
+    "basis": "解剖6版垂体段只列前叶总体分泌物；需有同版组织学或核准的组织学依据，不仅按选项强弱。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:749",
+    "effectiveContentHash": "195c6c4e0cd114e1481c90e126b0bceb900f6fb9f39cd31f58ff53176d687d0b",
+    "level": 2,
+    "reason": "从覆盖程度区分三类腹膜关系，并为每类选一个直接可用例。",
+    "confidence": "high",
+    "basis": "解剖6版腹膜与脏器关系段，题干限定教材；胃、肝、肾即可。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:908",
+    "effectiveContentHash": "511f30d88845f8b0f046fd7d1d0ee4b3b567b28d4bae9e6d6f32cd0bb5945f35",
+    "level": null,
+    "reason": "参考答案把肝左纵沟的前部直接等同肝圆韧带，混同裂隙与其中结构；全分答案不宜照错句复述。",
+    "confidence": "hold",
+    "basis": "解剖6版第82–83页：前部是肝圆韧带裂，容纳肝圆韧带；其余形态位置大体吻合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:834",
+    "effectiveContentHash": "03a7989386e06c78f46bf6df2257eba19629053c8c1a2b6c449244bcd8ed4231",
+    "level": 1,
+    "reason": "按题干限定直接回忆教材所举男性与女性结构清单。",
+    "confidence": "high",
+    "basis": "解剖6版第81页刚好明载前列腺、子宫与阴道，BCD；不推断现实可触范围。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:513",
+    "effectiveContentHash": "ef9f625b57373ac1582f9999416f513f524855fc92602e2370ebeaa5504c9a38",
+    "level": 1,
+    "reason": "回忆已发病后的早诊早治及防止发展传变。",
+    "confidence": "high",
+    "basis": "中基6版第182页，定义固定。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:461",
+    "effectiveContentHash": "cf1415cfe08fa5e4c55762bfa1cc0824f68d075f019a014ad182dca524278f0d",
+    "level": 2,
+    "reason": "把阴中求阳与阳中求阴归为互济，排除互制和真正阴阳并补。",
+    "confidence": "high",
+    "basis": "中基6版第188页，完整键C、E。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:444",
+    "effectiveContentHash": "94e31a58d5ad4ba7a5cbff9e3d4ddf3ee353e878890cd06f4eecd60c8423fb51",
+    "level": 2,
+    "reason": "区分顺从外在假象与逆其现象或只顺病因；治法仍指向本质。",
+    "confidence": "high",
+    "basis": "中基6版第184页正治与反治段，D唯一。"
+  }
+]

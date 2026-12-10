@@ -1,0 +1,6 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MedCore.App.Views.ChapterPracticeWindow"
+        Title="MedCore · 章节练习" Icon="/Assets/medcore.ico" Width="900" Height="700">
+  <ContentControl x:Name="Host"/>
+</Window>

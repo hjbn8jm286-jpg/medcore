@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:313",
+    "effectiveContentHash": "4b02706424515306c4bbb2abd98f0c0451312193adeabcfd9f574f57e524d8f1",
+    "level": 1,
+    "reason": "直接回忆面动脉搏动的体表标志，选C。",
+    "confidence": "high",
+    "basis": "解剖第六版颈外动脉之面动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:601",
+    "effectiveContentHash": "7a2e59b751a2f899f38ab754a9ad8e57a4721234b3b35c32f2e9837a108b3f11",
+    "level": 2,
+    "reason": "须按左右静脉回流差异辨别左肾上腺及左性腺静脉，选AB。",
+    "confidence": "high",
+    "basis": "第147–148页下腔静脉脏支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:870",
+    "effectiveContentHash": "37cbba5a587a6579df694032de373356d12ecbd668b69dbb2e59637df461da0c",
+    "level": 2,
+    "reason": "对照窦与小球的感受器性质及刺激；末两空可互换。",
+    "confidence": "medium",
+    "basis": "第六版颈总动脉分叉段；更严谨说法为这两种结构内各含相应感受器。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:876",
+    "effectiveContentHash": "e61785bf05910a86df131e2bf139adb4393ab61dd33065130efb61a8ea060ea2",
+    "level": 2,
+    "reason": "按直肠上、下动脉逐项配对来源和供区，然后写出吻合。",
+    "confidence": "high",
+    "basis": "腹主动脉脏支肠系膜下动脉及髂内动脉脏支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:881",
+    "effectiveContentHash": "7094419748eeb9c7163fdde1b9206832c2f4e2299364152bf820ccf919c86924",
+    "level": 4,
+    "reason": "由小肠静脉起点选择肝门回路而非直接入腔静脉，再独立接出肺循环与阑尾的动脉分支；各段缺一无法满答。",
+    "confidence": "high",
+    "basis": "第六版肝门静脉及其属支、体肺循环、回结肠动脉和阑尾动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:314",
+    "effectiveContentHash": "b310bb46229efe7e7a24ab47a6721a06f74aac70dddbd82bb5b99c9ec4b71c8c",
+    "level": 1,
+    "reason": "记住颈内动脉在颈部通常不分支，直接选B。",
+    "confidence": "high",
+    "basis": "第六版颈内动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:612",
+    "effectiveContentHash": "478633da8154dcf531934b59cb84c6cd6e7deeb108c8bda8b8cbc29aeae40db3",
+    "level": 2,
+    "reason": "识别鞘内动静脉及迷走神经这一组合，排除鞘外神经，选ABC。",
+    "confidence": "high",
+    "basis": "第六版迷走神经走行及颈动脉鞘内容。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:871",
+    "effectiveContentHash": "500db2b05178500bf7e0b7b3a512e4d18023ce023768bb47a205996d162d7e04",
+    "level": 1,
+    "reason": "直接回忆该版体循环的三个静脉系；不限顺序。",
+    "confidence": "high",
+    "basis": "第六版体循环的静脉分类。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:883",
+    "effectiveContentHash": "863bac82bbd8a4a277d0684f8d54b016a6e03d15e7f3f2477e0a7492d83ff6aa",
+    "level": 2,
+    "reason": "须将各淋巴干与成对属性、收集区域逐组配对，尤其辨别腰干和肠干。",
+    "confidence": "high",
+    "basis": "第152页淋巴干。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:882",
+    "effectiveContentHash": "365ce7a17ec0e5125ff90743042db6871dc485ae8bb3e7f637e66333482a9175",
+    "level": 3,
+    "reason": "按解剖连通性对已学的系统动脉主干链逆向追溯至升主动脉，并接至左冠状动脉开口。",
+    "confidence": "high",
+    "basis": "第六版股、髂外、髂总、各段主动脉和冠状动脉段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:315",
+    "effectiveContentHash": "c359277b453d37af2d793133e34f70ef13627a68a0541dcf025b03d700b11391",
+    "level": 1,
+    "reason": "直接回忆小隐静脉的终点是腘静脉。",
+    "confidence": "high",
+    "basis": "第六版下肢的浅静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:804",
+    "effectiveContentHash": "64d4331a35fc4464d9d000d53f53c6a96cbcce5a938d2e3008af36424b3528d4",
+    "level": 2,
+    "reason": "须辨清右心房的三个静脉入口、房室出口及相邻心室开口，选ACE。",
+    "confidence": "high",
+    "basis": "第六版右心房。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:953",
+    "effectiveContentHash": "03bbc2795f46b39708ecc6bb77da2139af278bd7cac6d61d3e7a21032961ada0",
+    "level": 1,
+    "reason": "按四条直接定义填写心、动脉、毛细血管、静脉，没有超出术语再认。",
+    "confidence": "high",
+    "basis": "第六版心血管系统的组成。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:884",
+    "effectiveContentHash": "15f9013df3d03ade5f11ff74e79492d9d57e09180ab2397c7593f2fd929b5fb6",
+    "level": 2,
+    "reason": "按脾的位置、形态和功能分组归纳，并区分平时与胚胎期；不需要诊断推导。",
+    "confidence": "high",
+    "basis": "第157–158页脾。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:885",
+    "effectiveContentHash": "a3bbf5bf05001ab5ddf8efb566dec974a75078737bca36273c00d0d3855fec17",
+    "level": 4,
+    "reason": "必须先用区域淋巴引流找到胸导管及左静脉角，再用体肺循环及肝固有动脉的解剖归属接到肝血窦，不能混用门静脉途径。",
+    "confidence": "high",
+    "basis": "第152页胸导管、腹部淋巴结、心血管循环及腹腔干/肝的血管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:316",
+    "effectiveContentHash": "040364f0a9444677e29106daecdd21f8dba8bc37adc1c406d3299966d450aba4",
+    "level": 1,
+    "reason": "海蛇头样脐周曲张是教材直接联系的门静脉侧支表现，可直接认出附脐—腹壁交通。",
+    "confidence": "high",
+    "basis": "第六版肝门静脉与上/下腔静脉之间的吻合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:805",
+    "effectiveContentHash": "ad250affb3681d20785f9599baebd0b4368c5b55c9f5308f5c47a0744233c31f",
+    "level": 2,
+    "reason": "区别锁骨下与颈外动脉分支归属，完整选择ABD。",
+    "confidence": "high",
+    "basis": "第六版锁骨下动脉与颈外动脉各分支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:963",
+    "effectiveContentHash": "97c98945618ecdd5067d499d293d95339dd420684c91833080714a9a1ba85e86",
+    "level": 2,
+    "reason": "按朝向、构成心腔和固定性对照心尖与心底，解释后者固定。",
+    "confidence": "high",
+    "basis": "第六版心的外形：心尖与心底。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:954",
+    "effectiveContentHash": "1f2bdb9b1ccef0222584fcf3f885fc9d4ba731dcd4764ed254b56a73fd77bc7d",
+    "level": 2,
+    "reason": "对照两循环的交换对象、地点及血液性质转变方向，无新情境。",
+    "confidence": "high",
+    "basis": "第六版血液循环途径及肺泡气体交换。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:317",
+    "effectiveContentHash": "36d743e47bdf21423c739d2e4a83ef1c6223738b6b1f5d0ba90ac344adae39bc",
+    "level": 1,
+    "reason": "病名不改变所问，直接回忆左第9～11肋与脾相对。",
+    "confidence": "high",
+    "basis": "第157页脾的位置。"
+  }
+]

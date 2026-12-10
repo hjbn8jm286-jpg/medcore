@@ -1,0 +1,249 @@
+--- a/MedCore.App/Views/Mac229KnowledgeWorkspace.cs
++++ b/MedCore.App/Views/Mac229KnowledgeWorkspace.cs
+@@ -137,7 +137,7 @@
+         chapter.ItemsSource=new[]{L("全部章节")}.Concat(names).ToArray();chapter.SelectedIndex=0;
+         busy=false;Update();
+     }
+-    void Update()
++    void Update(string? preferredId=null)
+     {
+         if(busy)return;
+         var b=SelectedBook()?.Textbook;var ed=SelectedEdition()?.Isbn;var ch=chapter.SelectedIndex<=0?null:chapter.SelectedItem as string;
+@@ -147,11 +147,11 @@
+             (query.Length==0||p.Title.Contains(query,StringComparison.OrdinalIgnoreCase)||p.Body.Contains(query,StringComparison.OrdinalIgnoreCase))).ToArray();
+         limit=isOverview?filtered.Count:Math.Min(50,filtered.Count);
+         newPoint.IsVisible=!publicView;
+-        Render();
+-    }
+-    void Render()
+-    {
+-        var selected=list.SelectedIndex;
++        Render(preferredId);
++    }
++    void Render(string? preferredId=null)
++    {
++        var selectedId=preferredId ?? (list.SelectedItem as ListBoxItem)?.Tag as string;
+         if(isOverview)
+         {
+             var stream=new StackPanel{Spacing=16};
+@@ -172,12 +172,15 @@
+         }
+         else
+         {
++            var selectedIndex=selectedId is null ? -1 : filtered.ToList().FindIndex(row=>row.Id==selectedId);
++            if(selectedIndex>=limit)limit=selectedIndex+1;
+             busy=true;
+             list.ItemsSource=filtered.Take(limit).Select(r=>new ListBoxItem{Content=r.Title,Tag=r.Id}).ToArray();
+-            list.SelectedIndex=limit>0?Math.Clamp(selected,0,limit-1):-1;
++            list.SelectedIndex=limit==0 ? -1 : Math.Max(0,selectedIndex);
+             busy=false;more.IsVisible=limit<filtered.Count;
+-            status.Text=$"已载入 {limit} 条";
+-            contentHost.Content=panes;RenderDetail(list.SelectedIndex);
++            contentHost.Content=panes;
++            if(list.SelectedItem is { } item)list.ScrollIntoView(item);
++            RenderDetail(list.SelectedIndex);
+         }
+         status.Text=$"已载入 {limit} 条";
+     }
+@@ -209,6 +212,10 @@
+         var source=id is null?null:store.ReadKnowledgeEdit(id);
+         if(id is not null&&source is null)return;
+         var changed=await new PrivateKnowledgeEditorWindow(store,source,L).ShowDialog<string?>(owner);
+-        if(changed is not null&&ReferenceEquals(store,App.Store)&&!publicView) Update();
++        if(changed is not null&&ReferenceEquals(store,App.Store)&&!publicView)
++        {
++            isOverview=false;
++            Update(changed);
++        }
+     }
+ }
+--- a/MedCore.App/LinuxParity229Bank.cs
++++ b/MedCore.App/LinuxParity229Bank.cs
+@@ -87,6 +87,10 @@
+             using var cmd=cx.CreateCommand();
+             cmd.CommandText="PRAGMA query_only=ON; PRAGMA trusted_schema=OFF"; cmd.ExecuteNonQuery();
+             cmd.CommandText="SELECT id,textbook,prompt,options,answer,explanation,chapter,knowledge,kind,difficulty,stem_hash,payload FROM questions ORDER BY id";
++            var title=Text(m,"title");
++            var chapterTitle=Maybe(m,"chapterTitle");
++            var packageLabel=string.IsNullOrEmpty(chapterTitle) ? title : $"{title} · {chapterTitle}";
++            var originDevelopment=m.TryGetProperty("originDevelopmentOnly",out var development) && development.ValueKind==JsonValueKind.True;
+             var start=q.Count;
+             using(var rows=cmd.ExecuteReader())
+             {
+@@ -119,17 +123,23 @@
+                     var answer=rows.GetInt32(4);
+                     var signedIndices=r.TryGetProperty("answerIndices",out var keyList) && keyList.ValueKind==JsonValueKind.Array
+                         ? keyList.EnumerateArray().Select(k=>k.GetInt32()).ToArray() : null;
+-                    var answerIndices=signedIndices ?? (answer>=0?[answer]:[]);
+                     var scoring=r.TryGetProperty("scoringPoints",out var points) && points.ValueKind==JsonValueKind.Array
+                         ? points.EnumerateArray().Select(x=>x.GetString() ?? throw new InvalidDataException("Missing scoring text.")).ToArray():null;
++                    var rowEdition=Maybe(r,"catalogEditionID");
++                    var source=new ReviewedQuestionCorrections.Identity(id,rows.GetInt64(0),originDevelopment,
++                        string.IsNullOrEmpty(rowEdition) ? null : rowEdition,packageLabel,rows.GetString(8),chapter,note);
++                    var original=new ReviewedQuestionCorrections.Content(rows.GetString(2),
++                        JsonSerializer.Deserialize<string[]>(rows.GetString(3)) ?? throw new InvalidDataException("Missing options."),
++                        answer,signedIndices,Maybe(r,"answerText"),rows.GetString(5),scoring,Maybe(r,"sourceReference"));
++                    var reviewed=ReviewedQuestionCorrections.Apply(source,isbn,false,original);
+                     q.Add(new Question { Id=qid, Textbook=subject, CatalogEditionID=isbn,
+-                        Chapter=chapter, Section=note, Knowledge=note, Kind=rows.GetString(8), Prompt=rows.GetString(2),
+-                        Options=JsonSerializer.Deserialize<string[]>(rows.GetString(3)) ?? throw new InvalidDataException("Missing options."),
+-                        AnswerIndices=answerIndices, AnswerText=Maybe(r,"answerText"),
+-                        SignedRawAnswer=answer,SignedAnswerIndices=signedIndices,ScoringPoints=scoring,
+-                        SourceReference=Maybe(r,"sourceReference"),
++                        Chapter=chapter, Section=note, Knowledge=note, Kind=source.Kind, Prompt=reviewed.Prompt,
++                        Options=reviewed.Options,
++                        AnswerIndices=reviewed.Indices ?? (reviewed.Answer>=0?[reviewed.Answer]:[]), AnswerText=reviewed.Text,
++                        SignedRawAnswer=reviewed.Answer,SignedAnswerIndices=reviewed.Indices,ScoringPoints=reviewed.ScoringPoints,
++                        SourceReference=reviewed.SourceReference,
+                         MedicallyReviewed=m.TryGetProperty("medicallyReviewed",out var review) && review.ValueKind==JsonValueKind.True,
+-                        Explanation=rows.GetString(5), Difficulty=level });
++                        Explanation=reviewed.Explanation, Difficulty=level });
+                 }
+             }
+             if(q.Count-start!=count) throw new InvalidDataException("Signed bank row count mismatch.");
+--- a/MedCore.App/MedCore.App.csproj
++++ b/MedCore.App/MedCore.App.csproj
+@@ -27,6 +27,10 @@
+     <ProjectReference Include="../MedCore.Core/MedCore.Core.csproj" />
+     <!-- 窗口图标必须作为 AvaloniaResource 嵌入，否则 Icon="/Assets/medcore.ico" 解析失败并抛 FileNotFoundException -->
+     <AvaloniaResource Include="Assets/medcore.ico" />
++    <AvaloniaResource Include="Fonts/WenQuanYiMicroHei.ttf" />
++    <EmbeddedResource Include="Fonts/NOTICE.txt;Fonts/LICENSE.txt" />
++    <EmbeddedResource Include="Mac235Evidence.json.gz" LogicalName="MedCore.Mac235Evidence.json.gz" />
++    <EmbeddedResource Include="ReviewedPublicCorrections.json" LogicalName="MedCore.ReviewedPublicCorrections.json" />
+     <EmbeddedResource Include="UpdaterBridge/*" LogicalName="MedCore.UpdaterBridge.%(Filename)%(Extension)" />
+     <EmbeddedResource Include="BrandThemes/*.png" LogicalName="MedCore.BrandThemes.%(Filename)%(Extension)" />
+     <EmbeddedResource Include="Localization/Mac229Interface.json" LogicalName="MedCore.Mac229Interface.json" />
+--- a/MedCore.App/App.axaml.cs
++++ b/MedCore.App/App.axaml.cs
+@@ -95,20 +95,9 @@
+         }
+ 
+         Graph.Build(Bank);
+-        Evidence = TextbookEvidenceIndex.Load(
+-            Path.Combine(AppContext.BaseDirectory, "Assets", "verified-links.json"));
+-        if(OperatingSystem.IsLinux())
+-        {
+-            var workbook=LinuxWorkbook229Evidence.Load(
+-                Path.Combine(AppContext.BaseDirectory,"Assets","WorkbookVerifiedLocators229.json"), Bank);
+-            LinuxWorkbookReviewedOverlay.Install(Evidence,
+-                Path.Combine(AppContext.BaseDirectory,"Assets","Mac229Workbook221KeyRanges.json"),
+-                Path.Combine(AppContext.BaseDirectory,"Assets","Mac229Workbook222KeyRanges.json"),workbook);
+-            var other=LinuxReviewedEvidence229.Load(
+-                Path.Combine(AppContext.BaseDirectory,"Assets","Mac229ReviewedEvidenceProofs.json"),Bank);
+-            LinuxMeridianReviewedOverlay.Install(Evidence,
+-                Path.Combine(AppContext.BaseDirectory,"Assets","Mac229Meridian220KeyRanges.json"),other,Bank);
+-        }
++        Evidence = OperatingSystem.IsLinux()
++            ? Mac235Evidence.Load(Bank)
++            : TextbookEvidenceIndex.Load(Path.Combine(AppContext.BaseDirectory,"Assets","verified-links.json"));
+ 
+         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
+         {
+--- a/MedCore.App/Views/PracticeView.axaml.cs
++++ b/MedCore.App/Views/PracticeView.axaml.cs
+@@ -386,7 +386,7 @@
+         if (_current is null || TopLevel.GetTopLevel(this) is not Window owner) return;
+         var selected = _current;
+         var entries = App.Evidence.For(selected.Id)
+-            .Where(x => x.EditionId == selected.CatalogEditionID && x.ParagraphHash is not null && !x.Inferred)
++            .Where(x => x.EditionId == selected.CatalogEditionID && x.ParagraphHash is not null && (!x.Inferred || x.FromVerifiedRegistry))
+             .ToList();
+         var stack = new StackPanel { Spacing = 8, Margin = new Avalonia.Thickness(20) };
+         var status = new TextBlock { Name="EvidenceReviewStatus", TextWrapping=TextWrapping.Wrap, Text = entries.Count == 0
+@@ -408,7 +408,7 @@
+                 status.Text="正在核对本机原文…";
+                 var excerpt=await System.Threading.Tasks.Task.Run(()=>{
+                     var expected=VerifiedParagraphReader.TryOpenWithRange(path,item);
+-                    if(expected is not null||!OperatingSystem.IsLinux()||!VerifiedParagraphReader.IsReviewedNamespace(item.QuestionId,item.EditionId))
++                    if(expected is not null||!OperatingSystem.IsLinux()||(!item.FromVerifiedRegistry&&!VerifiedParagraphReader.IsReviewedNamespace(item.QuestionId,item.EditionId)))
+                         return expected;
+                     try
+                     {
+@@ -426,7 +426,7 @@
+                     status.Text="未找到匹配的本地版次或原文版本。请导入对应教材，未跳转到其它页。";
+                     return;
+                 }
+-                var printed=!item.PrintPageUnconfirmed&&string.IsNullOrWhiteSpace(item.ReviewNote)?$"第 {item.Page} 页":$"电子正文第 {item.Page} 页";
++                var printed=item.Inferred ? $"第 {item.Page} 页（页码推断）" : !item.PrintPageUnconfirmed&&string.IsNullOrWhiteSpace(item.ReviewNote)?$"第 {item.Page} 页":$"电子正文第 {item.Page} 页";
+                 if(excerpt.Start is int begin&&excerpt.Length is int length)
+                 {
+                     body.Text=null;
+--- a/MedCore.Core/Data/TextbookEvidence.cs
++++ b/MedCore.Core/Data/TextbookEvidence.cs
+@@ -8,6 +8,8 @@
+     string QuestionId, string EditionId, int Page, string Heading, string Anchor, bool Inferred, string? ParagraphHash=null, string? BookHash=null,
+     string? RangeHash=null,int? RangeLength=null,string? ReviewNote=null,IReadOnlyList<ReviewedTextSpan>? ExactSpans=null,bool PrintPageUnconfirmed=false)
+ {
++    public bool FromVerifiedRegistry { get; init; }
++
+     /// <summary>展示文本，与 macOS 版 KnowledgeEvidence.display 口径一致。</summary>
+     public string Display => Inferred
+         ? $"教材第 {Page} 页（页码为推断，待核实）"
+--- a/MedCore.Core/Data/VerifiedParagraphReader.cs
++++ b/MedCore.Core/Data/VerifiedParagraphReader.cs
+@@ -26,8 +26,8 @@
+     /// Caller must already verify the whole approved edition against bookHash.
+     public static Opened? FromPinnedPage(string pageText,string bookHash,string edition,int page,TextbookEvidence ev)
+     {
+-        if(ev.Inferred||ev.Page!=page||ev.EditionId!=edition||
+-           ev.BookHash!=bookHash||!IsReviewedNamespace(ev.QuestionId,edition))return null;
++        if((ev.Inferred&&!ev.FromVerifiedRegistry)||ev.Page!=page||ev.EditionId!=edition||
++           ev.BookHash!=bookHash||(!ev.FromVerifiedRegistry&&!IsReviewedNamespace(ev.QuestionId,edition)))return null;
+         var paragraph=FindParagraph(pageText,ev);
+         return paragraph is null?null:FindRange(paragraph,ev);
+     }
+@@ -35,7 +35,7 @@
+     {
+         if(ev.ExactSpans is {Count:>0} spans)
+         {
+-            if(!IsReviewedNamespace(ev.QuestionId,ev.EditionId)||paragraph.Length>60_000)return new(paragraph,null,null);
++            if((!ev.FromVerifiedRegistry&&!IsReviewedNamespace(ev.QuestionId,ev.EditionId))||paragraph.Length>60_000)return new(paragraph,null,null);
+             var previousEnd=0;
+             foreach(var s in spans)
+             {
+@@ -46,6 +46,12 @@
+                 previousEnd=s.Offset+s.Length;
+             }
+             return new(paragraph,spans[0].Offset,spans[0].Length,spans);
++        }
++        if(ev.FromVerifiedRegistry && !ev.Anchor.StartsWith("sha256:",StringComparison.Ordinal) && ev.Anchor.Length>0)
++        {
++            int anchorStart=paragraph.IndexOf(ev.Anchor,StringComparison.Ordinal);
++            if(anchorStart>=0 && paragraph.IndexOf(ev.Anchor,anchorStart+1,StringComparison.Ordinal)<0)return new(paragraph,anchorStart,ev.Anchor.Length);
++            return new(paragraph,null,null);
+         }
+         if(!IsReviewedNamespace(ev.QuestionId,ev.EditionId)||ev.RangeHash is not {Length:64} digest||
+            ev.RangeLength is not int width||width is <1 or >560||paragraph.Length>60_000)return new(paragraph,null,null);
+@@ -63,7 +69,7 @@
+     }
+     public static string? TryOpen(string path, TextbookEvidence evidence)
+     {
+-        if (evidence.Inferred || evidence.Page < 1 || evidence.Anchor.Length == 0 ||
++        if ((evidence.Inferred && !evidence.FromVerifiedRegistry) || evidence.Page < 1 || evidence.Anchor.Length == 0 ||
+             string.IsNullOrEmpty(evidence.ParagraphHash) || string.IsNullOrEmpty(evidence.BookHash) || !File.Exists(path)) return null;
+         var hashOnly=IsReviewedNamespace(evidence.QuestionId,evidence.EditionId)&&evidence.Anchor=="sha256:"+evidence.ParagraphHash;
+         // A hash marker is not textbook prose or a highlighted term.
+@@ -87,6 +93,7 @@
+     static string? FindParagraph(string pageText,TextbookEvidence evidence)
+     {
+         bool hashOnly=IsReviewedNamespace(evidence.QuestionId,evidence.EditionId)&&evidence.Anchor=="sha256:"+evidence.ParagraphHash;
++        if(evidence.FromVerifiedRegistry&&!hashOnly&&!pageText.Contains(evidence.Heading,StringComparison.Ordinal))return null;
+         string? unique=null;
+         foreach(var paragraph in pageText.Split("\n\n",StringSplitOptions.None))
+         {
+--- a/MedCore.App/Program.cs
++++ b/MedCore.App/Program.cs
+@@ -12,5 +12,12 @@
+         AppBuilder.Configure<global::MedCore.App.App>()
+             .UsePlatformDetect()
+             .WithInterFont()
++            .With(new Avalonia.Media.FontManagerOptions
++            {
++                FontFallbacks = [new Avalonia.Media.FontFallback
++                {
++                    FontFamily = new Avalonia.Media.FontFamily("avares://MedCore/Fonts#WenQuanYi Micro Hei")
++                }]
++            })
+             .LogToTrace();
+ }

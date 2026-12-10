@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:222",
+    "effectiveContentHash": "a70515d55f0c24f9015984d2436ad3180d75a2d4aa52c6af9dce599d25f74246",
+    "level": 2,
+    "reason": "区分肺外呼吸道与上、下呼吸道的不同划分标准，主支气管不可从肺外段漏掉。",
+    "confidence": "medium",
+    "basis": "第88页；D；本版对肺结构的简化表述不是完整组织学清单。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:223",
+    "effectiveContentHash": "3ed9a994ca8c0d5e0f0d8a9765dc8c0cc0da7ab7388ae44fb07f3d2c474c86b0",
+    "level": 1,
+    "reason": "直接再认主要喉软骨唯一给出的成对种类。",
+    "confidence": "high",
+    "basis": "第90页；E，杓状软骨左右各一。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:224",
+    "effectiveContentHash": "4c47587f5b4c1fad5c075012f833a8878e696844923fffaf265dd7d9dd6b200d",
+    "level": 2,
+    "reason": "按前庭裂和声门裂分区，区别喉中间腔、其侧方喉室及声门下腔。",
+    "confidence": "high",
+    "basis": "第92页；D；疏松黏膜下组织和易水肿在本题指声门下腔。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:225",
+    "effectiveContentHash": "031843e4437a2605f98a657a1e815503dd35ff9727e0ec67882c214bafdbecad",
+    "level": 1,
+    "reason": "固定记忆喉软骨中环状软骨构成完整环。",
+    "confidence": "high",
+    "basis": "D；C形气管环并不完整，题目也限定了喉。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:227",
+    "effectiveContentHash": "16865511d7ba745159b8c8371965e3c43bfec9e939ced0f3f28c597b9ca292dc",
+    "level": 1,
+    "reason": "直接回忆肺下界在指定腋中线的典型肋位。",
+    "confidence": "high",
+    "basis": "第96页；D，第8肋；胸膜下界更低。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:228",
+    "effectiveContentHash": "732d31a79a43cb7b63c9a9b6fdc632db64d26ef7254266dde7feb353c73cf03f",
+    "level": 2,
+    "reason": "区分肺尖钝圆和肺底向上凹陷的形态，顺带核对两肺位置及左右差别。",
+    "confidence": "high",
+    "basis": "第94页；C；肺底确实与膈相贴，但钝圆不成立。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:229",
+    "effectiveContentHash": "cd6e66f731f82816afe85338befbd1d922ff3b402c756fb342677682e075dacd",
+    "level": 2,
+    "reason": "区分气管分叉这一部位与气管镜具体识别的内部纵嵴标志。",
+    "confidence": "high",
+    "basis": "第94页；B，气管隆嵴，不仅是分叉本身。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:230",
+    "effectiveContentHash": "4c378b8b38b2e677e9ca4351351692896ee12d8c0914bac0bd94872ff0e2c85e",
+    "level": 2,
+    "reason": "在纵隔范围中区分两侧纵隔胸膜、下界膈及纵隔内容物，不把心与肺一同归于纵隔。",
+    "confidence": "high",
+    "basis": "第97页；D；两侧不是胸内筋膜。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:231",
+    "effectiveContentHash": "2be42cf38d1d44c72c5023762da6ec7cd986f3bab59b48649a43ff60ba9f2f3b",
+    "level": 1,
+    "reason": "按教材直接回忆鼻易出血区最常见位置。",
+    "confidence": "high",
+    "basis": "第89页；B，鼻中隔前下部；非临床个案诊断。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:232",
+    "effectiveContentHash": "fe8bf209347bbd5e1fcabb0d65d93c0a86d31cad52a551badecf3cf1f4d760ab",
+    "level": 1,
+    "reason": "直接回忆甲状软骨是最大喉软骨。",
+    "confidence": "high",
+    "basis": "第90页；A；两块板仅为说明。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:234",
+    "effectiveContentHash": "5b86bec2430a266a2db63dcdff618c504bfd3c29dc173a6d17dce5809424eb6b",
+    "level": 2,
+    "reason": "辨析鼻中隔并非单由软骨组成，须包括骨性部分与黏膜覆盖。",
+    "confidence": "medium",
+    "basis": "第89页鼻腔述及各边界和开口；D遗漏骨；B按教材鼻前庭特性。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:235",
+    "effectiveContentHash": "3708c42d6a0d306f12d9845af1bc8959cb4236e3c452d57cecae2f0f9cf96380",
+    "level": 1,
+    "reason": "直接回忆本版所列喉腔最狭窄处。",
+    "confidence": "high",
+    "basis": "第92页；C，声门裂；不以儿科生理或气道器械的口径问题取代本题比较。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:236",
+    "effectiveContentHash": "5f6ff816b2389b3b9343350678d422cea371f93d17afd2db6b005da1cdb4c4d0",
+    "level": 1,
+    "reason": "直接再认吞咽时发挥防误入作用的会厌。",
+    "confidence": "medium",
+    "basis": "C；会厌参与覆盖喉入口，勿将教材表述理解为气道保护只有单一机制。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:237",
+    "effectiveContentHash": "8d44ab78d207f823a438540ee7f3f2fce0cb321fe84cddc09776900620a88a8f",
+    "level": 2,
+    "reason": "比较左右主支气管管径、长度和走向，排除方向颠倒，同时核对气管壁和毗邻。",
+    "confidence": "high",
+    "basis": "第93–94页；B；右粗短较垂直，左细长较水平。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:238",
+    "effectiveContentHash": "38c536fb9956a17f2c80be1205addd40e0622cfb01e4c7d823a10dcf8b473f72",
+    "level": 1,
+    "reason": "直接回忆胸膜下界在已指定锁骨中线的一个肋位。",
+    "confidence": "high",
+    "basis": "第97页；B，第8肋；肺下缘第6肋。"
+  }
+]

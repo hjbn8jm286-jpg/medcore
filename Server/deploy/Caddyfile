@@ -1,0 +1,74 @@
+{
+    email {$ACME_EMAIL}
+    admin off
+}
+{$MEDCORE_DOMAIN} {
+    tls {
+        issuer acme
+    }
+    encode zstd gzip
+    @small not path /v1/private-library/files/*
+    request_body @small {
+        max_size 4MB
+    }
+    request_body /v1/private-library/files/* {
+        max_size 256MiB
+    }
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        -Server
+    }
+    handle_path /releases/macos/* {
+        root * /srv/mac-releases
+        file_server
+    }
+    handle_path /releases/windows/* {
+        root * /srv/medcore-public/releases/windows
+        file_server
+    }
+    handle {
+        reverse_proxy api:8000
+    }
+}
+
+getmedcore.com {
+    root * /srv/medcore-public
+    header X-Content-Type-Options nosniff
+    @homepage {
+        method GET HEAD
+        path /
+    }
+    handle @homepage {
+        rewrite * /index.html
+        file_server
+    }
+    @privacy {
+        method GET HEAD
+        path /trust/privacy.html /en/trust/privacy.html
+    }
+    handle @privacy {
+        header Referrer-Policy no-referrer
+        header Cache-Control "public, max-age=300"
+        file_server
+    }
+    @installer {
+        method GET HEAD
+        import /srv/medcore-public/downloads.caddy
+    }
+    handle @installer {
+        header Content-Disposition attachment
+        file_server
+    }
+    @static {
+        method GET HEAD
+        path /assets/*
+    }
+    handle @static {
+        file_server
+    }
+    handle {
+        respond 404
+    }
+}

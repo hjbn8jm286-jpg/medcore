@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:739",
+    "effectiveContentHash": "c4081cb8e4032809edcca1c95d0abbd0f0ea2087f147df796af9a0f323f0396e",
+    "level": 1,
+    "reason": "右纵沟后部与下腔静脉直接对应。",
+    "confidence": "high",
+    "basis": "本版肝脏面H形沟"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:64",
+    "effectiveContentHash": "d301ff03381208eb75677aa38ef379a8677fcc77adb7e2797666376433619072",
+    "level": 2,
+    "reason": "归类腹膜移行形成的网膜、韧带和系膜，排除其他系统结构。",
+    "confidence": "high",
+    "basis": "本版腹膜诸结构"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:740",
+    "effectiveContentHash": "de94989e16a406c6406e133074b00a227e0ddfda885805b7754587421f0047d4",
+    "level": 2,
+    "reason": "在给定路径中按胆汁从胆囊排出至十二指肠的顺序辨认，亦区分胆汁生成与储存；不是新情境应用。",
+    "confidence": "high",
+    "basis": "本版胆囊与输胆管道"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:65",
+    "effectiveContentHash": "e64faf3283720e9c5e8b7e458299114cf08f22f26b51c3096b42741da8eff4cd",
+    "level": 2,
+    "reason": "须辨认齿状线两侧组织和引流、支配的分组差异；线是界标而非肠腔隔断。",
+    "confidence": "medium",
+    "basis": "本版肛管、直肠静脉丛、齿状线上下淋巴引流及肛神经分布；D解析偏简"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:741",
+    "effectiveContentHash": "9b3b55fc8430fc5c6b2d7099dd10f99f02b3b18e0b7d78bce1b7ead1082b3b90",
+    "level": 1,
+    "reason": "胰头与十二指肠包绕关系为直接固定事实；其他选项错属肝或误作仅外分泌。",
+    "confidence": "high",
+    "basis": "本版消化腺·胰"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:70",
+    "effectiveContentHash": "bb1f80d351afc2f8be9ede7ceffd03737facb927511bbb92ade7567df10aa648",
+    "level": 2,
+    "reason": "完整识别网膜孔四个方向的局部邻接界限，不是推导未知新剖面。",
+    "confidence": "medium",
+    "basis": "本版第85–86页图2-24至2-26和网膜囊段；四界未见单一正文列举"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:747",
+    "effectiveContentHash": "3aa7d6bbfddb5c5a1e8a568b0cc88aa77e7b3cd9edc964915f141c431473cdeb",
+    "level": 2,
+    "reason": "在题定版本的系膜关系里排除降结肠，其他选项确有相应系膜。",
+    "confidence": "high",
+    "basis": "本版第80–81页降结肠无系膜及第87页系膜分类"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:71",
+    "effectiveContentHash": "5767b438a7073f397de0100572b1502e5e527615d9ce5dc6611bf5a5b8ff15c6",
+    "level": 2,
+    "reason": "完整作答需分清四部分、胰头胰尾邻接、分泌分类与腹膜关系。",
+    "confidence": "high",
+    "basis": "本版消化腺·胰与腹膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:832",
+    "effectiveContentHash": "a6988c8fea11fd666f78a7db9393b39c6e3740c0c8cf564e8d679ddc2a7b0d75",
+    "level": 1,
+    "reason": "舌体前2/3、舌根后1/3是直接比例事实，B次序互换；其余与教材段吻合。",
+    "confidence": "high",
+    "basis": "本版舌的形态"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:72",
+    "effectiveContentHash": "efbc8117e461ff9eb154d9776a69cf5861835f606a4ab7e91425bafcb32880c3",
+    "level": 1,
+    "reason": "肝胃和肝十二指肠韧带是小网膜的直接两部分清单。",
+    "confidence": "high",
+    "basis": "本版腹膜·小网膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:833",
+    "effectiveContentHash": "41c0255ee63fc36a21534c4deea9a5dca48b13c29bf3f442631c932f829414ca",
+    "level": 2,
+    "reason": "将镜下可识别的直肠横襞与弯曲、皱襞形态、壶腹和邻接方向区分。",
+    "confidence": "high",
+    "basis": "本版直肠弯曲和结构；正文说明肠镜须注意横襞位置，支持作为定位参考"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:73",
+    "effectiveContentHash": "248cad19ff2a36ff99cd0920a7297fc60ab657b750be159efd416b1b621c165b",
+    "level": 1,
+    "reason": "三处食管狭窄是同一个教材固定位置清单。",
+    "confidence": "high",
+    "basis": "本版食管的狭窄"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:835",
+    "effectiveContentHash": "347ab014c28c321854a20e5d3d7f62792b8ea76c2b31a09af922856733327a78",
+    "level": 2,
+    "reason": "从一组体表投影中识别左右测量标志的肋和肋间隙区别，无新标定图。",
+    "confidence": "high",
+    "basis": "本版肝的体表投影"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:74",
+    "effectiveContentHash": "175964132dd35e6852f363c95b694203a5d8eca078229618ec15de157961a04f",
+    "level": null,
+    "reason": "A/B/D/E符合一般咽肌理论，C可由迷走咽支排除；但本版可读原文只明确述咽丛分布于咽缩肌，未锁定三组咽提肌、腭咽肌归属和咽缩收缩顺序。保留待补同版材料，不判断键本身错。",
+    "confidence": "hold",
+    "basis": "本版咽的结构及迷走神经咽支；其余关键文字未找到"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:3",
+    "effectiveContentHash": "897870922aca8d14ee30bdfb77aff42c8de3d5a58a16dbb175a4cb047cea8495",
+    "level": 3,
+    "reason": "在阑尾尖不同朝向的标本情境下应用根部固定的结肠带汇合标志，排除仅随尖端变化的线索。",
+    "confidence": "high",
+    "basis": "本版第80页阑尾位置与根部定位"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:75",
+    "effectiveContentHash": "790fd9c736b7dee8805f15ad056843cca8cea8fce7d7083254668e96e37709da",
+    "level": 1,
+    "reason": "直接复认鼻咽、口咽、喉咽三项固定清单。",
+    "confidence": "high",
+    "basis": "本版咽的分部"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:190",
+    "effectiveContentHash": "8593dcfd46e175a365c84407da36be2c2faec0d3e77d1ebf8b7dbf95e9f7ceab",
+    "level": 1,
+    "reason": "直接辨认球部位于十二指肠上部。",
+    "confidence": "high",
+    "basis": "本版十二指肠分部"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:270",
+    "effectiveContentHash": "ba45ebe672413ff1da9e7a43e79d9d95d70d929bd9724f3957f44fdf84aeff7b",
+    "level": 2,
+    "reason": "按区别直肠的三个典型外形标志归类；系膜并非沿结肠各段共有的外形特征，不列入主特征。",
+    "confidence": "high",
+    "basis": "本版第79页结肠、盲肠三项特征及直肠段"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:191",
+    "effectiveContentHash": "a94d6ff1458a652b11e222ffd7706ade913a613f308075fbabf4a6c58183bee1",
+    "level": 1,
+    "reason": "在题干已给窝及两侧弓的情况下直接复认窝内的腭扁桃体。",
+    "confidence": "high",
+    "basis": "本版第75页口咽"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:272",
+    "effectiveContentHash": "ed428330d90d96031286319abd5c4c8e0bb9822458bda7b34ecda596d2914b2c",
+    "level": 2,
+    "reason": "确定三项直接连通而非同段近邻，区分回盲口、阑尾开口及上续升结肠。",
+    "confidence": "high",
+    "basis": "本版第79–80页盲肠及阑尾"
+  }
+]

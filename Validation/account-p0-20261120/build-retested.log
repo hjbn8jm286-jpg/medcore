@@ -1,0 +1,888 @@
+[0/1] Planning build
+Building for debugging...
+[0/6] Write sources
+[2/6] Write swift-version--1AB21518FC5DEDBE.txt
+[4/9] Emitting module MedCoreCore
+[5/9] Compiling MedCoreCore PendingLogout.swift
+[6/9] Compiling MedCoreCore CryptoService.swift
+[7/13] Compiling MedCoreCore TextbookSelectionAI.swift
+[8/13] Compiling MedCoreCore HTTPSyncTransport.swift
+[9/13] Compiling MedCoreCore KnowledgeExcerptQuiz.swift
+[10/13] Compiling MedCoreCore RubricReview.swift
+[11/63] Compiling MedCore DriveQuestionSync.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[12/63] Compiling MedCore EditionPractice.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[13/63] Compiling MedCore EmailAccountView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[14/63] Compiling MedCore ExactPublicKnowledgeLinks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[15/63] Compiling MedCore ExamBlueprintSuggestion.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[16/63] Compiling MedCore ExamDocuments.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[17/63] Compiling MedCore ExamScopeControls.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[18/63] Compiling MedCore ExamSessionView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[19/63] Compiling MedCore ExchangeView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[20/63] Compiling MedCore ExportInterfaceTranslations.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[21/63] Compiling MedCore GoogleAccountView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[22/63] Compiling MedCore GoogleLoopbackReceiver.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[23/63] Compiling MedCore HiddenExamTimerChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[24/63] Compiling MedCore InlineExamPersistenceChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[25/63] Compiling MedCore InlineTextbookPane.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[26/63] Compiling MedCore KnowledgeBinding.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[27/63] Compiling MedCore KnowledgeExcerptQuizChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[28/63] Compiling MedCore KnowledgeExcerptQuizView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[29/63] Compiling MedCore KnowledgeLoadLifecycle.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[30/63] Compiling MedCore KnowledgeView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[31/63] Compiling MedCore LocalKnowledgeCoverage.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[32/63] Compiling MedCore LocalKnowledgeDynamicChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[33/63] Compiling MedCore LocalKnowledgeLookup.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[34/63] Compiling MedCore LocalKnowledgeMatcher.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[35/63] Emitting module MedCore
+[36/63] Compiling MedCore AChapterBankEvidenceChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[37/63] Compiling MedCore AChapterBankTextbookEvidence.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[38/63] Compiling MedCore AExamEvidenceChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[39/63] Compiling MedCore AExamTextbookEvidence.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[40/63] Compiling MedCore AIReviewViews.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[41/63] Compiling MedCore AccountDataControls.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[42/63] Compiling MedCore ActualContentTranslationChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[43/63] Compiling MedCore AnswerCorrectionPreview.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[44/63] Compiling MedCore AppIconSettings.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[45/63] Compiling MedCore AppleAccountView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[46/63] Compiling MedCore ApprovedTCMEvidence.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[47/63] Compiling MedCore ApprovedTCMQuestions.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[48/63] Compiling MedCore BundledUrinaryQuestions.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[49/63] Compiling MedCore CatalogLabel.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[50/63] Compiling MedCore ChapterDirectory.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[51/63] Compiling MedCore ChapterResourceSelectionView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[52/63] Compiling MedCore CommunitySubmission.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[53/63] Compiling MedCore ContentAdaptationCoordinator.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[54/63] Compiling MedCore ContentExplanationChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[55/63] Compiling MedCore ContentTranslationBatchChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[56/63] Compiling MedCore CuratedTCMTranslation.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[57/63] Compiling MedCore DeepSeekDesk.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[58/63] Compiling MedCore DeepSeekModelPicker.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[59/63] Compiling MedCore DocumentBridge.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[60/63] Compiling MedCore DocumentEditor.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[61/135] Compiling MedCore ReviewedTCMBankEvidenceChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[62/135] Compiling MedCore ReviewedTextbookTranslationView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[63/135] Compiling MedCore SearchCompletions.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[64/135] Compiling MedCore SearchHighlights.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[65/135] Compiling MedCore SelectableQuestionText.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[66/135] Compiling MedCore ShortcutSettings.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[67/135] Compiling MedCore SidebarControl.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[68/135] Compiling MedCore StudyGenerator.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[69/135] Compiling MedCore StudyLanguage.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[70/135] Compiling MedCore StudyNotifications.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[71/135] Compiling MedCore StudyView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[72/135] Compiling MedCore SyncConflictPanel.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[73/135] Compiling MedCore SystemFileActions.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[74/135] Compiling MedCore TCMTextbookLinks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[75/135] Compiling MedCore TextbookCandidateChecks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[76/135] Compiling MedCore TextbookEvidenceEntry.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[77/135] Compiling MedCore TextbookEvidenceSet.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[78/135] Compiling MedCore TextbookMarkDraft.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[79/135] Compiling MedCore TextbookOriginalView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[80/135] Compiling MedCore TextbookSections.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[81/135] Compiling MedCore TextbookSelectionAIView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[82/135] Compiling MedCore TopicReviewView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[83/135] Compiling MedCore UpdateApprovedPackage.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[84/135] Compiling MedCore VerifiedTextbookLinks.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/StudyView.swift:363:17: warning: no calls to throwing functions occur within 'try' expression
+ 361 |                 // Changing language must keep the window interactive. Inventory runs
+ 362 |                 // in this background task and must not wait for every translation job.
+ 363 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 364 |                 for target in adaptationTargets {
+ 365 |                     try Task.checkCancellation()
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[85/135] Compiling MedCore LocalTCMTextbookCandidateChecks.swift
+[86/135] Compiling MedCore LocalTCMTextbookCandidateMatcher.swift
+[87/135] Compiling MedCore LocalTextbookCandidateLookup.swift
+[88/135] Compiling MedCore LocalTextbookCandidateMatcher.swift
+[89/135] Compiling MedCore MedCoreApp.swift
+[90/135] Compiling MedCore MedCoreSettings.swift
+[91/135] Compiling MedCore MixedQuestionPractice.swift
+[92/135] Compiling MedCore MultiAnchorRegressionChecks.swift
+[93/135] Compiling MedCore NativePanels.swift
+[94/135] Compiling MedCore NoteImportService.swift
+[95/135] Compiling MedCore OriginalReadingTools.swift
+[96/135] Compiling MedCore PDFQuizBook.swift
+[97/135] Compiling MedCore PDFQuizImport.swift
+[98/135] Compiling MedCore PaperOutput.swift
+[99/135] Compiling MedCore PaperSyncAdapter.swift
+[100/135] Compiling MedCore PaperView.swift
+[101/135] Compiling MedCore PasteQuestionsView.swift
+[102/135] Compiling MedCore PersonalCenterView.swift
+[103/135] Compiling MedCore PersonalControls.swift
+[104/135] Compiling MedCore PostAnswerEvidenceAIEntry.swift
+[105/135] Compiling MedCore PrivateEditionMetadataChecks.swift
+[106/135] Compiling MedCore PrivateImportLinkChecks.swift
+[107/135] Compiling MedCore PrivatePointEditor.swift
+[108/135] Compiling MedCore PrivateSyncRuntime.swift
+[109/135] Compiling MedCore ProtocolMetadataSyncAdapter.swift
+[110/135] Compiling MedCore PublicKnowledgeImages.swift
+[111/135] Compiling MedCore PublicKnowledgePresentation.swift
+[112/135] Compiling MedCore PublicPracticeCatalogView.swift
+[113/135] Compiling MedCore QuestionCapture.swift
+[114/135] Compiling MedCore QuestionContentTranslationView.swift
+[115/135] Compiling MedCore QuestionEditionContext.swift
+[116/135] Compiling MedCore QuestionImageExport.swift
+[117/135] Compiling MedCore QuestionKnowledgeEntry.swift
+[118/135] Compiling MedCore QuestionStudyDetail.swift
+[119/135] Compiling MedCore QuizPractice.swift
+[120/135] Compiling MedCore ReaderRealLayoutChecks.swift
+[121/135] Compiling MedCore RelatedEvidenceAI.swift
+[122/135] Compiling MedCore RelatedQuestionsView.swift
+[123/135] Compiling MedCore RemoteAnnouncements.swift
+[124/135] Compiling MedCore RemoteChapters.swift
+[125/135] Compiling MedCore ResourceLibraryView.swift
+[126/135] Compiling MedCore ReviewedAnatomyIntakeEvidence.swift
+[127/135] Compiling MedCore ReviewedAnatomyIntakeEvidenceChecks.swift
+[128/135] Compiling MedCore ReviewedKnowledgeLinks.swift
+[129/135] Compiling MedCore ReviewedLocalizedContentChecks.swift
+[130/135] Compiling MedCore ReviewedPublicCorrectionsChecks.swift
+[131/135] Compiling MedCore ReviewedQuizLocalizations.swift
+[132/135] Compiling MedCore ReviewedTCMBankEvidence.swift
+[132/135] Write Objects.LinkFileList
+[133/135] Linking MedCore
+[134/135] Applying MedCore
+Build of product 'MedCore' complete! (38.79s)

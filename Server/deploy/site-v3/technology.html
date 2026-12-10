@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>核心技术 — MedCore</title>
+<meta name="description" content="MedCore 技术架构：KnowledgeLink 知识点关联、SmartDedup 题目去重、IntelliLevel 难度分级、教材依据定位与跨平台数据架构。">
+<meta property="og:title" content="核心技术 — MedCore">
+<meta property="og:image" content="assets/img/icon.png">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/ds.css">
+</head>
+<body>
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <div class="eyebrow">Technology</div>
+    <h1>四个已在产品中运行的引擎</h1>
+    <p class="lead">这一页只写已经实现并能演示的部分。没有虚构的准确率、没有未上线的能力。</p>
+  </div></div>
+
+  <section id="knowledgelink">
+    <div class="wrap">
+      <div class="feature feature-solo">
+        <div class="feature-text">
+          <div class="eyebrow">01 · KnowledgeLink</div>
+          <h2>知识点关联引擎</h2>
+          <p><strong>技术定位：</strong>在题目与知识点之间建立多对多关联，让「练什么」和「考什么」对上。</p>
+          <p><strong>如何工作：</strong>知识点以「教材 + 章节 + 知识点名」生成稳定标识；题目与知识点的关联持久化在本机数据库，按知识点聚合后统计题量。</p>
+          <p><strong>使用场景：</strong>复习到某一章时，先看该章哪些知识点题目密集，再决定把时间放在哪里。</p>
+          <div class="table-wrap" style="margin-top:var(--s3)">
+            <table>
+              <thead><tr><th>能力</th><th>状态</th></tr></thead>
+              <tbody>
+                <tr><td>知识点与题目多对多关联</td><td><span class="badge badge-ok">已实现</span></td></tr>
+                <tr><td>按关联题量排序</td><td><span class="badge badge-ok">已实现</span></td></tr>
+                <tr><td>知识点搜索</td><td><span class="badge badge-ok">已实现</span></td></tr>
+                <tr><td>知识点间关系类型（前置、鉴别等）</td><td><span class="badge badge-wip">规划中</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-soft" id="smartdedup">
+    <div class="wrap">
+      <div class="feature feature-solo">
+        <div class="feature-text">
+          <div class="eyebrow">02 · SmartDedup</div>
+          <h2>智能题目去重</h2>
+          <p><strong>技术定位：</strong>避免同一道题在题库中反复出现，也避免重复录入。</p>
+          <p><strong>如何工作：</strong>分两级。第一级按「题型 + 规范化题干 + 排序后的选项」计算 SHA-256 内容哈希，判定完全相同；第二级对题干做全角半角归一化、去除空白与标点后计算 Levenshtein 距离，找出近似重复。</p>
+          <p><strong>使用场景：</strong>导入题库或新增私人题时自动跳过重复项；也可以主动扫描现有题库，列出疑似重复对交人工判断。</p>
+          <ul class="feature-list">
+            <li>内容哈希：选项顺序不同也能识别为同一题</li>
+            <li>近似匹配：可调阈值，默认 86%</li>
+            <li>扫描结果只作为线索，不做自动删除</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="intellilevel">
+    <div class="wrap">
+      <div class="feature feature-solo">
+        <div class="feature-text">
+          <div class="eyebrow">03 · IntelliLevel</div>
+          <h2>题目难度分级</h2>
+          <p><strong>技术定位：</strong>给每道题一个 L1–L5 等级，用于组卷时按难度区间抽取。</p>
+          <p><strong>如何工作：</strong>依据题型（判断最浅，论述最深）、选项数量与题干长度给出初始等级，写入本机 <code>question_level</code> 表；人工可覆盖为 manual 来源。</p>
+          <p><strong>使用场景：</strong>基础阶段只抽 L1–L2；冲刺阶段抽 L4–L5。难度分级与题目一起同步，换设备后保持一致。</p>
+          <div class="table-wrap" style="margin-top:var(--s3)">
+            <table>
+              <thead><tr><th>等级</th><th>名称</th><th>典型题型</th></tr></thead>
+              <tbody>
+                <tr><td>L1</td><td>基础记忆</td><td>判断、简单填空</td></tr>
+                <tr><td>L2</td><td>概念理解</td><td>单选、名词解释</td></tr>
+                <tr><td>L3</td><td>情境应用</td><td>多选、配伍</td></tr>
+                <tr><td>L4</td><td>综合分析</td><td>简答、多选组合</td></tr>
+                <tr><td>L5</td><td>拓展推理</td><td>论述、病例分析</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-soft" id="anchor">
+    <div class="wrap">
+      <div class="feature feature-solo">
+        <div class="feature-text">
+          <div class="eyebrow">04 · Anchor</div>
+          <h2>教材依据匹配与定位</h2>
+          <p><strong>技术定位：</strong>把题目连回教材原文的具体页与段落，而不是只给一句解析。</p>
+          <p><strong>如何工作：</strong>教材原文以「第 N 页」分页解析；题目到页码的映射保存在人工审核过的链接数据中，每条包含页码、所在标题、锚点原文与段落哈希。界面按三种口径显示：已核实页码、推断页码（标注待核实）、无定位。</p>
+          <p><strong>使用场景：</strong>做错时点「教材依据」，直接跳到原文那一段，看到完整上下文而不是断章取义的一句话。</p>
+          <ul class="feature-list">
+            <li>没有依据时明确显示「待核实（无教材定位）」</li>
+            <li>绝不编造页码，也不跳转到第一页敷衍</li>
+            <li>链接数据随应用发布，离线可用</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:var(--s4)">
+        <div class="eyebrow">数据架构</div>
+        <h2>跨平台共用一套数据结构</h2>
+        <p class="lead">macOS 与 Windows 客户端读写同构的本地数据库表，并通过同一套同步接口与服务器交换记录。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>数据</th><th>本地表</th><th>是否同步</th></tr></thead>
+          <tbody>
+            <tr><td>练习记录</td><td><code>attempts</code></td><td>是</td></tr>
+            <tr><td>错题</td><td><code>mistakes</code></td><td>是</td></tr>
+            <tr><td>收藏 / 掌握 / 笔记</td><td><code>annotations</code></td><td>是</td></tr>
+            <tr><td>私人题目</td><td><code>private_questions</code></td><td>是</td></tr>
+            <tr><td>私人知识点</td><td><code>private_knowledge</code></td><td>是</td></tr>
+            <tr><td>题目难度</td><td><code>question_level</code></td><td>本机</td></tr>
+            <tr><td>公共题库与教材</td><td>随包发布</td><td>不传输</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:var(--s3);font-size:13px">
+        同步采用增量记录与版本号比对；新记录以版本 0 提交，冲突由服务端返回当前版本，客户端按最新版本重试或标记删除。
+      </p>
+    </div>
+  </section>
+
+  <section class="section-soft">
+    <div class="wrap">
+      <div class="center">
+        <h2>想确认这些是不是真的？</h2>
+        <p class="lead" style="margin:0 auto var(--s4)">下载后打开对应界面即可逐项核对。技术页上的每一项都对应产品中一个可以点开的页面。</p>
+        <a class="btn btn-primary btn-lg" href="download.html">下载 MedCore</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>

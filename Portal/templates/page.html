@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% from "macros.html" import featurecards,form with context %}
+{% block body %}
+{% if page=='home' %}
+{% include '_home.html' %}
+{% else %}
+<div class="pagehead"><a class="crumb" href="{{url()}}">MedCore</a><span class="crumb"> / {{t(*P[page])}}</span><h1>{{t(*P[page])}}</h1><p class="lead">{{t(*intro)}}</p></div>
+{% for msg in get_flashed_messages() %}<p class="notice" role="status">{{msg}}</p>{% endfor %}
+{% if page=='account' %}{% include '_account.html' %}
+{% elif page=='privacy' %}{% include '_privacy.html' %}
+{% elif page=='admin' %}{% include '_admin.html' %}
+{% elif page in ('download','changelog') %}{% include '_downloads.html' %}
+{% elif page in ('features','textbooks','practice','ai','help') %}{% include '_study_pages.html' %}
+{% else %}<div class="reading">{% for title,copy in sections %}<section><h2>{{t(*title)}}</h2><p>{{t(*copy)}}</p></section>{% endfor %}</div>{% endif %}{% endif %}{% endblock %}

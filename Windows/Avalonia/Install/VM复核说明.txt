@@ -1,0 +1,8 @@
+在 Parallels Windows 11 里双击本目录的 run-verify-103.cmd
+或 PowerShell 执行：
+  powershell -ExecutionPolicy Bypass -File \\Mac\Home\Documents\ChatGPT\MedCore\Windows\Avalonia\Install\verify-isolated-103.ps1
+
+结果会写到：
+  \\Mac\Home\Documents\ChatGPT\MedCore\Windows\Avalonia\artifacts\verify-vm-1.0.3-230.txt
+
+不会碰开始菜单 / 桌面 / 个人 %LOCALAPPDATA%\MedCore。

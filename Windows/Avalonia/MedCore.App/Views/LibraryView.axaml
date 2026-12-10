@@ -1,0 +1,39 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.LibraryView">
+  <Grid ColumnDefinitions="280,*" Margin="20">
+    <!-- 左：教材（一个安装包 = 一本教材，与 macOS 一致） -->
+    <StackPanel Grid.Column="0" Margin="0,0,16,0" Spacing="8">
+      <TextBlock Text="教材与题库" FontSize="22" FontWeight="Bold"/>
+      <TextBlock x:Name="BookSummary" Foreground="Gray"/>
+      <ListBox x:Name="BookList" SelectionChanged="OnBookChanged" Height="620"/>
+    </StackPanel>
+
+    <!-- 右：该教材的章节目录 -->
+    <Grid Grid.Column="1" RowDefinitions="Auto,*">
+      <StackPanel Grid.Row="0" Spacing="4" Margin="0,0,0,10">
+        <TextBlock x:Name="ChapterTitle" Text="章节目录" FontSize="18" FontWeight="SemiBold"/>
+        <TextBlock x:Name="ChapterSummary" Foreground="Gray"/>
+      </StackPanel>
+      <ScrollViewer Grid.Row="1">
+        <ItemsControl x:Name="ChapterList">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Border CornerRadius="6" Padding="12" Margin="0,0,0,8"
+                      Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+                <Grid ColumnDefinitions="*,Auto">
+                  <StackPanel Grid.Column="0" Spacing="3">
+                    <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                    <TextBlock Text="{Binding Detail}" Foreground="Gray" TextWrapping="Wrap"/>
+                  </StackPanel>
+                  <Button Grid.Column="1" Content="练习" Tag="{Binding Name}" Click="OnPractice"
+                          VerticalAlignment="Center"/>
+                </Grid>
+              </Border>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </ScrollViewer>
+    </Grid>
+  </Grid>
+</UserControl>

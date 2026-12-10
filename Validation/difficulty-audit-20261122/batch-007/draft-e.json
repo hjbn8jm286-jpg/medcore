@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:353",
+    "effectiveContentHash": "450881fd25732701de98e64d48a727883d39b639b02e0a14910eecbcfc4b0690",
+    "level": 1,
+    "reason": "直接回忆各种致病因素总称邪气。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文155页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:407",
+    "effectiveContentHash": "caf64a7007f0d85b2cc0045a973f7de5baa89fab464fac25253975ad41904712",
+    "level": 2,
+    "reason": "区分邪气造成的直接损害与对发病、病性的其他作用，完整选功能、形质和体质变化。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文155页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:431",
+    "effectiveContentHash": "8ed03b64ed9c7676a9a5897e39fabc595cc5e47db92813499875db9fc9cb338b",
+    "level": 1,
+    "reason": "复述内生五邪的定义、生成前提及五项固定内容。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文170页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:354",
+    "effectiveContentHash": "eab1faa65bb6a96f9a2c366ddd10b399842234ca3720387f8d4049197a32f088",
+    "level": null,
+    "reason": "题干明指本版“第七章”正气小节；所依据的正气作用段落实际是第八章第一节，题干所指范围错误。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文154页；章题见153页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:408",
+    "effectiveContentHash": "c7a3e78f6501a2edc671400e499c13d83b360022a7c76277d74c6ea3bc1ddf5c",
+    "level": 2,
+    "reason": "按体质影响的本科分类辨认易感、倾向和从化证候，排除非此处的病位病情与外界病邪类型。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文157页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:512",
+    "effectiveContentHash": "d99eb7d881c240ce6d0ccf45af3a83873efe39e3b31a0195dd5ee3701a364d6e",
+    "level": 1,
+    "reason": "直接回忆实中夹虚是邪实为主而兼正虚。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文160页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:355",
+    "effectiveContentHash": "5e110b6bfb2de30d26dd9bc2667cbbc368e3ff054d545a8c936d701c78e2cc36",
+    "level": 2,
+    "reason": "按本段列举的侵害表现区别功能形质或体质损伤与未单列的自愈能力变化。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文155页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:409",
+    "effectiveContentHash": "fd11829c00e37c91b89ffa56b6a4699e6947c17d464591067aca07d9e596f078",
+    "level": 2,
+    "reason": "区分“正气与发病”三项与正气本身防御修复等作用。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154–155页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:356",
+    "effectiveContentHash": "62cd3e2700fe0ca19037c1bdbb29a3af5c8f14170311c5f51e1ea4531f93b5fb",
+    "level": 2,
+    "reason": "依即发与徐缓起病的熟悉分界排除长期思虑内伤，而非情志剧变。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文157页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:410",
+    "effectiveContentHash": "b1c8d903b106eb10a7af408e1b4c63dc9cbdb4e79c16b7f9e4b23824441bb422",
+    "level": 1,
+    "reason": "列项均取自教材感邪即发的典型门类，可直接再认。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文157页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:357",
+    "effectiveContentHash": "7dda5636c69ec02051e6b37136b3ff2c915408a0d1a4394821c926183c70e2ef",
+    "level": 1,
+    "reason": "该冬伤于寒的引文是教材伏而后发条目的原例。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文158页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:411",
+    "effectiveContentHash": "3e6e23785bd86c5275fc863298a103b2793ecf3224d63ea98178ab51ad597cda",
+    "level": 2,
+    "reason": "区分余邪、正虚、诱因三项一般机制以及诱因的用药、劳累实例。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文158–159页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:358",
+    "effectiveContentHash": "80618fea5ccfd222a9db40cd3bcb7b92874ff21b196bf3bf1230568d14fca102",
+    "level": 1,
+    "reason": "直接提取体质影响对特定病邪易感性的教材事实。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文157页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:412",
+    "effectiveContentHash": "4a1442263014e679b1d16dd65e8f5ec99704fd3915f0358d0d9ccf494690dba1",
+    "level": 2,
+    "reason": "辨认复发三型并排除合病与并病。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文158–159页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:359",
+    "effectiveContentHash": "0e6a7bc713dad979c2ac490a53556bbabbb12a27dd9e0ad5ced56c8f3f873713",
+    "level": 3,
+    "reason": "把原病未愈、又产生相关新病的具体演变归为继发，避免只据历时判为徐发。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文158页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:413",
+    "effectiveContentHash": "f10dcea0217f2c81aeec64e1f02c72286544b3b50270d574c9d6a5cd7e9d4a29",
+    "level": 2,
+    "reason": "辨析邪正盛衰解释发病、虚实和转归的范围，并排除主要属阴阳关系的条目。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文154、159–161页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:360",
+    "effectiveContentHash": "72ad3a677998062b3c4bcf99e7d4f73cfb994fc81a2a1159fefc78afb0309787",
+    "level": 1,
+    "reason": "恢复期因饮食不慎再发是本版疾病少愈即复发的直接举例，可再认。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文158页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:414",
+    "effectiveContentHash": "2b544b38ed41a593efa10be43054f38a2e87bf130899982df5ae9e154cbc67e4",
+    "level": 2,
+    "reason": "核对阴不足、凉润宁静减退、相对阳亢、虚热与虚性兴奋是否同属偏衰机制。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文163页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:361",
+    "effectiveContentHash": "40f87910055d2dc9e69702236d00cc568df8efd405ee9fd69990cc9f950f44e1",
+    "level": 2,
+    "reason": "用正气盛衰这一共同中介区分体质、精神与邪气性质或部位。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文156–157页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:415",
+    "effectiveContentHash": "001489063a5f951e75e6463ecaffd077a0c56b96124f40bcd8b12d773a22c664",
+    "level": 2,
+    "reason": "辨认常见直接或渐进耗阳、失津和亡阴导致亡阳；寒湿伤表不是并列的亡阳原因。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文165页"
+  }
+]

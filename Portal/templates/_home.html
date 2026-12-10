@@ -1,0 +1,36 @@
+<section class="hero study-hero">
+  <div class="herocopy">
+    <p class="kicker"><span></span>{{t('医学学习工作台','Medical learning workspace')}}</p>
+    <h1>{{t('从一道错题，','From a missed question')}}<br><em>{{t('回到教材原文。','back to the textbook.')}}</em></h1>
+    <p class="lead">{{t(*intro)}}</p>
+    <div class="actions">
+      {% if releases %}<a class="button primary" download href="/downloads/{{releases[0].name}}">{{t('下载 Mac 版','Download for Mac')}} <span aria-hidden="true">↓</span></a>{% endif %}
+      <a class="button" href="{{url('download')}}#platforms">{{t('查看其他平台','Other platforms')}} <span aria-hidden="true">→</span></a>
+    </div>
+    {% if releases %}<small>MedCore {{releases[0].version}} ({{releases[0].build}}) · macOS {{releases[0].minimum_macos}}+</small>{% endif %}
+  </div>
+  {% set steps=[
+    ('review',t('查看解析','Review the answer'),t('这道肾实质题选错了 E。对照正确选项 D，阅读参考解析。','Answer E was marked incorrect. Compare it with D and read the explanation.')),
+    ('evidence',t('定位教材','Find the passage'),t('打开第六版《人体解剖学》，查看原文页标 99 和定位短句。','Trace the answer to page label 99 in Human Anatomy, 6th edition. The source excerpt is in Chinese.')),
+    ('practice',t('回到练习','Return to practice'),t('回到随堂测验，再做一次这道肾实质题。','Try the renal parenchyma question again in a practice quiz.'))
+  ] %}
+  <div class="study-gallery" data-gallery>
+    <div class="study-controls" role="group" aria-label="{{t('选择学习步骤','Choose a study step')}}">
+      {% for id,title,caption in steps %}<a href="#study-{{id}}" data-step>{{title}}</a>{% endfor %}
+    </div>
+    <div class="study-film" data-film tabindex="0" role="region" aria-label="{{t('MedCore 学习过程截图','MedCore study walkthrough')}}">
+      {% for id,title,caption in steps %}
+      <figure id="study-{{id}}" class="study-frame">
+        <a href="/assets/build235-{{id}}-{{lang}}.webp" aria-label="{{t('查看大图','View full-size screenshot')}} · {{title}}">
+          <img src="/assets/build235-{{id}}-{{lang}}.webp" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} alt="{{title}} · {{caption}}">
+        </a>
+        <figcaption><span>{{caption}}</span><small>MedCore · Build 235</small></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="band"><div class="sectionhead"><h2>{{t('学习工具','Study tools')}}</h2><a href="{{url('features')}}">{{t('功能总览','All features')}} →</a></div>{{featurecards()}}</section>
+{% if releases %}{% set current=releases[0] %}
+<section class="band home-release"><div class="sectionhead"><h2>{{t('本版更新','What’s new')}} · {{current.version}} ({{current.build}})</h2><a href="{{url('changelog')}}">{{t('全部更新记录','All release notes')}} →</a></div>
+<p>{{current.en if lang=='en' else current.zh}}</p></section>{% endif %}

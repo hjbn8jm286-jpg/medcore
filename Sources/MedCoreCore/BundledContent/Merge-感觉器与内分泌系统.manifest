@@ -1,0 +1,15 @@
+{
+  "packageID": "E1CB0010-0000-4000-8000-000000000012",
+  "title": "人体解剖学",
+  "questionCount": 31,
+  "sha256": "cb1c5352bd7d9078fcd1326e4fc3357efcff48b3938d50808e45d99e1bc73b6b",
+  "schemaVersion": 2,
+  "contentVersion": 3,
+  "chapterTitle": "感觉器与内分泌系统",
+  "chapterID": "E1CB0011-0000-4000-8000-000000000012",
+  "knowledgeCount": 0,
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "developmentOnly": false,
+  "medicallyReviewed": true,
+  "originDevelopmentOnly": true
+}

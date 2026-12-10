@@ -1,0 +1,9 @@
+tar: boot.S: time stamp 2026-11-22 15:17:45 is 92.132159142 s in the future
+tar: kernel.c: time stamp 2026-11-22 15:17:00 is 47.132104018 s in the future
+== toolchain ==
+gcc (conda-forge gcc 16.2.0-7) 16.2.0
+== assemble ==
+== link ==
+== artifacts ==
+-rwxr-xr-x 1 alarm alarm 75344 Nov 22 15:16 kernel.elf
+BUILD_OK

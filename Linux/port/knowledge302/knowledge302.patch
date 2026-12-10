@@ -1,0 +1,133 @@
+--- a/MedCore.App/Views/Mac229KnowledgeWorkspace.cs
++++ b/MedCore.App/Views/Mac229KnowledgeWorkspace.cs
+@@ -11,9 +11,16 @@
+ 
+ internal sealed class Mac229KnowledgeWorkspace : UserControl
+ {
+-    sealed record Row(string Id,string Title,string Body,string Chapter,string Subject,string? Edition,bool Public);
++    sealed record Row(string Id,string Title,string Body,string Chapter,string Subject,string? Edition,bool Public,string SourceChapter);
+     static readonly Lazy<IReadOnlyList<LinuxPublicKnowledge229.Row>> PublicRows=new(()=>
+         LinuxPublicKnowledge229.Load(Path.Combine(AppContext.BaseDirectory,"Assets")));
++    static readonly Lazy<IReadOnlyDictionary<string,int>> SourceOrdinals=new(()=>{
++        var bytes=File.ReadAllBytes(Path.Combine(AppContext.BaseDirectory,"Assets","PublicKnowledgeSourceOrdinals.json"));
++        if(Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(bytes))!="4242f95b65c0cd1e1a251615e980acdef4d4115b4215e597bbe78727b13e12b1")
++            throw new InvalidDataException("Knowledge source order failed validation.");
++        return System.Text.Json.JsonSerializer.Deserialize<Dictionary<string,int>>(bytes)
++            ??throw new InvalidDataException("Knowledge source order is invalid.");
++    });
+     readonly ComboBox book=new(){Name="KnowledgeBook",MaxWidth=200};
+     readonly ComboBox edition=new(){Name="KnowledgeEdition",MaxWidth=240};
+     readonly ComboBox chapter=new(){Name="KnowledgeChapter",MaxWidth=280};
+@@ -105,8 +112,8 @@
+     IEnumerable<Row> Source()
+     {
+         if(publicView)
+-            return PublicRows.Value.Select(v=>new Row(v.Point.Id,v.Point.Title,v.Point.Body,v.DisplayedChapter,v.Subject,v.Point.EditionId,true));
+-        return App.Store.ReadMacPrivateKnowledge229().Select(p=>new Row(p.Id,p.Title,p.Body,p.Chapter,p.Textbook,p.EditionID,false));
++            return PublicRows.Value.Select(v=>new Row(v.Point.Id,v.Point.Title,v.Point.Body,v.DisplayedChapter,v.Subject,v.Point.EditionId,true,v.Point.Chapter));
++        return App.Store.ReadMacPrivateKnowledge229().Select(p=>new Row(p.Id,p.Title,p.Body,p.Chapter,p.Textbook,p.EditionID,false,p.Chapter));
+     }
+     void Toggle(bool next)
+     {
+@@ -145,6 +152,12 @@
+         filtered=Source().Where(p=>(b is null||p.Subject==b||(!p.Public&&p.Subject.Length==0)) &&
+               (ed is null||p.Edition==ed) && (ch is null||p.Chapter==ch) &&
+             (query.Length==0||p.Title.Contains(query,StringComparison.OrdinalIgnoreCase)||p.Body.Contains(query,StringComparison.OrdinalIgnoreCase))).ToArray();
++        // Match Mac public browsing: chapter rank, workbook source ordinal, stable encounter order.
++        // Search and private records retain their existing order.
++        if(publicView && query.Length==0)
++            filtered=LinuxKnowledgeOrder.Ordered(filtered,p=>p.Id,p=>p.SourceChapter,p=>p.Edition,
++                p=>App.Catalog.FirstOrDefault(c=>c.Textbook==p.Subject)?.Editions
++                    .FirstOrDefault(e=>e.Isbn==p.Edition)?.Chapters??Array.Empty<string>(),SourceOrdinals.Value);
+         limit=isOverview?filtered.Count:Math.Min(50,filtered.Count);
+         newPoint.IsVisible=!publicView;
+         Render(preferredId);
+--- a/MedCore.App/Views/Linux229TextbookFigureCatalog.cs
++++ b/MedCore.App/Views/Linux229TextbookFigureCatalog.cs
+@@ -38,10 +38,12 @@
+             "7907b6f6f49db61dc99351877b5bfa158f1f0960a31a5db222a224e0b8070c89",194,28,28,200_000_000,false)
+     ];
+     readonly string root;
++    readonly string? fallbackRoot;
++    readonly Dictionary<string,string> selectedRoots=new(StringComparer.Ordinal);
+     readonly IReadOnlyList<Policy> validPolicies;
+-    public Linux229TextbookFigureCatalog(string root):this(root,Policies){}
+-    internal Linux229TextbookFigureCatalog(string root,IReadOnlyList<Policy> validPolicies)
+-        {this.root=root;this.validPolicies=validPolicies;}
++    public Linux229TextbookFigureCatalog(string root):this(root,Policies,Path.Combine(AppContext.BaseDirectory,"Assets","MedCoreTextbookOriginals")){}
++    internal Linux229TextbookFigureCatalog(string root,IReadOnlyList<Policy> validPolicies,string? fallbackRoot=null)
++        {this.root=root;this.validPolicies=validPolicies;this.fallbackRoot=fallbackRoot;}
+     static string Hash(byte[] bytes)=>Convert.ToHexStringLower(SHA256.HashData(bytes));
+     static bool IsHash(string n)=>n is {Length:64}&&n.All(c=>c is >= '0' and <= '9' or >= 'a' and <= 'f');
+     static InvalidDataException Bad(string msg)=>new(msg);
+@@ -75,7 +77,20 @@
+         throw Bad("本机教材资源路径或权限校验失败。");
+     }
+     internal static SafeFileHandle OpenLocalDirectory(string root)=>Handle(open(root,DirectoryFlags),root);
+-    SafeFileHandle Root()=>OpenLocalDirectory(root);
++    SafeFileHandle Root(Policy policy)
++    {
++        if(!selectedRoots.TryGetValue(policy.Isbn,out var selected))
++        {
++            selected=root;
++            // Fall back only when this local edition is absent. Invalid, inaccessible or linked
++            // user resources remain errors; do not mask changes with a bundled copy.
++            try { _=File.GetAttributes(Path.Combine(root,policy.Isbn+policy.Suffix)); }
++            catch(FileNotFoundException) when(fallbackRoot is not null) { selected=fallbackRoot; }
++            catch(DirectoryNotFoundException) when(fallbackRoot is not null) { selected=fallbackRoot; }
++            selectedRoots.Add(policy.Isbn,selected);
++        }
++        return OpenLocalDirectory(selected);
++    }
+     static SafeFileHandle Dir(SafeFileHandle parent,string name)
+         =>Handle(openat((int)parent.DangerousGetHandle(),FileName(name),DirectoryFlags),name);
+     internal static byte[] ReadLocalRegularFile(SafeFileHandle parent,string name,int limit)
+@@ -109,7 +124,7 @@
+     public Result Load(Policy book,CancellationToken ct=default)
+     {
+         if(!OperatingSystem.IsLinux())throw new PlatformNotSupportedException();
+-        using var parent=Root();
++        using var parent=Root(book);
+         using var overlay=Dir(parent,book.Isbn+book.Suffix);
+         var raw=ReadLocalRegularFile(overlay,"manifest.json",1_000_000);
+         // Linux uses the reviewed built-in pins only. A user-created receipt
+@@ -149,7 +164,7 @@
+     public byte[] Image(Figure row)
+     {
+         var policy=validPolicies.Single(p=>p.Isbn==row.Isbn);
+-        using var parent=Root();using var overlay=Dir(parent,policy.Isbn+policy.Suffix);
++        using var parent=Root(policy);using var overlay=Dir(parent,policy.Isbn+policy.Suffix);
+         using var images=Dir(overlay,"figures");
+         if(!FigureFile.IsMatch(row.File)||!IsHash(row.Sha))throw Bad("无效的教材插图定位。");
+         return CheckPng(images,row.File[8..],row.Sha,full:true);
+@@ -161,7 +176,7 @@
+     {
+         if(policy.Isbn!=row.Isbn||policy.Name!=row.Book||string.IsNullOrEmpty(row.Caption))
+             throw Bad("插图与教材版次不符。");
+-        using var parent=Root();
++        using var parent=Root(policy);
+         using var overlay=Dir(parent,policy.Isbn+policy.Suffix);
+         var raw=ReadLocalRegularFile(overlay,"manifest.json",1_000_000);
+         if(!policy.AcceptsManifest(Hash(raw)))throw Bad("教材插图清单已变化。");
+@@ -191,7 +206,7 @@
+         if(!OperatingSystem.IsLinux())throw new PlatformNotSupportedException();
+         var policy=validPolicies.SingleOrDefault(p=>p.Isbn==isbn);
+         if(policy is null)throw Bad("找不到匹配的本机教材版本。");
+-        using var parent=Root();
++        using var parent=Root(policy);
+         byte[] original;
+         if(policy.MissingAllowed)
+             original=ReadLocalRegularFile(parent,isbn+"-clean-reading-final.txt",10_000_000);
+--- a/MedCore.App/Views/Mac229TextbookFiguresView.cs
++++ b/MedCore.App/Views/Mac229TextbookFiguresView.cs
+@@ -103,7 +103,9 @@
+         load?.Cancel();using var ct=new CancellationTokenSource();load=ct;
+         Reset();books=[];Filter();scopes.ItemsSource=null;
+         status.Text=T("正在读取教材插图…");browse.IsEnabled=false;
+-        var candidate=new Linux229TextbookFigureCatalog(root,validPolicies);
++        var bundled=string.Equals(Path.GetFullPath(root),Path.GetFullPath(defaultRoot),StringComparison.Ordinal)
++            ? Path.Combine(AppContext.BaseDirectory,"Assets","MedCoreTextbookOriginals") : null;
++        var candidate=new Linux229TextbookFigureCatalog(root,validPolicies,bundled);
+         try
+         {
+             var answer=await System.Threading.Tasks.Task.Run(()=>{

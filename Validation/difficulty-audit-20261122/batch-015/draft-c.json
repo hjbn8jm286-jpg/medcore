@@ -1,0 +1,154 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:122",
+    "effectiveContentHash": "976e866e34424c6e2ff9a449937319cdf1e9a71f2213a9a1017da02df591d95b",
+    "level": 2,
+    "reason": "区分封藏失职的遗精、早泄、失禁及带下与水液气化不足所见浮肿。",
+    "confidence": "high",
+    "basis": "中基6版第58、65、191页及肾主水；A为教材典型归类，不是对患者的排除规则。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:264",
+    "effectiveContentHash": "39e0d1f6634e12d6a33b5f409dc0d588dcb905048ef1f1b34a543af87315dfa9",
+    "level": 1,
+    "reason": "直接回忆肝主藏血三方面，依题干指定定义列出。",
+    "confidence": "high",
+    "basis": "中基6版第56页肝藏血段，ABC；补充病理机制不作第四项。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:123",
+    "effectiveContentHash": "cc8b02bcb4429c07489ba5e4b6e5e06d0daee718226f4c6a26efdeca43998739",
+    "level": 1,
+    "reason": "对照固定五液配属，认出肾在液为唾而非尿。",
+    "confidence": "high",
+    "basis": "中基6版五脏外在联系的五液配属，E错误。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:265",
+    "effectiveContentHash": "c514624000ef1f755373ddf781ed09a42e8388e4d7804e9ac6900669ecf29175",
+    "level": 1,
+    "reason": "直接列出肾藏精、主水、主纳气三项教材清单。",
+    "confidence": "high",
+    "basis": "中基6版第58–60页，ABC；非情境鉴别。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:124",
+    "effectiveContentHash": "bea674241900c33157ff255a58d00b34b40883b9fa5c20fa4dbaae8d7719d241",
+    "level": 2,
+    "reason": "区分肺为气之本与肾为气之根，以及肾的其他固定称谓。",
+    "confidence": "high",
+    "basis": "中基6版第49、58–60、71页，E错；其余称谓均有说明。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:266",
+    "effectiveContentHash": "80e49e8aaeba40c5d102cb4d48506d902f3e2e3e222307fad41bb2f02757cbbc",
+    "level": 2,
+    "reason": "辨别各腑类别，尤其胆兼属两类、胃不属奇恒；完整ABCE。",
+    "confidence": "high",
+    "basis": "中基6版奇恒之腑段；择全队列而非只认胆。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:125",
+    "effectiveContentHash": "27bbad73392eb803b1926141367e9cde382c9be2e31972fa7f2f8bf69fa104d5",
+    "level": 1,
+    "reason": "直接回忆“孤府”是三焦的固定称谓。",
+    "confidence": "high",
+    "basis": "中基6版第65页明示，E。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:267",
+    "effectiveContentHash": "723d8edd8e3a07e501c8a223790ea0bc524187057cf477c4ae6204a40020ea99",
+    "level": 1,
+    "reason": "回忆心小肠、肺大肠、脾胃、肝胆四对，另两对不误套。",
+    "confidence": "high",
+    "basis": "中基6版第72–74页表里关系，ABCD；几项是独立固定配对。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:126",
+    "effectiveContentHash": "5caf0c76d9e2a2e2b0a9343a15e10a69da8029d04dc92fc9bcf56aab2400d94c",
+    "level": 1,
+    "reason": "直接回忆盛精汁之胆称中精之府。",
+    "confidence": "high",
+    "basis": "中基6版胆段，B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:501",
+    "effectiveContentHash": "9053ad45612d35d1d303445623a00645d7d802aa499459ae000007f4b80ba750",
+    "level": 2,
+    "reason": "区分心的功能、特性与称谓，并识别治节属肺。",
+    "confidence": "high",
+    "basis": "中基6版心、肺主治节段，ABCD。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:127",
+    "effectiveContentHash": "6b867d2b07edfa47de1d461b5d37ea3e71374687493356b4cef765764f0b6941",
+    "level": 2,
+    "reason": "按照藏精不泻、满而不能实的关系对比五脏与六腑受盛传化。",
+    "confidence": "high",
+    "basis": "中基6版藏象总论，ACE；反义选项不能同时选择。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:502",
+    "effectiveContentHash": "899ad0643f43bfdc1bd232ff71362a77134154a44f15a82390d6f117370a9a51",
+    "level": 1,
+    "reason": "直接回忆胃喜润，与脾喜燥区分。",
+    "confidence": "high",
+    "basis": "中基6版胃的生理特性段，C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:128",
+    "effectiveContentHash": "6eee9e14585ad5bd8fd62309500930b78b2451801e8f6bac399f63fd9131394a",
+    "level": 2,
+    "reason": "区分“中焦如沤”的整体消化功能与某一脏腑的单项动作。",
+    "confidence": "high",
+    "basis": "中基6版第66页明确列脾胃、肝胆等，D。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:129",
+    "effectiveContentHash": "c44718654138ce9b8a65053896419805c8a459d81bf56ee3b67cb2cb9b63e309",
+    "level": 1,
+    "reason": "直接回忆泌别清浊是小肠的固定功能。",
+    "confidence": "high",
+    "basis": "中基6版小肠段，B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:130",
+    "effectiveContentHash": "78dbc5ae678d0b77351ffc6f971069a55c3e6b6e651ac8dd1ee2b79077db7f19",
+    "level": 2,
+    "reason": "按已学肺大肠表里联系，辨析大肠传导失常可反过来影响肺肃降。",
+    "confidence": "medium",
+    "basis": "中基6版第73页肺与大肠明示反向影响；C最贴教材的直接配属，泛称失常和“最直接”不应理解为临床普遍因果。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:131",
+    "effectiveContentHash": "61b3d66f12490869c4b3bdbd8d99ea5f64b4edf0b9e83bb9c1d27cfe41d36169",
+    "level": 1,
+    "reason": "直接识记通行诸气、运行水液是同一腑三焦的固定功能。",
+    "confidence": "high",
+    "basis": "中基6版第65–66页三焦，D。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:132",
+    "effectiveContentHash": "322e043c42ec9afbad26fde34e3de1b227403408e477ab53158998fac9e389b3",
+    "level": 2,
+    "reason": "把心火和肾水上下互济映射为心与肾，而不是脾肾互资等关系。",
+    "confidence": "high",
+    "basis": "中基6版心与肾，B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:133",
+    "effectiveContentHash": "63b34a0f2aac7e6503a7a5775d2d6d270c3468adfe9b2aedeaf5062c722bc4fe",
+    "level": 2,
+    "reason": "对应脾为后天运化与肾为先天藏精，辨明两者相互资生。",
+    "confidence": "high",
+    "basis": "中基6版脾与肾，D。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:134",
+    "effectiveContentHash": "4475e6e03dcbd1d4085cc9d7dc62ba1da6a785c565bbd10666f9ca669fa51f91",
+    "level": 2,
+    "reason": "用肝藏血、肾藏精辨明“精血互生”而非其他生血行血组合。",
+    "confidence": "high",
+    "basis": "中基6版肝与肾，D。"
+  }
+]

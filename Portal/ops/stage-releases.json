@@ -1,0 +1,52 @@
+[
+  {
+    "version": "1.0.4",
+    "build": 235,
+    "published": "2026-11-28",
+    "architectures": "universal",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "a41bb478323e7daa689104137e103f05f91956b4344b289f1e976951e1f86bb5",
+    "bytes": 37666446,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.4-235.zip",
+    "notes": "新增藏语，支持 12 种界面语言。教材、题目及解析支持匹配译文和选段翻译；AI 可按学习语言讲解。藏语医学教材及题目尚缺专业审校译本。",
+    "notes_en": "Adds Tibetan for a total of 12 interface languages. Textbooks, questions and explanations can use matching editions or passage translation. AI explanations follow the study language. Professionally reviewed Tibetan textbook and question translations are still pending."
+  },
+  {
+    "version": "1.0.4",
+    "build": 234,
+    "published": "2026-11-28",
+    "architectures": "universal",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "a7cf10324bad37f5b2149e00283e49b038bcfaf50467b5cfb028d479f7007bf1",
+    "bytes": 36857434,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.4-234.zip",
+    "notes": "可接着学习、查看私人资料同步进度和个人模型连接状态，回顾错答并重做、开考前确认规则、跨类型搜索收藏。",
+    "notes_en": "Resume a textbook or practice session, inspect sync and model connection status, revisit incorrect answers, confirm exam rules before starting, and search across favorites."
+  },
+  {
+    "version": "1.0.3",
+    "build": 233,
+    "published": "2026-11-27",
+    "architectures": "universal",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "4bfe279ae9a634435c65f0504a3a4ef3d20c396d4ce1d5e06e426a318677e6be",
+    "bytes": 36418280,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.3-233.zip",
+    "notes": "官网与应用内更新共用已公证的 Mac 通用安装包。包含 6,696 道公共题，支持教材选词讲解、跨概念追问和教材与图片收藏。",
+    "notes_en": "Adds follow-up explanations across textbook concepts and favorites for textbooks and images. Includes 6,696 public questions."
+  },
+  {
+    "version": "0.2.93",
+    "build": 110,
+    "published": "2026-11-21",
+    "architectures": "universal",
+    "format": "tar.xz",
+    "minimum_macos": "14.0",
+    "sha256": "441a1cb531ad27221af2e28b9bfa14f6a0fdab43ce8ac0f3fe7ec5752b1a9636",
+    "notes": "Mac 版已通过 Apple 公证，支持邮箱验证码登录和使用 Apple 账号登录。",
+    "notes_en": "Apple-notarized Mac release with email verification code sign-in and Sign in with Apple."
+  }
+]

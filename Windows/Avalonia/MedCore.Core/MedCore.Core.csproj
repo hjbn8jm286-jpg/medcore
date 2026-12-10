@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources/ReviewedTextbookTranslations.json" LogicalName="MedCore.ReviewedTextbookTranslations.json" />
+    <EmbeddedResource Include="Resources/EvidenceHoldNotes.json" LogicalName="MedCore.EvidenceHoldNotes.json" />
+    <EmbeddedResource Include="Resources/MacQuestionDirectory.json" LogicalName="MedCore.MacQuestionDirectory.json" />
+    <EmbeddedResource Include="Resources/ReviewedPublicCorrections.json" LogicalName="MedCore.ReviewedPublicCorrections.json" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.0" />
+    <PackageReference Include="BouncyCastle.Cryptography" Version="2.5.1" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,27 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.QuestionListView">
+  <Grid RowDefinitions="Auto,*" Margin="24">
+    <StackPanel Grid.Row="0" Spacing="6" Margin="0,0,0,16">
+      <TextBlock x:Name="Title" FontSize="24" FontWeight="Bold"/>
+      <TextBlock x:Name="Subtitle" Foreground="Gray"/>
+    </StackPanel>
+    <ScrollViewer Grid.Row="1">
+      <ItemsControl x:Name="List">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <Button Click="OnOpenQuestion" Tag="{Binding Id}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" Padding="0" Background="Transparent">
+            <Border CornerRadius="6" Padding="12" Margin="0,0,0,8"
+                    Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+              <StackPanel Spacing="4">
+                <TextBlock Text="{Binding Header}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Body}" Foreground="Gray" TextWrapping="Wrap"/>
+              </StackPanel>
+            </Border>
+            </Button>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </ScrollViewer>
+  </Grid>
+</UserControl>

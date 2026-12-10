@@ -1,0 +1,43 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.PrivateBankView">
+  <Grid RowDefinitions="Auto,Auto,*" Margin="24">
+    <StackPanel Grid.Row="0" Spacing="6" Margin="0,0,0,12">
+      <TextBlock Text="私人题库" FontSize="24" FontWeight="Bold"/>
+      <TextBlock x:Name="Subtitle" Foreground="Gray"/>
+    </StackPanel>
+
+    <Border Grid.Row="1" Padding="12" CornerRadius="8" Margin="0,0,0,12"
+            Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+      <StackPanel Spacing="8">
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <TextBox x:Name="TextbookInput" Width="200" Watermark="教材（如 私人 · 我的笔记）" Text="私人 · 我的笔记"/>
+          <TextBox x:Name="PromptInput" Width="460" Watermark="题干"/>
+        </StackPanel>
+        <TextBox x:Name="OptionsInput" Watermark="选项，用 | 分隔（如 A|B|C|D）"/>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <TextBox x:Name="AnswerInput" Width="120" Watermark="正确选项序号(0起)"/>
+          <TextBox x:Name="ExplainInput" Width="560" Watermark="解析（可留空）"/>
+          <Button Content="添加" Click="OnAdd"/>
+        </StackPanel>
+        <TextBlock x:Name="Message" Foreground="Firebrick"/>
+      </StackPanel>
+    </Border>
+
+    <ScrollViewer Grid.Row="2">
+      <ItemsControl x:Name="List">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <Border CornerRadius="6" Padding="12" Margin="0,0,0,8"
+                    Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+              <StackPanel Spacing="4">
+                <TextBlock Text="{Binding Header}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Body}" Foreground="Gray" TextWrapping="Wrap"/>
+              </StackPanel>
+            </Border>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </ScrollViewer>
+  </Grid>
+</UserControl>

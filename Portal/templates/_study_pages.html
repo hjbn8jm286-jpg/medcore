@@ -1,0 +1,45 @@
+{% if page == 'features' %}
+  <section aria-labelledby="study-tools">
+    <h2 id="study-tools">{{ t('按学习任务浏览', 'Explore by study task') }}</h2>
+    {{ featurecards() }}
+  </section>
+{% endif %}
+<div class="reading">
+  {% for title, copy in sections %}
+    {% if page == 'help' %}
+      <details class="fold">
+        <summary>{{ t(*title) }}</summary>
+        <p>{{ t(*copy) }}</p>
+      </details>
+    {% else %}
+      <section>
+        <h2>{{ t(*title) }}</h2>
+        <p>{{ t(*copy) }}</p>
+      </section>
+    {% endif %}
+  {% endfor %}
+  {% if page != 'help' %}
+    {% set image, width, height, description = {
+      'features': ('review', 1400, 1320, t('复盘人体解剖学第 247 题，查看关于肾实质的参考答案和解析。', 'An answer review showing the reference answer and rationale for anatomy question 247 on the renal parenchyma.')),
+      'textbooks': ('evidence', 1220, 350, t('从肾实质题定位到第六版人体解剖学教材第 99 页。', 'The source reference for the renal parenchyma question, on page 99 of the sixth edition of the anatomy textbook.')),
+      'practice': ('practice', 1400, 776, t('练习界面显示肾实质这道题的题干和选项。', 'The practice view with the question stem and answer choices on the renal parenchyma.')),
+      'ai': ('consent', 1260, 760, t('选段翻译确认页显示 DeepSeek 服务地址、模型、将发送的题干及可能产生的费用。', 'An excerpt preview showing the DeepSeek service address, model, question stem to be sent, and notice about possible charges.'))
+    }[page] %}
+    <figure class="screenshot">
+      <img loading="lazy" decoding="async" width="{{ width }}" height="{{ height }}" src="/assets/build235-{{ image }}-{{ lang }}.webp" alt="{{ description }}">
+      <figcaption>
+        {{ t('Mac 客户端 · 构建 235', 'Mac client · Build 235') }}
+        {% if page == 'textbooks' %} · {{ t('教材摘录以原文显示', 'Textbook excerpt shown in the original Chinese') }}{% endif %}
+      </figcaption>
+    </figure>
+  {% endif %}
+  {% if page == 'help' %}
+    <p><a href="{{ url('ai') }}">{{ t('查看 AI 选段翻译与收费说明', 'Read about AI excerpt translation and charges') }}</a></p>
+    {% if not public_portal_only %}<a class="button" href="{{ url('account') }}">{{ t('登录并反馈问题', 'Sign in to send feedback') }} →</a>{% endif %}
+  {% elif page in ('practice', 'textbooks') %}
+    <p><a href="{{ url('ai') }}">{{ t('本机译文不可用时，怎样翻译选段？', 'How can I translate an excerpt when on-device translation is unavailable?') }}</a></p>
+    <a class="button primary" href="{{ url('download') }}">{{ t('下载 Mac 版', 'Download for Mac') }} ↓</a>
+  {% elif page == 'ai' %}
+    <a class="button primary" href="{{ url('download') }}">{{ t('下载 Mac 版', 'Download for Mac') }} ↓</a>
+  {% endif %}
+</div>

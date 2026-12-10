@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:285",
+    "effectiveContentHash": "950801517b10c94d744d584a638a3093ccb19c3fa3bafb4f49145495bff994e0",
+    "level": 1,
+    "reason": "从记忆按三类列出男性内生殖器及成员；不需推导管道连续关系。",
+    "confidence": "high",
+    "basis": "解剖6版男性生殖系统起始分组；参考答案列明三类及成员。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:947",
+    "effectiveContentHash": "cae59728d0367ebf068bd45a8b433c46901f3f0f428ed1ac3a0e4f483a29bba0",
+    "level": 1,
+    "reason": "复述精索连接点、束内结构、三层被膜，都是固定定义要素。",
+    "confidence": "high",
+    "basis": "解剖6版精索段；参考答案划定定义的具体范围，不考被膜发生推导。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:951",
+    "effectiveContentHash": "e765f578a618d5dc64a40e3de522fdedac2482a7be8d5e1ee6ca0284b69a15f2",
+    "level": 1,
+    "reason": "回忆输卵管伞是漏斗部末端腹腔口缘的指状突起。",
+    "confidence": "high",
+    "basis": "解剖6版输卵管分部段；区别整个漏斗部不另需分析。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:633",
+    "effectiveContentHash": "d51c12d42b0c9e1a8dfefbe09a71b76ec9dcd9dc003b0f092ba975a96f7a9792",
+    "level": 2,
+    "reason": "分别用蜗管上下壁相对位置和螺旋器承托关系，辨析前庭膜与基底膜。",
+    "confidence": "high",
+    "basis": "解剖6版膜迷路蜗管段；配伍完整为A、B，其他结构不构成相应壁。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:900",
+    "effectiveContentHash": "e1b4795df86364d16dd30404ef65c0fa4c79724b3fb20665803a09c29433bfed",
+    "level": 2,
+    "reason": "遵循入眼光路并接到视网膜由玻璃体侧向感光层的固定先后。",
+    "confidence": "high",
+    "basis": "解剖6版眼球内容物及视网膜感光传递段；方向反转作为解释不是额外作答要求。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:980",
+    "effectiveContentHash": "bb24a9da4eec55524445e1e411c6ed88d8e5ad0911e8124717b814766dce7bcf",
+    "level": 3,
+    "reason": "把剖面文字给出的两处空间线索定位为前房角和巩膜静脉窦，再按固定引流路径连接。",
+    "confidence": "high",
+    "basis": "解剖6版眼球壁及房水循环段；标线位置已文字明示，不依赖缺失图。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:886",
+    "effectiveContentHash": "4f73fafeb7b234a05f88612a5a2c6b24441aaed10a7173f1a7357a64a3ead1f4",
+    "level": 2,
+    "reason": "逐项区分右三角形、左近半月形，以及共同位置和皮髓质分泌。",
+    "confidence": "high",
+    "basis": "解剖6版肾上腺段；完整正确D、E，A–C均与形态描述冲突。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:976",
+    "effectiveContentHash": "db212bda2d5fd00aa628b2d0f444fae1cadeec7ba64e15353decfff612c35019",
+    "level": 1,
+    "reason": "回忆胸腺位于上纵隔而不在胸膜腔，足以直接确定唯一错项。",
+    "confidence": "high",
+    "basis": "解剖6版胸腺与胸膜腔段；B–E均可由常见教材描述支持。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:24",
+    "effectiveContentHash": "2bf7c353e4c6f18866ae6a7582daf4d0478b2c9ec0828898244f09b0ae15a101",
+    "level": 1,
+    "reason": "气管前方且不恒定直接指向甲状腺最下动脉；手术背景不增加必要推理。",
+    "confidence": "high",
+    "basis": "解剖6版甲状腺血管段；仅解剖识别，不提供医疗操作建议。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:511",
+    "effectiveContentHash": "e5de0bdf5c57130c4d364e15f916d8db62cf2f9b92d9abf98ff537853c3c0286",
+    "level": 1,
+    "reason": "直接复述体质定义的先后天来源与形态、生理、心理三方面。",
+    "confidence": "high",
+    "basis": "中基6版体质概念段；题内定义列明完整要点。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:289",
+    "effectiveContentHash": "7aee9f445642ecba71e483400902c029878fd1ff55e72302f6ce5197ed97daf2",
+    "level": 2,
+    "reason": "辨认阴虚食养忌肥腻厚味、辛辣燥烈，排除滋润之品；按完整A/B/D评估。",
+    "confidence": "medium",
+    "basis": "中基6版体质食养段明确A/B/D；现题泛称养生，建议仲裁确认仅指食养的常规禁宜，苦寒并非此段所列。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:285",
+    "effectiveContentHash": "ca14c3c1a7e4a6c3e2fb61938343bff3e26965d77113858269206e7d6d0633bb",
+    "level": 1,
+    "reason": "直接回忆小儿体质的固定称谓稚阴稚阳。",
+    "confidence": "high",
+    "basis": "中基6版体质年龄影响段；C唯一。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:60",
+    "effectiveContentHash": "3effbcf2d4256b8cfca8ff34b6982ddcfc81e1798b4cbc4d8a57021211a7a2c2",
+    "level": 3,
+    "reason": "先给系统思维和三视角，再把一组具体例子对应到整体、天人、形神至少相关维度。",
+    "confidence": "medium",
+    "basis": "中基6版绪论系统思维段；评分点五项，需举例应用但未要求分别构造独立证据链；一例或多例可按实际自评范围。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:52",
+    "effectiveContentHash": "eac3851c9217b09aaa8f618c7340862c0df31e452c12c07c8393b796f700dc3d",
+    "level": 2,
+    "reason": "区分并概括恒动变化、动静相召和中和目标三项相互对应但不同的层次。",
+    "confidence": "high",
+    "basis": "中基6版绪论变易思维段，三项评分点已给出；不需作临床推断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:37",
+    "effectiveContentHash": "c706158bbaa686cf18a96d0169d2ff1f8e44a5cf42bb833d7eb3e7eb4af53e12",
+    "level": 1,
+    "reason": "直接回忆天人合一是同气、同构同律、相参相应。",
+    "confidence": "high",
+    "basis": "中基6版绪论系统思维段，两组评分点固定。"
+  }
+]

@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+    <ApplicationIcon>Assets\medcore.ico</ApplicationIcon>
+    <AssemblyName>MedCore</AssemblyName>
+    <RootNamespace>MedCore.App</RootNamespace>
+    <Version>1.0.3</Version>
+    <InformationalVersion>1.0.3+238</InformationalVersion>
+    <FileVersion>1.0.3.238</FileVersion>
+    <Product>MedCore</Product>
+    <AssemblyTitle>MedCore</AssemblyTitle>
+    <Company>MedCore</Company>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.23" />
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.2.0" />
+    <PackageReference Include="PdfPig" Version="0.1.16" />
+    <PackageReference Include="PDFtoImage" Version="5.1.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../MedCore.Core/MedCore.Core.csproj" />
+    <!-- 窗口图标必须作为 AvaloniaResource 嵌入，否则 Icon="/Assets/medcore.ico" 解析失败并抛 FileNotFoundException -->
+    <AvaloniaResource Include="Assets\medcore.ico" />
+    <None Update="Assets\medcore.ico"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Update="Assets\ReviewedQuizLocalizations.json;Assets\QuestionTranslations.json;Assets\MedicalTerms.json;Assets\ApprovedTextbooks.json;Assets\Textbooks\**\*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Update="Assets\OfficialBank\**\*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Update="Assets\IconThemes\**\*"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+    <None Update="Assets\interface-localizations.json"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></None>
+  </ItemGroup>
+</Project>

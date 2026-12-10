@@ -1,0 +1,6 @@
+syntax = "proto3";
+package medcore;
+message QuestionBank {
+  // Each entry is one UTF-8 ExchangeQuestion JSON object, in paper order.
+  repeated bytes question_json = 1;
+}

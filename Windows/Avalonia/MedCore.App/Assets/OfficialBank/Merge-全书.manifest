@@ -1,0 +1,13 @@
+{
+  "catalogEditionID": "9787524700302",
+  "developmentOnly": false,
+  "knowledgeCount": 0,
+  "packageID": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+  "title": "人体解剖学",
+  "schemaVersion": 2,
+  "questionCount": 1161,
+  "textbookID": "44936F12-8C64-52AF-9A09-8243771544DD",
+  "sha256": "8ab1144c7c1ea57d982e041694cee18667af942060b7396d3062a826dc709c66",
+  "contentVersion": 9,
+  "medicallyReviewed": false
+}

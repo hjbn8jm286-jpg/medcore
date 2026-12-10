@@ -1,0 +1,130 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:303",
+    "effectiveContentHash": "0cb6a15451cc1d7357a146c3aa72a5ed6d99ccae3711c660d9f18ea586a51ec4",
+    "level": 1,
+    "reason": "直接判断输出淋巴管从门离开这一事实。",
+    "confidence": "high",
+    "basis": "第六版淋巴结：凸面输入、门部输出；键正确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:248",
+    "effectiveContentHash": "1d497a0fc18792376706cd878a02e0d0200d62777b82ed07c867ae65ac204846",
+    "level": 1,
+    "reason": "认出左右肾动脉起于腹主动脉即可；其他两项是完全不同的主干。",
+    "confidence": "high",
+    "basis": "第六版肾动脉约在L1下缘起自腹主动脉侧壁，选项较粗略的L1–L2范围兼容。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:304",
+    "effectiveContentHash": "472682f2f99b64137a1e37ca03dc274f41b424c0c0d99f154b71d85f32ea584c",
+    "level": 1,
+    "reason": "直接复述壁层和脏层之间、含少量浆液的标准定义。",
+    "confidence": "high",
+    "basis": "第六版浆膜心包两层及心包腔；心外膜是解析补充。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:332",
+    "effectiveContentHash": "0a5c7a94df6fbb68e2db5988fe43283b9ca25a1d549aca8934496beb4943358d",
+    "level": 1,
+    "reason": "单空直接回忆教材右淋巴导管约1.5 cm。",
+    "confidence": "high",
+    "basis": "第六版右淋巴导管条目；注入部位题面已给，不需推导。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:276",
+    "effectiveContentHash": "0ea7cbf625e66ce42acd5bbf13c386a147e6c9911c33b8a853a059edeccefda0",
+    "level": 2,
+    "reason": "核对起源、精索归属及左右终点，尤其区分两侧不同回流。",
+    "confidence": "high",
+    "basis": "完整键ACD；第六版睾丸静脉与蔓状静脉丛、右下腔静脉、左肾静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:305",
+    "effectiveContentHash": "ba287b61cc277fc3c0e4ce8b768d2515affa67502f86edf4f478236950fb8f4d",
+    "level": 1,
+    "reason": "完整答案是既学肺循环的一条固定顺序，直接复述即可，无图示或机制解释要求。",
+    "confidence": "medium",
+    "basis": "第六版肺循环固定路径；气体交换在解析中。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:306",
+    "effectiveContentHash": "e8a6d14bba525744250cacf441e159d53bfcd617416b733c88163241a6bd2fb9",
+    "level": 4,
+    "reason": "要完整说明流经哪些心腔和瓣口，还要把压力差使瓣膜启闭与传导先后协调收缩联系起来，以解释为何单向。仅背循环路线或传导通路都不够。",
+    "confidence": "medium",
+    "basis": "参考答点同时明示两侧路线、传导协调和压力差启闭；没有要求预测反事实或新病变。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:300",
+    "effectiveContentHash": "1a5b447e7e96b76e7a0505bba9a78a388b1a74f931df8bd562540bdbae121828",
+    "level": 1,
+    "reason": "两小问分别直接认右三尖、左二尖；无需将答案互相作为推断条件。",
+    "confidence": "high",
+    "basis": "配伍文字键A/B；参考解释为补充。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:82",
+    "effectiveContentHash": "6f5741ce78d711cb65fb7fdd9179b880eed175e3b2663bbb16ce9f2b8282fdeb",
+    "level": 1,
+    "reason": "直接判断正常起搏点是否为窦房结。",
+    "confidence": "high",
+    "basis": "第六版心传导系统；解析位置不影响基础事实。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:298",
+    "effectiveContentHash": "859894989d0d79b29de92337cc1cd29bd59796feab703fad25ea6ef260d26d4f",
+    "level": 1,
+    "reason": "直接认主动脉起自左心室。",
+    "confidence": "high",
+    "basis": "第六版体循环；不需要倒推血流。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:793",
+    "effectiveContentHash": "2689c556189889a04bef827be362d7396e0a395e0a7ae9f9ea7cd768ce936fc4",
+    "level": 1,
+    "reason": "直接列出教材的两大组成，完整键即固定两项。",
+    "confidence": "high",
+    "basis": "参考答案、教材循环系统绪论；组织液回流为解析补充。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:441",
+    "effectiveContentHash": "2df8d49fe3e8c2382bbc4fe084f0d6be5f74ea7b280002532770d59fe139733d",
+    "level": 1,
+    "reason": "单空直接回忆脑膜中动脉经棘孔。",
+    "confidence": "medium",
+    "basis": "第六版上颌动脉段明确棘孔；解析的贴骨应注意原文特指前支在翼点，并不影响键。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:294",
+    "effectiveContentHash": "6fde7cd5ceb6febb5f89588f3efbca47c77d0e27de7bb64d5372e4e5a78efb47",
+    "level": 2,
+    "reason": "完整答案需区分同一乳房各分区的成组引流和并非全流向腋结。",
+    "confidence": "high",
+    "basis": "ABCD逐项对应第六版乳房淋巴引流；不要求从患者征象倒推转移。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:320",
+    "effectiveContentHash": "d6a1f691e29086b3940df1e37f1e2e24701fec086b72da2a79f7fcc9bd953daa",
+    "level": 1,
+    "reason": "完整答案是体循环的一条标准链，直接复述即可，无应用或机制追问。",
+    "confidence": "medium",
+    "basis": "第六版体循环路径逐站匹配；肺泡外是和肺循环对照。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:587",
+    "effectiveContentHash": "090c3027eff8c75b42bfcdc31de3b8e3a647962ad7240cbcf8897558d0bb37ed",
+    "level": 2,
+    "reason": "说明组织液到淋巴再到静脉的固定流向，并指出中途淋巴结的滤过及免疫作用；是单一系统内的关系说明，不需要用滤过作用推断流向。",
+    "confidence": "high",
+    "basis": "参考答案在解析中补全结功能；仅部分组织液进入淋巴系统。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:318",
+    "effectiveContentHash": "c108d62b1ecbfac77632db6a88d82c4c6170d29bf842cd20b6315417b8faf6cf",
+    "level": 1,
+    "reason": "两个配伍分别按胃小弯和脾门回忆各自的标准分支；连线互不依赖。",
+    "confidence": "high",
+    "basis": "配伍文字键A/C；第六版腹腔干。"
+  }
+]

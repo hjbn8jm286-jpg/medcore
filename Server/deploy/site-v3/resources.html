@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学习资源 — MedCore</title>
+<meta name="description" content="MedCore 学习资源：教材使用、题库组织方式、复习方法与知识点体系说明。">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/ds.css">
+</head>
+<body>
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <div class="eyebrow">Resources</div>
+    <h1>学习资源</h1>
+    <p class="lead">关于怎么用，以及题库和教材是怎么组织的。不写空话，只写能对上界面的内容。</p>
+  </div></div>
+
+  <section>
+    <div class="wrap">
+      <div class="grid g2">
+        <div class="card">
+          <div class="kicker">教材</div>
+          <h3>随应用携带的两本教材</h3>
+          <p>《人体解剖学》（第六版）244 页，《中医基础理论》194 页。两本教材均按纸书页码分页，章节目录可定位到起始页。</p>
+          <p style="margin-top:10px"><a href="product.html#reading">教材阅读工作台 →</a></p>
+        </div>
+        <div class="card">
+          <div class="kicker">题库</div>
+          <h3>题库的组织方式</h3>
+          <p>题目按「教材 → 章节」两级组织，每个安装包对应一本教材。解剖学与中医基础理论各自独立，不会混在一起。</p>
+          <p style="margin-top:10px"><a href="product.html#bank">题库与练习 →</a></p>
+        </div>
+        <div class="card">
+          <div class="kicker">方法</div>
+          <h3>一轮复习怎么走</h3>
+          <p>先按章读原文，再从章节目录进练习，错题回原文核对依据，最后看章节正确率找薄弱处。这是产品设计时假定的主路径。</p>
+          <p style="margin-top:10px"><a href="index.html">回到首页看工作流 →</a></p>
+        </div>
+        <div class="card">
+          <div class="kicker">知识点</div>
+          <h3>知识点体系怎么看</h3>
+          <p>知识点按教材与章节组织，每个知识点显示关联题量。题量密集处通常是考试重点，题量稀疏处可能是盲区。</p>
+          <p style="margin-top:10px"><a href="technology.html#knowledgelink">KnowledgeLink 引擎 →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-soft">
+    <div class="wrap">
+      <h2>题型说明</h2>
+      <p class="muted" style="margin-bottom:var(--s3)">共 8 种题型，客观题即时判分，主观题给出参考答案供自评。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>题型</th><th>判分方式</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>单选</td><td>即时判分</td><td>四个或以上选项，单一正确答案</td></tr>
+            <tr><td>多选</td><td>即时判分</td><td>选项集合完全一致才算正确</td></tr>
+            <tr><td>判断</td><td>即时判分</td><td>正确 / 错误</td></tr>
+            <tr><td>填空</td><td>自评</td><td>给出参考答案，自行比对</td></tr>
+            <tr><td>名词解释</td><td>自评</td><td>给出完整释义</td></tr>
+            <tr><td>简答</td><td>自评</td><td>分点作答，给出要点</td></tr>
+            <tr><td>论述</td><td>自评</td><td>综合题，给出答题框架</td></tr>
+            <tr><td>配伍</td><td>自评</td><td>同一组选项配对多个小题</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>术语对照</h2>
+      <dl class="dl-meta" style="margin-top:var(--s3);max-width:720px">
+        <dt>教材依据</dt><dd>题目对应的教材页码与段落，来自人工审核的链接数据</dd>
+        <dt>待核实</dt><dd>页码为推断结果或尚无定位，应用会明确标注，不编造</dd>
+        <dt>知识点</dt><dd>教材中一个可独立考察的概念，与题目多对多关联</dd>
+        <dt>难度等级</dt><dd>L1–L5，依据题型、选项数与题干长度估算，可人工覆盖</dd>
+        <dt>去重</dt><dd>按内容哈希与题干相似度识别重复题目</dd>
+        <dt>私人题库</dt><dd>用户自己录入的题目，按「教材 + 题干」去重</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>

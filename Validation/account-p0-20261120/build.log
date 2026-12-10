@@ -1,0 +1,11 @@
+[0/1] Planning build
+Building for debugging...
+[0/4] Write sources
+[1/4] Write swift-version--1AB21518FC5DEDBE.txt
+[3/7] Emitting module MedCore
+[4/7] Compiling MedCore EmailAccountView.swift
+[5/7] Compiling MedCore OriginalReadingTools.swift
+[5/8] Write Objects.LinkFileList
+[6/8] Linking MedCore
+[7/8] Applying MedCore
+Build of product 'MedCore' complete! (3.26s)

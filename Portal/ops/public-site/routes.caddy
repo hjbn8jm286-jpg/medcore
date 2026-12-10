@@ -1,0 +1,63 @@
+# Imported inside the public website's existing site block; keep its download and legacy policy handlers.
+@homeZh {
+    method HEAD GET
+    path / /zh/
+}
+handle @homeZh {
+    root * /srv/medcore-public/portal-current
+    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    header Cache-Control "no-cache"
+    rewrite * /zh/index.html
+    file_server {
+        disable_canonical_uris
+    }
+}
+@homeEn {
+    method HEAD GET
+    path /en/
+}
+handle @homeEn {
+    root * /srv/medcore-public/portal-current
+    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    header Cache-Control "no-cache"
+    rewrite * /en/index.html
+    file_server {
+        disable_canonical_uris
+    }
+}
+@languageWithoutSlash {
+    method HEAD GET
+    path /zh /en
+}
+handle @languageWithoutSlash {
+    redir {path}/ 308
+}
+@shortPrivacy {
+    method HEAD GET
+    path /privacy /privacy.html
+}
+handle @shortPrivacy {
+    redir * /zh/privacy 308
+}
+@publicPortalPages {
+    method HEAD GET
+    path /zh/features /en/features /zh/textbooks /en/textbooks /zh/practice /en/practice /zh/ai /en/ai /zh/download /en/download /zh/changelog /en/changelog /zh/roadmap /en/roadmap /zh/help /en/help /zh/privacy /en/privacy /zh/terms /en/terms
+}
+handle @publicPortalPages {
+    root * /srv/medcore-public/portal-current
+    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    header Cache-Control "no-cache"
+    rewrite * {path}.html
+    file_server {
+        disable_canonical_uris
+    }
+}
+@portalSearchMetadata {
+    method HEAD GET
+    path /robots.txt /sitemap.xml
+}
+handle @portalSearchMetadata {
+    root * /srv/medcore-public/portal-current
+    header Cache-Control "no-cache"
+    file_server
+}

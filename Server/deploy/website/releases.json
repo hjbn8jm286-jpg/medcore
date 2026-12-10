@@ -1,0 +1,149 @@
+[
+  {
+    "version": "1.0.4",
+    "build": 235,
+    "published": "2026-11-28",
+    "architectures": "Apple 芯片和 Intel 处理器",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "a41bb478323e7daa689104137e103f05f91956b4344b289f1e976951e1f86bb5",
+    "bytes": 37666446,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.4-235.zip",
+    "notes": "新增藏语，支持 12 种界面语言。教材、题目及解析支持匹配译文和选段翻译；AI 可按学习语言讲解。藏语医学教材及题目尚缺专业审校译本。"
+  },
+  {
+    "version": "1.0.4",
+    "build": 234,
+    "published": "2026-11-28",
+    "architectures": "Apple 芯片和 Intel 处理器",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "a7cf10324bad37f5b2149e00283e49b038bcfaf50467b5cfb028d479f7007bf1",
+    "bytes": 36857434,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.4-234.zip",
+    "notes": "可接着学习、查看私人资料同步进度和个人模型连接状态，回顾错答并重做、开考前确认规则、跨类型搜索收藏。"
+  },
+  {
+    "version": "1.0.3",
+    "build": 233,
+    "published": "2026-11-27",
+    "architectures": "Apple 芯片和 Intel 处理器",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "4bfe279ae9a634435c65f0504a3a4ef3d20c396d4ce1d5e06e426a318677e6be",
+    "bytes": 36418280,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.3-233.zip",
+    "notes": "官网与应用内更新共用已公证的 Mac 通用安装包。包含 6,696 道公共题，支持教材选词讲解、跨概念追问和教材与图片收藏。"
+  },
+  {
+    "version": "1.0.2",
+    "build": 229,
+    "published": "2026-11-26",
+    "architectures": "Apple 芯片和 Intel 处理器",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "dcf848159ccf04eef9215b1badcd43aca810260c364b1f3d4541af851fed72a4",
+    "bytes": 36434960,
+    "url": "https://getmedcore.com/downloads/MedCore-1.0.2-229.zip",
+    "notes": "通用版（Apple 芯片与 Intel 同一安装包），已通过 Apple 公证，支持自动检查更新。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 215,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "647004c670f6c06c0d23616e59daba7ea467d984380d183a6fa94d88c56a2076",
+    "bytes": 24802277,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 211,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "c572bbd4b46eab6adf08148e0f6320bf0f8fb6890a4a8aac0dc16e565b41b97a",
+    "bytes": 24451302,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 206,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "aa05f47dd2043f0371b831645af66e4d2c5d0db3ac2094b21860119cd89c06e8",
+    "bytes": 24463113,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 204,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "2aee8bba3140e905927c8ada549683771cab946a2b804c4fe3187f61bb58970a",
+    "bytes": 24273288,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 203,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "e2ca0d3e954e7f7ea684bfd4e4502f4721cf7a9d50fe269eb79b78622b241557",
+    "bytes": 24272927,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 202,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "dbd514bdf3c89492721347704965d1e1c9bdb192e801e2020c3cf9e37d3dd5a2",
+    "bytes": 24273059,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 201,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "248fe40ba22d05f4c442ecda4f08950fc00e92fad2d5a2125ff7f8166ba475c5",
+    "bytes": 24272926,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "1.0.0",
+    "build": 200,
+    "published": "2026-11-23",
+    "architectures": "Apple 芯片（arm64）",
+    "format": "zip",
+    "minimum_macos": "14.0",
+    "sha256": "1e2c6f3e8784e1040c0d01985bc2e3eee70550789f4bf34747b3051eab5e3257",
+    "bytes": 24249584,
+    "notes": "正式版 1.0：修复空闲 CPU 占用、检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。"
+  },
+  {
+    "version": "0.2.93",
+    "build": 110,
+    "published": "2026-11-21",
+    "architectures": "universal",
+    "format": "tar.xz",
+    "minimum_macos": "14.0",
+    "sha256": "441a1cb531ad27221af2e28b9bfa14f6a0fdab43ce8ac0f3fe7ec5752b1a9636",
+    "notes": "Mac 版已通过 Apple 公证，支持邮箱验证码登录和使用 Apple 账号登录。",
+    "notes_en": "Apple-notarized Mac release with email verification code sign-in and Sign in with Apple."
+  }
+]

@@ -1,0 +1,381 @@
+{
+  "brand": {
+    "name": "MedCore",
+    "tagline_en": "Professional Medical Learning Workspace",
+    "tagline_zh": "让医学知识，真正融会贯通。",
+    "desc_zh": "面向医学学习的桌面工作台。教材原文、题库、知识点与学习记录集中在同一处，读、练、记、查不再割裂。",
+    "desc_en": "A desktop workspace for medical study. Textbook originals, question banks, knowledge points and study records live in one place."
+  },
+  "nav": [
+    {
+      "key": "product",
+      "zh": "产品",
+      "en": "Product",
+      "href": "/product.html",
+      "mega": [
+        {
+          "zh": "产品总览",
+          "en": "Overview",
+          "href": "/product.html",
+          "desc": "全部功能一览"
+        },
+        {
+          "zh": "产品体验中心",
+          "en": "Experience",
+          "href": "/experience.html",
+          "desc": "截图与工作流演示"
+        },
+        {
+          "zh": "教材阅读",
+          "en": "Reading",
+          "href": "/product.html#reading",
+          "desc": "原文、章节定位、依据"
+        },
+        {
+          "zh": "题库与练习",
+          "en": "Question Bank",
+          "href": "/product.html#bank",
+          "desc": "八种题型"
+        },
+        {
+          "zh": "知识点",
+          "en": "Knowledge",
+          "href": "/product.html#knowledge",
+          "desc": "关联与掌握度"
+        },
+        {
+          "zh": "组卷与统计",
+          "en": "Exam & Analytics",
+          "href": "/product.html#exam",
+          "desc": "模拟卷与学习分析"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "zh": "核心技术",
+      "en": "Technology",
+      "href": "/technology.html",
+      "mega": [
+        {
+          "zh": "技术总览",
+          "en": "Overview",
+          "href": "/technology.html",
+          "desc": "五个已实现引擎"
+        },
+        {
+          "zh": "KnowledgeLink",
+          "en": "KnowledgeLink",
+          "href": "/technology/knowledgelink.html",
+          "desc": "知识点关联"
+        },
+        {
+          "zh": "SmartDedup",
+          "en": "SmartDedup",
+          "href": "/technology/smartdedup.html",
+          "desc": "题目去重"
+        },
+        {
+          "zh": "IntelliLevel",
+          "en": "IntelliLevel",
+          "href": "/technology/intellilevel.html",
+          "desc": "难度分级"
+        },
+        {
+          "zh": "Textbook Reference",
+          "en": "Textbook Reference",
+          "href": "/technology/textbook-reference.html",
+          "desc": "教材依据定位"
+        },
+        {
+          "zh": "Learning Analytics",
+          "en": "Learning Analytics",
+          "href": "/technology/learning-analytics.html",
+          "desc": "学习分析"
+        }
+      ]
+    },
+    {
+      "key": "platforms",
+      "zh": "平台",
+      "en": "Platforms",
+      "href": "/platforms.html",
+      "mega": [
+        {
+          "zh": "平台总览",
+          "en": "Overview",
+          "href": "/platforms.html",
+          "desc": "状态与功能对照"
+        },
+        {
+          "zh": "macOS",
+          "en": "macOS",
+          "href": "/platforms/macos.html",
+          "desc": "正式版"
+        },
+        {
+          "zh": "Windows",
+          "en": "Windows",
+          "href": "/platforms/windows.html",
+          "desc": "正式版"
+        },
+        {
+          "zh": "Linux",
+          "en": "Linux",
+          "href": "/platforms/linux.html",
+          "desc": "预览版"
+        },
+        {
+          "zh": "iPad / iPhone",
+          "en": "iPad / iPhone",
+          "href": "/platforms/ios.html",
+          "desc": "规划中"
+        }
+      ]
+    },
+    {
+      "key": "download",
+      "zh": "下载",
+      "en": "Download",
+      "href": "/download.html"
+    },
+    {
+      "key": "releases",
+      "zh": "发布记录",
+      "en": "Releases",
+      "href": "/releases.html"
+    },
+    {
+      "key": "journal",
+      "zh": "动态",
+      "en": "Journal",
+      "href": "/journal/index.html"
+    },
+    {
+      "key": "docs",
+      "zh": "文档",
+      "en": "Docs",
+      "href": "/docs/index.html",
+      "mega": [
+        {
+          "zh": "快速入门",
+          "en": "Getting Started",
+          "href": "/docs/getting-started.html",
+          "desc": "五分钟上手"
+        },
+        {
+          "zh": "安装指南",
+          "en": "Installation",
+          "href": "/docs/installation.html",
+          "desc": "各平台安装"
+        },
+        {
+          "zh": "教材导入",
+          "en": "Textbook Import",
+          "href": "/docs/textbook-import.html",
+          "desc": "导入私人教材"
+        },
+        {
+          "zh": "题库管理",
+          "en": "Question Bank",
+          "href": "/docs/question-bank.html",
+          "desc": "公共与私人题"
+        },
+        {
+          "zh": "知识点",
+          "en": "Knowledge Points",
+          "href": "/docs/knowledge.html",
+          "desc": "关联与复习"
+        },
+        {
+          "zh": "账号与同步",
+          "en": "Account & Sync",
+          "href": "/docs/account-sync.html",
+          "desc": "跨设备恢复"
+        },
+        {
+          "zh": "故障排查",
+          "en": "Troubleshooting",
+          "href": "/docs/troubleshooting.html",
+          "desc": "常见问题"
+        }
+      ]
+    },
+    {
+      "key": "support",
+      "zh": "帮助与支持",
+      "en": "Support",
+      "href": "/support.html",
+      "mega": [
+        {
+          "zh": "支持总览",
+          "en": "Overview",
+          "href": "/support.html",
+          "desc": "常用入口"
+        },
+        {
+          "zh": "常见问题",
+          "en": "FAQ",
+          "href": "/support.html#faq",
+          "desc": "高频问题"
+        },
+        {
+          "zh": "问题反馈",
+          "en": "Feedback",
+          "href": "/support.html#feedback",
+          "desc": "联系方式"
+        }
+      ]
+    },
+    {
+      "key": "about",
+      "zh": "关于",
+      "en": "About",
+      "href": "/about.html",
+      "mega": [
+        {
+          "zh": "关于 MedCore",
+          "en": "About",
+          "href": "/about.html",
+          "desc": "理念与方向"
+        },
+        {
+          "zh": "信任中心",
+          "en": "Trust Center",
+          "href": "/trust.html",
+          "desc": "隐私、协议、安全"
+        },
+        {
+          "zh": "隐私政策",
+          "en": "Privacy",
+          "href": "/trust/privacy.html",
+          "desc": ""
+        },
+        {
+          "zh": "用户协议",
+          "en": "Terms",
+          "href": "/trust/terms.html",
+          "desc": ""
+        },
+        {
+          "zh": "安全与验证",
+          "en": "Security",
+          "href": "/trust/security.html",
+          "desc": ""
+        }
+      ]
+    }
+  ],
+  "footer": [
+    {
+      "title_zh": "产品",
+      "title_en": "Product",
+      "links": [
+        [
+          "产品总览",
+          "/product.html"
+        ],
+        [
+          "产品体验中心",
+          "/experience.html"
+        ],
+        [
+          "核心技术",
+          "/technology.html"
+        ],
+        [
+          "平台矩阵",
+          "/platforms.html"
+        ]
+      ]
+    },
+    {
+      "title_zh": "下载与发布",
+      "title_en": "Download & Releases",
+      "links": [
+        [
+          "下载中心",
+          "/download.html"
+        ],
+        [
+          "发布记录",
+          "/releases.html"
+        ],
+        [
+          "系统要求",
+          "/download.html#requirements"
+        ],
+        [
+          "签名与验证",
+          "/trust/security.html"
+        ]
+      ]
+    },
+    {
+      "title_zh": "文档",
+      "title_en": "Documentation",
+      "links": [
+        [
+          "快速入门",
+          "/docs/getting-started.html"
+        ],
+        [
+          "安装指南",
+          "/docs/installation.html"
+        ],
+        [
+          "账号与同步",
+          "/docs/account-sync.html"
+        ],
+        [
+          "故障排查",
+          "/docs/troubleshooting.html"
+        ]
+      ]
+    },
+    {
+      "title_zh": "支持",
+      "title_en": "Support",
+      "links": [
+        [
+          "帮助中心",
+          "/support.html"
+        ],
+        [
+          "常见问题",
+          "/support.html#faq"
+        ],
+        [
+          "问题反馈",
+          "/support.html#feedback"
+        ],
+        [
+          "关于 MedCore",
+          "/about.html"
+        ]
+      ]
+    },
+    {
+      "title_zh": "法律",
+      "title_en": "Legal",
+      "links": [
+        [
+          "隐私政策",
+          "/trust/privacy.html"
+        ],
+        [
+          "用户协议",
+          "/trust/terms.html"
+        ],
+        [
+          "信任中心",
+          "/trust.html"
+        ],
+        [
+          "版权与许可",
+          "/trust.html#license"
+        ]
+      ]
+    }
+  ]
+}

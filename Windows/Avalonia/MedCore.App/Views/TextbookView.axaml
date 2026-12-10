@@ -1,0 +1,30 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.TextbookView">
+  <Grid ColumnDefinitions="280,*,Auto" Margin="20">
+    <StackPanel Grid.Column="0" Margin="0,0,16,0" Spacing="8">
+      <TextBlock Text="教材原文" FontSize="22" FontWeight="Bold"/>
+      <TextBlock Text="选择教材" FontWeight="SemiBold"/>
+      <ComboBox x:Name="EditionBox" SelectionChanged="OnEditionChanged" HorizontalAlignment="Stretch"/>
+      <TextBlock x:Name="IsbnLabel" Foreground="Gray" TextWrapping="Wrap"/>
+      <TextBlock Text="章节目录" FontWeight="SemiBold" Margin="0,8,0,0"/>
+      <ScrollViewer Height="480">
+        <ListBox x:Name="ChapterList" SelectionChanged="OnChapterSelected"/>
+      </ScrollViewer>
+    </StackPanel>
+    <Border Grid.Column="1" CornerRadius="8" Padding="20"
+            Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+      <ScrollViewer>
+        <TextBlock x:Name="Body" TextWrapping="Wrap" FontSize="15" LineHeight="26"/>
+      </ScrollViewer>
+    </Border>
+    <StackPanel Grid.Column="2" Margin="16,0,0,0" Spacing="8" Width="150">
+      <Button Content="显示原文" Click="OnOpenOriginal"/>
+      <TextBlock x:Name="PageLabel" HorizontalAlignment="Center" Foreground="Gray"/>
+      <Button x:Name="OpenReader" Content="在独立窗口阅读" IsEnabled="False" Click="OnShowReader"/>
+      <Button Content="上一页" Click="OnPrev"/>
+      <Button Content="下一页" Click="OnNext"/>
+      <TextBlock x:Name="Position" HorizontalAlignment="Center" Foreground="Gray" TextWrapping="Wrap"/>
+    </StackPanel>
+  </Grid>
+</UserControl>

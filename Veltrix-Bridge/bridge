@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""Veltrix unified entry point; existing center owns the queue."""
+import sys
+from center_bridge import main
+
+if __name__ == "__main__":
+    try:
+        if len(sys.argv)>1 and sys.argv[1]=='smart':
+            from intelligent import main as smart_main
+            sys.exit(smart_main(sys.argv[2:]))
+        sys.exit(main())
+    except (OSError, ValueError, KeyError, RuntimeError) as exc:
+        print(str(exc), file=sys.stderr)
+        sys.exit(2)

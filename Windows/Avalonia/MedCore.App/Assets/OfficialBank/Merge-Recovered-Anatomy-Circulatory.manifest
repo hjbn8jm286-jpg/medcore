@@ -1,0 +1,16 @@
+{
+  "knowledgeCount": 17,
+  "schemaVersion": 2,
+  "packageID": "E1CB0020-0000-4000-8000-000000000011",
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "medicallyReviewed": false,
+  "developmentOnly": false,
+  "chapterTitle": "循环系统知识点",
+  "title": "人体解剖学",
+  "questionCount": 0,
+  "contentVersion": 3,
+  "chapterID": "E1CB0021-0000-4000-8000-000000000011",
+  "sha256": "c51744d9bf85a9802cb98a0f30b668bccfec147fd54516add7e792a06245f2df",
+  "originDevelopmentOnly": true,
+  "catalogEditionID": "9787524700302"
+}

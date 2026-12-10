@@ -1,0 +1,506 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:135",
+    "effectiveContentHash": "f0f5dd11efc5a18b61bbf0727a6a84b07845c9f8ecc7c068644348f63f7def67",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于本章复习）：肝气主升发，肺气主肃降。题问两者最主要的联系，升与降的配合共同调节气机，并非说只有这两个脏参与气机。",
+    "kind": "单选",
+    "knowledge": "第五节 脏腑之间的关系",
+    "localID": 135,
+    "medicallyReviewed": false,
+    "options": [
+      "气机的调节",
+      "血液的运行",
+      "津液的输布",
+      "气的生成",
+      "血的生成"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "肝肺之间的关系主要表现在（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第31–32页（习题册印刷页码），第三章 藏象·单选57",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:254",
+    "effectiveContentHash": "a7f6847293af9d3fc57c5872d1366b05f0d8e060e210acc231277f76cdc34cbf",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "肝与胆相表里，在体合筋、开窍于目、其华在爪、在液为泪。B 心在液为汗；C 脾为涎；D 肺为涕；E 肾为唾。其余四项各错在所配的液。",
+    "kind": "单选",
+    "knowledge": "第一节 概述",
+    "localID": 254,
+    "medicallyReviewed": false,
+    "options": [
+      "肝—胆—筋—目—爪—泪",
+      "心—小肠—脉—舌—面—涎",
+      "脾—胃—肉—口—唇—涕",
+      "肺—大肠—皮—鼻—毛—唾",
+      "肾—膀胱—骨—耳—发—汗"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列五脏系统配属完全正确的是",
+    "sourceReference": "用户供题，第三章 藏象（原第7题）；教材依据：本版电子正文第44页·五脏功能系统观",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:255",
+    "effectiveContentHash": "1b1806f5e53e3603a1fdd49793d2b8937925cad64640eec89e184ebe1611ea5e",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "五脏重在藏精气，表现为“满而不能实”；六腑重在传化水谷，表现为“实而不能满”。后两组用词不可互换。E 并非五脏共同特征。",
+    "kind": "单选",
+    "knowledge": "第一节 概述",
+    "localID": 255,
+    "medicallyReviewed": false,
+    "options": [
+      "传化物而不藏，故实而不能满",
+      "藏精气而不泻，故满而不能实",
+      "藏精气而不泻，故实而不能满",
+      "传化物而不藏，故满而不能实",
+      "受盛化物，泌别清浊"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "《素问·五脏别论》论五脏的生理特点是",
+    "sourceReference": "用户供题，第三章 藏象（原第8题）；教材依据：本版电子正文第45页·脏腑的分类和生理特点",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:256",
+    "effectiveContentHash": "bc44438794a528d233b2fa5ef1d7499479bbe622861bb6cf952a3bcebbf2873e",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "“主通明、心火宜降”是心的生理特性。喜润恶燥属胃，主升清属脾；体阴用阳、喜条达而恶抑郁属肝。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 256,
+    "medicallyReviewed": false,
+    "options": [
+      "喜润恶燥",
+      "主升清",
+      "主通明，心火宜降",
+      "体阴用阳",
+      "喜条达而恶抑郁"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列属于心的生理特性的是",
+    "sourceReference": "用户供题，第三章 藏象（原第9题）；教材依据：本版电子正文第45–46页·心的生理特性",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:257",
+    "effectiveContentHash": "bdc2d4826a9a75711086a8921ce53a1c4fcae6f11f9448e38ba67b487ea64a04",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "宣发是肺气向上、向外布散；宣发卫气与调节腠理开阖属此。吸入清气、肃清呼吸道异物、津液下输与清气下纳属于肃降相关过程；纳气由肾协同。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 257,
+    "medicallyReviewed": false,
+    "options": [
+      "吸入清气",
+      "肃清呼吸道异物",
+      "宣发卫气，司腠理开阖",
+      "将津液向下输送至膀胱",
+      "清气下纳于肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列属于肺主宣发的表现的是",
+    "sourceReference": "用户供题，第三章 藏象（原第10题）；教材依据：本版电子正文第49页·肺气宣发",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:258",
+    "effectiveContentHash": "f2abdb68a99336f11e014c77ec27c7c7c3efdc7c05c6ef60668589c46b81ee30",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "脾运化水谷而形成供气血化生的精微，所以称为气血生化之源。升清、统血等与此相关，但不是这一称谓最直接的依据。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 258,
+    "medicallyReviewed": false,
+    "options": [
+      "脾主升清",
+      "脾主运化水谷",
+      "脾主统血",
+      "脾主肌肉",
+      "脾喜燥恶湿"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "脾被称为“气血生化之源”，主要依据是",
+    "sourceReference": "用户供题，第三章 藏象（原第11题）；教材依据：本版电子正文第53页·脾主运化",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:259",
+    "effectiveContentHash": "f893f3cb1625ed45fdd587434609169d7e248c4bca4ffb730b8ad68caf8fc4af",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "疏泄的基本作用是调畅气机。气机调畅是推进血行、协调脾胃升降、调节情志和生殖活动等作用的基础。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 259,
+    "medicallyReviewed": false,
+    "options": [
+      "促进血液运行",
+      "调畅情志",
+      "调畅气机",
+      "促进排精行经",
+      "协助脾胃运化"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "肝主疏泄最基本的作用是",
+    "sourceReference": "用户供题，第三章 藏象（原第12题）；教材依据：本版电子正文第55页·肝主疏泄",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:260",
+    "effectiveContentHash": "24493691a55c1f95688eb8ca581a24363ca5eb5314dd69fce26a84e1a0e46cb1",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "肾藏先天之精，并受后天之精充养；肾精关系生长、发育及生殖，故称肾为先天之本。本题问的是该称谓的主要依据，非其他肾功能或配属。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 260,
+    "medicallyReviewed": false,
+    "options": [
+      "肾主水",
+      "肾藏精，主生长发育与生殖",
+      "肾主纳气",
+      "肾主骨生髓",
+      "肾开窍于耳"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "称肾为“先天之本”的主要依据是",
+    "sourceReference": "用户供题，第三章 藏象（原第13题）；教材依据：本版电子正文第58页·肾为先天之本",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:261",
+    "effectiveContentHash": "9ef369eea05100d328cb40cc4c36b2913c44cfa5736b5f192cfa826eb2ab866c",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "胆储藏精汁，具奇恒之腑藏精气的特点；胆汁又能排泄入肠以助消化，故亦列六腑。其他四项不兼属六腑。",
+    "kind": "单选",
+    "knowledge": "第四节 奇恒之腑",
+    "localID": 261,
+    "medicallyReviewed": false,
+    "options": [
+      "脑",
+      "髓",
+      "胆",
+      "脉",
+      "女子胞"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "既属六腑，又属奇恒之腑的是",
+    "sourceReference": "用户供题，第三章 藏象（原第15题）；教材依据：本版电子正文第62页·胆及第66页·奇恒之腑",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:475",
+    "effectiveContentHash": "8958082ce117db793176dc1774f537b7c060577b150bdb224839922a484efa52",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "肺居上焦，通过宣发、肃降参与津液输布、排泄和通调水道，教材据此称肺为水之上源。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 475,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "心",
+      "脾",
+      "肺",
+      "肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "属“水之上源”的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第6题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第50页 · 第二节 五脏",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:476",
+    "effectiveContentHash": "8a532ae111c7aff622396b198276dbb7c5a0215c191259a08cd6da0e2f36579b",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "涎是口津中较清稀部分，从五液配属说，脾在液为涎；泪、汗、涕、唾分别对应肝、心、肺、肾。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 476,
+    "medicallyReviewed": false,
+    "options": [
+      "泪",
+      "汗",
+      "涎",
+      "涕",
+      "唾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "脾之液是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第7题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第54页 · 第二节 五脏",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:477",
+    "effectiveContentHash": "b425d7d70e044c5cff7df2a83156ec791a0340f9466d12ee9f9d2edf393796a8",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "肾封藏先天之精，后天之精又可充养它；肾精关系生长发育与生殖，因而称肾为先天之本。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 477,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "心",
+      "脾",
+      "肺",
+      "肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "先天之本的脏是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第8题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第58页 · 第二节 五脏",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:478",
+    "effectiveContentHash": "4fd8be3a57aed7d92fd8d36e961c9c011e3c1bfeeecd0606a9ddfbbd23f97051",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "《灵枢·营卫生会》以中焦如沤概括中焦腐熟饮食、化生与输布精微的特点；如雾对应上焦，如渎对应下焦。",
+    "kind": "单选",
+    "knowledge": "第三节 六腑",
+    "localID": 478,
+    "medicallyReviewed": false,
+    "options": [
+      "如雾",
+      "如沤",
+      "如渎",
+      "如火",
+      "如水"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "《灵枢·营卫生会》提出的中焦生理特点是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第9题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第66页 · 第三节 六腑",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:479",
+    "effectiveContentHash": "1ab9960f9ce5f685f2ccf7521a62a3921c1d9a25b8f7fab5a7ebc2bc713e4d7e",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "教材把贮藏血液、调节血量、防止出血列为肝藏血的三个方面；心主血脉不能等同主藏血。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 479,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "心",
+      "脾",
+      "肺",
+      "肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "主藏血的脏是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第10题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第56页 · 第二节 五脏",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:523",
+    "effectiveContentHash": "9ebd3d9ba37430fb60c0caa2964c6be12244fca379cb5d238bc0b38b65cce51a",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "心主血脉、主藏神；肝藏血、肾藏精、脾统血，在选项中只有主藏神属心。 教材依据：第46–47页，心主神明。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 523,
+    "medicallyReviewed": false,
+    "options": [
+      "主藏血",
+      "主藏精",
+      "主藏神",
+      "主行水",
+      "主统血"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "心的主要功能是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第5题（习题册第143页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第46–47页：心主神明",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:524",
+    "effectiveContentHash": "1d6487d7d0e75573dfc7c8146ff0a573394eef8e9c441348db19c0708ef61cf7",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "藏象理论以「治节出焉」概括肺的调节作用。 教材依据：第48页，治节出焉。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 524,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "脾",
+      "心",
+      "肾",
+      "肺"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "具有“主治节”生理功能的脏腑是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第6题（习题册第143页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第48页：治节出焉",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:526",
+    "effectiveContentHash": "0ec3da5d087db74a3ea4964381e4db3de6627b423b69443a1c0c0520513ef357",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "按肾藏精、其华在发及发为血之余，毛发与精、血关联最直接。 教材依据：第61页，肾其华在发。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 526,
+    "medicallyReviewed": false,
+    "options": [
+      "精与气",
+      "精与液",
+      "精与血",
+      "津与气",
+      "气与血"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "毛发的荣枯主要与体内哪两种物质的盛衰有关（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第9题（习题册第143页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第61页：肾其华在发",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:538",
+    "effectiveContentHash": "903039931d6295bdbc1188b35fed9d57e56582ddd24c01aee0a9d60a28ea78e6",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第三章 藏象",
+    "developmentOnly": false,
+    "explanation": "所给选项中，情志抑郁和胁肋胀闷最能说明肝气疏泄不及。舌红少苔不作为本题专属判断依据。此处是教材理论的教学应用，不作临床判断。",
+    "kind": "单选",
+    "knowledge": "第二节 五脏",
+    "localID": 538,
+    "medicallyReviewed": false,
+    "options": [
+      "肝气疏泄不及",
+      "脾气不能升清",
+      "肺气宣发不足",
+      "肺气肃降太过",
+      "心主血脉失常"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "患者，女，35岁，近日因工作不顺出现情绪郁闷不乐，伴有睡眠不安，胁肋闷痛，舌红少苔，脉弦，其病机属于（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第24题（习题册第144页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第55–57页：肝主疏泄",
+    "textbook": "中医基础理论"
+  }
+]

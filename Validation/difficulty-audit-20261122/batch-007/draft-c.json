@@ -1,0 +1,170 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:18",
+    "effectiveContentHash": "07a112be2c4a510b269ac555766517577c619ebd4bd142e226fcb6887f3703a2",
+    "level": 1,
+    "reason": "单点回忆大椎穴在C7棘突下的凹陷。",
+    "confidence": "high",
+    "basis": "颈椎隆椎段明载大椎穴。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:34",
+    "effectiveContentHash": "8a8b53e4204241e296f791a1440ace203ace103050865ea485d610066e147361",
+    "level": 2,
+    "reason": "须区分颈椎通性和典型颈椎特征，排除全部分叉及胸椎肋凹，选ACD。",
+    "confidence": "medium",
+    "basis": "颈椎、隆椎及胸椎条；“全部有横突孔”按教材典型结构口径。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:48",
+    "effectiveContentHash": "906c4772bc57ba1ff7912ceccf0d4ee079ca02a3e112212670f7913bba846c40",
+    "level": 1,
+    "reason": "按教材回忆幼儿三块髋骨名及软骨会合处，无须推理。",
+    "confidence": "high",
+    "basis": "髋骨段明确髂骨、坐骨、耻骨借软骨会合于髋臼。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:112",
+    "effectiveContentHash": "c8095cc1b997bf444f5173c3946f25de16fc2f897463520559c76fb85a53cc97",
+    "level": 2,
+    "reason": "按组成、稳定结构和运动分组，完整作答需辨认囊内外韧带及股骨颈前后包绕差别。",
+    "confidence": "high",
+    "basis": "33–34页髋关节组成、特点、运动直接支持。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:221",
+    "effectiveContentHash": "6ea0d8646a05752414ca5adfa232e86577779d5f9790bd137103dceafcf03eb8",
+    "level": 1,
+    "reason": "复述关节唇的材料、位置与主要作用，是一项定义。",
+    "confidence": "high",
+    "basis": "关节辅助结构的关节唇专段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:19",
+    "effectiveContentHash": "1ac21146ba1f3d9ce7eea3ee7e263ce37a037302798f2191ed638a2b3fbc1c31",
+    "level": 1,
+    "reason": "直接回忆肩胛上角与第2肋对应。",
+    "confidence": "high",
+    "basis": "肩胛骨形态及体表标志均明载。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:35",
+    "effectiveContentHash": "35b0b4ed7b4029e173287371d554b694b548f2734b81978b04c84ab1d27a3e7b",
+    "level": 1,
+    "reason": "认出上肢带骨的两项固定成员B、C，无须依次推导自由上肢结构。",
+    "confidence": "high",
+    "basis": "上肢骨分类。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:49",
+    "effectiveContentHash": "2a8d9d6d7901b30e660217468f9167766bcf645ebb1a0f7019472cdf3d4f6bf5",
+    "level": 1,
+    "reason": "直接记忆颅的脑颅、面颅两部分。",
+    "confidence": "high",
+    "basis": "颅骨概述。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:113",
+    "effectiveContentHash": "aa99af72651fa220e6554a5b1b88b3a123d5221da4618db2fafcb72312086613",
+    "level": 2,
+    "reason": "完整答题按关节组成、囊周围/囊内支撑结构和膝屈曲时的旋转条件区分。",
+    "confidence": "medium",
+    "basis": "34–35页膝关节；髌上囊属膝周滑膜囊，可与关节腔相通，不是独立的关节腔内结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:222",
+    "effectiveContentHash": "35dde163a359f4aef282a5ef1e655d592ec3ee652c777330f781901b66c3d6fd",
+    "level": 1,
+    "reason": "按定义回忆环形肌纤维、孔裂周围及收缩关闭。",
+    "confidence": "high",
+    "basis": "骨骼肌形态及孔裂周围肌段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:20",
+    "effectiveContentHash": "644a67539f079537d6533174a3da463629761f8dad477f5f5afd545e9378ec91",
+    "level": 1,
+    "reason": "直接回忆第2肋软骨的体表骨性定位。",
+    "confidence": "high",
+    "basis": "胸骨角段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:36",
+    "effectiveContentHash": "20a821a7d39e2f9cf72aaded958938dee135a3cf3a549836c100b402a13759f8",
+    "level": 2,
+    "reason": "区分桡切迹/尺切迹并辨认尺骨端的鹰嘴、滑车切迹，选BDE。",
+    "confidence": "high",
+    "basis": "尺骨、桡骨和桡尺关节；所选否定项限定桡骨头，非尺骨头。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:50",
+    "effectiveContentHash": "17f4e271c71e9a17cee355c55e640da7c6e9032c9c5fc2a833a8bbcdfbae258f",
+    "level": 2,
+    "reason": "完整填写需按脑颅/面颅边界筛出含窦骨，同时列明成对颅骨。",
+    "confidence": "high",
+    "basis": "颅的脑颅骨与鼻旁窦各段；上颌骨不纳入。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:160",
+    "effectiveContentHash": "c0e99a1153252d50dea87b6472651d59cefaccb672b31873e9c9acc5f1bcac57",
+    "level": 2,
+    "reason": "需要完整区分三个孔及各自的穿行组合，而非只认其中一个孔。",
+    "confidence": "high",
+    "basis": "膈三孔；神经系统迷走神经段明确前、后干经食管裂孔。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:94",
+    "effectiveContentHash": "8bd629cbfcda3f26823cca8ad8ee693b0948cb89cf387553180094a32c712341",
+    "level": 1,
+    "reason": "复述四肢骨、深筋膜及肌间隔共同形成的鞘和内容物。",
+    "confidence": "high",
+    "basis": "39–40页深筋膜与小腿横切图，支持定义所述关系。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:21",
+    "effectiveContentHash": "56bb663452595b06f1c475a7ee70ad490c76e3c4cbeb1ca0b5adb6af96ce958b",
+    "level": 1,
+    "reason": "认出滑车切迹属于尺骨，不能与肱骨滑车混同。",
+    "confidence": "high",
+    "basis": "肱骨与尺骨段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:37",
+    "effectiveContentHash": "0d839d837f2cd28bb3506a460b0a03fd86ab14829a7e568b75a9bd95c5f73b84",
+    "level": 2,
+    "reason": "按体表可触与深在关节面进行分组，选ADE。",
+    "confidence": "high",
+    "basis": "髋骨形态、坐骨结节及髂嵴、髂前上棘体表标志。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:51",
+    "effectiveContentHash": "540f92e32079b4512d7a44ea58e50daccb384c87a2ddb3913ef486960b9462b6",
+    "level": 1,
+    "reason": "按直接命名的前、中、后顺序列出颅窝。",
+    "confidence": "high",
+    "basis": "颅底内面。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:161",
+    "effectiveContentHash": "94a7f12a17d457f75d0dc1e54526fe5c2a68095386fa8138b8ade9b8460ef111",
+    "level": 2,
+    "reason": "六肌需要完整配对位置、起止与主作用，分组记忆；无病例或多步推导。",
+    "confidence": "medium",
+    "basis": "骨骼肌各肌条与章末汇总表；胸大肌等尚有特殊固定条件下的补充作用，参考答案按主作用。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:22",
+    "effectiveContentHash": "8583140023a67aa61bc2eebd70cf1a33399eef87b060cb2ce63d5cc101cbb3f1",
+    "level": 1,
+    "reason": "直接回忆钩骨属于腕骨远侧列。",
+    "confidence": "high",
+    "basis": "手骨腕骨排列。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:38",
+    "effectiveContentHash": "fe6c2e9c4522679f6ff65f84d3894b8e05f379b5322e64998552be7028b4387f",
+    "level": 2,
+    "reason": "在大结节与大转子等近名项中区分股骨/肱骨，并接受两骨均有内上髁，选ACDE。",
+    "confidence": "high",
+    "basis": "肱骨与股骨段。"
+  }
+]

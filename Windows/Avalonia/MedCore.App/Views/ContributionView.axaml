@@ -1,0 +1,49 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.ContributionView">
+  <ScrollViewer>
+    <StackPanel Margin="24" Spacing="14" Width="760" HorizontalAlignment="Left">
+      <TextBlock Text="社区投稿" FontSize="24" FontWeight="Bold"/>
+      <TextBlock x:Name="Status" Foreground="Gray" TextWrapping="Wrap"/>
+
+      <Border Padding="14" CornerRadius="8" Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+        <StackPanel Spacing="8">
+          <TextBlock Text="投稿题目" FontWeight="SemiBold"/>
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <TextBox x:Name="Textbook" Width="220" Watermark="教材"/>
+            <TextBox x:Name="Chapter" Width="220" Watermark="章节"/>
+          </StackPanel>
+          <TextBox x:Name="Prompt" Watermark="题干" AcceptsReturn="True" Height="70" TextWrapping="Wrap"/>
+          <TextBox x:Name="Options" Watermark="选项，用 | 分隔"/>
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <TextBox x:Name="Answer" Width="120" Watermark="正确选项序号(0起)"/>
+            <TextBox x:Name="Knowledge" Width="240" Watermark="知识点（可空）"/>
+          </StackPanel>
+          <TextBox x:Name="Explanation" Watermark="解析" AcceptsReturn="True" Height="70" TextWrapping="Wrap"/>
+          <TextBox x:Name="Source" Watermark="来源与授权说明（必填，1–4000 字）" AcceptsReturn="True" Height="60" TextWrapping="Wrap"/>
+          <CheckBox x:Name="Rights" Content="我确认拥有该内容的授权，并同意用于公共题库审核"/>
+          <StackPanel Orientation="Horizontal" Spacing="10">
+            <Button Content="提交审核" Click="OnSubmit"/>
+            <Button Content="刷新我的投稿" Click="OnRefresh"/>
+          </StackPanel>
+          <TextBlock x:Name="Message" Foreground="Firebrick" TextWrapping="Wrap"/>
+        </StackPanel>
+      </Border>
+
+      <TextBlock Text="我的投稿" FontWeight="SemiBold"/>
+      <ItemsControl x:Name="List">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <Border CornerRadius="6" Padding="10" Margin="0,0,0,6"
+                    Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+              <StackPanel Spacing="3">
+                <TextBlock Text="{Binding Header}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Body}" Foreground="Gray" TextWrapping="Wrap"/>
+              </StackPanel>
+            </Border>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

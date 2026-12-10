@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedCore — 让医学知识，真正融会贯通</title>
+<meta name="description" content="MedCore 是面向医学学习的桌面工作台：教材原文、公共与私人题库、知识点关联、错题复盘与 AI 辅助集中在一处。支持 macOS、Windows 与 Linux。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MedCore — 让医学知识，真正融会贯通">
+<meta property="og:description" content="面向医学学习的桌面工作台：教材、题库、知识点与学习记录集中在一处。">
+<meta property="og:image" content="assets/img/icon.png">
+<meta name="theme-color" content="#2F6BFF">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/ds.css">
+</head>
+<body>
+<main id="main">
+
+  <!-- 第一屏 -->
+  <section class="hero">
+    <div class="wrap center">
+      <h1>MedCore</h1>
+      <p class="lead" style="font-size:22px;margin:0 auto 8px">让医学知识，真正融会贯通。</p>
+      <p class="lead" style="margin:0 auto">教材、题库、知识点与学习记录集中在一处的工作台。<br>
+         不是又一个刷题工具，而是把「读到的东西」和「做过的题」连起来。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="download.html">下载 MedCore</a>
+        <a class="btn btn-ghost btn-lg" href="product.html">了解产品</a>
+      </div>
+      <div class="hero-meta">
+        <span>macOS 正式版</span>
+        <span>Windows 正式版</span>
+        <span>离线可用</span>
+        <span>数据存本机</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第二屏：核心价值 -->
+  <section>
+    <div class="wrap">
+      <div class="center" style="margin-bottom:var(--s5)">
+        <div class="eyebrow">为什么是 MedCore</div>
+        <h2>把零散的学习动作，收进一条主线</h2>
+        <p class="lead">读教材、做题、记错题、找依据，本应是同一件事的四个环节。多数工具只做了其中一环。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <div class="kicker">上下文不断裂</div>
+          <h3>从题目直接回到教材</h3>
+          <p>每道题可以定位到教材的具体页码与段落。做错时不是只看一句解析，而是回到原文所在的位置重新读。</p>
+        </div>
+        <div class="card">
+          <div class="kicker">知识成网</div>
+          <h3>知识点与题目双向关联</h3>
+          <p>同一个知识点下的题目聚合在一起，薄弱环节一眼可见，而不是散落在成百上千道题里。</p>
+        </div>
+        <div class="card">
+          <div class="kicker">数据自己掌握</div>
+          <h3>题库、进度、笔记都在本机</h3>
+          <p>核心功能完全离线。登录只用于跨设备同步，教材与题库不以任何形式上传。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第三屏：真实工作流 -->
+  <section class="section-soft">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:var(--s5)">
+        <div class="eyebrow">学习工作流</div>
+        <h2>一次完整的复习，是这样走完的</h2>
+      </div>
+      <div class="grid g4">
+        <div class="card"><div class="kicker">01</div><h3>按章节读</h3>
+          <p>教材原文按页呈现，章节目录可直接跳转，读到哪一页心里有数。</p></div>
+        <div class="card"><div class="kicker">02</div><h3>对着章节练</h3>
+          <p>从章节目录直接进入练习，只做这一章的题，不必先筛一遍。</p></div>
+        <div class="card"><div class="kicker">03</div><h3>错题回原文</h3>
+          <p>答错自动进错题本；点「教材依据」直接跳到对应段落，看清上下文。</p></div>
+        <div class="card"><div class="kicker">04</div><h3>看薄弱在哪</h3>
+          <p>按章节统计正确率，最薄弱的排在最上面，下一轮从这里开始。</p></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 第四屏：技术引擎 -->
+  <section>
+    <div class="wrap">
+      <div class="center" style="margin-bottom:var(--s5)">
+        <div class="eyebrow">核心技术</div>
+        <h2>支撑这些行为的，是四个已实现的引擎</h2>
+        <p class="lead">不是概念图。下面每一项都对应产品中真实运行、可验证的功能。</p>
+      </div>
+      <div class="grid g2">
+        <a class="card" href="technology.html#knowledgelink" style="color:inherit">
+          <div class="kicker">KnowledgeLink</div>
+          <h3>知识点关联引擎</h3>
+          <p>把题目归到知识点，形成多对多关联。知识点界面按关联题量排序，直接指出哪里练得多、哪里练得少。</p>
+        </a>
+        <a class="card" href="technology.html#smartdedup" style="color:inherit">
+          <div class="kicker">SmartDedup</div>
+          <h3>智能题目去重</h3>
+          <p>先按题型、题干与排序后的选项计算内容哈希判定完全相同，再用归一化编辑距离找出近似重复，避免同一道题反复出现。</p>
+        </a>
+        <a class="card" href="technology.html#intellilevel" style="color:inherit">
+          <div class="kicker">IntelliLevel</div>
+          <h3>难度分级</h3>
+          <p>依据题型、选项数量与题干长度给出 L1–L5 初始等级并持久化，组卷时可按难度区间抽取。</p>
+        </a>
+        <a class="card" href="technology.html#anchor" style="color:inherit">
+          <div class="kicker">Anchor</div>
+          <h3>教材依据定位</h3>
+          <p>题目到教材页码的映射来自人工审核过的链接数据，没有依据时明确显示「待核实」，不编造页码。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第五屏：跨平台 -->
+  <section class="section-soft">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:var(--s5)">
+        <div class="eyebrow">跨平台</div>
+        <h2>同一个账号，同一份进度</h2>
+        <p class="lead">在 Mac 上读的教材、在 Windows 上做的题，登录同一邮箱后都能接上。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <h3>macOS <span class="badge badge-ok">正式版</span></h3>
+          <p>原生桌面应用，支持 Apple 芯片与 Intel。功能最完整。</p>
+          <p style="margin-top:12px"><a href="download.html#macos">下载 →</a></p>
+        </div>
+        <div class="card">
+          <h3>Windows <span class="badge badge-ok">正式版</span></h3>
+          <p>原生桌面应用（非网页版），提供 x64 与 ARM64 版本，免安装 .NET。</p>
+          <p style="margin-top:12px"><a href="download.html#windows">下载 →</a></p>
+        </div>
+        <div class="card">
+          <h3>Linux <span class="badge badge-beta">预览版</span></h3>
+          <p>离线阅读版，可浏览题库与教材。完整功能迁移进行中。</p>
+          <p style="margin-top:12px"><a href="download.html#linux">下载 →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第六屏：下载 -->
+  <section>
+    <div class="wrap center">
+      <div class="eyebrow">开始使用</div>
+      <h2>下载并在一分钟内开始</h2>
+      <p class="lead" style="margin:0 auto var(--s4)">选择你的平台。安装包自带题库与教材，无需额外配置。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="download.html">前往下载中心</a>
+        <a class="btn btn-ghost btn-lg" href="support.html#start">查看快速入门</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>

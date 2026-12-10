@@ -1,0 +1,16 @@
+{
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "chapterTitle": "泌尿系统",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "contentVersion": 4,
+  "questionCount": 0,
+  "chapterID": "E1CB0003-0000-4000-8000-000000000013",
+  "sha256": "e1e8816dddf8b9978bf9a529070af4f0a330fb9b7cc299656b67a2cdaca6a16f",
+  "medicallyReviewed": true,
+  "packageID": "E1CB0002-0000-4000-8000-000000000013",
+  "knowledgeCount": 10,
+  "developmentOnly": false,
+  "originDevelopmentOnly": true,
+  "catalogEditionID": "9787524700302"
+}

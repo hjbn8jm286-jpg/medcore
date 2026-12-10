@@ -1,0 +1,2 @@
+health HTTP 200 TLS verify 0 time 1.646938s
+GET capabilities without session HTTP 401

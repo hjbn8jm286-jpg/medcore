@@ -1,0 +1,202 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:390",
+    "effectiveContentHash": "ebe2a8306717a4aba76aac3bfc612e0e585c9c4c8f5e5bf475161b61027dfbdb",
+    "level": 3,
+    "confidence": "high",
+    "reason": "由内上髁后方这一损伤地标及小指感觉域，定位通过尺神经沟的尺神经。",
+    "basis": "周围神经尺神经走行，键 B；地标与感觉域同向印证，不必综合两项才排除。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:397",
+    "effectiveContentHash": "46d81f4877d870bfc390161e7fc2fd7b4b8b5b810c946fe1569703e77d269a23",
+    "level": 2,
+    "confidence": "high",
+    "reason": "先区分换元在后角，继而指出二级纤维于近节段白质前连合交叉，而非延髓。",
+    "basis": "躯干肢体痛温觉传导路；题干仅问该转折，参考答具体。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:414",
+    "effectiveContentHash": "472f61d665a865b11a89d61d28f4dc6112bb703ac9dc46ce598b0ab57a64b74d",
+    "level": 1,
+    "confidence": "high",
+    "reason": "用锥体交叉直接认延髓，以大脑脚和四叠体直接认中脑，两单元分别是形态标志。",
+    "basis": "脑干各部外形；文本配伍 C/A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:433",
+    "effectiveContentHash": "6ed001e2a98c1be296b7825ae1ca82d6e83f93161080bf5ceae2fb33b18ba4b2",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按交感节的位置与类型区分腹腔、肠系膜上/下节，排除椎旁节和副交感睫状节。",
+    "basis": "内脏运动神经节类别，完整键 ABC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:435",
+    "effectiveContentHash": "d750caeff7db2a199f41bdeba3475e68fd7c333278f71fe3d43ec09d6f847844",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分感觉性后根与汇成混合脊神经后的后支，后支还支配背部固有肌。",
+    "basis": "脊神经组成和后支分布，判断错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:436",
+    "effectiveContentHash": "08c2413e1d7177bca01eab0fea0c227759e12b2e1804ae9bf26ac9f45cb319c4",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "以组成 C5–T1 前支、颈腋路线和五终支描述臂丛边界；区分来自颈丛及胸段节支的干扰。",
+    "basis": "臂丛条目；要点有范围但无逐项计分。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:652",
+    "effectiveContentHash": "d554e8aac2db1bd2210741c28ae6b5bbe895bab43506490d41597f245ce0633c",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用一级直达骨骼肌与两级接续到内脏效应器做固定对照，题干不要求另推上位控制。",
+    "basis": "躯体运动及内脏运动比较，完整模型答案有明确对照轴。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:391",
+    "effectiveContentHash": "72913653ad5c2b57bf54f23d3b890156b08405b050e91cf4f9b98b81733c130a",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把后索一级纤维未在脊髓交叉的规律用于右半横断，解释右侧病变平面以下缺损。",
+    "basis": "感觉传导路后索至延髓换元交叉，键 B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:431",
+    "effectiveContentHash": "5ed8ccebb103ec1832c4cb7f419d959208ce6d196028a1e598aacdf79c7b7e37",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按视觉传导站点和鼻/颞侧分流复述已知路线，无新的损伤或视野待定位。",
+    "basis": "视觉传导路；解析明示该题必答六站和交叉规则。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:422",
+    "effectiveContentHash": "29c10ed053c580d9586c5d6a4c37ebd60b862ad5a516dd4a1f2abe77e14d4cae",
+    "level": 3,
+    "confidence": "high",
+    "reason": "两个独立的伤后应用：桡神经沟→垂腕为桡神经，腓骨颈→足下垂为腓总神经。",
+    "basis": "桡神经与腓总神经走行和损伤表现，完整文本 C/E；并非同一综合损伤。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:454",
+    "effectiveContentHash": "23dbf857621dcbd721499ee078b3c412ad9342a5df6d5d3b24f90a36dafc6b42",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以脑/脊髓和外周神经节/交感干的分类边界筛出三个中枢结构。",
+    "basis": "神经系统区分及脑分部，键 BCE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:444",
+    "effectiveContentHash": "362c4e28dcac2572401419283211075e6657dc6240b3c257f63df286a33f9815",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按侧脑室→室间孔→第三脑室→中脑水管→第四脑室辨直接与间接。",
+    "basis": "脑室间交通，判断错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:439",
+    "effectiveContentHash": "edec29ec930db4c4a75f793572e41c81b136e26daf4b837aa5a1f90e29f3ae58",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "区分半月形感觉节的位置、感觉周围突和绕行的运动根；不用临床定位。",
+    "basis": "三叉神经与其神经节；主定义明确，附加细节分值未划。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:667",
+    "effectiveContentHash": "fd0156a34e2224066c2b0a6fec1429added55e88dc92f28aa8bff664f85f118c",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按低级中枢、周围节及分布把两系统并排比较，再说明已知左曲边界划分迷走和盆内脏分布。",
+    "basis": "第六版明确 T1–L3、S2–S4 和左曲分界；虽长但不需用边界预测新病例。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:399",
+    "effectiveContentHash": "59f0c0a3f9bbef5b51b8db4d790ebab7d1ae1ad8bed53d8d5b416c3064d2efc7",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨认薄楔束传递同侧意识性本体觉与精细触觉，而非交叉后痛温或听觉。",
+    "basis": "后索和感觉传导路，键 C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:437",
+    "effectiveContentHash": "6553f5ccfc2a5d21aa61b6b4c6aaa0998998de2f5b267346d4f057f2eb0d98ed",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "题面要求列主要前、后、交通及脊膜四支；直接回忆四名即可，不强加各分支所有支配。",
+    "basis": "脊神经分支，解析明确四类都列但没要求末端分布。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:423",
+    "effectiveContentHash": "562df5f50247bc71a4facc29941aa15859d5d307c3e239416e49ade71bd88546",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把痛温与精细触觉各自对应到脊髓白质前连合和延髓内侧丘系交叉，区别与锥体交叉。",
+    "basis": "两种感觉传导路；完整文本 A/B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:455",
+    "effectiveContentHash": "f074b53cb9f2019a233e430ed66bb64128e1555f1ae4a07e7bdcd1767b1b7120",
+    "level": 2,
+    "confidence": "high",
+    "reason": "将内、外膝状体各自和听觉、视觉中继相配，并区分上丘脑松果体。",
+    "basis": "间脑分部及视觉听觉传导路，键 ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:464",
+    "effectiveContentHash": "c9452ba45461405bd5237252f697b3a69cf67443aa1e2586174ffba5ff73449c",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分楔束上半身和薄束下半身的感觉域，而不是只辨觉质。",
+    "basis": "后索束分布；判断错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:445",
+    "effectiveContentHash": "30ba95f402f30efb26ed4e66b83307a6a1e16e660ee36d4937da0bcdf19ef67d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "根据软膜血管与室管膜入室的构成辨认脑脊液生成结构，区别回流的蛛网膜粒。",
+    "basis": "脑室脉络丛构造及功能；参考定义充分。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:672",
+    "effectiveContentHash": "4e25d4c105c38768786e50ee6a25be18a5ef72942649719dac9517623a75a08a",
+    "level": 4,
+    "confidence": "high",
+    "reason": "分别据中指/小指前掌感觉域选择正中/尺神经，再由痛觉/精细触觉各定换元、交叉和平面，比较终点侧别；只知周围部位或只知中枢路都不能完成。",
+    "basis": "周围神经分布及两条躯体感觉传导路；两种独立线索均是必要组成。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:400",
+    "effectiveContentHash": "b63d05007303ab16bd72c7482ff9d19e29c9ffdbc31c647da9b0c19f0370634b",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出皮质脊髓侧束位于侧索，名称也提供辨识线索。",
+    "basis": "脊髓白质下行束，键 B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:438",
+    "effectiveContentHash": "dda6f804a3411998595adcc032a75854ffb9d105ace82bf2cd8b10653069fd2b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "必须把五条主要终支各与一个不同的支配例相配，不只列表。",
+    "basis": "臂丛各终支分支；解析明确各举一例，可选多种正确实例。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:426",
+    "effectiveContentHash": "c9fdbe5d2b193f7beab69c9f01451d5b0e3a49e01e216deebc509d61353497d5",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用起点、交叉和终点关系辨内侧丘系和视辐射；不能把感觉上行束与锥体束混同。",
+    "basis": "本体和视觉两套传导路，完整文本 A/D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:456",
+    "effectiveContentHash": "b681587bf9541a7aa9c8e84b295d8a985cac622e392da1d45027e460614435f7",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按核团划分纹状体、新旧纹状体和内囊前肢界限，排除皮质归类。",
+    "basis": "端脑基底核与内囊，第六版术语；完整键 ABCD。"
+  }
+]

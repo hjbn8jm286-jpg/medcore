@@ -1,0 +1,12 @@
+Approved public images: manifest and all four PDF hashes verified
+Another instance of SwiftPM (PID: 56483) is already running using '/private/tmp/medcore-verified', waiting until that process has finished execution...[0/1] Planning build
+Building for debugging...
+[0/3] Write swift-version--1AB21518FC5DEDBE.txt
+[2/4] Emitting module MedCoreCore
+[3/5] Emitting module MedCore
+Build of product 'MedCore' complete! (6.74s)
+Approved public images: manifest and all four PDF hashes verified
+Skipping container-migration.plist for QA so the production sandbox is not imported.
+/var/folders/p0/4mydp2x97t904qgfrpg4s3y00000gn/T/tmp.L7ld2LVkmF/MedCore.app: replacing existing signature
+/var/folders/p0/4mydp2x97t904qgfrpg4s3y00000gn/T/tmp.L7ld2LVkmF/MedCore.app/Contents/Info.plist: OK
+Built /var/folders/p0/4mydp2x97t904qgfrpg4s3y00000gn/T/tmp.L7ld2LVkmF/MedCore.app

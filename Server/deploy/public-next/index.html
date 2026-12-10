@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="MedCore 是面向医学生的 macOS 学习软件：教材原文、题库练习、知识点与 AI 辅助，一站式完成学、练、查。">
+<meta name="theme-color" content="#0b2545">
+<title>MedCore · 医学学习，一处完成</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232563eb'/><path d='M18 44V20h6l8 12 8-12h6v24h-6V30l-8 11-8-11v14z' fill='white'/></svg>">
+<style>
+:root{
+  --ink:#0a1526; --paper:#f6f8fc; --card:#ffffff; --card-2:#fbfcfe;
+  --text:#0b1a2e; --muted:#5b7089; --faint:#8a9cb2;
+  --line:rgba(11,26,46,.10); --line-2:rgba(11,26,46,.055);
+  --accent:#2f6bff; --accent-2:#00b3a4; --accent-3:#7c5cff; --accent-ink:#1b4fd6;
+  --glow:rgba(47,107,255,.30);
+  --radius:20px; --radius-sm:14px; --radius-lg:30px;
+  --shadow-sm:0 1px 2px rgba(10,21,38,.06);
+  --shadow:0 2px 6px rgba(10,21,38,.04), 0 18px 44px -22px rgba(10,21,38,.30);
+  --shadow-lg:0 6px 14px rgba(10,21,38,.05), 0 48px 90px -36px rgba(10,21,38,.40);
+  --max:1180px;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root[data-theme="auto"]{
+    --paper:#060d18; --card:#0b1626; --card-2:#0e1b2e;
+    --text:#e8effa; --muted:#8ea3bf; --faint:#64788f;
+    --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.055);
+    --accent:#5b8dff; --accent-2:#2fd3c4; --accent-3:#a48bff; --accent-ink:#8fb4ff;
+    --glow:rgba(91,141,255,.35);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.5);
+    --shadow:0 2px 6px rgba(0,0,0,.45), 0 18px 44px -22px rgba(0,0,0,.8);
+    --shadow-lg:0 6px 14px rgba(0,0,0,.5), 0 48px 90px -36px rgba(0,0,0,.9);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#060d18; --card:#0b1626; --card-2:#0e1b2e;
+  --text:#e8effa; --muted:#8ea3bf; --faint:#64788f;
+  --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.055);
+  --accent:#5b8dff; --accent-2:#2fd3c4; --accent-3:#a48bff; --accent-ink:#8fb4ff;
+  --glow:rgba(91,141,255,.35);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.5);
+  --shadow:0 2px 6px rgba(0,0,0,.45), 0 18px 44px -22px rgba(0,0,0,.8);
+  --shadow-lg:0 6px 14px rgba(0,0,0,.5), 0 48px 90px -36px rgba(0,0,0,.9);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--text);
+  font:16px/1.68 var(--font);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  font-feature-settings:"ss01","cv11";
+}
+a{color:var(--accent);text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.025em;font-weight:760}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:12.5px;font-weight:680;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)
+}
+.eyebrow::before{content:"";width:20px;height:1px;background:currentColor;opacity:.55}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:60;
+  background:color-mix(in srgb,var(--paper) 72%,transparent);
+  backdrop-filter:saturate(190%) blur(22px);-webkit-backdrop-filter:saturate(190%) blur(22px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease, background .3s ease, box-shadow .3s ease;
+}
+.nav.scrolled{
+  border-bottom-color:var(--line);
+  box-shadow:0 1px 0 rgba(11,26,46,.02), 0 12px 30px -24px rgba(11,26,46,.5);
+}
+.nav-inner{display:flex;align-items:center;gap:30px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:740;font-size:17.5px;letter-spacing:-.02em;color:var(--text)}
+.brand svg{width:30px;height:30px;border-radius:9px;box-shadow:0 6px 16px -8px var(--glow)}
+.nav-links{display:flex;gap:28px;margin-left:6px}
+.nav-links a{color:var(--muted);font-size:14.5px;font-weight:540;position:relative;padding:6px 0}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:right .28s cubic-bezier(.2,.8,.2,1);
+}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after{right:0}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:12px}
+.icon-btn{
+  width:38px;height:38px;border-radius:11px;border:1px solid var(--line);
+  background:var(--card);color:var(--text);display:grid;place-items:center;cursor:pointer;
+  transition:transform .2s, background .2s, border-color .2s;
+}
+.icon-btn:hover{background:var(--card-2);border-color:color-mix(in srgb,var(--accent) 30%,var(--line));transform:translateY(-1px)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:13px;font-weight:640;font-size:15px;letter-spacing:-.01em;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .16s cubic-bezier(.2,.8,.2,1), box-shadow .24s, background .2s;
+}
+.btn:active{transform:translateY(1px) scale(.995)}
+.btn-primary{
+  color:#fff;
+  background:linear-gradient(180deg,#5189ff 0%,#2f6bff 55%,#2257ef 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28), 0 10px 26px -12px var(--glow), 0 2px 6px rgba(10,21,38,.12);
+}
+.btn-primary:hover{
+  background:linear-gradient(180deg,#4a84ff 0%,#2a63f5 55%,#1d4ee0 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3), 0 16px 34px -14px var(--glow), 0 2px 8px rgba(10,21,38,.16);
+  color:#fff;
+}
+.btn-ghost{background:var(--card);color:var(--text);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{background:var(--card-2);border-color:color-mix(in srgb,var(--accent) 26%,var(--line))}
+.nav .btn{padding:9px 18px;font-size:14px;border-radius:11px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:104px 0 40px;isolation:isolate}
+.hero::before{
+  content:"";position:absolute;inset:-45% -15% auto -15%;height:135%;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(42% 38% at 22% 34%, rgba(47,107,255,.42), transparent 70%),
+    radial-gradient(38% 34% at 78% 22%, rgba(0,179,164,.32), transparent 70%),
+    radial-gradient(48% 42% at 52% -4%, rgba(124,92,255,.26), transparent 72%);
+  filter:blur(52px);opacity:.95;
+  animation:aurora 20s ease-in-out infinite alternate;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(circle at 1px 1px, color-mix(in srgb,var(--text) 10%,transparent) 1px, transparent 0);
+  background-size:34px 34px;
+  mask-image:radial-gradient(60% 50% at 50% 30%, #000 0%, transparent 78%);
+  -webkit-mask-image:radial-gradient(60% 50% at 50% 30%, #000 0%, transparent 78%);
+}
+@keyframes aurora{
+  from{transform:translate3d(0,0,0) scale(1)}
+  to{transform:translate3d(0,-3.5%,0) scale(1.09)}
+}
+.hero-center{position:relative;max-width:860px;margin:0 auto;text-align:center}
+.pill{
+  display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border-radius:999px;
+  background:color-mix(in srgb,var(--accent) 10%,var(--card));
+  color:var(--accent-ink);font-size:13px;font-weight:640;letter-spacing:.01em;
+  border:1px solid color-mix(in srgb,var(--accent) 26%,transparent);
+  box-shadow:0 8px 22px -16px var(--glow), inset 0 1px 0 rgba(255,255,255,.4);
+  backdrop-filter:blur(8px);
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 3.5px color-mix(in srgb,var(--accent-2) 20%,transparent)}
+.hero h1{font-size:clamp(38px,5.2vw,66px);font-weight:820;letter-spacing:-.038em;line-height:1.06;margin-top:22px}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(96deg,var(--accent) 6%,var(--accent-3) 46%,var(--accent-2) 92%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lede{margin:24px auto 0;font-size:clamp(16px,1.5vw,19px);line-height:1.72;color:var(--muted);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px;justify-content:center}
+.hero-cta .btn{padding:14px 26px;font-size:15.5px}
+.hero-meta{
+  margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;
+  font-size:13.5px;color:var(--faint)
+}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta span::before{content:"";width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.5}
+
+/* ---------- showcase ---------- */
+.showcase{position:relative;padding:14px 0 84px}
+.showcase-frame{
+  max-width:1100px;margin:0 auto;position:relative;
+  border-radius:var(--radius-lg);overflow:hidden;background:var(--card);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow-lg), 0 0 0 1px rgba(255,255,255,.4) inset;
+  transform:perspective(1600px) rotateX(1.2deg);
+  transform-origin:50% 100%;
+}
+.showcase-frame::after{
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5), inset 0 0 0 1px rgba(255,255,255,.12);
+}
+.showcase-frame img{display:block;width:100%;height:auto;object-fit:contain}
+
+/* ---------- sections ---------- */
+section{padding:88px 0;scroll-margin-top:84px}
+.divider{border:0;border-top:1px solid var(--line-2);margin:0}
+.section-head{max-width:740px;margin-bottom:48px}
+.section-head h2{font-size:clamp(28px,3.2vw,40px);font-weight:800;letter-spacing:-.032em;margin-top:14px}
+.section-head p{margin:16px 0 0;color:var(--muted);font-size:17px;line-height:1.72}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow-sm);
+  transition:transform .34s cubic-bezier(.2,.8,.2,1), box-shadow .34s, border-color .34s;
+  overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .34s;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 0%, color-mix(in srgb,var(--accent) 10%,transparent), transparent 62%);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:color-mix(in srgb,var(--accent) 24%,var(--line))}
+.card:hover::before{opacity:1}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:18px;
+  background:linear-gradient(160deg, color-mix(in srgb,var(--accent) 16%,transparent), color-mix(in srgb,var(--accent-2) 12%,transparent));
+  color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 16%,transparent);
+}
+.card h3{font-size:17.5px;font-weight:720;letter-spacing:-.015em}
+.card p{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.66}
+
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.shot{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .34s cubic-bezier(.2,.8,.2,1), box-shadow .34s;
+}
+.shot:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.shot img{width:100%;height:auto;display:block}
+.shot figcaption{padding:15px 18px;font-size:14px;color:var(--muted);border-top:1px solid var(--line-2)}
+.shot figcaption b{color:var(--text);font-weight:680}
+
+/* ---------- download ---------- */
+.download-grid{display:grid;grid-template-columns:1.28fr .72fr;gap:26px;align-items:start}
+.dl-card{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:34px;box-shadow:var(--shadow-lg);overflow:hidden;
+}
+.dl-card::before{
+  content:"";position:absolute;inset:-40% -10% auto -10%;height:70%;pointer-events:none;
+  background:radial-gradient(50% 60% at 30% 0%, color-mix(in srgb,var(--accent) 12%,transparent), transparent 70%);
+}
+.dl-card h3{font-size:23px;font-weight:780;position:relative}
+.dl-card .ver{margin:8px 0 24px;color:var(--muted);font-size:14.5px;position:relative}
+.dl-main{display:flex;flex-wrap:wrap;gap:12px;align-items:center;position:relative}
+.dl-main .btn{padding:14px 26px;font-size:15.5px}
+.meta-list{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:12px;font-size:14px;position:relative}
+.meta-list li{display:flex;gap:12px;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--line-2)}
+.meta-list li:last-child{border-bottom:0;padding-bottom:0}
+.meta-list li b{color:var(--text);font-weight:640;min-width:76px;flex:none}
+details.sha{margin-top:8px}
+details.sha summary{
+  cursor:pointer;list-style:none;font-size:14px;color:var(--accent);font-weight:640;
+  display:inline-flex;align-items:center;gap:7px
+}
+details.sha summary::-webkit-details-marker{display:none}
+details.sha summary::before{content:"›";transition:transform .2s;display:inline-block}
+details.sha[open] summary::before{transform:rotate(90deg)}
+details.sha code{
+  display:block;margin-top:12px;padding:14px 16px;border-radius:12px;
+  background:var(--card-2);border:1px solid var(--line);
+  font:13px/1.55 var(--mono);overflow-wrap:anywhere;color:var(--text);
+}
+.steps{margin:22px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px;line-height:1.8}
+.steps li{margin:8px 0}
+.steps li::marker{color:var(--accent);font-weight:700}
+.note{
+  margin-top:22px;padding:15px 17px;border-radius:14px;font-size:13.5px;line-height:1.65;
+  background:color-mix(in srgb,var(--accent-3) 8%,var(--card-2));
+  border:1px solid color-mix(in srgb,var(--accent-3) 24%,var(--line));
+  color:var(--text);
+}
+.note b{color:var(--text)}
+.side-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+  box-shadow:var(--shadow-sm);transition:transform .3s, box-shadow .3s;
+}
+.side-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.side-card h4{margin:0 0 7px;font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:9px}
+.side-card p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.68}
+.side-card + .side-card{margin-top:16px}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:680;letter-spacing:.01em}
+.badge-soon{background:var(--card-2);color:var(--faint);border:1px solid var(--line)}
+.badge-ok{background:rgba(0,179,164,.10);color:#00857a;border:1px solid rgba(0,179,164,.28)}
+
+/* ---------- changelog ---------- */
+.timeline{display:grid;gap:12px;max-width:880px}
+.timeline details{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:border-color .24s, box-shadow .24s;
+}
+.timeline details:hover{border-color:color-mix(in srgb,var(--accent) 22%,var(--line));box-shadow:var(--shadow)}
+.timeline summary{
+  cursor:pointer;list-style:none;padding:19px 24px;display:flex;align-items:center;gap:14px;
+  font-weight:640;font-size:15.5px
+}
+.timeline summary::-webkit-details-marker{display:none}
+.timeline summary::after{
+  content:"+";margin-left:6px;color:var(--faint);font-weight:600;font-size:18px;line-height:1;
+  transition:transform .2s
+}
+.timeline details[open] summary::after{content:"−"}
+.timeline summary .when{margin-left:auto;color:var(--faint);font-weight:520;font-size:13px}
+.timeline details[open] summary{border-bottom:1px solid var(--line-2)}
+.timeline .body{padding:16px 24px 22px;color:var(--muted);font-size:14.5px;line-height:1.7}
+.tag{
+  font-size:11.5px;font-weight:680;padding:3px 10px;border-radius:999px;
+  background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent-ink);
+  border:1px solid color-mix(in srgb,var(--accent) 20%,transparent)
+}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:12px;max-width:880px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;transition:border-color .24s}
+.faq details:hover{border-color:color-mix(in srgb,var(--accent) 20%,var(--line))}
+.faq summary{
+  cursor:pointer;list-style:none;padding:18px 24px;font-weight:640;font-size:15.5px;
+  display:flex;gap:12px;align-items:flex-start
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";color:var(--accent);font-weight:800;font-size:14px;flex:none}
+.faq details[open] summary{border-bottom:1px solid var(--line-2)}
+.faq .body{padding:15px 24px 22px;color:var(--muted);font-size:14.5px;line-height:1.72}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line-2);padding:56px 0 72px;color:var(--muted);font-size:14px}
+.foot-grid{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between;align-items:flex-start}
+.foot-links{display:flex;flex-wrap:wrap;gap:24px}
+.foot-links a{color:var(--muted);transition:color .2s}
+.foot-links a:hover{color:var(--text)}
+.fine{margin-top:26px;font-size:12.5px;line-height:1.7;color:var(--faint)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.d1{transition-delay:.07s}
+.reveal.d2{transition-delay:.14s}
+.reveal.d3{transition-delay:.21s}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .shots{grid-template-columns:1fr 1fr}
+  .download-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .nav-links{display:none}
+  .hero{padding:72px 0 28px}
+  .hero h1{font-size:clamp(34px,9vw,46px)}
+  section{padding:64px 0}
+  .wrap{padding:0 20px}
+  .cards,.shots{grid-template-columns:1fr}
+  .dl-card{padding:24px}
+  .timeline summary .when{display:none}
+  .showcase-frame{transform:none;border-radius:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero::before{animation:none}
+  .reveal{opacity:1;transform:none}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="MedCore 首页">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2563eb"/><path d="M18 44V20h6l8 12 8-12h6v24h-6V30l-8 11-8-11v14z" fill="white"/></svg>
+      MedCore
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#features">产品功能</a>
+      <a href="#screens">界面预览</a>
+      <a href="#download">下载</a>
+      <a href="#changelog">更新日志</a>
+      <a href="#help">帮助</a>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="切换深色/浅色主题" title="切换主题">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+      </button>
+      <a class="btn btn-primary" href="#download">下载</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-center">
+      <span class="pill"><span class="dot"></span>macOS 1.0.0 · 构建 219</span>
+      <h1 style="margin-top:18px">把医学教材，<br><em>装进你的学习流</em></h1>
+      <p class="lede">MedCore 把教材原文、章节题库、知识点与 AI 辅助放进同一个窗口。读一节、练一遍、查一处，不用在多个应用之间来回切换。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#download">下载 Mac 版</a>
+        <a class="btn btn-ghost" href="#screens">看看界面</a>
+      </div>
+      <div class="hero-meta">
+        <span>支持 macOS 14.0 及以上</span>
+        <span>通用版（Apple 芯片 + Intel）</span>
+        <span>已通过 Apple 公证</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 软件展示区：整幅 macOS 窗口，保持原始宽高比 -->
+  <section class="showcase" aria-label="MedCore 主界面截图">
+    <div class="wrap">
+      <figure class="showcase-frame">
+        <img src="assets/questions.jpg" width="1600" height="1049" alt="MedCore 主界面：教材章节导航、练习作答与知识点" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">产品功能</div>
+        <h2>围绕「学、练、查」设计的四个模块</h2>
+        <p>不是把 PDF 塞进窗口，而是让教材、题目和知识点彼此连通。</p>
+      </div>
+      <div class="cards reveal">
+        <article class="card">
+          <div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></div>
+          <h3>教材原文</h3>
+          <p>按章节组织教材正文，可在独立窗口阅读，做题时对照原文。</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11.5l2.2 2.2L15.5 9"/><rect x="3.5" y="3.5" width="17" height="17" rx="4"/></svg></div>
+          <h3>题库练习</h3>
+          <p>单选、多选、判断与主观题，按章节或全部题型练习，记录自动保存。</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="17" r="2.2"/><path d="M7.6 8.6l3 6.2M16.4 8.6l-3 6.2M8.2 7h7.6"/></svg></div>
+          <h3>知识点</h3>
+          <p>公共知识点与教材章节对应，可按学科、章节浏览，并关联到具体题目。</p>
+        </article>
+        <article class="card">
+          <div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M18.5 15.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg></div>
+          <h3>AI 辅助</h3>
+          <p>对题目进行解释与知识点追问，结果可供参考，不替代教材与临床判断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section id="screens" style="background:var(--bg-soft)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">界面预览</div>
+        <h2>真实界面，未经修饰</h2>
+        <p>以下为 MedCore 1.0.0 的实际运行截图。</p>
+      </div>
+      <div class="shots reveal">
+        <figure class="shot">
+          <img src="assets/library.jpg" width="1600" height="1050" alt="题库资源：按学科浏览教材" loading="lazy">
+          <figcaption><b>题库资源</b> · 按学科浏览教材与章节</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/questions.jpg" width="1600" height="1050" alt="答题界面：章节导航与选项作答" loading="lazy">
+          <figcaption><b>练习作答</b> · 章节导航、选项提交与难度标注</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/knowledge.jpg" width="1600" height="1050" alt="知识点：按章节浏览公共知识点" loading="lazy">
+          <figcaption><b>知识点</b> · 公共知识点按章节整理</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">下载</div>
+        <h2>下载 MedCore</h2>
+        <p>当前正式版为 macOS 1.0.0（构建 219）。安装包已通过 Apple 公证。</p>
+      </div>
+      <div class="download-grid reveal">
+        <div class="dl-card">
+          <h3>macOS 版</h3>
+          <div class="ver">版本 1.0.0 · 构建 219 · 通用版（Apple 芯片 + Intel）</div>
+          <div class="dl-main">
+            <a class="btn btn-primary" href="/downloads/MedCore-1.0.0-219.zip" download id="dlPrimary">下载 Mac 版（26 MB）</a>
+          </div>
+          <ul class="meta-list">
+            <li><b>系统要求</b><span>macOS 14.0 及以上</span></li>
+            <li><b>文件大小</b><span>27,453,581 字节（约 26 MB）</span></li>
+            <li><b>发布日期</b><span>2026-11-23</span></li>
+            <li><b>安装方式</b><span>解压后将 MedCore 拖入「应用程序」</span></li>
+          </ul>
+          <details class="sha">
+            <summary>核对安装包 SHA-256</summary>
+            <code>305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87</code>
+          </details>
+          <ol class="steps">
+            <li>下载 zip 并解压。</li>
+            <li>把 MedCore 拖入「应用程序」文件夹。</li>
+            <li>首次打开若提示，请在「系统设置 → 隐私与安全性」中允许。</li>
+            <li>打开后使用邮箱验证码或 Apple 网页登录。</li>
+          </ol>
+          <div class="note">
+            <b>通用版说明：</b>本安装包同时支持 Apple 芯片与 Intel 机型，无需分别下载。
+          </div>
+        </div>
+        <div>
+          <div class="side-card">
+            <h4>Windows <span class="badge badge-ok">可下载</span></h4>
+            <p>原生桌面应用（非网页版），内置 2034 道题与两本教材原文。</p>
+            <p class="note">版本 1.0.0 · x64 · 自包含，无需安装 .NET</p>
+            <p>
+              <a class="btn btn-primary" href="/downloads/MedCore-1.0.0-x64-setup.zip" download>下载 Windows 版（x64，77 MB）</a>
+            </p>
+            <p class="note">下载后解压，压缩包内只有两项：MedCore 文件夹与「安装 MedCore.exe」。双击安装程序即可，它会自动装到本机、创建桌面快捷方式并启动。</p>
+            <p class="note">系统要求：Windows 10 1809 及以上（x64）。安装包未做代码签名，首次运行可能提示未知发布者，选择「更多信息 → 仍要运行」。</p>
+            <p class="note">ARM64 设备（Surface Pro X 等）请下载 <a href="/downloads/MedCore-1.0.0-arm64-portable.zip" download>ARM64 免安装版（44 MB）</a>。</p>
+          </div>
+          <div class="side-card">
+            <h4>Linux <span class="badge badge-ok">可下载</span></h4>
+            <p>Linux 离线版：内置 2034 道题（人体解剖学 + 中医基础理论，8 种题型）。解压后运行 <code>sh install.sh</code> 安装，或用浏览器直接打开 MedCore.html。</p>
+            <p><a class="btn btn-ghost" href="/downloads/MedCore-Linux.tar.gz" download>下载 Linux 版（292 KB）</a></p>
+          </div>
+          <div class="side-card">
+            <h4>iPad / iPhone <span class="badge badge-soon">即将推出</span></h4>
+            <p>跨端版本正在适配中，当前请使用 macOS 版。</p>
+          </div>
+          <div class="side-card">
+            <h4>下载遇到问题？</h4>
+            <p>若浏览器中断下载，可重新点击下载按钮；支持断点续传。校验值见左侧 SHA-256。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANGELOG -->
+  <section id="changelog" style="background:var(--bg-soft)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">更新日志</div>
+        <h2>版本时间线</h2>
+        <p>点击任一版本展开详细说明。</p>
+      </div>
+      <div class="timeline reveal">
+        <details open>
+          <summary><span class="tag">最新</span> 1.0.0 · 构建 219（通用版） <span class="when">2026-11-23</span></summary>
+          <div class="body">新增 Intel 支持：同一安装包同时适用于 Apple 芯片与 Intel 机型。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 215 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0：修复空闲 CPU 占用，检索与组卷大幅提速，新增相似题预检、iPad 分栏与 PDF 导出。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 211 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0 构建版本。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 206 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0 构建版本。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 204 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0 构建版本。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 203 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0 构建版本。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 202 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0 构建版本。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 201 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0 构建版本。</div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 200 <span class="when">2026-11-23</span></summary>
+          <div class="body">正式版 1.0 构建版本。</div>
+        </details>
+        <details>
+          <summary>0.2.93 · 构建 110 <span class="when">早期版本</span></summary>
+          <div class="body">Mac 版已通过 Apple 公证，支持邮箱验证码登录和使用 Apple 账号登录。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="help">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">帮助</div>
+        <h2>常见问题</h2>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>下载后打不开，提示「无法验证开发者」？</summary>
+          <div class="body">MedCore 已通过 Apple 公证。若仍被拦截，请到「系统设置 → 隐私与安全性」，在「安全性」一栏点击「仍要打开」。建议先核对 SHA-256 与页面一致。</div>
+        </details>
+        <details>
+          <summary>我的 Mac 是 Intel 芯片，能用吗？</summary>
+          <div class="body">可以。1.0.0 是通用版，同一个安装包同时支持 Apple 芯片与 Intel 机型，无需分别下载。</div>
+        </details>
+        <details>
+          <summary>如何登录？</summary>
+          <div class="body">支持邮箱验证码登录与 Apple 网页登录。首次同步前，请确认已把本机私人数据绑定到当前账号。</div>
+        </details>
+        <details>
+          <summary>下载速度慢怎么办？</summary>
+          <div class="body">官网支持断点续传，可重新点击下载继续。若网络环境较好仍很慢，请换用其他网络重试。</div>
+        </details>
+        <details>
+          <summary>数据存在哪里？</summary>
+          <div class="body">题库与教材为公开内容；个人做题记录、收藏、标注等私人数据保存在本机，并在绑定账号后同步。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="font-size:15px"><svg viewBox="0 0 64 64" aria-hidden="true" style="width:22px;height:22px"><rect width="64" height="64" rx="14" fill="#2563eb"/><path d="M18 44V20h6l8 12 8-12h6v24h-6V30l-8 11-8-11v14z" fill="white"/></svg> MedCore</div>
+        <div class="fine">面向医学生的 macOS 学习软件。教材、题库、知识点与 AI 辅助。</div>
+      </div>
+      <div class="foot-links">
+        <a href="#download">下载</a>
+        <a href="#changelog">更新日志</a>
+        <a href="#help">帮助</a>
+        <a href="https://api.getmedcore.com/healthz" rel="noopener">服务状态</a>
+      </div>
+    </div>
+    <div class="fine">© 2026 MedCore. 保留所有权利。本站不收集与学习无关的个人信息。</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  var stored = null;
+  try { stored = localStorage.getItem('medcore-theme'); } catch(e){}
+  if (stored === 'light' || stored === 'dark') root.setAttribute('data-theme', stored);
+  btn.addEventListener('click', function(){
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (root.getAttribute('data-theme') !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('medcore-theme', next); } catch(e){}
+  });
+})();
+
+(function(){
+  // 导航滚动阴影
+  var nav = document.querySelector('.nav');
+  var onScroll = function(){
+    if (!nav) return;
+    if (window.scrollY > 8) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  // 滚动渐入
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {rootMargin: '0px 0px -8% 0px', threshold: 0.08});
+  items.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

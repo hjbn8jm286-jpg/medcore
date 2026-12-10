@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:77",
+    "effectiveContentHash": "cf86dfc72069d35156f21c341d6c2c3452ff8acb9e9e38b97260f8175c28a25f",
+    "level": 2,
+    "reason": "用形态与功能解释何以似脏非脏、似腑非腑，列全六者并分辨胆双重归属。",
+    "confidence": "high",
+    "basis": "藏象奇恒之腑和完整参考答点；不仅是名单。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:89",
+    "effectiveContentHash": "f1b0f93bf4ebf1e20326eb492fe69620c7a79d92e88be4205c82b153cffaa87a",
+    "level": 2,
+    "reason": "区分同名的六腑、部位、辨证三个概念并配以各自内容。",
+    "confidence": "high",
+    "basis": "参考答案明确上中下只是部位三焦一类内的划分。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:96",
+    "effectiveContentHash": "561445c7401618aae4dcd641e92f4cbb9c8138592c046e6c42869d9adedb0912",
+    "level": 2,
+    "reason": "按本章四海把各比称对应结构，辨肺与膻中。",
+    "confidence": "high",
+    "basis": "C；膻中为气海，解释不要求否认其他框架下血海的别称。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:141",
+    "effectiveContentHash": "d7c4b5cac3d17d9b45902882f86a70c79aceb09f49eb635eba26f9a50c199bfb",
+    "level": 2,
+    "reason": "区分肝藏血、防止出血与脾统血、防血逸出脉外，选全两者。",
+    "confidence": "high",
+    "basis": "AC；第六版肝藏血和肝脾藏血统血协调。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:518",
+    "effectiveContentHash": "96b95232891934c95876ba721efd0d29f49812afff63d07fe92bdebf4b2179ee",
+    "level": 3,
+    "reason": "将腰膝、耳鸣和劳累的成组线索归入教材肾精亏虚原型，再据同一病机写治法方向与可能表现；无需比较多个明确竞争证。",
+    "confidence": "medium",
+    "basis": "第165页确列精神委顿、耳鸣、腰膝酸软及过劳因素；第61、67页可解释。题面不能作真实临床唯一辨证，学习评分限定参考类型。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:78",
+    "effectiveContentHash": "0df9f7b232bfc2586ff6e43f1bfc0948fcc3a9efada031ef66ba4452840ecede",
+    "level": 1,
+    "reason": "复述水火既济的既定定义；精神互用和君相安位是本章的扩展联系，不须据新条件辨析。",
+    "confidence": "medium",
+    "basis": "本版明确该名词即水火既济；后两项是心肾总关系，解析用「宜」，不宜当作定义的硬性必答。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:163",
+    "effectiveContentHash": "b707f0ee44673d59a6f9abc3876f8fabebc3896f7741a0c8e865701408939d5c",
+    "level": 2,
+    "reason": "由六腑传化物而不藏、实而不满解释为何需要畅通。",
+    "confidence": "high",
+    "basis": "完整答点需明确六腑共同性质与通的关系。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:97",
+    "effectiveContentHash": "de03d88236425446cec0c98a3a4c638bbbb49a20d3db82f5a3f3e4b7996ed1ae",
+    "level": 2,
+    "reason": "从古语线索识别偏重肠内水液与糟粕分路的本章概念；不要求用药。",
+    "confidence": "medium",
+    "basis": "A；第六版小肠主液及泌别清浊支持关系，古语关联来自习题册。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:142",
+    "effectiveContentHash": "f3ddb42b1fbb57182e033272cb01af9592a99a5228ae487e35af709e103efecb",
+    "level": 2,
+    "reason": "用肾精、精血互生及血养毛发解释同一组传统理论关联，排除纳气或滋水涵木。",
+    "confidence": "high",
+    "basis": "ABC；本章辨理论，不据脱发个案开治法。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:566",
+    "effectiveContentHash": "7a492f5d82a1c083e265015c055a1311f24bf64359370faeecf3f796d2337b4a",
+    "level": 4,
+    "reason": "把独立的胁肋与情志征象、纳差腹泻萎黄征象分别指向肝与脾，再用疏泄影响运化整合并解释附加表现。",
+    "confidence": "medium",
+    "basis": "第71及190页原理，参考答点均须；未明确设置竞争证或连续反事实，不标L5。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:79",
+    "effectiveContentHash": "584c380197dda790f25a7abc34eb6daa1d91d33929b2b96dd4423ffca94c2a39",
+    "level": 1,
+    "reason": "直接复述五脏同季节、方位等时空因素关联的术语定义。",
+    "confidence": "high",
+    "basis": "藏象学说特点及五脏阴阳时空观段。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:164",
+    "effectiveContentHash": "252e6cd74c4960835f64ebe1b76ba62cc415922a43801da5cbfc34f59b38a97e",
+    "level": 2,
+    "reason": "说明肝在体合筋，并对照得养与失养的运动功能表现。",
+    "confidence": "high",
+    "basis": "参考需合筋、筋功能、肝血充亏影响三个答点，均围绕同一关系。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:98",
+    "effectiveContentHash": "f5c63ed4ba8f6f214e8afac763ae9033b7f7a1207ed1aa50a58262ee9ca8dd7e",
+    "level": 1,
+    "reason": "直接再认本章脾升胃降即升降枢纽。",
+    "confidence": "high",
+    "basis": "D；不要求从症状推断升降失常。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:143",
+    "effectiveContentHash": "95ee48eddd7d9c44b8315f3c32a5cdff66efd03ba7afeb48809d235b62109639",
+    "level": 2,
+    "reason": "区分心主神明广狭义，选全脏腑、形体官窍及精神活动，不误选主血脉。",
+    "confidence": "high",
+    "basis": "ABC；完整选项和参考解释一致。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:253",
+    "effectiveContentHash": "a492467c1a3e3912dcd0d7810f87e09278e6f5445b6fcb25fe4675c812b5b3ee",
+    "level": 1,
+    "reason": "复述纳气的定义及维持吸气深度这一固定功能。",
+    "confidence": "high",
+    "basis": "肺吸入清气由肾摄纳；不要求病证应用。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:268",
+    "effectiveContentHash": "ed22aa1c47c50f1e71a06eb4cc3adf1172506a7194004023ae7098540608c635",
+    "level": 1,
+    "reason": "按本版小标题直接列出四个肾藏精效应；无比较或推理要求。",
+    "confidence": "high",
+    "basis": "完整答案与解释明确四项，不把充骨养脑另列第五。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:99",
+    "effectiveContentHash": "ce445d47df0026cb0d4235addcd9e153cbee6829ce2e37881c9bc7beb82c910b",
+    "level": 1,
+    "reason": "直接识别本章心肺关系的固定概括「气血为用」。",
+    "confidence": "high",
+    "basis": "D；不需要据新的胸部症状倒推。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:144",
+    "effectiveContentHash": "ab150094a2c6be4bfcecc5c006e9f6d2cbf01e9c89d5a06171afd4b72b9e05c9",
+    "level": 2,
+    "reason": "辨肝疏泄、肾闭藏的特定协调表现与宽泛肝肾关联。",
+    "confidence": "high",
+    "basis": "BC；月经与排精，不把精血互生混入这一关系。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:273",
+    "effectiveContentHash": "8dae39a86825a7dfa70df1de7495ad270c7d95f8392a3d3c04597a34a8aa60e3",
+    "level": 1,
+    "reason": "复述心主神明定义的整体生命与精神活动两方面。",
+    "confidence": "high",
+    "basis": "参考定义完整；不要求临床辨析。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:276",
+    "effectiveContentHash": "01f5accf4262f1b977ef1bf17e17109cf6a6183018cd95cf596420c9a58e8da7",
+    "level": 2,
+    "reason": "应用同一生理关系说明得养与失养；答案核心为运化精微营养肌肉。",
+    "confidence": "high",
+    "basis": "解析明确第3项治则为补充并非评分必需；两问不要求案例治疗。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:100",
+    "effectiveContentHash": "2145ae00207fb88963faf07ab86947c2f2cbd3593ac015fec1d13b10949f49da",
+    "level": null,
+    "reason": "将泛称气虚限定为宗气生成来支持A，但题面并未说明宗气；本版气虚生成不足明确同时列肺、脾、肾，缺少「最密切」的排定准则。",
+    "confidence": "hold",
+    "basis": "第六版气虚形成段与藏象宗气段范围不同；宜单独澄清题干，不能静默以解释缩窄。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:145",
+    "effectiveContentHash": "8fe78b63f40c83c55569606c1a53665a84713b159904e56c58f581ca44517951",
+    "level": 2,
+    "reason": "按肝气失疏泄、脾胃气机失调和日久血行受阻归类可见表现，案例未给定，不需诊断。",
+    "confidence": "medium",
+    "basis": "ABCDE；本版肝疏泄段支持久滞而有癥积；问「可」而非每例均见。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:559",
+    "effectiveContentHash": "fb2a4ad78f4e4728f45543f3f40aeabdcc38c455039afcc313a1d4a11dc8d8b8",
+    "level": 1,
+    "reason": "直接复述天癸来源、物质性质和生殖效应。",
+    "confidence": "high",
+    "basis": "第59页天癸；为一个固定定义。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:516",
+    "effectiveContentHash": "8725982396fab6232b4c295904ed02d070777e82ada7153d5eb76d94e78f2d2d",
+    "level": 2,
+    "reason": "分别说明三类肝不藏血机制，区别虚失摄、实火灼络、阴亏不凝。",
+    "confidence": "high",
+    "basis": "教材肝主藏血段三类，未给病例诊断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:101",
+    "effectiveContentHash": "5fdf03e36a3737f3a0d873ad76f55681ba3c9d5261d063056e06c361b9067832",
+    "level": 1,
+    "reason": "直接识别心火宜降。",
+    "confidence": "high",
+    "basis": "B；参考上位升已而降与本题动向相合。"
+  }
+]

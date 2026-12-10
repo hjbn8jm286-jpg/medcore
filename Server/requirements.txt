@@ -1,0 +1,6 @@
+Flask>=3.1,<4
+email-validator>=2.2,<3
+PyJWT[crypto]>=2.10,<3
+gunicorn>=23,<27
+httpx[http2]>=0.27,<1
+dnspython>=2.6,<3

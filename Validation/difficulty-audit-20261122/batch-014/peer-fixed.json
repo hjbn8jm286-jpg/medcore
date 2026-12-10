@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:4",
+    "effectiveContentHash": "9ad2bf6d967ca666f33572ec62b3250416cc408310389780de45857bd53d6978",
+    "level": 1,
+    "reason": "直接再认晶状体混浊所对应的白内障",
+    "confidence": "high",
+    "basis": "晶状体"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:12",
+    "effectiveContentHash": "1696521b1393689b3656c31721ce8895481773255e87de967556cf3b50dd9c32",
+    "level": 1,
+    "reason": "直接回忆房水由睫状体产生",
+    "confidence": "high",
+    "basis": "眼球内容物"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:491",
+    "effectiveContentHash": "25865a2a903f733adadff778cb73dcbd0b371126c46741d1dbfc8d3088b8404c",
+    "level": 3,
+    "reason": "用五心烦热、盗汗、舌红少苔等虚热线索判阴偏衰，区分实热",
+    "confidence": "high",
+    "basis": "中医阴阳失调"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:786",
+    "effectiveContentHash": "6ccf84320aef57663c691226450238f3e65741ba7d8735bea2261a39889b304a",
+    "level": 2,
+    "reason": "辨析先汇合形成射精管、随后穿过前列腺的关系",
+    "confidence": "high",
+    "basis": "前列腺与输精管道"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:258",
+    "effectiveContentHash": "0109bb03021382fb7e512dd3e3f9ebc32b8f0850913aeacdf5da0463b24559c9",
+    "level": 1,
+    "reason": "直接再认睾丸为男性生殖腺",
+    "confidence": "high",
+    "basis": "男性生殖器"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:267",
+    "effectiveContentHash": "e3de042f89c15fcdd6fe176b01515c2708dddcbfe6d15e1b0170d44253e25369",
+    "level": 1,
+    "reason": "直接再认血管神经淋巴管在睾丸后缘出入",
+    "confidence": "high",
+    "basis": "睾丸"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:740",
+    "effectiveContentHash": "de94989e16a406c6406e133074b00a227e0ddfda885805b7754587421f0047d4",
+    "level": 2,
+    "reason": "根据胆囊内已储存胆汁的单条熟悉路径及分支关系选正确选项",
+    "confidence": "high",
+    "basis": "肝外胆道"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:833",
+    "effectiveContentHash": "41c0255ee63fc36a21534c4deea9a5dca48b13c29bf3f442631c932f829414ca",
+    "level": 1,
+    "reason": "直接回忆直肠横襞为镜检标志",
+    "confidence": "high",
+    "basis": "直肠"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:270",
+    "effectiveContentHash": "ba45ebe672413ff1da9e7a43e79d9d95d70d929bd9724f3957f44fdf84aeff7b",
+    "level": 2,
+    "reason": "用结肠的三项外形标志区分直肠，不混入系膜等其它属性",
+    "confidence": "high",
+    "basis": "大肠"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:27",
+    "effectiveContentHash": "ef1cf8ecacc4a824837b0fb5fe07dc83293b020d60f54b5d13434618b26b7e1e",
+    "level": 1,
+    "reason": "直接回忆肺尖上突达颈根",
+    "confidence": "high",
+    "basis": "肺的外形"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:40",
+    "effectiveContentHash": "28ca7e874c72b2a16c3b60528d15732b4654170ce587384289c0f2ccde51179e",
+    "level": 1,
+    "reason": "直接回忆肺膈面贴邻膈",
+    "confidence": "high",
+    "basis": "肺的外形"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:50",
+    "effectiveContentHash": "ca7dcf2f15a3240f4d6a66e0ed33b2d99e9a7269e1c898c2dadab79a1486010d",
+    "level": 1,
+    "reason": "固定术语再认；题干‘气管权’疑为‘气管杈’，从腔内隆起及选项可唯一确定，建议校字",
+    "confidence": "medium",
+    "basis": "气管"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:103",
+    "effectiveContentHash": "13be871d76762286239a971f960d9f4043b76e390b0bed66e59d43d15609a1f0",
+    "level": 2,
+    "reason": "比较关节囊内韧带与关节唇的共同条件，确定髋关节后直接回忆组合",
+    "confidence": "high",
+    "basis": "髋关节"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:89",
+    "effectiveContentHash": "9cebb1fa1673b92006de83f507f53683bf6dd51ab8a21d392b48164ca7a6e7b6",
+    "level": 2,
+    "reason": "区分髋关节囊内/囊外韧带与邻近膝部韧带",
+    "confidence": "high",
+    "basis": "髋与膝关节"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:148",
+    "effectiveContentHash": "fbfe1782e304837a6d9d20eddd716fd637a7703c25777e230839bf7e5e73d2a4",
+    "level": 1,
+    "reason": "直接复述以相对固定和移动的骨定义的两个附着点",
+    "confidence": "high",
+    "basis": "肌的起止与作用"
+  }
+]

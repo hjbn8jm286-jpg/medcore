@@ -1,0 +1,16 @@
+{
+  "packageID": "E1CB0020-0000-4000-8000-000000000018",
+  "chapterID": "E1CB0021-0000-4000-8000-000000000018",
+  "developmentOnly": false,
+  "contentVersion": 3,
+  "medicallyReviewed": false,
+  "questionCount": 0,
+  "sha256": "44276f58f01d606ba6e6f14c2965b2ac06e155e5f50ff264494961b133eb7419",
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "knowledgeCount": 12,
+  "chapterTitle": "感觉器知识点",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "originDevelopmentOnly": true,
+  "catalogEditionID": "9787524700302"
+}

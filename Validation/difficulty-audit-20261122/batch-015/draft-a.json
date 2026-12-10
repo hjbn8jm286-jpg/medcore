@@ -1,0 +1,218 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:192",
+    "effectiveContentHash": "91d9cd76382f542557a9724fa658437be23673fe4caab90712f0050c6faf0d3d",
+    "level": 2,
+    "reason": "在经肝门的管道及神经淋巴结构中排除经肝后方汇入下腔静脉的肝静脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·肝脏面、肝静脉"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:273",
+    "effectiveContentHash": "bfb8308c5575f615c7831154fb90c52992032d2ed0abf308e793007af8bf64d8",
+    "level": 2,
+    "reason": "区分肝门通过的左右肝管与汇合后的肝总管、门静脉与肝静脉；主教材直接可核，原题无解析。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·肝脏面H形沟、输胆管道"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:193",
+    "effectiveContentHash": "5218424ac6ed7829b54f24a9fde37d397650d1e5680210c1af9e678518615649",
+    "level": 1,
+    "reason": "左纵沟后部直接对应静脉韧带。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·肝脏面H形沟"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:274",
+    "effectiveContentHash": "bf393d4e9a053cf2807eadc3ccca55fedcee518b3cb5346f0b755fa123c9ce7e",
+    "level": null,
+    "reason": "按一级四分部键ABE成立；原题未限定一级，幽门管和幽门窦在同一分部段及分部图中明确列作幽门部的二级分区，C、D不能无条件排除。",
+    "confidence": "hold",
+    "basis": "本版《人体解剖学》第六版·胃的分部及图2-11"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:194",
+    "effectiveContentHash": "012a55abebf1a325680bae2a958c9fd41c83a7438154cf344eda8fc1c962492a",
+    "level": 1,
+    "reason": "第二处狭窄直接对应左主支气管交叉处。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·食管狭窄"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:275",
+    "effectiveContentHash": "a1a6cf87c00f749219612f88a3bd8ff85db75e4d16cf8c8600b2401f3ecd803c",
+    "level": null,
+    "reason": "正文以三道沟/裂/窝组成H形；A、C、E是相应的容纳结构，不宜将“位于/与之对应”径直等同“参与构成”，且原题无解析限定。",
+    "confidence": "hold",
+    "basis": "本版《人体解剖学》第六版·肝脏面H形沟"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:196",
+    "effectiveContentHash": "e900a772d8c87e0079e029279d0fefe49c3759a070fc8fd5630dfdf94e7a307e",
+    "level": 2,
+    "reason": "辨析小肠基本构造与盲肠、结肠的三项外形标志。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·小肠概述、盲肠和结肠外形；十二指肠主要段为腹膜外，空回肠为内位"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:276",
+    "effectiveContentHash": "05338e093eadb59d4974ccd3759da1b287c07fae4fc0ab350b83a4c3af41a4b7",
+    "level": 1,
+    "reason": "四层固定清单直接再认；皱襞不是独立层，外膜为上位泛称。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·消化管壁结构"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:197",
+    "effectiveContentHash": "ab22f80f2abcacf8b152885afdbbf8bb4ba01c7ba0fc49930ebe7c889d418cfa",
+    "level": 1,
+    "reason": "教材三项外形标志直接对应结肠和盲肠。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·大肠外形"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:277",
+    "effectiveContentHash": "47c3d90b135a2361d7cb05706ef9f20e54551cb195456e1e3d2eb399a9b018ce",
+    "level": 1,
+    "reason": "按明列清单复认咽峡的三个边界要素，不作新图推理。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·口腔·咽峡"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:198",
+    "effectiveContentHash": "06a13ea151c1849209f091fa01dc93d43eb957df4afe04d1166e7dd322605b4d",
+    "level": null,
+    "reason": "题干把不同炎症或术后病人笼统视作同一体位及唯一主要原因，E仅在特定引流/感染讨论才可能成立；没有原解析，也未找到本版可核的该体位句。",
+    "confidence": "hold",
+    "basis": "本版《人体解剖学》第六版·腹膜与盆腔陷凹段；临床限定及教材证据不足"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:278",
+    "effectiveContentHash": "0451b35fde5f2261819164d501643d24d4e9efef10213e3cc18505f87bbbf551",
+    "level": 1,
+    "reason": "本版大肠五分部直接复认。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·大肠概述"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:200",
+    "effectiveContentHash": "5b0c3830c5b49c2b2b688ba90f5e4a155a0f761dc038da7ba0cd61ab12a1d866",
+    "level": 1,
+    "reason": "直接再认腭扁桃体位于两弓之间。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·口咽·扁桃体窝"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:201",
+    "effectiveContentHash": "34ef9a2ddb48ac1e369976320a05a1f18cb9a21f957cbffcfe937ba7d5db208b",
+    "level": 2,
+    "reason": "区分咽下端移行为食管与喉口是一个向前交通开口；无新场景。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·咽的形态与分部"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:203",
+    "effectiveContentHash": "448aeb0b6a5dee91efd9fb0edac0a85f16d9372fc2a355f73a65ba944a50d9c5",
+    "level": 1,
+    "reason": "悬韧带所标志的空肠起始为教材直述。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·十二指肠空肠曲"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:204",
+    "effectiveContentHash": "e861aa3c417ad7f1f5448e026e19b0ef9f9cebbe6593f16fce080510b3f3e4c6",
+    "level": 1,
+    "reason": "直接在成组备选中复认咽峡固定边界。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·口腔·咽峡"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:205",
+    "effectiveContentHash": "2e843966130c0a6e743942db01721031d2b7c490942d4bffe795debf3ecaf43e",
+    "level": 1,
+    "reason": "直接再认腮腺管在平上颌第二磨牙的颊黏膜开口。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·大唾液腺·腮腺"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:206",
+    "effectiveContentHash": "a51cc00cdc670f20e72837faa5768c97fa8b0320848c5ddf7b0ebd8313742719",
+    "level": 1,
+    "reason": "胆总管与胰管共同开口的大乳头是固定事实；题并未断言所有个体必定汇合。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·输胆管道及十二指肠降部"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:207",
+    "effectiveContentHash": "f17281ab2dab456ad61fec12ccbf741b482734b2591d8568b2de4998a38daf47",
+    "level": 2,
+    "reason": "从多种口腔结构表述中辨析咽峡与喉口交通对象不同。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·口腔结构及咽"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:208",
+    "effectiveContentHash": "c961ee94260ec391bc487293befee4af6d051d7ac7336dcd08a4995593aa11d4",
+    "level": 1,
+    "reason": "梨状隐窝属于喉咽，固定部位直接复认。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·咽分部·喉咽"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:210",
+    "effectiveContentHash": "4ed7591b3d387e65327b2494863563a7ac8078ab6bd4f75f3a18b75e2b7bea5e",
+    "level": 2,
+    "reason": "需配对第一处距离、第二处交叉和第三处椎体三个同类定位，未引入新的应用。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·食管三处狭窄"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:211",
+    "effectiveContentHash": "3395dd08e2bd3858d21384ef8489adff480063d08305c52bfee59a5d0d2ec4ed",
+    "level": 1,
+    "reason": "识别教材明确的四个一级分部，幽门窦只属其中一级之下。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·胃的分部"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:212",
+    "effectiveContentHash": "c488543f4e1adb426d45c5373494600423d4318d3dd5bdb0065b1e1ed0fc952e",
+    "level": 1,
+    "reason": "正确项为咽三个分部的完整固定清单，足以直接获答。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·咽的分部"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:214",
+    "effectiveContentHash": "b1151f3a9399c3ed4bfcf9a5c833872bfddd4c4263dc523cb86cd8ceb649bf12",
+    "level": 1,
+    "reason": "丝状乳头仅一般感觉，教材明列另外四项所含味蕾；原题无解析不妨碍锁键。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·舌黏膜与舌乳头"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:215",
+    "effectiveContentHash": "be09d22e3e3d03f73c8e26f986b8b44415eb0efbba989f681a8a6ecbb0df6a68",
+    "level": 1,
+    "reason": "第三处距中切牙约40厘米是固定数据。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·食管狭窄"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:216",
+    "effectiveContentHash": "dd21e954c77c799b3bb9e44e374412b034b2d0e052be25e5a1544315e214b7f3",
+    "level": 1,
+    "reason": "直接识别大、小消化腺的完整教材清单。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·消化系统概述"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:218",
+    "effectiveContentHash": "42353916a584996ad4e8c45c5fef39fdb8397e5a785217e559397ab05e48f412",
+    "level": 1,
+    "reason": "按结肠带分布直接识别直肠无典型结肠带。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·大肠外形及直肠"
+  }
+]

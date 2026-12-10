@@ -1,0 +1,12 @@
+Approved public images: manifest and all four PDF hashes verified
+[0/1] Planning build
+Building for debugging...
+[0/3] Write swift-version--1AB21518FC5DEDBE.txt
+Build of product 'MedCore' complete! (0.12s)
+Approved public images: manifest and all four PDF hashes verified
+/Users/dangzihao/Applications/.medcore-update.UCQ1vP/MedCore.app: replacing existing signature
+/Users/dangzihao/Applications/.medcore-update.UCQ1vP/MedCore.app/Contents/Info.plist: OK
+Built /Users/dangzihao/Applications/.medcore-update.UCQ1vP/MedCore.app
+NATIVE_MENU_LOCALIZATION_OK firstChanges=3 trailing=0
+Study pane: initial/reset placeholder, aggregate questions priority, chapter opens reader without waiting, confirmed empty/stale/loading reader, error excluded; exact-ID duplicate submission gate passed
+Workspace responsiveness: 20 catalog-style updates, median 1.6 ms, max 2.7 ms, views 126

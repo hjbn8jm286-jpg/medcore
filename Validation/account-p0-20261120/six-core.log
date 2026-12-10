@@ -1,0 +1,39 @@
+PASS: Google authorization URL and loopback state/duplicate/host/path/port validation
+PASS core: JSON rejects contradictory scalar/set answer
+PASS core: mixed import is atomic before any write
+PASS core: JSON answer boundaries reject malformed keys
+PASS core: legacy nil answerIndices remains usable and roundtrips
+PASS core: aligned explicit single answer records right and wrong
+PASS core: pending key imports but cannot generate an attempt
+PASS core: multiple exact-set semantics ignore legacy scalar and option order
+PASS core: legacy true-false scalar fallback remains usable
+PASS core: all supported subjective kinds retain explicit self-review
+PASS core: legacy stored conflict blocks writes and preserves history
+PASS core: legacy malformed multi-set blocks structured writes
+PASS core: legacy empty option set blocks unanswered event
+PASS core: subjective grade requires confirmation and does not create objective mistake
+PASS core: teacher JSON preserves valid complete answer metadata
+CORE SUMMARY passed=14 failed=0
+PASS: grounded material quizzes, private identity on retry, objective and subjective records
+PASS: stable identity reopen, reverse lookup, cross-device binding, account/entity isolation, remap rejection
+PASS: 225 queued offline edits uploaded over bounded turns and pulled across multiple pages
+PASS: two-device adapter simulation, incremental cursor, stale-ack safety, offline retention, equal-time conflict resolution, account isolation, persistent ledger, unregistered entity rejection
+PASS: encoded-byte upload batching and oversized single-record rejection
+PASS: knowledge keep-both resolution, crash replay stable copy, acknowledged copy preserved
+PASS: public-package knowledge links survive sync without installed resources, versioned payload, nonportable references rejected
+PASS: private links survive missing target, different device row IDs and reverse lookup
+PASS: real private knowledge adapter create/update/tombstone, no echo, unmapped links retained locally and excluded from uploads
+PASS: private knowledge CRUD, links, CSV import/dedup, backup restore, tombstone, public write/delete rejection
+PASS: both exam layouts, section-local numbering, option-aware dedup, mixed public development package, exact-set grading
+PASS: selected mistake removal and cross-textbook clearing preserve history and questions
+PASS: consecutive objective answers, reset on error, reopen, reentry and manual subjective membership
+PASS: bounded browsing, literal search, favorites/mastery filters, public metadata and difficulty
+PASS: rubric evidence, negation, conflicting terms; 100000 questions decoded and committed in 7.18s
+PASS: 47 textbook plans, >=100k target per edition, no placeholder resource allocation
+PASS: JSON/CSV/TSV round trips, student redaction, duplicate imports, private mistakes, invalid batch rejection
+PASS: authenticated encryption, tamper/context rejection, atomic files, traversal/symlink/size limits, HTTPS enforcement
+PASS: signed package install, rename/update identity, private data preservation, downgrade/checksum/signature rejection, reopen, independent chapter install/removal
+PASS: private-only contribution drafts, consent gate, duplicate rejection, snapshot privacy, atomic audit
+PASS: WAL-safe private backup, fresh-device restore, records/drafts preserved, invalid backup rejection, public isolation
+PASS: exam snapshot bytes/order/metadata/answers, collision, idempotence, legacy preservation, SQL rollback before/after file swap, interrupted restore recovery, symlink/path/link rejection, empty snapshot
+PASS: physical isolation, namespace collisions, migrations, future-version rejection, personal persistence

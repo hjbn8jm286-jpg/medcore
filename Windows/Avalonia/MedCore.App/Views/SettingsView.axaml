@@ -1,0 +1,236 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.SettingsView">
+  <Grid ColumnDefinitions="195,*">
+    <Border Grid.Column="0" BorderBrush="#33000000" BorderThickness="0,0,1,0" Padding="8,12,8,8">
+      <DockPanel>
+        <Border DockPanel.Dock="Top" Background="#28807AFF" CornerRadius="7" Padding="12,6" Margin="4,0,4,10"
+                HorizontalAlignment="Left">
+          <TextBlock Text="设置" FontWeight="SemiBold"/>
+        </Border>
+        <ListBox x:Name="Nav" SelectionChanged="OnNavChanged" Background="Transparent">
+          <ListBoxItem Content="学习偏好" Tag="study"/>
+          <ListBoxItem Content="全智能模式" Tag="intelligence"/>
+          <ListBoxItem Content="语言与外观" Tag="appearance"/>
+          <ListBoxItem Content="账号与同步" Tag="account"/>
+          <ListBoxItem Content="通知与权限" Tag="permissions"/>
+          <ListBoxItem Content="关于 MedCore" Tag="about"/>
+        </ListBox>
+      </DockPanel>
+    </Border>
+
+    <ScrollViewer Grid.Column="1">
+      <Panel Margin="24" Width="640" HorizontalAlignment="Left">
+        <!-- 学习偏好 -->
+        <StackPanel x:Name="PageStudy" Spacing="14" IsVisible="False">
+          <TextBlock Text="学习偏好" FontSize="20" FontWeight="SemiBold"/>
+          <StackPanel Spacing="6">
+            <TextBlock Text="默认组卷题量" FontWeight="SemiBold"/>
+            <NumericUpDown x:Name="ExamCount" Minimum="5" Maximum="200" Increment="5" Width="160"
+                           HorizontalAlignment="Left" ValueChanged="OnExamCountChanged"/>
+          </StackPanel>
+          <StackPanel Spacing="6">
+            <TextBlock Text="键盘与触摸板" FontWeight="SemiBold"/>
+            <Button Content="查看键盘快捷键" Click="OnShowShortcuts" HorizontalAlignment="Left"/>
+            <TextBlock Text="答题区三指左扫进入下一题，右扫返回上一题。" Foreground="Gray" TextWrapping="Wrap"/>
+          </StackPanel>
+          <StackPanel Spacing="6">
+            <TextBlock Text="搜索与阅读" FontWeight="SemiBold"/>
+            <CheckBox x:Name="RememberSearchBox" Content="记录最近搜索" IsCheckedChanged="OnRememberSearchChanged"/>
+            <CheckBox x:Name="SeparatorsBox" Content="显示知识点总览分隔线" IsCheckedChanged="OnSeparatorsChanged"/>
+          </StackPanel>
+        </StackPanel>
+
+        <!-- 全智能模式 -->
+        <StackPanel x:Name="PageIntelligence" Spacing="14" IsVisible="False">
+          <TextBlock Text="全智能模式" FontSize="20" FontWeight="SemiBold"/>
+          <StackPanel Spacing="6">
+            <CheckBox x:Name="SmartModeBox" Content="全智能模式" IsCheckedChanged="OnSmartModeChanged"/>
+            <TextBlock Text="讲解与追问由你主动开启。" Foreground="Gray" TextWrapping="Wrap"/>
+          </StackPanel>
+          <StackPanel x:Name="SmartExtras" Spacing="12">
+            <TextBlock Text="个人模型" FontSize="16" FontWeight="SemiBold"/>
+            <TextBlock Text="配置兼容 Chat Completions 的接口" FontWeight="SemiBold"/>
+            <TextBox x:Name="PersonalEndpointBox" Watermark="HTTPS 接口地址"/>
+            <TextBox x:Name="PersonalModelBox" Watermark="模型 ID"/>
+            <TextBox x:Name="PersonalKeyBox" Watermark="个人 API Key" PasswordChar="●"/>
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Button Content="查询可用模型" Click="OnQueryPersonalModels"/>
+              <Button Content="保存并使用" Click="OnSavePersonalModel"/>
+              <Button Content="删除配置" Click="OnClearPersonalModel"/>
+            </StackPanel>
+            <TextBlock x:Name="PersonalModelNote" Foreground="Gray" TextWrapping="Wrap"/>
+            <TextBlock Text="服务商" FontSize="16" FontWeight="SemiBold" Margin="0,8,0,0"/>
+            <ComboBox x:Name="ReviewProviderBox" Width="220" HorizontalAlignment="Left" SelectionChanged="OnReviewProviderChanged">
+              <ComboBoxItem Content="DeepSeek"/>
+              <ComboBoxItem Content="Gemini"/>
+              <ComboBoxItem Content="Qwen"/>
+            </ComboBox>
+            <TextBlock Text="个人 API Key" FontWeight="SemiBold"/>
+            <TextBox x:Name="ReviewKeyBox" Watermark="个人 API Key" PasswordChar="●"/>
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Button Content="保存配置" Click="OnSaveReviewKey"/>
+              <Button Content="删除密钥" Click="OnClearReviewKey"/>
+            </StackPanel>
+            <TextBlock Text="密钥保存在本机。点击评阅时，题干、采分点和本次作答直接发送至所选服务商，使用你账户的额度。Qwen 使用中国内地端点。"
+                       Foreground="Gray" TextWrapping="Wrap"/>
+            <TextBlock x:Name="ReviewKeyNote" Foreground="Gray" TextWrapping="Wrap"/>
+          </StackPanel>
+        </StackPanel>
+
+        <!-- 语言与外观 -->
+        <StackPanel x:Name="PageAppearance" Spacing="14" IsVisible="False">
+          <TextBlock Text="语言与外观" FontSize="20" FontWeight="SemiBold"/>
+          <StackPanel Spacing="6">
+            <TextBlock Text="界面语言" FontWeight="SemiBold"/>
+            <ComboBox x:Name="LanguageBox" HorizontalAlignment="Left" Width="280" SelectionChanged="OnLanguageChanged">
+              <ComboBoxItem Content="简体中文" Tag="zh-Hans"/>
+              <ComboBoxItem Content="繁體中文" Tag="zh-Hant"/>
+              <ComboBoxItem Content="English" Tag="en"/>
+              <ComboBoxItem Content="Français" Tag="fr"/>
+              <ComboBoxItem Content="العربية" Tag="ar"/>
+              <ComboBoxItem Content="Русский" Tag="ru"/>
+              <ComboBoxItem Content="Español" Tag="es"/>
+              <ComboBoxItem Content="Português" Tag="pt"/>
+              <ComboBoxItem Content="日本語" Tag="ja"/>
+              <ComboBoxItem Content="한국어" Tag="ko"/>
+              <ComboBoxItem Content="Deutsch" Tag="de"/>
+            </ComboBox>
+            <TextBlock Text="题目有已审校译文时，按所选语言显示。"
+                       Foreground="Gray" TextWrapping="Wrap"/>
+          </StackPanel>
+          <StackPanel Spacing="6">
+            <TextBlock Text="外观主题" FontWeight="SemiBold"/>
+            <ComboBox x:Name="ThemeBox" HorizontalAlignment="Left" Width="220" SelectionChanged="OnThemeChanged">
+              <ComboBoxItem Content="跟随系统"/>
+              <ComboBoxItem Content="浅色"/>
+              <ComboBoxItem Content="深色"/>
+            </ComboBox>
+          </StackPanel>
+          <StackPanel Spacing="8">
+            <TextBlock Text="应用图标 · 12 款" FontWeight="SemiBold"/>
+            <StackPanel Orientation="Horizontal" Spacing="16">
+              <Image x:Name="IconPreview" Width="88" Height="88"/>
+              <StackPanel Spacing="6" VerticalAlignment="Center">
+                <TextBlock x:Name="IconSelectionLabel" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="大 T 标记 · 小 CM 角标" FontSize="12" Foreground="Gray"/>
+                <TextBlock Text="选择已保存在本机；下次启动恢复此主题。" FontSize="12" Foreground="Gray" TextWrapping="Wrap"/>
+              </StackPanel>
+            </StackPanel>
+            <WrapPanel x:Name="IconThemePanel" ItemWidth="128" ItemHeight="150"/>
+            <TextBlock x:Name="IconDesktopNote" FontSize="12" TextWrapping="Wrap"
+                       Text="桌面：本次尚未检查。可点下方按钮应用并验证。"/>
+            <TextBlock Text="任务栏：运行时显示所选主题；退出后安装包仍显示默认图标。此处不会修改已签名安装目录。"
+                       FontSize="12" Foreground="Gray" TextWrapping="Wrap"/>
+            <Button Content="更新并检查快捷方式数据" HorizontalAlignment="Left" Click="OnUpdateShortcutIcon"/>
+          </StackPanel>
+          <StackPanel Spacing="6">
+            <TextBlock Text="输入字号" FontWeight="SemiBold"/>
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Slider x:Name="EditorSize" Minimum="10" Maximum="32" Width="300" TickFrequency="1"
+                      IsSnapToTickEnabled="True" ValueChanged="OnEditorSizeChanged"/>
+              <TextBlock x:Name="EditorSizeLabel" VerticalAlignment="Center"/>
+            </StackPanel>
+          </StackPanel>
+          <StackPanel Spacing="6">
+            <TextBlock Text="教材正文字号" FontWeight="SemiBold"/>
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Slider x:Name="TextbookSize" Minimum="10" Maximum="32" Width="300" TickFrequency="1"
+                      IsSnapToTickEnabled="True" ValueChanged="OnTextbookSizeChanged"/>
+              <TextBlock x:Name="TextbookSizeLabel" VerticalAlignment="Center"/>
+            </StackPanel>
+          </StackPanel>
+        </StackPanel>
+
+        <!-- 账号与同步 -->
+        <StackPanel x:Name="PageAccount" Spacing="14" IsVisible="False">
+          <TextBlock Text="账号与同步" FontSize="20" FontWeight="SemiBold"/>
+          <StackPanel Spacing="6">
+            <TextBlock Text="本机学习账户" FontWeight="SemiBold"/>
+            <Button Content="账号与同步" HorizontalAlignment="Left" Click="OnOpenAccount"/>
+          </StackPanel>
+          <StackPanel Spacing="8">
+            <TextBlock Text="iCloud Drive · 私人题库" FontWeight="SemiBold"/>
+            <TextBlock Text="在两台 Mac 上选择同一个私人文件夹，自动合并新导入的题目。"
+                       Foreground="Gray" TextWrapping="Wrap" FontSize="12"/>
+            <TextBlock x:Name="PrivateFolderLabel" Foreground="Gray" TextWrapping="Wrap"/>
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Button Content="选择 iCloud Drive 同步文件夹…" HorizontalAlignment="Left" Click="OnChoosePrivateFolder"/>
+              <Button Content="更改同步文件夹…" HorizontalAlignment="Left" Click="OnChoosePrivateFolder"/>
+            </StackPanel>
+            <TextBlock x:Name="PrivateFolderStatus" Foreground="Gray" TextWrapping="Wrap" FontSize="12"/>
+          </StackPanel>
+          <StackPanel Spacing="8">
+            <TextBlock Text="服务器地址" FontWeight="SemiBold"/>
+            <StackPanel Orientation="Horizontal" Spacing="8">
+              <TextBlock Text="网络连接" VerticalAlignment="Center"/>
+              <TextBlock x:Name="ConnectionLabel" VerticalAlignment="Center" Foreground="Gray"/>
+            </StackPanel>
+            <TextBox x:Name="ServerBox" Watermark="服务器地址"/>
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Button x:Name="TestApiButton" Content="测试教材 API" Click="OnTestTextbookApi"/>
+              <Button Content="保存地址" Click="OnSaveAddress"/>
+            </StackPanel>
+            <TextBlock x:Name="ServerFeedback" Foreground="Gray" TextWrapping="Wrap"/>
+            <TextBlock Text="教材发布公钥（Base64）" FontWeight="SemiBold"/>
+            <TextBox x:Name="PublisherKeyBox" Watermark="教材发布公钥（Base64）" AcceptsReturn="True" Height="72" TextWrapping="Wrap"/>
+            <TextBlock Text="默认服务器为 https://api.getmedcore.com，可在此改为你的 HTTPS 地址。未登录时使用本机数据库。"
+                       Foreground="Gray" TextWrapping="Wrap"/>
+          </StackPanel>
+        </StackPanel>
+
+        <!-- 通知与权限 -->
+        <StackPanel x:Name="PagePermissions" Spacing="14" IsVisible="False">
+          <TextBlock Text="通知与权限" FontSize="20" FontWeight="SemiBold"/>
+          <StackPanel Spacing="8">
+            <TextBlock Text="通知" FontWeight="SemiBold"/>
+            <CheckBox x:Name="DailyReminderBox" Content="每日复习提醒" IsCheckedChanged="OnDailyReminderChanged"/>
+            <StackPanel x:Name="ReminderTimeRow" Orientation="Horizontal" Spacing="10" IsVisible="False">
+              <TextBlock Text="提醒时间" VerticalAlignment="Center"/>
+              <NumericUpDown x:Name="ReminderHour" Minimum="0" Maximum="23" Width="80" ValueChanged="OnReminderTimeChanged"/>
+              <TextBlock Text=":" VerticalAlignment="Center"/>
+              <NumericUpDown x:Name="ReminderMinute" Minimum="0" Maximum="59" Width="80" ValueChanged="OnReminderTimeChanged"/>
+            </StackPanel>
+            <CheckBox x:Name="ChapterInstallBox" Content="教材章节安装提醒" IsCheckedChanged="OnChapterInstallChanged"/>
+            <CheckBox x:Name="AnnouncementBox" Content="接收新教材等公告" IsCheckedChanged="OnAnnouncementChanged"/>
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Button Content="发送测试通知" Click="OnTestNotification"/>
+              <Button Content="打开系统通知设置" Click="OnOpenNotifications"/>
+            </StackPanel>
+            <TextBlock x:Name="NotificationNote" Foreground="Gray" TextWrapping="Wrap"/>
+          </StackPanel>
+          <StackPanel Spacing="8">
+            <TextBlock Text="系统权限" FontWeight="SemiBold"/>
+            <Button Content="申请相机、麦克风与语音识别权限" HorizontalAlignment="Left" Click="OnRequestPermissions"/>
+            <TextBlock x:Name="PermissionResult" Foreground="Gray" TextWrapping="Wrap"/>
+            <Button Content="打开系统隐私与安全性设置" HorizontalAlignment="Left" Click="OnOpenPrivacy"/>
+          </StackPanel>
+        </StackPanel>
+
+        <!-- 关于 MedCore -->
+        <StackPanel x:Name="PageAbout" Spacing="14" IsVisible="False">
+          <TextBlock Text="关于 MedCore" FontSize="20" FontWeight="SemiBold"/>
+          <StackPanel Spacing="6">
+            <TextBlock Text="应用版本" Foreground="Gray"/>
+            <TextBlock x:Name="VersionValue" FontWeight="SemiBold" Text="1.0.3"/>
+            <TextBlock Text="构建号" Foreground="Gray"/>
+            <TextBlock x:Name="BuildValue" FontWeight="SemiBold" Text="230"/>
+            <Button x:Name="CheckUpdateButton" Content="检查版本更新" HorizontalAlignment="Left" Click="OnCheckUpdate"/>
+            <TextBlock x:Name="UpdateNote" Foreground="Gray" TextWrapping="Wrap"/>
+            <Button x:Name="DownloadUpdateButton" Content="下载新版" HorizontalAlignment="Left"
+                    IsVisible="False" Click="OnDownloadUpdate"/>
+            <TextBlock Text="更新清单地址（可选）" FontWeight="SemiBold" Margin="0,8,0,0"/>
+            <TextBox x:Name="UpdateManifestBox" Watermark="默认 api.getmedcore.com/releases/windows/latest.json"/>
+            <TextBlock Text="更新公钥（Base64，可选）" FontWeight="SemiBold"/>
+            <TextBox x:Name="UpdateKeyBox" Watermark="配置后校验 latest.json.sig" AcceptsReturn="True" Height="56" TextWrapping="Wrap"/>
+            <Button Content="保存更新设置" HorizontalAlignment="Left" Click="OnSaveUpdateSettings"/>
+            <Button Content="导出诊断报告…" HorizontalAlignment="Left" Click="OnExportDiagnostics"/>
+            <TextBlock x:Name="DiagnosticsNote" Foreground="Gray" TextWrapping="Wrap"/>
+            <TextBlock Text="数据位置" FontWeight="SemiBold" Margin="0,8,0,0"/>
+            <TextBlock x:Name="DataPath" Foreground="Gray" TextWrapping="Wrap"/>
+          </StackPanel>
+        </StackPanel>
+      </Panel>
+    </ScrollViewer>
+  </Grid>
+</UserControl>

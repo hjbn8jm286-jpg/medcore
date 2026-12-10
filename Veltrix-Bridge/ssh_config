@@ -1,0 +1,57 @@
+Host ubuntu
+    HostName 10.211.55.5
+    User ubuntu
+Host fedora
+    HostName 10.211.55.7
+    User fedora
+Host opensuse
+    HostName 10.211.55.6
+    User linux
+Host arch
+    HostName 10.211.55.4
+    User alarm
+
+Host macos-vm
+    HostName fe80::38b6:efff:fe54:1505%%bridge100
+    AddressFamily inet6
+    HostKeyAlias veltrix-macos-console
+    User stanciu
+    IdentityFile ~/.ssh/medcore-mesh/id_ed25519
+    UserKnownHostsFile ~/Veltrix-Workspace/configs/verified_hosts
+
+# Veltrix Bridge: Windows verified through the existing private worker and SSH host key.
+Host windows
+    HostName 10.211.55.3
+    User dangzihao
+    Port 22
+    BindInterface bridge101
+    IdentityFile ~/.ssh/medcore-mesh/id_ed25519
+    UserKnownHostsFile ~/Veltrix-Workspace/configs/windows_verified_hosts
+    IdentitiesOnly yes
+    BatchMode yes
+    StrictHostKeyChecking yes
+    UpdateHostKeys no
+    ConnectTimeout 5
+    ForwardAgent no
+    ForwardX11 no
+    ClearAllForwardings yes
+
+Host ubuntu fedora
+    IdentityFile ~/Documents/ChatGPT/MedCore/build/fleet-private/medcore_fleet
+
+Host opensuse arch
+    IdentityFile ~/.ssh/medcore-mesh/id_ed25519
+    UserKnownHostsFile ~/Veltrix-Workspace/configs/verified_hosts
+
+Host ubuntu fedora opensuse arch windows
+    BindInterface bridge101
+
+Host ubuntu fedora opensuse arch windows macos-vm
+    IdentitiesOnly yes
+    BatchMode yes
+    StrictHostKeyChecking yes
+    ConnectTimeout 5
+    UpdateHostKeys no
+    ForwardX11 no
+    ForwardAgent no
+    ClearAllForwardings yes

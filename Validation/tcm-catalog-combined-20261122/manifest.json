@@ -1,0 +1,86 @@
+{
+  "edition": "9787524703235",
+  "installedBuild": 115,
+  "stageOnly": true,
+  "locales": {
+    "en": {
+      "sha256": "d21386aff469d5753ba59dd586997b574562188a1837b1377003e1aea2f2c04d",
+      "exactLabels": 49,
+      "source": "tcm-catalog-en-20261122",
+      "relativePath": "Resources/en.lproj/TextbookCatalog.strings"
+    },
+    "fr": {
+      "sha256": "e110a56b0bfe9d1882e295db9bcf2f4b77af9cae9eafbccfc5276954a2584f20",
+      "exactLabels": 49,
+      "source": "tcm-catalog-fr-hant-20261122",
+      "relativePath": "Resources/fr.lproj/TextbookCatalog.strings"
+    },
+    "zh-Hant": {
+      "sha256": "b28f143510c0fcfc84d84ce1c3b0107efdb5425f7e5538b1b92ac7f6709b9ced",
+      "exactLabels": 49,
+      "source": "tcm-catalog-fr-hant-20261122",
+      "relativePath": "Resources/zh-Hant.lproj/TextbookCatalog.strings"
+    },
+    "ja": {
+      "sha256": "7ce3921771888616fc0cfa6628e350fea3a0a1c189b340dabd72477b0fb8f656",
+      "exactLabels": 49,
+      "source": "tcm-catalog-ja-de-20261122",
+      "relativePath": "Resources/ja.lproj/TextbookCatalog.strings"
+    },
+    "de": {
+      "sha256": "28daf8ba0319f56eab35bc66b78c425dcb12cf8c059273f8eae96c6f9d2f79e2",
+      "exactLabels": 49,
+      "source": "tcm-catalog-ja-de-20261122",
+      "relativePath": "Resources/de.lproj/TextbookCatalog.strings"
+    },
+    "es": {
+      "sha256": "6e382ad939716be08eb1c1362b16203885d0d171e6735a3fb292c52617859683",
+      "exactLabels": 49,
+      "source": "tcm-catalog-es-ko-20261122",
+      "relativePath": "Resources/es.lproj/TextbookCatalog.strings"
+    },
+    "ko": {
+      "sha256": "a54f7071e61333f067272c1a3e7e0ef053335cda12fe318f75ff11127b82a46a",
+      "exactLabels": 49,
+      "source": "tcm-catalog-es-ko-20261122",
+      "relativePath": "Resources/ko.lproj/TextbookCatalog.strings"
+    },
+    "pt": {
+      "sha256": "96ed64e738dfa33dd25a2593073aa457be0955f034d2fa93bc4c51afb0a571b2",
+      "exactLabels": 49,
+      "source": "tcm-catalog-pt-ru-20261122",
+      "relativePath": "Resources/pt.lproj/TextbookCatalog.strings"
+    },
+    "ru": {
+      "sha256": "03d7acf8053848c2f48aa42707160d0f081ca3f6d8524ac3b4828b23569bd3b7",
+      "exactLabels": 49,
+      "source": "tcm-catalog-pt-ru-20261122",
+      "relativePath": "Resources/ru.lproj/TextbookCatalog.strings"
+    },
+    "ar": {
+      "sha256": "1fe684304a4c6932a4d1dd25f688d2174b6ead74fa0360ea412edbba3b56d3ea",
+      "exactLabels": 46,
+      "holds": [
+        "第三章 藏象",
+        "第四节 奇恒之腑",
+        "第四节 经别、经筋、皮部、别络"
+      ],
+      "source": "tcm-catalog-ar-it-id-20261122",
+      "relativePath": "Resources/ar.lproj/TextbookCatalog.strings"
+    },
+    "it": {
+      "sha256": "2c51384608bbcfe311393485d293cef0da85914487e8b60a9866ccfa276886e1",
+      "exactLabels": 49,
+      "holds": [],
+      "source": "tcm-catalog-ar-it-id-20261122",
+      "relativePath": "Resources/it.lproj/TextbookCatalog.strings"
+    },
+    "id": {
+      "sha256": "68ff16440c2a3e7bca9167b6bd082dbe18a1a25c1377a6c48f9532556c69c5e7",
+      "exactLabels": 49,
+      "holds": [],
+      "source": "tcm-catalog-ar-it-id-20261122",
+      "relativePath": "Resources/id.lproj/TextbookCatalog.strings"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Candidate site block for an approved cutover. Preserve the separate API block.
+getmedcore.com {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		-Server
+	}
+	reverse_proxy portal:8000
+}

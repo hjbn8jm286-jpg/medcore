@@ -1,0 +1,63 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MedCore.App.MainWindow"
+        Title="MedCore" Icon="/Assets/medcore.ico" Width="1180" Height="760"
+        MinWidth="900" MinHeight="600">
+  <Window.KeyBindings>
+    <KeyBinding Gesture="Ctrl+1" Command="{Binding Nav1}"/>
+    <KeyBinding Gesture="Ctrl+2" Command="{Binding Nav2}"/>
+    <KeyBinding Gesture="Ctrl+3" Command="{Binding Nav3}"/>
+    <KeyBinding Gesture="Ctrl+4" Command="{Binding Nav4}"/>
+    <KeyBinding Gesture="Ctrl+5" Command="{Binding Nav5}"/>
+    <KeyBinding Gesture="Ctrl+N" Command="{Binding NewWindow}"/>
+    <KeyBinding Gesture="Ctrl+Q" Command="{Binding Quit}"/>
+  </Window.KeyBindings>
+  <Grid Name="Shell" ColumnDefinitions="220,*">
+    <Border Name="Sidebar" Grid.Column="0" Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
+            BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="0,0,1,0">
+      <DockPanel Margin="12,20,12,12">
+        <TextBlock DockPanel.Dock="Top" Text="MedCore" FontSize="20" FontWeight="Bold" Margin="8,0,0,16"/>
+        <TextBlock DockPanel.Dock="Bottom" Text="本机保存" Foreground="Gray" Margin="12,6"/>
+        <Button DockPanel.Dock="Bottom" x:Name="SettingsButton" Content="设置"
+                HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                Padding="12,8" Margin="0,12,0,0" Click="OnSettingsClicked"/>
+        <ScrollViewer>
+          <StackPanel Spacing="2">
+            <TextBlock Text="学习" FontSize="11" FontWeight="SemiBold" Opacity="0.6" Margin="8,4,8,4"/>
+            <ListBox x:Name="NavStudy" SelectionChanged="OnNavChanged" Background="Transparent">
+              <ListBoxItem Content="题库资源" Tag="practice"/>
+              <ListBoxItem Content="错题复习" Tag="mistakes"/>
+              <ListBoxItem Content="我的收藏" Tag="favorites"/>
+              <ListBoxItem Content="组卷模考" Tag="exam"/>
+              <ListBoxItem Content="知识点" Tag="knowledge"/>
+            </ListBox>
+            <TextBlock Text="教材与题库" FontSize="11" FontWeight="SemiBold" Opacity="0.6" Margin="8,12,8,4"/>
+            <ListBox x:Name="NavBooks" SelectionChanged="OnNavChanged" Background="Transparent">
+              <ListBoxItem x:Name="AllTextbooksItem" Content="全部教材（47）" Tag="catalog"/>
+              <ListBoxItem Content="切换已安装教材" Tag="installed"/>
+            </ListBox>
+            <TextBlock Text="工作空间" FontSize="11" FontWeight="SemiBold" Opacity="0.6" Margin="8,12,8,4"/>
+            <ListBox x:Name="NavWork" SelectionChanged="OnNavChanged" Background="Transparent">
+              <ListBoxItem Content="教材资源库" Tag="library"/>
+              <ListBoxItem Content="个人管理" Tag="stats"/>
+              <ListBoxItem Content="导入与导出" Tag="io"/>
+            </ListBox>
+          </StackPanel>
+        </ScrollViewer>
+      </DockPanel>
+    </Border>
+    <Grid Grid.Column="1" RowDefinitions="Auto,*">
+      <WrapPanel Margin="10,6">
+        <Button Name="SidebarToggle" Content="隐藏边栏" Click="OnToggleSidebar"/>
+        <Button Name="Back" Content="后退" Click="OnBack"/>
+        <Button Name="Forward" Content="前进" Click="OnForward"/>
+        <Button Content="刷新当前页面" Click="OnRefresh"/>
+        <Button Content="翻译进度" Click="OnTranslationProgress"/>
+        <Button Content="教材原文" Tag="textbook" Click="OnToolbarPage"/>
+        <Button Content="组卷模考" Tag="exam" Click="OnToolbarPage"/>
+        <Button Content="导入与导出" Tag="io" Click="OnToolbarPage"/>
+      </WrapPanel>
+      <ContentControl Grid.Row="1" x:Name="Host"/>
+    </Grid>
+  </Grid>
+</Window>

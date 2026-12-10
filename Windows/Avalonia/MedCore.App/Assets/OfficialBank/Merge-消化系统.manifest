@@ -1,0 +1,16 @@
+{
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "chapterTitle": "消化系统",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "contentVersion": 5,
+  "questionCount": 8,
+  "chapterID": "E1CB0003-0000-4000-8000-000000000011",
+  "sha256": "51b58fb74bc7bb15c022a378e13c4516e148e89e70126fb3d9c58f4e9bcf7fed",
+  "medicallyReviewed": true,
+  "packageID": "E1CB0002-0000-4000-8000-000000000011",
+  "knowledgeCount": 17,
+  "developmentOnly": false,
+  "originDevelopmentOnly": true,
+  "catalogEditionID": "9787524700302"
+}

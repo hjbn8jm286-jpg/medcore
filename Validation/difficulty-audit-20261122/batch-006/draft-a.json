@@ -1,0 +1,202 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:269",
+    "effectiveContentHash": "5d63c823caf9cccc454cac3fd156f78fdaed88cb176831c1bd23d89b2e981996",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按子宫侧到漏斗梳理四部，把壶腹和常见受精位置、漏斗口和腹膜腔两个直记关系分别说明。",
+    "basis": "第六版输卵管分部和腹膜腔；无逐点分值，但必答关系清楚。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:270",
+    "effectiveContentHash": "6c2ac7681d7cc5febb6d1949d0d6c94fb06ccb81bab1d57da226f162f301cba4",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出睾丸鞘膜腔与腹膜鞘突的发生关系。",
+    "basis": "阴囊被膜与鞘膜条目；键 B，胸膜、心包不相关。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:285",
+    "effectiveContentHash": "950801517b10c94d744d584a638a3093ccb19c3fa3bafb4f49145495bff994e0",
+    "level": 2,
+    "confidence": "high",
+    "reason": "将具体结构归入生殖腺、输精管道和附属腺三类；尤其不能把精囊当管道。",
+    "basis": "第六版生殖系统概述原列男性尿道为输精管道；参考答案详列完整分组。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:292",
+    "effectiveContentHash": "95d1aea02ece30afdc634e41856db94e438bab634115a657684fe9b6938e05c1",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按来源和开口位置归类前尿道各部：外口是海绵体部的终末开口，球腺管开口位置在尿道球部，排除精阜。",
+    "basis": "第六版男性尿道海绵体部和尿道球腺条目；键 ABDE，E 指开口不指腺体。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:296",
+    "effectiveContentHash": "ae793aa497b854945908a2ccd6c2b1cd20a6df70250f60de07420ee4193931ff",
+    "level": 1,
+    "confidence": "high",
+    "reason": "认出反复排卵导致表面瘢痕这一直接教材事实。",
+    "basis": "第六版第110页明确幼年光滑、性成熟多次排卵后凹凸；解析附加的绝经后“变硬”不在该段明述，不是题目判定所需。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:297",
+    "effectiveContentHash": "9edfa5932a2ddd1a6bca3910d0a81a718c793b16256140df467860e0f42995df",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆阴茎头、体之外的第三部分为阴茎根。",
+    "basis": "阴茎分部，唯一填空。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:585",
+    "effectiveContentHash": "2cb90d33ecadb9b55fad787ffb460f7fb6a2d5272892512a114fda3024971cbc",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接定义乳房悬韧带的皮肤、胸筋膜两端和支持作用。",
+    "basis": "第六版乳房结构段，Cooper 韧带同义。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:271",
+    "effectiveContentHash": "42691bc8e4f34407a460d45a003ea511f2d6d68df4763d452bddb4275e7a491b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分都偏细的子宫部和峡部，以穿子宫壁与管径最小辨认子宫部。",
+    "basis": "第六版输卵管分部；键 D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:789",
+    "effectiveContentHash": "d0a11d05e041ae2da1e65ee7075680772a66344c7060630fc9d692fb9770ab24",
+    "level": 3,
+    "confidence": "medium",
+    "reason": "把两段狭窄知识用于一枚碎石的肾盂到体外路线，按尿流先过输尿管三处、再过男性尿道三处，不把膀胱误计为另一个狭窄。",
+    "basis": "本版输尿管及男性尿道各列三处；所给六点和顺序明确，无逐项分值。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:293",
+    "effectiveContentHash": "ca670acde4f9e68098609b5367cc2ab666c53991d9bf1228a6ab7d9d58ecc07a",
+    "level": 2,
+    "confidence": "high",
+    "reason": "依浅深、放射排列、叶数与韧带附着区分乳房四项真特征和胸大肌深面误项。",
+    "basis": "乳房位置、结构段；键 ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:584",
+    "effectiveContentHash": "5edb0591102c736dac708e973a42432d29535753a950b33d4b764742e3f56fe3",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分产生分泌物的精囊与暂存精子的附睾，而不是按精囊名称作答。",
+    "basis": "第六版生殖系统概述、附睾及精囊，键错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:572",
+    "effectiveContentHash": "9d45b65e4e5b60dbe7ea156a66b16efe41b7f6b61fccff8bff150f6b0772b370",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接给定两侧小阴唇之间的裂隙，填前庭。",
+    "basis": "女阴形态；不是询问内部开口。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:947",
+    "effectiveContentHash": "cae59728d0367ebf068bd45a8b433c46901f3f0f428ed1ac3a0e4f483a29bba0",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按精索起止、束内结构、束外三层被膜区分整体与输精管等部分。",
+    "basis": "本版精索条目；解析明确范围和内外层要点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:272",
+    "effectiveContentHash": "f1f592cc13eaf4c6a3cac6a004102537a44e31caaf26d7a26de33b69094f9d29",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认阔韧带来自子宫两侧相连的腹膜，而非肌筋膜或脊柱韧带。",
+    "basis": "子宫固定装置；键 C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:952",
+    "effectiveContentHash": "a7361202d540bdfa2996c2a8034d994e54b99be72be3f247cfe675946d064864",
+    "level": 2,
+    "confidence": "high",
+    "reason": "从子宫侧到卵巢侧把四段排出方向，并陈述其位于阔韧带上缘。",
+    "basis": "本版输卵管段；题目指定顺序，输卵管伞非第五部分。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:555",
+    "effectiveContentHash": "2a7392d710272c08df8f0ca96adf98ae86e41cec410da7791e087bc5ffedf18f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按男性尿道的分部、狭窄、外括约肌与弯曲逐项辨析；尤其不能对调可拉直的耻骨前弯和较恒定的下弯。",
+    "basis": "本版男性尿道结构段；键 ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:790",
+    "effectiveContentHash": "e09aea8e837935988e40ceaa94d29a7b2ff56264efde684023798957df9169e6",
+    "level": 1,
+    "confidence": "high",
+    "reason": "题干直接提示教材中的手术辨认标志，回忆输卵管伞，不涉及实际操作。",
+    "basis": "第六版漏斗部明列；参考键末尾句号不属答案术语。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:950",
+    "effectiveContentHash": "196be0a7f290e22d450be87ee4f1781ca4db56a0643b6a323081c09b83859ea7",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接定义子宫峡为子宫体与颈相接的窄段，约 1 cm 为补充。",
+    "basis": "子宫形态，解释列明必答点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:273",
+    "effectiveContentHash": "c329392834e4e7c75798a250d0c0e03b2cb9386d918a040013078c4e971ddd57",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出阴蒂属于外生殖器。",
+    "basis": "概述分类；键 A。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:96",
+    "effectiveContentHash": "a6d10013a90dbe52a866d415d36a6280d89b9bff1482ef601bfccaed6c4c67f3",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "分别按精囊合成射精管、前列腺管及尿道球腺管来配对各自最终开口，避免把两个开口合成同一导管。",
+    "basis": "第六版男性附属腺；现答案包含三条完整对应但没有逐点权重。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:571",
+    "effectiveContentHash": "c59ef8979a6d5766edd3abb6402effb0ae45d0ae4e6feb0b0053384944a6d227",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "依阔韧带叶间、上缘与相接系膜归位，选入圆韧带起始附近、输卵管及卵巢相关结构。",
+    "basis": "阔韧带条目支持前后层间圆韧带等、上缘包裹输卵管；A wording“附近”松但题干允许沿走行，键 ABD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:791",
+    "effectiveContentHash": "9b7e1e7662bbf23d67e8d02c372299983aab1727378ec8aa60870c8a16bc6ee9",
+    "level": 1,
+    "confidence": "high",
+    "reason": "按上下直接回忆子宫腔、子宫颈管。",
+    "basis": "子宫内腔；完整有序键。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:951",
+    "effectiveContentHash": "e765f578a618d5dc64a40e3de522fdedac2482a7be8d5e1ee6ca0284b69a15f2",
+    "level": 1,
+    "confidence": "high",
+    "reason": "以漏斗部腹腔口边缘的细长指状突起给出术语，不将整个漏斗列入定义。",
+    "basis": "第六版输卵管漏斗部，评分点明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:274",
+    "effectiveContentHash": "23941f5490f700575df7a3ce9e53005d2537f72ba7b114f5924a1b45d1796f13",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆妊娠子宫下段由子宫峡伸展。",
+    "basis": "本版子宫位置和形态，键 A，无新情境推断。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:97",
+    "effectiveContentHash": "4b329122c73b25ae541419bcffff06eab97746bc7fe50d264c49e1e99cf38e2c",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "定位侧壁卵巢窝，将上端、下端和前缘分别配到盆侧壁、子宫角、阔韧带，并区分游离后缘。",
+    "basis": "第六版第109–110页卵巢形态，完整答案但无细分分值。"
+  }
+]

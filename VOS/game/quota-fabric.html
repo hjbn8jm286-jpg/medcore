@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VELTRIX · 额度争夺</title>
+<style>
+:root{--bg:#0a0e13;--card:#111823;--line:#1d2733;--fg:#d7e3ee;--dim:#5b6b7a;
+--ok:#3ddc97;--warn:#ffb454;--bad:#ff5c5c;--acc:#4aa8ff;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;padding:14px;max-width:1080px;margin:0 auto}
+h1{font-size:15px;letter-spacing:.16em;color:var(--acc);margin:0 0 4px}
+.sub{color:var(--dim);font-size:11px;margin-bottom:12px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin-bottom:10px}
+.card h2{font-size:12px;color:var(--dim);margin:0 0 8px;font-weight:400;letter-spacing:.1em}
+.ai{margin-bottom:9px}
+.ai .top{display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px}
+.track{height:6px;background:#0d141c;border-radius:4px;overflow:hidden}
+.fill{height:100%;transition:width .25s}
+.task{border:1px solid var(--line);border-radius:8px;padding:7px 9px;margin-bottom:6px;cursor:pointer;transition:.15s}
+.task:hover{border-color:var(--acc)}
+.task.sel{border-color:var(--gold);background:#1a1f14}
+.task.done{opacity:.35;text-decoration:line-through;cursor:default}
+.task .t{display:flex;justify-content:space-between}
+.task .m{color:var(--dim);font-size:11px}
+.vm{border:1px solid var(--line);border-radius:8px;padding:6px 9px;margin-bottom:5px;font-size:11px;
+display:flex;justify-content:space-between;align-items:center}
+.vm.busy{border-color:var(--warn);color:var(--warn)}
+button{background:var(--acc);color:#06121f;border:0;border-radius:8px;padding:9px 16px;
+font:600 13px/1 inherit;cursor:pointer;letter-spacing:.06em}
+button:disabled{background:#22303f;color:var(--dim);cursor:not-allowed}
+.log{height:104px;overflow-y:auto;font-size:11px;color:var(--dim);line-height:1.7}
+.log .ok{color:var(--ok)}.log .bad{color:var(--bad)}.log .warn{color:var(--warn)}
+.score{font-size:26px;color:var(--gold);font-weight:600}
+</style></head><body>
+<h1>VELTRIX · 额度争夺</h1>
+<div class="sub">七系统 + 三 AI 额度战 · 20 回合 · 谁在额度耗尽后还能交货</div>
+
+<div class="bar">
+  <div class="pill">回合 <b id="turn">1</b>/20</div>
+  <div class="pill">你 <b class="score" id="you">0</b></div>
+  <div class="pill">对手 <b id="rival">0</b></div>
+  <div class="pill" id="phase">分配阶段</div>
+</div>
+
+<div class="grid">
+  <div>
+    <div class="card"><h2>三 AI 额度</h2><div id="ais"></div></div>
+    <div class="card"><h2>本轮任务（点选一个）</h2><div id="tasks"></div>
+      <button id="go" onclick="playTurn()">执行回合</button></div>
+  </div>
+  <div>
+    <div class="card"><h2>七系统（每台每回合只能干一个活）</h2><div id="vms"></div></div>
+    <div class="card"><h2>战报</h2><div class="log" id="log"></div></div>
+  </div>
+</div>
+
+<script>
+const AIS = [
+  {id:'codex',   name:'Codex',   quota:120, max:120, cost:2.2, quality:1.0, color:'#4aa8ff'},
+  {id:'deepseek',name:'DeepSeek',quota:240, max:240, cost:1.0, quality:0.85,color:'#3ddc97'},
+  {id:'claude',  name:'Claude',  quota:60,  max:60,  cost:1.6, quality:1.15,color:'#c08cff'},
+];
+const VMS = [
+  {id:'mac',      fam:'darwin'}, {id:'macos-vm', fam:'darwin'},
+  {id:'windows',  fam:'win'},
+  {id:'ubuntu',   fam:'linux'}, {id:'fedora', fam:'linux'},
+  {id:'opensuse', fam:'linux'}, {id:'arch', fam:'linux'},
+];
+const TASK_POOL = [
+  {n:'跨系统哈希校验', fam:'linux', ai:'deepseek', cost:18, reward:40},
+  {n:'Swift 原生构建',  fam:'darwin',ai:'codex',    cost:30, reward:75},
+  {n:'Windows exe 打包',fam:'win',   ai:'codex',    cost:28, reward:70},
+  {n:'代码独立审查',    fam:'darwin',ai:'claude',   cost:22, reward:85},
+  {n:'批量文件迁移',    fam:'linux', ai:'deepseek', cost:14, reward:32},
+  {n:'跨平台兼容测试',  fam:'linux', ai:'deepseek', cost:20, reward:48},
+  {n:'架构安全分析',    fam:'darwin',ai:'claude',   cost:26, reward:95},
+  {n:'增量备份校验',    fam:'linux', ai:'deepseek', cost:12, reward:28},
+  {n:'UI 回归截图',     fam:'darwin',ai:'codex',    cost:24, reward:60},
+  {n:'日志异常定位',    fam:'linux', ai:'claude',   cost:18, reward:66},
+];
+let S = null;
+
+function init(){
+  S = {turn:1, you:0, rival:0, picked:null, busy:{}, tasks:[], over:false,
+       ais:JSON.parse(JSON.stringify(AIS)), log:[]};
+  S.ais.forEach(a=>a.quota=a.max);
+  newTasks();
+  render();
+  push('游戏开始。你有 7 台机器、3 个 AI 的额度。','warn');
+  push('额度耗尽时任务会降级到最便宜的 AI，收益减半。');
+}
+function rnd(n){return Math.floor(Math.random()*n)}
+function newTasks(){
+  const pool = [...TASK_POOL].sort(()=>Math.random()-.5).slice(0,3+rnd(2));
+  S.tasks = pool.map(t=>({...t, id:Math.random().toString(36).slice(2,7), done:false, by:null}));
+  S.picked = null;
+  S.busy = {};
+}
+function aiById(id){return S.ais.find(a=>a.id===id)}
+function render(){
+  document.getElementById('turn').textContent = S.turn;
+  document.getElementById('you').textContent = S.you;
+  document.getElementById('rival').textContent = S.rival;
+
+  document.getElementById('ais').innerHTML = S.ais.map(a=>{
+    const pct = Math.max(0, a.quota/a.max*100);
+    const col = pct>40?'var(--ok)':pct>15?'var(--warn)':'var(--bad)';
+    return `<div class="ai"><div class="top"><span>${a.name}</span>
+      <span style="color:${col}">${Math.max(0,a.quota)} / ${a.max}</span></div>
+      <div class="track"><div class="fill" style="width:${pct}%;background:${col}"></div></div></div>`;
+  }).join('');
+
+  document.getElementById('tasks').innerHTML = S.tasks.map(t=>{
+    const cls = t.done?'task done':(S.picked===t.id?'task sel':'task');
+    return `<div class="${cls}" onclick="${t.done?'':'pick(\''+t.id+'\')'}">
+      <div class="t"><span>${t.n}</span><span style="color:var(--gold)">+${t.reward}</span></div>
+      <div class="m">需要 ${t.ai} · ${t.fam} 系 · 成本 ${t.cost}${t.by?' · '+t.by:''}</div></div>`;
+  }).join('');
+
+  document.getElementById('vms').innerHTML = VMS.map(v=>{
+    const busy = S.busy[v.id];
+    return `<div class="vm ${busy?'busy':''}"><span>${v.id}</span>
+      <span>${v.fam}${busy?' · 占用':''}</span></div>`;
+  }).join('');
+
+  document.getElementById('log').innerHTML = S.log.slice(-14).map(l=>
+    `<div class="${l.cls}">${l.msg}</div>`).join('');
+
+  const busyAll = VMS.every(v=>S.busy[v.id]);
+  document.getElementById('go').disabled = S.over;
+  document.getElementById('phase').textContent =
+    S.over ? '游戏结束' : (busyAll ? '机器已满' : '分配阶段');
+}
+function pick(id){ S.picked = id; render(); }
+function push(msg, cls=''){ S.log.push({msg, cls}); }
+
+function famFree(fam, busy){
+  return VMS.find(v=>v.fam===fam && !busy[v.id]);
+}
+
+function playTurn(){
+  if (S.over) return;
+  if (!S.picked){ push('先点一个任务。','bad'); render(); return; }
+  const t = S.tasks.find(x=>x.id===S.picked);
+  if (!t || t.done){ render(); return; }
+  const vm = famFree(t.fam, S.busy);
+  if (!vm){ push(`没有空闲的 ${t.fam} 机器，本轮无法执行。`,'bad'); render(); return; }
+  S.busy[vm.id] = true;
+
+  // 你的执行：额度不够则降级
+  let ai = aiById(t.ai), used = ai, reward = t.reward, tag = '';
+  if (ai.quota < t.cost){
+    const alt = S.ais.filter(a=>a.id!==ai.id && a.quota>=t.cost)
+                      .sort((a,b)=>a.cost-b.cost)[0];
+    if (alt){ used = alt; reward = Math.floor(t.reward*0.5);
+      tag = ` 【${ai.name} 额度耗尽 → 降级到 ${alt.name}，收益减半】`; }
+    else { push(`✗ ${t.n}：所有 AI 额度都不够，任务失败。`,'bad'); S.tasks.find(x=>x.id===t.id).done=true;
+            nextTurn(); return; }
+  }
+  used.quota -= t.cost;
+  S.you += reward;
+  t.done = true; t.by = '你';
+  push(`✓ ${t.n}：+${reward}（${used.name}，${vm.id}）${tag}`, tag?'warn':'ok');
+
+  // 对手：简单启发式
+  const rt = S.tasks.filter(x=>!x.done).sort((a,b)=>b.reward-a.reward)[0];
+  if (rt){
+    const rv = famFree(rt.fam, S.busy) || null;
+    const rai = aiById(rt.ai);
+    if (rv && rai.quota >= rt.cost){
+      S.busy[rv.id]=true; rai.quota -= rt.cost; S.rival += rt.reward;
+      rt.done = true; rt.by = '对手';
+      push(`对手拿下「${rt.n}」+${rt.reward}`,'');
+    }
+  }
+  nextTurn();
+}
+
+function nextTurn(){
+  S.turn++;
+  if (S.turn > 20){ endGame(); return; }
+  newTasks();
+  render();
+}
+
+function endGame(){
+  S.over = true;
+  const d = S.you - S.rival;
+  push(d>0?`🏆 你赢了！${S.you} : ${S.rival}`
+        : d<0?`💀 你输了。${S.you} : ${S.rival}`
+        : `平局。${S.you} : ${S.rival}`, d>=0?'ok':'bad');
+  render();
+}
+
+init();
+</script></body></html>

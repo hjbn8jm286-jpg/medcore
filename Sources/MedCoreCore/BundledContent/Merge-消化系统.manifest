@@ -1,0 +1,15 @@
+{
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "chapterTitle": "消化系统",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "contentVersion": 3,
+  "questionCount": 8,
+  "chapterID": "E1CB0003-0000-4000-8000-000000000011",
+  "sha256": "38bc388a5c33c98decbb26a6995a25547d9ca8472cb2ab52828d2018a0b401d1",
+  "medicallyReviewed": true,
+  "packageID": "E1CB0002-0000-4000-8000-000000000011",
+  "knowledgeCount": 17,
+  "developmentOnly": false,
+  "originDevelopmentOnly": true
+}

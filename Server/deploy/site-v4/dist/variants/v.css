@@ -1,0 +1,137 @@
+/* 三套首页方向共用基础 */
+*{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI","Microsoft YaHei",sans-serif}
+img{max-width:100%;display:block}
+a{text-decoration:none}
+.w{max-width:1120px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 26px;border-radius:8px;
+  font-size:15px;font-weight:600;transition:.18s cubic-bezier(.22,.61,.36,1)}
+.btn:active{transform:translateY(1px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- A：Apple 极简 ---------- */
+body.a{background:#fbfbfd;color:#1d1d1f}
+.a .top{position:sticky;top:0;background:rgba(251,251,253,.82);backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(0,0,0,.07);z-index:9}
+.a .top .w{display:flex;align-items:center;height:48px;gap:28px}
+.a .logo{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.a .top nav{display:flex;gap:22px;margin-left:auto;font-size:12.5px;color:#424245}
+.a .top nav a:hover{color:#000}
+.a .cta{font-size:12.5px;background:#0071e3;color:#fff;padding:6px 13px;border-radius:980px}
+.a .hero{text-align:center;padding:104px 0 56px}
+.a .hero .kick{font-size:13px;letter-spacing:.02em;color:#6e6e73;margin-bottom:14px}
+.a .hero h1{font-size:clamp(44px,7vw,88px);line-height:1.03;letter-spacing:-.045em;
+  font-weight:700;margin:0 auto;max-width:13em}
+.a .hero p{font-size:clamp(17px,1.8vw,21px);line-height:1.5;color:#6e6e73;
+  margin:26px auto 0;max-width:26em}
+.a .acts{display:flex;gap:20px;justify-content:center;margin-top:34px}
+.a .btn1{background:#0071e3;color:#fff}
+.a .btn2{color:#0071e3}
+.a .btn2:hover{text-decoration:underline}
+.a .stage{margin:72px auto 0;max-width:1000px;padding:0 32px}
+.a .frame{background:#fff;border-radius:18px;box-shadow:0 30px 90px rgba(0,0,0,.13);
+  aspect-ratio:16/10;display:grid;place-items:center;color:#aeaeb2;font-size:13px;
+  border:1px solid rgba(0,0,0,.05)}
+.a section{padding:96px 0}
+.a .rule{height:1px;background:rgba(0,0,0,.09)}
+.a h2{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;line-height:1.1;font-weight:700;margin:0}
+.a .sub{font-size:17px;color:#6e6e73;line-height:1.6;margin-top:16px;max-width:32em}
+.a .three{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:56px}
+.a .three h3{font-size:19px;letter-spacing:-.015em;margin:0 0 10px;font-weight:650}
+.a .three p{font-size:15px;line-height:1.6;color:#6e6e73;margin:0}
+.a .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(0,0,0,.09);
+  border-top:1px solid rgba(0,0,0,.09);border-bottom:1px solid rgba(0,0,0,.09)}
+.a .stat{background:#fbfbfd;padding:44px 20px;text-align:center}
+.a .stat b{display:block;font-size:40px;font-weight:700;letter-spacing:-.04em}
+.a .stat span{font-size:12.5px;color:#6e6e73;margin-top:6px;display:block}
+.a footer{border-top:1px solid rgba(0,0,0,.09);padding:40px 0;font-size:12px;color:#86868b}
+@media(max-width:880px){.a .three{grid-template-columns:1fr;gap:32px}.a .stats{grid-template-columns:1fr 1fr}
+ .a .top nav{display:none}}
+
+/* ---------- B：Linear 精密暗色 ---------- */
+body.b{background:#08090a;color:#f7f8f8}
+.b .top{position:sticky;top:0;background:rgba(8,9,10,.8);backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.08);z-index:9}
+.b .top .w{display:flex;align-items:center;height:52px;gap:26px}
+.b .logo{font-size:14px;font-weight:650;letter-spacing:-.012em;display:flex;align-items:center;gap:8px}
+.b .dotm{width:18px;height:18px;border-radius:5px;background:linear-gradient(135deg,#5e6ad2,#8b93f8)}
+.b .top nav{display:flex;gap:20px;font-size:13px;color:#8a8f98;margin-left:6px}
+.b .top nav a:hover{color:#f7f8f8}
+.b .top .r{margin-left:auto;display:flex;gap:10px;align-items:center;font-size:13px}
+.b .btn1{background:#5e6ad2;color:#fff;padding:8px 16px;border-radius:6px;font-size:13px;font-weight:550}
+.b .hero{padding:88px 0 40px;text-align:center}
+.b .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.12);
+  border-radius:999px;padding:5px 14px;font-size:12.5px;color:#8a8f98;margin-bottom:26px}
+.b .badge i{width:6px;height:6px;border-radius:50%;background:#5e6ad2;display:block}
+.b h1{font-size:clamp(38px,5.2vw,64px);line-height:1.06;letter-spacing:-.035em;
+  font-weight:600;margin:0 auto;max-width:15em}
+.b .lead{font-size:16.5px;line-height:1.6;color:#8a8f98;margin:22px auto 0;max-width:34em}
+.b .acts{display:flex;gap:12px;justify-content:center;margin-top:32px}
+.b .btn2{border:1px solid rgba(255,255,255,.14);color:#f7f8f8;border-radius:6px}
+.b .stage{margin:64px auto 0;max-width:1040px;padding:0 32px}
+.b .frame{border:1px solid rgba(255,255,255,.1);border-radius:10px;
+  background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));
+  aspect-ratio:16/10;display:grid;place-items:center;color:#4a4f57;font-size:13px;
+  box-shadow:0 0 0 1px rgba(0,0,0,.6),0 40px 100px rgba(0,0,0,.7)}
+.b section{padding:88px 0;border-top:1px solid rgba(255,255,255,.07)}
+.b .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#5e6ad2;font-weight:600}
+.b h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.028em;line-height:1.12;font-weight:600;margin:12px 0 0}
+.b .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.08);
+  margin-top:44px;border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden}
+.b .cell{background:#08090a;padding:30px 26px}
+.b .cell h3{font-size:15px;margin:0 0 8px;font-weight:600}
+.b .cell p{font-size:13.5px;line-height:1.6;color:#8a8f98;margin:0}
+.b .cell .n{font-family:ui-monospace,monospace;font-size:11.5px;color:#5e6ad2;margin-bottom:14px}
+.b .rows{margin-top:44px;border-top:1px solid rgba(255,255,255,.08)}
+.b .row{display:grid;grid-template-columns:180px 1fr auto;gap:24px;padding:20px 0;
+  border-bottom:1px solid rgba(255,255,255,.07);align-items:center;font-size:13.5px}
+.b .row .k{color:#8a8f98}
+.b .row .v{color:#f7f8f8}
+.b .row .tag{font-family:ui-monospace,monospace;font-size:11.5px;color:#5e6ad2;
+  border:1px solid rgba(94,106,210,.35);border-radius:4px;padding:3px 8px}
+.b footer{border-top:1px solid rgba(255,255,255,.08);padding:36px 0;font-size:12.5px;color:#62666d}
+@media(max-width:880px){.b .grid{grid-template-columns:1fr}.b .top nav{display:none}
+ .b .row{grid-template-columns:1fr;gap:6px}}
+
+/* ---------- C：医学学术（Complete Anatomy 气质） ---------- */
+body.c{background:#f7f5f1;color:#14212e}
+.c .top{border-bottom:1px solid #dcd6cc;background:#f7f5f1;position:sticky;top:0;z-index:9}
+.c .top .w{display:flex;align-items:center;height:68px;gap:30px}
+.c .logo{font-size:16px;font-weight:700;letter-spacing:-.01em;color:#14212e;
+  display:flex;align-items:center;gap:9px}
+.c .logo .m{width:22px;height:22px;border-radius:4px;background:#0f4c5c}
+.c .top nav{display:flex;gap:24px;margin-left:auto;font-size:13.5px;color:#4a5a66}
+.c .top nav a:hover{color:#0f4c5c}
+.c .btn1{background:#0f4c5c;color:#f7f5f1;padding:9px 18px;border-radius:4px;font-size:13.5px}
+.c .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;
+  padding:84px 0 72px}
+.c .hero .kick{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7f6d;
+  font-weight:600;margin-bottom:20px}
+.c h1{font-size:clamp(34px,4.4vw,58px);line-height:1.1;letter-spacing:-.032em;
+  font-weight:700;margin:0;color:#14212e}
+.c .hero .lead{font-size:17px;line-height:1.68;color:#4a5a66;margin:24px 0 0;max-width:30em}
+.c .acts{display:flex;gap:14px;margin-top:32px;align-items:center}
+.c .btn2{border:1px solid #c9c2b6;color:#14212e;border-radius:4px}
+.c .meta{display:flex;gap:26px;margin-top:36px;padding-top:24px;border-top:1px solid #dcd6cc;
+  font-size:12.5px;color:#8a7f6d;flex-wrap:wrap}
+.c .visual{border:1px solid #dcd6cc;background:#efebe4;border-radius:6px;aspect-ratio:4/3;
+  display:grid;place-items:center;color:#a89e8d;font-size:13px;position:relative;overflow:hidden}
+.c .visual::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 70% 30%,rgba(15,76,92,.09),transparent 62%)}
+.c section{padding:80px 0;border-top:1px solid #dcd6cc}
+.c .eyebrow{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#8a7f6d;font-weight:650}
+.c h2{font-size:clamp(25px,2.8vw,36px);letter-spacing:-.026em;line-height:1.18;
+  font-weight:700;margin:14px 0 0;color:#14212e}
+.c .cols{display:grid;grid-template-columns:repeat(2,1fr);gap:56px;margin-top:44px}
+.c .item h3{font-size:17px;margin:0 0 10px;font-weight:680;color:#14212e}
+.c .item p{font-size:15px;line-height:1.7;color:#4a5a66;margin:0}
+.c .item{padding-top:18px;border-top:2px solid #0f4c5c}
+.c .ledger{margin-top:44px;width:100%;border-collapse:collapse;font-size:14px}
+.c .ledger th{text-align:left;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:#8a7f6d;padding:0 0 12px;border-bottom:1px solid #dcd6cc;font-weight:650}
+.c .ledger td{padding:14px 0;border-bottom:1px solid #e6e1d8;color:#4a5a66}
+.c .ledger td:first-child{color:#14212e;font-weight:600}
+.c footer{border-top:1px solid #dcd6cc;padding:36px 0;font-size:12.5px;color:#8a7f6d}
+@media(max-width:920px){.c .hero{grid-template-columns:1fr;gap:40px}.c .cols{grid-template-columns:1fr;gap:28px}
+ .c .top nav{display:none}}

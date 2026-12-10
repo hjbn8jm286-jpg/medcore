@@ -1,0 +1,41 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.ExamView">
+  <Grid RowDefinitions="Auto,Auto,*,Auto" Margin="24">
+    <StackPanel Grid.Row="0" Spacing="6" Margin="0,0,0,12">
+      <TextBlock Text="组卷模考" FontSize="24" FontWeight="Bold"/>
+      <TextBlock Text="从当前教材或错题本组卷" Foreground="Gray"/>
+      <TextBlock x:Name="Meta" Foreground="Gray" TextWrapping="Wrap"/>
+    </StackPanel>
+
+    <Border Grid.Row="1" Padding="10" CornerRadius="8" Margin="0,0,0,12"
+            Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+      <StackPanel Orientation="Horizontal" Spacing="10">
+        <ComboBox x:Name="TextbookBox" Width="200" PlaceholderText="全部教材"/>
+        <ComboBox x:Name="CountBox" Width="110" SelectedIndex="1">
+          <ComboBoxItem Content="10 题"/>
+          <ComboBoxItem Content="20 题"/>
+          <ComboBoxItem Content="50 题"/>
+        </ComboBox>
+        <ComboBox x:Name="TimerBox" Width="150" SelectedIndex="1">
+          <ComboBoxItem Content="限时：30 分钟" Tag="30"/>
+          <ComboBoxItem Content="限时：60 分钟" Tag="60"/>
+          <ComboBoxItem Content="限时：90 分钟" Tag="90"/>
+          <ComboBoxItem Content="限时：120 分钟" Tag="120"/>
+        </ComboBox>
+        <Button Content="生成并开始考试" Click="OnBuild"/>
+        <TextBlock x:Name="TimerLabel" VerticalAlignment="Center" FontWeight="SemiBold"/>
+        <TextBlock x:Name="Score" VerticalAlignment="Center" FontWeight="SemiBold"/>
+      </StackPanel>
+    </Border>
+
+    <ScrollViewer Grid.Row="2">
+      <StackPanel x:Name="Paper" Spacing="16"/>
+    </ScrollViewer>
+
+    <StackPanel Grid.Row="3" Orientation="Horizontal" Spacing="10" Margin="0,16,0,0">
+      <Button x:Name="Submit" Content="交卷并判分" Click="OnSubmit" IsEnabled="False"/>
+      <Button x:Name="ExportPdf" Content="导出试卷 PDF" Click="OnExportPdf" IsEnabled="False"/>
+    </StackPanel>
+  </Grid>
+</UserControl>

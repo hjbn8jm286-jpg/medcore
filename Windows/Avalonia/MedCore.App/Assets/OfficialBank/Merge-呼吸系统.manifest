@@ -1,0 +1,16 @@
+{
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "chapterTitle": "呼吸系统",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "contentVersion": 5,
+  "questionCount": 9,
+  "chapterID": "E1CB0003-0000-4000-8000-000000000012",
+  "sha256": "2d8bffde2cd0e402c32ac1f560308690b1e7beda39148f7e44662b11f91f4ad3",
+  "medicallyReviewed": true,
+  "packageID": "E1CB0002-0000-4000-8000-000000000012",
+  "knowledgeCount": 9,
+  "developmentOnly": false,
+  "originDevelopmentOnly": true,
+  "catalogEditionID": "9787524700302"
+}

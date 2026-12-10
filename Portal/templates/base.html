@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ 'zh-CN' if lang=='zh' else 'en' }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ t(*P[page]) }} · MedCore</title>
+<meta name="description" content="{{ t(*intro) if intro else t('MedCore 医学学习工作台','MedCore medical learning workspace') }}">
+{% if page in ('account','admin') or origin != 'https://getmedcore.com' %}<meta name="robots" content="noindex,nofollow">{% endif %}
+<link rel="canonical" href="{{ origin }}{{ url(page) }}"><link rel="alternate" hreflang="zh-CN" href="{{ origin }}{{url(page,'zh')}}"><link rel="alternate" hreflang="en" href="{{origin}}{{url(page,'en')}}">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script>
+</head><body>
+<a class="skip" href="#main">{{ t('跳至内容','Skip to content') }}</a>
+<header class="top"><div class="shell topbar">
+<a class="brand" href="{{url()}}"><span class="mark" aria-hidden="true">T</span>MedCore</a>
+<nav aria-label="{{t('主导航','Main navigation')}}"><details class="menu"><summary>{{ t('产品','Product') }} <span aria-hidden="true">⌄</span></summary><div>{% for p in ('features','textbooks','practice','ai','roadmap') %}<a href="{{ url(p) }}">{{t(*P[p])}}</a>{% endfor %}</div></details>
+{% for p in ('download','changelog','help') %}<a class="navlink" href="{{url(p)}}" {% if p==page %}aria-current="page"{% endif %}>{{t(*P[p])}}</a>{% endfor %}</nav>
+<div class="tools"><a class="lang" hreflang="{{'en' if lang=='zh' else 'zh-CN'}}" href="{{url(page,'en' if lang=='zh' else 'zh')}}">{{t('EN','中文')}}</a>
+<button class="theme" hidden data-theme-switch aria-label="{{t('切换显示主题','Switch appearance')}}" title="{{t('切换显示主题','Switch appearance')}}">◐</button>
+{% if not public_portal_only %}<a class="acct" href="{{url('account')}}">{{t('账户','Account')}} <span aria-hidden="true">↗</span></a>{% endif %}</div></div></header>
+<main class="shell" id="main">{% block body %}{% endblock %}</main>
+<footer><div class="shell foot"><a class="brand" href="{{url()}}"><span class="mark" aria-hidden="true">T</span>MedCore</a><div>{% for p in ('features','download','roadmap','help','privacy','terms') %}<a href="{{url(p)}}">{{t(*P[p])}}</a>{% endfor %}</div></div></footer></body></html>

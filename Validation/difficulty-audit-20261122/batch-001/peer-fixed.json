@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:55",
+    "effectiveContentHash": "4e2edd77e035be33be0f2e6432416d1f4bc39bd1decb2b32b095e47ef247c211",
+    "level": 1,
+    "reason": "回忆胸骨柄体交接形成横隆起，由此对应第2肋软骨；是固定名词解释。",
+    "confidence": "高",
+    "basis": "解剖6版第12页；标准答案与计肋标志相符。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:12",
+    "effectiveContentHash": "a970e7a9f913f9f275dc603d56cc98ef68a56a4101c459603a73104a78ca1848",
+    "level": 2,
+    "reason": "按年龄与长骨部位辨析：成人骨干髓腔典型含黄骨髓，非幼儿骨干或成人骨骺。",
+    "confidence": "高",
+    "basis": "解剖6版第8页；题目是教材典型分布，不主张所有非典型部位绝无脂肪髓。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:13",
+    "effectiveContentHash": "6e87289f5fe470cd71b68b7a6322b30f553060b9d24bd26799b4c91ecabcd713",
+    "level": 1,
+    "reason": "教材明确把骨折时成骨细胞形成骨痂放在骨膜段；识别骨膜即可。",
+    "confidence": "高",
+    "basis": "解剖6版第8页；“按本版”限定，不推广为骨膜是全部修复细胞的唯一来源。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:304",
+    "effectiveContentHash": "472682f2f99b64137a1e37ca03dc274f41b424c0c0d99f154b71d85f32ea584c",
+    "level": 1,
+    "reason": "直接回忆浆膜心包脏、壁层之间存在潜在腔隙及少量浆液。",
+    "confidence": "高",
+    "basis": "解剖6版第128页，固定定义。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:300",
+    "effectiveContentHash": "1a5b447e7e96b76e7a0505bba9a78a388b1a74f931df8bd562540bdbae121828",
+    "level": 1,
+    "reason": "独立直接配对右房室口—三尖瓣和左房室口—二尖瓣；不需应用血流机制。",
+    "confidence": "高",
+    "basis": "解剖6版第123页附近左右心室正文，完整配对答案清楚。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:320",
+    "effectiveContentHash": "d6a1f691e29086b3940df1e37f1e2e24701fec086b72da2a79f7fcc9bd953daa",
+    "level": 2,
+    "reason": "从左心室出发按体循环方向连续串起动脉、毛细血管、静脉和右心房。",
+    "confidence": "高",
+    "basis": "解剖6版第120页；虽未列独立评分权重，标准路径明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:340",
+    "effectiveContentHash": "4c3b252c3265f214ca9cfed64774b86bff79452654265dbb52b8b13a06d6f779",
+    "level": 1,
+    "reason": "直接定义连接下丘脑与腺垂体的门静脉血管系统，并回忆其运输调节肽。",
+    "confidence": "高",
+    "basis": "解剖6版第205–206页下丘脑—垂体节；定义无需另推断机制。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:380",
+    "effectiveContentHash": "4a4f5179aa2b368ace9f93a90218d8cb665bb68add0d0e7a3b661c27ddf95fa4",
+    "level": 1,
+    "reason": "分别再认内脏/内分泌/体温调节中枢和脑干最尾侧部；两小问独立。",
+    "confidence": "高",
+    "basis": "解剖6版间脑、脑干章；备选及双键明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:385",
+    "effectiveContentHash": "7ee5576f6b179fa5055c2f1d8de777989c5e29dc3497451e983d6cf70f343862",
+    "level": 1,
+    "reason": "直接列出额、顶、颞、枕和岛叶，不要求推导边界。",
+    "confidence": "高",
+    "basis": "解剖6版第206页，完整固定五项。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:508",
+    "effectiveContentHash": "7d1fbbc18bef39f41e4a184e914361d9e811c07e062c90c22cbeb4bb2fcd9f07",
+    "level": 1,
+    "reason": "直接填贮藏、排泄尿液两项教材功能。",
+    "confidence": "高",
+    "basis": "中基6版第65页；教材术语不外推现代生理的肾脏尿生成。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:4",
+    "effectiveContentHash": "b016e14d6d0c9a4039c82c5476aa590263fc71f0a9d8c817b879634411f324b1",
+    "level": 3,
+    "reason": "将呼多吸少、吸气浅解释为摄纳失常，腰膝酸软支持肾而非肺单独失宣降；同一病机的一步归因。",
+    "confidence": "高",
+    "basis": "中基6版第60、71页；经典主证可定位，不需要独立两步机制。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:496",
+    "effectiveContentHash": "a79cde62256178f7c3069a8b0ff26732d1ebdbce63d53f010170804a4c0167d7",
+    "level": 1,
+    "reason": "回忆肺为贮痰之器，勿与脾为生痰之源混淆；属固定称谓。",
+    "confidence": "高",
+    "basis": "中基6版第70页相关论述及题内解释，单小问固定键。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:556",
+    "effectiveContentHash": "77bd8e6d07fa6aae9220ee12ee5a83e5d95d6340bbbdb688f7db9f244aff6bdb",
+    "level": 1,
+    "reason": "直接填“正气不足／邪气”，按教材对应内在因素和重要条件。",
+    "confidence": "高",
+    "basis": "中基6版第154页；“不足”不可省略。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:404",
+    "effectiveContentHash": "dcdd492d9074087e4721977f3cad1e63184bc83cf7bc6c97961e50fa374f8f42",
+    "level": 1,
+    "reason": "直接回忆教材发病五型总目；全选只是完整列举，不需辨临床表现。",
+    "confidence": "高",
+    "basis": "中基6版第157页起发病类型，用题内完整键，不因全选上调难度。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:430",
+    "effectiveContentHash": "4b37e523038ad4cca7a82f90493cba4d0b74a1b7a479157de5d44c38a485f1db",
+    "level": 1,
+    "reason": "直接定义一切致病因素，并列常见外内类示例，不涉及情境归因。",
+    "confidence": "高",
+    "basis": "中基6版病因总论；参考答案明确要求定义与举例。"
+  }
+]

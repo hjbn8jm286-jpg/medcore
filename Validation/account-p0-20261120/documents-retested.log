@@ -1,0 +1,17 @@
+PASS: scoped type counts across editions, overlapping packs, empty sections and archives
+PASS: exam subject/edition separation, legacy package and template migration, printed chapter order, combined section pool, edition switching
+PASS: every course has editions, empty sibling sections retained, nine anatomy chapters, local etiology binding by edition
+PASS: numbered edition directory, legacy chapter aliases, section-only selection, deduplicated pagination, version isolation
+Catalog: 47 subjects, 155 edition entries, 151 with chapter directories
+PASS: select all questions beyond the sampling limit without duplicates
+PASS: fixed mixed paper, points, locked redraw, duplicate sources, private exam, redaction, fixed deadline, resume, stale save rejection, idempotent submissions and templates
+PASS: 10 public anatomy questions reachable by edition, chapter, section and type; answer keys, rubrics and figure references verified
+PASS: cited error hypothesis and verification question, whole PDF chapter batches and page citations, two distinct errors produce one saved focused exam
+PASS: mixed and duplicate-only imports locate the intended question
+PASS: raster OCR, optional trailing answer, private import, grading after adding missing key
+PASS: scan orientation and Chinese OCR after all three quarter-turn corrections
+PASS: Vision OCR recognized Chinese anatomy text from rasterized exam page
+PASS: DOCX/RTF/PDF text round trips, template parsing, paginated PDF 20 pages
+Editor discovery: 文本编辑, ChatGPT, Claude, Pages文稿, WPS Office, XIQUEER
+Native integrations: 18 DOCX handlers; system file/text share menus prepared (共享…, 共享…). No data sent.
+Document QA: /Users/dangzihao/Library/Containers/app.medcore.mac.qa/Data/tmp/MedCoreDocumentChecks-CE5CE14A-7CA9-4950-BCD5-7A79BCA19F62

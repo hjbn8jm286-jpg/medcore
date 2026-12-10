@@ -1,0 +1,4 @@
+/v1/auth/email/password/reset/request implemented
+/v1/account/export missing
+/v1/account/delete missing
+/v1/private-sync/capabilities missing

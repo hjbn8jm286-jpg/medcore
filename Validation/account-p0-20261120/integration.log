@@ -1,0 +1,8 @@
+PASS integration: account A/B/guest switch, reopen, same-resource annotation writes, question, knowledge, mistake, note, favorite, textbook metadata and progress isolation
+PASS integration: paged 10000/10000 native questions in 0.06041300296783447 s
+PASS integration: protocol 1 preserves legacy favorite in annotations; no v2 entities
+PASS integration: legacy annotation restore and full-row tombstone
+PASS integration: v2 independent favorites/notes, noncascading tombstone, textbook metadata capture
+PASS integration: wrong-account business-store ownership rejected
+PASS integration: private textbook metadata and favorite survive isolated backup/restore
+PASS integration: default endpoint and QA namespace constants are separate

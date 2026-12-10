@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:52",
+    "effectiveContentHash": "00724a39e06e741244729a8be1e584ba7768f825440ee6a7549534e84b8092fc",
+    "level": 1,
+    "reason": "回忆教材列出的三孔由前向后的固定次序。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖第21页"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:54",
+    "effectiveContentHash": "d53cd4c9c6ca1a3824b1246bea0751171d1817b3822b83dd725c54aa5aafb75a",
+    "level": 1,
+    "reason": "直接回忆翼点的颞窝位置和体表太阳穴对应。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖第23页"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:78",
+    "effectiveContentHash": "3d8b23f094cf29e335be4f009b72fe5eb3282ce8e740094b03ab06ffa0c3217e",
+    "level": 2,
+    "reason": "区别关节面、软骨、骺软骨及滑膜层、纤维层与关节腔的关系。D关节面按被覆关节软骨的表面理解。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖关节基本构造"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:870",
+    "effectiveContentHash": "37cbba5a587a6579df694032de373356d12ecbd668b69dbb2e59637df461da0c",
+    "level": 1,
+    "reason": "直接回忆两种感受器及各自刺激；氧和二氧化碳交换顺序亦明确认可。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖颈总动脉分叉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:315",
+    "effectiveContentHash": "c359277b453d37af2d793133e34f70ef13627a68a0541dcf025b03d700b11391",
+    "level": 1,
+    "reason": "直接回忆小隐静脉通常汇入腘静脉，不需推演。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖下肢浅静脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:963",
+    "effectiveContentHash": "97c98945618ecdd5067d499d293d95339dd420684c91833080714a9a1ba85e86",
+    "level": 2,
+    "reason": "在同一比较框架下区分心尖和心底的朝向、心腔构成与固定关系。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖心的外形"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:306",
+    "effectiveContentHash": "64264962e9e72d0a0ab33775abf1da2d92d28e330f1d64d4527d3536ede55c9a",
+    "level": 3,
+    "reason": "题目要求把由表证到浮肿的短时变化归于数变，排除另一个风性概念主动。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524703235 中医第136页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:312",
+    "effectiveContentHash": "11a5eddccbd33e13c08ee95ddd092163c53212b7f8bb99ba1689905eb5517f3b",
+    "level": 1,
+    "reason": "直接回忆七情内伤首先影响心神。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524703235 中医第141页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:319",
+    "effectiveContentHash": "09adc4f852e57165318bd498c21cda22f28ac553453dbf1b1a0c46da378de5b9",
+    "level": 1,
+    "reason": "直接回忆劳神过度的教材常见受损脏腑心、脾。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524703235 中医第144页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:219",
+    "effectiveContentHash": "33eb505a909d0257ce1dbad489c3638a2377ee86573b16b53bb72d16cdcc68de",
+    "level": 1,
+    "reason": "按详细循行原文认出更明确的季胁，章概述“胁下”是区域概称，不同于具体起点。",
+    "confidence": "medium",
+    "basis": "本版电子正文ISBN 9787524703235 中医第109、113页；A范围较宽，建议在题干加“具体”"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:225",
+    "effectiveContentHash": "a41443e0dff6b44db4d312a79fe20f6fdd6d45d4df3ef8a543f4154792b6cfba",
+    "level": 2,
+    "reason": "按奇经八脉无固定表里关系与十二经成对的概念边界筛出阴阳跷。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524703235 中医第96、98页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:232",
+    "effectiveContentHash": "aef234b2f71e5db1b25e757fd20ec4c793b95c936dacda9a295c875dddb8e090",
+    "level": 1,
+    "reason": "回忆此对经典用语在本版对应孙络，原文明确。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524703235 中医第96页"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:897",
+    "effectiveContentHash": "c77bf213d3695e15af99171e7fd50d304ac7225ebafcde2aafa37428a2b3fd33",
+    "level": 1,
+    "reason": "直接回忆眼球纤维膜前后两部分，分数已给。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖眼球纤维膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:823",
+    "effectiveContentHash": "871bc8306cc253ee7881e856f879e6c0e555cc10b96a5b9267210d32dcc478ea",
+    "level": 2,
+    "reason": "区分结膜三部分与三者围成的结膜囊。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖眼副器结膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:627",
+    "effectiveContentHash": "e28fb4ee775692db06b72a61bc5b268d74c434f3d1618103f2003a06c4a4ea35",
+    "level": 3,
+    "reason": "用虹膜与晶状体的边界关系更正假设图上的后房标签，而不是仅复述房水成分。",
+    "confidence": "high",
+    "basis": "本版电子正文ISBN 9787524700302 解剖眼球内容物；不要求浏览另附原图"
+  }
+]

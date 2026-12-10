@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:23",
+    "effectiveContentHash": "a410fb9e8524c5fe83f589cb48affbddf55836d46324b4e10d0d962dc964ddfb",
+    "level": 1,
+    "confidence": "high",
+    "reason": "回忆髋骨是下肢带骨；其余为自由下肢骨。",
+    "basis": "骨学下肢骨分类，标量 A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:39",
+    "effectiveContentHash": "c8e667548c0a438f3fe1230f18ab5be90f4dfa51fde11eb61f29b513932b71d8",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较可触及的胫骨粗隆和双踝与较深的股骨头、臀肌粗隆。",
+    "basis": "下肢骨体表标志，完整 BDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:52",
+    "effectiveContentHash": "00724a39e06e741244729a8be1e584ba7768f825440ee6a7549534e84b8092fc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以颈动脉沟外侧为定位，按前后给圆孔、卵圆孔和棘孔，不仅列名。",
+    "basis": "颅中窝孔道位置关系，有序三空。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:162",
+    "effectiveContentHash": "a5241da9c3afcd5134af009ffcaa30882643fa03e80f52441ff3aa7203079e83",
+    "level": 3,
+    "confidence": "high",
+    "reason": "回忆肌起止，再把单侧收缩的同侧侧屈、对侧转面应用于右侧挛缩，得头右、脸左。",
+    "basis": "第六版颈肌段直证起止和功能；病例不要求诊疗或独立病因鉴别。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:24",
+    "effectiveContentHash": "f51cfd6f63dfee03652dd6b22a3c87c0bc06708b21bda2040e5f204e8a518ecd",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认股骨近端的大转子，其他四个是不同骨的标志。",
+    "basis": "骨学股骨形态，标量 B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:40",
+    "effectiveContentHash": "edc0550cbd7a58b7d6e9b5adb3d7194e333fbd07bb6535f821fe3860458f6677",
+    "level": 2,
+    "confidence": "high",
+    "reason": "须同时区别成对与不成对、面颅与脑颅；上颌骨和下鼻甲两条件均满足。",
+    "basis": "颅骨分类，完整 AD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:53",
+    "effectiveContentHash": "add81613440787da097a1873690fb58ece0822f2a3afae7450918377045f45d0",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆四组额、筛、蝶、上颌窦；所问名单无固定顺序。",
+    "basis": "骨学鼻旁窦，交换填空次序仍应按同一集合计正确，程序判分未测。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:169",
+    "effectiveContentHash": "ccf2b2863034f69484abd73848b341bf1b6636070217a42cfecfdf3ffa7c3898",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接列骨、骨连结、骨骼肌，以及支持、保护和运动。",
+    "basis": "运动系统总述，参考答案列明范围。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:25",
+    "effectiveContentHash": "e5418a4b68ccda7900588516c0fa5dbaafa6bb197fc15a8e119b60b35a832289",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出钩骨是腕骨，而跟、骰、距及楔为跗骨。",
+    "basis": "上/下肢骨分类标志，标量 C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:41",
+    "effectiveContentHash": "9147426498ad4a9dd75ec115fbc257c5aed690149abf1cd32d26ba45eda1d357",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按窦口对应中鼻道、上鼻道和蝶筛隐窝，选上颌、前筛、额三项。",
+    "basis": "颅鼻腔孔道；键 ACE，中筛无选项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:54",
+    "effectiveContentHash": "d53cd4c9c6ca1a3824b1246bea0751171d1817b3822b83dd725c54aa5aafb75a",
+    "level": 1,
+    "confidence": "high",
+    "reason": "题干指定的翼点部位和表面俗称可直接回忆为颞窝、太阳。",
+    "basis": "第六版第23页颅侧面明写颞窝和太阳穴位置。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:179",
+    "effectiveContentHash": "34d420481dc6c605e68f7ce9d4d92851c964dd720d45c8c9abef5e6431a09052",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "以盂/臼深浅以及囊和韧带支撑对照，解释肩活动较大、髋更稳。",
+    "basis": "肩及髋关节结构；对比要求明确，但无逐点分值。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:26",
+    "effectiveContentHash": "38a891802c4d90f43b3f2563fa3a20866649bf87bbca6dfa83acdad7a70e9a6a",
+    "level": 1,
+    "confidence": "high",
+    "reason": "从五个脑颅骨直接排除颅盖的顶骨。",
+    "basis": "颅底形态及颅顶分布，标量 B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:42",
+    "effectiveContentHash": "f8051e7fc7091dde2dc284c63292ec12293bbb76e83e94e0d9b28645c3980732",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按翼点四骨毗邻选全额、顶、蝶、颞，排除颧骨。",
+    "basis": "第六版颅侧面段翼点组成明文，完整 BCDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:95",
+    "effectiveContentHash": "dd570bbc6b73b39640c15d23e535d17e51dcd27d987875cf2623353899eef09d",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆关节面、囊、腔三个基本结构。",
+    "basis": "关节基本构造；三空无前后限定，程序是否接受可交换顺序未测。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:514",
+    "effectiveContentHash": "35860408d8772f9e12bfe60c45d95966047145f19c8277e72621cd419081c9c4",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按弓状线上下说明三层腱膜如何重组、后层由有至无、线下贴腹横筋膜，不需定位新病例。",
+    "basis": "第六版腹直肌鞘段支持脐下4–5 cm及游离后缘，评分权重未列。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:27",
+    "effectiveContentHash": "30f61b7736f2aaa4e804e1e3813fa27a575dcb0a346960d432245984c8a43310",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接将垂体窝归于颅中窝，排除前窝鸡冠筛孔与后窝结构。",
+    "basis": "第六版颅底内面各窝，标量 E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:78",
+    "effectiveContentHash": "3d8b23f094cf29e335be4f009b72fe5eb3282ce8e740094b03ab06ffa0c3217e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区别关节三大结构与表面的软骨，且以滑膜层而非纤维层界定腔。",
+    "basis": "第六版原文以关节软骨与滑膜围成；D 的关节面按被关节软骨覆盖的面理解，完整 BD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:96",
+    "effectiveContentHash": "27e4112f8c7c37ede07f21161ff67ec78292be7ba829f7d0c0dde210df247410",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆椎间盘、韧带及关节三类连结。",
+    "basis": "椎骨连结各构造；三空无固定次序，程序判分未测。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:28",
+    "effectiveContentHash": "32345f9f22c488f42ee1be56f7d80a974795b35df6d5ba8997c5414550b490e4",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接认出上颌窦位于上颌骨，是列举面颅骨中唯一含鼻旁窦者。",
+    "basis": "鼻旁窦与面颅分类，标量 B。"
+  }
+]

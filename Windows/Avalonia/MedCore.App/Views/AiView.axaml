@@ -1,0 +1,100 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.AiView">
+  <ScrollViewer>
+    <StackPanel Margin="20" Spacing="12" Width="900" HorizontalAlignment="Left">
+      <TextBlock Text="AI 辅助学习" FontSize="24" FontWeight="Bold"/>
+      <TextBlock Foreground="Gray" TextWrapping="Wrap"
+                 Text="仅点击发送后，将当前页显示的输入发往 DeepSeek（api.deepseek.com），可能产生 API 费用，服务商可能留存请求。不发送整本教材、历史记录或账号身份。Key 只存本机。"/>
+
+      <Border Padding="12" CornerRadius="8" Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+        <StackPanel Spacing="6">
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <TextBlock Text="API Key" VerticalAlignment="Center"/>
+            <TextBox x:Name="KeyBox" Width="420" PasswordChar="●" Watermark="sk-..."/>
+            <Button Content="保存" Click="OnSaveKey"/>
+            <Button Content="清除" Click="OnClearKey"/>
+            <TextBlock Text="模型" VerticalAlignment="Center" Margin="12,0,0,0"/>
+            <ComboBox x:Name="ModelBox" Width="200" SelectionChanged="OnModelChanged"/>
+          </StackPanel>
+          <TextBlock x:Name="KeyStatus" Foreground="Gray" TextWrapping="Wrap"/>
+        </StackPanel>
+      </Border>
+
+      <TabControl>
+        <TabItem Header="问答">
+          <StackPanel Spacing="8" Margin="0,10,0,0">
+            <TextBox x:Name="AskContext" Watermark="教材片段（可留空）" AcceptsReturn="True" Height="100" TextWrapping="Wrap"/>
+            <TextBox x:Name="AskQuestion" Watermark="问题" AcceptsReturn="True" Height="70" TextWrapping="Wrap"/>
+            <Button Content="发送" Click="OnAsk"/>
+          </StackPanel>
+        </TabItem>
+
+        <TabItem Header="出题">
+          <StackPanel Spacing="8" Margin="0,10,0,0">
+            <TextBox x:Name="QuizExcerpt" Watermark="教材片段" AcceptsReturn="True" Height="130" TextWrapping="Wrap"/>
+            <TextBox x:Name="QuizRequirement" Watermark="额外要求（可空，如：考难点 / 出多选）"/>
+            <Button Content="生成题目" Click="OnQuiz"/>
+          </StackPanel>
+        </TabItem>
+
+        <TabItem Header="解析">
+          <StackPanel Spacing="8" Margin="0,10,0,0">
+            <TextBox x:Name="ExpPrompt" Watermark="题干" AcceptsReturn="True" Height="70" TextWrapping="Wrap"/>
+            <TextBox x:Name="ExpOptions" Watermark="选项，用 | 分隔"/>
+            <StackPanel Orientation="Horizontal" Spacing="8">
+              <TextBox x:Name="ExpAnswer" Width="160" Watermark="正确答案序号(0起)"/>
+              <TextBox x:Name="ExpEvidence" Width="600" Watermark="教材原文（可空）"/>
+            </StackPanel>
+            <Button Content="生成解析" Click="OnExplain"/>
+          </StackPanel>
+        </TabItem>
+
+        <TabItem Header="组卷建议">
+          <StackPanel Spacing="8" Margin="0,10,0,0">
+            <TextBox x:Name="ExamTextbook" Watermark="教材"/>
+            <TextBox x:Name="ExamChapter" Watermark="章节"/>
+            <Button Content="获取建议" Click="OnSuggestExam"/>
+          </StackPanel>
+        </TabItem>
+
+        <TabItem Header="章节匹配">
+          <StackPanel Spacing="8" Margin="0,10,0,0">
+            <TextBox x:Name="MatchPoint" Watermark="知识点名称"/>
+            <Button Content="用当前题库章节做匹配" Click="OnMatchChapter"/>
+          </StackPanel>
+        </TabItem>
+
+        <TabItem Header="审稿">
+          <StackPanel Spacing="8" Margin="0,10,0,0">
+            <TextBox x:Name="RevPrompt" Watermark="题干" AcceptsReturn="True" Height="70" TextWrapping="Wrap"/>
+            <TextBox x:Name="RevOptions" Watermark="选项，用 | 分隔"/>
+            <StackPanel Orientation="Horizontal" Spacing="8">
+              <TextBox x:Name="RevAnswer" Width="160" Watermark="答案序号(0起)"/>
+              <TextBox x:Name="RevExplain" Width="600" Watermark="解析"/>
+            </StackPanel>
+            <Button Content="AI 审核建议" Click="OnReview"/>
+          </StackPanel>
+        </TabItem>
+
+        <TabItem Header="证据核查">
+          <StackPanel Spacing="8" Margin="0,10,0,0">
+            <TextBox x:Name="EvPrompt" Watermark="题干" AcceptsReturn="True" Height="70" TextWrapping="Wrap"/>
+            <TextBox x:Name="EvText" Watermark="教材原文" AcceptsReturn="True" Height="100" TextWrapping="Wrap"/>
+            <Button Content="核查是否支持" Click="OnEvidence"/>
+          </StackPanel>
+        </TabItem>
+      </TabControl>
+
+      <StackPanel Orientation="Horizontal" Spacing="12">
+        <TextBlock x:Name="Usage" Foreground="Gray" VerticalAlignment="Center"/>
+      </StackPanel>
+      <Border Padding="12" CornerRadius="8" Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+        <StackPanel Spacing="6">
+          <TextBlock Text="结果" FontWeight="SemiBold"/>
+          <TextBlock x:Name="Answer" TextWrapping="Wrap"/>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

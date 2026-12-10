@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""VELTRIX Tri-AI Engine 统一本地入口。
+
+用法：
+  tri-ai providers                           三 AI 连接状态与优先级
+  tri-ai status | summary                    任务视图（summary 为控制台轻量视图）
+  tri-ai run --provider X --objective ...    单任务（含优先级接管）
+  tri-ai cancel --id <id> / report --id <id>
+  tri-ai workflow run ...                    六阶段协同工作流
+  tri-ai scheduler run --mode M ...          调度器（primary/parallel/continuity/auto）
+  tri-ai scheduler status --id <id>          调度运行状态
+  tri-ai scheduler resume --id <id>          从检查点续跑
+
+为 VELTRIXOS 预留：本入口是本地运行时的统一前端；各子系统（tri_ai / tri_workflow /
+tri_scheduler）共享同一任务模型与优先级接管链。参见 ~/Veltrix-Workspace/tri-ai/VELTRIXOS.md。
+"""
+import sys
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv:
+        print(__doc__)
+        return 2
+    if argv[0] == 'scheduler':
+        import tri_scheduler
+        return tri_scheduler.main(argv[1:])
+    if argv[0] == 'workflow':
+        import tri_workflow
+        return tri_workflow.main(argv[1:])
+    import tri_ai
+    return tri_ai.main(argv)
+
+
+if __name__ == '__main__':
+    try:
+        sys.exit(main())
+    except (OSError, ValueError, KeyError, RuntimeError) as exc:
+        print(str(exc), file=sys.stderr)
+        sys.exit(2)

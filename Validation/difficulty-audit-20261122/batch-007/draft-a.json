@@ -1,0 +1,170 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:1",
+    "effectiveContentHash": "1cbd7f257d579e3e341a1be47db6a8a001903391c7fd08b71aad7dc6726ebfbe",
+    "level": 3,
+    "confidence": "medium",
+    "reason": "把横向器官位置投影到正中矢状面，识别胸腔内两肺与正中面之间有纵隔。",
+    "basis": "第六版绪论正中矢状面和呼吸系统肺位置；按典型解剖，未规定个体变异。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:5",
+    "effectiveContentHash": "2bc6bd6bdf2b9665735c7c68b2d04903eb5ef67e2f5cf6fadf13370c25ed224e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "须将标准姿势的一组项目与刻意设置的两足外分区分，选全直立、向前平视、掌向前、双腿靠拢。",
+    "basis": "第六版绪论标准解剖学姿势直证，ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:163",
+    "effectiveContentHash": "a30126868364bae6f4af212702ef779a57125342c860056d5e7ddbd71e73c62b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以肩为肢根标定近侧，并将拇指侧对应到桡侧，不把内外与远近当成同一参照。",
+    "basis": "第六版绪论方位术语，完整文本 A/D；没有体位倒置。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:164",
+    "effectiveContentHash": "1a994817232ad1018df74d8e18cf57f0e7d3f2ae3c083a92c4f2786d46c1269d",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆细胞—组织—器官—系统层级，系统不低于器官。",
+    "basis": "第六版人体组成原文，判断错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:166",
+    "effectiveContentHash": "ba762f5a631c849f3f18a0b5af19e02e9d61af31c646abffb3b65bd3c0e173a5",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分按系统串联器官与按区域研究层次毗邻的组织原则，比较两类学习对象。",
+    "basis": "第六版学科分支，参考答案提供两个明确对照点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:168",
+    "effectiveContentHash": "8cde50e60c0fe820d2b7150c8b44b8033ad28967011b147e945a1fd2c0ba9d1d",
+    "level": 1,
+    "confidence": "high",
+    "reason": "回忆组织为相似细胞及细胞外基质共同构成，列常见基本类别不要求推导。",
+    "basis": "第六版人体组成段，参考定义直证。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:2",
+    "effectiveContentHash": "97b3bed5b3ebbc8f5cee4dbc2bc0267b47bc7e7ef00325df891b08461c77689e",
+    "level": 2,
+    "confidence": "high",
+    "reason": "逐项区分标准体位、近远侧、内外与内外侧、浅深；近皮肤为浅。",
+    "basis": "绪论方位术语，单选 E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:6",
+    "effectiveContentHash": "6012975ad3f85d3268cad1f217dc163eaf6fc425bddbac83fb37402afc2290d0",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以器官腔而非正中面或皮肤为参照，选内和外。",
+    "basis": "第六版第4页术语内、外，完整键 AB。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:77",
+    "effectiveContentHash": "866cd9f9152fb8c6add8855e72a656ec8d01f1c0f2a28855ed574c171729f67e",
+    "level": 1,
+    "confidence": "high",
+    "reason": "分别回忆结构与功能基本单位为细胞、多种组织构成功能器官。",
+    "basis": "第六版人体组成直证，文本配伍 A/C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:165",
+    "effectiveContentHash": "ec0e1d1eb94e4a15fb2f5856385fb760398f06dbac86f4f5ce7a946b43794eef",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认局部解剖以区域宏观关系为研究对象，不是单器官显微结构。",
+    "basis": "绪论学科分支，判断错。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:3",
+    "effectiveContentHash": "bd2fe32b7fded11f5e624e70f8a2b3d63f93cf9130cf3fb50a8445f7d2b6be99",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区别前后方向矢状轴和矢状面：轴与人体长轴垂直，但不负责分左右。",
+    "basis": "第六版第5页轴与切面，单选 B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:7",
+    "effectiveContentHash": "ad9328ed613c27cce9e5bdb1a1c9ec4e2aab9aba2366d134f340afe2f6acef2d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分以肢根为参照的近、远侧，以及前臂外侧专称桡侧；一般内外侧不能替代专称。",
+    "basis": "第六版绪论方位参照类别，键 ABE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:4",
+    "effectiveContentHash": "4774c1dec68f6b4e2240ff539866110f5c74f3962fa5491c9d55c33c3e613c4b",
+    "level": 3,
+    "confidence": "high",
+    "reason": "将“与器官自身长轴垂直”规则应用于心，而不把心的坐标轴误当人体长轴。",
+    "basis": "第六版第5页器官切面明文，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:8",
+    "effectiveContentHash": "8ffa04a9dbcd2a0d1ca9c462e9af0acb3bc0d3657357d73bde9827135a67e3b4",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以矢状面的走向、左右分割及与冠状面关系来分别辨析，普通矢状面并非只有一个。",
+    "basis": "第六版第4–5页切面定义，键 ACD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:170",
+    "effectiveContentHash": "bf1864d09b52466137fc124b6ba31bf4ac13030e1a7cec502ce518c6dd777291",
+    "level": 3,
+    "confidence": "high",
+    "reason": "用标准解剖体位把俯卧时朝天花板的局部换回相对膝的后方，而非重力上方。",
+    "basis": "第六版解剖姿势参照和膝的后方地标，键 A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:167",
+    "effectiveContentHash": "5175b74abacdb5c8bb5b2c04e5538e4b27f78b0cf39a5d9924756c0cf8cec7f5",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "区分三轴正交、切面及所含轴和法线；普通偏矢状面不能按正中矢状面描述。",
+    "basis": "第六版第4–5页轴面，键 ABCE。解析的“完全相等”不宜理解成所有器官严格镜像，应按教材对称半体的几何术语。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:171",
+    "effectiveContentHash": "7e99a26c5994f4319586d5c4c82646c2896ed1c148158694ddfcdac384861996",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把面对面站位时检查者左侧换算成患者右侧，再记录患者右下腹。",
+    "basis": "标准方位由主体而定；键 A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:172",
+    "effectiveContentHash": "c1328a17f67509bad9335fb69529d60d122d14babc06b43b682d7d2f5f68ea47",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以内侧参照正中面的规则辨认前臂尺侧和小腿胫侧，排除深、桡、腓。",
+    "basis": "第六版绪论方位术语，键 AB。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:483",
+    "effectiveContentHash": "8973120642adb8b6dc53091075355cfb249fd642dd356c380bf4e1af32621ff9",
+    "level": 3,
+    "confidence": "high",
+    "reason": "根据所给向前/向后髋屈伸及其冠状轴，转换到垂直于轴的矢状运动面。",
+    "basis": "第六版关节运动与轴面关系，键 A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:173",
+    "effectiveContentHash": "fe25d15596dde476f485fb32dd2fe2c31cebf3d7440ea7c14dd50c228930a19b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以腔为参照筛选胃、膀胱、胸腔内，区别尺侧面与眶内侧壁所用正中面参照。",
+    "basis": "第六版绪论内外与内外侧；题面明定以腔为参照，键 ABC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:715",
+    "effectiveContentHash": "8a349556118fc29b92fa624f88d9cab4531dc5cd8f4be5ccade20366bc3fe347",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆解剖学标准姿势规定掌心朝前。",
+    "basis": "第六版绪论标准姿势，标量 A。"
+  }
+]

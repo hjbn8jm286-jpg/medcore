@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>更新日志 — MedCore</title>
+<meta name="description" content="MedCore 更新日志：各平台版本变更记录。">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="stylesheet" href="assets/ds.css">
+</head>
+<body>
+<main id="main">
+  <div class="page-head"><div class="wrap">
+    <div class="eyebrow">Changelog</div>
+    <h1>更新日志</h1>
+    <p class="lead">按平台记录真实发布内容。没有发布的版本不会出现在这里。</p>
+  </div></div>
+
+  <section>
+    <div class="wrap" style="max-width:860px">
+      <h2>Windows</h2>
+      <div style="margin-top:var(--s2)">
+        <details open>
+          <summary>1.0.0 · 首个正式版 · 2026-11-24</summary>
+          <div class="body">
+            <p>Windows 原生客户端首次发布，采用 Avalonia + .NET 自包含发布，无需安装运行时。</p>
+            <ul class="feature-list">
+              <li>题库练习，支持单选、多选、判断、填空、名词解释、简答、论述、配伍共 8 种题型</li>
+              <li>教材阅读工作台，含两本教材原文与章节目录定位</li>
+              <li>教材资源库：按教材与章节两级浏览，可直接进入章节练习</li>
+              <li>知识点关联与教材依据定位</li>
+              <li>错题复习、我的收藏、组卷模考、学习统计</li>
+              <li>智能去重、导入导出、PDF 导出</li>
+              <li>账号登录（邮箱验证码 / 邮箱密码）与云端同步，登录后自动恢复数据</li>
+              <li>AI 辅助学习：问答、出题、解析、组卷建议、章节匹配、审稿、证据核查</li>
+              <li>多窗口独立练习、键盘快捷键、深浅色主题</li>
+            </ul>
+            <p class="muted" style="font-size:13px">已知限制：安装包未做代码签名，首次运行会提示未知发布者。Apple 与 Google 登录在 Windows 版中未提供。</p>
+          </div>
+        </details>
+      </div>
+
+      <h2 style="margin-top:var(--s5)">macOS</h2>
+      <div style="margin-top:var(--s2)">
+        <details open>
+          <summary>1.0.0 · 构建 219 · 2026-11-24</summary>
+          <div class="body">
+            <p>当前正式版。通用版，Apple 芯片与 Intel 使用同一安装包。</p>
+            <ul class="feature-list">
+              <li>新增 Intel 机型支持</li>
+              <li>修复空闲 CPU 占用</li>
+              <li>检索与组卷速度优化</li>
+              <li>新增相似题预检、iPad 分栏与 PDF 导出</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>1.0.0 · 构建 215</summary>
+          <div class="body"><p>正式版 1.0 首个构建。</p></div>
+        </details>
+        <details>
+          <summary>0.2.93 · 构建 110</summary>
+          <div class="body"><p>早期版本：通过 Apple 公证，支持邮箱验证码登录与 Apple 账号登录。</p></div>
+        </details>
+      </div>
+
+      <h2 style="margin-top:var(--s5)">Linux</h2>
+      <div style="margin-top:var(--s2)">
+        <details>
+          <summary>1.0.0 预览版</summary>
+          <div class="body">
+            <p>离线阅读版，内置 2034 道题与两本教材原文。完整功能迁移仍在进行，当前仅覆盖阅读与浏览。</p>
+          </div>
+        </details>
+      </div>
+
+      <h2 style="margin-top:var(--s5)">iPad / iPhone</h2>
+      <p class="muted">尚未发布。移动端适配未开始。</p>
+    </div>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+</body>
+</html>

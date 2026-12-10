@@ -1,0 +1,2 @@
+PASS offline sign-out clears local identity; simulated unavailable network leaves queued revocation in Keychain. A fresh Mac process forwards the original logout to the isolated backend. A further restart has nothing to resend.
+PASS isolated password login, native process exit, second process restoring matching user and token from macOS Keychain, authenticated device registration, logout and rejection of the revoked token. GUI not exercised.

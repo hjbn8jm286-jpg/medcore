@@ -1,0 +1,87 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.StatsView">
+  <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,*" Margin="24">
+    <StackPanel Grid.Row="0" Spacing="6" Margin="0,0,0,16">
+      <TextBlock Text="个人管理" FontSize="24" FontWeight="Bold"/>
+      <TextBlock Text="记录每一次积累，让复习有迹可循。" Foreground="Gray"/>
+    </StackPanel>
+    <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="8" Margin="0,0,0,16">
+      <Button Content="私人题库" Click="OnOpenPrivate"/>
+      <Button Content="我的投稿" Click="OnOpenContribute"/>
+      <Button Content="AI 辅助" Click="OnOpenAi"/>
+      <Button Content="数据管理" Click="OnDataMenu"/>
+    </StackPanel>
+    <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="8" Margin="0,0,0,12">
+      <Button x:Name="PaneRecords" Content="学习记录" Click="OnPaneRecords"/>
+      <Button x:Name="PaneSync" Content="同步冲突" Click="OnPaneSync"/>
+    </StackPanel>
+    <StackPanel Grid.Row="3" Spacing="8" Margin="0,0,0,16">
+      <TextBlock Text="备份范围与隐私说明" FontWeight="SemiBold"/>
+      <TextBlock Text="包含私人知识点（导入与自写）、私人题目、答题与错题、收藏、备注、待同步事件和投稿草稿。备份是明文 SQLite 文件；公共教材另行下载，云同步尚未接入。"
+                 TextWrapping="Wrap" Foreground="Gray"/>
+      <StackPanel Orientation="Horizontal" Spacing="10">
+        <Button Content="完整私人备份…" Click="OnBackup"/>
+        <Button Content="从备份恢复…" Click="OnRestore"/>
+      </StackPanel>
+      <TextBlock x:Name="BackupNote" TextWrapping="Wrap" Foreground="Gray"/>
+    </StackPanel>
+    <StackPanel x:Name="RecordsPane" Grid.Row="4" Spacing="6" Margin="0,0,0,12">
+      <TextBlock Text="学习记录" FontSize="18" FontWeight="SemiBold"/>
+      <TextBlock x:Name="Summary" Foreground="Gray"/>
+      <TextBlock Text="各章节正确率（由低到高，最上面是最薄弱的）" FontWeight="SemiBold" Margin="0,8,0,0"/>
+    </StackPanel>
+    <StackPanel x:Name="SyncPane" Grid.Row="4" Spacing="8" IsVisible="False" Margin="0,0,0,12">
+      <StackPanel Orientation="Horizontal" Spacing="12">
+        <TextBlock Text="同步冲突" FontSize="18" FontWeight="SemiBold" VerticalAlignment="Center"/>
+        <TextBlock x:Name="SyncStatus" Foreground="Gray" VerticalAlignment="Center"/>
+        <Button Content="刷新" Click="OnRefreshSync"/>
+      </StackPanel>
+      <TextBlock x:Name="SyncEmptyTitle" Text="云同步尚未接入" FontWeight="SemiBold"/>
+      <TextBlock x:Name="SyncEmptyBody"
+                 Text="账号与云服务配置完成后，这里会显示私人数据的同步冲突。本机数据仍可正常使用。"
+                 TextWrapping="Wrap" Foreground="Gray"/>
+      <TextBlock x:Name="SyncListEmpty" Text="暂无待处理冲突" Foreground="Gray" IsVisible="False"/>
+      <TextBlock x:Name="SyncCapNote" Text="每次显示前 100 条，处理后刷新可继续查看。" Foreground="Gray" IsVisible="False"/>
+      <TextBlock x:Name="SyncMessage" Foreground="Gray" TextWrapping="Wrap"/>
+    </StackPanel>
+    <ScrollViewer x:Name="RecordsScroll" Grid.Row="5">
+      <ItemsControl x:Name="List">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <Border CornerRadius="6" Padding="12" Margin="0,0,0,8"
+                    Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+              <Grid ColumnDefinitions="*,140">
+                <StackPanel Grid.Column="0" Spacing="4">
+                  <TextBlock Text="{Binding Header}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding Body}" Foreground="Gray"/>
+                </StackPanel>
+                <TextBlock Grid.Column="1" Text="{Binding Right}" HorizontalAlignment="Right"
+                           VerticalAlignment="Center" FontWeight="Bold"/>
+              </Grid>
+            </Border>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </ScrollViewer>
+    <ScrollViewer x:Name="SyncScroll" Grid.Row="5" IsVisible="False">
+      <ItemsControl x:Name="ConflictList">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <Border CornerRadius="6" Padding="12" Margin="0,0,0,8"
+                    Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+              <Grid ColumnDefinitions="*,Auto">
+                <StackPanel Grid.Column="0" Spacing="4">
+                  <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding TimeLine}" Foreground="Gray"/>
+                </StackPanel>
+                <Button Grid.Column="1" Content="比较与处理" Tag="{Binding Id}" Click="OnCompareConflict"
+                        VerticalAlignment="Center" Margin="12,0,0,0"/>
+              </Grid>
+            </Border>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </ScrollViewer>
+  </Grid>
+</UserControl>

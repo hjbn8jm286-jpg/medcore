@@ -1,0 +1,169 @@
+{
+  "updated": "2026-11-24",
+  "platforms": {
+    "macos": {
+      "name_zh": "macOS",
+      "name_en": "macOS",
+      "status": "stable",
+      "arch_zh": "通用版（Apple 芯片 + Intel）",
+      "arch_en": "Universal (Apple Silicon + Intel)",
+      "min_os": "macOS 14.0",
+      "installer": "zip",
+      "signing_zh": "已通过 Apple 公证",
+      "signing_en": "Notarized by Apple",
+      "releases": [
+        {
+          "build": 219,
+          "version": "1.0.0",
+          "date": "2026-11-24",
+          "channel": "stable",
+          "file": "/downloads/MedCore-1.0.0-219.zip",
+          "size": 27453581,
+          "sha256": "305e30cee7dd68fe4670524a446147828531db2229042b24ebd3ced4ca99fa87",
+          "notes_zh": [
+            "当前正式版",
+            "通用版，Apple 芯片与 Intel 同一安装包",
+            "修复空闲 CPU 占用",
+            "检索与组卷速度优化",
+            "新增相似题预检、分栏与 PDF 导出"
+          ],
+          "notes_en": [
+            "Current stable",
+            "Universal build for Apple Silicon and Intel",
+            "Fixed idle CPU usage",
+            "Faster search and paper generation",
+            "Similar-question precheck, split view, PDF export"
+          ]
+        },
+        {
+          "build": 216,
+          "version": "1.0.0",
+          "date": "2026-11-23",
+          "channel": "stable",
+          "file": "/downloads/MedCore-1.0.0-216.zip",
+          "size": 27336609,
+          "sha256": "3bc1badcf1f4ff40234487210b488992109e4c07679d8794fe8a1531d2652167",
+          "notes_zh": [
+            "首个 1.0.0 通用版"
+          ],
+          "notes_en": [
+            "First 1.0.0 universal build"
+          ]
+        },
+        {
+          "build": 215,
+          "version": "1.0.0",
+          "date": "2026-11-23",
+          "channel": "stable",
+          "file": "/downloads/MedCore-1.0.0-215.zip",
+          "size": 24802277,
+          "sha256": "",
+          "notes_zh": [
+            "正式版 1.0 首个构建"
+          ],
+          "notes_en": [
+            "First 1.0 build"
+          ]
+        }
+      ]
+    },
+    "windows": {
+      "name_zh": "Windows",
+      "name_en": "Windows",
+      "status": "stable",
+      "arch_zh": "x64（另有 ARM64 免安装版）",
+      "arch_en": "x64 (ARM64 portable available)",
+      "min_os": "Windows 10 1809",
+      "installer": "zip + setup",
+      "signing_zh": "未做代码签名",
+      "signing_en": "Not code-signed",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.0.0",
+          "date": "2026-11-24",
+          "channel": "stable",
+          "file": "/downloads/MedCore-1.0.0-x64-setup.zip",
+          "size": 80228922,
+          "sha256": "2b0f62055b1fd6d71ad6463bb6053acba51c4a9bd617881d11cb915989a0985e",
+          "notes_zh": [
+            "Windows 原生客户端首个正式版",
+            "Avalonia + .NET 自包含，无需安装运行时",
+            "八种题型、教材阅读、知识点、组卷模考、教材依据、去重、统计",
+            "账号登录与云端同步，登录后自动恢复",
+            "AI 辅助七项能力",
+            "多窗口、快捷键、深浅色主题"
+          ],
+          "notes_en": [
+            "First stable Windows release",
+            "Avalonia + .NET self-contained",
+            "Eight question types, textbook reading, knowledge points, exams, references, dedup, analytics",
+            "Account login and cloud sync with auto-restore",
+            "Seven AI capabilities",
+            "Multi-window, shortcuts, light/dark theme"
+          ],
+          "extras": [
+            {
+              "label_zh": "ARM64 免安装版",
+              "label_en": "ARM64 portable",
+              "file": "/downloads/MedCore-1.0.0-arm64-portable.zip",
+              "size": 45991108,
+              "sha256": "268944802d3a3f58caa35dce7e931fe547b290ce7839d2bc009275bb46ed9ece"
+            },
+            {
+              "label_zh": "x64 免安装版",
+              "label_en": "x64 portable",
+              "file": "/downloads/MedCore-1.0.0-x64-portable.zip",
+              "size": 48280347,
+              "sha256": "157ae07a38cbd0de9900086ffd3601674a04f947075600ed6f747730bd409492"
+            }
+          ]
+        }
+      ]
+    },
+    "linux": {
+      "name_zh": "Linux",
+      "name_en": "Linux",
+      "status": "preview",
+      "arch_zh": "通用压缩包",
+      "arch_en": "Universal archive",
+      "min_os": "主流发行版",
+      "installer": "tar.gz",
+      "signing_zh": "无需签名",
+      "signing_en": "No signing required",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.0.0",
+          "date": "2026-11-24",
+          "channel": "preview",
+          "file": "/downloads/MedCore-Linux.tar.gz",
+          "size": 298993,
+          "sha256": "69310dd8869fde91e1f5eeb49660449bcbd7903f6c5aa00953a9b2e31c40741d",
+          "notes_zh": [
+            "离线阅读版",
+            "内置 2034 道题与两本教材原文",
+            "完整功能迁移进行中，当前仅覆盖阅读与浏览"
+          ],
+          "notes_en": [
+            "Offline reading edition",
+            "Bundled 2034 questions and two textbooks",
+            "Feature migration in progress; reading and browsing only"
+          ]
+        }
+      ]
+    },
+    "ios": {
+      "name_zh": "iPad / iPhone",
+      "name_en": "iPad / iPhone",
+      "status": "planned",
+      "arch_zh": "—",
+      "arch_en": "—",
+      "min_os": "—",
+      "installer": "—",
+      "signing_zh": "—",
+      "signing_en": "—",
+      "releases": []
+    }
+  }
+}

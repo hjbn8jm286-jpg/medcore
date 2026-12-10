@@ -1,0 +1,80 @@
+{
+  "rows": 1000000,
+  "chapter_count": 10,
+  "database_bytes": 543772672,
+  "build_seconds": 11.44,
+  "page_1000_queries": {
+    "p50_ms": 0.025,
+    "p95_ms": 0.029,
+    "max_ms": 0.136
+  },
+  "filter_1000_queries": {
+    "p50_ms": 0.044,
+    "p95_ms": 0.052,
+    "max_ms": 0.154
+  },
+  "search_200_queries": {
+    "p50_ms": 86.225,
+    "p95_ms": 94.869,
+    "max_ms": 100.85
+  },
+  "open_ms": 0.34,
+  "idle_cpu": null,
+  "fts": {
+    "build_ms": 2787.8,
+    "indexed_rows": 1000000,
+    "rare_term": "题目 333333",
+    "instr": {
+      "p50_ms": 83.022,
+      "p95_ms": 84.939,
+      "max_ms": 84.939
+    },
+    "trigram": {
+      "p50_ms": 0.334,
+      "p95_ms": 0.55,
+      "max_ms": 0.55
+    },
+    "speedup_p95": 154.4,
+    "database_bytes_with_index": 543772672,
+    "index_overhead_bytes": 199757824
+  },
+  "gates": {
+    "page_p95_ms": 2.0,
+    "filter_p95_ms": 5.0,
+    "search_p95_ms": 400.0,
+    "open_ms": 1500.0
+  },
+  "gate_results": {
+    "page_p95_ms": 0.029,
+    "filter_p95_ms": 0.052,
+    "search_p95_ms": 94.869,
+    "open_ms": 0.34
+  },
+  "gate_passed": true,
+  "gate_failures": [],
+  "page_plan": [
+    [
+      4,
+      0,
+      196,
+      "SEARCH questions USING INTEGER PRIMARY KEY (rowid>?)"
+    ]
+  ],
+  "filter_plan": [
+    [
+      5,
+      0,
+      49,
+      "SEARCH questions USING INDEX scope_page (chapter=? AND kind=? AND difficulty=? AND id>?)"
+    ]
+  ],
+  "search_plan": [
+    [
+      4,
+      0,
+      216,
+      "SCAN questions"
+    ]
+  ],
+  "limits": "Warm local SQLite baseline only; excludes UI, package validation, network, full-text search and paper generation."
+}

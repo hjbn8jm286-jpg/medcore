@@ -1,0 +1,16 @@
+{
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "chapterTitle": "第一节 运动系统",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "contentVersion": 5,
+  "questionCount": 226,
+  "chapterID": "E1CB0001-0000-4000-8000-000000000003",
+  "sha256": "6063e672f183728c7b8112d361dfc7b24d81b935005be514757cfa4c02d175b6",
+  "medicallyReviewed": true,
+  "packageID": "E1CB0001-0000-4000-8000-000000000001",
+  "knowledgeCount": 26,
+  "developmentOnly": false,
+  "originDevelopmentOnly": true,
+  "catalogEditionID": "9787524700302"
+}

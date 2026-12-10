@@ -1,0 +1,10 @@
+# MedCore for Windows: Microsoft Store reviewer notes (draft)
+
+MedCore is a Windows desktop study application for textbooks and practice questions. The package runs the existing self-contained desktop executable under the current Windows user. No administrator elevation or Windows security policy changes are required by the application.
+
+- **runFullTrust:** Needed to launch the Win32/.NET desktop process and its normal desktop UI, application-scoped SQLite database/accessories and file picker. It does not mean administrator permissions. The app reads only the document selected for open/import and writes its own data or files users explicitly choose.
+- **internetClient:** Used for account verification and sign-in, cloud learning sync when used, and optional DeepSeek study requests. The optional AI feature requires the user's own provider key; it is not required to test the textbook reader or SQLite storage. Apple authentication uses the system browser when available.
+- Local PDF preview and page-marked TXT reading are distinct. PDF uses physical page numbering; TXT can retain printed page labels. Do not use private or copyrighted test material in screenshots. Use a synthetic textbook and synthetic learning data.
+- Review access, if required: publisher to supply an approved test account through Partner Center, not in the package or public listing. Record the retained signed bank counts, first launch, native file picker, restart persistence, backup/restore, live Apple round-trip and device sync after the signed private preview is installable. Do not label the existing unsigned QA archive as a signed build.
+
+Confirm actual network routes and Store identity before submission. Published listing policy: [MedCore Privacy Policy](https://getmedcore.com/en/trust/privacy.html). Public publisher display name: MedCore. This is not the Partner Center Package/Identity/Publisher value. See [Microsoft Store readiness checklist](https://learn.microsoft.com/en-us/windows/apps/publish/store-readiness-checklist).

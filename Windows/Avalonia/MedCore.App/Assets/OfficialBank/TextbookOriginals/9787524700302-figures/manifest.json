@@ -1,0 +1,2064 @@
+{
+  "editionID": "9787524700302",
+  "textSHA256": "43986f773e936f96e1f66b93b7ddef68345c6b8ac585207342e99bed07bd255c",
+  "figures": [
+    {
+      "page": 4,
+      "caption": "图0-1　人体切面术语",
+      "file": "figures/0-1.png",
+      "sha256": "f30d4c7a929b9d91d92448b84e35ed1884ee956281ce02873d48bd37be9b2fdd"
+    },
+    {
+      "page": 7,
+      "caption": "图1-1　人体骨骼",
+      "file": "figures/1-1.png",
+      "sha256": "442383bba883fe127439be60d8d477a241ae4633b8b112c57eeed8bc1e84bdcd"
+    },
+    {
+      "page": 7,
+      "caption": "图1-2　骨的形态",
+      "file": "figures/1-2.png",
+      "sha256": "09025cf2b5aa89d535b233fa6d7ffc814cd0283e13ff644378c599fa256ee145"
+    },
+    {
+      "page": 8,
+      "caption": "图1-3　长骨的构造",
+      "file": "figures/1-3.png",
+      "sha256": "ec270cb2aab3ff6687c29b2800526804dcca43a5a3513e2a96391f3d597763e4"
+    },
+    {
+      "page": 9,
+      "caption": "图1-4　胸椎",
+      "file": "figures/1-4.png",
+      "sha256": "9c7abd68b68a22b272deafb24d7602aa11b71db2686fa8750b5f5a0d6bfcc257"
+    },
+    {
+      "page": 10,
+      "caption": "图1-5　颈椎（上面）",
+      "file": "figures/1-5.png",
+      "sha256": "ea68c17de6e233a4361212c342d7a14fe44468cfa96adf365609805cdde7004f"
+    },
+    {
+      "page": 10,
+      "caption": "图1-6　寰椎",
+      "file": "figures/1-6.png",
+      "sha256": "322cd9369eba43df1a1491ef671e2ab9bacb5dd60d47b60aa7dab30e3c450837"
+    },
+    {
+      "page": 10,
+      "caption": "图1-7　枢椎（上面）",
+      "file": "figures/1-7.png",
+      "sha256": "c6ff76a4ef3331a96356d5ae49a8f21aac54f008aeafcfad38c76bd5bc3b75a6"
+    },
+    {
+      "page": 10,
+      "caption": "图1-8　隆椎（上面）",
+      "file": "figures/1-8.png",
+      "sha256": "855cd40e587496ba747af7196628cb45e0d58e9dfa723019583de637596c58a8"
+    },
+    {
+      "page": 11,
+      "caption": "图1-9　腰椎",
+      "file": "figures/1-9.png",
+      "sha256": "1ed4cd47c1778185b2bfa2eff1429f2c76da4e2599f01f709aabe0f57d0154fa"
+    },
+    {
+      "page": 11,
+      "caption": "图1-10　骶骨和尾骨",
+      "file": "figures/1-10.png",
+      "sha256": "2895ca14c5b3a5a9cc4a8d5818001fe4ed557e6c7213354ff13c46ca33b4a729"
+    },
+    {
+      "page": 12,
+      "caption": "图1-11　胸骨（前面）",
+      "file": "figures/1-11.png",
+      "sha256": "3557da0be7ddf9e890de4997dc8ecc524ad5681c766b0e1b755db9a4bb432059"
+    },
+    {
+      "page": 12,
+      "caption": "图1-12　肋骨",
+      "file": "figures/1-12.png",
+      "sha256": "74281f76f1cc10313a3b1fed606d71a0650f405ee293408227162e20ef27c0c2"
+    },
+    {
+      "page": 13,
+      "caption": "图1-13　锁骨",
+      "file": "figures/1-13.png",
+      "sha256": "84dc27e642ac3cbc4715ac84d19237c36fe414b94feca0b8265ee6148677534a"
+    },
+    {
+      "page": 13,
+      "caption": "图1-14　肩胛骨",
+      "file": "figures/1-14.png",
+      "sha256": "7be43063959b648617592a2738cf2dc2756aba123e3c29d273d9b86452aa0d1d"
+    },
+    {
+      "page": 13,
+      "caption": "图1-15　肱骨",
+      "file": "figures/1-15.png",
+      "sha256": "12bd3e5bcbbc6b3a1e7377162821f5d35a74a56566f3f0d0b1fd39da0433f794"
+    },
+    {
+      "page": 14,
+      "caption": "图1-16　桡骨和尺骨",
+      "file": "figures/1-16.png",
+      "sha256": "1ecdf8815a1af6ea6db1aee7f9a0878665cc0e56d2edccf4aa2c1672622896ff"
+    },
+    {
+      "page": 14,
+      "caption": "图1-17　手骨",
+      "file": "figures/1-17.png",
+      "sha256": "68210759c9b7104fa66c7ec870fb28fac7f7bcb99c1a4bca9cbd9fe22d5b933a"
+    },
+    {
+      "page": 15,
+      "caption": "图1-18　髋骨",
+      "file": "figures/1-18.png",
+      "sha256": "a44ca8a85329d5e8281b241e04d6a6d80abe254553fe727242ceb43573092ae0"
+    },
+    {
+      "page": 15,
+      "caption": "图1-19　5岁幼儿的髋骨（外面）",
+      "file": "figures/1-19.png",
+      "sha256": "203af328c2f1b7276eb352b2efca739fa6505bffbc25ceb7ebc9ec4b9541c1c8"
+    },
+    {
+      "page": 16,
+      "caption": "图1-20　股骨",
+      "file": "figures/1-20.png",
+      "sha256": "4d0fa2fe83dadafbe1feb965f6a1604cfbdcf355b01ce6b5db5aa800494f5b33"
+    },
+    {
+      "page": 16,
+      "caption": "图1-21　髌骨",
+      "file": "figures/1-21.png",
+      "sha256": "ac1a2d93851aea3cf05e0e50a740fe1de064acb4bdbabaddd57440b1fbbe7232"
+    },
+    {
+      "page": 17,
+      "caption": "图1-22　胫骨和腓骨",
+      "file": "figures/1-22.png",
+      "sha256": "3238bb273b208d3857bbf9cf71b16554ac80a4f6f0263e53d66cdd4208d2d79d"
+    },
+    {
+      "page": 17,
+      "caption": "图1-23　足骨",
+      "file": "figures/1-23.png",
+      "sha256": "d5a0da5c21b64ca4e6f2d489c182a40126503120b0270ba2182eacc4ab5c133b"
+    },
+    {
+      "page": 18,
+      "caption": "图1-24　颅的前面观",
+      "file": "figures/1-24.png",
+      "sha256": "54d2d9d9af770cc0759ce91d5fe469d4adbe1020fa35f19a769f06531786e4df"
+    },
+    {
+      "page": 19,
+      "caption": "图1-25　颅的侧面观",
+      "file": "figures/1-25.png",
+      "sha256": "e4db152fa9e4eda5fd79bfe66af0a666e16371c007e717a6d8871f145bfeca43"
+    },
+    {
+      "page": 20,
+      "caption": "图1-26　下颌骨",
+      "file": "figures/1-26.png",
+      "sha256": "0ae7318f84978af3f00f1508227c5a54c25996667c7279b8ea7e6fff18ed4039"
+    },
+    {
+      "page": 20,
+      "caption": "图1-27　舌骨",
+      "file": "figures/1-27.png",
+      "sha256": "1d06ad144c6716c99826fa526f43426524a180661f1b88f3104792e8da9ae9d7"
+    },
+    {
+      "page": 21,
+      "caption": "图1-28　颅底内面",
+      "file": "figures/1-28.png",
+      "sha256": "d86ab36c248dac9e5497ff32bcef6a5b09b22204defe9e00a6dd63f47093c7a4"
+    },
+    {
+      "page": 22,
+      "caption": "图1-29　颅底外面",
+      "file": "figures/1-29.png",
+      "sha256": "2b4fdc23501d24dfbc0ba7f96d0bfcbaca388b2f868599f87e7860aa5a4bb7ba"
+    },
+    {
+      "page": 23,
+      "caption": "图1-30　鼻腔内侧壁（骨性鼻中隔）",
+      "file": "figures/1-30.png",
+      "sha256": "b4c9ad3e883cf8dc8810a35858b82a19f8563d89a2b646476dfe111498c402e3"
+    },
+    {
+      "page": 23,
+      "caption": "图1-31　鼻腔外侧壁",
+      "file": "figures/1-31.png",
+      "sha256": "60d66614943e3cf7dd804bfdd3e4ed0fee84e55208c68384ce05fb677d15e96a"
+    },
+    {
+      "page": 23,
+      "caption": "图1-32　颅的冠状切面（通过第3磨牙）",
+      "file": "figures/1-32.png",
+      "sha256": "a853a40c6b584742441ba68e4347c5d39dbb5d56d0b4acf55244faecb6641a1d"
+    },
+    {
+      "page": 23,
+      "caption": "图1-33　新生儿颅（示囟）",
+      "file": "figures/1-33.png",
+      "sha256": "8f3b8310f2aecbc09be2910e305ac9565e3f4be226f431752bb1b836274919ac"
+    },
+    {
+      "page": 24,
+      "caption": "图1-34　骨连结的分类和构造",
+      "file": "figures/1-34.png",
+      "sha256": "e3e01027446f9106b1af3ff6dc6024d93a43b6d978b126ba5633ff35d587fdf6"
+    },
+    {
+      "page": 25,
+      "caption": "图1-35　椎间盘和关节突关节",
+      "file": "figures/1-35.png",
+      "sha256": "9a42c305d13e2fa1f55964ff46c001c5c39338759fcc227f271bf2b5893e401b"
+    },
+    {
+      "page": 26,
+      "caption": "图1-36　脊柱的韧带",
+      "file": "figures/1-36.png",
+      "sha256": "88eec21a778d0fa896408222ed6abee8cd59085eae9d15828b175802c5f71c3c"
+    },
+    {
+      "page": 26,
+      "caption": "图1-37　项韧带",
+      "file": "figures/1-37.png",
+      "sha256": "9c1fd3ae7af1b3ef56964aac7acba9ce14cec6f551484c0cf4c5d30ca16683be"
+    },
+    {
+      "page": 27,
+      "caption": "图1-38　寰枢关节和寰枕关节",
+      "file": "figures/1-38.png",
+      "sha256": "73f57070caddc3edada9a093e96c916104db9d2b8df418458e3ecb6a847267db"
+    },
+    {
+      "page": 27,
+      "caption": "图1-39　脊柱",
+      "file": "figures/1-39.png",
+      "sha256": "761544739c3c2cb2f1f16902f02d736cd77875dfff29d9631b1a40a04649dfdf"
+    },
+    {
+      "page": 28,
+      "caption": "图1-40　肋头关节和肋横突关节",
+      "file": "figures/1-40.png",
+      "sha256": "515a124c9414b6c577347a15c21184b2a4b93fdc43c827b8b143b900a556b255"
+    },
+    {
+      "page": 28,
+      "caption": "图1-41　胸肋关节和胸锁关节",
+      "file": "figures/1-41.png",
+      "sha256": "399ec2b8d6b4991a05214d58316a85fe8e479f9ded750cbdb2bff8d3615b6fea"
+    },
+    {
+      "page": 29,
+      "caption": "图1-42　胸廓",
+      "file": "figures/1-42.png",
+      "sha256": "6cb9c7f5fc776858562c1f63d01b50f41debc7ba5ba44f6a48e582ef6965d341"
+    },
+    {
+      "page": 30,
+      "caption": "图1-43　肩关节",
+      "file": "figures/1-43.png",
+      "sha256": "30c1f4a59c917be5af409dbcecb25e423fd837e12a8034fa5187b8642a223c5e"
+    },
+    {
+      "page": 30,
+      "caption": "图1-44　肘关节",
+      "file": "figures/1-44.png",
+      "sha256": "4b984e9987c6f90600242e6824ed7eed19d5b877f5a67540074974c54eab184c"
+    },
+    {
+      "page": 31,
+      "caption": "图1-45　前臂骨间的连结",
+      "file": "figures/1-45.png",
+      "sha256": "df4146a36b4f7142ff0bc519ae447e7809600d55fcff308b16a8ec4e03502d69"
+    },
+    {
+      "page": 31,
+      "caption": "图1-46　手关节（冠状切面）",
+      "file": "figures/1-46.png",
+      "sha256": "45b586574f9f8220e3698ff00815af0dd6eb102f4b65092379ad0cdaebc130a3"
+    },
+    {
+      "page": 32,
+      "caption": "图1-47　骨盆的韧带",
+      "file": "figures/1-47.png",
+      "sha256": "c9d5822fed22ff0f6d4a99a58e240b4c56e413553fa6e4e8bf48cdd7781d109e"
+    },
+    {
+      "page": 33,
+      "caption": "图1-48　耻骨联合（冠状切面）",
+      "file": "figures/1-48.png",
+      "sha256": "2bd4a58f0794d61b6ad025ac0c2513073b92b49775eba311141005ca4b16dd79"
+    },
+    {
+      "page": 33,
+      "caption": "图1-49　骨盆",
+      "file": "figures/1-49.png",
+      "sha256": "d94925c2721ed062ac9c38586680e0435add39e95ba5462ce1db1b9a4dc08d62"
+    },
+    {
+      "page": 34,
+      "caption": "图1-50　髋关节",
+      "file": "figures/1-50.png",
+      "sha256": "a8053d76e5598abb3e637832dd319ce5700490af5d0789e65f54129699b6f61e"
+    },
+    {
+      "page": 34,
+      "caption": "图1-51　髋关节（冠状切面）",
+      "file": "figures/1-51.png",
+      "sha256": "c63ef9d0a27c98570115789647024016eaa4617a0b9540c4c559020b3c48a865"
+    },
+    {
+      "page": 35,
+      "caption": "图1-52　膝关节",
+      "file": "figures/1-52.png",
+      "sha256": "d8b574f22fb987fcb127b4dfe792f3a69b2534269724c361bedbdeb6f62b456a"
+    },
+    {
+      "page": 35,
+      "caption": "图1-53　膝关节半月板（上面）",
+      "file": "figures/1-53.png",
+      "sha256": "163acc90cfb8444bf9aaa737b9005ee595761e33c9d2a0cfe3797b731bd3f5fb"
+    },
+    {
+      "page": 35,
+      "caption": "图1-54　膝关节滑膜囊",
+      "file": "figures/1-54.png",
+      "sha256": "39141b849f888371c544e4ab3d6a0cf467ad0facbb5ac118bf4e773c4fafd34c"
+    },
+    {
+      "page": 36,
+      "caption": "图1-55　距小腿关节及其韧带",
+      "file": "figures/1-55.png",
+      "sha256": "4845a62139dc434f20e3301f0b9442fc96ae57523781204bdad7118f7a3d67cb"
+    },
+    {
+      "page": 36,
+      "caption": "图1-56　足关节水平切面",
+      "file": "figures/1-56.png",
+      "sha256": "2b78a29c62fac31361ee69009f84bfd609b9c54020b0a1ad564a508a8eedfa1b"
+    },
+    {
+      "page": 37,
+      "caption": "图1-57　足弓",
+      "file": "figures/1-57.png",
+      "sha256": "877fb24223da9940d778ab215da49c7df27b916a97efb5b481ead3c6945ffccc"
+    },
+    {
+      "page": 37,
+      "caption": "图1-58　颞下颌关节",
+      "file": "figures/1-58.png",
+      "sha256": "bf50678431f79a7d8b82d557adf4977eae8c6b5b0a33d572718c31bdbab5c61b"
+    },
+    {
+      "page": 38,
+      "caption": "图1-59　肌的形态",
+      "file": "figures/1-59.png",
+      "sha256": "d55db1857e53ed8fa538f625e302ce04ab82d8dc1650cacc1579f0f7a00eb550"
+    },
+    {
+      "page": 39,
+      "caption": "图1-60　肌的起止点",
+      "file": "figures/1-60.png",
+      "sha256": "34b4969724136cd9f91488657c02f0ce1ff70df7263f5aba1ad2f8aed611dbbd"
+    },
+    {
+      "page": 39,
+      "caption": "图1-61　小腿中部横切面（示筋膜）",
+      "file": "figures/1-61.png",
+      "sha256": "a4bbea4e334399381893ef5669e4b69a39463bcc72313d55e807ff251eef62c8"
+    },
+    {
+      "page": 40,
+      "caption": "图1-62　腱鞘示意图",
+      "file": "figures/1-62.png",
+      "sha256": "81fcc747522acfcebee9b854f171df1cfad4cb002add6db49ec440e978eadad1"
+    },
+    {
+      "page": 41,
+      "caption": "图1-63　背肌（右侧斜方肌、背阔肌已切除）",
+      "file": "figures/1-63.png",
+      "sha256": "624667ce9195a7a9f9dc7c1e81822add639bf787e4f39a29e7f24090de8f0504"
+    },
+    {
+      "page": 42,
+      "caption": "图1-64　胸腰筋膜（水平切面）",
+      "file": "figures/1-64.png",
+      "sha256": "bf81bf9876136055b482abbe12eee5c87dd76ed820885faabc0f624695659dd9"
+    },
+    {
+      "page": 42,
+      "caption": "图1-65　胸肌",
+      "file": "figures/1-65.png",
+      "sha256": "637888655601be3bc14675690f082fcfc30fc8c317bf00cd8fd7258e0157985b"
+    },
+    {
+      "page": 42,
+      "caption": "图1-66　前锯肌和肋间肌",
+      "file": "figures/1-66.png",
+      "sha256": "027d95586c336493f6f1ca74c9aa0a846656121de179fe80501fba515bd1614b"
+    },
+    {
+      "page": 43,
+      "caption": "图1-67　膈肌和腹后壁肌",
+      "file": "figures/1-67.png",
+      "sha256": "0786ff6599b690b1207a4e01600a566cd52e936590d9dce48d21d434a8021f0f"
+    },
+    {
+      "page": 44,
+      "caption": "图1-68　腹前外侧壁肌",
+      "file": "figures/1-68.png",
+      "sha256": "4729ea7e847e168abf7a6b0b9a7f88cbc325fec9398835f4f96b9509901bc7c2"
+    },
+    {
+      "page": 44,
+      "caption": "图1-69　腹前外侧壁的下部",
+      "file": "figures/1-69.png",
+      "sha256": "623588e1d5b4f6b9bd82c82f66c9638fdf3b1a6b77320518561b4b3e9f64161c"
+    },
+    {
+      "page": 45,
+      "caption": "图1-70　腹壁两个水平切面（示腹直肌鞘）",
+      "file": "figures/1-70.png",
+      "sha256": "acbf11d01f0cc3ee6ada14451428ec473beee717cf6d170ce8e9303c9a2f255c"
+    },
+    {
+      "page": 46,
+      "caption": "图1-71　肩肌（后面）",
+      "file": "figures/1-71.png",
+      "sha256": "68ef58c4f6a92667f9aee45b29fb90c528fdad0cabe331ca64d1f3f71430aec5"
+    },
+    {
+      "page": 47,
+      "caption": "图1-72　上肢浅层肌",
+      "file": "figures/1-72.png",
+      "sha256": "5f6622da99b6ce3b359484a7535f77422b91a94518baf849ec867d70ec2c1bf1"
+    },
+    {
+      "page": 47,
+      "caption": "图1-73　喙肱肌和肱肌",
+      "file": "figures/1-73.png",
+      "sha256": "053124f70f1349686ed3f522b376c03a0933bdbab778724f5d98e0da5c9858b9"
+    },
+    {
+      "page": 48,
+      "caption": "图1-74　前臂前群深层肌",
+      "file": "figures/1-74.png",
+      "sha256": "aa737cfa74c42331d9d0fdef7df868dafd6e3ad7bbedb2b328d7f553ec10e755"
+    },
+    {
+      "page": 48,
+      "caption": "图1-75　前臂后群深层肌",
+      "file": "figures/1-75.png",
+      "sha256": "1bf8efc3a0efe3294c4fd5395ae3e387151091d6d070cf5eb67da40a0931af65"
+    },
+    {
+      "page": 50,
+      "caption": "图1-76　手肌前面",
+      "file": "figures/1-76.png",
+      "sha256": "57895081a014e56ef33fb6de95ab14d70291827be6991b7012d882f623b4ede9"
+    },
+    {
+      "page": 50,
+      "caption": "图1-77　骨间肌",
+      "file": "figures/1-77.png",
+      "sha256": "ff6d4c16c9b166b503bd9873bbaef4eb6082c44dc395abf3a142d8f5ed97c112"
+    },
+    {
+      "page": 51,
+      "caption": "图1-78　髋肌、大腿肌前群和内侧群（浅层）",
+      "file": "figures/1-78.png",
+      "sha256": "cc57b4ae049f1ee6867ea281dcb997fd0a9d56edcb44af471679661346911598"
+    },
+    {
+      "page": 51,
+      "caption": "图1-79　髋肌和大腿肌后群（浅层）",
+      "file": "figures/1-79.png",
+      "sha256": "bbc704d4d4b3edf3038ee5059c7265571b7fc6ad904e4570817af561e6542c58"
+    },
+    {
+      "page": 52,
+      "caption": "图1-80　髋肌和大腿肌后群（深层）",
+      "file": "figures/1-80.png",
+      "sha256": "b679ca93aca2db9a62983ae0ad3654012a46ae2022661426b8d5fbeed4095580"
+    },
+    {
+      "page": 52,
+      "caption": "图1-81　大腿肌内侧群（深层）",
+      "file": "figures/1-81.png",
+      "sha256": "bbbf3600bcec2f7c02d2656b180fc7d5237a60d4ce04c00724d8cfbbebc4df6f"
+    },
+    {
+      "page": 53,
+      "caption": "图1-82　小腿肌",
+      "file": "figures/1-82.png",
+      "sha256": "c04b89e9c0082a3b5ba68bc580040ece8506ae81f3472d0d44b0e372833dd547"
+    },
+    {
+      "page": 54,
+      "caption": "图1-83　小腿肌后群",
+      "file": "figures/1-83.png",
+      "sha256": "30e3949787ec9e5f84de2424d9ac8c9885f486b941417b2d7e3c7d312e0ed54e"
+    },
+    {
+      "page": 55,
+      "caption": "图1-84　足底肌",
+      "file": "figures/1-84.png",
+      "sha256": "3dd0ff069d0feee9b343c87d70884544593aaba00e50de4f17d58f6cce50ed98"
+    },
+    {
+      "page": 55,
+      "caption": "图1-85　足底肌（深层）",
+      "file": "figures/1-85.png",
+      "sha256": "6ebd92efff9622de73d4900884fad35c4bc46679e4bc045180b4bd28ceac98a8"
+    },
+    {
+      "page": 56,
+      "caption": "图1-86　头肌（前面）",
+      "file": "figures/1-86.png",
+      "sha256": "737a0a9873d6bdd074d9c421a957a20e6c12a8d30b6163d1442f7f1493341a16"
+    },
+    {
+      "page": 57,
+      "caption": "图1-87　头肌（右侧面）",
+      "file": "figures/1-87.png",
+      "sha256": "622a849fb10ac81911cf9ea634dcdc6b7bf66e06bd6a020f93b27a2a744a2bdd"
+    },
+    {
+      "page": 58,
+      "caption": "图1-88　颈肌（右侧面）",
+      "file": "figures/1-88.png",
+      "sha256": "df15611b6794ec05fef6294ecb0915ec03ca65e7e6286d04bea815ad326de7b6"
+    },
+    {
+      "page": 58,
+      "caption": "图1-89　颈肌（前面）",
+      "file": "figures/1-89.png",
+      "sha256": "4e85259aa7ab77056ff273fd59634a7389e00a9dd988af8deca5ec9281e66d0b"
+    },
+    {
+      "page": 69,
+      "caption": "图2-1　消化系统模式图",
+      "file": "figures/2-1.png",
+      "sha256": "b4a99fbcda5cec5712b6d427f35ae0740df4e4ce5e217bd93dd80350cec43fef"
+    },
+    {
+      "page": 70,
+      "caption": "图2-2　消化管的一般结构模式图（小肠壁横切面）",
+      "file": "figures/2-2.png",
+      "sha256": "24cc63121005083d64eee05895b868a1d7ffc376c6809fcf5cbbb342445bdaa9"
+    },
+    {
+      "page": 71,
+      "caption": "图2-3　胸部标志线和腹部分区",
+      "file": "figures/2-3.png",
+      "sha256": "eaaf59da570e5926a40f5e41514aae5cf3926b1ce2399fed01b0fd361638485b"
+    },
+    {
+      "page": 72,
+      "caption": "图2-4　口腔",
+      "file": "figures/2-4.png",
+      "sha256": "6d1cf1b27ddecf245f7b7b6f2dcc9cc6e87006a2499f6aed6a5a759e667ff63d"
+    },
+    {
+      "page": 72,
+      "caption": "图2-5　下颌切牙矢状面",
+      "file": "figures/2-5.png",
+      "sha256": "cd88d3d6d26db2b72bc3d74dcae125faa3257dbcc4679d9da070b013a6ea33d0"
+    },
+    {
+      "page": 73,
+      "caption": "图2-6　牙的名称和符号",
+      "file": "figures/2-6.png",
+      "sha256": "1ee43005d3e5533f6252cfa9b91c8b8c03d865af18cd966eebfef694386339a0"
+    },
+    {
+      "page": 74,
+      "caption": "图2-7　舌的下面",
+      "file": "figures/2-7.png",
+      "sha256": "5c1de05757b3bae9a8d23552045fbace08c9bb20ea3d7f652290a86c974f885a"
+    },
+    {
+      "page": 74,
+      "caption": "图2-8　大唾液腺",
+      "file": "figures/2-8.png",
+      "sha256": "4a5829de900fbce4e65335031f5ed1a1a1cd4ece98db789d7d45a632d719a502"
+    },
+    {
+      "page": 75,
+      "caption": "图2-9　头部正中矢状切面",
+      "file": "figures/2-9.png",
+      "sha256": "c5f1194807ebb213f33b85977ffdd32e09044d38620a23045d61a9e5dd05df1f"
+    },
+    {
+      "page": 76,
+      "caption": "图2-10　食管的位置及狭窄",
+      "file": "figures/2-10.png",
+      "sha256": "e7b2390c9387934d10c5936cf578b6327870d0005cdc5c6c0d536c907813e346"
+    },
+    {
+      "page": 77,
+      "caption": "图2-11　胃的形态、分部和黏膜",
+      "file": "figures/2-11.png",
+      "sha256": "00b7222a62511254cbc7d5679108c6a09bf4bfeb3f60b569793d8b34a1c5d16f"
+    },
+    {
+      "page": 77,
+      "caption": "图2-12　胃的肌层",
+      "file": "figures/2-12.png",
+      "sha256": "f35178c8ea2678a7b5a81eb4b16a6ef7f614e17628ae10c99b1d8539246a7d5f"
+    },
+    {
+      "page": 78,
+      "caption": "图2-13　十二指肠和胰",
+      "file": "figures/2-13.png",
+      "sha256": "cdda95b55e81ebb21907fffefbdad2a4138e03c00a82afdb21050bdb70137952"
+    },
+    {
+      "page": 79,
+      "caption": "图2-14　空肠与回肠",
+      "file": "figures/2-14.png",
+      "sha256": "00ef4518b7922137a8e61c59b9a30f8bd30657d284d2d74bd39e1bd1f9b7ebe3"
+    },
+    {
+      "page": 79,
+      "caption": "图2-15　结肠的特征性结构（横结肠）",
+      "file": "figures/2-15.png",
+      "sha256": "bfe38283665972c83435a9799b74a5461ee349d715894ab3e18c70486f724d57"
+    },
+    {
+      "page": 80,
+      "caption": "图2-16　盲肠和阑尾",
+      "file": "figures/2-16.png",
+      "sha256": "34c5399161f069ae8dfa72a9e81be006a8bd9b1d7dedac364ab45278209254cf"
+    },
+    {
+      "page": 80,
+      "caption": "图2-17　阑尾根部及肝的体表投影",
+      "file": "figures/2-17.png",
+      "sha256": "f89c029527c8e370f4de21b761ac8433d74cdcbfeeacc5ff6a15989e3bf5d741"
+    },
+    {
+      "page": 81,
+      "caption": "图2-18　直肠的位置和弯曲",
+      "file": "figures/2-18.png",
+      "sha256": "20287125358e820b4502cde31125c14909dc1b51fc7d052bb4af846d1faea9fd"
+    },
+    {
+      "page": 81,
+      "caption": "图2-19　直肠和肛管的结构",
+      "file": "figures/2-19.png",
+      "sha256": "4d097c352ae177801ae5e0aa80cc5beb0af218323bd21d31e7839210589549ee"
+    },
+    {
+      "page": 82,
+      "caption": "图2-20　肝的上面",
+      "file": "figures/2-20.png",
+      "sha256": "ef2a9c753e4bd66c59465417b8ca791c3cda617a3e9b4992abc2988856dc1f87"
+    },
+    {
+      "page": 82,
+      "caption": "图2-21　肝的下面",
+      "file": "figures/2-21.png",
+      "sha256": "5db1612c4ebba0114a25b6add98c38a628ac95b5a3583942719cff980b4f9ded"
+    },
+    {
+      "page": 83,
+      "caption": "图2-22　胆囊",
+      "file": "figures/2-22.png",
+      "sha256": "38ba775deda2008922a13ec07de87e595c52b4e4b809fce4c78b3c483cb08276"
+    },
+    {
+      "page": 83,
+      "caption": "图2-23　输胆管道模式图",
+      "file": "figures/2-23.png",
+      "sha256": "09db2f64c7ae40a4be263fa42c440946d650370e1e70ab040147c33baaaa6a4d"
+    },
+    {
+      "page": 85,
+      "caption": "图2-24　腹膜（正中矢状切面，女性）",
+      "file": "figures/2-24.png",
+      "sha256": "d62aa0b266f83360cabbe851e014e45935594b02b6c2799c2633abb09123d040"
+    },
+    {
+      "page": 85,
+      "caption": "图2-25　腹膜（通过网膜孔的水平切面）",
+      "file": "figures/2-25.png",
+      "sha256": "8e038f6b708752ebae444e2926dfb3dcba8efe51a77d4e6c8b6bb2feda30f1b9"
+    },
+    {
+      "page": 86,
+      "caption": "图2-26　网膜",
+      "file": "figures/2-26.png",
+      "sha256": "032435d950586a58eb3d3e5db8138eb9037c5a96ed7c3329e2a75a2d7b599f81"
+    },
+    {
+      "page": 88,
+      "caption": "图3-1　呼吸系统模式图",
+      "file": "figures/3-1.png",
+      "sha256": "3584a06fb4a09d079625f6ac4c61fc68f4ce2ea5b92c46692431be11de9113e3"
+    },
+    {
+      "page": 89,
+      "caption": "图3-2　鼻腔外侧壁（右侧）",
+      "file": "figures/3-2.png",
+      "sha256": "350cdcc65a7188087dc470d9ce32e9bd6ccdc85af867031231edb4c895e5bbec"
+    },
+    {
+      "page": 89,
+      "caption": "图3-3　鼻中隔",
+      "file": "figures/3-3.png",
+      "sha256": "76e6d114fe362c648280c2cfb8d21e8b903132457bc8d3fb3699a0f7307da053"
+    },
+    {
+      "page": 90,
+      "caption": "图3-4　喉软骨及其连结",
+      "file": "figures/3-4.png",
+      "sha256": "dd59e3d10f3f4ac0f1b64c68ac55007debe0048daa7d998538708e7d183ceb7f"
+    },
+    {
+      "page": 91,
+      "caption": "图3-5　弹性圆锥",
+      "file": "figures/3-5.png",
+      "sha256": "362931a0ce776ad2d3429aa3dc1234bc76edb706711e033054ffbc38cbead63f"
+    },
+    {
+      "page": 91,
+      "caption": "图3-6　喉肌（前面）",
+      "file": "figures/3-6.png",
+      "sha256": "d97e11a0448eaf829990a93225e3e0e47ba001e42819f7d601b5607d6fe9dff1"
+    },
+    {
+      "page": 92,
+      "caption": "图3-7　喉肌（后面）",
+      "file": "figures/3-7.png",
+      "sha256": "914fd6e74f809ddc754f68564ba53911cba88314c97bc506dc5e4e01a5eb5d41"
+    },
+    {
+      "page": 92,
+      "caption": "图3-8　喉肌（右侧面，右侧甲状软骨板已切去）",
+      "file": "figures/3-8.png",
+      "sha256": "7e34ab4bd6cf0b600ee314814ee0abce515a1f2e03f34819a8650df6f269683a"
+    },
+    {
+      "page": 93,
+      "caption": "图3-9　喉冠状切面",
+      "file": "figures/3-9.png",
+      "sha256": "030ff9e3f94fd95f3e12ea7c76fc2b0c3925b90588d2cecde6f16558212c86eb"
+    },
+    {
+      "page": 93,
+      "caption": "图3-10　喉正中矢状切面",
+      "file": "figures/3-10.png",
+      "sha256": "dbbecf74704148b1417e53c5cef6a292eb2983b20a7c84c17220b66b73afe173"
+    },
+    {
+      "page": 93,
+      "caption": "图3-11　气管和主支气管",
+      "file": "figures/3-11.png",
+      "sha256": "94f6987d1ea299262de978cf1e3d81f1fcbd288cf2415fc28f87389f52828d20"
+    },
+    {
+      "page": 94,
+      "caption": "图3-12　气管、支气管和肺",
+      "file": "figures/3-12.png",
+      "sha256": "3c79867ab2c794157748b66025672ce3f87e2603e8e72e557f9c7b916757c1f2"
+    },
+    {
+      "page": 95,
+      "caption": "图3-13　肺的内侧面",
+      "file": "figures/3-13.png",
+      "sha256": "7c4b31702dc648ae549d108d5a3dadd0ee3971dc687bc5671ff941419d959f39"
+    },
+    {
+      "page": 95,
+      "caption": "图3-14　胸膜模式图",
+      "file": "figures/3-14.png",
+      "sha256": "3d434e43ce382a6c637cc8784dbfc48b79f4c89e021e1ac7b0f585d5204ad33a"
+    },
+    {
+      "page": 96,
+      "caption": "图3-15　肺和胸膜的体表投影",
+      "file": "figures/3-15.png",
+      "sha256": "0e872afd8b7a26f8f5cf3c4f9e2dcc68d8697f5955e295ff4eff76223a1ad39e"
+    },
+    {
+      "page": 97,
+      "caption": "图3-16　纵隔分部示意图",
+      "file": "figures/3-16.png",
+      "sha256": "06b334d466fdb785debadcf2582058e113b92c896d8312d9e7793c721c97d571"
+    },
+    {
+      "page": 98,
+      "caption": "图4-1　男性泌尿生殖器模式图",
+      "file": "figures/4-1.png",
+      "sha256": "ff744041ac004aa76cbc9060febe4894f3e34235fa463cb2f529157ea8f59355"
+    },
+    {
+      "page": 99,
+      "caption": "图4-2　右肾冠状切面（后面观）",
+      "file": "figures/4-2.png",
+      "sha256": "5c1116f802d205d07f679fd3755e29e86f185a88576af24a7c641ff9ed643f64"
+    },
+    {
+      "page": 100,
+      "caption": "图4-3　肾和输尿管",
+      "file": "figures/4-3.png",
+      "sha256": "5789fa5cf0c9d45e2706d5c58ba20b279886018be583d32164fe5644ee715745"
+    },
+    {
+      "page": 100,
+      "caption": "图4-4　肾与肋骨、椎骨的位置关系（后面）",
+      "file": "figures/4-4.png",
+      "sha256": "2567f6af14ca1eb84be1eeaa421f9c2b790cc4ff215ad38fd9da4f87be729d01"
+    },
+    {
+      "page": 101,
+      "caption": "图4-5　肾的被膜",
+      "file": "figures/4-5.png",
+      "sha256": "91667be6d877989a9d3b18ba1ff35899fbad8f693884344d467ec8cf73ff4cf3"
+    },
+    {
+      "page": 101,
+      "caption": "图4-6　肾、输尿管和膀胱",
+      "file": "figures/4-6.png",
+      "sha256": "1c06a174a7665461445ef9839eaeaceb0d62558ef22e7142e718fd9cc135ff0f"
+    },
+    {
+      "page": 102,
+      "caption": "图4-7　男性膀胱（左侧面）",
+      "file": "figures/4-7.png",
+      "sha256": "2e6e81ccafa3bb044f6c70f8fc391486b684e239ce7b6ac9044908c2afdee5fd"
+    },
+    {
+      "page": 102,
+      "caption": "图4-8　女性膀胱及尿道冠状切面",
+      "file": "figures/4-8.png",
+      "sha256": "7b7e70e9bd4a389128e74480002ca9479def1921af03789756ef7909be7dd065"
+    },
+    {
+      "page": 103,
+      "caption": "图4-9　男性盆腔正中矢状切面",
+      "file": "figures/4-9.png",
+      "sha256": "4fae906f6774ee1e3504cef90aa8d47c6e9dc5d60b5bbfc159bbc6f942b3fd06"
+    },
+    {
+      "page": 104,
+      "caption": "图5-1　男性生殖系统概观",
+      "file": "figures/5-1.png",
+      "sha256": "1661c7ebe558cee7a9a7bb5d964db7909c661ebfce3ded8068a30a32750f8c18"
+    },
+    {
+      "page": 105,
+      "caption": "图5-2　右侧睾丸和附睾（外侧面）",
+      "file": "figures/5-2.png",
+      "sha256": "f6979c526015d3a400975f14a7cae61887f2338f1797e361e5613d0b98ecccb5"
+    },
+    {
+      "page": 105,
+      "caption": "图5-3　睾丸和附睾的结构以及排精径路",
+      "file": "figures/5-3.png",
+      "sha256": "6887a783c68ff96d109cde4a62233793eb0efd2e956a4c43bfd666bf1a216d65"
+    },
+    {
+      "page": 106,
+      "caption": "图5-4　前列腺、精囊和尿道球腺（后面）",
+      "file": "figures/5-4.png",
+      "sha256": "83ad2a72b2f08adaf089f5a7d0b0469b40bfa1f396b4927217af3a2a8b54bf92"
+    },
+    {
+      "page": 107,
+      "caption": "图5-5　阴囊的结构",
+      "file": "figures/5-5.png",
+      "sha256": "2452d8c56370b11472374e2cd98534f994c85fb39ec9daf46f3af87fe2c13baf"
+    },
+    {
+      "page": 108,
+      "caption": "图5-6　阴茎的外形和结构",
+      "file": "figures/5-6.png",
+      "sha256": "fca54d9632b365927d52f189a460921402751deafbcef0985c587e16cd96a25c"
+    },
+    {
+      "page": 108,
+      "caption": "图5-7　阴茎横切面",
+      "file": "figures/5-7.png",
+      "sha256": "85e72f737e552719396f1f61303be450dca680e911d8e84c590eb71c8cd00a4d"
+    },
+    {
+      "page": 109,
+      "caption": "图5-8　膀胱和男性尿道（前面）",
+      "file": "figures/5-8.png",
+      "sha256": "dab26d28b260a591a4c816a6de1bfacd6faeec313618db811da8e1054d557a76"
+    },
+    {
+      "page": 110,
+      "caption": "图5-9　女性内生殖器（前面）",
+      "file": "figures/5-9.png",
+      "sha256": "c0bba96d523b1c2ddd1f1cda3c5da8fac3af63117765678302e4f4d264d37f70"
+    },
+    {
+      "page": 111,
+      "caption": "图5-10　女性盆腔正中矢状切面",
+      "file": "figures/5-10.png",
+      "sha256": "45e515257b1b8e9a6462bfbf8bd132fbfe97ede4d923badc66ee3a7697d01b38"
+    },
+    {
+      "page": 111,
+      "caption": "图5-11　子宫的分部和位置",
+      "file": "figures/5-11.png",
+      "sha256": "800c5888e547c8c4b8011f1896f0df915e80aca5954abd2f86fdefbfabcdb627"
+    },
+    {
+      "page": 112,
+      "caption": "图5-12　女性盆腔脏器（上面观，切开右侧部分腹膜）",
+      "file": "figures/5-12.png",
+      "sha256": "76ca0a3aa483d0453ff8a6188b0210a659142a6e6ad0da5643679c923d56c61b"
+    },
+    {
+      "page": 112,
+      "caption": "图5-13　子宫的固定装置模式图",
+      "file": "figures/5-13.png",
+      "sha256": "0d97ad29af1614c71d280af4c831b62d45b2bcd56872cc1653700aca2afc3a2f"
+    },
+    {
+      "page": 113,
+      "caption": "图5-14　女性外生殖器",
+      "file": "figures/5-14.png",
+      "sha256": "ff1b459bd98d4d1b53d2dd0bebccc1d22f571d51c52ff84907cfc135b2f496e2"
+    },
+    {
+      "page": 113,
+      "caption": "图5-15　阴蒂、前庭球和前庭大腺",
+      "file": "figures/5-15.png",
+      "sha256": "9b67f96af2720c3cd826ee20ea521a211ec68a85e5b2ce2d68e746bbfc753058"
+    },
+    {
+      "page": 115,
+      "caption": "图5-16　女性乳房（左侧）",
+      "file": "figures/5-16.png",
+      "sha256": "2d84ada47eee3530ff047dfde6d489112e71182a74b96343af97bb8b82a28d1d"
+    },
+    {
+      "page": 115,
+      "caption": "图5-17　女性乳房矢状切面",
+      "file": "figures/5-17.png",
+      "sha256": "a608d58994e9de798a92e0a6f5041db797823bb8788a679a5a7aeb2e7b546965"
+    },
+    {
+      "page": 116,
+      "caption": "图5-18　会阴的境界",
+      "file": "figures/5-18.png",
+      "sha256": "5f8f6eb2e40095bb0199ad8b40248d73853f74aa2bb7951cef76d2e455428863"
+    },
+    {
+      "page": 116,
+      "caption": "图5-19　男性盆腔冠状切面（经尿生殖区）",
+      "file": "figures/5-19.png",
+      "sha256": "af4f187d0436135c606bfbb669d20e890b962ddc4dcbae0e530a396ae23ecc84"
+    },
+    {
+      "page": 117,
+      "caption": "图5-20　盆腔冠状切面（经直肠）",
+      "file": "figures/5-20.png",
+      "sha256": "d2af19dbd4668d618b3ca24b490ce9f6a072dfd55a4a3102606b3208e3bec226"
+    },
+    {
+      "page": 117,
+      "caption": "图5-21　肛提肌和尾骨肌（上面观）",
+      "file": "figures/5-21.png",
+      "sha256": "dc37a60d9d1884bd3784c42a735c26e9abf6990aca529ed6c9ddcff196e68691"
+    },
+    {
+      "page": 119,
+      "caption": "图6-1　静脉瓣",
+      "file": "figures/6-1.png",
+      "sha256": "f54b698694e370ea7181214360c7513e2727c27a5374316d5de40288c97857da"
+    },
+    {
+      "page": 119,
+      "caption": "图6-2　血液循环示意图",
+      "file": "figures/6-2.png",
+      "sha256": "43de0a674e8c62a09a84b75ed600e75941444e19540a3086110d0f284a7f020d"
+    },
+    {
+      "page": 120,
+      "caption": "图6-3　血管吻合的形式",
+      "file": "figures/6-3.png",
+      "sha256": "609573f99fc85e6466401c87ecbae5c0416950c5a5dd502456ecf9eb9b431bf7"
+    },
+    {
+      "page": 120,
+      "caption": "图6-4　侧支吻合与侧支循环",
+      "file": "figures/6-4.png",
+      "sha256": "071de32a204c3b074fcc221df60a55aa4f90aa6db40578fa688349605a79336c"
+    },
+    {
+      "page": 121,
+      "caption": "图6-5　心的外形和血管（胸肋面）",
+      "file": "figures/6-5.png",
+      "sha256": "f004749b965f13ad18d03efa4e6af7d8c07ecd3f57549d203d126f1a51ae406f"
+    },
+    {
+      "page": 121,
+      "caption": "图6-6　心的外形和血管（膈面）",
+      "file": "figures/6-6.png",
+      "sha256": "432154d48018ff3247f711a4eabc128e9089148b4286d0a4f3f43bd6b64771c3"
+    },
+    {
+      "page": 122,
+      "caption": "图6-7　心的位置",
+      "file": "figures/6-7.png",
+      "sha256": "379cb0b9ed096392afdca352168a5b6e3cb92bc949218b2d79a5e42001ba4313"
+    },
+    {
+      "page": 123,
+      "caption": "图6-8　心的体表投影",
+      "file": "figures/6-8.png",
+      "sha256": "d569e62a109682445f489a0f7d2f334e8898b516d782c482485df69491788209"
+    },
+    {
+      "page": 123,
+      "caption": "图6-9　右心房",
+      "file": "figures/6-9.png",
+      "sha256": "5f5796eedcff001c8f1b784d5d8ad780d20e0967429c44995ed0f68f1db98d69"
+    },
+    {
+      "page": 124,
+      "caption": "图6-10　右心室",
+      "file": "figures/6-10.png",
+      "sha256": "2f375855977943a40fb90aed0813036a9961b3a03f0a38e92fc387f49c97322b"
+    },
+    {
+      "page": 124,
+      "caption": "图6-11　心瓣膜和纤维环（上面观）",
+      "file": "figures/6-11.png",
+      "sha256": "dfd06e1c5f1ab2be823b524784c91432e68f9218886c03ea6fbded5a3bae8e30"
+    },
+    {
+      "page": 125,
+      "caption": "图6-12　左心房和左心室",
+      "file": "figures/6-12.png",
+      "sha256": "b4f13282aad99f84d20efd8653eb18d8ce31cf330432a51ee504a23709012cc3"
+    },
+    {
+      "page": 125,
+      "caption": "图6-13　左心室",
+      "file": "figures/6-13.png",
+      "sha256": "be449d6d61215227cf0aab9860e087c1b9f10553296c87e419f6ec70b8eaeeb3"
+    },
+    {
+      "page": 126,
+      "caption": "图6-14　心各腔的血流方向",
+      "file": "figures/6-14.png",
+      "sha256": "56925e5affa392a0c1e2a5ae27e6fc80cd4a7907d4e9678b0458cb01985742e1"
+    },
+    {
+      "page": 126,
+      "caption": "图6-15　心肌",
+      "file": "figures/6-15.png",
+      "sha256": "d8ca6e7513900c128f72f5e805501a21915dcbb23e8dce64969182bbc16db405"
+    },
+    {
+      "page": 127,
+      "caption": "图6-16　房间隔和室间隔",
+      "file": "figures/6-16.png",
+      "sha256": "630db8f61d195f03c170049732699daae2dc2083281f832754c1328da0f83963"
+    },
+    {
+      "page": 127,
+      "caption": "图6-17　心的传导系统",
+      "file": "figures/6-17.png",
+      "sha256": "7c50d386fa966e0c6360c2995fee76a421215f2e12629aa34a6cad66203e5e59"
+    },
+    {
+      "page": 129,
+      "caption": "图6-18　心包",
+      "file": "figures/6-18.png",
+      "sha256": "9ddadd87dcf775c6830e9c4248b634bf07a40d0a732c1ecf18db9195e8c38e8b"
+    },
+    {
+      "page": 130,
+      "caption": "图6-19　胸主动脉及其分支",
+      "file": "figures/6-19.png",
+      "sha256": "4c8074ec041ef05207bfacc3ffd38868e8536f3d43fa5685f9bc4281777d8c81"
+    },
+    {
+      "page": 130,
+      "caption": "图6-20　腹主动脉及其分支",
+      "file": "figures/6-20.png",
+      "sha256": "48d17e3fa8095c594a9b32412ee524c01245bcae3ceba0fc3b76ed9eed9abc56"
+    },
+    {
+      "page": 131,
+      "caption": "图6-21　颈外动脉及其分支",
+      "file": "figures/6-21.png",
+      "sha256": "94ff7010f911ef204195cca9152b797e2a689cc0ae98c1d1591a6705f3d50739"
+    },
+    {
+      "page": 132,
+      "caption": "图6-22　锁骨下动脉及其分支",
+      "file": "figures/6-22.png",
+      "sha256": "4b398e62bc1085f0bcb8efaa875dbc3b8e85aeb732cf7c3d053dd6a8c86bb053"
+    },
+    {
+      "page": 133,
+      "caption": "图6-23　腋动脉及其分支",
+      "file": "figures/6-23.png",
+      "sha256": "0573c9489c1b20140a8e86dee6bdbf1935eb002a0bffc1b1809170e936c17921"
+    },
+    {
+      "page": 133,
+      "caption": "图6-24　肱动脉及其分支",
+      "file": "figures/6-24.png",
+      "sha256": "6549ad9c42f57e6599e81fbe32c2065ef8c90025725ca36ea17d4449511bdfea"
+    },
+    {
+      "page": 133,
+      "caption": "图6-25　前臂的动脉（前面）",
+      "file": "figures/6-25.png",
+      "sha256": "aee1d1728c09a9885a7975e2202db6a14dc24a37cca1674910cdde3575837da6"
+    },
+    {
+      "page": 134,
+      "caption": "图6-26　手的动脉（后面）",
+      "file": "figures/6-26.png",
+      "sha256": "4625cb990063e7e014403560606188966847850527f0ebfe32774c94dc7fcf8e"
+    },
+    {
+      "page": 134,
+      "caption": "图6-27　手的动脉（前面浅层）",
+      "file": "figures/6-27.png",
+      "sha256": "d340f9d3a56c48487aefea560aa6abb3ded818d324502427b0fe648cae462b4a"
+    },
+    {
+      "page": 135,
+      "caption": "图6-28　手的动脉（前面深层）",
+      "file": "figures/6-28.png",
+      "sha256": "3477a457ea991f6c70379b8dac1e03a093a96bf9155bddb6e898fa4714d53353"
+    },
+    {
+      "page": 135,
+      "caption": "图6-29　胸壁的动脉",
+      "file": "figures/6-29.png",
+      "sha256": "f18a6e2ca08c964db5ca8a0553a10533821b1a364a63527578b996a0bd1c52ac"
+    },
+    {
+      "page": 136,
+      "caption": "图6-30　腹腔干及其分支（胃前面）",
+      "file": "figures/6-30.png",
+      "sha256": "c51f0078c736308bde291205b0452b021e3d1f47a08bd2da78c82650e9b67cf2"
+    },
+    {
+      "page": 136,
+      "caption": "图6-31　腹腔干及其分支（胃后面）",
+      "file": "figures/6-31.png",
+      "sha256": "a5e5910357b6f15d3a677d0629582bd18d76097a172ce412dcdb531c0fbbed14"
+    },
+    {
+      "page": 137,
+      "caption": "图6-32　肠系膜上动脉及其分支",
+      "file": "figures/6-32.png",
+      "sha256": "1ba2eb91b6b2cc1c67ed6ab7b874fecb27bb2118c1d911585dbe8fd4383f3ce3"
+    },
+    {
+      "page": 138,
+      "caption": "图6-33　肠系膜下动脉及其分支",
+      "file": "figures/6-33.png",
+      "sha256": "194b41c7410bfae5b6411ea80b1ec6a754e270e5812e536de4cc55c1d69011a8"
+    },
+    {
+      "page": 138,
+      "caption": "图6-34　髂内、外动脉及其分支（男性）",
+      "file": "figures/6-34.png",
+      "sha256": "c70acd8adb35774e95d2f54094e9538129f45a05c1473964d75df6e5ceb146ce"
+    },
+    {
+      "page": 139,
+      "caption": "图6-35　髂内、外动脉及其分支（女性）",
+      "file": "figures/6-35.png",
+      "sha256": "83035cb38e02da198ae1351d291535dc211921a7bfb71122890d49f8b039e71d"
+    },
+    {
+      "page": 139,
+      "caption": "图6-36　会阴部的动脉（男性）",
+      "file": "figures/6-36.png",
+      "sha256": "8484c0227c21580a9d2aadb4ac477074677cbbe8b97ea12b1fe2a332f026520d"
+    },
+    {
+      "page": 140,
+      "caption": "图6-37　股动脉及其分支（前面）",
+      "file": "figures/6-37.png",
+      "sha256": "795c3e82e4a2411a677860fb2bcbabbc06129711e28340d185a2c86b9818f81a"
+    },
+    {
+      "page": 140,
+      "caption": "图6-38　小腿的动脉（后面）",
+      "file": "figures/6-38.png",
+      "sha256": "804a59f32f14ab81e286d31d34a44c5ab9df163e350dac852cb3549894fae4bc"
+    },
+    {
+      "page": 141,
+      "caption": "图6-39　小腿的动脉（前面）",
+      "file": "figures/6-39.png",
+      "sha256": "f260b9cd32fbc6ba7cbd130a4084812785e438b4d30f005fae12d730feecb9e1"
+    },
+    {
+      "page": 141,
+      "caption": "图6-40　足底动脉",
+      "file": "figures/6-40.png",
+      "sha256": "5fa8abd96c2aa90f65b44f25b9410ff4e08dfefb578105d1b968fd392e0b11ea"
+    },
+    {
+      "page": 144,
+      "caption": "图6-41　头颈部的静脉",
+      "file": "figures/6-41.png",
+      "sha256": "54cadb94e22cef2c411a3f98deb069e7f1e36bf2233c03329231496c466e172b"
+    },
+    {
+      "page": 144,
+      "caption": "图6-42　颅内、外静脉及其交通",
+      "file": "figures/6-42.png",
+      "sha256": "0aa7fc78053544c1941e92dc1a43dd0edcf6d07142290878bf13ba149bf962a3"
+    },
+    {
+      "page": 145,
+      "caption": "图6-43　上肢的浅静脉",
+      "file": "figures/6-43.png",
+      "sha256": "c93e1ac1af8e1f3f760bfe8031df9476169421fac44c034925eb29f0a4ef745e"
+    },
+    {
+      "page": 146,
+      "caption": "图6-44　上、下腔静脉",
+      "file": "figures/6-44.png",
+      "sha256": "a38d6e7e594e908ed31cb98750e83d750590f97c3c557ae06e5dfde84f3481f4"
+    },
+    {
+      "page": 146,
+      "caption": "图6-45　下肢的浅静脉",
+      "file": "figures/6-45.png",
+      "sha256": "ae0abcf9c2e1556e82320389602648050a7559fc824a4555519bda2fd1ad076b"
+    },
+    {
+      "page": 147,
+      "caption": "图6-46　盆部的静脉（男性）",
+      "file": "figures/6-46.png",
+      "sha256": "aa69c0b53eb85e41607b70e88b250d6fe7e0c7d763ba88ff0981e5746b137754"
+    },
+    {
+      "page": 147,
+      "caption": "图6-47　直肠和肛管的静脉（男性）",
+      "file": "figures/6-47.png",
+      "sha256": "263f32e27795ee2ace3ec2c434e32f570f3e4cbdc3ee8c41fd26b75b4ac03ddd"
+    },
+    {
+      "page": 148,
+      "caption": "图6-48　肝门静脉及其属支",
+      "file": "figures/6-48.png",
+      "sha256": "501237fd066b38cc524656d6fa974d54898934f0f1710acfc5f377b32dd569e0"
+    },
+    {
+      "page": 149,
+      "caption": "图6-49　肝门静脉与上、下腔静脉间的交通",
+      "file": "figures/6-49.png",
+      "sha256": "c67a1a3251aca2a12e9aad4e5568a56a30b281ea5f7e162bec5e6dda43f7018a"
+    },
+    {
+      "page": 151,
+      "caption": "图6-50　全身浅、深淋巴管和淋巴结",
+      "file": "figures/6-50.png",
+      "sha256": "6f1f74225cabcc1ac1c40afddc72387e23bddcd995d7c800fa3b74269d2bbb6e"
+    },
+    {
+      "page": 151,
+      "caption": "图6-51　毛细淋巴管的结构",
+      "file": "figures/6-51.png",
+      "sha256": "3664aff898e8fa68a0687ad08d63f56f10f4b2b6e6f361a422dac41658951a45"
+    },
+    {
+      "page": 152,
+      "caption": "图6-52　淋巴干和淋巴导管",
+      "file": "figures/6-52.png",
+      "sha256": "f332c4c270fd3060fa73819c269b8fa8c4c94eb0dc87c28f161497a45fd489ef"
+    },
+    {
+      "page": 153,
+      "caption": "图6-53　头颈部的浅淋巴管和淋巴结",
+      "file": "figures/6-53.png",
+      "sha256": "d9d9210a1c83edddc913d57f405f6a0e0a814cb0e15f6ba81eb0a2bf3f1c5ec6"
+    },
+    {
+      "page": 153,
+      "caption": "图6-54　颈深部的淋巴管和淋巴结",
+      "file": "figures/6-54.png",
+      "sha256": "5338d8f49eb80f704952c749b32506b3d99c46d90c3fcc490a3b1c19dbdd9a2b"
+    },
+    {
+      "page": 154,
+      "caption": "图6-55　腋淋巴结和乳房淋巴管",
+      "file": "figures/6-55.png",
+      "sha256": "f1a1cec5f8c3525cc8a6fb089ad61d1536afde9053c923c26ed070d4214ab5b5"
+    },
+    {
+      "page": 155,
+      "caption": "图6-56　气管、支气管和肺的淋巴结",
+      "file": "figures/6-56.png",
+      "sha256": "d83bb268ba0b2c880d43ce55a17b1847405a9b73cf22edbc01f2162d480d03cb"
+    },
+    {
+      "page": 155,
+      "caption": "图6-57　腹股沟及盆部的淋巴结",
+      "file": "figures/6-57.png",
+      "sha256": "4cf8d24a45191dac65aead2608f1165438e3255150ff652dd1ba66a9bf191d05"
+    },
+    {
+      "page": 156,
+      "caption": "图6-58　沿腹腔干及其分支排列的淋巴结",
+      "file": "figures/6-58.png",
+      "sha256": "1338bf010292cee32aa79518f3fda4b3fa8cdb52bfb79588d54dbc169d338ee7"
+    },
+    {
+      "page": 156,
+      "caption": "图6-59　沿肠系膜上、下动脉排列的淋巴结",
+      "file": "figures/6-59.png",
+      "sha256": "07b5c3e39dbe7785e2f9106f3a0d7b61e42d1394242ff5f35be2266e8009fdde"
+    },
+    {
+      "page": 157,
+      "caption": "图6-60　脾的位置",
+      "file": "figures/6-60.png",
+      "sha256": "0235ed8017b14af4e41ed40982ef78e0d0c8d989fd7a338475ab09212fb9b77a"
+    },
+    {
+      "page": 159,
+      "caption": "图7-1　内分泌系统概观",
+      "file": "figures/7-1.png",
+      "sha256": "1ef18e7aaa2a8bfcd8c6d31f47cbd117f2cb92f741bc26e17dc9f91f4ac37b9d"
+    },
+    {
+      "page": 160,
+      "caption": "图7-2　甲状腺（前面）",
+      "file": "figures/7-2.png",
+      "sha256": "91677277c4f1af8fb8c1a9f7fe0e2e3c81c46e81da8583902f51f6afbd783ba6"
+    },
+    {
+      "page": 160,
+      "caption": "图7-3　甲状腺和甲状旁腺（后面）",
+      "file": "figures/7-3.png",
+      "sha256": "ecdc042a0cb3e28ef8ed65998c34bb47d8e9bb838e962393e53977afb99d471f"
+    },
+    {
+      "page": 161,
+      "caption": "图7-4　肾上腺",
+      "file": "figures/7-4.png",
+      "sha256": "faf37473d11922b5275e0cfa8c54d24d7230518653f098f7a449c5f63b9b1922"
+    },
+    {
+      "page": 161,
+      "caption": "图7-5　垂体和松果体",
+      "file": "figures/7-5.png",
+      "sha256": "a1732150ea63bd924d3e374653f442120bbcf07d57264bee5c6f725931ea41a6"
+    },
+    {
+      "page": 162,
+      "caption": "图7-6　胸腺",
+      "file": "figures/7-6.png",
+      "sha256": "ced204c87235e6bf3c7b99420802762e062d985a0b7c17d8ed97b27aba4688e1"
+    },
+    {
+      "page": 164,
+      "caption": "图8-1　眼球的水平切面（右侧）",
+      "file": "figures/8-1.png",
+      "sha256": "819dc6ad76e6e69f38cdc7d6bf3926769e320aa34d394289d98d61d92fd3d4f9"
+    },
+    {
+      "page": 165,
+      "caption": "图8-2　虹膜和睫状体",
+      "file": "figures/8-2.png",
+      "sha256": "e7eb3dcd52260f4eaa79b7fb6f7e39031878e8c2e6efbf14459a4a1f98b1caec"
+    },
+    {
+      "page": 165,
+      "caption": "图8-3　右侧眼底",
+      "file": "figures/8-3.png",
+      "sha256": "c584800b6078f81749bd51fd75b346aaf6e5b1d5c1731bb9a288df8348f46a18"
+    },
+    {
+      "page": 166,
+      "caption": "图8-4　视网膜的组织结构（示意图）",
+      "file": "figures/8-4.png",
+      "sha256": "d4405b1c48480003789b43329bffd497db1110b0eed3ac5f906e522178f03ee6"
+    },
+    {
+      "page": 167,
+      "caption": "图8-5　眶（矢状切面）",
+      "file": "figures/8-5.png",
+      "sha256": "cae6e4cc4459b943772ef59b89d7c73c953292d91555f08e3d44f4f3dfda6b40"
+    },
+    {
+      "page": 168,
+      "caption": "图8-6　泪器",
+      "file": "figures/8-6.png",
+      "sha256": "9e63500e1c2ac528aac80acc2698ca2f5268a243edd453c9dffc943588bc2f2e"
+    },
+    {
+      "page": 168,
+      "caption": "图8-7　眼球外肌（右眼）",
+      "file": "figures/8-7.png",
+      "sha256": "7c7caec4547f95090f23d3bce1a57adfb91ea31da3a7257183278a2e138480ac"
+    },
+    {
+      "page": 169,
+      "caption": "图8-8　眼的动脉",
+      "file": "figures/8-8.png",
+      "sha256": "cd06dc1c051e5cd2e21485f12c22a51c1e68b99ac128eb25f8cdfc85c09667c4"
+    },
+    {
+      "page": 170,
+      "caption": "图8-9　前庭蜗器全貌",
+      "file": "figures/8-9.png",
+      "sha256": "afbbe71e785a9f4b69f6fd05b4c8bc36e70ebf1d9b52e95bb54f51d1c8937d77"
+    },
+    {
+      "page": 170,
+      "caption": "图8-10　耳郭",
+      "file": "figures/8-10.png",
+      "sha256": "d72c16dd42a1d15d51c6eed18914006a408b15ed9bae8ec332786ad8be89d55f"
+    },
+    {
+      "page": 171,
+      "caption": "图8-11　耳穴",
+      "file": "figures/8-11.png",
+      "sha256": "1b80ceeaf349bea0c86036dcec72275a2ca8db1da8d00c6c1f95342621e08d35"
+    },
+    {
+      "page": 171,
+      "caption": "图8-12　鼓膜",
+      "file": "figures/8-12.png",
+      "sha256": "38ace3be28e1218bfaa9c173a2790169aadd621ebba358289228cc5aaf2e2ab9"
+    },
+    {
+      "page": 172,
+      "caption": "图8-13　鼓室外侧壁",
+      "file": "figures/8-13.png",
+      "sha256": "f5edc6f1c227c663726c11e23a59215e30398173b7da0c59ec85b8ca6c770b8b"
+    },
+    {
+      "page": 172,
+      "caption": "图8-14　鼓室内侧壁",
+      "file": "figures/8-14.png",
+      "sha256": "1d0168517576c5bcf2722144af5c82f3d2fda87ae35bd1f8497ea9057aa81470"
+    },
+    {
+      "page": 172,
+      "caption": "图8-15　听小骨",
+      "file": "figures/8-15.png",
+      "sha256": "d14506cfe1724b2ef529f7c1b654f8f7b2b431ed31d07c0450c1fcb77cdaa6ce"
+    },
+    {
+      "page": 173,
+      "caption": "图8-16　骨迷路（右侧、前面观）",
+      "file": "figures/8-16.png",
+      "sha256": "b94de730f20a6a531e7b467d0a1959d118edbb963bc744dfc0d9641120938cf6"
+    },
+    {
+      "page": 174,
+      "caption": "图8-17　蜗螺旋管横切面",
+      "file": "figures/8-17.png",
+      "sha256": "d83a72b56e895489b7a2721b2f4b4abe81020d3818b2159b94413086c579401f"
+    },
+    {
+      "page": 174,
+      "caption": "图8-18　内耳模式图（右侧、后面观）",
+      "file": "figures/8-18.png",
+      "sha256": "76dcc4eba8b02de05dcd0fe56d6beab71499a2beb3fe22f9810d3250d2f77707"
+    },
+    {
+      "page": 176,
+      "caption": "图9-1　人体神经系统",
+      "file": "figures/9-1.png",
+      "sha256": "61c9eca47a2c2cb118a2b20e91fbf7c1a8735ffae2d5bf6f95506a255a6e725a"
+    },
+    {
+      "page": 177,
+      "caption": "图9-2　神经元",
+      "file": "figures/9-2.png",
+      "sha256": "983957136193a9baa6abc2a38787b7d16833eede6c0b0db63aff780d353ae2ce"
+    },
+    {
+      "page": 178,
+      "caption": "图9-3　神经元分类",
+      "file": "figures/9-3.png",
+      "sha256": "39808fd1d14ac1a602f8854505593fa5eed10723f8f7fee2640487e133ef6d8d"
+    },
+    {
+      "page": 178,
+      "caption": "图9-4　突触的电子显微镜构造模式图",
+      "file": "figures/9-4.png",
+      "sha256": "36b4a0d786ce6323745edd831d7021e82bf2e597562a1c01406b66900e9f6715"
+    },
+    {
+      "page": 179,
+      "caption": "图9-5　神经胶质细胞",
+      "file": "figures/9-5.png",
+      "sha256": "0c14235d7f2bf1661aa6022cb413a37077d3f35e85c0c1f4668d9429f9aefb7c"
+    },
+    {
+      "page": 179,
+      "caption": "图9-6　反射弧",
+      "file": "figures/9-6.png",
+      "sha256": "685f583533e975379cd99dc10bbb9f8fd50cb9cbc5677619a68dd0199b844670"
+    },
+    {
+      "page": 181,
+      "caption": "图9-7　脊髓的节段",
+      "file": "figures/9-7.png",
+      "sha256": "4feddec35dc271fc84d40fafc61d20d1b780faf172ccb40b8384bfbf1bdf1fc7"
+    },
+    {
+      "page": 181,
+      "caption": "图9-8　脊髓的外形",
+      "file": "figures/9-8.png",
+      "sha256": "818771c4fb08439ad022f3cc69abde928ef1d481985dc4676eca61074c4b3630"
+    },
+    {
+      "page": 182,
+      "caption": "图9-9　脊髓内部结构及脊神经根示意图",
+      "file": "figures/9-9.png",
+      "sha256": "cbbc1d271d70a7e5c3aedf3ef98e9aea4a3bca9019759ad48ea8f60d56e0c135"
+    },
+    {
+      "page": 182,
+      "caption": "图9-10　脊髓节段及内部结构（胸髓）",
+      "file": "figures/9-10.png",
+      "sha256": "69c75bfff08239bdcd5658a8cbae86c141996946f9f430f9b921fc164a40eb08"
+    },
+    {
+      "page": 183,
+      "caption": "图9-11　人类脊髓的灰质板层（颈髓）",
+      "file": "figures/9-11.png",
+      "sha256": "56fdd206ea401fe18f9367523a9ad0de8e2674f5f3ea09aea798c186a0c27cea"
+    },
+    {
+      "page": 183,
+      "caption": "图9-12　人类脊髓的灰质板层（胸髓）",
+      "file": "figures/9-12.png",
+      "sha256": "faa936ea8ff28a70a27fc52792c62df1b7973e7405bad7004085d454f003c576"
+    },
+    {
+      "page": 184,
+      "caption": "图9-13　脊髓的内部结构（胸髓）",
+      "file": "figures/9-13.png",
+      "sha256": "59e02cc90477337f24f04ddee666ac87b537d7d1d9a84436e9bbab1f1c1935fb"
+    },
+    {
+      "page": 187,
+      "caption": "图9-14　脊神经的纤维成分",
+      "file": "figures/9-14.png",
+      "sha256": "5449f7cb568a934d2c1ad20da43fe94ec85bdae96e2b88ebf258c46949009e0b"
+    },
+    {
+      "page": 187,
+      "caption": "图9-15　脊神经的皮支",
+      "file": "figures/9-15.png",
+      "sha256": "16ceb7a8f004df5159e1070a36a437d87f1365fbee8f15a20cab061c0eeedbaf"
+    },
+    {
+      "page": 188,
+      "caption": "图9-16　颈丛",
+      "file": "figures/9-16.png",
+      "sha256": "25b2fa7bb0772ba7089c0e5b2748f70a2aac3183327cde2555e5247875916565"
+    },
+    {
+      "page": 188,
+      "caption": "图9-17　颈丛的皮支",
+      "file": "figures/9-17.png",
+      "sha256": "001bb95774e9ce59eee4f79131e9bc0a00a9f6bfe89fa0a0973d0a92c7763355"
+    },
+    {
+      "page": 189,
+      "caption": "图9-18　膈神经",
+      "file": "figures/9-18.png",
+      "sha256": "ff856814122ac41a33abdff336600b5b88fd207792f0f15188b3745e1c0013a3"
+    },
+    {
+      "page": 189,
+      "caption": "图9-19　臂丛及其分支",
+      "file": "figures/9-19.png",
+      "sha256": "c8fb38af91cfa9a03c404a0e51d5004728f0c39535e1151c6f467d4d4b215667"
+    },
+    {
+      "page": 190,
+      "caption": "图9-20　上肢前面的神经",
+      "file": "figures/9-20.png",
+      "sha256": "ee74a497b2783f08ac0e760f8343f735675f5758c6125d25f72b92894ff13291"
+    },
+    {
+      "page": 190,
+      "caption": "图9-21　上肢后面的神经",
+      "file": "figures/9-21.png",
+      "sha256": "dd5d0a100abc5516f5bacd86c860dfb3c00d4ac8fe16ec2cfb2d1d85f10d2fbb"
+    },
+    {
+      "page": 191,
+      "caption": "图9-22　手掌面的神经",
+      "file": "figures/9-22.png",
+      "sha256": "ab1b817ef9524c6c70f1435debe099715e107b0ded26b57229908fd9b2adebb7"
+    },
+    {
+      "page": 191,
+      "caption": "图9-23　手背面的神经",
+      "file": "figures/9-23.png",
+      "sha256": "4166eaaa8beb5a613d58ed85e069b380240c68ad27765313b3272bd0e26bc0cf"
+    },
+    {
+      "page": 192,
+      "caption": "图9-24　手皮肤的神经分布",
+      "file": "figures/9-24.png",
+      "sha256": "e3d297f4a579fda69d975f26d1ca2421a98faf34c5451853db0144babda2adc8"
+    },
+    {
+      "page": 192,
+      "caption": "图9-25　桡、尺、正中神经损伤时的手形及皮肤感觉丧失区",
+      "file": "figures/9-25.png",
+      "sha256": "59291cec83c4c05796cfe87f063443c89251282f68911b729e6ce42aa1db6b03"
+    },
+    {
+      "page": 193,
+      "caption": "图9-26　躯干神经的节段性分布",
+      "file": "figures/9-26.png",
+      "sha256": "642a9985ea8aeac1d679be7d395bac7051907b0bf0b3f5456054d5b7e21c8973"
+    },
+    {
+      "page": 193,
+      "caption": "图9-27　腰丛和骶丛",
+      "file": "figures/9-27.png",
+      "sha256": "39877b79721054d7a853ad47c13bf622bdb67bf10de058a8bad035f92e76e716"
+    },
+    {
+      "page": 194,
+      "caption": "图9-28　下肢前面的神经",
+      "file": "figures/9-28.png",
+      "sha256": "a5f82ff809988ec4939f203e3e2fabc90fdd2cd25bf04235c645b45357c1e6d9"
+    },
+    {
+      "page": 194,
+      "caption": "图9-29　下肢后面的神经",
+      "file": "figures/9-29.png",
+      "sha256": "84e6cc2237a8e9c02a3fed125357735b2ed63474a8649d0c37d3217207ed9abf"
+    },
+    {
+      "page": 195,
+      "caption": "图9-30　阴部神经（男性）",
+      "file": "figures/9-30.png",
+      "sha256": "e99f4fd3b1c4570c7338fc156f794889181d33529829cff1eeae660f02b2842a"
+    },
+    {
+      "page": 195,
+      "caption": "图9-31　足的神经",
+      "file": "figures/9-31.png",
+      "sha256": "11b3083a2b0dab002114b5b88c5148c740094d42cf730bc0c0e3cbfe377266b4"
+    },
+    {
+      "page": 196,
+      "caption": "图9-32　胫神经和腓神经损伤后的畸形足",
+      "file": "figures/9-32.png",
+      "sha256": "3fa98a88087ad36f587feab487ab6fd7972433fe2b4c405fbb5a2eefda98ead5"
+    },
+    {
+      "page": 197,
+      "caption": "图9-33　皮肤的节段性支配",
+      "file": "figures/9-33.png",
+      "sha256": "07a2c85011fdb20397677e47f6a9f02b702aaf007483ddcad5861e7c8ff9cae2"
+    },
+    {
+      "page": 198,
+      "caption": "图9-34　脑的正中矢状切面",
+      "file": "figures/9-34.png",
+      "sha256": "8ea3beac39f0a181a80f8c6f31b8fb5ee92c25f7c252574415b66f2e92d2fc98"
+    },
+    {
+      "page": 199,
+      "caption": "图9-35　脑的底面",
+      "file": "figures/9-35.png",
+      "sha256": "4c14abbf4d68523fa79b3bd0bc1cf4c24616c09f2b9abf593e6c1c459f899364"
+    },
+    {
+      "page": 199,
+      "caption": "图9-36　脑干的腹侧面",
+      "file": "figures/9-36.png",
+      "sha256": "dba9aa9236c487fca379ad7f2297a424c7fdf8c383080d2127ff20a4b144a62a"
+    },
+    {
+      "page": 200,
+      "caption": "图9-37　脑干的背侧面",
+      "file": "figures/9-37.png",
+      "sha256": "1dfd64fc5bda2f97f29fe64f8e09a2b8af348c280d54304cf4df6e6f7847f3ea"
+    },
+    {
+      "page": 200,
+      "caption": "图9-38　脑神经核在脑干背侧的投影",
+      "file": "figures/9-38.png",
+      "sha256": "a0997adcf0256eeda1f205442b52868e4bca1555206447939740876e604dab31"
+    },
+    {
+      "page": 203,
+      "caption": "图9-39　小脑上面",
+      "file": "figures/9-39.png",
+      "sha256": "45d517cec1ab30c71f401c2e77860101de8c9e53e8fba02a06538732509ba909"
+    },
+    {
+      "page": 203,
+      "caption": "图9-40　小脑下面",
+      "file": "figures/9-40.png",
+      "sha256": "7017a0137ff6dd36c19cf1d90cef8752da315eeda8bb9b356e8ac2b4321137fd"
+    },
+    {
+      "page": 204,
+      "caption": "图9-41　小脑水平切面",
+      "file": "figures/9-41.png",
+      "sha256": "945f3c81c4f866acefce39ecec002f1a0bbda9563996197940a4b631d3b08a45"
+    },
+    {
+      "page": 204,
+      "caption": "图9-42　脑正中矢状切面（示间脑的位置和分部）",
+      "file": "figures/9-42.png",
+      "sha256": "0fd605621e600d560b2f168bd6f201a54aa49b0e9b1382f71043cd4adc6187ac"
+    },
+    {
+      "page": 205,
+      "caption": "图9-43　间脑的背面观",
+      "file": "figures/9-43.png",
+      "sha256": "124225b7a1de997c969fd801b67de215239e2720306942251bd5c87980de6db6"
+    },
+    {
+      "page": 205,
+      "caption": "图9-44　背侧丘脑各核团模式图（右侧）",
+      "file": "figures/9-44.png",
+      "sha256": "021eab8a0b31b3791d41be68a62f9f29802e898ceb99fdb2e501efa5217fb46f"
+    },
+    {
+      "page": 206,
+      "caption": "图9-45　下丘脑与垂体间的联系",
+      "file": "figures/9-45.png",
+      "sha256": "acb2075420a78c5f1773b00d4f23fb5416f0f6826c877ae1f28fba6821490e21"
+    },
+    {
+      "page": 207,
+      "caption": "图9-46　大脑半球的分叶（左侧）",
+      "file": "figures/9-46.png",
+      "sha256": "669e2efc4a760d87199e4f98d7879de30e80eca356b5b699761f2d1bebd47411"
+    },
+    {
+      "page": 207,
+      "caption": "图9-47　大脑半球的上外侧面（左侧）",
+      "file": "figures/9-47.png",
+      "sha256": "cf1e67e04a735a1c0ee49a40386997166dd1f1021658361f7df487539209e0ef"
+    },
+    {
+      "page": 208,
+      "caption": "图9-48　大脑半球的内侧面（右侧）",
+      "file": "figures/9-48.png",
+      "sha256": "0e2304531dce61986151549ede4c4b7888fe37a5e7b68e0d9eea034815b0222e"
+    },
+    {
+      "page": 209,
+      "caption": "图9-49　大脑皮质中枢（上外侧面，左侧）",
+      "file": "figures/9-49.png",
+      "sha256": "29a1eafcfc8c72a26740980972f9724505104f26f5665dce412b438e571c3ebb"
+    },
+    {
+      "page": 209,
+      "caption": "图9-50　大脑皮质中枢（内侧面，右侧）",
+      "file": "figures/9-50.png",
+      "sha256": "6e2c3465896237a7771d11888bb08298fc65f78757568c4fb9166434de140c33"
+    },
+    {
+      "page": 209,
+      "caption": "图9-51　人体各部运动中枢的投影",
+      "file": "figures/9-51.png",
+      "sha256": "d3b782eba1e703fffbc5a3ce64bd751269fb864b0953a29cb860c4397d1bee62"
+    },
+    {
+      "page": 210,
+      "caption": "图9-52　人体各部感觉中枢的投影",
+      "file": "figures/9-52.png",
+      "sha256": "e55bd691947963e30af3b5831d8c13618c3131bab26715f91e09918e3b5479a7"
+    },
+    {
+      "page": 211,
+      "caption": "图9-53　纹状体和背侧丘脑示意图",
+      "file": "figures/9-53.png",
+      "sha256": "23cbfde8db07089b40ad048523f7c03aada1d01624dfa36aa245a9e72cfbfb8a"
+    },
+    {
+      "page": 212,
+      "caption": "图9-54　大脑半球的水平切面",
+      "file": "figures/9-54.png",
+      "sha256": "9499ade3c391a5f0d9156025787d7b27feea9c413cd51b64f2eac33e2f860b8e"
+    },
+    {
+      "page": 212,
+      "caption": "图9-55　内囊模式图",
+      "file": "figures/9-55.png",
+      "sha256": "0660b7d778f28e9a916716a6e35e4b0a1f1a7c440a2b48c5f31bb9bae655da80"
+    },
+    {
+      "page": 213,
+      "caption": "图9-56　脑神经",
+      "file": "figures/9-56.png",
+      "sha256": "2c8967a95226d53b1e8e5c97be1fbc70d64b63c5432569bdc1e7b1ddf3278f6c"
+    },
+    {
+      "page": 214,
+      "caption": "图9-57　神经核及其纤维示意图",
+      "file": "figures/9-57.png",
+      "sha256": "9df2d4524b70b58e4b30c8289c149d1e41dbbd3ddbca8ce152ba138c7022e6d3"
+    },
+    {
+      "page": 214,
+      "caption": "图9-58　嗅神经",
+      "file": "figures/9-58.png",
+      "sha256": "9240b56bcac617430d7b0ed4d8be5dc8c430bbdd0b8b41d77fcf5594244ad4bf"
+    },
+    {
+      "page": 215,
+      "caption": "图9-59　眶内神经（外侧面观）",
+      "file": "figures/9-59.png",
+      "sha256": "940728c766175d9e3db574bcc5e40decda9092ca21506a699cb0cc890c657ffc"
+    },
+    {
+      "page": 216,
+      "caption": "图9-60　三叉神经核团及其与中枢联系",
+      "file": "figures/9-60.png",
+      "sha256": "dc36ab64c541ab1aa8afaddc19887b79f4b04a7c895cb148bd9350ae74965543"
+    },
+    {
+      "page": 216,
+      "caption": "图9-61　三叉神经",
+      "file": "figures/9-61.png",
+      "sha256": "1b1e04496edf6123d86db0f11a8fed8c5b22fdadf76528fb378a0e8bf775834f"
+    },
+    {
+      "page": 217,
+      "caption": "图9-62　头面部皮神经分布示意图",
+      "file": "figures/9-62.png",
+      "sha256": "b924bc6ebda958184edb10c6e97780c771aff33ad39df88fccc5449379f4fb5f"
+    },
+    {
+      "page": 217,
+      "caption": "图9-63　面神经及其分支",
+      "file": "figures/9-63.png",
+      "sha256": "caa09e7277c75a0a29494b332393654b7fc1b8ebb6db2d345e3b1a59dec69674"
+    },
+    {
+      "page": 218,
+      "caption": "图9-64　面神经在面神经管内的走行",
+      "file": "figures/9-64.png",
+      "sha256": "fdf916ccb1e1996662c7c93bd92cf286315b876c2131b1bdaa0ea68d329fe6b8"
+    },
+    {
+      "page": 218,
+      "caption": "图9-65　左侧面神经麻痹",
+      "file": "figures/9-65.png",
+      "sha256": "6f2835e61d84c5840a4dfdcf106f2e526cbecaa98d6db6038aef039b65dab87b"
+    },
+    {
+      "page": 219,
+      "caption": "图9-66　前庭蜗神经",
+      "file": "figures/9-66.png",
+      "sha256": "7bd28499a37edc44060ac388128edfe344698e629ab39e5e90773f9ce81378f1"
+    },
+    {
+      "page": 219,
+      "caption": "图9-67　舌咽神经、副神经和舌下神经",
+      "file": "figures/9-67.png",
+      "sha256": "72c54b9d9876bfd2f9a712ae2fd219516421152d254041cddd1a3bf9d7ee65cd"
+    },
+    {
+      "page": 220,
+      "caption": "图9-68　迷走神经",
+      "file": "figures/9-68.png",
+      "sha256": "2565f770fb39d44dab560369245a0eb3c2c61d584bd5028493939f4eb3140a2b"
+    },
+    {
+      "page": 223,
+      "caption": "图9-69　本体感觉和精细触觉传导通路",
+      "file": "figures/9-69.png",
+      "sha256": "b0aabaf4bb566afdb710eb6064630a6099bb70ea4a32460c45dc3e3ca2a96587"
+    },
+    {
+      "page": 223,
+      "caption": "图9-70　薄束和楔束的构成",
+      "file": "figures/9-70.png",
+      "sha256": "c5621b157aa119264ca77c1eb53ea24c3a337c0d97a1da01caf8fed44505bd77"
+    },
+    {
+      "page": 224,
+      "caption": "图9-71　痛觉、温度觉和粗触觉、压觉传导通路",
+      "file": "figures/9-71.png",
+      "sha256": "eca610d134e0409e4e06e0b4dbb3789e45df5e2e43e7790a7063cd0c3f42a123"
+    },
+    {
+      "page": 224,
+      "caption": "图9-72　脊髓丘系的构成",
+      "file": "figures/9-72.png",
+      "sha256": "e0106dcc13b80ee8f309400c8efc7c888d749b833b4f6e675b6c9a4707084dff"
+    },
+    {
+      "page": 225,
+      "caption": "图9-73　视觉传导通路和瞳孔对光反射通路",
+      "file": "figures/9-73.png",
+      "sha256": "14cb17ca34eea63c2477a1ef780b5eb9de59d2e57481f6aa11028d095d40ab26"
+    },
+    {
+      "page": 227,
+      "caption": "图9-74　皮质脊髓束",
+      "file": "figures/9-74.png",
+      "sha256": "2df0190ff41cb2dd64490f6cb339c12deec6e8f7425d33935319f5d7cd3dfc3b"
+    },
+    {
+      "page": 227,
+      "caption": "图9-75　皮质核束",
+      "file": "figures/9-75.png",
+      "sha256": "9045df9f3be217e3764497eab3f4ac925e0b5c6e12b934be156a36fd8aebfe23"
+    },
+    {
+      "page": 227,
+      "caption": "图9-76　[…]皮质核束与脑干内的躯体运动核联系示意图",
+      "file": "figures/9-76.png",
+      "sha256": "efbdde5a963e749d03a4c72bd5c0f0d8214b6fb1d2853e4aeab7bb3ac8a17648"
+    },
+    {
+      "page": 229,
+      "caption": "图9-77　内脏神经系统",
+      "file": "figures/9-77.png",
+      "sha256": "671cf169ed2c594f3e51b0e19ad77fa0182c11dfa90fc0174fe9a543fe320be6"
+    },
+    {
+      "page": 230,
+      "caption": "图9-78　交感干全貌",
+      "file": "figures/9-78.png",
+      "sha256": "9d92018f2b467744d0f3a658f121a94c6a97a988d96caf1cbd9895efdf84d673"
+    },
+    {
+      "page": 232,
+      "caption": "图9-79　盆内脏神经",
+      "file": "figures/9-79.png",
+      "sha256": "01170c60d8f1521dc89f4241439ddc4c5e276ffe56b391b4463fe7045891041f"
+    },
+    {
+      "page": 233,
+      "caption": "图9-80　心传入神经与皮肤传入神经中枢投射的相互关系",
+      "file": "figures/9-80.png",
+      "sha256": "c34260fc418b8cafb8777751cb42b7d4ceba418c6fb8fb12ff9f8f8a11df2860"
+    },
+    {
+      "page": 234,
+      "caption": "图9-81　内脏疾病时的牵涉性痛区",
+      "file": "figures/9-81.png",
+      "sha256": "4eab1eeb15aba5e98827b7762bf1c76af4f4066836a18993bf28aac0c31cb291"
+    },
+    {
+      "page": 235,
+      "caption": "图9-82　脊髓的被膜",
+      "file": "figures/9-82.png",
+      "sha256": "859ba88321d25e9e5755c5f2e0a38645382b46dfb6d3666ab3c8466ea4dc4b38"
+    },
+    {
+      "page": 235,
+      "caption": "图9-83　脑的被膜模式图",
+      "file": "figures/9-83.png",
+      "sha256": "fbf766c81c44afd7c076e02107f852b405c82e83d0ebb4157e29242329588d14"
+    },
+    {
+      "page": 236,
+      "caption": "图9-84　硬脑膜与硬脑窦",
+      "file": "figures/9-84.png",
+      "sha256": "d48def986f5d187829eafcfb6b4719d7c31fff5a44b9d79e48bfecddb29c1b96"
+    },
+    {
+      "page": 236,
+      "caption": "图9-85　上矢状窦与蛛网膜粒（冠状切面）",
+      "file": "figures/9-85.png",
+      "sha256": "4827d7fc5fdd6b01ead4d34cc41048dfc193fc6f12b5717ed7da774a70ae1331"
+    },
+    {
+      "page": 237,
+      "caption": "图9-86　脑室投影",
+      "file": "figures/9-86.png",
+      "sha256": "7b97700530dd504f3953e7dfa377131078dc3f6d291ec5b8e314d47d534966d2"
+    },
+    {
+      "page": 238,
+      "caption": "图9-87　侧脑室",
+      "file": "figures/9-87.png",
+      "sha256": "2b721e3a8df5dfcaade72be471314c761996951c93cfb484114637fe3164b6c2"
+    },
+    {
+      "page": 238,
+      "caption": "图9-88　第四脑室正中孔和外侧孔",
+      "file": "figures/9-88.png",
+      "sha256": "bceeab631363518045788df97723271f681ec95a4fc4b9ae3302e18c664458ff"
+    },
+    {
+      "page": 239,
+      "caption": "图9-89　脑脊液循环模式图",
+      "file": "figures/9-89.png",
+      "sha256": "6b381c5b43f335af5205f26fc7afb667a6c0d10e6b214e4f583584d87fd3c4ea"
+    },
+    {
+      "page": 240,
+      "caption": "图9-90　脊髓的动脉",
+      "file": "figures/9-90.png",
+      "sha256": "90d1444c0718d4307f84a85bb93367046c8e6ec40defe4dcaff705d1c3770a10"
+    },
+    {
+      "page": 240,
+      "caption": "图9-91　脊髓内部的动脉分布",
+      "file": "figures/9-91.png",
+      "sha256": "3637d24f003049c2d1c22426357fb349e12b00675fd726da547efb77fcda26fd"
+    },
+    {
+      "page": 241,
+      "caption": "图9-92　脑底的动脉",
+      "file": "figures/9-92.png",
+      "sha256": "72d19edd58225e98e0206adf9b74220d734ab4359b041777768368a45c5f2cd2"
+    },
+    {
+      "page": 242,
+      "caption": "图9-93　大脑半球的动脉（内侧面）",
+      "file": "figures/9-93.png",
+      "sha256": "4faa3fff33237333c9239925c596b7074926b7b852d3846becf38afb33fec58f"
+    },
+    {
+      "page": 242,
+      "caption": "图9-94　大脑半球的动脉（外侧面）",
+      "file": "figures/9-94.png",
+      "sha256": "5eb0cc1e1c1dfc16673812e039aabfc77df32074aef894ba562907ef41d51168"
+    },
+    {
+      "page": 243,
+      "caption": "图9-95　大脑中动脉的皮质支和中央支",
+      "file": "figures/9-95.png",
+      "sha256": "aa58f0f1791a45e223034709663ff87b23f16196a2baebb345a42c55520e8777"
+    },
+    {
+      "page": 243,
+      "caption": "图9-96　大脑浅静脉（左侧）",
+      "file": "figures/9-96.png",
+      "sha256": "a0a619cf5c91f6a2f6c9ebed7e6360ba8ac1bfaaf7a3a59fad7aee9860d5491e"
+    },
+    {
+      "page": 244,
+      "caption": "图9-97　脑屏障的结构和位置关系",
+      "file": "figures/9-97.png",
+      "sha256": "e846935da821140cb869394a25bdba69c62ed7555a795747704d1083f3d738e9"
+    }
+  ]
+}

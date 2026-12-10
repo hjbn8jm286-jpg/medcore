@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:218",
+    "effectiveContentHash": "de5c48aca66ac64913b7598186a5f1d1c21428cb361bd3aba130672be18802fd",
+    "level": 1,
+    "reason": "直接回忆固定称谓。",
+    "confidence": "high",
+    "basis": "C，冲脉；阴脉之海、阳脉之海分别为任、督。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:249",
+    "effectiveContentHash": "edb0ed7542db4a4fc717064384113042447ce52b0ab4e9de9c49648d2eee0308",
+    "level": 2,
+    "reason": "区分学说形成时期的经验、导引、理论和穴位总结，与学说形成之后的近现代教材整理。",
+    "confidence": "medium",
+    "basis": "ABCE；题解提供形成与传播的语境，D若泛指早期记载则措辞偏宽，建议明示近现代教材。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:219",
+    "effectiveContentHash": "33eb505a909d0257ce1dbad489c3638a2377ee86573b16b53bb72d16cdcc68de",
+    "level": 2,
+    "reason": "比对教材特指的季胁与范围较宽的胁肋，选更准确的起点术语。",
+    "confidence": "medium",
+    "basis": "D；胁肋为泛称而不是教材所指季胁这一具体部位；可在题干补“本版的具体名称”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:503",
+    "effectiveContentHash": "11175caca45eabf5ffe307837dac2671b45c605dcae98605e60bbaca16de36d9",
+    "level": 2,
+    "reason": "用足三阳从头走足的共同规律按足/手、阴/阳区别三个选项。",
+    "confidence": "high",
+    "basis": "第98页，BDE；不是按新病例推断运行。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:220",
+    "effectiveContentHash": "d157b08d57ffa54a8da9590c05b13c71d8bf0b29a422c42c77405281fdad23e2",
+    "level": 1,
+    "reason": "直接回忆寸口属于手太阴肺经途经处。",
+    "confidence": "high",
+    "basis": "E；题目指中医经脉循行。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:546",
+    "effectiveContentHash": "3b68e679424ceb72384fc3aa1bf6bafc3e6d4d8049c3f7230f46add3a0a3904f",
+    "level": 1,
+    "reason": "在备选经脉中直接识别教材明示到巅顶的两路。",
+    "confidence": "high",
+    "basis": "第107–108、111页，BD；不要求列举所有未出现的经脉。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:221",
+    "effectiveContentHash": "cff60b62f76e83fe039e93fe8d4f0ef7ca3d397a75783e0a72ba6f2df3b3891f",
+    "level": 1,
+    "reason": "直接回忆阴阳跷脉交会于哪一已学部位。",
+    "confidence": "high",
+    "basis": "C，目内眦。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:222",
+    "effectiveContentHash": "2453b032964d4e96af8c37c3b7fe588d5b51d705f01ce1e6c0cb8079107d9d24",
+    "level": 1,
+    "reason": "再认足三阳四类循行方向中的固定规律。",
+    "confidence": "high",
+    "basis": "C，从头走足。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:223",
+    "effectiveContentHash": "3709beaa5f62fc057fa06b4f9eb88f7fe48095e929d690dfcccf2690bd4ed57f",
+    "level": 2,
+    "reason": "依八寸上下分段，对照肝经与脾经前后次序，不因中医尺度题升到应用级。",
+    "confidence": "medium",
+    "basis": "B；下段肝前脾中；交叉点本身建议用“低于”以免把边界等号理解进“以下”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:224",
+    "effectiveContentHash": "8edab56ecd104e1af5adebe4aae0f4420cbd63ba90a5e85caccce2df5fc5d8a5",
+    "level": 2,
+    "reason": "由绕腹腰痛和带下增多这一带脉典型组合在熟悉关系中鉴别；不依产后背景额外推导。",
+    "confidence": "medium",
+    "basis": "C；本题仅传统经络框架，不作疾病诊断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:225",
+    "effectiveContentHash": "a41443e0dff6b44db4d312a79fe20f6fdd6d45d4df3ef8a543f4154792b6cfba",
+    "level": 2,
+    "reason": "区别十二正经的正式表里配对与奇经阴阳跷相会但不组成正式表里对。",
+    "confidence": "high",
+    "basis": "A，B–E为标准配对。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:226",
+    "effectiveContentHash": "765e5084c48930f079ce51b2349e2ef7506c1caf85e4e1c9db7a3e74fea7d368",
+    "level": 2,
+    "reason": "辨析主干与分支的分类依据，排除把常见粗细、深浅或走向当作定义。",
+    "confidence": "high",
+    "basis": "D；题干已问“主要”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:227",
+    "effectiveContentHash": "f2ce50ec5a78a8337b1e0cf95b0946d00e38f3b2c3010813b4627f4ceb45f3c9",
+    "level": 1,
+    "reason": "直接回忆胆经与阳跷脉共同交会的固定部位。",
+    "confidence": "medium",
+    "basis": "C，项后；目外眦是胆经起点，不等于二者交会。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:228",
+    "effectiveContentHash": "d448dee0281208d006e535fd6a0010cbdf482511ff49a75e3ffff99626cd590e",
+    "level": 1,
+    "reason": "直接把约束骨骼、主管关节运动关联到经筋的固定功能。",
+    "confidence": "high",
+    "basis": "C；其他选项不具此主要定位。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:229",
+    "effectiveContentHash": "11097923781896e5b4044517fd42c7d543bb18573e63ced3855096082f3bef38",
+    "level": 1,
+    "reason": "由司眼睑开合直接认出跷脉。",
+    "confidence": "high",
+    "basis": "A；包括阴跷、阳跷配合。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:230",
+    "effectiveContentHash": "b104bcf9c323199490087ceb96c46077d5c4c6fc614247ff4d18e6de9f1f370d",
+    "level": 1,
+    "reason": "直接回忆胆经起点。",
+    "confidence": "high",
+    "basis": "C，目外眦；仅经过不符合“起于”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:231",
+    "effectiveContentHash": "ed358e2d458298f6e62f2ea092012a5fb0891a86e9e581e507e3cd4d948eda71",
+    "level": 1,
+    "reason": "直接回忆教材中足太阳膀胱经“入颅络脑”的循行。",
+    "confidence": "high",
+    "basis": "D；肾藏象关系不是经脉途经。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:232",
+    "effectiveContentHash": "aef234b2f71e5db1b25e757fd20ec4c793b95c936dacda9a295c875dddb8e090",
+    "level": 1,
+    "reason": "由习题册对“溢奇邪”“通荣卫”的固定术语对应再认孙络。",
+    "confidence": "medium",
+    "basis": "E；依据为配套习题词，非声称已定位主教材页。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:233",
+    "effectiveContentHash": "0256748f74f3f8593bf4588ab3357d8471eb9ccbe9377699124afcd201035e3c",
+    "level": 2,
+    "reason": "在所列通路中理解正经主干、奇经调节及经别络脉分支的层级。",
+    "confidence": "high",
+    "basis": "C，题问主要通道。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:480",
+    "effectiveContentHash": "a3872915b7ed49467fc45b7bde2813458216eb22925be71a7035da4681870eec",
+    "level": 1,
+    "reason": "由固定循行口诀直接识别十二经别。",
+    "confidence": "high",
+    "basis": "第115页，C；其它类别不以离入出合命名。"
+  }
+]

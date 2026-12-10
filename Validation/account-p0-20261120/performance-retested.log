@@ -1,0 +1,11 @@
+parallel logins 8/8 elapsed_s 0.1037
+push 1000/1000 batches=10 elapsed_s 0.1144
+expected timeout elapsed_s 0.0413
+PASS lost acknowledgment replay, final store includes exactly one extra record
+pull 1001/1001 elapsed_s 0.0755
+weak network: logical writes=20, TCP attempts= 25 injected disconnects= 5 unrecovered=0, p50_s= 0.107 p95_s= 0.213
+process RSS KiB at end 50544
+sqlite incl WAL+SHM bytes 1503232
+worker CPU user_s/system_s 0.8174 0.1286
+PASS process restart: same session and 1021 payloads
+PASS backup integrity/content equality, credential storage and synthetic access log scan

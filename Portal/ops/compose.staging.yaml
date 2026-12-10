@@ -1,0 +1,53 @@
+name: medcore-portal-staging
+services:
+  api:
+    build:
+      context: ../../Server
+      dockerfile: deploy/Dockerfile
+    command: ["gunicorn","--no-control-socket","--bind=0.0.0.0:8000","--threads=4","account:app"]
+    environment:
+      MEDCORE_AUTH_DB: /data/accounts.sqlite
+      MEDCORE_AUTH_SECRET_FILE: /run/secrets/account_key
+    secrets: [account_key]
+    volumes: [staging_accounts:/data]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  portal:
+    build:
+      context: ../..
+      dockerfile: Portal/Dockerfile
+    environment:
+      PORTAL_DB: /data/portal.sqlite
+      PORTAL_ORIGIN: ${PORTAL_ORIGIN:-http://127.0.0.1:51840}
+      PORTAL_API: http://api:8000
+      PORTAL_RELEASES: /release/releases.json
+      PORTAL_DOWNLOADS: /release/downloads
+      PORTAL_SECRET_FILE: /run/secrets/site_key
+      PORTAL_ADMIN_IDS: ${PORTAL_STAGE_ADMIN_IDS:-}
+    ports: ["127.0.0.1:51840:8000"]
+    secrets: [site_key]
+    volumes:
+      - staging_portal:/data
+      - ./stage-releases.json:/release/releases.json:ro
+      - ./platform-releases.json:/release/platform-releases.json:ro
+      - ../../Server/deploy/public-mac/downloads:/release/downloads:ro
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    depends_on: [api]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+secrets:
+  account_key:
+    file: ${PORTAL_STAGE_ACCOUNT_KEY:?Provide a staging key file}
+  site_key:
+    file: ${PORTAL_STAGE_SITE_KEY:?Provide a different staging key file}
+volumes:
+  staging_accounts:
+  staging_portal:

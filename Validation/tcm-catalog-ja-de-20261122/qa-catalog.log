@@ -1,0 +1,4 @@
+ja baseline: 0/49 exact target labels, 0 direct catalog keys, 231 unrelated keys preserved
+ja staged: 49/49 exact target labels, 49 direct catalog keys, 231 unrelated keys preserved
+de baseline: 0/49 exact target labels, 0 direct catalog keys, 231 unrelated keys preserved
+de staged: 49/49 exact target labels, 49 direct catalog keys, 231 unrelated keys preserved

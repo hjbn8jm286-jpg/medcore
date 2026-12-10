@@ -1,0 +1,170 @@
+--- a/Server/account.py
++++ b/Server/account.py
+@@ -107,16 +107,31 @@
+ 
+ @app.post("/v1/auth/email/code/request")
+ def request_code():
++    return issue_code(reset=False)
++
++
++@app.post("/v1/auth/email/password/reset/request")
++def request_reset():
++    return issue_code(reset=True)
++
++
++def issue_code(reset):
+     address = mailbox()
+     limit("mail-ip:"+str(request.remote_addr), 20, 3600)
+     limit("mail:"+address, 1, 60)
+     code = f"{secrets.randbelow(1000000):06d}"
+-    hashed = digest(address+"\0"+code)
+-    db().execute("INSERT OR REPLACE INTO challenges VALUES(?,?,?,5)", (address, hashed, int(time.time())+600))
+-    try:
+-        send_mail(address, code)
++    if reset and not db().execute("SELECT 1 FROM accounts WHERE email=?", (address,)).fetchone():
++        return "", 204
++    identity = ("reset:" if reset else "") + address
++    hashed = digest(identity+"\0"+code)
++    db().execute("INSERT OR REPLACE INTO challenges VALUES(?,?,?,5)", (identity, hashed, int(time.time())+600))
++    try:
++        if reset:
++            send_code(address, code, reset=True)
++        else:
++            send_mail(address, code)
+     except (OSError, smtplib.SMTPException, KeyError, ValueError):
+-        db().execute("DELETE FROM challenges WHERE email=? AND hashed=?", (address, hashed))
++        db().execute("DELETE FROM challenges WHERE email=? AND hashed=?", (identity, hashed))
+         abort(503)
+     return "", 204
+ 
+@@ -131,25 +146,45 @@
+ 
+ @app.post("/v1/auth/email/code")
+ def login_code():
++    return verify_code(reset=False)
++
++
++@app.post("/v1/auth/email/password/reset")
++def reset_password():
++    return verify_code(reset=True)
++
++
++def verify_code(reset):
+     address, code = mailbox(), field("code")
+     if not (code.isascii() and code.isdecimal() and len(code) == 6):
+         abort(400)
+     password = request.json.get("password")
++    if reset and password is None:
++        abort(400)
+     if password is not None and (not isinstance(password, str) or not 8 <= len(password) <= 256):
+         abort(400)
+     limit("code-ip:"+str(request.remote_addr), 50, 600)
++    identity = ("reset:" if reset else "") + address
+     with transaction():
+-        row = db().execute("SELECT * FROM challenges WHERE email=? AND remaining>0 AND expires>?", (address,time.time())).fetchone()
+-        success = row and hmac.compare_digest(row["hashed"],digest(address+"\0"+code))
++        row = db().execute("SELECT * FROM challenges WHERE email=? AND remaining>0 AND expires>?", (identity,time.time())).fetchone()
++        success = row and hmac.compare_digest(row["hashed"],digest(identity+"\0"+code))
+         if success:
+-            db().execute("DELETE FROM challenges WHERE email=?", (address,))
++            db().execute("DELETE FROM challenges WHERE email=?", (identity,))
++            existing = db().execute("SELECT id,password FROM accounts WHERE email=?", (address,)).fetchone()
++            if reset and not existing:
++                abort(401)
++            if password is not None and existing and existing["password"] and not reset:
++                abort(409)
+             db().execute("INSERT INTO accounts(id,email,created) VALUES(?,?,?) ON CONFLICT(email) DO NOTHING", (secrets.token_hex(16),address,int(time.time())))
+             if password is not None:
+                 db().execute("UPDATE accounts SET password=? WHERE email=?", (generate_password_hash(password, method="pbkdf2:sha256:600000"),address))
+                 db().execute("DELETE FROM sessions WHERE account=(SELECT id FROM accounts WHERE email=?)",(address,))
++            if reset:
++                db().execute("DELETE FROM challenges WHERE email=?", (address,))
++                return "", 204
+             return session(db().execute("SELECT id FROM accounts WHERE email=?", (address,)).fetchone()[0])
+         if row:
+-            db().execute("UPDATE challenges SET remaining=remaining-1 WHERE email=?", (address,))
++            db().execute("UPDATE challenges SET remaining=remaining-1 WHERE email=?", (identity,))
+     abort(401)
+ 
+ 
+--- a/Server/smtp_delivery.py
++++ b/Server/smtp_delivery.py
+@@ -16,7 +16,7 @@
+     return value
+ 
+ 
+-def send_code(address, code):
++def send_code(address, code, *, reset=False):
+     mode = setting('SMTP_SECURITY', 'ssl')
+     if mode not in ('ssl', 'starttls'):
+         raise ValueError('SMTP_SECURITY must be ssl or starttls; plaintext SMTP is forbidden')
+@@ -24,8 +24,9 @@
+     if not 1 <= port <= 65535:
+         raise ValueError('Invalid SMTP_PORT')
+     message = EmailMessage()
+-    message['From'], message['To'], message['Subject'] = setting('SMTP_FROM'), address, 'MedCore 登录验证码'
+-    message.set_content(f'本次登录验证码为 {code}，十分钟内有效。非本人操作请忽略。')
++    purpose = '密码重置' if reset else '登录'
++    message['From'], message['To'], message['Subject'] = setting('SMTP_FROM'), address, f'MedCore {purpose}验证码'
++    message.set_content(f'本次{purpose}验证码为 {code}，十分钟内有效。非本人操作请忽略。')
+     context = ssl.create_default_context()
+     if mode == 'ssl':
+         connection = smtplib.SMTP_SSL(setting('SMTP_HOST'), port, timeout=12, context=context)
+--- /dev/null
++++ b/Server/test_password_recovery.py
+@@ -0,0 +1,55 @@
++import time
++import unittest
++from unittest.mock import patch
++from test_account import account
++
++
++class Recovery(unittest.TestCase):
++    def test_reset_expiry_purpose_and_session_revocation(self):
++        c = account.app.test_client()
++        address = 'recovery@example.com'
++        def post(path, **fields):
++            return c.post('/v1/auth/email/' + path, json=dict(email=address, **fields))
++        def send(path, target):
++            with patch.object(account, target) as delivery:
++                self.assertEqual(post(path).status_code, 204)
++                return delivery.call_args.args[1]
++
++        now = time.time()
++        login = send('code/request', 'send_mail')
++        with patch('account.time.time', return_value=now+610):
++            self.assertEqual(post('code', code=login).status_code, 401)
++            regcode = send('code/request', 'send_mail')
++            session = post('code', code=regcode, password='first-password').json
++        auth = dict(Authorization='Bearer '+session['accessToken'])
++        with patch('account.time.time', return_value=now+700):
++            code = send('password/reset/request', 'send_code')
++            self.assertEqual(post('code', code=code).status_code, 401)
++            self.assertEqual(post('password/reset', code=code, password='second-password').status_code, 204)
++            self.assertEqual(post('password/reset', code=code, password='second-password').status_code, 401)
++            self.assertEqual(post('password', password='first-password').status_code, 401)
++            self.assertEqual(post('password', password='second-password').json['userID'], session['userID'])
++            self.assertEqual(c.get('/v1/contributions/mine', headers=auth).status_code, 401)
++
++    def test_session_expiration_and_challenge_storage(self):
++        c = account.app.test_client()
++        address = "expiry@example.com"
++        with patch.object(account, "send_mail") as mail:
++            self.assertEqual(c.post("/v1/auth/email/code/request", json={"email": address}).status_code, 204)
++            code = mail.call_args.args[1]
++        with account.app.app_context():
++            saved = account.db().execute("SELECT hashed FROM challenges WHERE email=?", (address,)).fetchone()[0]
++            self.assertEqual(saved, account.digest(address + "\0" + code))
++        self.assertEqual(c.post("/v1/auth/email/code/request", json={"email": address}).status_code, 429)
++        session = c.post("/v1/auth/email/code", json={"email": address, "code": code}).json
++        auth = {"Authorization": "Bearer " + session["accessToken"]}
++        self.assertEqual(c.get("/v1/contributions/mine", headers=auth).status_code, 200)
++        with patch("account.time.time", return_value=time.time() + 31*86400):
++            self.assertEqual(c.get("/v1/contributions/mine", headers=auth).status_code, 401)
++
++    def test_absent_account(self):
++        c = account.app.test_client()
++        self.assertEqual(c.post('/v1/auth/email/password',json={'email':'missing@example.com','password':'test-password'}).status_code,401)
++        with patch.object(account,'send_code') as delivery:
++            self.assertEqual(c.post('/v1/auth/email/password/reset/request',json={'email':'missing@example.com'}).status_code,204)
++            delivery.assert_not_called()

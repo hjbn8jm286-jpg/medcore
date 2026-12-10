@@ -1,0 +1,983 @@
+--- a/MedCore.App/MainWindow.axaml
++++ b/MedCore.App/MainWindow.axaml
+@@ -12,10 +12,10 @@
+     <KeyBinding Gesture="Ctrl+N" Command="{Binding NewWindow}"/>
+     <KeyBinding Gesture="Ctrl+Q" Command="{Binding Quit}"/>
+   </Window.KeyBindings>
+-  <Grid ColumnDefinitions="220,*">
+-    <Border Grid.Column="0" Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
++  <Grid x:Name="WorkspaceShell" ColumnDefinitions="220,0,*">
++    <Border x:Name="WorkspaceRail" Grid.Column="0" Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
+             BorderBrush="{DynamicResource SystemControlForegroundBaseLowBrush}" BorderThickness="0,0,1,0">
+-      <StackPanel Margin="12,20,12,12" Spacing="4">
++      <StackPanel x:Name="FlatSidebar" Margin="12,20,12,12" Spacing="4">
+         <TextBlock Text="MedCore" FontSize="20" FontWeight="Bold" Margin="8,0,0,16"/>
+         <ListBox x:Name="Nav" SelectionChanged="OnNavChanged" Background="Transparent">
+           <ListBoxItem Content="题库资源" Tag="practice"/>
+@@ -36,6 +36,8 @@
+         </ListBox>
+       </StackPanel>
+     </Border>
+-    <ContentControl Grid.Column="1" x:Name="Host"/>
++    <GridSplitter Grid.Column="1" x:Name="WorkspaceRailSplitter" IsVisible="False"
++                  ResizeDirection="Columns" ResizeBehavior="PreviousAndNext"/>
++    <ContentControl Grid.Column="2" x:Name="Host"/>
+   </Grid>
+ </Window>
+--- a/MedCore.App/MainWindow.axaml.cs
++++ b/MedCore.App/MainWindow.axaml.cs
+@@ -17,14 +17,92 @@
+     public ICommand Quit { get; }
+ 
+     private PortableRouteLocalization? _routeLocale;
++    private GroupedMainSidebar? _groupedSidebar;
++
++    private void ConfigureGroupedSidebar()
++    {
++        if (!OperatingSystem.IsLinux() && !Environment.GetCommandLineArgs().Contains(GroupedMainSidebar.FeatureSwitch,StringComparer.Ordinal)) return;
++        var rail=this.FindControl<Border>("WorkspaceRail")!;
++        var original=rail.Child!;
++        rail.Child=null;
++        // Keep original ListBox and all existing command/function routing, even though the list is not mounted in the pilot.
++        var group=new GroupedMainSidebar((OperatingSystem.IsLinux()?MacCatalogWorkspace.Count:App.Catalog.Count),SelectRoute,App.Store is not null,InstalledEditions,ChooseInstalledEdition);
++        rail.Child=new Grid { Children={original,group} };
++        original.IsVisible=false;
++        var cols=this.FindControl<Grid>("WorkspaceShell")!.ColumnDefinitions;
++        cols[0].Width=new GridLength(GroupedMainSidebar.IdealRail);
++        cols[0].MinWidth=GroupedMainSidebar.MinRail;
++        cols[0].MaxWidth=GroupedMainSidebar.MaxRail;
++        cols[1].Width=new GridLength(4);
++        this.FindControl<GridSplitter>("WorkspaceRailSplitter")!.IsVisible=true;
++        _groupedSidebar=group;
++    }
++
++    private static IReadOnlyList<InstalledSidebarEdition> InstalledEditions() =>
++        InstalledSidebarEditions.Available(App.Catalog,App.Bank);
++
++    private bool ChooseInstalledEdition(InstalledSidebarEdition requested)
++    {
++        if (!InstalledEditions().Contains(requested)) return false;
++        var host=this.FindControl<ContentControl>("Host")!;
++        if(host.Content is PracticeView active && active.MatchesExactSidebarEdition(requested.Subject,requested.Isbn))
++            return true;
++        // Do not tear down the mounted reader/exam while there is any unfinished durable draft.
++        try { if(App.Store.ResumeTimedExam(App.Bank) is not null) return false; }
++        catch (Exception error) when (error is Microsoft.Data.Sqlite.SqliteException or IOException or
++            InvalidDataException or InvalidOperationException or System.Text.Json.JsonException) { return false; }
++        var target=new PracticeView(requested.Subject,null,requested.Isbn);
++        if(!target.MatchesExactSidebarEdition(requested.Subject,requested.Isbn)) return false;
++        SelectRoute("practice");
++        host.Content=target;
++        ApplySelectedLocale();
++        return true;
++    }
++
++    private void OpenCatalogPractice(string subject,string isbn,string chapter,string? kind)
++    {
++        if(string.IsNullOrWhiteSpace(isbn)||!App.Bank.Any(q=>q.CatalogEditionID==isbn&&q.Textbook==subject&&
++            (string.IsNullOrEmpty(chapter)||q.Chapter==chapter)&&(kind is null||q.Kind==kind)))return;
++        var practice=new PracticeView(subject,chapter,isbn);
++        if(!practice.MatchesExactSidebarEdition(subject,isbn))return;
++        if(kind is not null && practice.FindControl<ComboBox>("KindBox") is {} picker)picker.SelectedItem=kind;
++        this.FindControl<ContentControl>("Host")!.Content=practice;
++        ApplySelectedLocale();
++    }
++
++    private void SelectRoute(string id)
++    {
++        var nav=this.FindControl<ListBox>("Nav")!;
++        var route=nav.Items.OfType<ListBoxItem>().FirstOrDefault(item=>Equals(item.Tag,id));
++        if(route is not null)
++        {
++            if(ReferenceEquals(nav.SelectedItem,route) && OperatingSystem.IsLinux() &&
++               id is ("practice" or "library") && this.FindControl<ContentControl>("Host")!.Content is PracticeView)
++                this.FindControl<ContentControl>("Host")!.Content=new MacCatalogWorkspace(
++                    id=="practice"?"题库资源":"教材资源库",OpenCatalogPractice);
++            nav.SelectedItem=route;
++            ApplySelectedLocale();
++            // Both Mac-equivalent Library labels may target the same existing native route.
++            _groupedSidebar?.SetActive(id);
++        }
++    }
+     private PortableLocalePreference? _localePreference;
+     private void ApplySelectedLocale()
+     {
+         if (_routeLocale is null || this.FindControl<ListBox>("Nav") is not { } nav) return;
+         _routeLocale.ApplyNavigation(this,nav);
++        _groupedSidebar?.ApplyCaptionLocale(_routeLocale.CurrentCatalog);
++        if(nav.SelectedItem is ListBoxItem selected && selected.Tag is string id)
++            _groupedSidebar?.SetActive(id);
+         if (nav.SelectedItem is ListBoxItem item &&
+             this.FindControl<ContentControl>("Host")?.Content is Control routed)
++        {
++            if(routed is MacCatalogWorkspace catalog) catalog.UseLocale(_routeLocale.CurrentCatalog);
++            if(routed is MacSettingsWorkspace settings) settings.UseLocale(_routeLocale.CurrentCatalog);
++            if(routed is ReviewWorkspace review) review.UseLocale(_routeLocale.CurrentCatalog);
++            if(routed is KnowledgeWorkspace knowledge) knowledge.UseLocale(_routeLocale.CurrentCatalog);
+             _routeLocale.ApplyRoute(routed,item.Tag as string ?? "practice");
++        }
+     }
+ 
+     public MainWindow()
+@@ -39,6 +117,7 @@
+ 
+         AvaloniaXamlLoader.Load(this);
+         DataContext = this;
++        ConfigureGroupedSidebar();
+         var profile = App.Store?.DataDirectory;
+         _localePreference = profile is null ? null : new PortableLocalePreference(profile);
+         _routeLocale = new PortableRouteLocalization(_localePreference?.Read());
+@@ -100,12 +179,17 @@
+         var host = this.FindControl<ContentControl>("Host")!;
+         host.Content = (item.Tag as string) switch
+         {
++            "mistakes" when OperatingSystem.IsLinux() => new ReviewWorkspace(false),
++            "favorites" when OperatingSystem.IsLinux() => new ReviewWorkspace(true),
+             "mistakes" => new QuestionListView(QuestionListView.Mode.Mistakes),
+             "favorites" => new QuestionListView(QuestionListView.Mode.Favorites),
++            "practice" when OperatingSystem.IsLinux() => new MacCatalogWorkspace("题库资源",OpenCatalogPractice),
++            "library" when OperatingSystem.IsLinux() => new MacCatalogWorkspace("教材资源库",OpenCatalogPractice),
+             "library" => new LibraryView(),
+             "textbook" => new TextbookView(),
+             "private" => new PrivateBankView(),
+             "exam" => new ExamView(),
++            "knowledge" when OperatingSystem.IsLinux() => new KnowledgeWorkspace(),
+             "knowledge" => new KnowledgeView(),
+             "dedup" => new DedupView(),
+             "stats" => new StatsView(),
+@@ -113,17 +197,22 @@
+             "account" => new AccountView(),
+             "ai" => new AiView(),
+             "contribute" => new ContributionView(),
++            "settings" when OperatingSystem.IsLinux() => new MacSettingsWorkspace(),
+             "settings" => new SettingsView(),
+             _ => new PracticeView()
+         };
+-        if(host.Content is SettingsView settings && _routeLocale is not null)
+-            settings.ConfigureLanguage(_routeLocale.Code, code =>
+-            {
+-                if (_localePreference?.Save(code) != true) return false;
+-                _routeLocale.Select(code);
+-                ApplySelectedLocale();
+-                return true;
+-            });
++        bool ChangeLanguage(string code)
++        {
++            if (_localePreference?.Save(code) != true || _routeLocale is null) return false;
++            _routeLocale.Select(code);
++            ApplySelectedLocale();
++            return true;
++        }
++        if (_routeLocale is not null)
++        {
++            if(host.Content is SettingsView settings) settings.ConfigureLanguage(_routeLocale.Code,ChangeLanguage);
++            else if(host.Content is MacSettingsWorkspace grouped) grouped.ConfigureLanguage(_routeLocale.Code,ChangeLanguage);
++        }
+         ApplySelectedLocale();
+ 
+     }
+--- a/MedCore.App/MedCore.App.csproj
++++ b/MedCore.App/MedCore.App.csproj
+@@ -53,4 +53,16 @@
+     </GetFileHash>
+     <Error Condition="'$(_OfficialBankActualHash)' != '$(OfficialBankReleasePin)'" Text="MedCore release bank inventory does not match the independent release pin." />
+   </Target>
++  <ItemGroup Condition="'$(LocalKnowledgePreviewPin)' != ''">
++    <AssemblyMetadata Include="MedCoreLocalKnowledgePreviewPin" Value="$(LocalKnowledgePreviewPin)" />
++  </ItemGroup>
++  <ItemGroup Condition="'$(LocalKnowledgeImagePin)' != ''">
++    <AssemblyMetadata Include="MedCoreLocalKnowledgeImagePin" Value="$(LocalKnowledgeImagePin)" />
++  </ItemGroup>
++  <Target Name="RejectBundledLocalKnowledgePreview" BeforeTargets="CoreCompile">
++    <Error Condition="'$(LocalKnowledgeImagePin)' != '' And '$(MedCoreDistributionChannel)' != 'private-qa'" Text="Local image pin requires an explicitly private QA build." />
++    <Error Condition="Exists('Assets/LocalKnowledgeImages')" Text="Never bundle Mac local study images in release assets." />
++    <Error Condition="'$(LocalKnowledgePreviewPin)' != '' And '$(MedCoreDistributionChannel)' != 'private-qa'" Text="Local knowledge pin requires an explicitly private QA build." />
++    <Error Condition="Exists('Assets/LocalPublicKnowledgePreview.json')" Text="Never bundle the Mac local knowledge preview in release assets." />
++  </Target>
+ </Project>
+--- a/MedCore.App/Localization/PortableRouteLocalization.cs
++++ b/MedCore.App/Localization/PortableRouteLocalization.cs
+@@ -12,6 +12,7 @@
+     readonly System.Runtime.CompilerServices.ConditionalWeakTable<Control, PreviousText> previous = new();
+     sealed record PreviousText(string Key,string Display);
+     public string Code => catalog.Code;
++    internal InterfaceCatalog CurrentCatalog => catalog;
+     public void Select(string code) => catalog=catalog.For(code);
+ 
+     void Replace(Control element,string current,string key,Action<string> assign)
+--- /dev/null
++++ b/MedCore.App/Views/GroupedMainSidebar.cs
+@@ -0,0 +1,114 @@
++using Avalonia;
++using Avalonia.Automation;
++using Avalonia.Controls;
++using Avalonia.Controls.Primitives;
++using Avalonia.Media;
++using MedCore.Portable.Localization;
++
++namespace MedCore.App.Views;
++
++// Opt-in skeleton. Stable keys are never localized; invoke existing routes only.
++internal sealed class GroupedMainSidebar : UserControl
++{
++    public const int MinRail = 175, IdealRail = 192, MaxRail = 240;
++    public const string FeatureSwitch="--grouped-main-sidebar";
++    static readonly string[] CompatibilityRoutes=["textbook","private","dedup","ai","contribute","account"];
++    readonly List<(TextBlock text,string key)> captions=[];
++    readonly Dictionary<string,(string action,Button button,TextBlock text,string key)> rows=new(StringComparer.Ordinal);
++    readonly int catalogCount;
++    readonly Action<string> select;
++    readonly StackPanel content=new(){Spacing=2,Margin=new Thickness(8,8,8,0)};
++    readonly StackPanel footer=new(){Spacing=2,Margin=new Thickness(8,0,8,6)};
++
++    public GroupedMainSidebar(int catalogCount,Action<string> select,bool reportsLocalStorage, Func<IReadOnlyList<InstalledSidebarEdition>> editions, Func<InstalledSidebarEdition,bool> choose)
++    {
++        this.catalogCount=catalogCount;
++        this.select=select;
++        Name="GroupedMainSidebar";
++        var shell=new DockPanel{LastChildFill=true};
++        DockPanel.SetDock(footer,Dock.Bottom);
++        shell.Children.Add(footer);
++        shell.Children.Add(new ScrollViewer{Content=content,HorizontalScrollBarVisibility=ScrollBarVisibility.Disabled});
++        Content=shell;
++        AddHeading("学习");
++        Add(content,"practice","practice","题库资源");
++        Add(content,"mistakes","mistakes","错题复习");
++        Add(content,"favorites","favorites","我的收藏");
++        Add(content,"exam","exam","组卷模考");
++        Add(content,"knowledge","knowledge","知识点");
++        AddHeading("教材与题库");
++        Add(content,"all-textbooks","library","全部教材（%lld）");
++        var switchRow=Add(content,"switch-installed","","切换已安装教材");
++        switchRow.IsEnabled=editions().Count>0;
++        var choices=new StackPanel{Spacing=3};
++        var flyout=new Flyout{Content=new ScrollViewer{Content=choices,MaxHeight=430,Width=320}};
++        flyout.Opening+=(_,_)=>{
++            choices.Children.Clear();
++            foreach(var choice in editions())
++            {
++                var button=new Button{Content=new TextBlock{Text=choice.Caption,TextWrapping=TextWrapping.Wrap},
++                    HorizontalAlignment=Avalonia.Layout.HorizontalAlignment.Stretch};
++                AutomationProperties.SetName(button,choice.Caption);
++                AutomationProperties.SetAutomationId(button,"sidebar-isbn-"+choice.Isbn);
++                button.Click+=(_,_)=>{if(choose(choice))flyout.Hide();};
++                choices.Children.Add(button);
++            }
++        };
++        switchRow.Flyout=flyout;
++        AddHeading("工作空间");
++        Add(content,"library","library","教材资源库");
++        Add(content,"stats","stats","个人管理");
++        Add(content,"io","io","导入与导出");
++        var more=new Expander{HorizontalAlignment=Avalonia.Layout.HorizontalAlignment.Stretch};
++        var moreHeading=new TextBlock{TextWrapping=TextWrapping.Wrap};
++        more.Header=moreHeading;captions.Add((moreHeading,"更多"));
++        var actions=new StackPanel{Spacing=2};
++        var keys=new[]{"教材阅读","私人题库","智能去重","AI 辅助","社区投稿","账号与同步"};
++        for(int i=0;i<CompatibilityRoutes.Length;i++)
++            Add(actions,CompatibilityRoutes[i],CompatibilityRoutes[i],keys[i]);
++        more.Content=actions;content.Children.Add(more);
++        Add(footer,"settings","settings","设置");
++        if(reportsLocalStorage)
++        {
++            var storage=new TextBlock{MinHeight=24,Margin=new Thickness(8,0),TextWrapping=TextWrapping.Wrap};
++            AutomationProperties.SetAutomationId(storage,"sidebar-local-save");
++            captions.Add((storage,"本机保存"));footer.Children.Add(storage);
++        }
++    }
++
++    void AddHeading(string key)
++    {
++        var title=new TextBlock{FontWeight=FontWeight.SemiBold,Margin=new Thickness(8,10,0,4),TextWrapping=TextWrapping.Wrap};
++        captions.Add((title,key));content.Children.Add(title);
++    }
++    Button Add(Panel parent,string id,string action,string key)
++    {
++        var text=new TextBlock{TextWrapping=TextWrapping.Wrap,HorizontalAlignment=Avalonia.Layout.HorizontalAlignment.Left};
++        var b=new Button{Content=text,HorizontalAlignment=Avalonia.Layout.HorizontalAlignment.Stretch,IsEnabled=action.Length!=0};
++        AutomationProperties.SetAutomationId(b,"sidebar-"+id);
++        rows.Add(id,(action,b,text,key));
++        b.Click+=(_,_)=>{if(action.Length!=0){Activated=id;select(action);}};
++        parent.Children.Add(b);
++        return b;
++    }
++    string? Activated;
++    public void SetActive(string route)
++    {
++        if(Activated is null || rows[Activated].action!=route)Activated=rows.ContainsKey(route)?route:null;
++        foreach(var (id,value) in rows)
++        {
++            bool active=id==Activated;
++            if(active) value.button.Classes.Add("selected"); else value.button.Classes.Remove("selected");
++            value.button.FontWeight=active?FontWeight.SemiBold:FontWeight.Normal;
++        }
++    }
++    public void ApplyCaptionLocale(InterfaceCatalog catalog)
++    {
++        foreach(var (text,key) in captions) text.Text=catalog.Text(key);
++        foreach(var row in rows.Values)
++        {
++            row.text.Text=row.key=="全部教材（%lld）" ? catalog.IntegerFormat(row.key,catalogCount) : catalog.Text(row.key);
++            AutomationProperties.SetName(row.button,row.text.Text);
++        }
++    }
++}
+--- /dev/null
++++ b/MedCore.App/Views/InstalledSidebarEditions.cs
+@@ -0,0 +1,29 @@
++using MedCore.Core.Data;
++using MedCore.Core.Models;
++
++namespace MedCore.App.Views;
++
++internal sealed record InstalledSidebarEdition(string Subject,string Name,string Isbn)
++{
++    public string Caption => $"{Subject} · {Name} · ISBN {Isbn}";
++}
++internal static class InstalledSidebarEditions
++{
++    public static IReadOnlyList<InstalledSidebarEdition> Available(IEnumerable<TextbookCatalogEntry> catalog,IEnumerable<Question> bank)
++    {
++        var matched=bank.Where(q=>Valid(q.CatalogEditionID))
++            .Select(q=>(q.Textbook,q.CatalogEditionID!)).ToHashSet();
++        // Practice selects the one catalog entry for a title; refuse ambiguous title/ISBN ownership.
++        var subjectGroups=catalog.GroupBy(c=>c.Textbook,StringComparer.Ordinal).ToArray();
++        return subjectGroups.SelectMany(c=>c.SelectMany(b=>b.Editions.Select(e=>(Group:c,Subject:b.Textbook,Edition:e))))
++            .Where(e=>Valid(e.Edition.Isbn))
++            .GroupBy(e=>e.Edition.Isbn,StringComparer.Ordinal).Where(g=>g.Count()==1).Select(g=>g.Single())
++            .Where(e=>e.Group.Count()==1 && matched.Contains((e.Subject,e.Edition.Isbn)))
++            .Select(e=>new InstalledSidebarEdition(e.Subject,e.Edition.Name,e.Edition.Isbn))
++            .OrderBy(e=>e.Subject,StringComparer.Ordinal).ThenBy(e=>e.Name,StringComparer.Ordinal).ThenBy(e=>e.Isbn,StringComparer.Ordinal)
++            .ToArray();
++    }
++    private static bool Valid(string? isbn) => isbn is {Length:13} &&
++        (isbn.StartsWith("978",StringComparison.Ordinal)||isbn.StartsWith("979",StringComparison.Ordinal)) &&
++        isbn.All(char.IsAsciiDigit) && isbn.Select((c,i)=>(c-'0')*(i%2==0?1:3)).Sum()%10==0;
++}
+--- /dev/null
++++ b/MedCore.App/Views/PracticeView.ExactSidebar.cs
+@@ -0,0 +1,8 @@
++using Avalonia.Controls;
++namespace MedCore.App.Views;
++public partial class PracticeView
++{
++    internal bool MatchesExactSidebarEdition(string subject,string isbn) =>
++        this.FindControl<ComboBox>("TextbookBox")?.SelectedItem as string == subject &&
++        SelectedEdition()?.Isbn==isbn;
++}
+--- a/MedCore.App/Views/PracticeView.axaml
++++ b/MedCore.App/Views/PracticeView.axaml
+@@ -8,7 +8,7 @@
+     </StackPanel>
+ 
+     <!-- 筛选栏 -->
+-    <Border Grid.Row="1" Padding="10" CornerRadius="8" Margin="0,0,0,12"
++    <Border Grid.Row="1" x:Name="PracticeFilters" Padding="10" CornerRadius="8" Margin="0,0,0,12"
+             Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+       <StackPanel Orientation="Horizontal" Spacing="10">
+         <ComboBox x:Name="TextbookBox" Width="150" SelectionChanged="OnFilterChanged" PlaceholderText="教材"/>
+@@ -52,7 +52,7 @@
+       </StackPanel>
+     </ScrollViewer>
+ 
+-    <StackPanel Grid.Row="3" Orientation="Horizontal" Spacing="10" Margin="0,16,0,0">
++    <WrapPanel Grid.Row="3" Margin="0,16,0,0">
+       <Button x:Name="Submit" Content="提交答案" Click="OnSubmit"/>
+       <Button x:Name="SelfRight" Content="自评：掌握" Click="OnSelfRight" IsVisible="False"/>
+       <Button x:Name="SelfWrong" Content="自评：未掌握" Click="OnSelfWrong" IsVisible="False"/>
+@@ -60,8 +60,9 @@
+       <Button x:Name="Fav" Content="收藏" Click="OnFavorite"/>
+       <Button x:Name="OpenExact" Content="教材原文" Click="OnOpenExactEvidence"/>
+       <Button x:Name="Evidence" Content="教材依据" Click="OnEvidence"/>
++      <Button x:Name="OpenLinkedPrivateKnowledge" Content="关联私人知识点" Click="OnLinkedPrivateKnowledge"/>
+       <Button Content="翻译" Click="OnTranslate"/>
+       <Button Content="在独立窗口打开" Click="OnDetach"/>
+-    </StackPanel>
++    </WrapPanel>
+   </Grid>
+ </UserControl>
+--- a/MedCore.App/Views/PracticeView.axaml.cs
++++ b/MedCore.App/Views/PracticeView.axaml.cs
+@@ -19,6 +19,16 @@
+     private readonly List<CheckBox> _checks = new();
+ 
+     public PracticeView() : this(null, null) { }
++    internal string? PinnedQuestionId { get; }
++    internal PracticeView(Question selected)
++    {
++        AvaloniaXamlLoader.Load(this);
++        PinnedQuestionId=selected.Id;
++        this.FindControl<Border>("PracticeFilters")!.IsVisible=false;
++        _queue=[selected];
++        Show(0);
++    }
++
+ 
+     /// <summary>按教材与章节定向练习（从章节目录进入时使用）。</summary>
+     public PracticeView(string? textbook, string? chapter, string? isbn = null)
+@@ -117,23 +127,21 @@
+         var book = tb.SelectedItem as string;
+         var editionName = eb.SelectedItem as string;
+ 
+-        var chapters = new List<string>();
++
+         var edition = SelectedEdition();
+-        if (edition is not null) chapters.AddRange(edition.Chapters);
+-
+-        var bankChapters = App.Bank
+-            .Where(q => q.Textbook == book && EditionMatches(q, edition))
+-            .Select(q => q.Chapter)
+-            .Where(c => c.Length > 0)
+-            .Distinct();
+-        foreach (var chapter in bankChapters)
+-            if (!chapters.Contains(chapter)) chapters.Add(chapter);
++        var canonical = OperatingSystem.IsLinux() && edition is { Isbn.Length: > 0 }
++            ? MacCatalogWorkspace.ChaptersOf(edition.Isbn) : [];
++        var chapters = canonical.Length > 0
++            ? canonical.Select(c=>c.Title).Distinct().ToList()
++            : (edition?.Chapters ?? []).Concat(App.Bank.Where(q=>q.Textbook==book&&EditionMatches(q,edition))
++                     .Select(q=>q.Chapter).Where(c=>c.Length>0))
++                 .Distinct().OrderBy(ChapterOrdering.Order).ThenBy(x=>x).ToList();
+ 
+         _syncingFilters = true;
+         try
+         {
+             cb.ItemsSource = new[] { "全部章节" }
+-                .Concat(chapters.OrderBy(ChapterOrdering.Order).ThenBy(x => x))
++                .Concat(chapters)
+                 .ToList();
+             cb.SelectedIndex = 0;
+         }
+@@ -157,7 +165,12 @@
+         if (section is null) return;
+         var source = App.Bank.Where(q => q.Textbook == b && EditionMatches(q, SelectedEdition()) &&
+           (c is null or "全部章节" || q.Chapter == c) && q.Section.Length > 0);
+-        var names = new[] { "全部小节" }.Concat(source.Select(q => q.Section).Distinct().OrderBy(ChapterOrdering.Order).ThenBy(x => x)).ToList();
++        var actual = source.Select(q=>q.Section).ToHashSet(StringComparer.Ordinal);
++        var declared = OperatingSystem.IsLinux() && SelectedEdition() is { Isbn.Length: > 0 } edition
++            ? MacCatalogWorkspace.ChaptersOf(edition.Isbn).FirstOrDefault(ch=>ch.Title==c)?.Sections : null;
++        var names = new[] { "全部小节" }.Concat(declared is not null
++            ? declared.Where(actual.Contains)
++            : actual.OrderBy(ChapterOrdering.Order).ThenBy(x=>x)).ToList();
+         var previous = _syncingFilters;
+         _syncingFilters = true;
+         try { section.ItemsSource = names; section.SelectedIndex = 0; }
+@@ -235,6 +248,8 @@
+         var level = App.Store.LevelFor(_current) ?? IntelliLevel.Estimate(_current);
+         this.FindControl<TextBlock>("Meta")!.Text =
+             $"{_current.Textbook} · {_current.Chapter} · {_current.Kind} · {IntelliLevel.Name(level)}   第 {_index + 1}/{_queue.Count} 题";
++        if (_current.LinkedChapters.Count>0) this.FindControl<TextBlock>("Meta")!.Text +=
++            "\n关联教材章节：" + string.Join("、",_current.LinkedChapters);
+         prompt.Text = _current.Prompt;
+         this.FindControl<Border>("Result")!.IsVisible = false;
+         this.FindControl<Border>("TranslatePanel")!.IsVisible = false;
+@@ -326,7 +341,7 @@
+ 
+     private void OnNext(object? sender, RoutedEventArgs e) => Show(_index + 1);
+ 
+-    private void OnOpenExactEvidence(object? sender, RoutedEventArgs e)
++    private async void OnOpenExactEvidence(object? sender, RoutedEventArgs e)
+     {
+         if (_current is null || TopLevel.GetTopLevel(this) is not Window owner) return;
+         var selected = _current;
+@@ -334,14 +349,14 @@
+             .Where(x => x.EditionId == selected.CatalogEditionID && x.ParagraphHash is not null && !x.Inferred)
+             .ToList();
+         var stack = new StackPanel { Spacing = 8, Margin = new Avalonia.Thickness(20) };
+-        var status = new TextBlock { TextWrapping=TextWrapping.Wrap, Text = entries.Count == 0
++        var status = new TextBlock { Name="ExactEvidenceStatus",TextWrapping=TextWrapping.Wrap, Text = entries.Count == 0
+             ? "此题暂无经核验的原文段落定位。"
+             : "请选择依据。仅在本地同版教材和段落指纹一致时打开。" };
+         stack.Children.Add(status);
+-        var body = new SelectableTextBlock { TextWrapping = TextWrapping.Wrap };
++        var body = new SelectableTextBlock { Name="ExactEvidenceBody",TextWrapping = TextWrapping.Wrap };
+         foreach (var item in entries)
+         {
+-            var button = new Button { Content = item.IsHashOnly ? $"电子正文第 {item.Page} 页" : $"第 {item.Page} 页 · {item.Anchor}" };
++            var button = new Button { Name="ExactEvidenceAnchor", Content = item.IsHashOnly ? $"电子正文第 {item.Page} 页" : $"第 {item.Page} 页 · {item.Anchor}" };
+             button.Click += (_, _) =>
+             {
+                 var path=Path.Combine(App.UserDataDirectory,"Textbooks",item.EditionId+".txt");
+@@ -358,9 +373,27 @@
+             stack.Children.Add(button);
+         }
+         stack.Children.Add(body);
+-        var popup = new Window { Title = "教材原文依据", Width=760, Height=560,
+-            Content = new ScrollViewer { Content=stack } };
+-        popup.Show(owner);
++        var popup = new Window { Title = "教材原文依据", Width=760, Height=560 };
++        var frame=new DockPanel();
++        var back=new Button{Name="ReturnFromEvidence",Content="返回题目",Margin=new Avalonia.Thickness(20,10)};
++        back.Click+=(_,_)=>popup.Close();
++        DockPanel.SetDock(back,Avalonia.Controls.Dock.Bottom);frame.Children.Add(back);
++        frame.Children.Add(new ScrollViewer { Content=stack });popup.Content=frame;
++        await popup.ShowDialog(owner);
++    }
++    private async void OnLinkedPrivateKnowledge(object? sender,RoutedEventArgs e)
++    {
++        if(_current is not {} q||TopLevel.GetTopLevel(this) is not Window owner)return;
++        var rows=App.Store.LinkedPrivateKnowledge(q.Id,q.CatalogEditionID);
++        var content=new StackPanel{Margin=new Avalonia.Thickness(20),Spacing=10};
++        if(rows.Count==0)content.Children.Add(new TextBlock{Text="此题暂无关联的私人知识点。"});
++        foreach(var row in rows)
++        {
++            content.Children.Add(new TextBlock{Text=row.Title,FontWeight=FontWeight.SemiBold,TextWrapping=TextWrapping.Wrap});
++            content.Children.Add(new SelectableTextBlock{Name="LinkedPrivateKnowledgeBody",Text=row.Body,TextWrapping=TextWrapping.Wrap});
++        }
++        var window=new Window{Title="关联的私人知识点",Width=620,Height=480,Content=new ScrollViewer{Content=content}};
++        await window.ShowDialog(owner);
+     }
+     private void OnEvidence(object? sender, RoutedEventArgs e)
+     {
+--- a/MedCore.App/Views/PracticeView.ChapterPane.cs
++++ b/MedCore.App/Views/PracticeView.ChapterPane.cs
+@@ -11,7 +11,7 @@
+  StudyPaneScope? _chapterScope;
+  ContentControl? _chapterAlt;
+  ScrollViewer? _chapterQuestionHost;
+- StackPanel? _chapterButtonHost;
++ Panel? _chapterButtonHost;
+  Button? _chapterOpen;
+  Button? _chapterBack;
+  TextbookView? _chapterReader;
+@@ -21,7 +21,7 @@
+  {
+    if(Content is not Grid grid)return;
+    _chapterQuestionHost=grid.Children.OfType<ScrollViewer>().Single();
+-   _chapterButtonHost=grid.Children.OfType<StackPanel>().Single(x=>Grid.GetRow(x)==3);
++   _chapterButtonHost=grid.Children.OfType<Panel>().Single(x=>Grid.GetRow(x)==3);
+    _chapterAlt=new ContentControl {Name="ScopedChapterHost",IsVisible=false};
+    Grid.SetRow(_chapterAlt,2);grid.Children.Add(_chapterAlt);
+    var toolbar=new StackPanel{Orientation=Orientation.Horizontal,Spacing=10};
+--- a/MedCore.App/Views/SettingsView.axaml
++++ b/MedCore.App/Views/SettingsView.axaml
+@@ -2,14 +2,14 @@
+              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+              x:Class="MedCore.App.Views.SettingsView">
+   <ScrollViewer>
+-    <StackPanel Margin="24" Spacing="18" Width="640" HorizontalAlignment="Left">
+-      <TextBlock Text="设置" FontSize="24" FontWeight="Bold" Tag="mc-i18n:设置"/>
++    <StackPanel Margin="24" Spacing="18" MaxWidth="640" HorizontalAlignment="Left">
++      <TextBlock x:Name="SettingsHeading" Text="设置" FontSize="24" FontWeight="Bold" Tag="mc-i18n:设置"/>
+ 
+-      <StackPanel Spacing="6">
++      <StackPanel x:Name="LanguageGroup" Spacing="6">
+         <TextBlock Text="语言" FontWeight="SemiBold" Tag="mc-i18n:语言"/>
+         <ComboBox x:Name="InterfaceLanguage" Width="220" HorizontalAlignment="Left"/>
+       </StackPanel>
+-      <StackPanel Spacing="6">
++      <StackPanel x:Name="ThemeGroup" Spacing="6">
+         <TextBlock Text="外观主题" FontWeight="SemiBold"/>
+         <ComboBox x:Name="ThemeBox" HorizontalAlignment="Left" Width="220" SelectionChanged="OnThemeChanged">
+           <ComboBoxItem Content="跟随系统"/>
+@@ -18,7 +18,7 @@
+         </ComboBox>
+       </StackPanel>
+ 
+-      <StackPanel Spacing="6">
++      <StackPanel x:Name="EditorGroup" Spacing="6">
+         <TextBlock Text="答题输入框字号" FontWeight="SemiBold"/>
+         <StackPanel Orientation="Horizontal" Spacing="10">
+           <Slider x:Name="EditorSize" Minimum="10" Maximum="32" Width="300" TickFrequency="1"
+@@ -27,7 +27,7 @@
+         </StackPanel>
+       </StackPanel>
+ 
+-      <StackPanel Spacing="6">
++      <StackPanel x:Name="ReaderGroup" Spacing="6">
+         <TextBlock Text="教材正文字号" FontWeight="SemiBold"/>
+         <StackPanel Orientation="Horizontal" Spacing="10">
+           <Slider x:Name="TextbookSize" Minimum="10" Maximum="32" Width="300" TickFrequency="1"
+@@ -36,7 +36,7 @@
+         </StackPanel>
+       </StackPanel>
+ 
+-      <StackPanel Spacing="6">
++      <StackPanel x:Name="ExamCountGroup" Spacing="6">
+         <TextBlock Text="默认组卷题量" FontWeight="SemiBold"/>
+         <NumericUpDown x:Name="ExamCount" Minimum="5" Maximum="200" Increment="5" Width="160"
+                        HorizontalAlignment="Left" ValueChanged="OnExamCountChanged"/>
+@@ -47,8 +47,8 @@
+         <TextBlock x:Name="Message" VerticalAlignment="Center" Foreground="Gray"/>
+       </StackPanel>
+ 
+-      <Separator/>
+-      <StackPanel Spacing="6">
++      <Separator x:Name="SettingsFooterRule"/>
++      <StackPanel x:Name="DataLocationGroup" Spacing="6">
+         <TextBlock Text="数据位置" FontWeight="SemiBold"/>
+         <TextBlock x:Name="DataPath" Foreground="Gray" TextWrapping="Wrap"/>
+       </StackPanel>
+--- a/MedCore.App/Views/SettingsView.axaml.cs
++++ b/MedCore.App/Views/SettingsView.axaml.cs
+@@ -7,7 +7,9 @@
+ 
+ public partial class SettingsView : UserControl
+ {
+-    public SettingsView()
++    public SettingsView() : this(null) { }
++
++    internal SettingsView(string? section)
+     {
+         AvaloniaXamlLoader.Load(this);
+         var s = App.Settings.Current;
+@@ -18,6 +20,12 @@
+         this.FindControl<TextBlock>("EditorSizeLabel")!.Text = $"{s.EditorFontSize:0} px";
+         this.FindControl<TextBlock>("TextbookSizeLabel")!.Text = $"{s.TextbookFontSize:0} px";
+         this.FindControl<TextBlock>("DataPath")!.Text = App.Store.DataDirectory;
++        if (section is null) return;
++        this.FindControl<TextBlock>("SettingsHeading")!.Text=section=="study"?"学习偏好":"语言与外观";
++        foreach(var key in new[]{"LanguageGroup","ThemeGroup","EditorGroup","ReaderGroup","ExamCountGroup","DataLocationGroup"})
++            this.FindControl<StackPanel>(key)!.IsVisible=section=="study" ? key=="ExamCountGroup" : key is not ("ExamCountGroup" or "DataLocationGroup");
++        this.FindControl<Separator>("SettingsFooterRule")!.IsVisible=false;
++
+     }
+ 
+     internal void ConfigureLanguage(string current, Func<string,bool> apply)
+--- a/MedCore.App/Views/TextbookView.axaml
++++ b/MedCore.App/Views/TextbookView.axaml
+@@ -1,32 +1,35 @@
+-<UserControl xmlns="https://github.com/avaloniaui"
+-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+-             x:Class="MedCore.App.Views.TextbookView">
+-  <Grid ColumnDefinitions="240,*,Auto" Margin="20">
+-    <StackPanel Grid.Column="0" Margin="0,0,16,0" Spacing="8">
+-      <TextBlock Text="教材阅读" FontSize="22" FontWeight="Bold"/>
+-      <ComboBox x:Name="EditionBox" SelectionChanged="OnEditionChanged" HorizontalAlignment="Stretch"/>
+-      <Button Content="导入本版教材文本" x:Name="ScopedImportControl" Click="OnImportTextbook"/>
+-      <TextBlock Text="章节目录" Tag="mc-i18n:章节目录" FontWeight="SemiBold" Margin="0,8,0,0"/>
+-      <ScrollViewer Height="520">
+-        <ListBox x:Name="ChapterList" SelectionChanged="OnChapterSelected"/>
+-      </ScrollViewer>
+-    </StackPanel>
+-    <Border Grid.Column="1" CornerRadius="8" Padding="20"
+-            Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+-      <ScrollViewer x:Name="PageScroll" HorizontalScrollBarVisibility="Auto">
+-        <TextBlock x:Name="Body" FlowDirection="LeftToRight" TextWrapping="Wrap" FontSize="15" LineHeight="26"/>
+-      </ScrollViewer>
+-    </Border>
+-    <StackPanel Grid.Column="2" Margin="16,0,0,0" Spacing="8" Width="130">
+-      <TextBlock x:Name="PageLabel" HorizontalAlignment="Center" Foreground="Gray"/>
+-      <TextBox x:Name="FindBox" Watermark="本页查找"/>
+-      <Button Content="查找" Tag="mc-i18n:查找" Click="OnFindText"/>
+-      <Button Content="放大" Tag="mc-i18n:放大" Click="OnZoomIn"/>
+-      <Button Content="缩小" Tag="mc-i18n:缩小" Click="OnZoomOut"/>
+-      <TextBlock x:Name="ReaderStatus" TextWrapping="Wrap" Foreground="Gray"/>
+-      <Button Content="上一页" Tag="mc-i18n:上一页" Click="OnPrev"/>
+-      <Button Content="下一页" Tag="mc-i18n:下一页" Click="OnNext"/>
+-      <TextBlock x:Name="Position" HorizontalAlignment="Center" Foreground="Gray" TextWrapping="Wrap"/>
+-    </StackPanel>
+-  </Grid>
+-</UserControl>
++<UserControl xmlns="https://github.com/avaloniaui"
++             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
++             x:Class="MedCore.App.Views.TextbookView">
++  <Grid ColumnDefinitions="240,*,Auto" Margin="20">
++    <StackPanel Grid.Column="0" Margin="0,0,16,0" Spacing="8">
++      <TextBlock Text="教材阅读" FontSize="22" FontWeight="Bold"/>
++      <ComboBox x:Name="EditionBox" SelectionChanged="OnEditionChanged" HorizontalAlignment="Stretch"/>
++      <Button Content="导入本版教材文本" x:Name="ScopedImportControl" Click="OnImportTextbook"/>
++      <TextBlock Text="章节目录" Tag="mc-i18n:章节目录" FontWeight="SemiBold" Margin="0,8,0,0"/>
++      <ScrollViewer Height="520">
++        <ListBox x:Name="ChapterList" SelectionChanged="OnChapterSelected"/>
++      </ScrollViewer>
++    </StackPanel>
++    <Border Grid.Column="1" CornerRadius="8" Padding="20"
++            Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
++      <ScrollViewer x:Name="PageScroll" HorizontalScrollBarVisibility="Auto">
++        <SelectableTextBlock x:Name="Body" FlowDirection="LeftToRight" TextWrapping="Wrap" FontSize="15" LineHeight="26"/>
++      </ScrollViewer>
++    </Border>
++    <StackPanel Grid.Column="2" Margin="16,0,0,0" Spacing="8" Width="130">
++      <TextBlock x:Name="PageLabel" HorizontalAlignment="Center" Foreground="Gray"/>
++      <TextBox x:Name="FindBox" Watermark="本页查找"/>
++      <Button Content="查找" Tag="mc-i18n:查找" Click="OnFindText"/>
++      <Button x:Name="SaveTextbookSelection" Content="保存为私人知识点" IsEnabled="False" Click="OnSaveTextbookSelection"/>
++      <Button x:Name="ToggleTextbookHighlight" Content="高亮选中文字" IsEnabled="False" Click="OnToggleHighlight"/>
++      <TextBlock x:Name="HighlightCount" Foreground="Gray" TextWrapping="Wrap"/>
++      <Button Content="放大" Tag="mc-i18n:放大" Click="OnZoomIn"/>
++      <Button Content="缩小" Tag="mc-i18n:缩小" Click="OnZoomOut"/>
++      <TextBlock x:Name="ReaderStatus" TextWrapping="Wrap" Foreground="Gray"/>
++      <Button Content="上一页" Tag="mc-i18n:上一页" Click="OnPrev"/>
++      <Button Content="下一页" Tag="mc-i18n:下一页" Click="OnNext"/>
++      <TextBlock x:Name="Position" HorizontalAlignment="Center" Foreground="Gray" TextWrapping="Wrap"/>
++    </StackPanel>
++  </Grid>
++</UserControl>
+--- a/MedCore.App/Views/TextbookView.axaml.cs
++++ b/MedCore.App/Views/TextbookView.axaml.cs
+@@ -1,6 +1,8 @@
+ using Avalonia.Controls;
++using Avalonia.Controls.Documents;
++using Avalonia.Media;
+ using Avalonia.Interactivity;
+-using Avalonia.Markup.Xaml;
++using Avalonia.Markup.Xaml;
+ using Avalonia.Platform.Storage;
+ using MedCore.Core.Data;
+ 
+@@ -11,16 +13,22 @@
+     private readonly List<(string Label, string Path, string Edition, string Title)> _books = new()
+     {
+         ("人体解剖学（第六版）", Path.Combine(AppContext.BaseDirectory, "Assets", "Textbooks", "anatomy.txt"), "9787524700302", "人体解剖学"),
+-        ("中医基础理论（第5版·郑洪新、杨柱）", Path.Combine(AppContext.BaseDirectory, "Assets", "Textbooks", "tcm5.txt"), "9787513269056", "中医基础理论"),
++        ("中医基础理论（第5版·郑洪新、杨柱）", Path.Combine(AppContext.BaseDirectory, "Assets", "Textbooks", "tcm5.txt"), "9787513269056", "中医基础理论"),
+         ("中医基础理论（第6版·李可建、战丽彬）", Path.Combine(AppContext.BaseDirectory, "Assets", "Textbooks", "tcm.txt"), "9787524703235", "中医基础理论")
+     };
+ 
+     private Textbook? _current;
+     private int _page;
++    private TextbookHighlightStore? _highlightStore;
++    private IReadOnlyList<TextbookHighlightStore.Mark> _marks=Array.Empty<TextbookHighlightStore.Mark>();
++    private bool _rendering;
++    private static readonly IBrush HighlightBackground=new SolidColorBrush(Color.Parse("#FFE49A"));
++    private static readonly IBrush HighlightForeground=new SolidColorBrush(Color.Parse("#231E14"));
+ 
+     public TextbookView()
+     {
+         AvaloniaXamlLoader.Load(this);
++        EnableSelectionCapture();
+         var box = this.FindControl<ComboBox>("EditionBox")!;
+         box.ItemsSource = _books.Select(b => b.Label).ToList();
+         box.SelectedIndex = 0;
+@@ -31,8 +39,8 @@
+         var i = this.FindControl<ComboBox>("EditionBox")!.SelectedIndex;
+         if (i < 0 || i >= _books.Count) return;
+         var b = _books[i];
+-        var local = Path.Combine(App.UserDataDirectory, "Textbooks", b.Edition + ".txt");
+-        var source = File.Exists(local) ? local : b.Path;
++        var local = Path.Combine(App.UserDataDirectory, "Textbooks", b.Edition + ".txt");
++        var source = File.Exists(local) ? local : b.Path;
+         _current = File.Exists(source)
+             ? TextbookLibrary.Load(source, b.Edition, b.Title)
+             : new Textbook { EditionID = b.Edition, Title = b.Title, Pages = new Dictionary<int, string>(), Chapters = Array.Empty<ChapterRef>() };
+@@ -41,12 +49,12 @@
+         Render();
+     }
+ 
+-        private async void OnImportTextbook(object? sender, RoutedEventArgs e)
++    private async void OnImportTextbook(object? sender, RoutedEventArgs e)
+     {
+         var i = this.FindControl<ComboBox>("EditionBox")!.SelectedIndex;
+         if (i < 0 || i >= _books.Count || TopLevel.GetTopLevel(this) is not TopLevel host) return;
+         var b = _books[i];
+-        var body = this.FindControl<TextBlock>("Body")!;
++        var status = this.FindControl<TextBlock>("ReaderStatus")!;
+         try
+         {
+             var chosen = await host.StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
+@@ -66,13 +74,13 @@
+                 await using (var target = File.Create(temp))
+                     await input.CopyToAsync(target);
+                 var parsed = TextbookLibrary.Load(temp, b.Edition, b.Title);
+-                if (parsed.Pages.Count == 0) { body.Text = "没有找到可用页码，现有教材未更改。"; return; }
++                if (parsed.Pages.Count == 0) { status.Text = "没有找到可用页码，现有教材未更改。"; return; }
+                 File.Move(temp, output, overwrite: true);
+                 OnEditionChanged(null, null!);
+             }
+             finally { if (File.Exists(temp)) File.Delete(temp); }
+         }
+-        catch (Exception) { body.Text = "无法导入教材文本。请检查文件格式后重试。"; }
++        catch (Exception) { status.Text = "无法导入教材文本。请检查文件格式后重试。"; }
+     }
+     private void OnChapterSelected(object? sender, SelectionChangedEventArgs e)
+     {
+@@ -105,10 +113,99 @@
+         var t = this.FindControl<TextBlock>("Body")!;
+         t.FontSize = Math.Max(12,t.FontSize-2); t.LineHeight = t.FontSize*1.6;
+     }
++    private void EnableSelectionCapture()
++    {
++        var text=this.FindControl<SelectableTextBlock>("Body")!;
++        text.PropertyChanged+=(_,eventArgs)=>{
++            if(!_rendering && eventArgs.Property.Name is ("SelectedText" or "SelectionStart" or "SelectionEnd"))
++                UpdateSelectionActions();
++        };
++    }
++    private void UpdateSelectionActions()
++    {
++        var selected=SelectedRange();
++        this.FindControl<Button>("SaveTextbookSelection")!.IsEnabled=SelectedExcerpt() is not null;
++        var highlight=this.FindControl<Button>("ToggleTextbookHighlight")!;
++        highlight.IsEnabled=_highlightStore is not null && selected is not null;
++        highlight.Content=selected is not null && _marks.Contains(selected)?"取消选中高亮":"高亮选中文字";
++    }
++    private TextbookHighlightStore.Mark? SelectedRange()
++    {
++        if(_current is null || !_current.Pages.TryGetValue(_page,out var source)) return null;
++        var body=this.FindControl<SelectableTextBlock>("Body")!;
++        int start=Math.Min(body.SelectionStart,body.SelectionEnd), end=Math.Max(body.SelectionStart,body.SelectionEnd);
++        if(start<0 || end<=start || end>source.Length || char.IsLowSurrogate(source[start]) ||
++            (end<source.Length && char.IsLowSurrogate(source[end]))) return null;
++        var exact=source[start..end];
++        return !string.IsNullOrWhiteSpace(exact) && body.SelectedText==exact ? new(start,end) : null;
++    }
++    private string? SelectedExcerpt()
++    {
++        if(SelectedRange() is not {} range)return null;
++        var excerpt=_current!.PageText(_page)[range.Start..range.End].Trim();
++        return excerpt.Length<=10000?excerpt:null;
++    }
++    private void OnToggleHighlight(object? sender,RoutedEventArgs e)
++    {
++        if(_highlightStore is not {} store || SelectedRange() is not {} range)return;
++        var status=this.FindControl<TextBlock>("ReaderStatus")!;
++        try
++        {
++            bool added=store.Toggle(range);
++            Render();
++            status.Text=added?"高亮已保存在本机。":"已取消这处高亮。";
++        }
++        catch(InvalidOperationException) { status.Text="选区与已有高亮重叠，或本页已达到高亮数量上限。"; }
++        catch(Exception error) when(error is IOException or InvalidDataException or UnauthorizedAccessException or System.Text.Json.JsonException)
++        { status.Text="无法保存本页高亮，原记录未覆盖。"; }
++    }
++    private async void OnSaveTextbookSelection(object? sender,RoutedEventArgs e)
++    {
++        if(_current is not {} source||SelectedExcerpt() is not {} excerpt||TopLevel.GetTopLevel(this) is not Window owner)return;
++        var chapter=source.Chapters.Where(x=>x.Page<=_page).OrderBy(x=>x.Page).LastOrDefault()?.Title??"";
++        var reference=new BankStore.KnowledgeCitation(source.Title,source.EditionID,chapter,_page);
++        if(await new PrivateKnowledgeEditorWindow(App.Store,null,k=>k,reference,excerpt).ShowDialog<string?>(owner) is not null)
++            this.FindControl<TextBlock>("ReaderStatus")!.Text="已保存到私人知识点。";
++    }
+     private void Render()
+     {
+         if (_current is null) return;
+-        this.FindControl<TextBlock>("Body")!.Text = _current.Pages.Count == 0 ? "此版本未导入教材文本。题库仍可使用；如需阅读原文，请选择对应版本并导入本地文本。" : _current.PageText(_page);
++        var body=this.FindControl<SelectableTextBlock>("Body")!;
++        var status=this.FindControl<TextBlock>("ReaderStatus")!;
++        status.Text="";
++        _highlightStore=null;
++        _marks=Array.Empty<TextbookHighlightStore.Mark>();
++        if(_current.Pages.TryGetValue(_page,out var pageText))
++        {
++            _highlightStore=new TextbookHighlightStore(App.Store.DataDirectory,_current.EditionID,_page,pageText);
++            try { _marks=_highlightStore.Read(); }
++            catch(Exception error) when(error is IOException or InvalidDataException or UnauthorizedAccessException or System.Text.Json.JsonException)
++            { _highlightStore=null; status.Text="无法读取本页高亮，教材原文仍可阅读。"; }
++        }
++        else pageText=_current.Pages.Count==0 ?
++            "此版本未导入教材文本。题库仍可使用；如需阅读原文，请选择对应版本并导入本地文本。" : _current.PageText(_page);
++        _rendering=true;
++        try
++        {
++            body.SelectionStart=0;body.SelectionEnd=0;
++            body.Inlines!.Clear();
++            if(_marks.Count==0) body.Text=pageText;
++            else
++            {
++                body.Text=null;
++                int position=0;
++                foreach(var mark in _marks)
++                {
++                    if(mark.Start>position) body.Inlines.Add(new Run(pageText[position..mark.Start]));
++                    body.Inlines.Add(new Run(pageText[mark.Start..mark.End]){Background=HighlightBackground,Foreground=HighlightForeground});
++                    position=mark.End;
++                }
++                if(position<pageText.Length)body.Inlines.Add(new Run(pageText[position..]));
++            }
++        }
++        finally { _rendering=false; }
++        this.FindControl<TextBlock>("HighlightCount")!.Text=_marks.Count>0?$"本页 {_marks.Count} 处高亮":"";
++        UpdateSelectionActions();
+         this.FindControl<TextBlock>("PageLabel")!.Text = $"第 {_page} 页";
+         this.FindControl<TextBlock>("Position")!.Text = $"{_current.MinPage} – {_current.MaxPage} 页\n共 {_current.Chapters.Count} 章";
+     }
+--- a/MedCore.App/Views/TextbookView.Scoped.cs
++++ b/MedCore.App/Views/TextbookView.Scoped.cs
+@@ -1,4 +1,3 @@
+-#if MEDCORE_CHAPTER_PANE
+ using Avalonia.Controls;
+ using Avalonia.Markup.Xaml;
+ using MedCore.Core.Data;
+@@ -25,6 +24,7 @@
+  private TextbookView(Textbook book,string chapter,int page)
+  {
+    AvaloniaXamlLoader.Load(this);
++   EnableSelectionCapture();
+    _current=book; _page=page;
+    this.FindControl<ComboBox>("EditionBox")!.ItemsSource=new[]{book.EditionID};
+    this.FindControl<ComboBox>("EditionBox")!.IsEnabled=false;
+@@ -34,4 +34,3 @@
+    Render();
+  }
+ }
+-#endif
+--- a/MedCore.App/PackagedSignedBank.cs
++++ b/MedCore.App/PackagedSignedBank.cs
+@@ -165,10 +165,15 @@
+                (shape.RequireReleaseEvidence && (!e.IsHashOnly || e.Inferred || q.QuestionHash is null || e.QuestionHash != q.QuestionHash)) ||
+                string.IsNullOrEmpty(e.Anchor) || !IsSha256(e.ParagraphHash ?? "") || !IsSha256(e.BookHash ?? ""))))
+             throw new InvalidDataException("Unmatched official catalog or locator entries.");
+-        var published = rows.Select(ApprovedAnatomyEditionScope.Resolve).Select(q => new Question { Id = q.Id, Textbook = q.Textbook,
+-            CatalogEditionID = q.Edition ?? "", Chapter = q.Chapter, Section = q.Section, Knowledge = q.Section,
+-            Kind = q.Kind, Prompt = q.Prompt, Options = q.Options, AnswerIndices = q.AnswerIndices ?? [],
+-            AnswerText = q.AnswerText, Explanation = q.Explanation, Difficulty = q.Difficulty }).ToArray();
++        var published = rows.Select(ApprovedAnatomyEditionScope.Resolve).Select(q =>
++        {
++            var placement=AnatomyLegacyPlacement.Find(q.Id,q.Edition,q.Chapter);
++            return new Question { Id=q.Id,Textbook=q.Textbook,CatalogEditionID=q.Edition??"",
++               Chapter=placement?.Chapter??q.Chapter,SourceChapter=q.Chapter,
++               LinkedChapters=placement?.Also??[],Section=placement?.Section is {Length:>0} section ? section:q.Section,
++               Knowledge=q.Section,Kind=q.Kind,Prompt=q.Prompt,Options=q.Options,AnswerIndices=q.AnswerIndices??[],
++               AnswerText=q.AnswerText,Explanation=q.Explanation,Difficulty=q.Difficulty };
++        }).ToArray();
+         return new(Array.AsReadOnly(published), catalog, evidence);
+     }
+ 
+--- a/MedCore.Core/Models/Question.cs
++++ b/MedCore.Core/Models/Question.cs
+@@ -8,6 +8,8 @@
+     /// <summary>教材版本（含出版社/版次/主编），与教材目录 catalog.json 中的版本名一致。</summary>
+     public string Edition { get; init; } = "";
+     public string Chapter { get; init; } = "";
++    public string? SourceChapter { get; init; }
++    public IReadOnlyList<string> LinkedChapters { get; init; } = Array.Empty<string>();
+     public string Section { get; init; } = "";
+     public string Knowledge { get; init; } = "";
+     public string Kind { get; init; } = "单选";
+--- a/MedCore.Core/Data/TextbookLibrary.cs
++++ b/MedCore.Core/Data/TextbookLibrary.cs
+@@ -59,7 +59,7 @@
+             else if (current >= 0)
+             {
+                 var t = line.Trim();
+-                if (ChapterLine.IsMatch(t) && t.Length < 40)
++                if ((ChapterLine.IsMatch(t) || t is "绪论" or "序论" or "导论") && t.Length < 40)
+                 {
+                     if (!chapters.Any(c => c.Title == t)) chapters.Add(new ChapterRef(t, current));
+                 }
+--- a/MedCore.Core/Data/BankStore.cs
++++ b/MedCore.Core/Data/BankStore.cs
+@@ -383,6 +383,17 @@
+         cmd.ExecuteNonQuery();
+     }
+ 
++    public sealed record PrivateKnowledgeWorkspaceRow(string Id,string Title,string Body,string Textbook,string Chapter,string? Edition);
++    public IReadOnlyList<PrivateKnowledgeWorkspaceRow> ReadPrivateKnowledgeForWorkspace()
++    {
++        using var c=_db.CreateCommand();
++        c.CommandText="SELECT id,title,body,textbook,chapter,edition_id FROM private_knowledge WHERE deleted=0 ORDER BY chapter,id";
++        using var r=c.ExecuteReader();
++        var result=new List<PrivateKnowledgeWorkspaceRow>();
++        while(r.Read())result.Add(new(r.GetString(0),r.GetString(1),r.GetString(2),r.GetString(3),r.GetString(4),
++             r.IsDBNull(5)?null:r.GetString(5)));
++        return result;
++    }
+     public void ApplyPrivateKnowledge(PrivateKnowledgeRow row)
+     {
+         using var cmd = _db.CreateCommand();
+--- a/MedCore.Core/Data/VerifiedParagraphReader.cs
++++ b/MedCore.Core/Data/VerifiedParagraphReader.cs
+@@ -12,8 +12,10 @@
+             string.IsNullOrEmpty(evidence.ParagraphHash) || string.IsNullOrEmpty(evidence.BookHash) || !File.Exists(path)) return null;
+         try
+         {
+-            if (new FileInfo(path).Length is <1 or >10_000_000) return null;
++            var f=new FileInfo(path);
++            if (f.Length is <1 or >10_000_000 || f.Attributes.HasFlag(FileAttributes.ReparsePoint)) return null;
+             var bytes = File.ReadAllBytes(path);
++            if(bytes.Length>10_000_000)return null;
+             if (!string.Equals(Hash(bytes), evidence.BookHash, StringComparison.OrdinalIgnoreCase)) return null;
+             var pageText = ReadExactPage(new UTF8Encoding(false,true).GetString(bytes), evidence.Page);
+             if (pageText is null) return null;

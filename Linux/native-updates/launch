@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+app=$(readlink "$root/current")
+case "$app" in versions/*) ;; *) exit 1 ;; esac
+build=${app#versions/}
+case "$build" in ""|*[!0-9]*) exit 1 ;; esac
+app="$root/versions/$build"
+if command -v python3 >/dev/null && command -v openssl >/dev/null && [ -s "$root/release-public.pem" ]; then
+    (umask 077; python3 "$root/update.py" > "$root/last-result" 2>&1) </dev/null &
+fi
+cd -- "$app"
+exec "$app/MedCore" "$@"

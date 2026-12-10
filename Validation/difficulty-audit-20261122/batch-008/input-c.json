@@ -1,0 +1,430 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:189",
+    "effectiveContentHash": "40eb994cb7cedf8457acac396bd65d24e362dae2b9ccc82ffcd0bc2274643bfc",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：“悍”在这里指剽悍滑利的性质，对应行于脉外的卫气；与较精纯、循脉运行的营气区分。",
+    "kind": "单选",
+    "knowledge": "第二节 气",
+    "localID": 189,
+    "medicallyReviewed": false,
+    "options": [
+      "谷气",
+      "清气",
+      "宗气",
+      "营气",
+      "卫气"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "称为“水谷之悍气”的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第44页（习题册印刷页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:199",
+    "effectiveContentHash": "7cd2e84efed2f4411ed4dfe37f5e6d6872063267e8e1292daaaf4547b9fa6415",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：产生错误的原因在于没有认真审题。津液的输布与肝、脾、肺、肾、三焦等脏腑的生理功能密切相关。肝主疏泄，调畅气机，气行则水行，促进了津液输布的畅通；脾气运化水液，一则脾气将津液上输于肺，通过肺的宣发肃降，再将津液布散全身；二则脾气也可直接将津液向四周布散到全身各脏腑；肺主宣发肃降，通调水道，为水之上源；肾为水之下源，肾气对津液输布代谢具有推动和调控作用；三焦为水液运行之道路。因此，津液在体内的输布主要与肾气的蒸腾气化、脾气的运化、肺气的宣发肃降、肝气的疏泄、三焦的通利密切相关。其中，尤以肺、脾、肾三脏的功能最重要。若题干改为“与津液的输布最密切相关的脏腑是”，答案就应是肺脾肾。所以，在考试中，一定要认真审题，虽是一字之差，但考核的知识点却是不同的。故本题的正确答案为ACDE。",
+    "kind": "多选",
+    "knowledge": "第四节 津液",
+    "localID": 199,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "心",
+      "脾",
+      "肺",
+      "肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "与津液的输布密切相关的脏腑是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第47页（册内页码推定）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:190",
+    "effectiveContentHash": "f70f9ef03db06f1fda8ec3a3b6c489f1ed44474ef087a78e5a4cea52d62732c2",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：产生错误的原因在于对“津”和“液”概念的混淆。“津”和“液”都是机体一切正常水液的总称，但其质地、分布、功能各有不同。“津”质地清稀，流动性较大，主要分布在体表皮肤、肌肉、孔窍，渗入血脉之内，起滋润作用；相对而言，“液”质地浓稠，流动性较小，主要分布在骨节、脏腑、脑髓等，起濡养作用。中医学中“水”的概念一般是指病理之水；精在体内虽然呈液态分布，是人体的精华物质，主要分布在脏腑中。故正确答案为D。",
+    "kind": "单选",
+    "knowledge": "第四节 津液",
+    "localID": 190,
+    "medicallyReviewed": false,
+    "options": [
+      "气",
+      "水",
+      "精",
+      "津",
+      "液"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "布散于体表，渗入血脉之内，起滋润作用的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第45页（习题册印刷页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:200",
+    "effectiveContentHash": "4144e3481453f379145b95be9798bc20a91b97b97947e0fe0a42d4b69be6ce3e",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：按本章中医理论，气为血之帅指气能生血、行血、摄血。习题中的「养血」「载血」不是这里的三项对举术语，故选A、C、E。",
+    "kind": "多选",
+    "knowledge": "第六节 精气血津液神的关系",
+    "localID": 200,
+    "medicallyReviewed": false,
+    "options": [
+      "气能生血",
+      "气能养血",
+      "气能行血",
+      "气能载血",
+      "气能摄血"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "“气为血之帅”包括的内容有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第48页（册内页码推定）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:191",
+    "effectiveContentHash": "ab6dc37833cc1187e7c19a331627d0d537d3a18730536b26e3b9b597873a4997",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：产生错误的原因在于对“吐下之余，定无完气”不理解。这句话出自清代尤在泾之《金匮要略心典》，表达了津液和气之间的密切关系。在正常生理情况下，津液是气的载体之一，但在剧烈呕吐、泄泻之后，机体在丢失大量津液的同时，人体之气也会随之耗损，称为气随津脱。故正确答案为E。",
+    "kind": "单选",
+    "knowledge": "第六节 精气血津液神之间的关系",
+    "localID": 191,
+    "medicallyReviewed": false,
+    "options": [
+      "气血两虚",
+      "气随血脱",
+      "气不化水",
+      "气不摄血",
+      "气随津脱"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "“吐下之余，定无完气”说明的是哪一项病理变化（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第45页（习题册印刷页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:201",
+    "effectiveContentHash": "2a1682529db8f92cf4210c04d4a67ef11b2578e1f589e229f33be9a9cc8f3c0c",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "习题册题解（用于该章复习）：按本版教材，人体之精由先天之精和后天之精充养；肾精、脏腑之精和生殖之精是按其他角度区分的类别，不是并列的两种来源。故选A、D。",
+    "kind": "多选",
+    "knowledge": "第一节 精",
+    "localID": 201,
+    "medicallyReviewed": false,
+    "options": [
+      "先天之精",
+      "肾精",
+      "脏腑之精",
+      "后天之精",
+      "生殖之精"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "人体之精的生成来源有（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第48页（册内页码推定）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:192",
+    "effectiveContentHash": "989d24c41c92bf848d7e69804541b4652be42e965e6b17c31da69ce4c3620fe4",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "血与津液同源并能相互资生。教材在“血能化津”处引“夺血者无汗”，在“津能生血”处引“夺汗者无血”。两句都说明血与津液关系密切，故选D。",
+    "kind": "单选",
+    "knowledge": "第六节 精气血津液神的关系",
+    "localID": 192,
+    "medicallyReviewed": false,
+    "options": [
+      "气与津液",
+      "气与血",
+      "血液与精",
+      "血液与津液",
+      "以上都不是"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "“夺汗者无血，夺血者无汗”说明哪两者之间的密切关系（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》第45页（习题册印刷页码）",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:499",
+    "effectiveContentHash": "e898a95946ae29ea8529a72b91bbb13b1dc5753e39ad156399e3ddc054bd8425",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "本版列人体之精的繁衍生命、濡养、化气、化血、化神、抗邪等功能；行于脉外并调节腠理是卫气的功能。",
+    "kind": "多选",
+    "knowledge": "第一节 精",
+    "localID": 499,
+    "medicallyReviewed": false,
+    "options": [
+      "繁衍生命",
+      "濡养作用",
+      "化气作用",
+      "化血作用",
+      "行于脉外并调节腠理"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列各项，属人体之精生理功能的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第33题（习题书第136页）；教材ISBN 9787524703235 本版电子正文第78页 · 第一节 精",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:473",
+    "effectiveContentHash": "5723d61d917c2d99ea84289526019ba46ac3e7c371ad216ca9531009f63cd73a",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "宗气聚于胸中，既走息道以司呼吸，又贯心脉以行气血；因此与心搏和血行有关。元气、营气、卫气不是这项功能的教材主语。",
+    "kind": "单选",
+    "knowledge": "第二节 气",
+    "localID": 473,
+    "medicallyReviewed": false,
+    "options": [
+      "元气",
+      "宗气",
+      "营气",
+      "卫气",
+      "正气"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "具有“贯心脉行气血”作用的气是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第4题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第83页 · 第二节 气",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:500",
+    "effectiveContentHash": "0a332bf4a7f17cbb0868867e7d9f02e4c93f91155ff2e83750d61850c8ed4729",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "液比津稠厚，主要起濡养之用，灌注脏腑、骨节、脑髓等。血脉不是教材此处列举的液之主要布散部位。",
+    "kind": "多选",
+    "knowledge": "第四节 津液",
+    "localID": 500,
+    "medicallyReviewed": false,
+    "options": [
+      "骨节",
+      "脑",
+      "髓",
+      "血脉",
+      "脏腑"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列各项，属“液”布散部位的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第34题（习题书第136页）；教材ISBN 9787524703235 本版电子正文第88页 · 第四节 津液",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:474",
+    "effectiveContentHash": "fa23437796a596f5ec27c44d03b8e4b09ef8c3cedbde8b241beefda228f08023",
+    "subject": "中医基础理论",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "津液是气的载体之一。剧烈吐泻使津液大量外失，气可随津外泄，故用此句说明津能载气，不能倒置成气对津液的推动或固摄。",
+    "kind": "单选",
+    "knowledge": "第六节 精气血津液神之间的关系",
+    "localID": 474,
+    "medicallyReviewed": false,
+    "options": [
+      "气能生津",
+      "气能行津",
+      "气能摄津",
+      "津能载气",
+      "津能养气"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "“吐下之余，定无完气”的理论依据是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第5题（习题书第134页）；教材ISBN 9787524703235 本版电子正文第92页 · 第六节 精气血津液神之间的关系",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:549",
+    "effectiveContentHash": "e35014f492b9d9e0f8adca882723c61b2e45f2a53c090dc1fcc91d6064e9aa61",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "卫气防御、温养、调控腠理；营气化血，资养先天不是本题所问卫气功能。 教材依据：第84页，卫气三项功能。",
+    "kind": "多选",
+    "knowledge": "第二节 气",
+    "localID": 549,
+    "medicallyReviewed": false,
+    "options": [
+      "化生血液",
+      "防御外邪",
+      "资养先天",
+      "调控腠理",
+      "温养全身"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "卫气的主要生理功能有（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第36题（习题册第145页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第84页：卫气三项功能",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:525",
+    "effectiveContentHash": "48cc42461bfd74c925428813bc15fe1bafe85f88b0cec0274245682c6f90f646",
+    "subject": "中医基础理论",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第四章 精气血津液神",
+    "developmentOnly": false,
+    "explanation": "营气行于脉中，参与化血并营养全身；卫气偏于脉外防御。 教材依据：第83–84页，营气生理功能。",
+    "kind": "单选",
+    "knowledge": "第二节 气",
+    "localID": 525,
+    "medicallyReviewed": false,
+    "options": [
+      "卫气",
+      "营气",
+      "宗气",
+      "元气",
+      "精气"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "具有化生血液、营养全身的气是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第8题（习题册第143页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第83–84页：营气生理功能",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:42",
+    "effectiveContentHash": "8ded2f66796011602ff381491f2b89770031a03d85d65a1ce0d45183617ab973",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "垂体下动脉起自颈内动脉，主要分布于神经垂体。腺垂体则主要接受来自垂体上动脉的垂体门脉系统供血，二者并不相同。",
+    "kind": "单选",
+    "knowledge": "内分泌腺",
+    "localID": 42,
+    "medicallyReviewed": true,
+    "options": [
+      "垂体下动脉",
+      "甲状腺上动脉",
+      "甲状腺下动脉",
+      "胸廓内动脉"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "起自颈内动脉、主要营养神经垂体的动脉通常是？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1922 · 经典考点改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:44",
+    "effectiveContentHash": "3a29574844ae0ded383db1c4cfb07c1596f8d25d0039d4faaf6eae7d31e8f85f",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "不要与嗜酸性细胞的生长激素、催乳素混淆。",
+    "kind": "单选",
+    "knowledge": "内分泌腺",
+    "localID": 44,
+    "medicallyReviewed": true,
+    "options": [
+      "盐皮质激素和胰岛素作为嗜碱性细胞产物",
+      "促甲状腺激素、促肾上腺皮质激素和促性腺激素等"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腺垂体远侧部嗜碱性细胞分泌的激素主要包括？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1476 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

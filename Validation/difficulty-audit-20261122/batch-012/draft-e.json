@@ -1,0 +1,138 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:372",
+    "effectiveContentHash": "e7ad602750812cd9586243c6cd85613a10e8ae21cc35da808b66d95b4e77abe8",
+    "level": 1,
+    "reason": "直接回忆诸阳之本为肾阳，选择关键一项。",
+    "confidence": "high",
+    "basis": "第163页，A；最重要是本节理论所述。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:426",
+    "effectiveContentHash": "6f26a3f2556f8776c1b5d29d22c21a1709339f1a3cd710f6926a7136025c03bf",
+    "level": 1,
+    "reason": "回忆内寒主要涉脾肾阳虚的标准组合。",
+    "confidence": "high",
+    "basis": "第171页，AB；“主要”不排除其他脏腑相关。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:373",
+    "effectiveContentHash": "435941a35b250a03d9293dcf90c9ef8842498bb47e8462e08cf0d024ba63d6ff",
+    "level": 2,
+    "reason": "区分真性阳盛、虚性亢奋、格拒和由阴虚进一步累及阳虚。",
+    "confidence": "high",
+    "basis": "第163页，D；E为互损，非阴偏衰本身的主要病机。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:427",
+    "effectiveContentHash": "6a6d77fd8357ac67c57d077245a0733ea2b4b01515d2231d5d02e918fd829fad",
+    "level": 2,
+    "reason": "区分脏腑失运或气化失常导致湿浊内生，与环境外湿的常见来源。",
+    "confidence": "medium",
+    "basis": "第172页，CE；题干“属于内湿”更准确可写“属于内湿形成机制”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:374",
+    "effectiveContentHash": "1214387f81ff4d9f2a5899ab0e694106915a21f33b877b361c0fa9b34fa3a950",
+    "level": 1,
+    "reason": "直接回忆诸阴之本为肾阴。",
+    "confidence": "high",
+    "basis": "第163页，C；其他脏腑亦可阴虚，问最主要。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:428",
+    "effectiveContentHash": "15c9d0b9bf1fc248404dfedd917ee7ee640bc7bc2bf93eb5117f0b17959e5550",
+    "level": 1,
+    "reason": "按教材常见病位直接再认肺、胃、大肠。",
+    "confidence": "high",
+    "basis": "第172页，BCE；排除非本节列举的典型部位。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:375",
+    "effectiveContentHash": "b11e9e0acb22a71c793658b3f9db767aeb7ce89177b4a41925fcc830cc48eff5",
+    "level": 2,
+    "reason": "辨清阴虚先起、随后阳亦虚的方向，排除阴盛伤阳和阴虚不制阳。",
+    "confidence": "high",
+    "basis": "第163页，C；不能把性质相反的阴盛作为起点。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:504",
+    "effectiveContentHash": "91206224e3cbc1141488d7d53e744f74ae4b8f9ad1c97987eeb8cab3c73ffaeb",
+    "level": 1,
+    "reason": "再认教材列举的肺、肝、脾、胃四处。",
+    "confidence": "high",
+    "basis": "第166页，ABCD；题目不要求据症选具体脏腑。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:376",
+    "effectiveContentHash": "f33f32c8d0290cd8e326679e0d990d5f556cda0fa6723a796d930bd8f5fe74d0",
+    "level": 1,
+    "reason": "再认教材以阴阳之根为理由列出的易互损部位。",
+    "confidence": "high",
+    "basis": "第163页，C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:551",
+    "effectiveContentHash": "7fc46f26c7875eb582195af475571eeb73302aeea85c090c4c55bcfdd0202dfa",
+    "level": 1,
+    "reason": "再认复发诱因的教材列举，无须按新病情区分内因与诱因。",
+    "confidence": "high",
+    "basis": "第159页，ABCDE；重感为再受新邪，非原病复发的内在机制。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:377",
+    "effectiveContentHash": "766154c700b3f7a75dcfafa395ca4396542b77347f260e393d55c9ed9c60019c",
+    "level": null,
+    "reason": "“阴阳不相维系”未限定阴阳格拒，亦可笼统涵盖失去互相资维所致的D等。题解主动加限定而题面没有，无法以完整唯一键定级。",
+    "confidence": "hold",
+    "basis": "第164页是阴阳格拒；须明确“一方偏盛至极而将另一方排斥在外”等条件，而非仅以不能维系泛称。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:552",
+    "effectiveContentHash": "e873a03b4ca59b61873bfa0680ffc8e592663c16e737b97559a7ae732cf1ea74",
+    "level": 1,
+    "reason": "直接回忆教材中内寒与脾、肾相关。",
+    "confidence": "high",
+    "basis": "第171页，AB；与#426考点高度重合，重复不改变难度。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:378",
+    "effectiveContentHash": "b459e1a1a1dc0819f2a59c36431054ef11a7be5535054bb55d142ee914024450",
+    "level": 2,
+    "reason": "区分内热本质和厥冷假象，由教材典型格拒搭配排除普通寒证及损阳。",
+    "confidence": "medium",
+    "basis": "第164页，E；病理机制已被题干以“邪热内伏、反见”提示。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:379",
+    "effectiveContentHash": "3eada5ab656dc3fa6f2a351b1cd362975cd866ffb160c2f3ca3e842b78d01c37",
+    "level": 1,
+    "reason": "题干即典型教材释义，直接识别阴盛格阳。",
+    "confidence": "high",
+    "basis": "第164页，A；不需据新增临床表现另判内外寒热。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:380",
+    "effectiveContentHash": "9714291ffddff0bbdefbc6263e2acdd9863e0fb88c1bb65405af4cfae8114ab7",
+    "level": 2,
+    "reason": "用走息道与贯心脉的熟悉双面体现，在常规气虚表现中识别同时突出呼吸和心悸者。",
+    "confidence": "medium",
+    "basis": "第166页，D；题问偏于，不称表现特异或可作临床诊断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:381",
+    "effectiveContentHash": "770fcb08df9f50e48af3ce9af58d71df6ab38744cbc3386bc8947f9d829c4e0f",
+    "level": 2,
+    "reason": "区分气的生成耗损所致气虚和气之升降出入异常。",
+    "confidence": "high",
+    "basis": "第166–167页，D；其余气机失调条目成立。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:382",
+    "effectiveContentHash": "664fbdf8df67b0e4d62aa9615b1a16d6c4928f389b3b6a9d2d3f400077f63e57",
+    "level": 1,
+    "reason": "直接复述气陷常见于脾气虚的教材关联。",
+    "confidence": "high",
+    "basis": "第166–167页，A；未问如何据病例推断气陷。"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:439",
+    "effectiveContentHash": "fa5492854f405a1945e5a906b066842a81cb3488af5d68ff0305742ebf33fef5",
+    "level": 1,
+    "reason": "辨认教材原句“用寒远寒”所在的因时制宜条目。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文192–193页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:459",
+    "effectiveContentHash": "f6f4f57146e7627fa6f8b396ea6e1708f82ca65f9118c64a378c34b69cd41eb0",
+    "level": 2,
+    "reason": "区分锻炼的气机、血脉、筋骨及脏腑益处和另一养生原则；脏腑功能旺盛虽未见于所引181页锻炼条，体质章劳逸所伤确有同义直接用词。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文181页；体质章“劳逸所伤”"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:513",
+    "effectiveContentHash": "ef9f625b57373ac1582f9999416f513f524855fc92602e2370ebeaa5504c9a38",
+    "level": 1,
+    "reason": "直接回忆定义所需的已发病和防发展传变两点。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文182页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:440",
+    "effectiveContentHash": "cd510c4cf38be9c138362fdb44dcc5c13574d65b531a112cff935c1de3ef79e6",
+    "level": 1,
+    "reason": "脾虚腹满是本版塞因塞用的直举原例，题中已给病机，不需重新归因。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文185页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:460",
+    "effectiveContentHash": "b1f74998417a5b0996fb1dde0a463dff91a7f442e7d85915ff4c0a2866e38cd5",
+    "level": 2,
+    "reason": "辨别一方虚损、阴阳互损与假寒真热，不把相似的阴阳失调一概归补不足。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文187–188页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:561",
+    "effectiveContentHash": "194202ae926761cca228bb01050bd9be060e4e78387222ae661d483b88bd1c3c",
+    "level": 1,
+    "reason": "复述正治为以相反性质的方药针对证候性质。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:441",
+    "effectiveContentHash": "6c9bc0ca405fed536d3f26e8bf5c25081fe0c8d5341b35e32b030dfbd067f145",
+    "level": 1,
+    "reason": "瘀血崩漏是本版通因通用条目原例，教材配对直接。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文185页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:461",
+    "effectiveContentHash": "cf1415cfe08fa5e4c55762bfa1cc0824f68d075f019a014ad182dca524278f0d",
+    "level": 2,
+    "reason": "区分阴阳互济的两种求阴求阳与互制、双补的边界。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文188页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:442",
+    "effectiveContentHash": "e0d35c8a33860020df3aded133db42275b9a32ce94326c323d0961c5f3732fd0",
+    "level": 1,
+    "reason": "直接回忆热因热用的真寒假热适用对象。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:462",
+    "effectiveContentHash": "4496b81d432668733a83f81cdd5d99ef3762e7306421bd3068fcbfd247ff0b40",
+    "level": 2,
+    "reason": "对应“益火之源”和“壮水之主”两类互制，排除阴阳互根及双补。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文187–188页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:443",
+    "effectiveContentHash": "2f6c167b1eb95cc7ae0be990e808b38e124d26c208d777082c4211568666c65b",
+    "level": 2,
+    "reason": "从真假寒热反治的概念中区分药性的四项含义与因时制宜的季节限制。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184、193页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:463",
+    "effectiveContentHash": "5046527f5e2e5cb8053a84728a4d3285cc66d2bd062a1f622bed0d3d12c01963",
+    "level": 2,
+    "reason": "对齐热厥的病例类型、阳盛格阴病机和真热假寒证候，排除寒热关系相反者。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184、188页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:444",
+    "effectiveContentHash": "94e31a58d5ad4ba7a5cbff9e3d4ddf3ee353e878890cd06f4eecd60c8423fb51",
+    "level": 1,
+    "reason": "直接回忆反治顺从假象，并非顺从病机。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文184页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:464",
+    "effectiveContentHash": "33896f2ec9fc57543f72032443ef0d8f99b6a495dfc8221eaec1e731d9e43d0c",
+    "level": 2,
+    "reason": "核对本版食滞、瘀血和湿热三个例子并排除两个虚性表现，关键是实邪内阻与通泄。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文185页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:445",
+    "effectiveContentHash": "ba23aa0f98b2553c4f8290bb8dc0d2086609b93a5d15cc776e178eb901c00029",
+    "level": 2,
+    "reason": "依扶正与祛邪的边界辨认发汗与四种补益法。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文183、186页"
+  }
+]

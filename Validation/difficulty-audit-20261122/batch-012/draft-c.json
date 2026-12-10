@@ -1,0 +1,186 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:846",
+    "effectiveContentHash": "4c39e83d38e2161125c2185d26a34c38a063060d533cf4b8a3cc8b8037f36326",
+    "level": 2,
+    "reason": "按教材的直接邻接范围区分男性膀胱下方前列腺和女性下方尿生殖膈。",
+    "confidence": "high",
+    "basis": "解剖6版102页位置，E；耻骨联合后方关系同段明示。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:929",
+    "effectiveContentHash": "77be9075190ddcd006dfe2af8c7f956ff8b308cb178af67b4caea1e08bf68425",
+    "level": 2,
+    "reason": "逐项区分肾端、面、缘位置和肾门定义；仅成对实质器官成立。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾形态，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:930",
+    "effectiveContentHash": "3fdc62f36b631dac44e4373670667b18dc76c21139ffd4029ce011a4b02c19da",
+    "level": 2,
+    "reason": "区分脊柱两侧、腹膜外位、左右高低和肾门水平。",
+    "confidence": "high",
+    "basis": "解剖6版100页肾位置，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:931",
+    "effectiveContentHash": "ad33ab9653cc3731392af58c7bbcd28c7e8aed8ceec85139bf1aa6129d9965fe",
+    "level": 2,
+    "reason": "按皮质、髓质、肾窦区分锥体朝向、乳头孔和小盏。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾结构，C。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:1",
+    "effectiveContentHash": "dd688f24729f1c5eb6d1449973b927de8b5753aa43cac5fecbed0b240ec58837",
+    "level": 2,
+    "reason": "从髓质锥体和肾窦内容中辨清伸入锥体间的肾皮质即肾柱。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾结构，B。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:2",
+    "effectiveContentHash": "95b62800ebdd70092cd19261ce1e1bed6e24c7d013484a00e3301c686201a064",
+    "level": 2,
+    "reason": "辨认题目规定的前后轴，避免把上下序列套入；选静脉、动脉、肾盂。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾形态，D。手术是描述背景，不要求实际入路判断。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:3",
+    "effectiveContentHash": "d9f11f4f02ab81733d146d3922f9777a114dc9820e1d312270f32bc4ced7b5ef",
+    "level": 2,
+    "reason": "区分肾位置、两侧第12肋投影和肾门平面；右低半个椎体。",
+    "confidence": "high",
+    "basis": "解剖6版100页肾位置，A；补足题内尚未明确的页码。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:4",
+    "effectiveContentHash": "6d1e652635aeebc82b5bff820014ff69391edeb9a53193be9fb61794e5077bba",
+    "level": 2,
+    "reason": "从教材已直接举出的向髂窝扩散例辨认筋膜下方分开，而非外侧或上方分开。",
+    "confidence": "high",
+    "basis": "解剖6版101页肾筋膜，E；照教材经典例，不泛化为所有感染走向。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:5",
+    "effectiveContentHash": "a537169526023c427c30d8b2d356b5e698021a7488d4d03dec21ae0c629a60fc",
+    "level": 2,
+    "reason": "将题干明写的髂血管交叉和盆入口对应中狭窄，排除狭窄名称错配。",
+    "confidence": "high",
+    "basis": "解剖6版102页狭窄，C；不需解读实际影像。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:6",
+    "effectiveContentHash": "4a8b9485448b37f1cd000b19790dc6ed7bee73c94fc64e58248299860c492dbd",
+    "level": 1,
+    "reason": "直接回忆输尿管从子宫动脉后下方经过。",
+    "confidence": "high",
+    "basis": "解剖6版101页输尿管位置，B；不需操作步骤或推导。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:7",
+    "effectiveContentHash": "63fd26ee5935e320afa75472855f24f669f1d126298233ae3bcf1fba4d8bdf5d",
+    "level": 2,
+    "reason": "辨认壁内斜行受压这一固定抗反流关系，排除管口括约肌。",
+    "confidence": "high",
+    "basis": "解剖6版101–102页输尿管壁内段，A。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:8",
+    "effectiveContentHash": "654a3606469f05d41e1024552bb4897cb0fa6b6f27139e7491535062870837cd",
+    "level": 2,
+    "reason": "将三角处少黏膜下间隙与黏膜直接贴肌层、保持平滑相连。",
+    "confidence": "high",
+    "basis": "解剖6版103页膀胱壁，D；不是判读新图。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:9",
+    "effectiveContentHash": "a289a715c8a1f79e17d98d828304b79ed9cde7a731e7b351f78791ecf33269a5",
+    "level": 3,
+    "reason": "由高度充盈时膀胱和反折上移推断题设路径不经腹膜腔。",
+    "confidence": "high",
+    "basis": "解剖6版102页膀胱位置，C；只作教材解剖预测，不指导处置。"
+  },
+  {
+    "id": "E1CB0021-0000-4000-8000-000000000001:10",
+    "effectiveContentHash": "ff538fe42e6ed4bb70a5f5fe619943c201f31e6a6b51b20a02bcef70034f8598",
+    "level": 2,
+    "reason": "将教材所述短直及相关开口毗邻与较容易逆行联系起来。",
+    "confidence": "high",
+    "basis": "解剖6版103页女性尿道，E；不从此推断个体风险。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:240",
+    "effectiveContentHash": "035a8645c95d77332d5e65a67b24422e24ec506f59f32d5dbf4245aeed14ab96",
+    "level": 1,
+    "reason": "直接回忆空虚膀胱尖不高出耻骨联合上缘。",
+    "confidence": "high",
+    "basis": "解剖6版102页膀胱位置。当前有效选项C已改为教材准确边界，且无第二可成立平面；措辞复述题干不影响唯一键。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:241",
+    "effectiveContentHash": "29a1a53fa5a8a2c1ca9092d406d1af055d9f1953ece6b761826e0dac0f4ee77e",
+    "level": 2,
+    "reason": "辨清该版把肾盂列作肾门通过结构，而非续接的输尿管。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾门，A；原解析缺失但对应句直接支持，范围限指定教材。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:242",
+    "effectiveContentHash": "42726e1676c004de82f320f81a35c359dd63262e4002e0445d23c75c4a70b2f2",
+    "level": 2,
+    "reason": "区分肾窦内肾盏、肾盂、脂肪与归属肾皮质的肾柱。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾结构，D；原解析缺失但直接有据。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:243",
+    "effectiveContentHash": "fe440c16878b1c0b5b9c3242d987bf4304eb58bf385c0a9d1add36b3ad89bbc0",
+    "level": 1,
+    "reason": "直接回忆从内到外三层固定次序。",
+    "confidence": "high",
+    "basis": "解剖6版100–101页肾被膜，B；缺题库解析不妨碍教材确认。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:244",
+    "effectiveContentHash": "51f151256e020201cb18bd936ec65a4eb15199970d6055f6eb92711ce391085e",
+    "level": 1,
+    "reason": "直接回忆第二狭窄在髂血管交叉、进入小骨盆处。",
+    "confidence": "high",
+    "basis": "解剖6版102页输尿管狭窄，A；原解析缺失但教材明确。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:246",
+    "effectiveContentHash": "b57201dbe8103ab5c9ebf5f68b3e427c8d50d2bd63c03148661912dc32330339",
+    "level": 2,
+    "reason": "核对左右不同的髂动脉交叉点和前后方向，选左髂总动脉末端前方。",
+    "confidence": "high",
+    "basis": "解剖6版101页输尿管位置，D；原解析缺失但教材直接支持。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:247",
+    "effectiveContentHash": "237ad826ad1499912b0e9167ce2cf24c010951794042401217c99dcdd9ca5389",
+    "level": 2,
+    "reason": "通过皮髓质、锥体方向及乳头形成辨认唯一错误。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾结构，D；本版锥体数15～20。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:248",
+    "effectiveContentHash": "d3dba7a57aec5ae9dd8b00c2527b6a8bb7cb1fe9a73dbe7e528f9765d268dabb",
+    "level": 2,
+    "reason": "辨认外形和肾门构成，并区分右短左长的肾蒂长度。",
+    "confidence": "high",
+    "basis": "解剖6版99页肾形态，D错；原解析缺失但原文明示。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:249",
+    "effectiveContentHash": "f579b70e25a0b72b0d65f85011562c8327d1707986037217d1f3e018b9671a51",
+    "level": 2,
+    "reason": "逐项辨别膀胱三角位置、边界、黏膜下组织及教材的病变描述。",
+    "confidence": "high",
+    "basis": "解剖6版103页膀胱三角，E错；不把教材临床描述外推作现行指南。"
+  }
+]

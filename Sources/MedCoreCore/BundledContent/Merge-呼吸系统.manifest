@@ -1,0 +1,15 @@
+{
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "chapterTitle": "呼吸系统",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "contentVersion": 3,
+  "questionCount": 9,
+  "chapterID": "E1CB0003-0000-4000-8000-000000000012",
+  "sha256": "f431e00a95cf022d7f3a15e7af300e1ca56a468a0d29718269f1a4529a9f7f23",
+  "medicallyReviewed": true,
+  "packageID": "E1CB0002-0000-4000-8000-000000000012",
+  "knowledgeCount": 9,
+  "developmentOnly": false,
+  "originDevelopmentOnly": true
+}

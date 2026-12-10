@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:241",
+      "questionFingerprint": "450d30f76b54b0e7d8934ec26b112d5de8ce98e0c39ffcdb25c028e342469630",
+      "value": {
+        "sourceDigest": "bf8e86c790349c137c9bf768cb5e1869cd6d14debcf7b1aba537dd4b753f2427",
+        "prompt": "Which of the following does not pass through the renal hilum?",
+        "options": [
+          "Ureter",
+          "Renal artery",
+          "Renal vein",
+          "Nerves",
+          "Lymphatic vessels"
+        ],
+        "explanation": "No explanation was provided in the original file.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:242",
+      "questionFingerprint": "f1c2541f2a6f6c5e7367de32ebece4812fbe9b6610e42f83acea0678fd70852a",
+      "value": {
+        "sourceDigest": "b08d5e32d7c204bff552ae4d661511e96866485bf20fdbe3d2a6d802aebba534",
+        "prompt": "Which of the following is not found in the renal sinus?",
+        "options": [
+          "Minor renal calyx",
+          "Major renal calyx",
+          "Renal pelvis",
+          "Renal column",
+          "Adipose tissue"
+        ],
+        "explanation": "No explanation was provided in the original file.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:243",
+      "questionFingerprint": "a8e759f07562b88298cf5ad8c55f49d9b18504898937ba31476da015083a1237",
+      "value": {
+        "sourceDigest": "cd14460ac6c792837bd8cb5c4acacd8365eb911fb6b7d19c2dc90428fcef5bcf",
+        "prompt": "What is the order of the coverings of the kidney from innermost to outermost?",
+        "options": [
+          "Renal fascia, fibrous capsule, adipose capsule",
+          "Fibrous capsule, adipose capsule, renal fascia",
+          "Renal fascia, adipose capsule, fibrous capsule",
+          "Adipose capsule, fibrous capsule, renal fascia",
+          "Adipose capsule, renal fascia, fibrous capsule"
+        ],
+        "explanation": "No explanation was provided in the original file.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:244",
+      "questionFingerprint": "ac7bb2508da2456205e51e91911daa422e7a1b52d246625f44aee134d98ae7ec",
+      "value": {
+        "sourceDigest": "308d887b180e301c6da3ca91eb2d713d925b46ac762e2656ea96075ff93b302f",
+        "prompt": "Where is the second constriction of the ureter?",
+        "options": [
+          "Where it crosses the iliac vessels",
+          "Where it crosses the abdominal aorta",
+          "Where it crosses the ductus deferens (in males)",
+          "Where it passes obliquely through the bladder wall",
+          "Where it crosses the uterine artery (in females)"
+        ],
+        "explanation": "No explanation was provided in the original file.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:245",
+      "questionFingerprint": "da67a82e8a86e4004e9742dfb66e07e5235cc66db0d1e6b4e5a5acaec45c71af",
+      "value": {
+        "sourceDigest": "c1453150912e2f46399c81ba64f6f53a74cc240f74c5fda6655299968593af13",
+        "prompt": "Where is the trigone of the bladder located?",
+        "options": [
+          "Between the internal urethral orifice and the fundus of the bladder",
+          "Between the interureteric fold and the apex of the bladder",
+          "Between the internal urethral orifice and the apex of the bladder",
+          "Between the internal urethral orifice and the two ureteric orifices",
+          "In the triangular area surrounding the internal urethral orifice"
+        ],
+        "explanation": "No explanation was provided in the original file.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "Definieren Sie die Plica interureterica.",
+        "options": [],
+        "explanation": "Sie dient beim Auffinden der Harnleitermündungen als Orientierung und trägt zur Begrenzung des Blasendreiecks nach oben bei.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Eine quer verlaufende Schleimhautfalte zwischen den beiden Harnleitermündungen in der Harnblase."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "Definieren Sie den Nierenhilus.",
+        "options": [],
+        "explanation": "Der Nierenhilus führt in den Nierensinus (Sinus renalis).",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Eine Vertiefung in der Mitte des medialen Nierenrands, durch die Nierengefäße, Nierenbecken, Nerven und Lymphgefäße ziehen."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "de",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "Bei einem Patienten mit einem Harnleiterstein zeigt der Ultraschall, dass der Stein die Engstelle am Kreuzungspunkt des Harnleiters mit den Iliakalgefäßen bereits passiert hat und weiter in Richtung Harnblase wandert. An welcher der im Lehrbuch beschriebenen Engstellen kann der Stein erneut stecken bleiben, bevor er den Harnleiter verlässt?",
+        "options": [
+          "In dem Abschnitt des Harnleiters, der die Harnblasenwand durchsetzt.",
+          "An der Kreuzung des Harnleiters mit dem Samenleiter beim Mann bzw. mit der Gebärmutterarterie bei der Frau.",
+          "Am Übergang vom Nierenbecken zum Harnleiter.",
+          "An der inneren Harnröhrenöffnung."
+        ],
+        "explanation": "In Harnflussrichtung beschreibt das Lehrbuch drei physiologische Engstellen: den Übergang vom Nierenbecken zum Harnleiter, die Kreuzung mit den Iliakalgefäßen und den Durchtritt durch die Harnblasenwand. Nach der Gefäßkreuzung liegt nur die letzte dieser Engstellen noch vor dem Stein.\nB beschreibt eine Nachbarschaftsbeziehung, keine Engstelle dieser Einteilung.\nC liegt in Harnflussrichtung vor der Gefäßkreuzung.\nD gehört zur Harnröhre, nicht zum Harnleiter.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "Define: interureteric crest.",
+        "options": [],
+        "explanation": "It is a landmark for locating the ureteric orifices and helps form the upper border of the bladder trigone.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "A transverse mucosal fold between the two ureteric orifices inside the urinary bladder."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "Define: hilum of the kidney.",
+        "options": [],
+        "explanation": "The hilum opens into the renal sinus.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "An indentation in the middle of the medial border of the kidney through which the renal vessels, renal pelvis, nerves and lymphatic vessels pass."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "Ultrasonography shows that a patient’s ureteric stone has passed the narrowing where the ureter crosses the iliac vessels and is moving down toward the bladder. Among the narrowings described in this textbook, where could it lodge again before it leaves the ureter?",
+        "options": [
+          "The part of the ureter that passes through the bladder wall",
+          "The crossing of the ureter with the ductus deferens (in males) or with the uterine artery (in females)",
+          "The junction of the renal pelvis and ureter",
+          "The internal urethral orifice"
+        ],
+        "explanation": "In the three-narrowing model used by this textbook, the sites in the direction of urine flow are the junction of the renal pelvis and ureter, the crossing of the iliac vessels, and the passage through the bladder wall. The stone is already downstream of the iliac crossing, so the intramural part is the remaining textbook narrowing.\nB describes an anatomical crossing, not one of the textbook narrowings.\nC is upstream of the stone’s current position. The question asks about its downstream course.\nD belongs to the urethra, not the ureter.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "Define la barra interuretérica.",
+        "options": [],
+        "explanation": "Sirve de referencia para localizar los orificios ureterales y contribuye a delimitar el borde superior del trígono vesical.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Pliegue transversal de la mucosa vesical situado entre los dos orificios ureterales."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "Define el hilio renal.",
+        "options": [],
+        "explanation": "El hilio renal da acceso al seno renal.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Depresión en la parte media del borde medial del riñón, por donde pasan los vasos renales, la pelvis renal, los nervios y los vasos linfáticos."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "es",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "Una ecografía muestra que un cálculo ureteral ya ha pasado el estrechamiento situado en el cruce del uréter con los vasos ilíacos y que sigue descendiendo hacia la vejiga. Según la clasificación del manual, ¿en cuál de estos estrechamientos podría volver a quedar impactado antes de salir del uréter?",
+        "options": [
+          "En el segmento del uréter que atraviesa la pared vesical.",
+          "En el cruce del uréter con el conducto deferente en el varón o con la arteria uterina en la mujer.",
+          "En la unión de la pelvis renal con el uréter.",
+          "En el orificio interno de la uretra."
+        ],
+        "explanation": "En el sentido del flujo urinario, este manual describe tres estrechamientos fisiológicos: la unión de la pelvis renal con el uréter, el cruce con los vasos ilíacos y el segmento que atraviesa la pared vesical. Después del cruce ilíaco, el último es el único de esos estrechamientos que queda por delante del cálculo.\nB indica una relación anatómica, no un estrechamiento de esta clasificación.\nC se encuentra antes del cruce ilíaco en el sentido del flujo.\nD pertenece a la uretra, no al uréter.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "Définissez le pli interurétérique.",
+        "options": [],
+        "explanation": "Il sert de repère pour localiser les orifices urétéraux et participe à la délimitation du bord supérieur du trigone vésical.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Repli transversal de la muqueuse vésicale situé entre les deux orifices urétéraux."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "Définissez le hile du rein.",
+        "options": [],
+        "explanation": "Le hile du rein donne accès au sinus rénal.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Dépression au milieu du bord médial du rein, par laquelle passent les vaisseaux rénaux, le pelvis rénal, les nerfs et les vaisseaux lymphatiques."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "fr",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "Chez un patient présentant un calcul urétéral, l’échographie montre que le calcul a déjà franchi le rétrécissement situé au croisement de l’uretère avec les vaisseaux iliaques. Il poursuit sa descente vers la vessie. D’après les rétrécissements décrits dans ce manuel, à quel endroit pourrait-il s’enclaver de nouveau avant de quitter l’uretère ?",
+        "options": [
+          "Dans la portion de l’uretère qui traverse la paroi vésicale.",
+          "Au croisement de l’uretère avec le canal déférent chez l’homme ou avec l’artère utérine chez la femme.",
+          "À la jonction entre le pelvis rénal et l’uretère.",
+          "À l’orifice urétral interne."
+        ],
+        "explanation": "Dans le sens de l’écoulement de l’urine, le manuel décrit trois rétrécissements physiologiques : à la jonction pyélo-urétérale, au croisement avec les vaisseaux iliaques et à la traversée de la paroi vésicale. Le calcul se trouve déjà en aval du croisement iliaque : seule la portion intramurale de l’uretère reste en aval dans cette classification.\nB indique un rapport anatomique, pas un rétrécissement physiologique dans cette classification.\nC est en amont du calcul.\nD appartient à l’urètre, non à l’uretère.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "用語説明：尿管間ヒダとは何か。",
+        "options": [],
+        "explanation": "尿管口を確認する目印となり、膀胱三角の上縁を形づくる。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "膀胱内の左右の尿管口の間を横に走る粘膜のヒダ。"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "用語説明：腎門とは何か。",
+        "options": [],
+        "explanation": "腎門は腎洞に通じる。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "腎臓の内側縁の中央部にあるくぼみで、腎血管、腎盂、神経およびリンパ管が出入りする部位。"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ja",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "尿管結石のある患者の超音波検査で、結石が腸骨血管と尿管が交差する部位の狭窄をすでに通過し、膀胱に向かって下降していることが分かった。この教科書が挙げる狭窄部のうち、結石が尿管を出る前に再び嵌頓しうるのはどこか。",
+        "options": [
+          "尿管が膀胱壁を貫く部位。",
+          "男性では尿管と精管、女性では尿管と子宮動脈が交差する部位。",
+          "腎盂から尿管への移行部。",
+          "内尿道口。"
+        ],
+        "explanation": "この教科書では、尿の流れに沿って、腎盂尿管移行部、腸骨血管との交差部、膀胱壁貫通部の順に三つの生理的狭窄がある。結石はすでに腸骨血管との交差部より下流にあり、進行方向には膀胱壁を貫く壁内部だけが残る。\nBは隣接する構造との位置関係を示し、この分類での生理的狭窄部ではない。\nCは結石の現在位置より上流にある。\nDは尿道の構造であり、尿管の構造ではない。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "용어 설명: 요관사이주름.",
+        "options": [],
+        "explanation": "두 요관구를 찾는 표지가 되며 방광삼각의 위쪽 경계를 이룬다.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "방광 안에서 두 요관구 사이를 가로지르는 점막주름이다."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "용어 설명: 콩팥문.",
+        "options": [],
+        "explanation": "콩팥문은 콩팥굴로 이어진다.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "콩팥 안쪽모서리의 가운데에 있는 오목한 부분으로, 콩팥혈관, 콩팥깔때기, 신경과 림프관이 드나드는 곳이다."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ko",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "초음파 검사에서 환자의 요관결석이 요관과 엉덩혈관이 교차하는 곳의 협착부를 이미 지나 방광 쪽으로 내려가고 있음이 확인되었다. 이 교재가 설명하는 협착부 가운데, 결석이 요관을 벗어나기 전에 다시 걸릴 수 있는 곳은 어디인가?",
+        "options": [
+          "요관이 방광벽을 통과하는 부분",
+          "요관이 정관(남성) 또는 자궁동맥(여성)과 교차하는 곳",
+          "콩팥깔때기와 요관의 이행부",
+          "속요도구"
+        ],
+        "explanation": "이 교재의 세 협착부 분류에서 소변 흐름을 따라 콩팥깔때기와 요관의 이행부, 엉덩혈관과의 교차부, 방광벽을 통과하는 부분이 차례로 위치한다. 결석은 이미 엉덩혈관 교차부보다 하류에 있으므로 남은 부위는 방광벽을 통과하는 부분이다.\nB는 해부학적 교차 관계이지 이 교재의 협착부가 아니다.\nC는 결석의 현재 위치보다 상류에 있다.\nD는 요관이 아니라 요도에 속한다.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "Defina a prega interuretérica.",
+        "options": [],
+        "explanation": "Serve de referência para localizar os óstios ureterais e contribui para delimitar a borda superior do trígono vesical.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Prega transversal da mucosa vesical situada entre os dois óstios ureterais."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "Defina o hilo renal.",
+        "options": [],
+        "explanation": "O hilo renal dá acesso ao seio renal.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Depressão na parte média da margem medial do rim, por onde passam os vasos renais, a pelve renal, os nervos e os vasos linfáticos."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "pt",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "A ultrassonografia de um paciente com cálculo ureteral mostra que o cálculo já passou pelo estreitamento no cruzamento do ureter com os vasos ilíacos e continua descendo em direção à bexiga. Segundo a classificação do livro, em qual desses estreitamentos ele pode voltar a ficar impactado antes de sair do ureter?",
+        "options": [
+          "Na parte do ureter que atravessa a parede da bexiga.",
+          "No cruzamento do ureter com o ducto deferente no homem ou com a artéria uterina na mulher.",
+          "Na junção da pelve renal com o ureter.",
+          "No óstio interno da uretra."
+        ],
+        "explanation": "No sentido do fluxo urinário, o livro descreve três estreitamentos fisiológicos: na junção entre a pelve renal e o ureter, no cruzamento com os vasos ilíacos e na travessia da parede da bexiga. Após o cruzamento ilíaco, só o último desses estreitamentos está à frente do cálculo.\nB descreve uma relação anatômica, não um estreitamento dessa classificação.\nC fica antes do cruzamento ilíaco no sentido do fluxo.\nD pertence à uretra, não ao ureter.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:92",
+      "questionFingerprint": "d0dcf4b07deee32ce8c61a07c762353af0638afdcbfc3da2580debe6e6942599",
+      "value": {
+        "sourceDigest": "b453a460330d23697f8edfbb7b9b8cd4cdbd37fc3dcbd4f7b4b250d15b225018",
+        "prompt": "Дайте определение: межмочеточниковая складка.",
+        "options": [],
+        "explanation": "Служит ориентиром для поиска устьев мочеточников и участвует в образовании верхней границы треугольника мочевого пузыря.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Поперечная складка слизистой оболочки мочевого пузыря между двумя устьями мочеточников."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "Дайте определение: ворота почки.",
+        "options": [],
+        "explanation": "Ворота почки ведут в почечную пазуху.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "Углубление в средней части медиального края почки, через которое проходят почечные сосуды, почечная лоханка, нервы и лимфатические сосуды."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ru",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "УЗИ показало, что камень мочеточника миновал сужение в месте пересечения мочеточником подвздошных сосудов и продолжает смещаться вниз к мочевому пузырю. В каком из сужений, описанных в этом учебнике, камень может застрять снова, прежде чем выйдет из мочеточника?",
+        "options": [
+          "Часть мочеточника, проходящая через стенку мочевого пузыря",
+          "Место пересечения мочеточника с семявыносящим протоком у мужчин или с маточной артерией у женщин",
+          "Место перехода почечной лоханки в мочеточник",
+          "Внутреннее отверстие мочеиспускательного канала"
+        ],
+        "explanation": "В принятой в учебнике схеме трёх сужений по ходу тока мочи следуют переход почечной лоханки в мочеточник, пересечение подвздошных сосудов и прохождение через стенку мочевого пузыря. Камень уже расположен ниже места пересечения подвздошных сосудов, поэтому остаётся сужение в толще стенки мочевого пузыря.\nB — анатомическое пересечение, а не сужение в этой схеме.\nC находится выше текущего положения камня.\nD относится к мочеиспускательному каналу, а не к мочеточнику.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "名詞解釋：腎門",
+        "options": [],
+        "explanation": "腎門通向腎竇。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "腎內側緣中部的凹陷，是腎血管、腎盂、神經和淋巴管出入的部位。"
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "zh-Hant",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "一名患者有輸尿管結石。超音波顯示，結石已通過輸尿管跨越髂血管處的狹窄，並繼續朝膀胱方向下移。依本教材的狹窄分類，結石在離開輸尿管前，在哪一處狹窄仍可能嵌頓？",
+        "options": [
+          "輸尿管穿過膀胱壁的部分",
+          "輸尿管與輸精管（男性）或子宮動脈（女性）的交叉處",
+          "腎盂與輸尿管交界處",
+          "尿道內口"
+        ],
+        "explanation": "依本教材，順著尿流依序為腎盂與輸尿管交界處、跨越髂血管處及穿過膀胱壁處。結石已到了髂血管交叉處的下游。依這個分類，往膀胱方向剩下的狹窄位於輸尿管穿過膀胱壁的壁內段。\nB 是解剖位置關係，不是本教材列出的生理性狹窄。\nC 已在結石目前位置的上游。\nD 屬於尿道，不屬於輸尿管。",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:93",
+      "questionFingerprint": "50a024fb1d9c3645fdb16734675c159fe9a832118c73207b693cb5483401af01",
+      "value": {
+        "sourceDigest": "c8fcaaa1655bc216986ae6661e9a3fa79c223202836a0b02a20c44a0bed0c63d",
+        "prompt": "عرّف نقير الكلية.",
+        "options": [],
+        "explanation": "يؤدي نقير الكلية إلى الجيب الكلوي.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ],
+        "answerText": "انخفاض في منتصف الحافة الإنسية للكلية، تمر منه الأوعية الكلوية والحويضة الكلوية والأعصاب والأوعية اللمفية."
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "ar",
+      "questionID": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+      "questionFingerprint": "ebf05e07e3cd5ab7175a2397cb2f4d3fb98bb09af2ba67c7dd4141ec9405eea3",
+      "value": {
+        "sourceDigest": "574f55a5ea159339084af66ab279d7f66a86a1e7765840ad7f298ae0da197dfb",
+        "prompt": "أظهر التصوير بالموجات فوق الصوتية أن حصاة في الحالب تجاوزت موضع التضيق عند عبور الحالب للأوعية الحرقفية، وتواصل نزولها نحو المثانة. من بين مواضع التضيق الموصوفة في هذا الكتاب، أين يمكن أن تنحشر مرة أخرى قبل خروجها من الحالب؟",
+        "options": [
+          "الجزء من الحالب الذي يمر عبر جدار المثانة",
+          "موضع تقاطع الحالب مع الأسهر عند الذكور أو الشريان الرحمي عند الإناث",
+          "موضع اتصال الحويضة الكلوية بالحالب",
+          "الفوهة الداخلية للإحليل"
+        ],
+        "explanation": "وفق نموذج التضيق الثلاثي في هذا الكتاب، تتوالى المواضع باتجاه جريان البول: اتصال الحويضة الكلوية بالحالب، وعبور الأوعية الحرقفية، والمرور عبر جدار المثانة. الحصاة الآن أسفل موضع عبور الأوعية الحرقفية، لذا يبقى موضع التضيق داخل جدار المثانة.\nالخيار B يصف تقاطعا تشريحيا وليس أحد مواضع التضيق في هذا النموذج.\nالخيار C يقع أعلى الموضع الحالي للحصاة، عكس اتجاه حركتها.\nالخيار D جزء من الإحليل لا من الحالب.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:246",
+      "questionFingerprint": "02513992425dc02773299ef64fc2196d5a5e2811cc75e0015f4a0824bd4b414a",
+      "value": {
+        "sourceDigest": "b116c2051b500079b9d9360baa3793d1795b6a15be4020294741c0fd627d9c8a",
+        "prompt": "At the inlet of the lesser pelvis, the left ureter passes …",
+        "options": [
+          "posterior to the terminal part of the left common iliac artery",
+          "across the origin of the left external iliac artery",
+          "across the origin of the left internal iliac artery",
+          "anterior to the terminal part of the left common iliac artery",
+          "anterior to the terminal part of the left internal iliac artery"
+        ],
+        "explanation": "No explanation was provided in the original file.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    },
+    {
+      "editionID": "9787524700302",
+      "language": "en",
+      "questionID": "E1CB0001-0000-4000-8000-000000000001:248",
+      "questionFingerprint": "b9cd48631e7e3889561a31c86ca696cdafa7e76fd28b1679c846482a4ea5ae6c",
+      "value": {
+        "sourceDigest": "d0dd5e865ff0cc23f5e1d892d87e721aebda8264b5be08a10d452f423e9cd02c",
+        "prompt": "Which statement about the morphology of the kidney is incorrect?",
+        "options": [
+          "It is a solid, broad-bean-shaped organ",
+          "The indentation on its medial border is the renal hilum",
+          "The renal hilum is where the renal blood vessels, lymphatic vessels, nerves, and renal pelvis enter or leave the kidney",
+          "The right renal pedicle is longer than the left",
+          "The structures passing through the renal hilum are enclosed in connective tissue and together form the renal pedicle"
+        ],
+        "explanation": "No explanation was provided in the original file.",
+        "references": [
+          "https://ifaa.unifr.ch/Public/EntryPage/TAH3272%20Part98A3%20EN.htm"
+        ]
+      }
+    }
+  ]
+}

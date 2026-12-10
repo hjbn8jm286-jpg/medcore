@@ -1,0 +1,49 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.AccountView">
+  <Grid RowDefinitions="Auto,Auto,*" Margin="24">
+    <StackPanel Grid.Row="0" Spacing="6" Margin="0,0,0,16">
+      <TextBlock Text="账号" FontSize="24" FontWeight="Bold"/>
+      <TextBlock x:Name="Status" Foreground="Gray" TextWrapping="Wrap"/>
+    </StackPanel>
+
+    <Border Grid.Row="1" Padding="16" CornerRadius="8" Width="620" HorizontalAlignment="Left"
+            Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+      <Grid>
+      <StackPanel x:Name="LoginPanel" Spacing="10">
+        <TextBlock Text="邮箱验证码登录" FontWeight="SemiBold"/>
+        <TextBox x:Name="EmailBox" Watermark="邮箱地址"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+          <Button Content="发送验证码" Click="OnRequestCode"/>
+          <TextBox x:Name="CodeBox" Width="140" Watermark="6 位验证码"/>
+          <Button Content="登录" Click="OnLoginCode"/>
+        </StackPanel>
+        <Separator/>
+        <TextBlock Text="邮箱密码登录" FontWeight="SemiBold"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+          <TextBox x:Name="PasswordBox" Width="300" PasswordChar="●" Watermark="密码（8–256 位）"/>
+          <Button Content="密码登录" Click="OnLoginPassword"/>
+        </StackPanel>
+        <TextBlock x:Name="Message" Foreground="Firebrick" TextWrapping="Wrap"/>
+      </StackPanel>
+
+      <StackPanel x:Name="SignedPanel" Spacing="10" IsVisible="False">
+        <TextBlock x:Name="AccountLabel" FontWeight="SemiBold"/>
+        <TextBlock x:Name="AccountEmail" Foreground="Gray"/>
+        <TextBlock x:Name="DeviceLabel" Foreground="Gray"/>
+        <TextBlock x:Name="SyncMessage" Foreground="SteelBlue" TextWrapping="Wrap"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+          <Button Content="刷新账号信息" Click="OnRefresh"/>
+          <Button Content="注册本机设备" Click="OnRegisterDevice"/>
+          <Button Content="上传本地改动" Click="OnPush"/>
+          <Button Content="拉取云端数据" Click="OnPull"/>
+          <Button Content="退出登录" Click="OnLogout"/>
+        </StackPanel>
+      </StackPanel>
+      </Grid>
+    </Border>
+
+    <TextBlock Grid.Row="2" x:Name="Hint" Foreground="Gray" TextWrapping="Wrap" Margin="0,16,0,0"
+               Text="登录对接 getmedcore.com 现有账号服务，与 macOS 版共用同一账号体系。"/>
+  </Grid>
+</UserControl>

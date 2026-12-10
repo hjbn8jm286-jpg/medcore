@@ -1,0 +1,12 @@
+<UserControl xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="MedCore.App.Views.CatalogHomeView">
+  <Grid ColumnDefinitions="280,1,*">
+    <ScrollViewer><StackPanel Margin="16" Spacing="6" x:Name="Groups"/></ScrollViewer>
+    <Border Grid.Column="1" Background="{DynamicResource SystemControlForegroundBaseLowBrush}"/>
+    <Grid Grid.Column="2" Margin="20" RowDefinitions="Auto,Auto,*,Auto">
+      <TextBlock x:Name="Heading" Text="章节目录" FontSize="21" FontWeight="SemiBold"/>
+      <ComboBox x:Name="Edition" Grid.Row="1" IsVisible="False" HorizontalAlignment="Stretch" Margin="0,10" SelectionChanged="OnEditionChanged"/>
+      <ScrollViewer Grid.Row="2"><StackPanel x:Name="Chapters" Spacing="4"/></ScrollViewer>
+      <TextBlock x:Name="Status" Grid.Row="3" Foreground="Gray" TextWrapping="Wrap"/>
+    </Grid>
+  </Grid>
+</UserControl>

@@ -1,0 +1,614 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:346",
+    "effectiveContentHash": "4196e47c7e1379f3435104088da2e8b91fc02a13279a30594478003d0807ceee",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：B；第2小问：A",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "胰岛是散在于胰内的内分泌细胞团；睾丸间质细胞位于生精小管之间，主要分泌雄激素。腮腺腺泡和汗腺分泌部都属于外分泌结构。",
+    "kind": "配伍",
+    "knowledge": "第一节 概述",
+    "localID": 346,
+    "medicallyReviewed": false,
+    "options": [
+      "睾丸间质细胞",
+      "胰岛",
+      "消化管内分泌细胞",
+      "腮腺腺泡",
+      "汗腺分泌部"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 散在于胰内的内分泌细胞团\n(2) 位于生精小管之间、主要分泌雄激素的细胞",
+    "sourceReference": "原题号 AN-2141；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:613",
+    "effectiveContentHash": "7bd1eb1796de58f607b8721de15c8ec24bffea6caad24e3dd772cbfe703c6252",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "甲状腺峡通常横过第2～4气管软骨环的前方。",
+    "kind": "单选",
+    "knowledge": "第二节 内分泌腺",
+    "localID": 613,
+    "medicallyReviewed": false,
+    "options": [
+      "胸骨体下半",
+      "第 2 至第 4 气管软骨环",
+      "会厌",
+      "食管下段"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "甲状腺峡通常位于哪一结构前方？",
+    "sourceReference": "原题号 AN-0217；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:886",
+    "effectiveContentHash": "4f73fafeb7b234a05f88612a5a2c6b24441aaed10a7173f1a7357a64a3ead1f4",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "两侧肾上腺分别位于肾上端的内上方；右侧三角形，左侧近似半月形。皮质和髓质均有内分泌功能，前者分泌皮质类激素等，后者分泌肾上腺素和去甲肾上腺素。",
+    "kind": "多选",
+    "knowledge": "第二节 内分泌腺",
+    "localID": 886,
+    "medicallyReviewed": false,
+    "options": [
+      "为一对形态相同的腺体",
+      "右肾上腺呈半月形",
+      "左肾上腺呈三角形",
+      "分别位于两肾上端的内上方",
+      "皮质和髓质均能分泌激素"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于肾上腺的描述，正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第3161行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:81",
+    "effectiveContentHash": "ecc895fae94a535c4c08a7832c7aef33ee48128b70247d490a492c75742daf76",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "由下丘脑合成，经神经垂体释放。",
+    "kind": "判断",
+    "knowledge": "内分泌腺",
+    "localID": 81,
+    "medicallyReviewed": true,
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "抗利尿激素由腺垂体嗜酸性细胞合成。",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1117 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:87",
+    "effectiveContentHash": "4559e9e73d521e76bd5a7003053d9d86256c9983c182d3a73d9e89be705d2f95",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "拉特克",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "神经垂体来自下丘脑下延。",
+    "kind": "填空",
+    "knowledge": "内分泌腺",
+    "localID": 87,
+    "medicallyReviewed": true,
+    "options": [],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腺垂体的胚胎来源是口凹外胚层形成的____囊。",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1141 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:615",
+    "effectiveContentHash": "282012acae9d19edf75b256c206ae2a96a1bb49510e80e4e76ec53d7043da33b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "松果体儿童期较发达，分泌褪黑素；教材指出褪黑素有促进睡眠和抑制生殖的作用。",
+    "kind": "单选",
+    "knowledge": "第二节 内分泌腺",
+    "localID": 615,
+    "medicallyReviewed": false,
+    "options": [
+      "松果体",
+      "甲状旁腺作为主要的性腺抑制结构",
+      "胰岛作为主要的性腺抑制结构"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "儿童期较发达、其分泌物与促进睡眠和抑制生殖有关的内分泌结构是？",
+    "sourceReference": "原题号 AN-1072；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:887",
+    "effectiveContentHash": "f2d7cf59eb4f5c8c716b55f3e17b27b2014e6a6c15f359350c5251bcc6cd6f43",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "胸腺于性成熟后开始萎缩，老年可退化；松果体约7岁开始退化，成年后可出现钙化。两者变化的起始时期不同。",
+    "kind": "多选",
+    "knowledge": "第二节 内分泌腺",
+    "localID": 887,
+    "medicallyReviewed": false,
+    "options": [
+      "甲状腺",
+      "胸腺",
+      "甲状旁腺",
+      "松果体",
+      "垂体"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "本版教材明确描述下列哪些内分泌器官存在随年龄出现的萎缩、退化或钙化变化（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第3170行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:88",
+    "effectiveContentHash": "35a597d367a597cfee27fb099796993f369aa825f8191be2cf3ad0db9b5e3b9a",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "下",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "头臂静脉收集甲状腺下静脉的静脉血，题干只要求辨认回流去向。",
+    "kind": "填空",
+    "knowledge": "甲状腺与甲状旁腺",
+    "localID": 88,
+    "medicallyReviewed": true,
+    "options": [],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "按本版教材，汇入头臂静脉的甲状腺静脉为甲状腺____静脉。",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 甲状腺与甲状旁腺 · AN-1770 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:619",
+    "effectiveContentHash": "dfcc701f77fd94741092bd0ad69caf95bcabb5d5ce3fb89e4ee4c23b5f9063a1",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "胸腺位于上纵隔前部，在新生儿及幼儿时期较大，性成熟后开始逐渐萎缩。它参与 T 淋巴细胞的形成和细胞免疫，并分泌胸腺激素。",
+    "kind": "单选",
+    "knowledge": "第二节 内分泌腺",
+    "localID": 619,
+    "medicallyReviewed": false,
+    "options": [
+      "甲状腺",
+      "肾上腺",
+      "胸腺",
+      "腮腺"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "体检发现某幼儿上纵隔前部有一较大的器官。该器官在新生儿及幼儿时期较大，性成熟后开始萎缩，既是淋巴器官又是内分泌器官。它最可能是？",
+    "sourceReference": "原题号 AN-2136；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:89",
+    "effectiveContentHash": "d35553e971c7137283f6590afdc608210aa467a5324f190d82c575dddc2ffafc",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "上",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "位于两上丘之间的上方。",
+    "kind": "填空",
+    "knowledge": "内分泌腺",
+    "localID": 89,
+    "medicallyReviewed": true,
+    "options": [],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "松果体属于____丘脑。",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1139 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:975",
+    "effectiveContentHash": "1252b273ae586486ea67d06a76781e2b826f2cce4ae7a6559d302c6ee5e2f839",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "D错误。甲状腺峡多位于第2～4气管软骨环前，而不是甲状软骨前。部分个体的甲状腺峡向上伸出锥状叶；甲状旁腺上下两对通常位于甲状腺侧叶后方附近，位置可有变化。",
+    "kind": "单选",
+    "knowledge": "第二节 内分泌腺",
+    "localID": 975,
+    "medicallyReviewed": false,
+    "options": [
+      "是单个器官",
+      "由左、右叶和甲状腺峡构成",
+      "有时由峡发出锥状叶",
+      "峡部位于甲状软骨前面",
+      "甲状腺两侧叶后方通常有上、下两对甲状旁腺"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于甲状腺的叙述，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第3141行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:90",
+    "effectiveContentHash": "79d368b836705f10eeba40b87fa19a62fc122203a14eec68031b6906e947285f",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "钙",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "与降钙素拮抗。",
+    "kind": "填空",
+    "knowledge": "内分泌腺",
+    "localID": 90,
+    "medicallyReviewed": true,
+    "options": [],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "甲状旁腺激素的作用是升高血____。",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1134 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:976",
+    "effectiveContentHash": "db212bda2d5fd00aa628b2d0f444fae1cadeec7ba64e15353decfff612c35019",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": false,
+    "explanation": "A错误。胸腺位于上纵隔前部，并不位于两肺周围的胸膜腔。胸腺有大小不等的两叶，性成熟后开始萎缩，既是淋巴器官，也是内分泌器官。",
+    "kind": "单选",
+    "knowledge": "第二节 内分泌腺",
+    "localID": 976,
+    "medicallyReviewed": false,
+    "options": [
+      "位于胸膜腔内",
+      "由大小不等的两叶构成",
+      "大小可以随年龄变化",
+      "性成熟后开始萎缩，老年后可退化",
+      "同时也是淋巴器官"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列关于胸腺的叙述，错误的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第3150行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:16",
+    "effectiveContentHash": "dfb0f92e485f0baa8aa6d413601f6a2405a68b1b0318c38e9e16329cc4f24440",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "甲状腺呈H形，峡部通常在第2～4气管软骨环前。它借组织和韧带连接喉和气管软骨，吞咽时随喉上下移动，并非随食管移动。",
+    "kind": "单选",
+    "knowledge": "甲状腺",
+    "localID": 16,
+    "medicallyReviewed": true,
+    "options": [
+      "形似“H”形,分左、右两个侧叶和中间的峡部",
+      "主要分泌甲状腺素,调节机体的基础代谢,维持正常的生长发育",
+      "碘对甲状腺的功能活动有调节作用",
+      "垂体对甲状腺的功能活动有调节作用",
+      "吞咽时,可随食管上、下移动"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "有关甲状腺的说法,错误的是()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 16",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:17",
+    "effectiveContentHash": "d16d6e8078b77491184e56c7c29645cc47e773a46cdb70151a9ba56a9bcbed45",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "肾上腺左右各一，分别在两肾上端的内上方；右侧呈三角形，左侧近半月形。实质由外层皮质和内部髓质组成。",
+    "kind": "单选",
+    "knowledge": "肾上腺",
+    "localID": 17,
+    "medicallyReviewed": true,
+    "options": [
+      "位于肾上端的内上方",
+      "左、右各一个",
+      "左侧近似半月形、右侧近似三角形",
+      "右侧近似半月形，左侧呈三角形",
+      "实质可分皮质和髓质两部分"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "有关肾上腺的说法,错误的是()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 17",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:18",
+    "effectiveContentHash": "98fce1af680384b8a66d6a804b16fea81af7b1b6fd4ba2a8e2090cb9b54dcbd2",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "内分泌系统由内分泌腺和内分泌组织构成。内分泌腺无排泄管，激素直接进入血液或淋巴，由循环系统输送至特定靶器官。",
+    "kind": "单选",
+    "knowledge": "内分泌系统",
+    "localID": 18,
+    "medicallyReviewed": true,
+    "options": [
+      "仅由内分泌腺组成",
+      "是独立于神经系统之外的一个调节系统",
+      "其分泌物由排泄管导入血液或淋巴",
+      "分泌激素经血液循环可影响全身多个器官的功能活动",
+      "分泌激素经胸导管注入静脉角"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "有关内分泌系统的叙述,正确的是 ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 18",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:19",
+    "effectiveContentHash": "53b76323f2cdaa34a304c055f93e6f61b60ff7e28c629649c84dc3faa1c0a640",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "松果体在背侧丘脑后上方，儿童期较发达，约7岁开始退化，成年可钙化。它分泌的褪黑素具有抑制生殖等作用，不能说其作用是刺激性成熟。",
+    "kind": "单选",
+    "knowledge": "松果体",
+    "localID": 19,
+    "medicallyReviewed": true,
+    "options": [
+      "位于背侧丘脑后上方",
+      "为椭圆形小体",
+      "儿童期比较发达",
+      "具有刺激性成熟的作用",
+      "成年后可形成钙斑"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "有关松果体的描述哪项错误? ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 19",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:20",
+    "effectiveContentHash": "d5e906b685d02c0b2a009c5e141692b7470e8c78d636835abd218941cad409aa",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "本版区分独立内分泌腺和散在其他器官内的内分泌组织。胰作为消化腺，内部的胰岛具有内分泌功能，但按本章分类，胰岛是内分泌组织。",
+    "kind": "单选",
+    "knowledge": "内分泌器官",
+    "localID": 20,
+    "medicallyReviewed": true,
+    "options": [
+      "垂体",
+      "松果体",
+      "胰",
+      "肾上腺",
+      "甲状旁腺"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "按本版教材，以下哪一项含有内分泌组织，但不属于本章列举的独立内分泌腺？",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 20",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:3",
+    "effectiveContentHash": "ad979409eda7dacb4cb768561b94c17409e30577a11381bff1bf91a37f3ddb56",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "“下丘脑—垂体—靶腺轴”主要指甲状腺、肾上腺皮质和性腺。",
+    "kind": "单选",
+    "knowledge": "内分泌腺",
+    "localID": 3,
+    "medicallyReviewed": true,
+    "options": [
+      "甲状旁腺（其分泌主要受血钙等调节，而非典型的腺垂体促激素轴）",
+      "性腺",
+      "肾上腺皮质",
+      "甲状腺"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腺垂体分泌的促激素直接作用于外周靶腺，但不包括？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1067 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:9",
+    "effectiveContentHash": "c3174d82b812c27f281fbecacad33a6d1c98e2a75f9c58787ec20738dec448b9",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "下部甲状旁腺与胸腺在发生上关系密切，下降过程中可以异位于甲状腺实质内或上纵隔等处。手术中若在常规位置找不到足够数目的甲状旁腺，应想到这种位置变异。",
+    "kind": "单选",
+    "knowledge": "内分泌腺",
+    "localID": 9,
+    "medicallyReviewed": true,
+    "options": [
+      "上纵隔或甲状腺实质内",
+      "颅后窝硬脑膜窦内",
+      "手掌腱鞘内",
+      "膝关节囊内"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "下部甲状旁腺在发育过程中可随胸腺下降，因而除甲状腺侧叶后面外，还可能出现在何处？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1925 · 经典考点改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:20",
+    "effectiveContentHash": "ef5fb03936ef532cd5d31a3b4fd1f6064d9f83a0f4f1057ef6976388829ef435",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "左、右肾上腺与肾共同包在肾筋膜内，但两者之间隔有脂肪组织，肾上腺上方又有较独立的固定，故肾向下移位时肾上腺多仍留在原位。",
+    "kind": "单选",
+    "knowledge": "内分泌腺",
+    "localID": 20,
+    "medicallyReviewed": true,
+    "options": [
+      "肾上腺位于胸膜腔内，与肾完全分隔",
+      "肾上腺与肾虽同被肾筋膜包裹，但二者之间有脂肪组织分隔，且肾上腺上方有独立的附着",
+      "肾上腺借肝圆韧带直接固定于肝门",
+      "肾上腺完全没有被膜，因此不会随周围结构移动"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "肾下垂时，肾上腺通常并不随肾明显下降。其主要解剖学原因是？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1920 · 经典考点改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:24",
+    "effectiveContentHash": "2bf7c353e4c6f18866ae6a7582daf4d0478b2c9ec0828898244f09b0ae15a101",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "甲状腺最下动脉并不恒定，可起自头臂干或主动脉弓等，沿气管前方上升至甲状腺峡附近，气管切开时有损伤出血的风险。",
+    "kind": "单选",
+    "knowledge": "甲状腺与甲状旁腺",
+    "localID": 24,
+    "medicallyReviewed": true,
+    "options": [
+      "甲状腺上动脉",
+      "甲状腺最下动脉",
+      "颈总动脉",
+      "胸廓内动脉"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "气管切开时须警惕可能走行于气管前方、出现率并不恒定的动脉是？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 甲状腺与甲状旁腺 · AN-1746 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:25",
+    "effectiveContentHash": "c4a04fd3aaf0a6b2b3c7fbcf103df5dbc5680391e14d28bcf80a7a7f24151b87",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "因此可出现在垂体附近。",
+    "kind": "单选",
+    "knowledge": "内分泌腺",
+    "localID": 25,
+    "medicallyReviewed": true,
+    "options": [
+      "动脉导管",
+      "拉特克囊（颅咽管）残留",
+      "卵圆孔",
+      "中肾管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "颅咽管瘤的发生与哪一胚胎结构残留有关？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 内分泌腺 · AN-1068 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:33",
+    "effectiveContentHash": "ff771692d5a8bccb3f42c4bf67c2bc6c9fc84d4ee35cc7ab93ff1515c934c1e1",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第七章 内分泌系统",
+    "developmentOnly": true,
+    "explanation": "垂体两侧紧邻海绵窦，窦内有颈内动脉以及动眼、滑车、展神经和三叉神经的眼神经、上颌神经等通行，肿瘤侧方扩展可出现相应表现。",
+    "kind": "单选",
+    "knowledge": "垂体",
+    "localID": 33,
+    "medicallyReviewed": true,
+    "options": [
+      "海绵窦",
+      "乙状窦",
+      "腮腺间隙",
+      "蝶筛隐窝"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "垂体向两侧扩展时，最可能首先累及哪一结构内通行的血管和脑神经？",
+    "sourceReference": "卷01.docx / 第七章 内分泌系统 / 垂体 · AN-1753 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  }
+]

@@ -1,0 +1,85 @@
+{% macro mac_details(r) -%}
+<details class="fold">
+  <summary>{{t('校验、签名与公证','Checksum, signing and notarization')}}</summary>
+  <p>{{t('使用 Apple Developer ID 签名，已通过 Apple 公证。','Signed with an Apple Developer ID and notarized by Apple.')}}</p>
+  <p>{{t('在终端运行以下命令，将结果与完整的 SHA-256 比较。','In Terminal, run this command and compare the result with the full SHA-256 below.')}}</p>
+  <code>shasum -a 256 ~/Downloads/{{r.name}}</code><code>{{r.sha256}}</code>
+</details>
+{%- endmacro %}
+
+{% macro mac_release(r, latest=false) -%}
+<article class="panel release" id="mac-{{r.build}}">
+  <div class="sectionhead"><h2>{{t('Mac 正式版','MedCore for Mac') if latest else 'macOS'}} {{r.version}}</h2><span class="tag">Build {{r.build}}</span></div>
+  <dl class="facts">
+    <div><dt>{{t('系统要求','Requires')}}</dt><dd>macOS {{r.minimum_macos}}+</dd></div>
+    <div><dt>{{t('处理器','Processors')}}</dt><dd>{{'Apple silicon + Intel' if r.architectures=='universal' else 'Apple silicon'}}</dd></div>
+    <div><dt>{{t('发布日期','Released')}}</dt><dd><time datetime="{{r.published}}">{{r.published}}</time></dd></div>
+  </dl>
+  <p>{{r.en if lang=='en' else r.zh}}</p>
+  <div class="actions">
+    <a class="button{% if latest %} primary{% endif %}" download href="/downloads/{{r.name}}">{{t('下载 Mac 版','Download for Mac')}} <span aria-hidden="true">↓</span></a>
+    <small>{{'%.1f'|format(r.size/1000000)}} MB · {{r.format|upper}}</small>
+    {% if latest %}<a href="#platforms">{{t('查看其他平台','Other platforms')}}</a>{% endif %}
+  </div>
+  {{mac_details(r)}}
+</article>
+{%- endmacro %}
+
+{% macro package_link(p, os) -%}
+<div>
+<a class="button" download href="/downloads/{{p.name}}">
+  {% if p.get('kind')=='updater' %}{{t('下载 ARM64 自动更新套件','Download the ARM64 update kit')}}
+  {% else %}{{t('下载','Download')}} {{os}} {{p.arch|upper if p.arch=='arm64' else p.arch}}{% endif %}
+  <span aria-hidden="true">↓</span></a>
+<small>{{'%.1f'|format(p.bytes/1000000)}} MB · {{'ZIP' if os=='Windows' else 'TAR.GZ'}}</small>
+</div>
+{%- endmacro %}
+
+{% if page=='download' %}
+<div class="stack">
+  {% if releases %}{{mac_release(releases[0], true)}}{% endif %}
+  <section id="platforms" aria-labelledby="platforms-heading">
+    <h2 id="platforms-heading">{{t('其他平台','Other platforms')}}</h2>
+    <div class="stack">
+    {% for os, title in [('windows','Windows'),('linux','Linux')] if os in platforms %}
+    {% set r=platforms[os] %}
+    <article class="panel release" id="{{os}}">
+      <div class="sectionhead"><h3>{{title}} {{r.version}} · {{t('正式版','Stable') if os=='windows' else t('原生预览版','Native preview')}}</h3><span class="tag">Build {{r.build}}</span></div>
+      {% if os=='windows' %}<p>{{t('打开「设置 → 系统 → 系统信息」，查看系统类型。Intel 或 AMD 处理器选 x64；基于 ARM 的处理器选 ARM64。','In Settings → System → About, check System type. Choose x64 for Intel or AMD processors, or ARM64 for an ARM-based processor.')}}</p>
+      {% else %}<p>{{t('在终端输入','In a terminal, run')}} <code>uname -m</code>{{t('。','. ')}}{{t('结果为 x86_64 选 x64；aarch64 选 ARM64。ARM64 版已在 Ubuntu 桌面验证。','Choose x64 for x86_64 or ARM64 for aarch64. The ARM64 preview has been tested on Ubuntu Desktop.')}}</p>{% endif %}
+      <div class="actions">{% for p in r.packages if p.get('kind')!='updater' %}{{package_link(p,title)}}{% endfor %}</div>
+      {% for p in r.packages if p.get('kind')=='updater' %}<details class="fold"><summary>{{t('在 ARM64 上使用自动更新','Automatic updates on ARM64')}}</summary>
+        <p>{{t('首次运行安装套件后，从新建的 MedCore 应用菜单入口启动。','Run the kit once, then launch MedCore from the new application menu entry.')}}</p>{{package_link(p,title)}}</details>{% endfor %}
+      <details class="fold">
+        <summary>{{t('核对安装包','Verify the downloads')}} · SHA-256</summary>
+        {% if os=='windows' %}<p>{{t('此 Windows 安装包尚未进行代码签名。可在 PowerShell 使用 Get-FileHash 核对文件，并保持 SmartScreen 开启。','These Windows installers are unsigned. Use Get-FileHash in PowerShell to check the file and keep SmartScreen enabled.')}}</p>{% endif %}
+        <dl>{% for p in r.packages %}<div><dt>{{p.name}}</dt><dd><code>{{p.sha256}}</code></dd></div>{% endfor %}</dl>
+      </details>
+    </article>
+    {% endfor %}
+    <aside class="panel"><h3>iPhone / iPad</h3><p>{{t('移动版尚未公开发布。','A public iPhone and iPad release is not available yet.')}}</p></aside>
+    </div>
+  </section>
+  {% if releases|length>1 %}
+  <details class="fold" id="history"><summary>{{t('Mac 历史版本','Previous Mac releases')}}</summary><div class="stack">{% for r in releases[1:] %}{{mac_release(r)}}{% endfor %}</div></details>
+  {% endif %}
+  <p><a href="{{url('changelog')}}">{{t('查看更新记录','Read the release notes')}} →</a></p>
+</div>
+{% else %}
+<div class="stack">
+  {% for r in releases %}
+  <article class="panel" id="mac-{{r.build}}">
+    <div class="sectionhead"><h2>macOS {{r.version}}</h2><span class="tag">Build {{r.build}}</span></div>
+    <time datetime="{{r.published}}">{{r.published}}</time><p>{{r.en if lang=='en' else r.zh}}</p>
+    <a download href="/downloads/{{r.name}}">{{t('下载此版本','Download this release')}} ↓</a>
+  </article>
+  {% endfor %}
+  {% for os, title in [('windows','Windows'),('linux','Linux')] if os in platforms %}
+  {% set r=platforms[os] %}<article class="panel" id="{{os}}-{{r.build}}">
+    <div class="sectionhead"><h2>{{title}} {{r.version}}</h2><span class="tag">Build {{r.build}}</span></div>
+    <p>{{r.notes_en if lang=='en' else r.notes}}</p>
+    <a href="{{url('download')}}#{{os}}">{{t('选择安装包','Choose an installer')}} →</a>
+  </article>{% endfor %}
+  {% if not releases and not platforms %}<p>{{t('目前没有公开版本。','No releases are currently published.')}}</p>{% endif %}
+</div>
+{% endif %}

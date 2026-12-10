@@ -1,0 +1,16 @@
+{
+  "textbookID": "E1CB0001-0000-4000-8000-000000000002",
+  "chapterTitle": "生殖系统",
+  "schemaVersion": 2,
+  "title": "人体解剖学",
+  "contentVersion": 4,
+  "questionCount": 4,
+  "chapterID": "E1CB0003-0000-4000-8000-000000000014",
+  "sha256": "81746f289a225ae18e7505881b24ce0a66dfd15c98a7c121b01d7329abca8391",
+  "medicallyReviewed": true,
+  "packageID": "E1CB0002-0000-4000-8000-000000000014",
+  "knowledgeCount": 7,
+  "developmentOnly": false,
+  "originDevelopmentOnly": true,
+  "catalogEditionID": "9787524700302"
+}

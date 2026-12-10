@@ -1,0 +1,49 @@
+{
+  "windows": {
+    "version": "1.0.0",
+    "build": 101,
+    "notes": "原生 Windows 客户端支持练习、组卷模考和 Apple 网页登录，提供 x64 和 ARM64 自包含安装包。",
+    "notes_en": "The native Windows client supports practice, mock exams and web-based Sign in with Apple. Self-contained x64 and ARM64 installers are available.",
+    "packages": [
+      {
+        "arch": "x64",
+        "name": "MedCore-Windows-1.0.0.101-x64-website-setup.zip",
+        "bytes": 109867188,
+        "sha256": "abc74987daf3c6230dd9db109fa8f28e1ade1048abfff72ea46a3e4db3bdc71f"
+      },
+      {
+        "arch": "arm64",
+        "name": "MedCore-Windows-1.0.0.101-arm64-website-setup.zip",
+        "bytes": 106066047,
+        "sha256": "1638c7657a1f299c511819bb7940d9074ffdf3312ccc9b7886b6849ae730ecfa"
+      }
+    ]
+  },
+  "linux": {
+    "version": "1.0.0",
+    "build": 220,
+    "notes": "原生 Linux 桌面预览包含公共题库。Ubuntu ARM64 可选自动更新套件，x64 采用手动更新。",
+    "notes_en": "The native Linux desktop preview includes the public question bank. An optional updater kit is available for Ubuntu ARM64; x64 updates are installed manually.",
+    "packages": [
+      {
+        "arch": "x64",
+        "name": "MedCore-1.0.220.0-linux-x64.tar.gz",
+        "bytes": 49278766,
+        "sha256": "9db055d8cd81d48a88ca96adc0c83bb25434b8c0f164e32c8cc9570112df0b90"
+      },
+      {
+        "arch": "arm64",
+        "name": "MedCore-1.0.220.0-linux-arm64.tar.gz",
+        "bytes": 46595061,
+        "sha256": "0d491be8ef0762437bf5e01c75369f0a59c176d29d547e06a9fcaa097bf5c415"
+      },
+      {
+        "arch": "arm64",
+        "name": "MedCore-1.0.0-220-linux-arm64-install-kit.tar.gz",
+        "bytes": 45907921,
+        "sha256": "5c0fb862d0c23044a505007edd0fedf66a2c966a83af25cc6acad25a5447c994",
+        "kind": "updater"
+      }
+    ]
+  }
+}

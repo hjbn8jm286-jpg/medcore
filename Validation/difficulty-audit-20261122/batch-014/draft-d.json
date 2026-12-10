@@ -1,0 +1,138 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:22",
+    "effectiveContentHash": "40154a5d01d060a7941beebc30af12b22ab5684413052f65dd10dae46afbaf7f",
+    "level": 1,
+    "reason": "直接识别呼吸功能血管与支气管营养血管的标准分类。",
+    "confidence": "medium",
+    "basis": "C，肺动静脉组成肺循环；交换的直接部位是肺泡毛细血管，题干宜改“参与肺循环的功能性血管”。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:23",
+    "effectiveContentHash": "e36802543bb5ed8bfe855c6f7d125b44cf5ccb06a346812e35da37cf8df53d12",
+    "level": 2,
+    "reason": "按左主支气管与左肺根上方的毗邻，区分主动脉弓与跨右肺根的奇静脉弓。",
+    "confidence": "medium",
+    "basis": "A；考左右对应和空间关系，不要求据陌生图像定位。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:27",
+    "effectiveContentHash": "ef1cf8ecacc4a824837b0fb5fe07dc83293b020d60f54b5d13434618b26b7e1e",
+    "level": 1,
+    "reason": "直接回忆肺尖通常突出胸廓上口到颈根。",
+    "confidence": "high",
+    "basis": "A，超过锁骨内侧份和第一肋；不确定个体精确高度并非作答条件。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:32",
+    "effectiveContentHash": "cfd2aede40d13fd46bd6733c38315fcf35546bb4f5f582a50fdc7261e6cbd095",
+    "level": 1,
+    "reason": "直接回忆喉腔最狭处为声门裂。",
+    "confidence": "high",
+    "basis": "D；喉室是侧方隐窝，前庭裂不是最窄处。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:34",
+    "effectiveContentHash": "39a487e63c4b5a5f2d66d39671779bf7b3b074c8c5fa78a700401c0c392d2c17",
+    "level": 1,
+    "reason": "题目直接问钩绕结构，主动脉弓提示亦已给出；不必从声音变化反推神经。",
+    "confidence": "high",
+    "basis": "B；左绕主动脉弓，右绕右锁骨下动脉。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:35",
+    "effectiveContentHash": "587cf7d3897231f2534b5df51f3b2d8a907bd8731f5146a04e1c62b8edd3a6b4",
+    "level": 1,
+    "reason": "直接回忆三条指定体表线所对应的典型肋位序列。",
+    "confidence": "high",
+    "basis": "B；所问胸膜下界而非肺下界，后者较高。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:36",
+    "effectiveContentHash": "633a3654f2f8f5d0127a3ef0d70b975ba2c93eaf8573be918e5f3a7f3c80d84e",
+    "level": 1,
+    "reason": "回忆经右肺根上方注入上腔静脉的固定结构。",
+    "confidence": "high",
+    "basis": "A，准确称奇静脉弓，为奇静脉的一段。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:37",
+    "effectiveContentHash": "0155adf537b097d12e34d62e0385f11dec5bac9198c82cc32753dc5b15a8f2ec",
+    "level": 1,
+    "reason": "回忆右肺中叶的两个固定肺段名称。",
+    "confidence": "high",
+    "basis": "B；上/下舌段为左肺，上段及后底段属下叶。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:40",
+    "effectiveContentHash": "28ca7e874c72b2a16c3b60528d15732b4654170ce587384289c0f2ccde51179e",
+    "level": 1,
+    "reason": "由已给定“膈面”直接识别与膈相邻。",
+    "confidence": "high",
+    "basis": "D；肝、胃、脾等隔着膈，非题目直接相邻项。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:41",
+    "effectiveContentHash": "f53ecba9f097b70dfd0a1d9a558469519461ef46db9d820b39e3889c9833c37d",
+    "level": 1,
+    "reason": "题目直接给出蝶窦和方向，只需回忆其毗邻；手术情境可删除而不变答案。",
+    "confidence": "medium",
+    "basis": "B；通常上方垂体窝及其邻近视交叉，非实际操作指南。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:45",
+    "effectiveContentHash": "f90e230c0925fa879fa9be166e24b6d1d12559ef6ef53ae64319e058616afbc0",
+    "level": 2,
+    "reason": "对比弹性圆锥上缘成声韧带与方形膜下缘成前庭韧带。",
+    "confidence": "high",
+    "basis": "B；同类弹性膜边缘关联辨析。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:46",
+    "effectiveContentHash": "5dd0bf5392570fdd7386db763a8b219e357af136e7f8bae341ac94dbc6053c82",
+    "level": 1,
+    "reason": "所给分支区间直接再认中间支气管。",
+    "confidence": "medium",
+    "basis": "B；D“气管权”疑为“气管杈”错字，所在区段仍明确。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:47",
+    "effectiveContentHash": "c3684279836980a38c01831e05ac2d08ef1911bd9efff0baf39002a197973f5c",
+    "level": 2,
+    "reason": "以右肺上叶支气管与右肺动脉的上下关系辨认动脉上支气管。",
+    "confidence": "medium",
+    "basis": "A；近肺门发出不排除发出与肺门的个体关系不同；C“气管权”疑为错字。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:48",
+    "effectiveContentHash": "5ad3793c4bd3b18ccf9c741f7e5649f5cad2d2947d415914b443903d170c59ad",
+    "level": 1,
+    "reason": "直接回忆唯一开大声门裂、外展声带的肌肉。",
+    "confidence": "high",
+    "basis": "B，环杓后肌；不要求由肌起止或麻痹表现逆推。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:50",
+    "effectiveContentHash": "ca7dcf2f15a3240f4d6a66e0ed33b2d99e9a7269e1c898c2dadab79a1486010d",
+    "level": 1,
+    "reason": "直接命名气管杈腔内嵴之解剖结构。",
+    "confidence": "medium",
+    "basis": "B，气管隆嵴；题面“气管权”宜校正“气管杈”。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:220",
+    "effectiveContentHash": "78bf589b8be279ec3ab7ee87a2f5f9c650864846c87779b34cd96ac3e7281258",
+    "level": null,
+    "reason": "既有题目只宣称原稿无解析；在不注明“本版典型肺门结构表”时，主支气管可近肺门分出叶支，不能笼统排除其分支，与同批#47可发生冲突。",
+    "confidence": "hold",
+    "basis": "现键B；应核本版肺门段落和位置表述，再限定教材所列典型穿行结构或更换选项。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:221",
+    "effectiveContentHash": "762b5355c20523cfef4916fb81e77dfac777dfc50975d986374591b697c9988a",
+    "level": 2,
+    "reason": "区分喉口、前庭裂和声门裂划出的喉腔间隔，而非把喉室当喉前庭。",
+    "confidence": "high",
+    "basis": "A；喉前庭上自喉口、下至前庭裂平面。"
+  }
+]

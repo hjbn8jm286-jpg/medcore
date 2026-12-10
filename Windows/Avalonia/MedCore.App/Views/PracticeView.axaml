@@ -1,0 +1,57 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="MedCore.App.Views.PracticeView">
+  <Grid RowDefinitions="Auto,Auto,*,Auto" Margin="24">
+    <StackPanel Grid.Row="0" Spacing="6" Margin="0,0,0,12">
+      <TextBlock Text="题库练习" FontSize="24" FontWeight="Bold"/>
+      <TextBlock x:Name="Meta" Foreground="Gray" TextWrapping="Wrap"/>
+    </StackPanel>
+
+    <!-- 筛选栏 -->
+    <Border Grid.Row="1" Padding="10" CornerRadius="8" Margin="0,0,0,12"
+            Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+      <StackPanel Orientation="Horizontal" Spacing="10">
+        <ComboBox x:Name="TextbookBox" Width="220" SelectionChanged="OnFilterChanged" PlaceholderText="全部教材"/>
+        <ComboBox x:Name="ChapterBox" Width="200" SelectionChanged="OnFilterChanged" PlaceholderText="全部章节"/>
+        <ComboBox x:Name="KindBox" Width="130" SelectionChanged="OnFilterChanged" PlaceholderText="全部题型"/>
+        <TextBox x:Name="SearchBox" Width="200" Watermark="搜索题干/考点" KeyUp="OnSearchKeyUp"/>
+        <Button Content="重置" Click="OnResetFilter"/>
+        <TextBlock x:Name="CountText" VerticalAlignment="Center" Foreground="Gray"/>
+      </StackPanel>
+    </Border>
+
+    <ScrollViewer Grid.Row="2">
+      <StackPanel Spacing="14">
+        <TextBlock x:Name="Prompt" TextWrapping="Wrap" FontSize="18"/>
+        <StackPanel x:Name="Options" Spacing="8"/>
+        <StackPanel x:Name="Subjective" Spacing="8" IsVisible="False">
+          <TextBox x:Name="AnswerInput" AcceptsReturn="True" Height="120" TextWrapping="Wrap"
+                   Watermark="在此作答（本题为自评题型）"/>
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <Button Content="查看参考答案" Click="OnRevealAnswer"/>
+          </StackPanel>
+          <Border x:Name="Reference" IsVisible="False" Padding="10" CornerRadius="6"
+                  Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+            <TextBlock x:Name="ReferenceText" TextWrapping="Wrap"/>
+          </Border>
+        </StackPanel>
+        <Border x:Name="Result" IsVisible="False" CornerRadius="6" Padding="12" Background="#1400B3A4">
+          <StackPanel Spacing="6">
+            <TextBlock x:Name="Verdict" FontWeight="Bold"/>
+            <TextBlock x:Name="Explain" TextWrapping="Wrap"/>
+          </StackPanel>
+        </Border>
+      </StackPanel>
+    </ScrollViewer>
+
+    <StackPanel Grid.Row="3" Orientation="Horizontal" Spacing="10" Margin="0,16,0,0">
+      <Button x:Name="Submit" Content="提交答案" Click="OnSubmit"/>
+      <Button x:Name="SelfRight" Content="自评：掌握" Click="OnSelfRight" IsVisible="False"/>
+      <Button x:Name="SelfWrong" Content="自评：未掌握" Click="OnSelfWrong" IsVisible="False"/>
+      <Button x:Name="Next" Content="下一题" Click="OnNext"/>
+      <Button x:Name="Fav" Content="收藏" Click="OnFavorite"/>
+      <Button x:Name="Evidence" Content="教材依据" Click="OnEvidence"/>
+      <Button Content="在独立窗口打开" Click="OnDetach"/>
+    </StackPanel>
+  </Grid>
+</UserControl>

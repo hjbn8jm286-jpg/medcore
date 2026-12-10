@@ -1,0 +1,55 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    env_file: production.env
+    environment:
+      MEDCORE_AUTH_DB: /data/accounts.sqlite
+      MEDCORE_BEHIND_PROXY: "1"
+      MEDCORE_AUTH_SECRET_FILE: /run/secrets/auth_secret
+      ALIYUN_DM_PASSWORD_FILE: /run/secrets/aliyun_dm_password
+      RESEND_API_KEY_FILE: /run/secrets/resend_api_key
+    secrets: [auth_secret, aliyun_dm_password, resend_api_key]
+    volumes: [private_data:/data]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    expose: ["8000"]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      options: {max-size: 10m, max-file: "3"}
+  caddy:
+    image: caddy:2.10.2-alpine
+    restart: unless-stopped
+    environment:
+      MEDCORE_DOMAIN: ${MEDCORE_DOMAIN:?Set MEDCORE_DOMAIN in the deployment environment}
+      ACME_EMAIL: ${ACME_EMAIL:?Set ACME_EMAIL in the deployment environment}
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./mac-releases:/srv/mac-releases:ro
+      - ./public-mac:/srv/medcore-public:ro
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      api: {condition: service_healthy}
+    logging:
+      options: {max-size: 10m, max-file: "3"}
+secrets:
+  auth_secret:
+    file: ./secrets/auth_secret
+  aliyun_dm_password:
+    file: ./secrets/aliyun_dm_password
+  resend_api_key:
+    file: ./secrets/resend_api_key
+volumes:
+  private_data:
+  caddy_data:
+  caddy_config:

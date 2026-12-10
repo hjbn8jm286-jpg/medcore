@@ -1,0 +1,520 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:2",
+    "effectiveContentHash": "d21a868a8544e6a543e908a5cec4ad99e5549e94b286c697a691f4b38a908fcb",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "角膜占纤维膜前1/6，透明而有屈光作用。它无血管，但有丰富的感觉神经末梢。其后的眼球纤维膜为巩膜。",
+    "kind": "单选",
+    "knowledge": "角膜",
+    "localID": 2,
+    "medicallyReviewed": true,
+    "options": [
+      "约占纤维膜的前1/6,无色透明",
+      "无血管分布",
+      "神经末梢丰富",
+      "具有屈光作用",
+      "是眼球纤维膜后方约5/6的一部分"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "关于角膜本身的结构和功能，哪项不符合本版教材？",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 2",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:3",
+    "effectiveContentHash": "962af990702eb8a71917d7aa09c3d901eefc1e063f5d65dc6a085b92c4f3c076",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "骨迷路包括耳蜗、前庭与前、后、外三个骨半规管。膜迷路内为内淋巴，骨、膜迷路之间为外淋巴。蜗孔连通同含外淋巴的前庭阶和鼓阶，不连通内、外淋巴。",
+    "kind": "单选",
+    "knowledge": "内耳",
+    "localID": 3,
+    "medicallyReviewed": true,
+    "options": [
+      "由骨迷路和膜迷路组成",
+      "骨迷路可分为耳蜗、前庭和骨半规管",
+      "骨迷路与膜迷路之间充满外淋巴,膜迷路内充满内淋巴",
+      "内淋巴与外淋巴经蜗顶处的蜗孔相通",
+      "骨半规管可分为前、后、外侧3个"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "关于内耳的描述,错误的是()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 3",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:4",
+    "effectiveContentHash": "9ad2bf6d967ca666f33572ec62b3250416cc408310389780de45857bd53d6978",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "晶状体混浊并影响视力称白内障；近视和远视分别是成像在视网膜前或后的屈光问题。",
+    "kind": "单选",
+    "knowledge": "晶状体",
+    "localID": 4,
+    "medicallyReviewed": true,
+    "options": [
+      "白内障",
+      "青光眼",
+      "斜视",
+      "色盲",
+      "视网膜剥离"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "以下眼疾,与晶状体病变关系最为密切的是()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 4",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:5",
+    "effectiveContentHash": "f8e0e3794627f0b4c10dba3fce3a5e45aa3f3d21cb56d36e277c456e8a487578",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "螺旋器（Corti器）位于蜗管基底膜上，其中的毛细胞感受声波。椭圆囊斑、球囊斑和壶腹嵴是位觉感受器。",
+    "kind": "单选",
+    "knowledge": "听觉感受器",
+    "localID": 5,
+    "medicallyReviewed": true,
+    "options": [
+      "椭圆囊斑、球囊斑",
+      "壶腹嵴",
+      "螺旋器(Corti器)",
+      "耳蜗",
+      "蜗神经"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "下列结构中,为听觉感受器的是 ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 5",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:6",
+    "effectiveContentHash": "f5b2b71c88f0d658447d54a7ad3a88d88fafe5fe1f6d2bd66b92dfb4d8871b8a",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "眼球血管膜由前向后分虹膜、睫状体、脉络膜。角膜和巩膜属纤维膜，视网膜是内层，结膜是眼副器。",
+    "kind": "单选",
+    "knowledge": "眼球",
+    "localID": 6,
+    "medicallyReviewed": true,
+    "options": [
+      "角膜",
+      "视网膜",
+      "虹膜",
+      "巩膜",
+      "结膜"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "属于眼球壁血管膜的结构是 ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 6",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:7",
+    "effectiveContentHash": "602371847b7e9ceac5f4d4532b50c09dc4916e1301a5b107991518651256d7be",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "眼球壁最外层的眼球纤维膜由角膜和巩膜组成；虹膜、脉络膜属于血管膜，结膜是眼副器。",
+    "kind": "单选",
+    "knowledge": "眼球",
+    "localID": 7,
+    "medicallyReviewed": true,
+    "options": [
+      "角膜、虹膜",
+      "角膜、巩膜",
+      "角膜、结膜",
+      "巩膜、脉络膜",
+      "结膜、巩膜"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "属于眼球纤维膜的结构有 ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 7",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:8",
+    "effectiveContentHash": "8acb47fadf765c533ba330599312b14d34ff6765a4b682eac488559eb7c7f42f",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "上斜肌腱经眶内壁前上方的滑车转向后外，上斜肌可使瞳孔转向外下方；下斜肌使之转向外上方。",
+    "kind": "单选",
+    "knowledge": "眼球外肌",
+    "localID": 8,
+    "medicallyReviewed": true,
+    "options": [
+      "内侧",
+      "内下方",
+      "外下方",
+      "外上方",
+      "内上方"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "上斜肌收缩时,使瞳孔转向()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 8",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:9",
+    "effectiveContentHash": "70a4795f0105fc7d2403bc93c35f216591e18a55aee9156fb29d7f36508c8378",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "眼轴较长或屈光过强时，物像落在视网膜前，是近视。物像落在视网膜后是远视，老花眼则与近物调节能力下降有关。",
+    "kind": "单选",
+    "knowledge": "视网膜",
+    "localID": 9,
+    "medicallyReviewed": true,
+    "options": [
+      "青光眼",
+      "近视眼",
+      "白内障",
+      "远视眼",
+      "老花眼"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "物像落在视网膜前,形成模糊的物像,通常被称为()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 9",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:11",
+    "effectiveContentHash": "08e7f1226f291a1565508a645c517532a30d40291455eea2cd9423b85ac42a78",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "椭圆囊斑和球囊斑感受头部静止位置及直线变速运动；壶腹嵴感受头部旋转变速运动。三者都是位觉感受器，但壶腹嵴不感受静止头位。",
+    "kind": "单选",
+    "knowledge": "位置觉感受器",
+    "localID": 11,
+    "medicallyReviewed": true,
+    "options": [
+      "椭圆囊斑、球囊斑与壶腹嵴",
+      "耳蜗",
+      "前庭窗",
+      "螺旋器",
+      "蜗窗"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "下列哪一组全部属于内耳的位觉感受器？",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 11",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:12",
+    "effectiveContentHash": "1696521b1393689b3656c31721ce8895481773255e87de967556cf3b50dd9c32",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "房水由睫状体产生，充满眼房。巩膜静脉窦参与回流，不是产生房水的部位。",
+    "kind": "单选",
+    "knowledge": "房水",
+    "localID": 12,
+    "medicallyReviewed": true,
+    "options": [
+      "虹膜",
+      "晶状体",
+      "睫状体",
+      "玻璃体",
+      "巩膜静脉窦"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "房水产生于 ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 12",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:14",
+    "effectiveContentHash": "f22e89299c6b7842237f9e1874f45937a60be0723fb690d547d1f322733fe431",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "看近物时，睫状肌收缩，睫状小带松弛，晶状体因自身弹性变厚，屈光力增加。",
+    "kind": "单选",
+    "knowledge": "眼的调节",
+    "localID": 14,
+    "medicallyReviewed": true,
+    "options": [
+      "睫状肌舒张,晶状体变厚",
+      "睫状肌收缩,睫状小带拉紧",
+      "睫状小带拉紧,晶状体变厚",
+      "睫状肌收缩,晶状体变厚",
+      "睫状小带松弛,晶状体变薄"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "眼视近物时 ( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 14",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000012:15",
+    "effectiveContentHash": "a8ca4bd98d6ac797e528eba380ac73cc1f127adeb03b318fb8ed56ccdff7bc3e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "角膜、房水、晶状体和玻璃体沿入射光路依次参与屈光；视网膜接收物像，不是屈光装置。",
+    "kind": "单选",
+    "knowledge": "眼球",
+    "localID": 15,
+    "medicallyReviewed": true,
+    "options": [
+      "晶状体",
+      "角膜、晶状体",
+      "角膜、房水、晶状体",
+      "角膜、房水、晶状体、玻璃体",
+      "角膜、房水、晶状体、玻璃体、视网膜"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000012",
+    "prompt": "眼球的屈光装置依次为( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc / 感觉器内分泌复习（选择题）  / 一、单选题 （共20题，83.6分） / 原题号 15",
+    "textbook": "人体解剖学 · 感觉器与内分泌系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:175",
+    "effectiveContentHash": "95abf70bd50b397b10d402d2ee1926dbb569a5745a0aa4a784a8a491585f7ce7",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "耳蜗、前庭、骨半规管是骨迷路的三部分。前庭虽然容纳椭圆囊和球囊，但后两者与蜗管均属于膜迷路。",
+    "kind": "单选",
+    "knowledge": "骨迷路",
+    "localID": 175,
+    "medicallyReviewed": true,
+    "options": [
+      "蜗管",
+      "连合管",
+      "球囊",
+      "前庭",
+      "椭圆囊"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "以下结构中,属于骨迷路的是()",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc /         感觉器内分泌复习（选择题）      / 一、单选题 （共20题，83.6分） / 原题号 10",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:178",
+    "effectiveContentHash": "8d254d4119bfe60439f00dfe9dbf328b8443b8d3e79695471bfe6b5a7438945e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第八章 感觉器",
+    "developmentOnly": true,
+    "explanation": "听小骨从外侧到内侧依次为锤骨、砧骨、镫骨。锤骨柄附着在鼓膜内面，镫骨底封闭前庭窗。",
+    "kind": "单选",
+    "knowledge": "听小骨",
+    "localID": 178,
+    "medicallyReviewed": true,
+    "options": [
+      "镫骨→锤骨→砧骨",
+      "镫骨→砧骨→锤骨",
+      "锤骨→砧骨→镫骨",
+      "砧骨→镫骨→锤骨",
+      "砧骨→锤骨→镫骨"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "听小骨的连接自外向内为( )",
+    "sourceReference": "感觉器内分泌复习（选择题）.doc /         感觉器内分泌复习（选择题）      / 一、单选题 （共20题，83.6分） / 原题号 13",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:486",
+    "effectiveContentHash": "3649b0fd16b623fe3aa2b5a903430caab1e265567527f6193d834df0f26e9e50",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "脾运化水液障碍时，湿浊可蓄积停滞，教材据此称脾虚生湿。肾阳虚等也可影响水湿，却不是本题最密切的归属。",
+    "kind": "单选",
+    "knowledge": "第三节 内生五邪",
+    "localID": 486,
+    "medicallyReviewed": false,
+    "options": [
+      "肝",
+      "心",
+      "脾",
+      "肺",
+      "肾"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "与内湿关系最密切的是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第19题（习题书第135页）；教材ISBN 9787524703235 本版电子正文第172页 · 第三节 内生五邪",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:487",
+    "effectiveContentHash": "b22c92983337e80a8965647cc2f9181994a50cfec75f6ca98c031fb7a0ee4e64",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "病机本质为实，邪气结聚阻滞，使气血不能外达，反见似虚的表现，故是真实假虚；并非虚实两者俱真的夹杂。",
+    "kind": "单选",
+    "knowledge": "第二节 基本病机",
+    "localID": 487,
+    "medicallyReviewed": false,
+    "options": [
+      "真实假虚",
+      "真虚假实",
+      "虚中夹实",
+      "实中夹虚",
+      "由实转虚"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "“大实有羸状”的病机是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第20题（习题书第135页）；教材ISBN 9787524703235 本版电子正文第161页 · 第二节 基本病机",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:491",
+    "effectiveContentHash": "25865a2a903f733adadff778cb73dcbd0b371126c46741d1dbfc8d3088b8404c",
+    "subject": "中医基础理论",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "教材以阴气不足、不能制阳、阳相对偏盛解释阴偏衰的虚热。本病例所列盗汗、五心烦热、舌红少苔、脉细数等共同指向虚热而非实热。",
+    "kind": "单选",
+    "knowledge": "第二节 基本病机",
+    "localID": 491,
+    "medicallyReviewed": false,
+    "options": [
+      "阳气偏盛",
+      "阴气偏盛",
+      "阴气偏衰",
+      "阳气偏衰",
+      "阴盛格阳"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "患者，男，21岁。低热反复发作月余，现低热，五心烦热，骨蒸潮热，消瘦，盗汗，舌红少苔，脉细数。考虑病机是（　）",
+    "sourceReference": "《中医基础理论核心考点与习题》B卷原第24题（习题书第135页）；教材ISBN 9787524703235 本版电子正文第163页 · 第二节 基本病机",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:527",
+    "effectiveContentHash": "5639260f59db25b9fb2a159dcd350738454d06b14f93d832ec0f8c76105be144",
+    "subject": "中医基础理论",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "原书从月经等传统理论概括，女子以血为本。 教材依据：第76、193页，以血为本。",
+    "kind": "单选",
+    "knowledge": "第一节 发病",
+    "localID": 527,
+    "medicallyReviewed": false,
+    "options": [
+      "以血为本",
+      "以精为本",
+      "以气为本",
+      "以静为本",
+      "以润为本"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "女子的体质特点是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第12题（习题册第143页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第76、193页：以血为本；本版电子第157页·第一节 发病，女性体质与易感性。",
+    "textbook": "中医基础理论"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:534",
+    "effectiveContentHash": "7217e5f184719428696189b781e7ac34bb45cda27b62f8b16421c55efc30f173",
+    "subject": "中医基础理论",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "第八章 病机",
+    "developmentOnly": false,
+    "explanation": "阴亏失于制阳，虚热以五心烦热等为表现；其余选项原书归阳衰。 教材依据：第160–163页，阴偏衰。",
+    "kind": "单选",
+    "knowledge": "第二节 基本病机",
+    "localID": 534,
+    "medicallyReviewed": false,
+    "options": [
+      "喜静蜷卧",
+      "精神萎靡",
+      "面色苍白",
+      "手足厥冷",
+      "五心烦热"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "下列属于阴偏衰的临床表现是（　）",
+    "sourceReference": "用户供图《中医基础理论核心考点与习题》C卷原第20题（习题册第144页）；李可建、战丽彬主编《中医基础理论》（ISBN 9787524703235），第160–163页：阴偏衰",
+    "textbook": "中医基础理论"
+  }
+]
