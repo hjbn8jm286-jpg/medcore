@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:235",
+    "effectiveContentHash": "52d801d82ef0cf9c567ff381ac42d1a0b308eb2b383aeef24785c104843b6e15",
+    "level": 1,
+    "reason": "直接辨认网膜囊是小腹膜腔；网膜孔与大腹膜腔相通，不是腔外结构。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:229",
+    "effectiveContentHash": "0cff4c3aad8835793cc48cecd109ff65c5d63c90e641a461039ec16ec9b66bc3",
+    "level": 1,
+    "reason": "从牙冠、颈、根、髓中再认口腔暴露部分为牙冠。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:228",
+    "effectiveContentHash": "43a4a028cac27909c3dc04f413a98dba37433086698ff4af1a82ab97bc356190",
+    "level": 1,
+    "reason": "回忆壁、脏腹膜间的潜在腔隙及少量浆液，完整定义，无额外推理。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:718",
+    "effectiveContentHash": "e24458fe306d37472b5f5d1cda5a7899b96fdc063b43991573752e1dd01feeab",
+    "level": 1,
+    "reason": "回忆消化系统两部分为消化管与消化腺，不是给消化管分段。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第一节 概述；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:234",
+    "effectiveContentHash": "21effd60d4dd874d7df0edc635577734caa18252397561fdb3c0280afe287ceb",
+    "level": 2,
+    "reason": "以近乎全被腹膜包绕为界，在肾、胰大部等对照中选空肠、胃、阑尾。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:531",
+    "effectiveContentHash": "f49dc4edd382f59e898528ffb327458125b70630e971817f2f7d046027318d78",
+    "level": 2,
+    "reason": "按骶骨与尾骨前方走向区分两曲凸向，并连接对直肠弯曲和横襞的解剖提示；参考答案具体，无逐点分值。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:233",
+    "effectiveContentHash": "1196453002ec76f1476eb81646ad16e8238535b4527dc9b290d76f81dc9ac8da",
+    "level": 1,
+    "reason": "两小问分别直接检索大乳头在十二指肠降部、阑尾附着盲肠，键 B/E；两事实互不依赖。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:528",
+    "effectiveContentHash": "bfb5bb034f4995f2146a9ed7641072d2dc1ebf6cb18c29b665cdfb1da14a5895",
+    "level": 1,
+    "reason": "直接再认同一括约肌控制胆汁排出且防止肠内容物逆流这组成套功能，题面没有应用情境。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第三节 消化腺；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:230",
+    "effectiveContentHash": "1694f289afce5bc206fb29dd925dd47b3d1a6172d4cf9982966fda3d72e64fd0",
+    "level": 1,
+    "reason": "单一肌肉功能回忆：双侧颏舌肌使舌前伸。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:236",
+    "effectiveContentHash": "343d17ad2baa577c0d0fe50ae882b75db91782e3595ff5495d36f4ef93adb483",
+    "level": 1,
+    "reason": "直接定义贲门为食管入胃处；解析椎体定位不是题干另一个任务。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:719",
+    "effectiveContentHash": "c7101191122a934cd5c5bed91b3770ab801cb01e1e112c139ed1e1b5642212a1",
+    "level": 2,
+    "reason": "按胸骨旁线相对胸骨线与锁骨中线取中点；两线的中点关系对称，不应将互换空序当作医学错误。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第一节 概述；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:517",
+    "effectiveContentHash": "06ad14c3ef44e8cc28b74275451b8e4a6baf99aa8399e4bf102e2b24c1e329c8",
+    "level": 2,
+    "reason": "按腹膜覆盖辨别降部和水平部十二指肠、腹部输尿管、肾，排除横结肠和脾。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:532",
+    "effectiveContentHash": "6b51df0153f31bb04537f49c1345efeda847d1306ccacdabd874fd9e7f9229c6",
+    "level": 1,
+    "reason": "直接列举分泌、吸收、支持固定、修复和防御；参考答案覆盖具体要点但未标逐点分值。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:231",
+    "effectiveContentHash": "27e877ffb5e39e0eb4c8da6e98b0fb77ca869bc31e66703e0a1d465fd5f145f3",
+    "level": 1,
+    "reason": "直接回忆通常男性盆腔最低腹膜陷凹，位置为直肠膀胱陷凹；未设体位变化场景。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:237",
+    "effectiveContentHash": "2ade190a42aad07a25226d80fd175b12bc3646e999d0a984d9e830f01f9ba75e",
+    "level": 2,
+    "reason": "区分大小网膜，复述大网膜从胃大弯垂下后返折到横结肠的层次和上下关系。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:731",
+    "effectiveContentHash": "81259da8a11f2f34621d646dae7870d7739c508eccd6c99422059cae4b2a4ce0",
+    "level": 1,
+    "reason": "直接回忆三处成组位置；完整键依次为咽食管相续处、左主支气管交叉处、膈食管裂孔；解析引用原卷多选第5题，单道使用不自足，但键完整。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:526",
+    "effectiveContentHash": "fc6f997ba49854a9c3eae88edc934c110de8e855e6c2d2efecdaadd64e2d1a52",
+    "level": 2,
+    "reason": "区分各舌乳头分布及感觉功能，选轮廓、菌状分布与丝状最多且司一般感觉，排除两项混淆。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:735",
+    "effectiveContentHash": "837944b6000a6193aa4ea63177ad5f94a4bc4adc56961c4213dc022c76a80203",
+    "level": 2,
+    "reason": "按三对腺体逐一配对位置及开口，尤其区分舌下腺大小管；参考答案完整，但解析仅交叉引用原卷单选第7题。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:232",
+    "effectiveContentHash": "0a9add6bf067e69823a634fdebb28835282485955785622bfdca9309f30ca2b7",
+    "level": 2,
+    "reason": "以前、两侧覆膜且后面贴腹后壁这组关系区别腹膜间位与内位及完全无覆膜。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:518",
+    "effectiveContentHash": "b8b9a87c6956bc124842f225fc654aa826dceed0586931eec4fde0355ea56da9",
+    "level": 1,
+    "reason": "定义幽门为胃出口与十二指肠接续；完整参考答案附相邻幽门瓣与括约肌，未要求在情境中应用。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。"
+  }
+]

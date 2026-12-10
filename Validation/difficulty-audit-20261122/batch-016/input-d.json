@@ -1,0 +1,563 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:479",
+    "effectiveContentHash": "9a703087150ef46a114535f871762da2a89791c3800d153517b8772fdcfa6765",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "边缘叶是位于半球内侧面、环绕胼胝体和侧脑室下角的一圈皮质，主要包括扣带回、海马旁回、钩，以及深部的海马、齿状回等，是边缘系统的重要组成部分，与内脏活动、情绪和记忆有关。中央前回中部是躯体运动中枢的上肢代表区，楔叶是视觉皮质的一部分，都不属于边缘叶。不要把中央旁小叶或整个额叶内侧面都笼统地写成边缘叶。",
+    "kind": "多选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 479,
+    "medicallyReviewed": false,
+    "options": [
+      "扣带回",
+      "海马旁回",
+      "海马和齿状回",
+      "中央前回中部",
+      "距状沟上唇的楔叶"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "通常列入边缘叶或参与构成边缘叶的结构有？",
+    "sourceReference": "原题号 AN-2424；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:409",
+    "effectiveContentHash": "ee973e60a909e7f6ac6c3ec6b0827856a3a5418495a52a1b77c43b1ffc101a64",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "支配降结肠、乙状结肠、直肠和盆腔脏器等。",
+    "kind": "单选",
+    "knowledge": "第五节 内脏神经系统",
+    "localID": 409,
+    "medicallyReviewed": false,
+    "options": [
+      "C5–T1",
+      "T1–L2 作为盆内脏神经来源",
+      "S2–S4（骶副交感核）"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "盆内脏神经来自哪些节段？",
+    "sourceReference": "原题号 AN-1344；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:645",
+    "effectiveContentHash": "7861295142b0084139cae996ae847c3666ab54d40da4ac719a83be7fbf606259",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：D；第2小问：C",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 D：展神经（外展神经）支配外直肌。第2小问 C：三叉神经是混合性脑神经，其运动纤维支配咀嚼肌。",
+    "kind": "配伍",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 645,
+    "medicallyReviewed": false,
+    "options": [
+      "动眼神经",
+      "滑车神经",
+      "三叉神经",
+      "展神经（外展神经）",
+      "面神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 支配外直肌\n(2) 面部主要一般感觉神经",
+    "sourceReference": "原题号 AN-0304；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:480",
+    "effectiveContentHash": "c04a497ea5fca5c5b313249967ea003a32087927642e0b9dd1ddae7e92135086",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "颈内动脉经颈动脉管入颅后，主要分支有眼动脉、后交通动脉、脉络丛前动脉、大脑前动脉和大脑中动脉。小脑下后动脉是椎动脉最大的分支，供应小脑下面后部和延髓背外侧，不属于颈内动脉的分支。本题问的是颈内动脉的分支名单，并不要求背诵大脑动脉环的完整组成。",
+    "kind": "多选",
+    "knowledge": "第八节 脊髓和脑的血管",
+    "localID": 480,
+    "medicallyReviewed": false,
+    "options": [
+      "眼动脉",
+      "后交通动脉",
+      "大脑前动脉",
+      "大脑中动脉",
+      "小脑下后动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "属于颈内动脉主要分支的有？",
+    "sourceReference": "原题号 AN-2425；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:410",
+    "effectiveContentHash": "f18519cdace6810021cd7f49f6239be21fd2cb45660da40f2727142e8e9b6a55",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "大脑中动脉是颈内动脉的直接延续，沿外侧沟走行。",
+    "kind": "单选",
+    "knowledge": "第八节 脊髓和脑的血管",
+    "localID": 410,
+    "medicallyReviewed": false,
+    "options": [
+      "大脑中动脉",
+      "脊髓前动脉作为半球外侧面主供",
+      "肠系膜上动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "大脑半球外侧面主要由哪一动脉供血？",
+    "sourceReference": "原题号 AN-1347；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:646",
+    "effectiveContentHash": "593fcb570f42e154fdaf0879cbdd2df3831f3d2bb8f6bc887dc2b7fb28405435",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：C；第2小问：E",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 C：软膜贴附中枢神经表面，在脑为软脑膜，在脊髓为软脊膜。第2小问 E：蛛网膜下隙位于蛛网膜和软膜之间，内含脑脊液。",
+    "kind": "配伍",
+    "knowledge": "第六节 脊髓和脑的被膜",
+    "localID": 646,
+    "medicallyReviewed": false,
+    "options": [
+      "硬脑膜",
+      "蛛网膜",
+      "软膜（软脑膜和软脊膜）",
+      "硬膜外隙",
+      "蛛网膜下隙"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 紧贴脑和脊髓表面\n(2) 含脑脊液的间隙",
+    "sourceReference": "原题号 AN-0306；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:481",
+    "effectiveContentHash": "41e06bd72d8be4719b26a01bd79194ed9f4dc21159a833a3ab3cc116419b881b",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "脊髓表面有前正中裂、后正中沟，以及前根走出的前外侧沟和后根进入的后外侧沟，A–D 均正确。界沟是菱形窝底（第四脑室底）上、位于正中沟与前庭区之间的沟，用来区分脑干运动核与感觉核的位置，并不是脊髓表面的结构，E 错误。前正中裂内还走行脊髓前动脉，但本题只判断沟裂本身的位置和与根丝的关系。",
+    "kind": "多选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 481,
+    "medicallyReviewed": false,
+    "options": [
+      "前正中裂较深，位于脊髓腹侧正中",
+      "后正中沟位于脊髓背侧正中",
+      "前外侧沟有前根的根丝走出",
+      "后外侧沟有后根的根丝进入",
+      "界沟是脊髓表面分隔前、后根的纵沟"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于脊髓表面的沟和裂，叙述正确的有？",
+    "sourceReference": "原题号 AN-2428；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:411",
+    "effectiveContentHash": "74e2b88fca2572d56b088e22fd34a167b936b29259ac40269df1feabf2d39e10",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "大脑后动脉参与大脑动脉环并主要供应枕叶和颞叶底面等。",
+    "kind": "单选",
+    "knowledge": "第八节 脊髓和脑的血管",
+    "localID": 411,
+    "medicallyReviewed": false,
+    "options": [
+      "左右脊髓前动脉作为基底动脉终支",
+      "左右大脑中动脉",
+      "左右大脑后动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "基底动脉终末分为？",
+    "sourceReference": "原题号 AN-1350；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:677",
+    "effectiveContentHash": "deff89720784bcc268c5ba9dc04fb550ce01c4f15de9a8f777c54cc1d165dfaf",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：D；第2小问：E",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 D：坐骨神经为骶丛的分支。第2小问 E：第1～11胸神经前支延续为肋间神经。",
+    "kind": "配伍",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 677,
+    "medicallyReviewed": false,
+    "options": [
+      "颈丛",
+      "臂丛",
+      "腰丛",
+      "骶丛",
+      "胸神经前支"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 坐骨神经发自\n(2) 肋间神经主要由其发出",
+    "sourceReference": "原题号 AN-2226；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:495",
+    "effectiveContentHash": "5dcfefd8c0512e4ef2426d49f321df6254062ba118b961457f0bd18fb0315e4a",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "动眼神经、滑车神经、展神经和眼神经（V₁）的分支经眶上裂入眶，眼上静脉也经此裂；视神经走视神经管。",
+    "kind": "多选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 495,
+    "medicallyReviewed": false,
+    "options": [
+      "动眼神经",
+      "滑车神经",
+      "视神经",
+      "展神经",
+      "眼神经（V₁）的入眶分支"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "经眶上裂出入的结构有？",
+    "sourceReference": "原题号 new50-039；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:416",
+    "effectiveContentHash": "3ebe79e207317e342bccd3544c1b8ba68d5bff9e749fe1c9b0821956734e246d",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第四脑室位于脑桥、延髓与小脑之间，其底呈菱形，故称菱形窝，上有正中沟、界沟和诸多神经核团形成的隆起。",
+    "kind": "单选",
+    "knowledge": "第七节 脑室和脑脊液",
+    "localID": 416,
+    "medicallyReviewed": false,
+    "options": [
+      "终池",
+      "菱形窝",
+      "垂体窝",
+      "嗅丝"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "第四脑室的底通常称为？",
+    "sourceReference": "原题号 AN-1876；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:679",
+    "effectiveContentHash": "f3dcbbc10a425238b03f53f942a70ea2755a49c020d0e87dd1f6a04235cbabd2",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：A；第2小问：C",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第 1 小问 A：颈膨大位于第 4 颈髓节段至第 1 胸髓节段，与上肢神经支配有关；腰骶膨大与下肢神经支配有关。第 2 小问 C：终丝为软脊膜自脊髓圆锥向下的延续，不含神经组织，附于尾骨后面的骨膜，有固定脊髓的作用。",
+    "kind": "配伍",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 679,
+    "medicallyReviewed": false,
+    "options": [
+      "颈膨大",
+      "腰骶膨大",
+      "终丝",
+      "前正中裂",
+      "齿状韧带"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 与上肢神经支配相关的脊髓外形膨大\n(2) 软脊膜自脊髓圆锥向下延续而成的细丝",
+    "sourceReference": "原题号 AN-2237；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:641",
+    "effectiveContentHash": "605c29c8adfd253d576d48092a90dfb240ee905aaddc40475657c7d0d9dd2525",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "投射纤维连接大脑皮质与皮质下结构；连合纤维连接两侧大脑半球；联络纤维连接同一半球内不同部位。",
+    "kind": "多选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 641,
+    "medicallyReviewed": false,
+    "options": [
+      "投射纤维",
+      "胶原纤维",
+      "连合纤维",
+      "肌纤维",
+      "联络纤维"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "属于端脑白质纤维类型的有？",
+    "sourceReference": "原题号 AN-0281；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:417",
+    "effectiveContentHash": "1055dedb947c631cac8e5e182a676b5a240333f8166ef37c70f0982d4005cef6",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "尺神经损伤后，第 4、5 指掌指关节过伸、指间关节屈曲，骨间肌萎缩，表现为爪形手。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 417,
+    "medicallyReviewed": false,
+    "options": [
+      "爪形手",
+      "猿手",
+      "垂腕",
+      "翼状肩"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "尺神经损伤后，因骨间肌和第 3、4 蚓状肌瘫痪，可出现的典型手形是？",
+    "sourceReference": "原题号 AN-1878；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:681",
+    "effectiveContentHash": "fcca28b0949a816dc6418fa7842582791c2d5eb6295fa3ce638c1e6b8d1eb778",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：B；第2小问：E",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第 1 小问 B：第三脑室为两侧背侧丘脑和下丘脑之间的狭窄腔隙，经室间孔与侧脑室相通，向下经中脑水管通第四脑室。第 2 小问 E：蛛网膜粒由蛛网膜突入硬脑膜窦形成，脑脊液可由此回流入静脉。",
+    "kind": "配伍",
+    "knowledge": "第七节 脑室和脑脊液",
+    "localID": 681,
+    "medicallyReviewed": false,
+    "options": [
+      "侧脑室",
+      "第三脑室",
+      "中脑水管",
+      "第四脑室",
+      "蛛网膜粒"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 位于两侧丘脑之间，向下经中脑水管通第四脑室\n(2) 脑脊液回流入硬脑膜窦的经典结构",
+    "sourceReference": "原题号 AN-2256；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:647",
+    "effectiveContentHash": "972494c0069b6258d7b30c07ea2534c1b4eddc13462fa4832a4ef463d09aa456",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "颅部副交感节前纤维可随动眼神经、面神经、舌咽神经和迷走神经走行。本题选项中有动眼神经、面神经和迷走神经。",
+    "kind": "多选",
+    "knowledge": "第五节 内脏神经系统",
+    "localID": 647,
+    "medicallyReviewed": false,
+    "options": [
+      "动眼神经",
+      "副神经",
+      "面神经",
+      "迷走神经",
+      "舌下神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "与副交感神经颅部流出有关的脑神经有？",
+    "sourceReference": "原题号 AN-0308；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:418",
+    "effectiveContentHash": "dc8ad7e06297c686c7d10bc85c87b70394b4c1fc7c97d4d5ae00ba0cfa936ac4",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "光照引起瞳孔缩小的反射中，传入纤维走在视神经内，中枢主要在中脑顶盖前区，传出为动眼神经中的副交感纤维，支配瞳孔括约肌。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 418,
+    "medicallyReviewed": false,
+    "options": [
+      "视神经和动眼神经",
+      "三叉神经和面神经",
+      "听神经和舌下神经",
+      "副神经和舌咽神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "瞳孔对光反射的传入神经和传出神经分别是？",
+    "sourceReference": "原题号 AN-1881；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:693",
+    "effectiveContentHash": "fdf7007b62710ab9ba2a00f48cb5e7b72c14c597768b06dba2f97ba219cdecbd",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：B；第2小问：C",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 B：滑车神经在中脑背面下丘下方出脑。第2小问 C：展神经在延髓脑桥沟近中线处出脑。",
+    "kind": "配伍",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 693,
+    "medicallyReviewed": false,
+    "options": [
+      "中脑脚间窝",
+      "中脑下丘下方的背面",
+      "延髓脑桥沟近中线处",
+      "延髓脑桥沟外侧部",
+      "延髓锥体与橄榄之间的前外侧沟（橄榄前沟）"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 滑车神经自脑干出脑的部位是？\n(2) 展神经自脑干出脑的部位是？",
+    "sourceReference": "原题号 AN-2336；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:666",
+    "effectiveContentHash": "f03afee4e8db012465659280a574e0ee604f242cd387534eac9bd411b506558d",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "面神经支配面肌，传导舌前2/3味觉，并经鼓索调节下颌下腺和舌下腺分泌。舌下神经支配全部舌内肌和大部分舌外肌。",
+    "kind": "多选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 666,
+    "medicallyReviewed": false,
+    "options": [
+      "面肌",
+      "咀嚼肌作为面神经支配",
+      "舌前 2/3 味觉",
+      "下颌下腺和舌下腺的分泌（经鼓索等）",
+      "舌肌作为面神经支配"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "面神经的管理范围包括？",
+    "sourceReference": "原题号 AN-1390；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:419",
+    "effectiveContentHash": "af739ff40cbf02ac54d479de898844ccd438e0b00aed18d605fcca4c7352de42",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "光照一侧引起两侧缩瞳。右侧传入障碍（右视神经）时，照右眼不能引出任何缩瞳，但照左眼仍可使两侧瞳孔缩小，因为传出通路完好。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 419,
+    "medicallyReviewed": false,
+    "options": [
+      "右侧动眼神经（仅右侧传出障碍时，照任何一侧右眼都不应缩小、左眼仍可缩小）",
+      "右侧视神经",
+      "左侧动眼神经",
+      "面神经的鼓索"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "用手电筒照射右侧瞳孔时，两侧瞳孔都不缩小；照射左侧瞳孔时，两侧瞳孔都能缩小。最可能受损的结构是？",
+    "sourceReference": "原题号 AN-1885；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "baselineBuild": 114,
+  "verifiedBundleEntries": 59,
+  "backupContentsMatchPriorSignedReceipt": true,
+  "liveContentsAndDesktopAliasUnchanged": true,
+  "syntheticAtomicSwapAndRollback": true,
+  "backupSharesDevice": true,
+  "backupSigningTrust": "not reverified in normal user context",
+  "studyStoreAccessed": false
+}

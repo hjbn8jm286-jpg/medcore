@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medcore.ai/schema/corpus-record.json",
+  "title": "MedCore 语料记录",
+  "type": "object",
+  "required": ["id", "tradition", "text", "provenance", "evidence_level"],
+  "properties": {
+    "id": {"type": "string", "description": "稳定 ID：tradition/work/chunk 的哈希"},
+    "tradition": {
+      "enum": ["tcm", "tibetan", "ayurveda", "buddhist", "modern", "comparative"]
+    },
+    "lang": {"enum": ["zh-Hans", "zh-Hant", "bo", "sa", "en", "pi", "other"]},
+    "work": {"type": "string", "description": "典籍/文献名"},
+    "chapter": {"type": "string"},
+    "text": {"type": "string", "minLength": 1},
+    "evidence_level": {
+      "enum": ["classic", "clinical", "case", "folk", "textbook"],
+      "description": "classic=经典原文 clinical=临床研究 case=医案 folk=民间经验 textbook=教材"
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source_type", "edition"],
+      "properties": {
+        "source_type": {"enum": ["public_domain", "licensed", "author_contributed", "ocr"]},
+        "edition": {"type": "string", "description": "版本，如「明·万历刻本」"},
+        "publisher": {"type": "string"},
+        "year": {"type": "string"},
+        "page": {"type": "string"},
+        "url": {"type": "string"},
+        "editor": {"type": "string", "description": "整理者/校注者"},
+        "license": {"type": "string"},
+        "sha256": {"type": "string"}
+      }
+    },
+    "terms": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "体系内术语（不做跨体系归并）"
+    },
+    "cross_refs": {
+      "type": "array",
+      "description": "跨体系对照，仅并列，不合并",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tradition": {"type": "string"},
+          "term": {"type": "string"},
+          "relation": {"enum": ["analogous", "contested", "no_equivalent"]},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "properties": {
+        "clinical_advice": {"type": "boolean", "description": "是否可能被当作诊疗建议"},
+        "requires_disclaimer": {"type": "boolean"}
+      }
+    }
+  }
+}

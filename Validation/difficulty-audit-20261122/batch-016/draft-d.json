@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:479",
+    "effectiveContentHash": "9a703087150ef46a114535f871762da2a89791c3800d153517b8772fdcfa6765",
+    "level": 2,
+    "reason": "按边缘叶的内侧弧形结构归类，不把感觉/运动皮质的中央前回或楔叶计入。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·端脑内侧面与边缘系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:409",
+    "effectiveContentHash": "ee973e60a909e7f6ac6c3ec6b0827856a3a5418495a52a1b77c43b1ffc101a64",
+    "level": 1,
+    "reason": "S2–S4为盆内脏神经的固定节段来源。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·自主神经·骶副交感"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:645",
+    "effectiveContentHash": "7861295142b0084139cae996ae847c3666ab54d40da4ac719a83be7fbf606259",
+    "level": 1,
+    "reason": "外直肌与展神经、面部一般感觉与三叉神经均为独立固定对应。第二题解释只提咀嚼肌运动，应补感觉支说明，但实际评分D/C无歧义。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·展神经与三叉神经感觉分布"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:480",
+    "effectiveContentHash": "c04a497ea5fca5c5b313249967ea003a32087927642e0b9dd1ddae7e92135086",
+    "level": 1,
+    "reason": "直接复认本版颈内动脉分支固定名单。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑的动脉·颈内动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:410",
+    "effectiveContentHash": "f18519cdace6810021cd7f49f6239be21fd2cb45660da40f2727142e8e9b6a55",
+    "level": 1,
+    "reason": "大脑半球外侧主体对应大脑中动脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑的动脉·大脑中动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:646",
+    "effectiveContentHash": "593fcb570f42e154fdaf0879cbdd2df3831f3d2bb8f6bc887dc2b7fb28405435",
+    "level": 1,
+    "reason": "两小问分别复认软膜附着和蛛网膜下隙含脑脊液；相互独立。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑和脊髓的被膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:481",
+    "effectiveContentHash": "41e06bd72d8be4719b26a01bd79194ed9f4dc21159a833a3ab3cc116419b881b",
+    "level": 2,
+    "reason": "需区分脊髓四组沟裂的正中/外侧与运动/感觉根关系，且排除脑干界沟。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓外形、菱形窝"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:411",
+    "effectiveContentHash": "74e2b88fca2572d56b088e22fd34a167b936b29259ac40269df1feabf2d39e10",
+    "level": 1,
+    "reason": "直接复认基底动脉终末分为左右大脑后动脉。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑动脉·椎基底系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:677",
+    "effectiveContentHash": "deff89720784bcc268c5ba9dc04fb550ce01c4f15de9a8f777c54cc1d165dfaf",
+    "level": 1,
+    "reason": "骶丛—坐骨神经与胸神经前支—肋间神经两项为独立记忆；不必判断胸1、胸12分丛细节。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊神经·骶丛、胸神经前支"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:495",
+    "effectiveContentHash": "5dcfefd8c0512e4ef2426d49f321df6254062ba118b961457f0bd18fb0315e4a",
+    "level": 2,
+    "reason": "按眶上裂与视神经管的不同通过内容分组；末项限于眼神经的入眶分支。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑神经出入颅腔表与眶"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:416",
+    "effectiveContentHash": "3ebe79e207317e342bccd3544c1b8ba68d5bff9e749fe1c9b0821956734e246d",
+    "level": 1,
+    "reason": "第四脑室底的固定名称为菱形窝。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·第四脑室及菱形窝"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:679",
+    "effectiveContentHash": "f3dcbbc10a425238b03f53f942a70ea2755a49c020d0e87dd1f6a04235cbabd2",
+    "level": 1,
+    "reason": "两小问分别复认颈膨大和终丝，互不依赖。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓外形及软脊膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:641",
+    "effectiveContentHash": "605c29c8adfd253d576d48092a90dfb240ee905aaddc40475657c7d0d9dd2525",
+    "level": 1,
+    "reason": "三种端脑白质纤维为一组固定名称，两个干扰项不属神经联系类型。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·端脑半球白质"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:417",
+    "effectiveContentHash": "1055dedb947c631cac8e5e182a676b5a240333f8166ef37c70f0982d4005cef6",
+    "level": 1,
+    "reason": "尺神经损伤及相关瘫痪已经给出，直接识别教材固定爪形手表征。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·臂丛·尺神经损伤"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:681",
+    "effectiveContentHash": "fcca28b0949a816dc6418fa7842582791c2d5eb6295fa3ce638c1e6b8d1eb778",
+    "level": 1,
+    "reason": "两个小问独立复认第三脑室及蛛网膜粒的直接定义；题干已给通路关系。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑室与脑脊液循环"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:647",
+    "effectiveContentHash": "972494c0069b6258d7b30c07ea2534c1b4eddc13462fa4832a4ef463d09aa456",
+    "level": 2,
+    "reason": "须在同类脑神经中区分颅副交感节前纤维走行与非该类神经，选择给定范围的三项。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·自主神经·颅部副交感"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:418",
+    "effectiveContentHash": "dc8ad7e06297c686c7d10bc85c87b70394b4c1fc7c97d4d5ae00ba0cfa936ac4",
+    "level": 1,
+    "reason": "传入视神经、传出动眼神经是教材固定反射通路对应。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·瞳孔对光反射通路"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:693",
+    "effectiveContentHash": "fdf7007b62710ab9ba2a00f48cb5e7b72c14c597768b06dba2f97ba219cdecbd",
+    "level": 1,
+    "reason": "滑车、展神经出脑点是同一表中独立固定定位。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑神经出脑及出颅位置表"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:666",
+    "effectiveContentHash": "f03afee4e8db012465659280a574e0ee604f242cd387534eac9bd411b506558d",
+    "level": 2,
+    "reason": "从分布功能识别面神经的运动、味觉及副交感三种成分，排除咀嚼和舌肌支配。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·面神经纤维成分、鼓索与舌下神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:419",
+    "effectiveContentHash": "af739ff40cbf02ac54d479de898844ccd438e0b00aed18d605fcca4c7352de42",
+    "level": 3,
+    "reason": "把直接/间接反射规律用于右照双侧无、左照双侧保留，定位右传入；题内A还提示单侧传出模式，不需多级依赖推理。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·对光反射正文的视神经与动眼神经损伤对照"
+  }
+]

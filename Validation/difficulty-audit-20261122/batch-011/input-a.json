@@ -1,0 +1,593 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:30",
+    "effectiveContentHash": "8b2c9cd42e070cd6bcae804d6b4e71630ae3c1bf93933f382eb8db96f315fee6",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "\u9634\u9633\u53cc\u65b9\u5177\u6709\u76f8\u4e92\u8d44\u751f\u3001\u4fc3\u8fdb\u548c\u52a9\u957f\u7684\u5173\u7cfb\u3002\n*\u8981\u70b9\uff1a\u4e0e\u4e92\u6839\uff08\u76f8\u4e92\u4f9d\u5b58\u3001\u4e92\u4e3a\u6839\u672c\uff09\u5408\u79f0\"\u4e92\u6839\u4e92\u7528\"\u3002*",
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u8003\u70b9\uff1a\u76f8\u4e92\u8d44\u751f\uff1b\u76f8\u4e92\u4fc3\u8fdb\u548c\u52a9\u957f\u3002",
+    "kind": "\u540d\u8bcd\u89e3\u91ca",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 30,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u9634\u9633\u4e92\u7528",
+    "scoringPoints": [
+      "\u76f8\u4e92\u8d44\u751f",
+      "\u76f8\u4e92\u4fc3\u8fdb\u548c\u52a9\u957f"
+    ],
+    "sourceReference": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u00b7\u7efc\u5408\u7ec3\u4e60 \u7b2c5\u9898\uff1bISBN 9787524703235\uff1b\u672c\u7248\u7535\u5b50\u6559\u6750\u7b2c21\u9875\uff08\u6559\u6750\u7248\u6b21\u53ca\u7ae0\u8282\u5df2\u6838\uff0c\u9875\u7801\u4e3a\u7535\u5b50\u6b63\u6587\u5b9a\u4f4d\uff09\uff1b\u8003\u70b9\uff1a\u9634\u9633\u4e92\u7528",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:166",
+    "effectiveContentHash": "75c6d57957c66d623e9bb1946a18a047545145784bee29429a22d67b77f352ea",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u6309\u672c\u4e66\u5212\u5206\uff0c\u809d\u3001\u813e\u3001\u80be\u76f8\u5bf9\u5c45\u4e0b\uff0c\u7b2c\u4e00\u5c42\u5f52\u9634\uff1b\u809d\u5c5e\u6728\u800c\u4e3b\u5347\u53d1\uff0c\u8fdb\u4e00\u6b65\u5f52\u9634\u4e2d\u4e4b\u9633\u3002\u80be\u4e3b\u95ed\u85cf\u548c\u813e\u5c45\u4e2d\u7126\u662f\u672c\u9898\u53e6\u4e24\u7c7b\u7684\u8fa8\u8bc6\u7ebf\u7d22\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 166,
+    "medicallyReviewed": false,
+    "options": [
+      "\u9633\u4e2d\u4e4b\u9633",
+      "\u9633\u4e2d\u4e4b\u9634",
+      "\u9634\u4e2d\u4e4b\u9634",
+      "\u9634\u4e2d\u4e4b\u9633",
+      "\u9634\u4e2d\u4e4b\u81f3\u9634"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u8a00\u4eba\u4f53\u810f\u8151\u4e4b\u9634\u9633\uff0c\u5219\u809d\u4e3a\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c9\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:514",
+    "effectiveContentHash": "eecfcc56745d862b5255e7423589a06ede1a9536e73ff0bf9b4377c37a5e0381",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": -1,
+    "answerText": "\u6728\u706b\u571f\u91d1\u6c34\u95f4\u5b58\u5728\u6709\u5e8f\u7684\u9012\u76f8\u514b\u5236\u3001\u5236\u7ea6\u5173\u7cfb\u3002\u6728\u514b\u571f\uff0c\u571f\u514b\u6c34\uff0c\u6c34\u514b\u706b\uff0c\u706b\u514b\u91d1\uff0c\u91d1\u514b\u6728\u3002",
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u8981\u5199\u9012\u76f8\u3001\u6709\u5e8f\u3001\u514b\u5236\uff0c\u5e76\u5199\u5168\u6b21\u5e8f\u3002",
+    "kind": "\u7b80\u7b54",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 514,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u7b80\u8ff0\u4e94\u884c\u76f8\u514b\u7684\u542b\u4e49\u53ca\u6b21\u5e8f\u3002",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300bB\u5377\u539f\u7b2c51\u9898\uff08\u4e60\u9898\u4e66\u7b2c137\u9875\uff09\uff1b\u6559\u6750ISBN 9787524703235 \u672c\u7248\u7535\u5b50\u6b63\u6587\u7b2c28\u9875 \u00b7 \u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:545",
+    "effectiveContentHash": "4a949903f75d816ef0a5a38e58a50ba4841be5d2d6b88e3b6e4037d7e73ffd2f",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u706b\u5bf9\u5e94\u5fc3\uff0c\u82e6\u3001\u820c\u3001\u559c\u5f52\u4e8e\u706b\uff1b\u9ec4\u5c5e\u571f\uff0c\u6012\u5c5e\u6728\u3002 \u6559\u6750\u4f9d\u636e\uff1a\u7b2c27\u9875\uff0c\u88681-2 \u4e94\u884c\u5c5e\u6027\u5f52\u7c7b\u3002",
+    "kind": "\u591a\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 545,
+    "medicallyReviewed": false,
+    "options": [
+      "\u9ec4",
+      "\u82e6",
+      "\u820c",
+      "\u559c",
+      "\u6012"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e0b\u5217\u5c5e\u4e8e\u4e94\u884c\u4e2d\u201c\u706b\u201d\u7684\u6709\uff08\u3000\uff09",
+    "sourceReference": "\u7528\u6237\u4f9b\u56fe\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300bC\u5377\u539f\u7b2c31\u9898\uff08\u4e60\u9898\u518c\u7b2c145\u9875\uff09\uff1b\u674e\u53ef\u5efa\u3001\u6218\u4e3d\u5f6c\u4e3b\u7f16\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u300b\uff08ISBN 9787524703235\uff09\uff0c\u7b2c27\u9875\uff1a\u88681-2 \u4e94\u884c\u5c5e\u6027\u5f52\u7c7b",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:31",
+    "effectiveContentHash": "7fe2c76eeaf5fdbf95782cfdd455fdf91e4e3467cca731fe9964abab68a6534a",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "\u9634\u9633\u53cc\u65b9\u81ea\u52a8\u7ef4\u6301\u548c\u81ea\u52a8\u6062\u590d\u5176\u534f\u8c03\u7a33\u5b9a\u72b6\u6001\u7684\u80fd\u529b\u548c\u8d8b\u52bf\u3002\n*\u8981\u70b9\uff1a\u4ee5\"\u81ea\"\u4e3a\u6838\u5fc3\uff0c\u9760\u9634\u9633\u81ea\u8eab\u7684\u76f8\u4e92\u4f5c\u7528\u5b9e\u73b0\"\u548c\"\u3002*",
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u8003\u70b9\uff1a\u81ea\u52a8\u7ef4\u6301\u534f\u8c03\u7a33\u5b9a\uff1b\u53d7\u6270\u540e\u81ea\u52a8\u6062\u590d\u534f\u8c03\u7a33\u5b9a\u3002",
+    "kind": "\u540d\u8bcd\u89e3\u91ca",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 31,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u9634\u9633\u81ea\u548c",
+    "scoringPoints": [
+      "\u81ea\u52a8\u7ef4\u6301\u534f\u8c03\u7a33\u5b9a",
+      "\u53d7\u6270\u540e\u81ea\u52a8\u6062\u590d\u534f\u8c03\u7a33\u5b9a"
+    ],
+    "sourceReference": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u00b7\u7efc\u5408\u7ec3\u4e60 \u7b2c6\u9898\uff1bISBN 9787524703235\uff1b\u672c\u7248\u7535\u5b50\u6559\u6750\u7b2c23\u9875\uff08\u6559\u6750\u7248\u6b21\u53ca\u7ae0\u8282\u5df2\u6838\uff0c\u9875\u7801\u4e3a\u7535\u5b50\u6b63\u6587\u5b9a\u4f4d\uff09\uff1b\u8003\u70b9\uff1a\u9634\u9633\u81ea\u548c",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:167",
+    "effectiveContentHash": "c800e1a04379d63de006903e352ddd4360c9372545f7f005dec66474a915446a",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u5148\u6309\u663c\u591c\u5206\uff1a\u663c\u9633\u591c\u9634\u3002\u518d\u5728\u591c\u95f4\u6bd4\u8f83\uff0c\u524d\u534a\u591c\u4e3a\u9634\u4e2d\u4e4b\u9634\uff0c\u540e\u534a\u591c\u4e3a\u9634\u4e2d\u4e4b\u9633\u3002\u8fd9\u662f\u76f8\u5bf9\u6027\uff0c\u4e0d\u662f\u540c\u4e00\u5c42\u6b21\u7684\u7edd\u5bf9\u5212\u5206\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 167,
+    "medicallyReviewed": false,
+    "options": [
+      "\u4e0a\u5348",
+      "\u4e0b\u5348",
+      "\u524d\u534a\u591c",
+      "\u540e\u534a\u591c",
+      "\u4e2d\u5348"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e00\u5929\u4e2d\u5c5e\u4e8e\u9634\u4e2d\u4e4b\u9634\u7684\u65f6\u95f4\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c9\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:32",
+    "effectiveContentHash": "eae242a6bff7f7f8d488dcb35bfa82fe760edfb4e2bf3ab7bfbed2c9cbabb5bd",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "\u4e8b\u7269\u7684\u9634\u9633\u5c5e\u6027\uff0c\u5728\u4e00\u5b9a\u6761\u4ef6\u4e0b\u53ef\u4ee5\u5411\u5176\u76f8\u53cd\u7684\u65b9\u5411\u8f6c\u5316\u3002\n*\u8981\u70b9\uff1a\u6761\u4ef6\u662f\"\u7269\u6781\"\uff0c\u5185\u5728\u6839\u636e\u662f\u9634\u9633\u4e92\u85cf\u4e92\u6839\uff0c\u5f62\u5f0f\u6709\u6e10\u53d8\u548c\u7a81\u53d8\u3002*",
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u8003\u70b9\uff1a\u5728\u4e00\u5b9a\u6761\u4ef6\u4e0b\u8f6c\u5316\uff1b\u5411\u76f8\u53cd\u7684\u9634\u9633\u5c5e\u6027\u8f6c\u5316\u3002",
+    "kind": "\u540d\u8bcd\u89e3\u91ca",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 32,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u9634\u9633\u8f6c\u5316",
+    "scoringPoints": [
+      "\u5728\u4e00\u5b9a\u6761\u4ef6\u4e0b\u8f6c\u5316",
+      "\u5411\u76f8\u53cd\u7684\u9634\u9633\u5c5e\u6027\u8f6c\u5316"
+    ],
+    "sourceReference": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u00b7\u7efc\u5408\u7ec3\u4e60 \u7b2c8\u9898\uff1bISBN 9787524703235\uff1b\u672c\u7248\u7535\u5b50\u6559\u6750\u7b2c22\u201323\u9875\uff08\u6559\u6750\u7248\u6b21\u53ca\u7ae0\u8282\u5df2\u6838\uff0c\u9875\u7801\u4e3a\u7535\u5b50\u6b63\u6587\u5b9a\u4f4d\uff09\uff1b\u8003\u70b9\uff1a\u9634\u9633\u8f6c\u5316",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:168",
+    "effectiveContentHash": "e1822b9e27d47894a50be0c9e1216147c33b3948d9f6e49bc0e9b6694a326695",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u9898\u5e72\u5f3a\u8c03\u4e00\u65b9\u4ea2\u76db\u65f6\u8fc7\u5ea6\u5236\u7ea6\u53e6\u4e00\u65b9\uff0c\u6545\u5f52\u5bf9\u7acb\u5236\u7ea6\u5931\u5e38\u3002\u91cd\u70b9\u662f\u4e00\u65b9\u5bf9\u53e6\u4e00\u65b9\u7684\u6291\u5236\uff0c\u4e0d\u662f\u5c5e\u6027\u4e92\u6362\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 168,
+    "medicallyReviewed": false,
+    "options": [
+      "\u9634\u9633\u4ea4\u611f",
+      "\u5bf9\u7acb\u5236\u7ea6",
+      "\u4e92\u6839\u4e92\u7528",
+      "\u6d88\u957f\u5e73\u8861",
+      "\u76f8\u4e92\u8f6c\u5316"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u201c\u9634\u80dc\u5219\u9633\u75c5\uff0c\u9633\u80dc\u5219\u9634\u75c5\u201d\u8bf4\u660e\u4e86\u9634\u9633\u4e4b\u95f4\u7684\u54ea\u79cd\u5173\u7cfb\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c9\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:33",
+    "effectiveContentHash": "cbfd9cf99e7add57b8c62eb271c027b48ecf107fd571bba77555b37473a8936b",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "\u4e94\u884c\u4e4b\u95f4\u65e2\u9012\u76f8\u8d44\u751f\uff0c\u53c8\u76f8\u4e92\u5236\u7ea6\uff0c\u751f\u5316\u4e2d\u6709\u5236\u7ea6\uff0c\u5236\u7ea6\u4e2d\u6709\u751f\u5316\uff0c\u4e8c\u8005\u76f8\u8f85\u76f8\u6210\uff0c\u4ece\u800c\u7ef4\u6301\u5176\u76f8\u5bf9\u5e73\u8861\u548c\u6b63\u5e38\u7684\u534f\u8c03\u5173\u7cfb\u3002",
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u8003\u70b9\uff1a\u9012\u76f8\u8d44\u751f\u53c8\u76f8\u4e92\u5236\u7ea6\uff1b\u7ef4\u6301\u76f8\u5bf9\u5e73\u8861\u548c\u534f\u8c03\u3002",
+    "kind": "\u540d\u8bcd\u89e3\u91ca",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 33,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e94\u884c\u5236\u5316",
+    "scoringPoints": [
+      "\u9012\u76f8\u8d44\u751f\u53c8\u76f8\u4e92\u5236\u7ea6",
+      "\u7ef4\u6301\u76f8\u5bf9\u5e73\u8861\u548c\u534f\u8c03"
+    ],
+    "sourceReference": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u00b7\u7efc\u5408\u7ec3\u4e60 \u7b2c9\u9898\uff1bISBN 9787524703235\uff1b\u672c\u7248\u7535\u5b50\u6559\u6750\u7b2c28\u9875\uff08\u6559\u6750\u7248\u6b21\u53ca\u7ae0\u8282\u5df2\u6838\uff0c\u9875\u7801\u4e3a\u7535\u5b50\u6b63\u6587\u5b9a\u4f4d\uff09\uff1b\u8003\u70b9\uff1a\u4e94\u884c\u5236\u5316",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:169",
+    "effectiveContentHash": "b8141bf97fdf12c22a88b51d6ff28ed2ca0ccacf7ebecbdf754b3936bf5a2e54",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u9634\u9633\u672c\u53ef\u76f8\u4e92\u4f9d\u5b58\u3001\u8d44\u751f\uff1b\u4e00\u65b9\u504f\u8870\u81f3\u4e00\u5b9a\u7a0b\u5ea6\u4f1a\u7275\u8fde\u53e6\u4e00\u65b9\u3002\u6b64\u9898\u8003\u7684\u662f\u4e92\u6839\u4e92\u7528\u5931\u5e38\uff0c\u4e0e\u4e00\u65b9\u592a\u76db\u8fc7\u5ea6\u6291\u5236\u5bf9\u65b9\u4e0d\u540c\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 169,
+    "medicallyReviewed": false,
+    "options": [
+      "\u9634\u9633\u5bf9\u7acb\u5236\u7ea6",
+      "\u9634\u9633\u4e92\u6839\u4e92\u7528",
+      "\u9634\u9633\u76f8\u4e92\u8f6c\u5316",
+      "\u9634\u9633\u6d88\u957f\u5e73\u8861",
+      "\u9634\u9633\u81ea\u548c\u4e0e\u5e73\u8861"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u9634\u635f\u53ca\u9633\uff0c\u9633\u635f\u53ca\u9634\uff0c\u8bf4\u660e\u4e86\u9634\u9633\u4e4b\u95f4\u7684\u54ea\u79cd\u5173\u7cfb\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c9\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:34",
+    "effectiveContentHash": "606d9562d24e60e9814d0634d7775063b4a9c3e907082e1e0d269ec8417419ed",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "\u4e94\u884c\u4e2d\u4e00\u884c\u4ea2\u76db\uff08\u80dc\u6c14\uff09\uff0c\u5219\u5f15\u8d77\u5176\u6240\u4e0d\u80dc\u4e00\u884c\uff08\u590d\u6c14\uff09\u7684\u62a5\u590d\u6027\u5236\u7ea6\uff0c\u4ece\u800c\u4f7f\u4e94\u884c\u4e4b\u95f4\u590d\u5f52\u4e8e\u534f\u8c03\u548c\u7a33\u5b9a\u3002\n*\u8981\u70b9\uff1a\u6709\u80dc\u5219\u590d\uff0c\u53c8\u79f0\"\u5b50\u590d\u6bcd\u4ec7\"\u3002*",
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u8003\u70b9\uff1a\u4e00\u884c\u4ea2\u76db\uff1b\u6240\u4e0d\u80dc\u7684\u4e00\u884c\u53cd\u5411\u5236\u7ea6\uff1b\u590d\u5f52\u534f\u8c03\u7a33\u5b9a\u3002",
+    "kind": "\u540d\u8bcd\u89e3\u91ca",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 34,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e94\u884c\u80dc\u590d",
+    "scoringPoints": [
+      "\u4e00\u884c\u4ea2\u76db",
+      "\u6240\u4e0d\u80dc\u7684\u4e00\u884c\u53cd\u5411\u5236\u7ea6",
+      "\u590d\u5f52\u534f\u8c03\u7a33\u5b9a"
+    ],
+    "sourceReference": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u00b7\u7efc\u5408\u7ec3\u4e60 \u7b2c10\u9898\uff1bISBN 9787524703235\uff1b\u672c\u7248\u7535\u5b50\u6559\u6750\u7b2c28\u201329\u9875\uff08\u6559\u6750\u7248\u6b21\u53ca\u7ae0\u8282\u5df2\u6838\uff0c\u9875\u7801\u4e3a\u7535\u5b50\u6b63\u6587\u5b9a\u4f4d\uff09\uff1b\u8003\u70b9\uff1a\u4e94\u884c\u80dc\u590d",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:170",
+    "effectiveContentHash": "76f5c294be0db34d692de1e2df993b84cfbc5d48354299869d392621dfd466dd",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u9634\u9633\u4e8c\u6c14\u5728\u8fd0\u52a8\u4e2d\u76f8\u4e92\u611f\u5e94\u800c\u4ea4\u5408\u3002\u5173\u952e\u8bcd\u662f\u8fd0\u52a8\u3001\u611f\u5e94\u3001\u4ea4\u5408\uff1bA\u2013D\u5747\u4e0d\u5b8c\u6574\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 170,
+    "medicallyReviewed": false,
+    "options": [
+      "\u9634\u9633\u4e8c\u6c14\u7684\u8fd0\u52a8",
+      "\u9634\u9633\u4e8c\u6c14\u7684\u548c\u8c10\u72b6\u6001",
+      "\u9634\u9633\u4e8c\u6c14\u76f8\u4e92\u5bf9\u7acb\u7684\u72b6\u6001",
+      "\u9634\u9633\u4e8c\u6c14\u76f8\u4e92\u611f\u5e94",
+      "\u9634\u9633\u4e8c\u6c14\u5728\u8fd0\u52a8\u4e2d\u76f8\u4e92\u611f\u5e94\u800c\u4ea4\u5408\u7684\u76f8\u4e92\u4f5c\u7528"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u9634\u9633\u4ea4\u611f\u662f\u6307\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c10\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:171",
+    "effectiveContentHash": "bb7ad9cd6f7a89899c31b1271302b1779851ccdf4768b8d05405804a53801012",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u76f8\u751f\u4e2d\u751f\u6211\u8005\u4e3a\u6bcd\u3001\u6211\u751f\u8005\u4e3a\u5b50\uff1b\u6c34\u751f\u6728\u3001\u706b\u751f\u571f\u3001\u571f\u751f\u91d1\u3002\u76f8\u514b\u4e2d\u514b\u6211\u8005\u4e3a\u6211\u6240\u4e0d\u80dc\uff0c\u6211\u514b\u8005\u4e3a\u6211\u6240\u80dc\uff1b\u6c34\u514b\u706b\u3001\u91d1\u514b\u6728\uff0c\u6240\u4ee5\u91d1\u662f\u6728\u4e4b\u6240\u4e0d\u80dc\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 171,
+    "medicallyReviewed": false,
+    "options": [
+      "\u6728\u4e3a\u6c34\u4e4b\u5b50",
+      "\u6c34\u4e3a\u706b\u4e4b\u6240\u4e0d\u80dc",
+      "\u706b\u4e3a\u571f\u4e4b\u6bcd",
+      "\u91d1\u4e3a\u6728\u4e4b\u6240\u80dc",
+      "\u91d1\u4e3a\u571f\u4e4b\u5b50"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e0b\u5217\u4e0d\u7b26\u5408\u4e94\u884c\u751f\u514b\u89c4\u5f8b\u7684\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c10\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:172",
+    "effectiveContentHash": "3340423573fc5cc41c43c55a3430521ad815fc4ff5626201f0dfa28ccec909de",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u4e94\u5b98\u968f\u5bf9\u5e94\u4e94\u810f\u5f52\u7c7b\uff1a\u809d\u6728\u5e94\u76ee\uff0c\u5fc3\u706b\u5e94\u820c\uff0c\u813e\u571f\u5e94\u53e3\uff0c\u80ba\u91d1\u5e94\u9f3b\uff0c\u80be\u6c34\u5e94\u8033\u53ca\u4e8c\u9634\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 172,
+    "medicallyReviewed": false,
+    "options": [
+      "\u76ee",
+      "\u820c",
+      "\u53e3",
+      "\u9f3b",
+      "\u8033"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e0b\u5217\u5f52\u5c5e\u4e8e\u4e94\u884c\u4e4b\u201c\u571f\u201d\u7684\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c10\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:173",
+    "effectiveContentHash": "d38631a380eaeb836cb0ab41f690996928e32fc1a15dda1e5ebdca2eccb2eb2d",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u7ec3\u4e60\u518c\u5c06\u957f\u590f\u63cf\u8ff0\u4e3a\u590f\u81f3\u540e\u3001\u7acb\u79cb\u524d\uff0c\u6c14\u6e29\u9ad8\u3001\u96e8\u6c34\u591a\u3001\u6e7f\u5ea6\u5927\u3001\u519c\u4f5c\u7269\u704c\u6d46\uff0c\u6309\u571f\u7230\u7a3c\u7a51\u5f52\u571f\uff1b\u590f\u5b63\u5c5e\u706b\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 173,
+    "medicallyReviewed": false,
+    "options": [
+      "\u6728",
+      "\u706b",
+      "\u571f",
+      "\u91d1",
+      "\u6c34"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u201c\u957f\u590f\u201d\u5e94\u5f52\u5c5e\u4e8e\u4e94\u884c\u4e2d\u7684\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c10\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:174",
+    "effectiveContentHash": "b4d306b98b88af31dbc0095a77cbe16ff9dacb63a98b2e01188fc2cb72128e2c",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u4e94\u5fd7\u914d\u4e94\u810f\uff1a\u5fc3\u559c\u3001\u809d\u6012\u3001\u813e\u601d\u3001\u80ba\u60b2\uff08\u5fe7\uff09\u3001\u80be\u6050\uff08\u60ca\uff09\uff1b\u80be\u5c5e\u6c34\uff0c\u6545\u9009\u6050\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 174,
+    "medicallyReviewed": false,
+    "options": [
+      "\u6050",
+      "\u559c",
+      "\u6012",
+      "\u601d",
+      "\u5fe7"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e0b\u5217\u5f52\u5c5e\u4e8e\u4e94\u884c\u4e4b\u201c\u6c34\u201d\u7684\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c10\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:175",
+    "effectiveContentHash": "1bbdf1dcdc72dbec0263b23e22c41c2d29e3ef9976b6b1d67e3d3bbe0df1f332",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u4e60\u9898\u518c\u9898\u89e3\uff08\u7528\u4e8e\u8be5\u7ae0\u590d\u4e60\uff09\uff1a\u809d\u5c5e\u6728\u3001\u813e\u5c5e\u571f\uff1b\u6b63\u5e38\u662f\u6728\u514b\u571f\uff0c\u9898\u5e72\u5173\u952e\u8bcd\u662f\u75c5\uff0c\u809d\u529f\u80fd\u8fc7\u4ea2\u5bf9\u813e\u4ea7\u751f\u8fc7\u5ea6\u5236\u7ea6\uff0c\u5c5e\u76f8\u4e58\uff0c\u5373\u6728\u65fa\u4e58\u571f\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 175,
+    "medicallyReviewed": false,
+    "options": [
+      "\u6728\u758f\u571f",
+      "\u6728\u514b\u571f",
+      "\u6728\u4e58\u571f",
+      "\u571f\u4fae\u6728",
+      "\u6728\u80dc\u571f"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u201c\u89c1\u809d\u4e4b\u75c5\uff0c\u77e5\u809d\u4f20\u813e\u201d\uff0c\u4ece\u4e94\u884c\u4e4b\u95f4\u7684\u5173\u7cfb\u770b\uff0c\u5176\u6240\u6307\u5185\u5bb9\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300b\u7b2c11\u9875\uff08\u4e60\u9898\u518c\uff09",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:471",
+    "effectiveContentHash": "b692c65e54d09bfe0cee1e18fc325839ffe3c264ed022ce582c1c0ade1ba137c",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u9634\u9633\u6982\u5ff5\u6700\u521d\u6765\u81ea\u5bf9\u65e5\u7167\u65b9\u4f4d\u7684\u89c2\u5bdf\uff1a\u5411\u65e5\u4e3a\u9633\u3001\u80cc\u65e5\u4e3a\u9634\u3002\u6e29\u5ea6\u3001\u65b9\u4f4d\u3001\u663c\u591c\u548c\u6e05\u6d4a\u53ef\u4ee5\u7528\u9634\u9633\u5f52\u7eb3\uff0c\u4f46\u5e76\u975e\u6700\u521d\u542b\u4e49\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 471,
+    "medicallyReviewed": false,
+    "options": [
+      "\u6e29\u5ea6\u7684\u5bd2\u70ed",
+      "\u65b9\u4f4d\u7684\u4e0a\u4e0b",
+      "\u65e5\u5149\u7684\u5411\u80cc",
+      "\u65f6\u95f4\u7684\u663c\u591c",
+      "\u6027\u72b6\u7684\u6e05\u6d4a"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u9634\u9633\u7684\u6700\u521d\u542b\u4e49\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300bB\u5377\u539f\u7b2c2\u9898\uff08\u4e60\u9898\u4e66\u7b2c134\u9875\uff09\uff1b\u6559\u6750ISBN 9787524703235 \u672c\u7248\u7535\u5b50\u6b63\u6587\u7b2c18\u9875 \u00b7 \u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:472",
+    "effectiveContentHash": "4cf271164d000499d8ce0d966b084cd400bc9b6a094353c43ddb251d6c23b051",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u6559\u6750\u4f9d\u4e94\u884c\u76f8\u514b\u89c4\u5f8b\u89e3\u91ca\u4f50\u91d1\u5e73\u6728\u53c8\u79f0\u6ecb\u80ba\u6e05\u809d\uff1a\u5728\u65b9\u4f8b\u4e2d\uff0c\u9488\u5bf9\u809d\u706b\u72af\u80ba\u4ee5\u6ecb\u80ba\u9634\u3001\u6e05\u809d\u706b\u3002\u5176\u4f59\u9009\u9879\u6309\u4e0d\u540c\u810f\u8151\u5173\u7cfb\u5efa\u7acb\uff0c\u4e0d\u7b26\u5408\u672c\u9898\u6240\u7ed9\u7684\u80ba\u4e0e\u809d\u5173\u7cfb\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 472,
+    "medicallyReviewed": false,
+    "options": [
+      "\u4f50\u91d1\u5e73\u6728\u6cd5",
+      "\u6ecb\u6c34\u6db5\u6728\u6cd5",
+      "\u6291\u6728\u6276\u571f\u6cd5",
+      "\u6cfb\u5357\u8865\u5317\u6cd5",
+      "\u57f9\u571f\u5236\u6c34\u6cd5"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u6ecb\u80ba\u9634\u6e05\u809d\u706b\u6cbb\u7597\u809d\u706b\u72af\u80ba\u8bc1\u7684\u6cbb\u6cd5\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300bB\u5377\u539f\u7b2c3\u9898\uff08\u4e60\u9898\u4e66\u7b2c134\u9875\uff09\uff1b\u6559\u6750ISBN 9787524703235 \u672c\u7248\u7535\u5b50\u6b63\u6587\u7b2c33\u9875 \u00b7 \u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:521",
+    "effectiveContentHash": "25d7cb006015119919fea96f973c1b27fc27e8ad3d97574703c3179fde2efd7d",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u300a\u6d2a\u8303\u300b\u4ee5\u300c\u4ece\u9769\u300d\u6982\u62ec\u91d1\uff1b\u7a3c\u7a51\u4e3a\u571f\u7684\u7279\u6027\u3002 \u6559\u6750\u4f9d\u636e\uff1a\u7b2c26\u201327\u9875\uff0c\u91d1\u66f0\u4ece\u9769\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e09\u8282 \u4e94\u884c\u5b66\u8bf4",
+    "localID": 521,
+    "medicallyReviewed": false,
+    "options": [
+      "\u751f\u5316",
+      "\u7a3c\u7a51",
+      "\u4ece\u9769",
+      "\u53d7\u7eb3",
+      "\u627f\u8f7d"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e94\u884c\u201c\u91d1\u201d\u7684\u7279\u6027\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u7528\u6237\u4f9b\u56fe\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300bC\u5377\u539f\u7b2c3\u9898\uff08\u4e60\u9898\u518c\u7b2c143\u9875\uff09\uff1b\u674e\u53ef\u5efa\u3001\u6218\u4e3d\u5f6c\u4e3b\u7f16\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u300b\uff08ISBN 9787524703235\uff09\uff0c\u7b2c26\u201327\u9875\uff1a\u91d1\u66f0\u4ece\u9769",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:522",
+    "effectiveContentHash": "39d7201e510c9c123cbeec560c553b817a515277c243486ffd5f81f5bed88746",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524703235",
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u70ed\u3001\u52a8\u3001\u4ea2\u504f\u9633\uff0c\u9898\u4e2d\u8eab\u70ed\u6076\u70ed\u7b26\u5408\u70ed\u7684\u5c5e\u6027\uff0c\u4f59\u9879\u504f\u9759\u3001\u5f31\u6216\u6697\u3002 \u6559\u6750\u4f9d\u636e\uff1a\u7b2c25\u9875\uff0c\u8eab\u70ed\u6076\u70ed\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u7b2c\u4e8c\u8282 \u9634\u9633\u5b66\u8bf4",
+    "localID": 522,
+    "medicallyReviewed": false,
+    "options": [
+      "\u8272\u6cfd\u6666\u6697",
+      "\u8bed\u58f0\u4f4e\u5fae",
+      "\u547c\u5438\u5fae\u5f31",
+      "\u8eab\u70ed\u6076\u70ed",
+      "\u5c11\u8a00\u6c89\u9759"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e0b\u5217\u75c7\u72b6\u5c5e\u4e8e\u9633\u7684\u662f\uff08\u3000\uff09",
+    "sourceReference": "\u7528\u6237\u4f9b\u56fe\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u6838\u5fc3\u8003\u70b9\u4e0e\u4e60\u9898\u300bC\u5377\u539f\u7b2c4\u9898\uff08\u4e60\u9898\u518c\u7b2c143\u9875\uff09\uff1b\u674e\u53ef\u5efa\u3001\u6218\u4e3d\u5f6c\u4e3b\u7f16\u300a\u4e2d\u533b\u57fa\u7840\u7406\u8bba\u300b\uff08ISBN 9787524703235\uff09\uff0c\u7b2c25\u9875\uff1a\u8eab\u70ed\u6076\u70ed",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:576",
+    "effectiveContentHash": "1df4ca44a4013f33239a74838510a636616b4b7e12deb68c711cabb41e2e0c2e",
+    "subject": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba",
+    "answer": 1,
+    "chapter": "\u7b2c\u4e00\u7ae0 \u4e2d\u533b\u5b66\u7684\u54f2\u5b66\u57fa\u7840",
+    "developmentOnly": false,
+    "explanation": "\u6f14\u793a\u9898\uff0c\u6b63\u5f0f\u5185\u5bb9\u987b\u7ecf\u6559\u6750\u6765\u6e90\u6838\u9a8c\u4e0e\u5ba1\u6838\u3002",
+    "kind": "\u5355\u9009",
+    "knowledge": "\u9634\u9633\u5b66\u8bf4",
+    "localID": 576,
+    "medicallyReviewed": false,
+    "options": [
+      "\u5bd2\u4e0e\u70ed",
+      "\u5bf9\u7acb\u7edf\u4e00",
+      "\u6c14\u4e0e\u8840",
+      "\u8868\u4e0e\u91cc"
+    ],
+    "packageNamespace": "E1CB0039-0000-4000-8000-000000000001",
+    "prompt": "\u4e2d\u533b\u7406\u8bba\u4e2d\uff0c\u9634\u9633\u7684\u57fa\u672c\u5c5e\u6027\u662f\uff1f",
+    "sourceReference": "\u6f14\u793a\u7ec3\u4e60",
+    "textbook": "\u4e2d\u533b\u57fa\u7840\u7406\u8bba"
+  }
+]

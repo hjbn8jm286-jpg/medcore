@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:697",
+    "effectiveContentHash": "fe9262d407982be0cdfeeb0755f1104e24395acb87f018fb14f64d958d2afb08",
+    "level": 1,
+    "reason": "脐平面对应T10是教材的固定体表节段标志。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·胸神经前支及皮肤节段性分布"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:698",
+    "effectiveContentHash": "4c317dec171f3c448c27827dd84eab4382076c51109b7abd78268848b1cc4ebb",
+    "level": 1,
+    "reason": "穿收肌管且分布至小腿、足内侧是隐神经的固定走行分布之一，题干已给结构线索。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·腰丛·股神经及隐神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:699",
+    "effectiveContentHash": "55b5a454f08c0425043fb60051fbed35505cb416c8dbedbaada048ea3f8f9534",
+    "level": 1,
+    "reason": "骶丛在梨状肌前为直接位置。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·骶丛位置"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:700",
+    "effectiveContentHash": "7bd9734d53f0312fd43b85d7c80edacf46569ebd20ede5aa8f6ec17bb3afcd9a",
+    "level": 2,
+    "reason": "需成对匹配两条脊髓后动脉及后外侧沟走行，不与前正中裂的前动脉混淆。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓血管"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:701",
+    "effectiveContentHash": "cde2a37d16c6618d161f6344d5b18b84d9be959fd13cabafcee416e445602884",
+    "level": 1,
+    "reason": "正确项是杏仁体固定位置及功能，其他选项用完全无关的结构，无需分析。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·端脑基底核、边缘系统"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:702",
+    "effectiveContentHash": "c7ccf66bfaf69db6d4fa6de3ac8bff4c96f8e1370297141cc1e37114718b9055",
+    "level": 2,
+    "reason": "在相近下行束中辨析前索、节段交叉与躯干/上肢近端的对应关系。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·锥体束·皮质脊髓前束"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:703",
+    "effectiveContentHash": "bec3880b2468b580a0db4b12c1739930af2d165b7c3e5de7636d5552c1d8e920",
+    "level": 3,
+    "reason": "从术区和皮肤缺失的局部组合定位髂腹股沟神经；分布足以排备选，正常伸膝仅佐证。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·腰丛·髂腹股沟神经、股神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:704",
+    "effectiveContentHash": "0f516103b0892d35e8feea9ea3f2d5c174bab64736cc1f4d153b2d4d8b5d9685",
+    "level": 1,
+    "reason": "直接查认颈动脉窦传入归舌咽神经；题中病损叙述未增加方向或多步定位。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·舌咽神经内脏感觉成分"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:714",
+    "effectiveContentHash": "667fe027d80b3fff1816ac5da47b267f65daa9a709c4415d1bde371c7e4f1f50",
+    "level": 1,
+    "reason": "中央旁小叶前部的下肢运动代表区及对侧支配是固定映射。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·躯体运动区"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:4",
+    "effectiveContentHash": "c125d50c8d10df6623c6ca2dfc016b43cb31563ef28c544f21763493b8a743ff",
+    "level": 1,
+    "reason": "降结肠与乙状结肠骶副交感来源属于固定支配范围。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·内脏神经·骶副交感"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:6",
+    "effectiveContentHash": "43134d027f2ae97f690a0c1b29f58088f76f9a7ed1356dc1431d438e1d147b92",
+    "level": 3,
+    "reason": "用颅压升高和心肺中枢受影响的情境，匹配近邻的扁桃体疝及延髓压迫；干扰项明显弱，但答案明确。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·小脑扁桃体与枕骨大孔"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:7",
+    "effectiveContentHash": "0874749db4bfe53cc7f34e5f6b38fae1d09672ad48c4499b89887fcd3851b945",
+    "level": 1,
+    "reason": "明确给出额下回后部病变和表现后只需识别固定名称运动性失语。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·优势半球语言中枢"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:10",
+    "effectiveContentHash": "e11c55401699a35a5f8e2475d83d49468ab77c0506a004c305b9bc23b85b63fb",
+    "level": 1,
+    "reason": "小脑半球损害的同侧表现是固定关系，题不追问交叉机制。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·小脑功能"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:16",
+    "effectiveContentHash": "ae18caca056500e1905dafdfc9d7697d29353dcd69e8d21f94643d2bad74e471",
+    "level": 2,
+    "reason": "把已明示内囊出血与其集中的运动、感觉、视觉纤维对应；不是从未知部位推断新病灶。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·内囊及三偏表现"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:26",
+    "effectiveContentHash": "6bc28b4d2573945c905ca2e3ec653a29852b40396864d7d0cab95195d3184f71",
+    "level": 3,
+    "reason": "用能流畅说话但言语理解受损的表现匹配感觉性语言区，进行一步病灶定位。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·语言中枢·感觉性语言区"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:28",
+    "effectiveContentHash": "885324917837a0e3ca8e6553a279320755dddd9ce2deeedc2d078b0fe87b6c7e",
+    "level": 1,
+    "reason": "腰髓约平T10–T12椎体为教材固定位置；未问推算某一具体节段。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓节段与椎体"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:29",
+    "effectiveContentHash": "e39d088bdc647c7f0c8cb5b1335dc2c61b106b3bbd75d0585dcccbfbc4a7b5f5",
+    "level": 3,
+    "reason": "由腕部损伤、对掌和桡侧指掌面异常应用神经分布定位正中神经；线索相互印证。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·臂丛·正中神经腕段与分布"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:30",
+    "effectiveContentHash": "5400efa00ba35795183bc42a03de152a74a0b147544e97fc8e9bf85f4915fd41",
+    "level": 2,
+    "reason": "题明确求传入，需区分角膜反射传入眼神经与传出面神经的一组关系，无需从临床模式辨左右。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·三叉神经和面神经、角膜反射"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:31",
+    "effectiveContentHash": "8f779f1907ec596a6c9bc05a1b57ef4f5c09009efb3574844bc0265b70460e94",
+    "level": 1,
+    "reason": "左中央后回与右侧躯体感觉是固定皮质地图对应；不需要病损通路换边。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·躯体感觉区及对侧传入"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:38",
+    "effectiveContentHash": "5d516e83973f6b3d78aade876a7569f2290b8a54b34a5102a99a00dc4ccaa634",
+    "level": null,
+    "reason": "扁桃体疝为可成立的解剖风险，但题将“排除颅内高压”写成普遍术前条件，并把“解剖上终池虽安全”说得过绝对；应限定存在疝风险的颅内压差情境，避免让教学题变成笼统操作建议。",
+    "confidence": "hold",
+    "basis": "本版《人体解剖学》第六版·小脑扁桃体、终池与脑脊液间隙；临床适用范围需明确"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:362",
+    "effectiveContentHash": "c355f200283936759b2a1897214577640473ec182eacb203e38e0aa65e32d7ae",
+    "level": null,
+    "reason": "第159页病机章列三组故D；第183页治则以同词概括时另列脏腑失调，题未指明范围，B在后文亦可成立。",
+    "confidence": "hold",
+    "basis": "本版第159、183页分类口径对读"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:416",
+    "effectiveContentHash": "98ac88a65b3e7df897ec73d52395e8ab9a34d94e6ad562e9c43d0df4166c74c3",
+    "level": 2,
+    "reason": "区分亡阴可由热邪、阴气耗失或继发于亡阳；D是亡阳段所述劳伤背景，并非亡阴直接主因。",
+    "confidence": "high",
+    "basis": "本版第164–165页阴阳亡失"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:363",
+    "effectiveContentHash": "25feec39d935c35895345aaae761b19365d5be88b2c1df87a5b8cbeaf1ef2083",
+    "level": 1,
+    "reason": "直接再认正邪盛衰决定虚实的教材命题。",
+    "confidence": "high",
+    "basis": "本版第160页邪正盛衰"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:417",
+    "effectiveContentHash": "19cc370197eb22cfd4e3a7da5b11c77983be9c0e70e4aab432ca2f6bf89d061d",
+    "level": 2,
+    "reason": "逐项对应气滞、气逆、气闭的成组表现；不需临床新推理。",
+    "confidence": "high",
+    "basis": "本版第166–167页气机失调"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:364",
+    "effectiveContentHash": "e7804e8c92c7f7996e4c97d2fd3f14d5cfdc54c322e9b64cf390d62196548439",
+    "level": 1,
+    "reason": "以教材固定引文再认真实假虚，不依赖题外症候。",
+    "confidence": "high",
+    "basis": "本版第161页虚实真假"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:418",
+    "effectiveContentHash": "f2d2ed21a56065779ba136e22ea995ff1f53a0bb0afa920c168c28adaf9641d8",
+    "level": 2,
+    "reason": "区分升之太过和升之不及，分别对应气逆、气陷。",
+    "confidence": "high",
+    "basis": "本版第166–167页气逆与气陷"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:365",
+    "effectiveContentHash": "3a563fb4d9181202c7402da29f13c677c96c073b21296e5b7139daf3ec2d68d7",
+    "level": 1,
+    "reason": "直接识别实以邪气亢盛为根本。",
+    "confidence": "high",
+    "basis": "本版第160页虚实病机"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:419",
+    "effectiveContentHash": "04817746d9dc73353711e94d754bcc7b45f56638b98a75a188c5d9df2025b4f0",
+    "level": 1,
+    "reason": "所有入选项都从气脱证固定体征清单直接复认；脉微是脉微欲绝的简化，不作诊断必要条件。",
+    "confidence": "high",
+    "basis": "本版第167页气脱"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:366",
+    "effectiveContentHash": "a5ff892d86b2bbebcd2fc555c6949d806f6bc1fa442cad41a24cb7e7a22d6e6e",
+    "level": 2,
+    "reason": "在所列体征中识别教材明确把二便不通列为实证可见阻滞表现；题不是凭一项诊断。",
+    "confidence": "high",
+    "basis": "本版第160页邪气盛则实"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:420",
+    "effectiveContentHash": "48dda78c4c87b1255fdcd78dc2f174e1d56007570f6445267143a9652041cecd",
+    "level": 2,
+    "reason": "分辨失荣失养一组特征和瘀阻青紫；不是独立凭体征诊断。",
+    "confidence": "high",
+    "basis": "本版第167页血虚及病因章瘀血"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:367",
+    "effectiveContentHash": "dc980797eb0ec313b3ea41619b64cd4f6923ea06111230f74cff1c1128cd2384",
+    "level": 1,
+    "reason": "直接选虚证总定义，不用各具体不足类型代替。",
+    "confidence": "high",
+    "basis": "本版第160页正气夺则虚"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:421",
+    "effectiveContentHash": "5c41f9db8ce04db7ce3de1fc0cf1e1a187505c1f790ba9f1dde22c27bab34579",
+    "level": null,
+    "reason": "A/B/C/E明确对比伤津与脱液；D是津液耗伤严重时可见的共同危候，虽命题可真，却不能满足题干“不同”，全选评分把两种范围混为一谈。",
+    "confidence": "hold",
+    "basis": "本版第168页津液不足，并见第167页气随津脱"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:368",
+    "effectiveContentHash": "9861ed9c67026b77270d97c49e90306e34264d28e989aa4d47ad77097c46ed6f",
+    "level": 1,
+    "reason": "教材固定形成机制几乎逐字呈现，直接识别真实假虚。",
+    "confidence": "high",
+    "basis": "本版第161页虚实真假"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:422",
+    "effectiveContentHash": "9fe0a0fe6eb0746278c9174091866e4c8a30593ac1b525889eab2f7a0e25e0d8",
+    "level": 2,
+    "reason": "按津液输布与排泄的生理分工选肺脾肝三焦，膀胱气化主要归尿液排泄。",
+    "confidence": "high",
+    "basis": "本版精气血津液章津液输布及第168–169页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:369",
+    "effectiveContentHash": "ec326dc28442853b4539af9f4a6d3feb9e3e96f16aa1de5aa4bd324c15d533f0",
+    "level": 1,
+    "reason": "固定定义的数项措辞已直接给出，无需从未命名的病情推断要素，故非L3。",
+    "confidence": "high",
+    "basis": "本版第162页正虚邪恋"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:423",
+    "effectiveContentHash": "00a593ed0a25a1841b5f6c1a26b884df752e9a5d4340381f4726f7e872f52b30",
+    "level": 2,
+    "reason": "把前三项病理变化与后两项排泄受阻表现归入题干并集。",
+    "confidence": "high",
+    "basis": "本版第168–169页及津液排泄"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:370",
+    "effectiveContentHash": "6b6955131c21a8a8172d9ef096b6f1fab8b71433e56fb292274d881665378db7",
+    "level": 1,
+    "reason": "直接识别阳偏胜定义中的功能亢奋、热量过剩。",
+    "confidence": "high",
+    "basis": "本版第162页阴阳偏盛"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:424",
+    "effectiveContentHash": "41f0c706c49534742d843e1ece029359b308fad732c1464d00b0150dbf50866a",
+    "level": 2,
+    "reason": "从内风近邻类别辨析阴虚不能制阳和肝阳过亢；其余不是该型形成依据。",
+    "confidence": "high",
+    "basis": "本版第171页肝阳化风"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:371",
+    "effectiveContentHash": "1902faef019ec8b3d4732939b4285c66ecab662bf00a93b29eea02428caa6aad",
+    "level": 1,
+    "reason": "由教材固定“阴盛则寒”选实寒；题干未另加伤阳条件。",
+    "confidence": "high",
+    "basis": "本版第162–163页阴偏胜"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:425",
+    "effectiveContentHash": "095f319455396c8c2f39014e2afc5062bab4883b7d64d689b70937f57bf83048",
+    "level": 1,
+    "reason": "教材直接列四项并紧接补述血燥生风；未要求再分虚实或应用机制。",
+    "confidence": "high",
+    "basis": "本版第171页风气内动"
+  }
+]

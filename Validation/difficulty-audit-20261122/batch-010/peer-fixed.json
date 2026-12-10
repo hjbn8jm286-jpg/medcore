@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:915",
+    "effectiveContentHash": "49f1459a6b76d2bcc0f2867966f4d16fde4e1b08052517b6f6a049f4be1b12da",
+    "level": 1,
+    "reason": "回忆左主支气管细、长、较水平这组三特征。",
+    "confidence": "high",
+    "basis": "第六版主支气管固定条目，三项同列。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:925",
+    "effectiveContentHash": "a47f5c338c687e4b3c4b63052f0cd2668de3fbc65219d37d5a08aacd9bd4e9f4",
+    "level": 2,
+    "reason": "区分整个纵隔的上下分区与下纵隔的前中后分区，并辨别纵隔胸膜边界。",
+    "confidence": "high",
+    "basis": "按第六版纵隔定义及分区，反向选取不正确项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:771",
+    "effectiveContentHash": "9d2af258452b606b83cf405bb31789f312d9778186f45596c66ed78b4db724f6",
+    "level": 2,
+    "reason": "辨清胸膜转折处形成的潜在隐窝不会随吸气完全消失。",
+    "confidence": "high",
+    "basis": "第六版胸膜隐窝段直接支持；选错，非其余四项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:944",
+    "effectiveContentHash": "bb4a3b6c0cf4d9fc00ac06faae8668a220d605c1d6c4201db030832f61a934e2",
+    "level": 1,
+    "reason": "复述教材固定四部次序、相对长度和精索部结扎位置。",
+    "confidence": "high",
+    "basis": "题干给定方向并直接问书本事实，三组固定事实并未要求推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:849",
+    "effectiveContentHash": "2a449d8691433168e9d7563f00b59fbc67feb5069f72c696f54b04ba3f27a2dd",
+    "level": 2,
+    "reason": "从生殖管道、性腺及邻近泌尿管道区分阴道、子宫、输卵管。",
+    "confidence": "high",
+    "basis": "依据女性内生殖器分类。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:290",
+    "effectiveContentHash": "7f11d092ecc53d079a6ce4525bef21790772ee12e07db266f441b2ece2daa9d8",
+    "level": 3,
+    "reason": "从造影剂由输卵管进入盆腔反推腹腔口开放。",
+    "confidence": "high",
+    "basis": "第六版输卵管两口及腹膜腔连通，一步依据新观察定位。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:363",
+    "effectiveContentHash": "25feec39d935c35895345aaae761b19365d5be88b2c1df87a5b8cbeaf1ef2083",
+    "level": 1,
+    "reason": "再认决定病证虚实变化的是正邪盛衰。",
+    "confidence": "high",
+    "basis": "第160页基本病机的直接关系。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:367",
+    "effectiveContentHash": "dc980797eb0ec313b3ea41619b64cd4f6923ea06111230f74cff1c1128cd2384",
+    "level": 1,
+    "reason": "再认病证之虚的总定义为正气不足。",
+    "confidence": "high",
+    "basis": "第160页，具体虚损不能替代总定义。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:424",
+    "effectiveContentHash": "41f0c706c49534742d843e1ece029359b308fad732c1464d00b0150dbf50866a",
+    "level": 2,
+    "reason": "辨别肝肾阴虚失制与肝阳亢盛是肝阳化风的相关原因，不混同血虚或邪热。",
+    "confidence": "high",
+    "basis": "第171页内生五邪；无须在新病例中综合归因。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:65",
+    "effectiveContentHash": "0e70d3724478f9d38166a181349088a8858957c083d35ebecc5a3622b313726c",
+    "level": 1,
+    "reason": "在事先点名以情胜情的条件下，再认怒胜思。",
+    "confidence": "high",
+    "basis": "第33页固定相胜关系；没有额外病机判别。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:68",
+    "effectiveContentHash": "67ad83bcdc920ec37b35c9f5f66ee0508fab2533defcdc44b4652524583e442a",
+    "level": 3,
+    "reason": "由给出的土虚不能制水推出所胜之水反克，并选同时标明成因的完整术语。",
+    "confidence": "high",
+    "basis": "第31页原有固定例证；仍须区分只标反克和兼标土虚的术语边界。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:50",
+    "effectiveContentHash": "06688fc8e11b88cfd9237aef1f970f7e2603ab1ef8c0dd25b9267468cc2b33a3",
+    "level": 2,
+    "reason": "解释母与子传变方向差别，并给出能对应生序的例子。",
+    "confidence": "high",
+    "basis": "第29–30页可支持两个方向与范例，接受可解释的等价例证。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:447",
+    "effectiveContentHash": "a1cefa43d178d5a76add994b89b7ea31582dbff0744dbe9a603d0232b26832c8",
+    "level": 2,
+    "reason": "区分滋阴以制相对阳亢与直接泻热或补阳。",
+    "confidence": "high",
+    "basis": "第188页阴阳互制，辨别已知治则。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:488",
+    "effectiveContentHash": "76762d4c1b602ae8da235dfb7944bd8d578f448bacf09522b49e4c15a228549f",
+    "level": 2,
+    "reason": "分清阳中求阴的目标是补阴，确定适用的是阴虚所致虚热。",
+    "confidence": "high",
+    "basis": "第188页调补阴阳区分阴中求阳与阳中求阴。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:529",
+    "effectiveContentHash": "ee752062e60afd017bb1a1239572528893277bfdca62487b40a2ad2013562e81",
+    "level": 1,
+    "reason": "由足小趾下斜走足心这一书本路线再认足少阴肾经。",
+    "confidence": "high",
+    "basis": "第105页足少阴肾经循行固定起始。"
+  }
+]

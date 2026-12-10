@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:228",
+    "effectiveContentHash": "43a4a028cac27909c3dc04f413a98dba37433086698ff4af1a82ab97bc356190",
+    "level": 1,
+    "reason": "直接定义壁、脏腹膜所围的潜在隙及正常少量浆液；不要求辨析器官腹膜关系。",
+    "confidence": "高",
+    "basis": "解剖6版第84页，参考定义完整。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:230",
+    "effectiveContentHash": "1694f289afce5bc206fb29dd925dd47b3d1a6172d4cf9982966fda3d72e64fd0",
+    "level": 1,
+    "reason": "直接把舌前伸作用与双侧颏舌肌收缩相配；不要求侧别推断。",
+    "confidence": "高",
+    "basis": "解剖6版第74页，四项中B独立成立。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:731",
+    "effectiveContentHash": "81259da8a11f2f34621d646dae7870d7739c508eccd6c99422059cae4b2a4ce0",
+    "level": 1,
+    "reason": "直接回忆三处固定狭窄位置，并按教材顺序填空。",
+    "confidence": "高",
+    "basis": "解剖6版第76页；不涉及从距离或病例推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:238",
+    "effectiveContentHash": "199e55431b5341156378a042968e8fff19fcab7cdc2550b07fdde2ea62b746a5",
+    "level": 1,
+    "reason": "直接回忆胸膜隐窝是壁胸膜反折形成的潜在隙。",
+    "confidence": "高",
+    "basis": "解剖6版第96页；未要求比较不同隐窝。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:536",
+    "effectiveContentHash": "a027ab58004da926ab37fa5441bd7e9223a8ebf0302443d757962b66ff13e088",
+    "level": 1,
+    "reason": "从“声门裂且参与发声”直接认出声襞；不需解释发声机制。",
+    "confidence": "高",
+    "basis": "解剖6版第92页；不能把前庭襞当作真正声带。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:761",
+    "effectiveContentHash": "c77d0bde7f55d7915f2ce6b55e84e6806c056051047f2f74c3ed77ed8754b031",
+    "level": 1,
+    "reason": "回忆声门裂的固定位置与喉腔最窄的特点两项定义要素。",
+    "confidence": "高",
+    "basis": "解剖6版第92页；完整作答要求明确，不另考发声机制。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:251",
+    "effectiveContentHash": "39ebe5872861397136298fe4de4bdfffb657cf2e8a81b8a4847829702a9fd6f1",
+    "level": 1,
+    "reason": "直接复述肾盂的固定定义：大盏汇合、位于肾窦、续为输尿管。",
+    "confidence": "高",
+    "basis": "解剖6版第99页，参考答案列明所需要素。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:253",
+    "effectiveContentHash": "ae93a87682e384c475e6787ff07cd551b116fe070419da30d563d5d43227f418",
+    "level": 1,
+    "reason": "直接回忆右肾前面上部主要邻肝右叶，由位置事实排除其他器官。",
+    "confidence": "高",
+    "basis": "解剖6版肾毗邻段与题内解析一致；没有切面或定位变换。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:254",
+    "effectiveContentHash": "ec636d5367a2ac7e6ff2a1032b833149ba655baf6871e86d89aca0d5fd785c67",
+    "level": 1,
+    "reason": "直接认出女性尿道的常见长度，不需推断临床特征。",
+    "confidence": "高",
+    "basis": "解剖6版第103页明确长3～5 cm。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:270",
+    "effectiveContentHash": "6781dd3d14c2978ebcfd46dd6ab21580e5df62de86f631ce60f9f06e53ada023",
+    "level": 1,
+    "reason": "回忆劳神过度伤心血和脾气，对应填心、脾。",
+    "confidence": "高",
+    "basis": "中基6版第144页，“最易”按专节直接回忆，未要求解释病理链。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:329",
+    "effectiveContentHash": "b9d0ea3e84872ee695bb6261085c574c1ec982be38467a6c0ffb34785f4a7c38",
+    "level": 2,
+    "reason": "按六淫典型致病性质辨认燥、暑、火热三项均主要伤津，不将偶发的风邪汗出视作同一层次。",
+    "confidence": "中",
+    "basis": "中基6版第136–138页；题干若作不限典型性质的广义理解，风邪开泄汗出也可能间接伤津，建议仲裁复看范围。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:293",
+    "effectiveContentHash": "20b91c7250289fce6e9eac06866bc7c899307186623f31a24ea5286e5ca1e3b6",
+    "level": 2,
+    "reason": "多种邪气都可属于阳邪，必须从炎热、开泄、伤津、生风、炎上辨别风的特异属性。",
+    "confidence": "高",
+    "basis": "中基6版第136–138页，按教材各邪典型性质唯一B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:269",
+    "effectiveContentHash": "af3116a8a80ef67db518cd924c69dd53a71b94bc490a6ca23f14a58319a2664d",
+    "level": 1,
+    "reason": "题干给两经，分别回忆固定表里配对，无需循经推导。",
+    "confidence": "高",
+    "basis": "中基6版十二经脉表里关系段及表5-2。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:509",
+    "effectiveContentHash": "b63b8352bf7c73f9ddfad7d6d5dbbb3cca3bd9a1f7860127f2e0515035560cb6",
+    "level": 1,
+    "reason": "两空分别回忆督脉、冲脉的固定称谓。",
+    "confidence": "高",
+    "basis": "中基6版第68、109–110页；题目限定经脉，肝虽另称血海却不属于选答类型。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:205",
+    "effectiveContentHash": "f22bf3f064ba35c3cac74e43e2874024caebde32c009025e326a7593cdcc258c",
+    "level": 1,
+    "reason": "直接回忆足、手阴经在胸中交接的区域性规则。",
+    "confidence": "高",
+    "basis": "中基6版十二经脉走向交接段明确胸中；三个具体交点不同，但区域同属胸。"
+  }
+]

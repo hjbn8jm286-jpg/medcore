@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:802",
+    "effectiveContentHash": "9a4bbab55dcd9cbac12bab6fdec6434af5501343e234fc577ef88b642a5f2901",
+    "level": 1,
+    "reason": "记住贵要静脉由手背静脉网尺侧起，选E。",
+    "confidence": "high",
+    "basis": "第六版上肢浅静脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:803",
+    "effectiveContentHash": "e801d5a484c813863fca3cb4ab5ffe9fc1302bdbadcfe0254467e359ab3029ec",
+    "level": 1,
+    "reason": "直接识别下腔静脉开口为右心房，选D。",
+    "confidence": "high",
+    "basis": "第六版下腔静脉主干及体循环静脉回流范围。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:856",
+    "effectiveContentHash": "318440c5edd1e9e0ab7ebdde22a12ab0af4a37710f7f00a31e18e32673cdffe5",
+    "level": 1,
+    "reason": "由颧弓根部跨行和颞部供区再认颞浅动脉。",
+    "confidence": "high",
+    "basis": "第六版颈外动脉终支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:857",
+    "effectiveContentHash": "ea746952cfde9e19f019be337cce052638de7e539c460e14800b866c6bade449",
+    "level": 1,
+    "reason": "直接再认沿肱二头肌内侧沟并分为尺、桡动脉的肱动脉。",
+    "confidence": "high",
+    "basis": "第六版上肢肱动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:955",
+    "effectiveContentHash": "427837b7a1e3c84136aaeeaff19ca1f0205b735fed32bee9c0c38e79febc988f",
+    "level": 2,
+    "reason": "在两面朝向、组成与毗邻中辨明膈面主要由左室而非右室。",
+    "confidence": "high",
+    "basis": "第六版心的外形。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:956",
+    "effectiveContentHash": "d2224cf11fd370cf1aa8131555119a5b3debb356f8bb6b9b9541f934e8e2adc6",
+    "level": 1,
+    "reason": "直接回忆卵圆窝是卵圆孔闭合后的遗迹。",
+    "confidence": "high",
+    "basis": "第六版右心房。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:957",
+    "effectiveContentHash": "71c558d0b0a1f662b6597df6b22156ef3251c94fd4c05ca5040ee82cfe153cdb",
+    "level": 2,
+    "reason": "区分两弓的深浅标志，再比较桡、尺动脉的终支或掌支配对。",
+    "confidence": "high",
+    "basis": "第六版掌浅弓与掌深弓，选C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:958",
+    "effectiveContentHash": "9278a84c2566b9560a458424d800e1fc86e4b707955f764a844dfe465cc99b0c",
+    "level": 2,
+    "reason": "由进入卵巢悬韧带的已学走行识别卵巢动脉，再核其腹主动脉归属；无新临床线索。",
+    "confidence": "medium",
+    "basis": "第六版腹主动脉成对脏支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:959",
+    "effectiveContentHash": "679921e9e58c7a64a2e93a7a3b0fd31142c72d0ebc245d002c7d0a920e788601",
+    "level": 1,
+    "reason": "横结肠系膜和供区直接指向中结肠动脉。",
+    "confidence": "high",
+    "basis": "第六版肠系膜上动脉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:960",
+    "effectiveContentHash": "9fd71446c7f77a906f03fcbe0004be5fccb2834fd65129d1ccf4e657c013dc23",
+    "level": 1,
+    "reason": "从内眦处改名和面部走行直接识别面动脉。",
+    "confidence": "high",
+    "basis": "第六版颈外动脉分支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:961",
+    "effectiveContentHash": "f968eb2ab228377910d4ce5f5c5e0d2931ffb4fd943321782bece63c15369987",
+    "level": 2,
+    "reason": "同时区别桡/尺侧起始端和肘正中静脉的交通。",
+    "confidence": "high",
+    "basis": "第六版上肢浅静脉，选A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:962",
+    "effectiveContentHash": "d5fc8b09d2168c0b1e1ede25ee5f274157fed78ef0a9cf1a3632ab8a010b91df",
+    "level": 2,
+    "reason": "比较大小隐静脉的足背起点和踝周侧别、前后关系。",
+    "confidence": "high",
+    "basis": "第六版下肢浅静脉，选B。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:1",
+    "effectiveContentHash": "408a01874907536b20b39efb167ccbdc86712c6275185140e7d7dee74c027360",
+    "level": 1,
+    "reason": "直接回忆正常初始起搏点是窦房结。",
+    "confidence": "high",
+    "basis": "第六版心传导系统。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:2",
+    "effectiveContentHash": "cdd38b40d7e167e27323a42218c32db7e3af2916ef21f316d8e2daf2db6ed951",
+    "level": 2,
+    "reason": "辨别纤维环、瓣、腱索、乳头肌组成的防返流复合体，与普通肉柱区分。",
+    "confidence": "medium",
+    "basis": "第六版第124页三尖瓣复合体；原题缺解析，但E非该复合体成员。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:3",
+    "effectiveContentHash": "f5bcb131915c4a5248802ca6622213010f6480d32b590e907718a4e8627e39f0",
+    "level": 1,
+    "reason": "直接认出冠状动脉的定义性功能是营养心。",
+    "confidence": "high",
+    "basis": "第六版心的血管。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:4",
+    "effectiveContentHash": "bc5693a4ca2c769a7b64e49e05a9522d712c739eb7574caf32862edb3655f293",
+    "level": 1,
+    "reason": "直接回忆左冠分为前室间支、旋支。",
+    "confidence": "high",
+    "basis": "第六版心的动脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:5",
+    "effectiveContentHash": "a196164fbed16e78d1942f72e76aa527caee9888d5788baaad1e75df8f003675",
+    "level": 2,
+    "reason": "依据射血期区分应开放的两组半月瓣与关闭的房室瓣。",
+    "confidence": "high",
+    "basis": "第六版左右心室流出道和瓣膜作用。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:6",
+    "effectiveContentHash": "edb78e0d866d17bed8ee79e0119bb0eaad2cf3fdd2a95ec7c3ce93c5ca3b565e",
+    "level": 1,
+    "reason": "直接回忆心在中纵隔。",
+    "confidence": "high",
+    "basis": "第六版呼吸系统纵隔分区。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:7",
+    "effectiveContentHash": "164f2328db7048c8a5fe6ba8d7b1fee9541c8bf7cdbfc8b3a78c4bde608e31ef",
+    "level": 1,
+    "reason": "直接回忆大隐静脉注入股静脉。",
+    "confidence": "high",
+    "basis": "第六版下肢浅静脉。"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:8",
+    "effectiveContentHash": "0421b94fd1a166ca85da73053948bcaec4ee61b91ad50191e22a6c590770adf3",
+    "level": null,
+    "reason": "C为教材形成方式；E的“在指浅屈肌腱深面”也可按一般相对位置为真，因为掌深弓位于更深的指深屈肌腱的深面。题未说“直接深面/紧贴”，原解析未排除E。",
+    "confidence": "hold",
+    "basis": "第六版掌深弓原文写指深屈肌腱深面；结合指浅、深屈肌腱的层次。"
+  }
+]

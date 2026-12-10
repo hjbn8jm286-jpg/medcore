@@ -1,0 +1,11 @@
+# Portable Swift regression harnesses
+
+This is explicitly a Linux portability/integration harness, **not** a full MedCore macOS build. It uses the actual patched sync ledger/engine/business adapter/HTTP transport, actual ExchangeQuestion/Question/RecordedResponse/ExamRules/FixedExam model slices, and actual topic SQL. The whole Store initializer, platform crypto/keychain/network/connectivity, localization model and exam archive coordinator are replaced by clearly marked test scaffolding. Foundation, concurrency and SQLite are real.
+
+`prepare_*.py` extracts known model slices from the current project and combines them with the current implementation. Do not treat these stubs as production sources. No SMTP or network calls occur in the harnesses. SHA-256 is computed by the local `sha256sum` executable on Linux. Test SQLite files are temporary and removed after each run.
+
+Run `SWIFT_FRONTEND=/path/to/swift-frontend SQLITE_LIBRARY_DIR=/path/to/directory-containing-libsqlite3.so sh run.sh`. Swift 6.0.3 was used for validation. A public-domain SQLite 3.46.1 development header is included for the C importer; link against a compatible installed SQLite library. The standard Swift driver on this box needed an unavailable libncurses dependency, but the official Swift frontend successfully type-checked and executed all three harnesses directly. This is normal compiler invocation, not a macOS SDK substitute.
+
+Generated Harness.swift/PaperHarness.swift/TransportHarness.swift/ModelStubs.swift files are disposable validation outputs, not app target source. The project executable targets do not include Validation/.
+
+Coverage: account/endpoint isolation, ownership refusal, restore blocking, live edits, tombstones, in-flight edits/ACK rebasing, conflict refresh and CAS, stable private IDs and cross-device row mapping, independent identical imports, private topic links, legacy quarantine/warnings, cancellation/draining, paper/template reference-only payloads, canonical Sets, missing-dependency recovery across adapter restart, journaled replacement, dependent-response deletion protection, and immutable HTTP session tokens. Native SwiftUI lifecycle, OS file-lease behavior on macOS, real Keychain/CryptoKit/network and signing still require native testing.

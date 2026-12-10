@@ -1,0 +1,13 @@
+Italian/Indonesian preview: picker, bundled strings, placeholder substitution and original fallback passed
+locale=0
+Interface: 558 keys across 11 UI languages; nonempty translations and format placeholders verified; no machine translation or content writes
+Exam interface: 84 keys x 11 languages complete; ordered placeholders and runtime formats pass, offline only
+Advanced AI: 31 keys x 11 languages; placeholders, consent recipient, raw-error preservation pass; no send
+Settings localisation: six sections, representative controls and dynamic messages in all 11 languages
+interface=0
+Reviewed anatomy intake evidence: 977 exact questions / 2075 original paragraphs; four held; native all-paragraph validation; no Store
+textbook=0
+Reviewed knowledge: 15 synthetic live-source/hash/scope/identity/deletion/ambiguity checks passed; 69 baseline and 93 cumulative intake metadata rows
+knowledge=0
+Reviewed knowledge offline coverage: records=151 baselineIDs=13 reviewedIDs=54 unionIDs=57 baselineUnique=13 reviewedUnique=54 unionUnique=57 reviewedEdges=56; no content emitted
+bindings=0

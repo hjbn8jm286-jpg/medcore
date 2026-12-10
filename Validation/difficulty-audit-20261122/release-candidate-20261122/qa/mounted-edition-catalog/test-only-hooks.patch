@@ -1,0 +1,70 @@
+--- a/Sources/MedCore/StudyView.swift
++++ b/Sources/MedCore/StudyView.swift
+@@ -8,6 +8,7 @@
+ }
+ 
+ struct StudyView: View {
++    var offlineDifficultyProbe: OfflineDifficultyProbe? = nil
+     @Environment(\.locale) private var locale
+     @Environment(\.openSettings) private var openSettings
+     @FocusState private var searchFocused: Bool
+@@ -429,6 +430,13 @@
+         }
+     }
+     var body: some View {
++        if let offlineDifficultyProbe {
++            offlineCatalogLayout(offlineDifficultyProbe)
++        } else {
++            normalBody
++        }
++    }
++    private var normalBody: some View {
+         loadedLayout.onReceive(NotificationCenter.default.publisher(for: Store.mistakeChanged)) { _ in if scope == .mistakes { Task { await load(preserveReview: true) } } }
+         .onReceive(NotificationCenter.default.publisher(for: Store.archiveChanged).receive(on: RunLoop.main)) { _ in pages.removeAll(); practiceRevision += 1; Task { await load() } }
+         .onChange(of: route) { old, new in
+@@ -1336,4 +1344,32 @@
+         }
+     }
+ }
++
+ 
++extension StudyView {
++    private func offlineCatalogLayout(_ probe: OfflineDifficultyProbe) -> some View {
++        OfflineDifficultyPracticeHost(probe: probe, content: questionColumn) { action in
++            if store == nil {
++                store = probe.store
++                installedBooks = probe.packages
++                browsingTextbookEditions = true
++                practiceCatalogSubject = "人体解剖学"
++                directoryEdition = "9787524700302"
++                editionShowsKinds = true
++            }
++            switch action {
++            case .show(let level, let k):
++                catalogDifficulty = level; selectedKind = k
++                await load()
++            case .more:
++                await load(more: true)
++            case .subject(let subject, let edition):
++                practiceCatalogSubject = subject; directoryEdition = edition
++                catalogDifficulty = 0; selectedKind = ""; catalogChapter = ""; catalogSection = nil
++                await load()
++            }
++            probe.result = .init(rows: questions.map { .init(id: $0.id, level: $0.difficulty) },
++                                 counts: kindCounts, hasMore: hasMore, error: error)
++        }
++    }
++}
+--- a/Sources/MedCore/MedCoreApp.swift
++++ b/Sources/MedCore/MedCoreApp.swift
+@@ -51,6 +51,10 @@
+     }
+ 
+     @MainActor private static func run() async throws {
++        if CommandLine.arguments.count == 3, CommandLine.arguments[1] == "--isolated-difficulty-practice-fixture" {
++            try await checkOfflineDifficultyPractice(root: URL(fileURLWithPath: CommandLine.arguments[2], isDirectory: true))
++            return
++        }
+         if let illustrated=CommandLine.arguments.first(where:{$0.hasPrefix("--offline-tcm-route-check=")}),
+            let anatomy=CommandLine.arguments.first(where:{$0.hasPrefix("--offline-anatomy-book=")}) {
+             try await checkLocalTCMAutomaticRoutes(textbookRoot: URL(fileURLWithPath: String(illustrated.dropFirst("--offline-tcm-route-check=".count)),isDirectory:true),

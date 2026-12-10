@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:208",
+    "effectiveContentHash": "e8fb5f18c9c9a0723aa968abbc19cbf8176c41709b90b6addbdb803a61e6d902",
+    "level": 1,
+    "reason": "直接回忆十二经流注次序，小肠经下一经为膀胱经。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98、100页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:239",
+    "effectiveContentHash": "a991806c73ab262e55d83b546d9d0a69a1726f80e90cd225a311caf4b4a8ca5b",
+    "level": 2,
+    "reason": "在同一交会关系下辨认手足六阳经和阳维脉，区别跷脉与其所伴随的经。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文109页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:209",
+    "effectiveContentHash": "97aa6acf8dd96db465f19517e6d6ed99404c907a180a9e176cbfcc47b1c9fbfb",
+    "level": 1,
+    "reason": "由原文固定的“绕阴器，至少腹”直接识别足厥阴。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文107页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:240",
+    "effectiveContentHash": "c4c6847178c26d45a89591642a68b58faa7ac0be30e9691a786741308037ad29",
+    "level": null,
+    "reason": "本版分经诊断明列巅顶痛主要属厥阴，未列足太阳为此症归属；足太阳到达巅顶是循行事实，不足以直接支撑双选键。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文104、107、120页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:210",
+    "effectiveContentHash": "d8aad30f43866c6258119cbd04f081155ba657eb3e6d1694afdbd651b80c30e1",
+    "level": 2,
+    "reason": "对照同一经的两支路线，辨认内眦与外眦均有的手太阳。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文102–104页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:241",
+    "effectiveContentHash": "6026e2a48cb164e9880355564cb4d72336c3b30dd8c4b2eaeb620384963f30f2",
+    "level": 2,
+    "reason": "按同一位置关系区分四条入缺盆路线与不入缺盆的膀胱经。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101–107页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:211",
+    "effectiveContentHash": "6007916d657c2ba4dc8434285a23abebf98da25d6f2027eac737b9177df9b0fa",
+    "level": 1,
+    "reason": "下牙痛属手阳明是本版分经诊断直接给出的示例，可直接再认。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101、120页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:242",
+    "effectiveContentHash": "8d749a3419ae0a70ca79e5b8ee5178e3e40659bee95aab0fbf1ba0b3e81ceb74",
+    "level": null,
+    "reason": "题干未限定交会范围，教材既写手三阴间接相联，也明写手太阴与任脉会于上脘；全组手三阴的读法影响排除B，且C同源/并行不宜自动等同交会。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文109–112页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:212",
+    "effectiveContentHash": "6ad5523647e23f24f288d4bd2c1d6ef8ca4c4d35964fe2703f371f6cca8f2c83",
+    "level": null,
+    "reason": "教材写“起于中焦（胃）”；中焦是原文术语，但胃中为同题备选，题干未限定原文术语或说明胃中和括注“胃”的边界。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文100页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:243",
+    "effectiveContentHash": "2726e893bf168dfd41c5fe1197b88b2c1b0ac1b0fbf173b48452aed0d9656966",
+    "level": 2,
+    "reason": "区分脊柱里面、入脊内和在脊柱两旁，并据各支路线判全选。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文104–105、111–112页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:213",
+    "effectiveContentHash": "d2c5e0cecc34c4dd44cefed4b956c674007d1a042521fc300a910e45242152d3",
+    "level": 2,
+    "reason": "区别表里经在体内的经别与偏体表的别络。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文115–117页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:244",
+    "effectiveContentHash": "3627375571a1e774dfab4c0bc3266d9314615a18c79c9844e7b79961742ad768",
+    "level": 2,
+    "reason": "区分任脉主要功能及其他奇经的约束、司眼睑等功能。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文109–110页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:214",
+    "effectiveContentHash": "a97af2fded62d5812b5f2a64e147ceb67940235aa626d60d9cf46b0bfe46a02a",
+    "level": 1,
+    "reason": "病案措辞几乎逐字复现本版循经诊断的“虚里”示例，直接再认即得教材答案，并非一般真实诊断。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文102、120页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:245",
+    "effectiveContentHash": "ab041e8236f102649d66f608a11fe26d344331f684b6b168d72553bee5febeaa",
+    "level": 2,
+    "reason": "比较十二经本身与别络，分别确认连舌本和夹舌根两旁。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文102、105、117页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:215",
+    "effectiveContentHash": "0db9b484afb8f0bc7aebe5d2100d429a3a7021b2097b8f8a1ac4295e67be3eb5",
+    "level": 1,
+    "reason": "直接记忆冲脉与足少阴相并、夹脐上行的固定循行。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文109、112页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:246",
+    "effectiveContentHash": "6df600bdc3dc023e4f649624995518f1523c1e8a51d2e0bc73873d930a1f8fc7",
+    "level": 2,
+    "reason": "按肾经的足跟、腿后缘、入脊至腰、夹舌根路线判别气街。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101、105、112页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:216",
+    "effectiveContentHash": "98498fc1edc4f7758cc09b8729e426f6ce8837a57b8d465c7530d9159cb8d6ac",
+    "level": 1,
+    "reason": "直接记忆胃经直行者沿乳中线的教材原句。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101–102页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:247",
+    "effectiveContentHash": "2e1a465b5d6f630fbd2f79d403b9b951129a8998a34a0c020c4790c73e1b136b",
+    "level": 2,
+    "reason": "汇对足阳明主干及支脉所至三趾，排除第四、第五趾。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101–102页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:217",
+    "effectiveContentHash": "44dcdd03109615a36195eb35e1087101f67a17aca6553fe9b6e89db665f66d8d",
+    "level": 1,
+    "reason": "直接回忆所列经中明确进入足跟的是足少阴肾经。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文105页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:248",
+    "effectiveContentHash": "e03a191f8b229b681cd3a3afd6f4e4f0cd2c46b281f73a6adf7e2ec19a3e2b96",
+    "level": 1,
+    "reason": "同一功能清单的直接再认；感应与传导虽同组，在本题均是有据的方面。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文117–119页"
+  }
+]

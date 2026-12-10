@@ -1,0 +1,25 @@
+{
+  "edition": "9787524703235",
+  "chapters": 10,
+  "uniqueLabels": 49,
+  "sectionAppearances": 40,
+  "stageOnly": true,
+  "editionDataSHA": "b1009169f01e19f9855a99c19ef58ee7c2427d3d0b2bd7d83f021671817d3f31",
+  "installedBuild": 115,
+  "locales": {
+    "fr": {
+      "rows": 49,
+      "priorExplicit": 1,
+      "unrelatedCatalogEntriesPreserved": 231,
+      "baseCatalogSHA": "19506f37fb0e7fefb2212b86941495df586ea3555fb43e2cd60e4ac27921139b",
+      "stagedSHA": "e110a56b0bfe9d1882e295db9bcf2f4b77af9cae9eafbccfc5276954a2584f20"
+    },
+    "zh-Hant": {
+      "rows": 49,
+      "priorExplicit": 0,
+      "unrelatedCatalogEntriesPreserved": 4,
+      "baseCatalogSHA": "f9c0327518696dec4e6f78279ce56e1b1c54a73a569ace532b093cd1aa8e11f4",
+      "stagedSHA": "b28f143510c0fcfc84d84ce1c3b0107efdb5425f7e5538b1b92ac7f6709b9ced"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:290",
+    "effectiveContentHash": "e4b0009fecd0a1822280ebf5a0e8b61d6b4c42b0f5f1bd63ec1e727f250c7c5a",
+    "level": null,
+    "reason": "宽泛单选题中 E 为教材典型特征，但 A 可把寒性收引所致气机收敛、经脉气血阻滞概括为“易阻气机”；原解析未排除 A。",
+    "confidence": "hold",
+    "basis": "第136–137页，寒为阴邪、凝滞与收引皆为本节内容。需限定“直接导致疼痛的性质”或更换 A 后再定级。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:23",
+    "effectiveContentHash": "8ceb3353dce9843ee4f27d4e9c8ae69167a5ceaa4db01f27cd502bd645afbf41",
+    "level": 1,
+    "reason": "复述六淫的标准定义和六类，并可直接补足由六气成为致病外邪的已学条件。",
+    "confidence": "high",
+    "basis": "第135页；参考释义加解释共同覆盖评分三点。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:270",
+    "effectiveContentHash": "6781dd3d14c2978ebcfd46dd6ab21580e5df62de86f631ce60f9f06e53ada023",
+    "level": 1,
+    "reason": "直接回忆劳神过度主要耗心血、伤脾气所涉两脏。",
+    "confidence": "high",
+    "basis": "第144页；两空心、脾。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:328",
+    "effectiveContentHash": "9315f80c279135914909f4f5e7b37ef73c7d1c54ed58cbd00b15cdfb0e5d583f",
+    "level": 1,
+    "reason": "按本版四个并列小标题逐项识别，不把另述的相互转化列作第五项。",
+    "confidence": "high",
+    "basis": "第135页；ABCD；明确要求本版小标题，故无宽泛书际争议。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:347",
+    "effectiveContentHash": "375921cf9351e7f31bb550a3fb39cca642684a091a49a41ee4e823284bec0172",
+    "level": 2,
+    "reason": "需比较六气与六淫的共同分类和差别，并指出同一种气候因素在什么条件下成为外邪。",
+    "confidence": "high",
+    "basis": "第135页；解释明确规定定义、共同点、转成致病因素的条件。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:541",
+    "effectiveContentHash": "cb7367563252ef7f616b4b4d94a54d48b6c473aa06d935192ac06d3ca5cf809e",
+    "level": 1,
+    "reason": "由教材固定性质“湿性黏滞”直选湿邪。",
+    "confidence": "high",
+    "basis": "第138页；配伍文本键E。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:291",
+    "effectiveContentHash": "a038a05870f19489232d736b1f68cbd0971e8980fb110eb43d580f0122b0ed18",
+    "level": 2,
+    "reason": "将腠理闭塞与筋脉拘急看作同一典型收引关系，区分其他外邪可能导致的运动不利。",
+    "confidence": "high",
+    "basis": "第137页；B，寒性收引。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:345",
+    "effectiveContentHash": "3660e369af371c384e649a160165dc375f7e39f6fd283a3b462e97b13eecfdd1",
+    "level": 1,
+    "reason": "直接复述痰饮的形成、产物属性及稠浊与清稀这一定义差别。",
+    "confidence": "high",
+    "basis": "第144页；解释明确三项要求。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:329",
+    "effectiveContentHash": "b9d0ea3e84872ee695bb6261085c574c1ec982be38467a6c0ffb34785f4a7c38",
+    "level": 2,
+    "reason": "对不同外邪运用熟悉的“易伤津”特征作完全归类；同时区别风寒的一般特征。",
+    "confidence": "medium",
+    "basis": "第137–139页；BCD，暑升散、燥干涩、火热耗津；不是说其他外邪任何情况下绝不伤津。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:348",
+    "effectiveContentHash": "d5bb487acd01e0ba5a232ae41b37fcf50787294be211059bed10015397cf0de2",
+    "level": 2,
+    "reason": "比较熟悉的暑邪与火热共有的阳性及耗气伤津等，再区分季节、挟湿与本章火热典型表现。",
+    "confidence": "medium",
+    "basis": "第137–139页；暑性升散易扰心神之签名教材锚点可核；完整作答不要求推导新病例。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:542",
+    "effectiveContentHash": "9c6ef8d7c4e58385388ea6591d47a53adf68f14bc49b1c8f4d840a7dd33d67b4",
+    "level": 1,
+    "reason": "由教材固定性质“燥性干涩”直选燥邪。",
+    "confidence": "high",
+    "basis": "第138页；配伍文本键D。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:292",
+    "effectiveContentHash": "833681db1d76766328d4a535548ef232813546c734bf65df470768cac4fc3ce4",
+    "level": 2,
+    "reason": "区别寒凝所致的经脉气血直接阻滞与收引闭腠、伤阳等并列或上游作用。",
+    "confidence": "medium",
+    "basis": "第136–137页；B 为疼痛最直接的教材机制。题干“各种”偏宽，但A是收敛、闭腠的描述，非本题直接阻滞机制。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:346",
+    "effectiveContentHash": "92b2de92d41e937a8022e31ddf846dd33c0ac01840e20801da295e4ae201bbca",
+    "level": 1,
+    "reason": "直接复述瘀血产物定义及离经积存、脉内或组织留滞两类。",
+    "confidence": "high",
+    "basis": "第146页；血瘀是病机的辨析属说明，不是另一独立解题任务。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:330",
+    "effectiveContentHash": "f3ade67ebbb59ef4b09ebe185a500fbfc69ec2f6b0086f48c7108c9a2a95e923",
+    "level": 1,
+    "reason": "逐项回忆本章疠气致病固定特点，不需鉴别新的传染情境。",
+    "confidence": "high",
+    "basis": "第139页；ABCDE，指传统概括非个案绝对判断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:517",
+    "effectiveContentHash": "cc50014bd511c51dc3307af7b23a28317e38100700c7dae9efa72267d63d8d98",
+    "level": 1,
+    "reason": "直接列举疼痛、肿块、出血、色象及脉象的教材典型表现。",
+    "confidence": "high",
+    "basis": "第147页；解释列明五组，未要求鉴别具体病例。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:293",
+    "effectiveContentHash": "20b91c7250289fce6e9eac06866bc7c899307186623f31a24ea5286e5ca1e3b6",
+    "level": 2,
+    "reason": "阳邪为各选项共性，需区别风的开泄与火热、暑的性质。",
+    "confidence": "high",
+    "basis": "第136页；B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:331",
+    "effectiveContentHash": "f6b5ec5fd44c843c28dc4f8d5e32e5be5df7563f5d234c45759a3235067443c5",
+    "level": 1,
+    "reason": "直接回忆典型季节与外邪的术语配对，并选夏暑、长夏湿。",
+    "confidence": "high",
+    "basis": "第135页；BC；其他组合不符本版典型配对。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:564",
+    "effectiveContentHash": "33b41c22a6ceab7ccc91f3c4eb8cf7fd220b0cd67e970620dba2e45bc717d239",
+    "level": 2,
+    "reason": "将黏滞分别落实到症状不爽及病程迁延，解释两种体现。",
+    "confidence": "high",
+    "basis": "第138页；解释明确本题要求而非罗列湿之全部性质。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:294",
+    "effectiveContentHash": "0c5114bc82576cd095175bdaf8d30249f85ddf653fe46cc0cbfc9bc41b1f2f49",
+    "level": 2,
+    "reason": "以病邪直中脏腑和仅客于肌表为界划分中寒与伤寒。",
+    "confidence": "medium",
+    "basis": "第136页；D，C为内生寒而非外感直中。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:332",
+    "effectiveContentHash": "1f4e26120e01ff67671eec96748579833fb9d2d1fe1bbd0ad2b157850dbbebea",
+    "level": 1,
+    "reason": "按教材成组特征直接认出风邪四项，不需将已学特征应用于新材料。",
+    "confidence": "medium",
+    "basis": "第136页；ABCE；耗气伤津非本题风邪特征。"
+  }
+]

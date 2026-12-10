@@ -1,0 +1,132 @@
+{
+ "generated_by": "train/build_pretrain.py",
+ "corpus_records": 10413,
+ "after_dedup": 10233,
+ "dropped_unpunctuated": 80,
+ "train": {
+  "docs": 10036,
+  "shards": [
+   {
+    "file": "train-0000.jsonl",
+    "docs": 1000,
+    "chars": 856094,
+    "sha256": "d611b9dbd795fed086b7cfc9f4c4bb808e7fd5dd3666dd4b27addff9ebcf4a21"
+   },
+   {
+    "file": "train-0001.jsonl",
+    "docs": 1000,
+    "chars": 610930,
+    "sha256": "c0e6facfb736542e3f06882b70fe46669e3abece6a98aa0004403b4249fd4041"
+   },
+   {
+    "file": "train-0002.jsonl",
+    "docs": 1000,
+    "chars": 195548,
+    "sha256": "9f8383ef1326aaa1b4ff4e82ce6fb04a4813f35709df1a15b465682ec3d98be3"
+   },
+   {
+    "file": "train-0003.jsonl",
+    "docs": 1000,
+    "chars": 95775,
+    "sha256": "3ba5f37bfc078a4bd992c75e7129e4170da19bf413f564ff6e0b564fefb7f02b"
+   },
+   {
+    "file": "train-0004.jsonl",
+    "docs": 1000,
+    "chars": 61244,
+    "sha256": "edd302e13ae1cf64a960a9288f72f7b43e7721e2280c1c1e873eb0d569622bfd"
+   },
+   {
+    "file": "train-0005.jsonl",
+    "docs": 1000,
+    "chars": 61589,
+    "sha256": "605ad8f90833e358a439b692ccbb730fbdecc705250be429d3141d5198cccab0"
+   },
+   {
+    "file": "train-0006.jsonl",
+    "docs": 1000,
+    "chars": 60046,
+    "sha256": "e9a7b8c1330d8a19460004e9ca20b69f00d62be246220e4e4d0e63ab0633c108"
+   },
+   {
+    "file": "train-0007.jsonl",
+    "docs": 1000,
+    "chars": 62810,
+    "sha256": "02910bc3a6d98b139bade1eda0e8c0d0b683b789ffd098b6ce46d4ed1a19d4dd"
+   },
+   {
+    "file": "train-0008.jsonl",
+    "docs": 1000,
+    "chars": 62143,
+    "sha256": "bbc64e956ffc59af3a3c323f7d0928cef809fe9eddac894b75ab3717f8fe7759"
+   },
+   {
+    "file": "train-0009.jsonl",
+    "docs": 1000,
+    "chars": 118729,
+    "sha256": "6a5758e36b83238e06ea4d8ddb161c8acc0e32c13eac9081816208fbb01e6c36"
+   },
+   {
+    "file": "train-0010.jsonl",
+    "docs": 36,
+    "chars": 6111,
+    "sha256": "9bac2879bb4ecec2da374a37f8360fe405f3d61264b2abe530bc1b3f09b0545e"
+   }
+  ]
+ },
+ "val": {
+  "docs": 197,
+  "shards": [
+   {
+    "file": "val-0000.jsonl",
+    "docs": 197,
+    "chars": 40620,
+    "sha256": "eec7133794e22a0c8610597ed3bb968ccea71fe0709b615fa2100ffe2443cfe1"
+   }
+  ]
+ },
+ "by_tradition": {
+  "ayurveda": 1630,
+  "buddhist": 12,
+  "modern": 54,
+  "tcm": 8537
+ },
+ "by_work": {
+  "Carakasaṃhitā": 390,
+  "Aṣṭāṅgahṛdaya（Sūtrasthāna）": 1129,
+  "Āyurvedamahodadhi（annapānavidhi）": 111,
+  "佛說佛醫經": 12,
+  "From static associations toward testable mechanistic hypotheses: perturbation resources and multi-omics integration in t": 2,
+  "Research trends in metabolic dysfunction-associated fatty liver disease and the oral microbiota: a multi-database biblio": 3,
+  "Targeting Inflammation With Murrayae Folium et Cacumen and Their Derivatives: COX ‐2 Modulation and Computational Valida": 3,
+  "Cutaneous Hyperesthetic Points in Dysmenorrhea: Translational Evidence Linking Viscerosomatic Sensitization to Neurogeni": 3,
+  "Traditional Chinese medicine and epigenetics: an ethnopharmacological review of botanical drugs and plant metabolites": 3,
+  "Plant bioactive compounds in functional foods for aging populations: functional basis, translational challenges, and app": 3,
+  "Preferences for health science popularization services among outpatients at a tertiary hospital in China: a discrete cho": 4,
+  "Interaction between inflammatory response and apoptosis in the microenvironment of spinal cord injury and its therapeuti": 3,
+  "Dispelling the fog of pain: evidence and potential mechanisms of traditional mind–body practices for chronic pain-relate": 2,
+  "Protective effects of standardized propolis extract (EEP BBbK100) against oxidative stress, inflammation and periodontal": 4,
+  "Recent advances in incretin signaling and naturally derived modulators for osteoporosis and osteoarthritis: from metabol": 4,
+  "Updated evidence for oral PCSK9 inhibitors: a drug-specific, GRADE-assessed systematic review and meta-analysis of phase": 1,
+  "Pre-anesthesia patient education for adults undergoing general anesthesia: a scoping review of educational content, educ": 5,
+  "Effects of dietary supplementation with Hydnophytum formicarum and Amomum biflorum residues on laying hen performance, e": 1,
+  "Efficacy and Safety of the Ayurveda Formulation “Trikatu” in Dyslipidemia: Protocol for a Prospective, Single-Center, Ra": 1,
+  "Central Mechanisms of Emotional Dysregulation in Functional Dyspepsia: From fMRI Biomarkers to Network‐Targeted Therapeu": 2,
+  "Selected traditional Chinese medicine preparations for the prevention and treatment of sarcopenia: a critical narrative ": 2,
+  "Dynamics of IgE sensitisation to food and airborne allergens and atopic disease in childhood": 3,
+  "Suppressing TRIM27 ‐ NDP52 ‐Mediated Degradation of SLC40A1 Alleviates Cerebral Ischemia by Inhibiting Ferroptosis": 2,
+  "Living with extreme weather: Health vulnerabilities and everyday adaptations of informal outdoor workers in urban Vietna": 3,
+  "针灸甲乙经": 775,
+  "金匮要略": 291,
+  "黄帝内经·灵枢": 95,
+  "脉经": 850,
+  "伤寒论": 446,
+  "神农本草经": 295,
+  "黄帝内经·素问": 4956,
+  "温病条辨": 829
+ },
+ "by_evidence": {
+  "classic": 10179,
+  "clinical": 54
+ }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:182",
+    "effectiveContentHash": "7d563139578948fc3574d2fc9b9f121f95cba25c0ecc1cf4b231f58b86e54bac",
+    "level": 1,
+    "reason": "直接回忆腰椎相邻棘突间隙宽",
+    "confidence": "high",
+    "basis": "运动系统腰椎"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:186",
+    "effectiveContentHash": "1c4f784965d6d013373edb244596bd7e093d18723fd5cc7b7ced058f6f8f872a",
+    "level": 2,
+    "reason": "辨认关节盘周缘、结构成分和关节突起的边界",
+    "confidence": "high",
+    "basis": "颞下颌关节"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:218",
+    "effectiveContentHash": "e1922823626cac192fdaa615ce23159e5fbcf9d07265afccbbb7581d0989d95e",
+    "level": 2,
+    "reason": "以大腿后群固定起止与是否跨髋的单一分类框架判各项",
+    "confidence": "high",
+    "basis": "大腿后群肌"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:194",
+    "effectiveContentHash": "7e6ddb8b98a29c28199c79b558c834b98393a012bc4d025f945774f67706aa80",
+    "level": 1,
+    "reason": "直接回忆本版面颅15块，包含舌骨",
+    "confidence": "high",
+    "basis": "颅骨分组"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:198",
+    "effectiveContentHash": "bda3f82cab1618e58681d3ac9d6023716f896cb26e50f119bb413bb373d2b39a",
+    "level": 2,
+    "reason": "辨别髓核与纤维环位置并识别后外侧突出及相关部位",
+    "confidence": "high",
+    "basis": "椎间盘"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:512",
+    "effectiveContentHash": "2044e07bc726989eb4fa7c272934e16b37dc293910b9d377e3ecbc86fb1690bb",
+    "level": 1,
+    "reason": "直接再认本版髋肌后群所列各肌",
+    "confidence": "high",
+    "basis": "髋肌分组"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:662",
+    "effectiveContentHash": "502702f438e9d2ecfc78e75b5a96ca65efd6ab458ba16fb272f536cf0b04789d",
+    "level": 1,
+    "reason": "直接回忆硬脊膜与椎管内面骨膜之间为硬膜外隙",
+    "confidence": "high",
+    "basis": "脊髓被膜"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:684",
+    "effectiveContentHash": "a7cba44d67cdca1cc9c84fb2864cc563904476c85dc45cb3b73bbe3411b6e389",
+    "level": 2,
+    "reason": "辨认颈髓横断面后索内外结构与顺序；本版楔束节段表述吻合",
+    "confidence": "high",
+    "basis": "脊髓后索"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:691",
+    "effectiveContentHash": "8bdccaa6ef4f34c8cc2573efb15fd3bdf08ef603bfaf4b786038439356a765ea",
+    "level": 3,
+    "reason": "将无法伸膝与髌反射消失归于股四头肌相关神经；感觉分布再验证，同类备选无需双线索都用",
+    "confidence": "high",
+    "basis": "腰丛股神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:699",
+    "effectiveContentHash": "55b5a454f08c0425043fb60051fbed35505cb416c8dbedbaada048ea3f8f9534",
+    "level": 1,
+    "reason": "直接回忆骶丛在梨状肌前方",
+    "confidence": "high",
+    "basis": "骶丛"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:6",
+    "effectiveContentHash": "43134d027f2ae97f690a0c1b29f58088f76f9a7ed1356dc1431d438e1d147b92",
+    "level": 1,
+    "reason": "只有枕骨大孔疝是颅内备选，最短路径为直接再认，不需要鉴别另一种颅内病变",
+    "confidence": "high",
+    "basis": "小脑扁桃体和延髓"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:30",
+    "effectiveContentHash": "5400efa00ba35795183bc42a03de152a74a0b147544e97fc8e9bf85f4915fd41",
+    "level": 1,
+    "reason": "题干直接指定传入障碍，回忆角膜反射传入为眼神经即可",
+    "confidence": "high",
+    "basis": "角膜反射"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:11",
+    "effectiveContentHash": "85e05f323335eea47f639641c214bfc6644a106abe1758e9ed5d0940ac5ca5bf",
+    "level": 1,
+    "reason": "直接回忆缺损好发的具体部位为卵圆窝，而非笼统的整个房间隔",
+    "confidence": "high",
+    "basis": "右心房房间隔"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:19",
+    "effectiveContentHash": "b5dc360a326caed2e76880161241f8a4fcc41227f8df2b2a379c5015aa79d06e",
+    "level": 2,
+    "reason": "区分掌浅弓与掌深弓的主干终支及交通支配对",
+    "confidence": "high",
+    "basis": "手掌动脉"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:26",
+    "effectiveContentHash": "53ac21245dd5be0ce93f6f90a3fe02c635b993c341e8b520b74e8d2a1fb56e08",
+    "level": 2,
+    "reason": "按胸主动脉分支和肺循环来源的类别边界排除肺动脉",
+    "confidence": "high",
+    "basis": "胸主动脉"
+  }
+]

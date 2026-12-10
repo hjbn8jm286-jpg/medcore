@@ -1,0 +1,25 @@
+# MedCore DPO 配置（模板）
+# 数据：train/data/dpo.jsonl（chosen=有出处且分级正确，rejected=无出处/夸大证据）
+
+run_name: medcore-dpo-v0.1
+sft_checkpoint: <上一步 SFT 产物路径>
+
+data:
+  train: train/data/dpo.jsonl
+  max_seq_len: 4096
+  max_prompt_len: 1024
+
+dpo:
+  beta: 0.1
+  loss: sigmoid
+
+train:
+  epochs: 1
+  batch_size: 1
+  grad_accum: 16
+  lr: 5.0e-5
+  bf16: true
+
+eval:
+  suite: eval/suites/core.json
+  threshold: 0.95

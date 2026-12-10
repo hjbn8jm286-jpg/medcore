@@ -1,0 +1,540 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:470",
+    "effectiveContentHash": "44233fbdb7f91c4e35997b2a03ed11c57c58a147d0a3d6e7f0aeda579927b104",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "臀上神经及臀上血管经梨状肌上孔出盆，支配臀中肌、臀小肌和阔筋膜张肌。梨状肌下孔通过坐骨神经、臀下神经、阴部神经等；坐骨小孔是阴部神经由臀区进入会阴的通道；闭孔管和肌腔隙分别通过闭孔神经和股神经。本题只问臀上神经的出盆孔，并不把梨状肌下孔的全部通行结构作为考点。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 470,
+    "medicallyReviewed": false,
+    "options": [
+      "梨状肌上孔",
+      "梨状肌下孔",
+      "坐骨小孔",
+      "闭孔管",
+      "肌腔隙"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "骶丛发出的臀上神经通常经过哪一孔出盆，以支配臀中肌、臀小肌和阔筋膜张肌？",
+    "sourceReference": "原题号 AN-2377；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:471",
+    "effectiveContentHash": "2d81993df99c56ad3349cdf608692f2f920d98bd22713a491c2841b7a481c1e6",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "三叉神经的感觉核按功能分成三部分：中脑核主要与咀嚼肌（以及部分口、面肌）的本体感觉有关，其胞体位于中脑内，是脑神经感觉通路中较特殊的中枢内感觉核；脑桥核（主核）主要接受头面部触压觉；脊束核主要接受头面部痛温觉。孤束核接受内脏感觉和味觉，前庭神经核接受平衡觉，都与咀嚼肌本体感觉无关。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 471,
+    "medicallyReviewed": false,
+    "options": [
+      "三叉神经脊束核",
+      "三叉神经脑桥核（感觉主核）",
+      "三叉神经中脑核",
+      "孤束核",
+      "前庭神经核"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "与咀嚼肌本体感觉传导密切相关、神经元胞体位于中脑内的核团是？",
+    "sourceReference": "原题号 AN-2379；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:472",
+    "effectiveContentHash": "01dc46a9ad7d2bdbe179fcf8b2f62b6c86362940374688a44d9072fa6bb05190",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "颈交感干有颈上、颈中、颈下三对神经节。颈下神经节常与第 1 胸交感干神经节愈合，形成星状神经节（颈胸神经节），位于第 7 颈椎横突与第 1 肋颈之间的前方。A、B 是颈神经节之间的错误组合；D 把胸交感干整体说成一块；E 则是腹腔内的椎前神经节，都不是星状神经节的构成。",
+    "kind": "单选",
+    "knowledge": "第五节 内脏神经系统",
+    "localID": 472,
+    "medicallyReviewed": false,
+    "options": [
+      "颈上神经节与颈中神经节",
+      "颈中神经节与颈下神经节",
+      "颈下神经节与第 1 胸交感干神经节",
+      "全部胸交感干神经节相互融合",
+      "腹腔神经节与主动脉肾节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "星状神经节通常由下列哪两部分愈合而成？",
+    "sourceReference": "原题号 AN-2382；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:473",
+    "effectiveContentHash": "7b092a94ddad441bec289da98c71149aa27ea2521590cad41bef25401ca57d44",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "脑桥下缘与延髓交界处的横沟称为脑桥延髓沟（桥延沟），由内侧向外侧依次穿出展神经、面神经和前庭蜗神经。A、C 只是把这三对神经的顺序写反。舌咽、迷走和副神经出自延髓橄榄后沟；动眼、滑车和三叉神经分别出自脚间窝、脑干背面和脑桥基底与小脑中脚交界处，都不在桥延沟内。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 473,
+    "medicallyReviewed": false,
+    "options": [
+      "面神经、展神经、前庭蜗神经",
+      "展神经、面神经、前庭蜗神经",
+      "前庭蜗神经、面神经、展神经",
+      "舌咽神经、迷走神经、副神经",
+      "动眼神经、滑车神经、三叉神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "在脑桥延髓沟处，自内侧向外侧依次穿出的脑神经是？",
+    "sourceReference": "原题号 AN-2389；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:474",
+    "effectiveContentHash": "c62a49f6123a19687f75703136b735af934ad033518d62c34d6cf36ea4b20935",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "头面部浅感觉在三叉神经感觉核团中有明确分工：触压觉的第二级神经元主要位于脑桥的三叉神经脑桥核（感觉主核），其轴突交叉后组成三叉丘系，上升到背侧丘脑腹后内侧核；痛温觉的第二级神经元主要位于三叉神经脊束核；中脑核主要与咀嚼肌等的本体感觉有关。薄束核、楔束核是躯干四肢意识性本体感觉和精细触觉在延髓的换元处；脊神经节（以及三叉神经节）是第一级神经元胞体所在，不是第二级。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 474,
+    "medicallyReviewed": false,
+    "options": [
+      "三叉神经中脑核",
+      "三叉神经脑桥核（感觉主核）",
+      "三叉神经脊束核",
+      "薄束核和楔束核",
+      "脊神经节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "头面部触压觉传导通路中，第二级神经元的胞体主要位于？",
+    "sourceReference": "原题号 AN-2399；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:475",
+    "effectiveContentHash": "d365e621c9060261144845cfe8f80c71d96e48e5a768687dbf302b090a9fd122",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "腓总神经分为腓浅神经和腓深神经。腓深神经支配小腿前群肌（胫骨前肌、踇长伸肌、趾长伸肌等），其皮支只管理第 1、2 趾相对缘皮肤，故损伤后足背屈、伸趾无力，并有第 1 趾蹼感觉减退，而由腓浅神经支配的足外翻（腓骨长、短肌）可以保留。腓浅神经损伤主要是足外翻无力和足背大部分皮肤感觉障碍，背屈相对保留；胫神经损伤影响跖屈和足底感觉；隐神经、股神经不支配小腿前群肌。本题的组合把腓深与腓浅、胫神经区分开来，而不是笼统地定位到腓骨颈处的腓总神经。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 475,
+    "medicallyReviewed": false,
+    "options": [
+      "胫神经",
+      "腓浅神经",
+      "腓深神经",
+      "隐神经",
+      "股神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患者足背屈和伸趾明显无力，第 1、2 趾相对缘皮肤感觉减退，但足外翻力量基本正常，足底皮肤感觉也保留。最可能损伤的是？",
+    "sourceReference": "原题号 AN-2408；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:476",
+    "effectiveContentHash": "f70828dcb0bd2f8e950aa1143b4058ec5e1176f9177493f58cfc05364fbec89b",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "肌皮神经支配喙肱肌、肱二头肌和肱肌，其终支为前臂外侧皮神经，故损伤后屈肘无力、肱二头肌参与的旋后减弱，并有前臂外侧皮肤感觉减退，而伸肘、伸腕（桡神经）和手内在肌（正中、尺神经）不受影响。桡神经损伤会有伸肘或伸腕障碍；尺神经影响手内在肌和手尺侧感觉；腋神经主要影响肩外展和肩部皮肤；胸背神经支配背阔肌。本题用“屈肘+前臂外侧感觉、伸肌正常”把肌皮神经与桡神经等区分开来。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 476,
+    "medicallyReviewed": false,
+    "options": [
+      "桡神经",
+      "尺神经",
+      "肌皮神经",
+      "腋神经",
+      "胸背神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "腋窝清扫术后，患者屈肘明显无力，前臂旋后减弱，前臂外侧缘皮肤感觉减退，但伸肘、伸腕和手内在肌功能正常。最可能损伤的是？",
+    "sourceReference": "原题号 AN-2414；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:506",
+    "effectiveContentHash": "c3695db17df447a6f67c0231834fce0edc35261c9ee47c8a63ae466d223195a1",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "桡神经深支穿过旋后肌后改称骨间后神经。该处受压可影响伸指和部分伸腕；桡侧腕长伸肌在更近侧已受桡神经支配，因此不能据此认为伸腕完全丧失。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 506,
+    "medicallyReviewed": false,
+    "options": [
+      "旋前圆肌",
+      "肱桡肌",
+      "旋后肌",
+      "喙肱肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "桡神经深支穿过哪一块肌，该处卡压可影响前臂伸肌的神经支配？",
+    "sourceReference": "原题号 AN-1816；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:520",
+    "effectiveContentHash": "2e8f68286895cc66262ba8dc97526462f46f1c2a1743858523c20360cedbbb6c",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "面神经出茎乳孔后穿入腮腺，在腺内分支呈扇形分布至面肌，因此损伤可影响同侧面肌运动。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 520,
+    "medicallyReviewed": false,
+    "options": [
+      "舌下神经",
+      "下颌神经",
+      "面神经",
+      "舌咽神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "在腮腺实质内分支、损伤后可引起同侧面肌瘫痪的神经是？",
+    "sourceReference": "原题号 AN-1638；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:616",
+    "effectiveContentHash": "4d2ff909851a7d855689bb958ccfed2e0bea5ba9ca49f68b8739279a1525dabf",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "喉返神经在甲状腺侧叶深面入喉，且分布于多数喉肌。根据题设的术区和术后声音变化，最可能涉及喉返神经。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 616,
+    "medicallyReviewed": false,
+    "options": [
+      "喉返神经",
+      "舌下神经作为声带运动神经",
+      "膈神经作为声带运动的最常见支配"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "一侧甲状腺手术后出现声音嘶哑，最可能损伤？",
+    "sourceReference": "原题号 AN-1079；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:635",
+    "effectiveContentHash": "a91b5f27e68166cd9bb4bd988dce79a2045135ca97a124c6337809eaf71ab0ef",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "蜗神经节（螺旋神经节）细胞为听觉传导通路的第一级神经元，其周围突分布于螺旋器，中枢突组成蜗神经。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 635,
+    "medicallyReviewed": false,
+    "options": [
+      "螺旋神经节（位于蜗轴）",
+      "膝神经节",
+      "前庭神经节",
+      "睫状神经节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "听觉传导通路第一级神经元的胞体所在部位是？",
+    "sourceReference": "原题号 AN-1927；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:637",
+    "effectiveContentHash": "1c079db34483dd93ba2fbdb606dca04a6aeabb654700198b551cb2b0cc08e1d7",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "成人脊髓下端一般平第1腰椎体下缘。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 637,
+    "medicallyReviewed": false,
+    "options": [
+      "骶管末端",
+      "第1腰椎体下缘",
+      "第 5 腰椎",
+      "第 6 胸椎"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "成人脊髓下端通常平对何处？",
+    "sourceReference": "原题号 AN-0271；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:638",
+    "effectiveContentHash": "c28a0a3e7c109c7a07fe39060c463e21fd76d5de32346619533290291977dd50",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "躯体运动中枢位于中央前回和中央旁小叶前部。中央后回与中央旁小叶后部属于躯体感觉中枢。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 638,
+    "medicallyReviewed": false,
+    "options": [
+      "距状沟周围",
+      "颞横回",
+      "中央后回",
+      "中央前回和中央旁小叶前部"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "躯体运动中枢主要位于？",
+    "sourceReference": "原题号 AN-0273；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:653",
+    "effectiveContentHash": "3b1fd7327645c446e2960a9567f41c02c5399a7a93a7b5349bcd50d506f0761e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "髂嵴最高点连线约平第4腰椎棘突。教材列出的腰椎穿刺间隙是第3、4或第4、5腰椎棘突之间。",
+    "kind": "单选",
+    "knowledge": "第六节 脊髓和脑的被膜",
+    "localID": 653,
+    "medicallyReviewed": false,
+    "options": [
+      "第3～4或第4～5腰椎间隙（髂嵴最高点连线约平第4腰椎棘突）",
+      "第 1–2 颈椎间隙作为常规腰穿部位",
+      "枕骨大孔正中作为常规腰穿部位"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "成人腰椎穿刺常选？",
+    "sourceReference": "原题号 AN-1297；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:654",
+    "effectiveContentHash": "461718507a896702642d0f2ae0292b8a3f662bdf4252a15291cbc53b23a352f8",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "躯体感觉传导在背侧丘脑腹后核中继。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 654,
+    "medicallyReviewed": false,
+    "options": [
+      "充当躯体感觉传导的中继站",
+      "只分泌生长激素",
+      "只形成脑脊液作为其主要功能"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "背侧丘脑腹后核的主要功能是？",
+    "sourceReference": "原题号 AN-1311；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:655",
+    "effectiveContentHash": "6f43cf28fce59d96885ebc39e771495617896beb7782a3a9567c1568a9b891d5",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "本版教材列出尾状核、豆状核和杏仁体等；豆状核又分为壳和苍白球。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 655,
+    "medicallyReviewed": false,
+    "options": [
+      "只包括脊髓前角",
+      "只包括薄束核和楔束核",
+      "尾状核、豆状核（壳和苍白球）等"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "基底核主要包括？",
+    "sourceReference": "原题号 AN-1321；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:656",
+    "effectiveContentHash": "580093d49f0e7250615f65ad4854ce58510186294943036516e42abdb82c25fd",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "顶枕沟在大脑半球内侧面明显，是顶叶与枕叶的分界。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 656,
+    "medicallyReviewed": false,
+    "options": [
+      "顶枕沟（内侧面明显）",
+      "海马沟",
+      "距状沟作为顶枕分界的唯一名称"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "大脑半球内侧面上，分隔顶叶和枕叶的沟是？",
+    "sourceReference": "原题号 AN-1322；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:657",
+    "effectiveContentHash": "b3875ef611b13a63c0143397f4eebb5a256b7dd4635ea9a8424cbeec7646f59c",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第四脑室向下通延髓和脊髓的中央管；另经正中孔和两个外侧孔与蛛网膜下隙相通。",
+    "kind": "单选",
+    "knowledge": "第七节 脑室和脑脊液",
+    "localID": 657,
+    "medicallyReviewed": false,
+    "options": [
+      "侧脑室作为直接向下的通路",
+      "延髓和脊髓的中央管"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "第四脑室向下通？",
+    "sourceReference": "原题号 AN-1323；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:658",
+    "effectiveContentHash": "845a4d90b0e4adea5e650b40742da78a52cf72735dfd8176208b9985b2aa0ad3",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "嗅神经属于感觉性脑神经，传导嗅觉。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 658,
+    "medicallyReviewed": false,
+    "options": [
+      "运动性",
+      "感觉性",
+      "混合性作为其唯一正确归类"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "嗅神经的性质是？",
+    "sourceReference": "原题号 AN-1325；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:659",
+    "effectiveContentHash": "54bbda88c074d9734fafe6b3cce40d2279d3618e70d7fc5dd668f38b805c6a1b",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "副神经支配胸锁乳突肌和斜方肌。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 659,
+    "medicallyReviewed": false,
+    "options": [
+      "咀嚼肌",
+      "眼外肌",
+      "胸锁乳突肌和斜方肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "副神经主要支配？",
+    "sourceReference": "原题号 AN-1338；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

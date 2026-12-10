@@ -1,0 +1,575 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:181",
+    "effectiveContentHash": "6665c9e752843b77ee533cb4140651e73993c71035e13e56462c0451546fe7fd",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "骨性鼻腔侧壁有三鼻甲、三鼻道；筛板与颅前窝相隔，鼻泪管入下鼻道。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 181,
+    "medicallyReviewed": false,
+    "options": [
+      "上壁以筛板与颅中窝相隔",
+      "骨性鼻中隔由犁骨和腭骨构成",
+      "鼻腔侧壁有上、中、下 3 个鼻甲和 3 个鼻道",
+      "鼻泪管开口于中鼻道"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于骨性鼻腔的描述，正确的是？",
+    "sourceReference": "原题号 orig-007；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:206",
+    "effectiveContentHash": "067ba13d3df0fe0994cf78169a711a711e5f3c8b2e8d32efa58361a6063578aa",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "胫骨前肌使足背屈、内翻，胫骨后肌使足跖屈、内翻；腓骨长、短肌使足外翻；股二头肌不作用于足。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 206,
+    "medicallyReviewed": false,
+    "options": [
+      "胫骨前肌",
+      "腓骨长肌",
+      "胫骨后肌",
+      "腓骨短肌",
+      "股二头肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "能使足内翻的肌有？",
+    "sourceReference": "原题号 new50-050；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:182",
+    "effectiveContentHash": "7d563139578948fc3574d2fc9b9f121f95cba25c0ecc1cf4b231f58b86e54bac",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "腰椎椎孔呈卵圆形或三角形；上、下关节突的关节面几乎呈矢状位；棘突呈板状，水平伸向后方，棘突间隙较大。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 182,
+    "medicallyReviewed": false,
+    "options": [
+      "椎孔均呈圆形",
+      "棘突短而分叉，水平后伸",
+      "上、下关节突的关节面呈冠状位",
+      "相邻棘突之间的间隙较宽"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于腰椎的描述，正确的是？",
+    "sourceReference": "原题号 orig-009；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:211",
+    "effectiveContentHash": "5e63935061c5bd72ae0da447873281ac2cb5ff146ba842a8a779df77cc9bad2f",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "骨腭由两侧上颌骨腭突和腭骨水平板组成，构成口腔顶、鼻腔底。犁骨参与骨性鼻中隔而不构成骨腭；软腭是含肌的软组织，不含完整骨板。",
+    "kind": "多选",
+    "knowledge": "第二节 骨学",
+    "localID": 211,
+    "medicallyReviewed": false,
+    "options": [
+      "骨腭分隔鼻腔与口腔",
+      "腭骨水平板构成其后部",
+      "犁骨构成骨腭的全部后部",
+      "上颌骨腭突构成其前部",
+      "软腭内存在与骨腭同样完整的骨板"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "腭裂修复需辨认骨腭。下列关于正常骨腭的描述，正确的有？",
+    "sourceReference": "原题号 AN-1559；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:183",
+    "effectiveContentHash": "f6c6642a282c55b1ca878a54cfea0b86f7395e6d9566fc26d43bff5a12c4d24a",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "胸骨角向后平对第 4 胸椎体下缘，两侧接第 2 肋软骨，可用来计数肋骨和肋间隙。胸骨为扁骨；第 1 肋软骨连于胸骨柄，胸骨体侧缘连第 2～7 肋软骨。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 183,
+    "medicallyReviewed": false,
+    "options": [
+      "胸骨体两侧缘与第 1～7 肋软骨相连",
+      "胸骨属于长骨",
+      "胸骨两侧与 12 对肋全部直接相连",
+      "胸骨角向后平对第 4 胸椎体下缘"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于胸骨的描述，正确的是？",
+    "sourceReference": "原题号 orig-010；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:212",
+    "effectiveContentHash": "0be539e4974d46985e4d22edf100d215d6483c801e1602c8f44ec2674ec8569e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肱尺关节由肱骨滑车与尺骨滑车切迹构成；肱桡关节由肱骨小头与桡骨头关节凹构成，伸肘时鹰嘴进入鹰嘴窝。桡骨茎突和尺骨头均在前臂远端，不与肱骨远端直接相关节。",
+    "kind": "多选",
+    "knowledge": "第二节 骨学",
+    "localID": 212,
+    "medicallyReviewed": false,
+    "options": [
+      "肱骨滑车主要与桡骨茎突配对",
+      "肱骨小头主要与尺骨头配对",
+      "肱骨滑车与尺骨滑车切迹配对",
+      "肱骨小头与桡骨头关节凹配对",
+      "尺骨鹰嘴可在伸肘时进入肱骨鹰嘴窝"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "判断肱骨远端与前臂骨的配对时，正确的有？",
+    "sourceReference": "原题号 AN-1562；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:184",
+    "effectiveContentHash": "564475f99c4cfb740178f59abdee558d0357945f7bab7b731edabb3425d836e7",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "犁骨为不成对面颅骨；上颌、颧、腭骨均成对。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 184,
+    "medicallyReviewed": false,
+    "options": [
+      "犁骨",
+      "上颌骨",
+      "颧骨",
+      "腭骨"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "不成对的面颅骨是？",
+    "sourceReference": "原题号 orig-012；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:213",
+    "effectiveContentHash": "48fdc84c0fa0754bc346063d0567e6a02321c1850d362fe8e27cb3b57e77fc43",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "骶管延续椎管，借骶前、后孔分别与盆面和背面相通；骶骨底宽朝上、尖朝下。C 错误在于否认孔道相通，不能把骶前后孔当作孤立盲孔。",
+    "kind": "多选",
+    "knowledge": "第二节 骨学",
+    "localID": 213,
+    "medicallyReviewed": false,
+    "options": [
+      "骶前孔开向骨盆面",
+      "骶管是椎管向下的延续",
+      "骶前孔与骶后孔均与骶管完全不通",
+      "骶骨上端宽、下端窄，有利于辨认方向",
+      "骶后孔开向背面"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "骶骨骨折涉及孔道时，下列关于孔道连通及方向的判断，正确的有？",
+    "sourceReference": "原题号 AN-1565；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:185",
+    "effectiveContentHash": "3a936bb6a89e8b1f44acb3230bddd46701508601c635e155a430acabf56546c7",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "内耳门位于颞骨岩部后面，朝向颅后窝。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 185,
+    "medicallyReviewed": false,
+    "options": [
+      "内耳门",
+      "圆孔",
+      "茎乳孔",
+      "棘孔"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "属于颅后窝的结构是？",
+    "sourceReference": "原题号 orig-014；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:214",
+    "effectiveContentHash": "78cd6d0b85dd41e5ad65347f8ef404109ae9d7b4bda645cae4bb5487e71a6e65",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "寰枢关节含一个正中和两个外侧关节，正中关节与齿突相关，外侧关节连接寰、枢椎。寰枢之间没有椎间盘；枕骨髁与寰椎构成寰枕关节，不属于寰枢外侧关节。",
+    "kind": "多选",
+    "knowledge": "第三节 关节学",
+    "localID": 214,
+    "medicallyReviewed": false,
+    "options": [
+      "其主要软骨垫为寰枢椎间盘",
+      "外侧关节位于寰椎与枢椎的相应关节面之间",
+      "正中关节与齿突有关",
+      "枕骨髁直接构成寰枢外侧关节",
+      "包含一个正中关节和左右两个外侧关节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "寰枢关节创伤的影像判读中，正确的认识有？",
+    "sourceReference": "原题号 AN-1575；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:186",
+    "effectiveContentHash": "1c4f784965d6d013373edb244596bd7e093d18723fd5cc7b7ced058f6f8f872a",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "颞下颌关节由颞骨的下颌窝、关节结节和下颌骨的下颌头构成。关节盘由纤维软骨构成，周缘与关节囊相连，将关节腔分为上、下两部分。两侧联合，可做开口、闭口、前进、后退和侧方运动。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 186,
+    "medicallyReviewed": false,
+    "options": [
+      "仅由下颌头与颞骨的下颌窝构成",
+      "关节腔内有关节盘，盘由透明软骨构成",
+      "关节盘的周缘与关节囊相连",
+      "左右两关节联合活动，但只能使下颌骨上提、下降"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于颞下颌关节的描述，正确的是？",
+    "sourceReference": "原题号 orig-025；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:215",
+    "effectiveContentHash": "64d62ae76655953cad285d728e4d4cc611b65a8ee30cf1bba6a0b8e561c9cec8",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "腱鞘由纤维层和滑膜层构成，滑膜脏壁两层间的滑液减少摩擦；纤维鞘还将肌腱约束于骨面附近。D 把腱鞘与关节腔混为一谈，腱鞘是沿肌腱独立形成的套管样结构。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 215,
+    "medicallyReviewed": false,
+    "options": [
+      "滑膜层间有少量滑液以减少摩擦",
+      "可分为外面的纤维层和内面的滑膜层",
+      "纤维层可约束肌腱，防止其弓弦样远离骨面",
+      "肌腱直接在关节腔内裸露滑动才称腱鞘",
+      "滑膜层有脏、壁两层，脏层包裹肌腱"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "手指腱鞘感染可影响肌腱滑动。关于典型腱鞘结构，正确的有？",
+    "sourceReference": "原题号 AN-1576；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:187",
+    "effectiveContentHash": "07e4f42d506e669d6fce76a7575a3a5c099453196299f97d08ddcfefe71e8007",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "膝关节是人体最大、最复杂的关节；内侧半月板呈 C 形，髌韧带止于胫骨粗隆。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 187,
+    "medicallyReviewed": false,
+    "options": [
+      "是人体最大最复杂的关节",
+      "关节囊厚而坚韧",
+      "关节前方的髌韧带向下止于腓骨头",
+      "内侧半月板呈“O”形"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "对膝关节的描述，正确的是？",
+    "sourceReference": "原题号 orig-029；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:216",
+    "effectiveContentHash": "178e8f46be70c3e707b8e303cd7c424c98ae9818fd2fb2ccd2a091cb0988813d",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "蚓状肌起自指深屈肌腱，止于指背腱膜，产生屈掌指、伸指间的协同作用。它是手内在肌，不起于肱骨；远侧指间关节屈曲主要由指深屈肌完成，不能归给蚓状肌。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 216,
+    "medicallyReviewed": false,
+    "options": [
+      "起自指深屈肌腱",
+      "只负责远侧指间关节屈曲",
+      "可屈掌指关节并伸指间关节",
+      "止于指背腱膜",
+      "起自肱骨内上髁"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "蚓状肌损伤后，手指精细姿势调节受影响。其正常特点有？",
+    "sourceReference": "原题号 AN-1577；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:188",
+    "effectiveContentHash": "434880b9192ad0aa9d2835bc97d8debc428a7c8478dc6e401d13f0870f582e13",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "本题按关节囊薄弱部位作答：髋关节囊后下部较薄弱。临床脱位方向还与暴力及体位有关，不应把本题等同于所有影像中的最终移位方向。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 188,
+    "medicallyReviewed": false,
+    "options": [
+      "前下",
+      "前上",
+      "后上",
+      "后下"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "从关节囊薄弱部位分析，髋关节脱位易从哪一部位穿出？",
+    "sourceReference": "原题号 orig-031；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:217",
+    "effectiveContentHash": "2963012c5bf461fb5f709783ae61928400207734ffa0fabd8cc9a5cfc5f4e820",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "腹股沟管前壁为腹外斜肌腱膜，后壁主要为腹横筋膜，上壁为腹内斜肌和腹横肌弓状下缘，下壁为腹股沟韧带。男性主要有精索通过；股血管从腹股沟韧带深面进入股部，不经腹股沟管。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 217,
+    "medicallyReviewed": false,
+    "options": [
+      "下壁主要为腹股沟韧带",
+      "后壁主要为腹横筋膜",
+      "男性管内通过股动脉和股静脉",
+      "上壁与腹内斜肌、腹横肌弓状下缘有关",
+      "前壁主要为腹外斜肌腱膜"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "男性腹股沟斜疝沿腹股沟管下行。关于该管的壁及内容，正确的有？",
+    "sourceReference": "原题号 AN-1581；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:189",
+    "effectiveContentHash": "7f9e45ecc9b0670afa452ec706ef0518c4e55c9bf574efd7b8939045815cfd32",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "背阔肌使肩关节内收、后伸并旋内。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 189,
+    "medicallyReviewed": false,
+    "options": [
+      "肩胛骨后移、旋外",
+      "肩关节旋外、后伸",
+      "肩关节内收、后伸",
+      "肩关节内收、旋外"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "背阔肌可使肩关节产生何种运动？",
+    "sourceReference": "原题号 orig-036；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:218",
+    "effectiveContentHash": "e1922823626cac192fdaa615ce23159e5fbcf9d07265afccbbb7581d0989d95e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "股二头肌长头、半腱肌和半膜肌均起于坐骨结节，跨髋及膝；股二头肌短头起于股骨，只跨膝，不能直接伸髋。半腱肌止于胫骨上端内侧，股二头肌主要止于腓骨头。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 218,
+    "medicallyReviewed": false,
+    "options": [
+      "半腱肌止于腓骨头",
+      "股二头肌长头起于坐骨结节",
+      "股二头肌短头起于股骨，不跨髋关节",
+      "股二头肌短头可直接伸髋",
+      "半腱肌和半膜肌均起于坐骨结节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "大腿后群肌肉在起点与跨越关节数上并不完全相同。正确的有？",
+    "sourceReference": "原题号 AN-1585；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:190",
+    "effectiveContentHash": "5d758aef0332bbb984841e40ff56c3f32380d06ffad23d5f85e81a36d2703a5a",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "半膜肌起自坐骨结节，止于胫骨内侧髁后面。它属于大腿后群，可以屈膝关节和伸髋关节。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 190,
+    "medicallyReviewed": false,
+    "options": [
+      "股直肌",
+      "臀大肌",
+      "髂腰肌",
+      "半膜肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "既能伸髋关节又能屈膝关节的肌是？",
+    "sourceReference": "原题号 orig-045；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:220",
+    "effectiveContentHash": "75a208b5399c4e3d42d2bcd0142e19539baf15d4f8969b94b38269a31faaea1d",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "胸锁关节的关节面由锁骨胸骨端、胸骨锁切迹及第 1 肋软骨共同参与，腔内有关节盘将关节腔分成两部，囊外有韧带加强，锁骨因此能作升降、前后和旋转运动。肩锁关节是另外一个独立的关节，两腔并不相通。理解这些结构，有助于认识锁骨内侧端的稳定方式。",
+    "kind": "多选",
+    "knowledge": "第三节 关节学",
+    "localID": 220,
+    "medicallyReviewed": false,
+    "options": [
+      "由锁骨的胸骨端、胸骨的锁切迹和第 1 肋软骨构成",
+      "关节腔内有关节盘，将关节腔分为两部分",
+      "锁骨可借此作升降、前后及旋转等运动",
+      "关节盘把胸锁关节腔与肩锁关节腔直接连通",
+      "关节囊周围有韧带加强"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于胸锁关节，叙述正确的有？",
+    "sourceReference": "原题号 AN-1968；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:596",
+    "effectiveContentHash": "87323d91187afac28bcdad275c9518fbb4a1b70f9f0067834cf74a2ccbf16ee7",
+    "level": 1,
+    "reason": "直接回忆前室间支的供血区",
+    "confidence": "high",
+    "basis": "左冠状动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:602",
+    "effectiveContentHash": "6435157afd0a7a92af9356a043927bf762c4e5f6a8c791621a888cf6bc13fbe5",
+    "level": 1,
+    "reason": "直接回忆头静脉的特征性肌间沟与常见汇入处",
+    "confidence": "high",
+    "basis": "上肢浅静脉"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:59",
+    "effectiveContentHash": "dd7e4832aedf4533b79e558931950bbc8b2f704f4338d523bde4f2d432810bae",
+    "level": null,
+    "reason": "A—D为本版明确列举区；E心尖未作独立供血区列出，‘绕过心尖右侧’只说明走行且另支可吻合，不能仅凭此判定全选五项；原题无解析",
+    "confidence": "hold",
+    "basis": "冠状动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:608",
+    "effectiveContentHash": "cc2cab7cc45e356bc76a10d8725ad1c4bd8ae0c74e79eded53931d206cbd6f0c",
+    "level": 1,
+    "reason": "直接回忆腓动脉直接起自胫后动脉",
+    "confidence": "high",
+    "basis": "小腿动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:614",
+    "effectiveContentHash": "838085652cd1d10962158950be6ab81177e2bc1b94371a38bd81fda793792370",
+    "level": 1,
+    "reason": "直接再认甲状腺上下动脉两条主要供血来源",
+    "confidence": "high",
+    "basis": "甲状腺血供"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:799",
+    "effectiveContentHash": "9561760016e67554f67cd0011c98cda5725e12b3c00c8e509a166002997a0b24",
+    "level": 2,
+    "reason": "辨别椎动脉的横突孔段与其入颅的枕骨大孔",
+    "confidence": "high",
+    "basis": "椎动脉"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:460",
+    "effectiveContentHash": "7d6fd248a7735d13d7acac660f562a2da7ce0745b1d7494c86632fab58692b95",
+    "level": 2,
+    "reason": "区分舌下神经的运动支配、出颅及核下损害偏斜，与核上和味觉概念",
+    "confidence": "high",
+    "basis": "舌下神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:706",
+    "effectiveContentHash": "04654dd9db303a34ad79a601bb97d1045bb20e4feca238a0cc17db561fe793e6",
+    "level": 1,
+    "reason": "直接回忆神经胶质不取代神经元传导冲动",
+    "confidence": "high",
+    "basis": "神经组织"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:478",
+    "effectiveContentHash": "94fcea7608d18c7efbd498f04ecd3dd4c42021b03866450cd24bc22a6a82edda",
+    "level": 2,
+    "reason": "对照腓总神经两分支的运动区与足背/第一趾蹼感觉区，排除互换",
+    "confidence": "high",
+    "basis": "腓总神经分支"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:645",
+    "effectiveContentHash": "7861295142b0084139cae996ae847c3666ab54d40da4ac719a83be7fbf606259",
+    "level": 1,
+    "reason": "两小题是相互独立的直接配对；第二题解析应直接补三叉神经负责面部一般感觉，非仅咀嚼运动",
+    "confidence": "medium",
+    "basis": "脑神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:416",
+    "effectiveContentHash": "3ebe79e207317e342bccd3544c1b8ba68d5bff9e749fe1c9b0821956734e246d",
+    "level": 1,
+    "reason": "直接回忆第四脑室底称菱形窝",
+    "confidence": "high",
+    "basis": "第四脑室"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:693",
+    "effectiveContentHash": "fdf7007b62710ab9ba2a00f48cb5e7b72c14c597768b06dba2f97ba219cdecbd",
+    "level": 1,
+    "reason": "两小题直接回忆两个脑神经的出脑部位，无共同推导",
+    "confidence": "medium",
+    "basis": "滑车神经和展神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:149",
+    "effectiveContentHash": "0e8f0fd8c7e86e082d25fedcef50315049e037fedbfd65343dd75ec2a29d7936",
+    "level": 1,
+    "reason": "直接回忆竖脊肌名称及双侧收缩后伸并仰头",
+    "confidence": "high",
+    "basis": "背肌"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:132",
+    "effectiveContentHash": "34d9350501ad1bd1a4b132d8ac76893e5943aa8048124b2d1d7adbd06b966389",
+    "level": 2,
+    "reason": "辨别按位置分类的四组与按形态命名的阔肌",
+    "confidence": "high",
+    "basis": "骨骼肌分类"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:154",
+    "effectiveContentHash": "7da5ce728b3bfa97fbe5eff06ef5574a59a0959413f370878e20045841e0db70",
+    "level": 1,
+    "reason": "直接复述主要作用与长头协助的既定关系；头两空可换序",
+    "confidence": "medium",
+    "basis": "臂肌"
+  }
+]

@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:752",
+    "effectiveContentHash": "ffe34357bcdf6c1233787236cab697fb4a17a0e0d33d9ca2f493e83b1db4cbe7",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区别喉与咽的功能、上下相续和前后位置，确认发音器官而非共用通道。",
+    "basis": "第六版喉位置及功能，E。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:775",
+    "effectiveContentHash": "c6d6be5467cc533b9d189f8c69475b0d4fb88437dc0c7bc00b0496d96ef1f8c4",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "比较两空间的边界、分隔与内容，说明肺不在潜在的胸膜腔内。",
+    "basis": "第六版胸膜条目；答案明确、未列各点权重。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "评分要点可从现存参考拆分；无须应用于新病例或跨机制。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:915",
+    "effectiveContentHash": "49f1459a6b76d2bcc0f2867966f4d16fde4e1b08052517b6f6a049f4be1b12da",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "教材直接并列左主支气管较细、较长、走向较水平三项，认出即可。",
+    "basis": "主支气管走向比较，BCE。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      1
+    ],
+    "adjudicated": true,
+    "review": "盲审分歧；比较对象不要求另外推导，原文一条固定事实表。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:922",
+    "effectiveContentHash": "9ae1e233482f1c700ed4b4610359ce50050dfb40179daf854633b0650892936f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "依据前缘缺口及其下方突起区别心切迹和左肺小舌，二空不能互换。",
+    "basis": "肺的外形条目。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:927",
+    "effectiveContentHash": "ee4e165a729a50eefbfba18117d65d72f91b85aa556a6f32488ab080afae639f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用两处壁胸膜返折的边界与最低部位界定该潜在间隙。",
+    "basis": "胸膜隐窝原文同样列半环形。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:753",
+    "effectiveContentHash": "dfe1ae871742cf1f0e1d2e85079dc748c89b471bab0ae116fdf38437b649eddf",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨别喉上下两襞、裂和分腔，唯 B 将上方一对误作声襞。",
+    "basis": "第六版喉腔段以上方前庭襞、下方声襞；D/E 按襞或相应裂的水平同义理解。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:920",
+    "effectiveContentHash": "285544a949b5682e005e12e72e3fb92e7f7ac3b65d31bb7e125a4987ba6fb344",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较左右肺裂、叶数、右较短、左前缘心切迹和小舌，选全错误 ABD。",
+    "basis": "肺外形及分叶第六版，注意题问错误。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:926",
+    "effectiveContentHash": "5871af3725858b038ea520786e1a8330d234fbc0d40f9d9290afd1bb4c39585d",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "回忆壁胸膜按衬覆部位分出的四部分。",
+    "basis": "壁胸膜四分，题面未指定填空次序，程序未测。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "教材固定四项；顺序可交换，B114 此类按参考答案自评。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:928",
+    "effectiveContentHash": "053700e624bc4a7388b9bd66a077323d3195b12de20642da24c7b604e2881933",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用胸膜顶与肺尖、邻近胸膜、胸廓上口及锁骨之间的空间关系定义。",
+    "basis": "第六版壁胸膜相关段。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:754",
+    "effectiveContentHash": "374cdeca6e3f60c743f5617a64f484bef07bcc24287017e87808ffc8e1e070ae",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较气管与食管位置、C 形支架和正确分叉平面，选颈部和胸部。",
+    "basis": "气管形态与分部，E；题面环形非后方开口 C 形。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:925",
+    "effectiveContentHash": "a47f5c338c687e4b3c4b63052f0cd2668de3fbc65219d37d5a08aacd9bd4e9f4",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分纵隔下界/侧界及全纵隔上下和下纵隔前中后三分两个层级。",
+    "basis": "第六版纵隔条目，错误项 BCDE。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:755",
+    "effectiveContentHash": "8af866424ece49b6ed01403d29d136835d5e2c4b70e74d5fab6a3723cc45dc19",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆气管杈位于胸骨角平面，其他选项均非该地标。",
+    "basis": "本版气管段 C；呼吸系统总述喉仍属上呼吸道，不以气管杈为界。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:59",
+    "effectiveContentHash": "8d926d7ba9caef7c7977db0d2472f3ad6bf479bba2ff4393986f336b806caf11",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨别喉上内外支和喉返的感觉/运动分工，并认出双侧损伤的已知后果。",
+    "basis": "喉神经支配，完整 ABCD；无新的损伤定位问题。",
+    "officialBefore": 5,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:765",
+    "effectiveContentHash": "5cb28d7d48b66b602c26ddd46be8159e1ce2a8951c793d60e9933cb33cc18b94",
+    "level": 2,
+    "confidence": "high",
+    "reason": "逐项比较膈面、肺表面、分叶及下缘和左小舌的位置，选脏胸膜覆盖。",
+    "basis": "肺外形和脏胸膜，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:63",
+    "effectiveContentHash": "1ef3f3612b0d58ffa65f3b7f335a6af0300922ad2063486f08bdd86da66ead00",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接选出右肺斜裂和水平裂，其余不属肺。",
+    "basis": "肺的分叶条目，AD。",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:770",
+    "effectiveContentHash": "6ce359dc07f6f1a361f4b104de83f667e0ecb1d8e7913bea390def3a6b1a5ecc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对比壁、脏胸膜的覆盖和左右不相通，判断只在同侧移行围成腔。",
+    "basis": "胸膜条目，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:280",
+    "effectiveContentHash": "c646d5abebcffd87d8cf6d0601fa9d8a0c6a3de8c5915b0cf8702625b416429d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按覆盖部位选全壁胸膜不同分区并排除肺胸膜。",
+    "basis": "胸膜分部，BCDE。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:771",
+    "effectiveContentHash": "9d2af258452b606b83cf405bb31789f312d9778186f45596c66ed78b4db724f6",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用肋膈隐窝的返折、形状、位置和本版充气时仍存在区分错误。",
+    "basis": "第六版胸膜隐窝原文明列深吸气也不会伸入；D 尤其不应说隐窝消失。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:281",
+    "effectiveContentHash": "3945ee573adf68ba6b8af60325578c60ca171f9df8932b7f7e9c32949f0b37d6",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分位于侧壁的前庭襞、声襞和喉室，与两侧结构之间的裂。",
+    "basis": "第六版喉腔段，CDE。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:772",
+    "effectiveContentHash": "78e36f5aa83b23e337653e704b43a4471a5e3fb39727b9f45724a4044fb1b973",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按精确纵隔胸膜边界、心包分界与略左偏辨别错误，E 为直接已知变形关系。",
+    "basis": "本版纵隔位置描述 E；“两肺间所有结构”范围过宽。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:278",
+    "effectiveContentHash": "bfc5d27d3d557afccead4f685360a101b887a2dd4cab8b151029a4c6b3fa49d4",
+    "level": 2,
+    "reason": "从肉膜平滑肌可舒缩辨识皮褶与温度调节的功能联系。",
+    "confidence": "high",
+    "basis": "解剖6版第107页阴囊；B唯一，非推断新温度情境。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:582",
+    "effectiveContentHash": "a64ab1da7c7ebd7fa84d9934ce4d74ae3f91977ba18f136f7598d8c07186eb58",
+    "level": 2,
+    "reason": "按精子和三种附属腺分泌物区分精液来源，排除膀胱。",
+    "confidence": "high",
+    "basis": "解剖6版男性生殖器总述及第106–107页附属腺；ABCD。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:944",
+    "effectiveContentHash": "bb4a3b6c0cf4d9fc00ac06faae8668a220d605c1d6c4201db030832f61a934e2",
+    "level": 1,
+    "reason": "沿教材已有顺序回忆输精管四部分，并填最短、最长和教材描述的固定部位。",
+    "confidence": "high",
+    "basis": "解剖6版第106页输精管；多空为固定事实，不提供操作指导。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:279",
+    "effectiveContentHash": "56b117529f27aa696accdff6116c098d99d1ce7fb8255ee0398ccabcc69aa6ed",
+    "level": 1,
+    "reason": "直接认出肛提肌这一盆膈主要承托肌。",
+    "confidence": "high",
+    "basis": "解剖6版第116页盆膈和肛提肌，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:787",
+    "effectiveContentHash": "61d7fc5a1de5a36f3582e8cd2dc0bdb94a4b2c352811e77f2fe85d1d5480cd32",
+    "level": 2,
+    "reason": "核对前列腺位置、包绕关系及形态，并区分实质性与囊性、底体尖与错误分部。",
+    "confidence": "high",
+    "basis": "解剖6版第106页前列腺，BCD。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:945",
+    "effectiveContentHash": "99cc50d492b3b54295ea6677ec804034d3874c67c7e8969c74ebc1f4073f293d",
+    "level": 2,
+    "reason": "按尿流方向辨识三部，并在同一分部框架上转换前、后尿道的临床分组。",
+    "confidence": "high",
+    "basis": "解剖6版第109页男性尿道；膜部最短、书内括约肌命名。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:282",
+    "effectiveContentHash": "2fdc5bbe40236603ef0f0b8ce6989ba8638610e7678b6f900ca36265de656b76",
+    "level": 1,
+    "reason": "由会阴共同肌附着点直接认出会阴中心腱，分娩是情境背景。",
+    "confidence": "high",
+    "basis": "解剖6版第116页会阴中心腱，A。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:788",
+    "effectiveContentHash": "4f18be1a4bb1df2603222525c824753a0d579448161d26c9ff9ecc4c20b5cad6",
+    "level": 2,
+    "reason": "核对附属腺而非生殖腺、位置和排泄管开口，结合分泌功能选ACDE。",
+    "confidence": "high",
+    "basis": "解剖6版第107页尿道球腺，完整四选。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:946",
+    "effectiveContentHash": "c7809ef475e981f8d1f616e8256aa1577c05256d69290e9f07238fe12ef0df0b",
+    "level": 1,
+    "reason": "直接复述阴茎弛软状态下两弯的顺序和恒定弯。",
+    "confidence": "high",
+    "basis": "解剖6版第109页男性尿道，题面已给体位状态。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:286",
+    "effectiveContentHash": "326a85f27b5dfc480781cf5b3d44841447bceeb67ab0c99fd5660cb1c4d67f0d",
+    "level": 1,
+    "reason": "白膜后缘增厚并突入的固定结构名为睾丸纵隔。",
+    "confidence": "high",
+    "basis": "解剖6版第105页附近睾丸段，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:849",
+    "effectiveContentHash": "2a449d8691433168e9d7563f00b59fbc67feb5069f72c696f54b04ba3f27a2dd",
+    "level": 2,
+    "reason": "区分女性输送管道、性腺和泌尿道，选阴道、子宫、输卵管。",
+    "confidence": "high",
+    "basis": "解剖6版女性内生殖器总述，ABC。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:287",
+    "effectiveContentHash": "7b4d4d557732ae194ca67281d14c319ad4d8b986683be2233b8032f3bafca45e",
+    "level": 1,
+    "reason": "直接回忆精直小管在纵隔内吻合为睾丸网这一特定事实。",
+    "confidence": "high",
+    "basis": "解剖6版睾丸及其小管段，C。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:850",
+    "effectiveContentHash": "2b127fb91ba6c1288d2e4a6464f1f9a5bfd624b374ffff8a523350b63dbf09e6",
+    "level": 1,
+    "reason": "列举生殖细胞、繁殖和性激素三个固定功能，排除非生殖系统功能。",
+    "confidence": "high",
+    "basis": "解剖6版生殖系统总述，ABC；无细分类辨析。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:288",
+    "effectiveContentHash": "bc5c6ae78473721ede601fa2369480ca72a4544e8895742101b9103ef240ccb7",
+    "level": 1,
+    "reason": "直接认出处女膜为阴道口边缘的黏膜皱襞。",
+    "confidence": "high",
+    "basis": "解剖6版女性外生殖器段，A；内容仅定位。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:851",
+    "effectiveContentHash": "9ad7fe9b141c3d59bf746031a4ff272418bdf39c7c5b2bd42c4e17d8fecb64a3",
+    "level": 2,
+    "reason": "沿小管、网和纵隔辨认睾丸内结构，排除附睾管。",
+    "confidence": "high",
+    "basis": "解剖6版睾丸及附睾段；ABDE。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:289",
+    "effectiveContentHash": "99ac4f9d81ae862530d78d82437f44e454f150e974a9953d8e4f2844f05d1e24",
+    "level": 1,
+    "reason": "直接回忆经产妇宫口典型横裂形态。",
+    "confidence": "high",
+    "basis": "解剖6版第111页子宫腔和子宫口，B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:852",
+    "effectiveContentHash": "cf7732af36101409f34f3ec6288227c3a164d61829f3e5374f0a4661b5c1fbf0",
+    "level": 2,
+    "reason": "核对输精管起始、各部和壶腹，区别最长的盆部与腹股沟管部。",
+    "confidence": "high",
+    "basis": "解剖6版第106页输精管段；ABCE；教材所述位置非临床操作。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:290",
+    "effectiveContentHash": "7f11d092ecc53d079a6ce4525bef21790772ee12e07db266f441b2ece2daa9d8",
+    "level": 3,
+    "reason": "把造影剂经管进入盆腔作为已观察线索，推出腹腔口通畅，不能推出排卵。",
+    "confidence": "high",
+    "basis": "解剖6版第84页腹膜腔通连与第110页输卵管；一步把影像描述应用到通路。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3,
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:853",
+    "effectiveContentHash": "dee307ea6ac6613888165d0e1be1c6faadb19f7a5448fc19732ff195cda2a6f0",
+    "level": 2,
+    "reason": "逐项辨别阴囊层次、腔内容以及阴茎分部、尿道口和海绵体组成。",
+    "confidence": "high",
+    "basis": "解剖6版第107–108页，ABDE，C错误为把根换成颈。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:345",
+    "effectiveContentHash": "bdde831ba2e2e77ef44b130d406ee99c5e9d5069b10239e7f5bf9631f15eb4b8",
+    "level": 3,
+    "reason": "根据切除同一器官后两项功能同时消失，识别卵巢兼具生殖和内分泌功能。",
+    "confidence": "high",
+    "basis": "解剖6版第110页卵巢；临床外壳提供后果线索，但无独立多步诊断。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      3
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:362",
+    "effectiveContentHash": "c355f200283936759b2a1897214577640473ec182eacb203e38e0aa65e32d7ae",
+    "level": null,
+    "reason": "单选范围未限定，病机章支持D，治则章也将脏腑失调列入基本病机，B有依据。",
+    "confidence": "hold",
+    "basis": "本版第159、183页分类口径对读",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "第159页与第183页原文复核；可加“按第八章第二节的分类”，不在本次动题。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:416",
+    "effectiveContentHash": "98ac88a65b3e7df897ec73d52395e8ab9a34d94e6ad562e9c43d0df4166c74c3",
+    "level": 2,
+    "reason": "区分亡阴可由热邪、阴气耗失或继发于亡阳；D是亡阳段所述劳伤背景，并非亡阴直接主因。",
+    "confidence": "high",
+    "basis": "本版第164–165页阴阳亡失",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:363",
+    "effectiveContentHash": "25feec39d935c35895345aaae761b19365d5be88b2c1df87a5b8cbeaf1ef2083",
+    "level": 1,
+    "reason": "直接再认正邪盛衰决定虚实的教材命题。",
+    "confidence": "high",
+    "basis": "本版第160页邪正盛衰",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:417",
+    "effectiveContentHash": "19cc370197eb22cfd4e3a7da5b11c77983be9c0e70e4aab432ca2f6bf89d061d",
+    "level": 2,
+    "reason": "逐项对应气滞、气逆、气闭的成组表现；不需临床新推理。",
+    "confidence": "high",
+    "basis": "本版第166–167页气机失调",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:364",
+    "effectiveContentHash": "e7804e8c92c7f7996e4c97d2fd3f14d5cfdc54c322e9b64cf390d62196548439",
+    "level": 1,
+    "reason": "以教材固定引文再认真实假虚，不依赖题外症候。",
+    "confidence": "high",
+    "basis": "本版第161页虚实真假",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:418",
+    "effectiveContentHash": "f2d2ed21a56065779ba136e22ea995ff1f53a0bb0afa920c168c28adaf9641d8",
+    "level": 2,
+    "reason": "区分升之太过和升之不及，分别对应气逆、气陷。",
+    "confidence": "high",
+    "basis": "本版第166–167页气逆与气陷",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:365",
+    "effectiveContentHash": "3a563fb4d9181202c7402da29f13c677c96c073b21296e5b7139daf3ec2d68d7",
+    "level": 1,
+    "reason": "直接识别实以邪气亢盛为根本。",
+    "confidence": "high",
+    "basis": "本版第160页虚实病机",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:419",
+    "effectiveContentHash": "04817746d9dc73353711e94d754bcc7b45f56638b98a75a188c5d9df2025b4f0",
+    "level": 1,
+    "reason": "所有入选项都从气脱证固定体征清单直接复认；脉微是脉微欲绝的简化，不作诊断必要条件。",
+    "confidence": "high",
+    "basis": "本版第167页气脱",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:366",
+    "effectiveContentHash": "a5ff892d86b2bbebcd2fc555c6949d806f6bc1fa442cad41a24cb7e7a22d6e6e",
+    "level": 2,
+    "reason": "在所列体征中识别教材明确把二便不通列为实证可见阻滞表现；题不是凭一项诊断。",
+    "confidence": "high",
+    "basis": "本版第160页邪气盛则实",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:420",
+    "effectiveContentHash": "48dda78c4c87b1255fdcd78dc2f174e1d56007570f6445267143a9652041cecd",
+    "level": 2,
+    "reason": "分辨失荣失养一组特征和瘀阻青紫；不是独立凭体征诊断。",
+    "confidence": "high",
+    "basis": "本版第167页血虚及病因章瘀血",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:367",
+    "effectiveContentHash": "dc980797eb0ec313b3ea41619b64cd4f6923ea06111230f74cff1c1128cd2384",
+    "level": 1,
+    "reason": "直接选虚证总定义，不用各具体不足类型代替。",
+    "confidence": "high",
+    "basis": "本版第160页正气夺则虚",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:421",
+    "effectiveContentHash": "5c41f9db8ce04db7ce3de1fc0cf1e1a187505c1f790ba9f1dde22c27bab34579",
+    "level": null,
+    "reason": "题问伤津与脱液的区别；D是严重津液耗伤的危候，不能与明确区别一并判为正确。",
+    "confidence": "hold",
+    "basis": "本版第168页津液不足，并见第167页气随津脱",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "第168页同时列区别及严重危候，当前要求全选五个混淆了范围。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:368",
+    "effectiveContentHash": "9861ed9c67026b77270d97c49e90306e34264d28e989aa4d47ad77097c46ed6f",
+    "level": 1,
+    "reason": "教材固定形成机制几乎逐字呈现，直接识别真实假虚。",
+    "confidence": "high",
+    "basis": "本版第161页虚实真假",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:422",
+    "effectiveContentHash": "9fe0a0fe6eb0746278c9174091866e4c8a30593ac1b525889eab2f7a0e25e0d8",
+    "level": 2,
+    "reason": "按津液输布与排泄的生理分工选肺脾肝三焦，膀胱气化主要归尿液排泄。",
+    "confidence": "high",
+    "basis": "本版精气血津液章津液输布及第168–169页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:369",
+    "effectiveContentHash": "ec326dc28442853b4539af9f4a6d3feb9e3e96f16aa1de5aa4bd324c15d533f0",
+    "level": 1,
+    "reason": "固定定义的数项措辞已直接给出，无需从未命名的病情推断要素，故非L3。",
+    "confidence": "high",
+    "basis": "本版第162页正虚邪恋",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:423",
+    "effectiveContentHash": "00a593ed0a25a1841b5f6c1a26b884df752e9a5d4340381f4726f7e872f52b30",
+    "level": 2,
+    "reason": "把前三项病理变化与后两项排泄受阻表现归入题干并集。",
+    "confidence": "high",
+    "basis": "本版第168–169页及津液排泄",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:370",
+    "effectiveContentHash": "6b6955131c21a8a8172d9ef096b6f1fab8b71433e56fb292274d881665378db7",
+    "level": 1,
+    "reason": "直接识别阳偏胜定义中的功能亢奋、热量过剩。",
+    "confidence": "high",
+    "basis": "本版第162页阴阳偏盛",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:424",
+    "effectiveContentHash": "41f0c706c49534742d843e1ece029359b308fad732c1464d00b0150dbf50866a",
+    "level": 2,
+    "reason": "从内风近邻类别辨析阴虚不能制阳和肝阳过亢；其余不是该型形成依据。",
+    "confidence": "high",
+    "basis": "本版第171页肝阳化风",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:371",
+    "effectiveContentHash": "1902faef019ec8b3d4732939b4285c66ecab662bf00a93b29eea02428caa6aad",
+    "level": 1,
+    "reason": "由教材固定“阴盛则寒”选实寒；题干未另加伤阳条件。",
+    "confidence": "high",
+    "basis": "本版第162–163页阴偏胜",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:425",
+    "effectiveContentHash": "095f319455396c8c2f39014e2afc5062bab4883b7d64d689b70937f57bf83048",
+    "level": 1,
+    "reason": "教材直接列四项并紧接补述血燥生风；未要求再分虚实或应用机制。",
+    "confidence": "high",
+    "basis": "本版第171页风气内动",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:15",
+    "effectiveContentHash": "4967c242c43fe60006633583481a98b458c027385f2e6737a6590c71670b40b6",
+    "level": 1,
+    "reason": "直接复述所不胜、反向克制的固定定义。",
+    "confidence": "high",
+    "basis": "答案覆盖三个评分点；相乘对照为解析辅助。",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:46",
+    "effectiveContentHash": "fec3ad873e755cc348d041445fb53a2d672e25e3daa71f43603eda29911d589e",
+    "level": 1,
+    "reason": "分别列出五行固定特性及常见引申，不需要按新现象归类。",
+    "confidence": "high",
+    "basis": "五条评分点对应曲直、炎上、稼穑、从革、润下。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:65",
+    "effectiveContentHash": "0e70d3724478f9d38166a181349088a8858957c083d35ebecc5a3622b313726c",
+    "level": 1,
+    "reason": "题干已明确以情胜情，直接回忆怒胜思。",
+    "confidence": "medium",
+    "basis": "D；题目明确为教材“以情胜情”框架，无新情境推导。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": true,
+    "review": "独立盲审一致；第33页固定映射，非新患者用药。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:176",
+    "effectiveContentHash": "852c1ad3304fba20b419a437db50beef0916eb9328c745c28e484f63f5973fd4",
+    "level": 1,
+    "reason": "按阴阳属性熟悉清单直接选辛、甘；淡味未给出。",
+    "confidence": "high",
+    "basis": "AC；其余酸苦咸归阴。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:26",
+    "effectiveContentHash": "26938c215c32ff2beceaaff5aae068cb13de1310baf639445a5a20aab3b34648",
+    "level": 1,
+    "reason": "按明确的哲学语境复述气的物质、运动及万物本原定义。",
+    "confidence": "high",
+    "basis": "三个评分点均在参考答案内。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:47",
+    "effectiveContentHash": "2568c15b51ff5b5cbbf14d7b30f78be1f97883dc9e971752e1b35ae73096ae22",
+    "level": 2,
+    "reason": "需区别按自身形象类比与依据既知联系推演，并为各法配合适的已知示例。",
+    "confidence": "high",
+    "basis": "两个评分点均要求方法及例，复述教材实例即可。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:67",
+    "effectiveContentHash": "0d87d090cde822fe864c37ca1b4b85cb4dcc580e851b2863fdfe8b4c6d4842ba",
+    "level": 2,
+    "reason": "根据题面已给的滋阴措施，在阴虚虚热与直接泻热之间识别阳病治阴。",
+    "confidence": "medium",
+    "basis": "A；典型阴虚表现及治法已给，不须再决定治疗方案。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "教材阴阳偏衰与阴阳互制；治法已给，不需自行决定用药。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:177",
+    "effectiveContentHash": "e8e924f6410159d01a2f2becca9ff49cba4601ea264a7c68d82e544a2047603d",
+    "level": 1,
+    "reason": "直接识别外、表、背相对属阳的固定对照。",
+    "confidence": "high",
+    "basis": "ABD；腹和五脏不符合本题对照组。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:27",
+    "effectiveContentHash": "e5f0e3f275fb12c816fd7a6c565966ae285949d3d328b5d40f7ad9694aebd827",
+    "level": 1,
+    "reason": "直接复述哲学语境中气机定义及六个形式。",
+    "confidence": "high",
+    "basis": "升降出入聚散在参考答案和评分均明确，勿与医学义仅举四形式混淆。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:48",
+    "effectiveContentHash": "2807d2ad56eac5d46732a9b8842d4e10eab45dd7e75849168fee0706573eff76",
+    "level": 2,
+    "reason": "需同时辨明生/克的固定次序和以我为参照时关系的方向。",
+    "confidence": "high",
+    "basis": "完整答案对应四评分，母子、所胜和所不胜边界一致。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:68",
+    "effectiveContentHash": "67ad83bcdc920ec37b35c9f5f66ee0508fab2533defcdc44b4652524583e442a",
+    "level": 2,
+    "reason": "辨别仅说明反克方向的水侮土与同时说清土虚的完整术语。",
+    "confidence": "medium",
+    "basis": "本版第31页；C；题干的完整术语条件可明确排除B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      3
+    ],
+    "adjudicated": true,
+    "review": "第31页本就是这个例子；题面已给脾虚、水失制与水肿，不能把原文再认计为新场景推理。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:178",
+    "effectiveContentHash": "09577b650d13b9518b667a15f366466f5cb1c43752c53b9808e828db73c13ba6",
+    "level": 2,
+    "reason": "区分由寒热极点到相反性质的转化，与阴阳一方亏损累及另一方。",
+    "confidence": "medium",
+    "basis": "ABE；热甚、寒极、重阳在教材语境表达到极点，不把互损算作质的转化。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "选项E的“重阳必阴”与解析举的反向例子均可归相互转化，现键明确。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:28",
+    "effectiveContentHash": "cbcad075b0fb3bbecd9aeb69b9ff0dd3fa02bd4584f65ce2ecbda65350d18af1",
+    "level": 1,
+    "reason": "直接复述气的运动所产生各种变化的固定概念。",
+    "confidence": "high",
+    "basis": "评分只要求气化定义；形化附加说明不作为必答。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:49",
+    "effectiveContentHash": "018663a8c7c27d2de681598289cd95966028e11f7ee855f9a9e48c51e084bdb0",
+    "level": 2,
+    "reason": "辨析相乘与相侮的顺逆方向、共有成因及可同时发生的关系。",
+    "confidence": "high",
+    "basis": "四个评分点在模型中均有，题内无新现象要求。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:69",
+    "effectiveContentHash": "d4a27ea749923dd41e824294a48594803340569a26fb653af1ecc116066f3b26",
+    "level": 2,
+    "reason": "区分同类中可逐层分阴阳的相对性与阴阳互藏。",
+    "confidence": "medium",
+    "basis": "D；备选实际考“特性”，互藏不是该题所列特性标签。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "核心是一项相对层次特征，不把经典短语当难度的替代。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:179",
+    "effectiveContentHash": "7f5eaf9632cb5ac2799e99815488b5f88aa226ceade7985814b8ae090ea381be",
+    "level": null,
+    "reason": "题中“可以导致”未限定相克异常，但参考只准木乘土和木侮金两项。",
+    "confidence": "hold",
+    "basis": "BD 是已学木旺乘土、木反侮金。建议将题干限定“相克关系异常中的传变”，或改干扰项。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "原版第29页区分正常克土和乘土、受金克与反侮；题干宽于参考，普通生克与传变也未明确排除。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:29",
+    "effectiveContentHash": "36335c97698a07e98c3f219ae156a5f1bc946bffd55ecd0b48b0d29ae1f57bc9",
+    "level": 1,
+    "reason": "直接复述阴中有阳、阳中有阴的固定定义。",
+    "confidence": "high",
+    "basis": "参考和评分均一致；内在依据是附加解释。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:50",
+    "effectiveContentHash": "06688fc8e11b88cfd9237aef1f970f7e2603ab1ef8c0dd25b9267468cc2b33a3",
+    "level": 2,
+    "reason": "辨清病由母到子或由子及母，并各用已学例说明方向。",
+    "confidence": "high",
+    "basis": "参考例肾病及肝、心病及肝满足要求；无须处理陌生病情。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:165",
+    "effectiveContentHash": "a68a53a37617831281412c3ee32be62916e269de6c8b127c495c0ae6b0a8b3e7",
+    "level": 1,
+    "reason": "直接回忆心在五脏阴阳配属中的固定名称。",
+    "confidence": "high",
+    "basis": "A；题解说明与肺对照，作答不要求重建二层推论。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:498",
+    "effectiveContentHash": "f901b969e392a69ec3d4633623c48fec50e295fe12414e8a2b51812291905387",
+    "level": 1,
+    "reason": "按本版固定归类选择所给选项中的甘、辛。",
+    "confidence": "high",
+    "basis": "CD；未列淡，不纳入作答。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:446",
+    "effectiveContentHash": "c39d5be4268d23a82a4c64dca90c65def611219bee53e84d2d129e1aabe82977",
+    "level": 1,
+    "reason": "直接再认阴阳偏衰总治则“补其不足”，不是某一侧的具体治法。",
+    "confidence": "high",
+    "basis": "阴阳学说及治则调整阴阳。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:505",
+    "effectiveContentHash": "bdd71416ea5b0d728f740dec8000b67baa0db8bf2e11dc855b7c00b972d3d95e",
+    "level": 2,
+    "reason": "按扶持正气的范围，一并辨认补阴阳气血精均归扶正。",
+    "confidence": "high",
+    "basis": "扶正祛邪治则，辅以气血精津液相关段落。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:447",
+    "effectiveContentHash": "a1cefa43d178d5a76add994b89b7ea31582dbff0744dbe9a603d0232b26832c8",
+    "level": 1,
+    "reason": "再认教材对“壮水之主，以制阳光”的固定解释：补阴以制相对阳亢。",
+    "confidence": "medium",
+    "basis": "阴阳互制之调补阴阳，“壮水之主，以制阳光”。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      2
+    ],
+    "adjudicated": true,
+    "review": "盲审分歧；原文固定对应可直接得分，不必另行辨证或推导。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:548",
+    "effectiveContentHash": "2df911d63efd93153c56dc7a10013336901bb63a9a3a24f1e128d629621dbb08",
+    "level": 2,
+    "reason": "按题设“表象与本质一致”区分四个正治例与明确不一致的真寒假热。",
+    "confidence": "medium",
+    "basis": "正治与反治；对给定的教学习例分类，不作实际证候判断。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "边界已给，本题只考治则分类，不形成实际医疗建议。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:448",
+    "effectiveContentHash": "d6189bd2fbddcf729ce6933eae92ee7a0c9ee79aecd9889f0ebed36593c34de6",
+    "level": 2,
+    "reason": "区分主补阴而佐阳与主补阳而佐阴，选择阳中求阴。",
+    "confidence": "high",
+    "basis": "阴阳互济之调补阴阳直接列举两法与引语。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:449",
+    "effectiveContentHash": "7bbc0a983d09d43f2ec89fc7cbf44a028e518ea09bac532aec5f8fc8b13ebb5a",
+    "level": 1,
+    "reason": "亡阴与救阴固脱作直接配对，非诊断或用药方案。",
+    "confidence": "high",
+    "basis": "调整阴阳之回阳救阴段。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:450",
+    "effectiveContentHash": "f4bfa4b3e67a7ff2e5a5c42b3c828f75b6b73f68d3ff49df33a335c37cea2cb2",
+    "level": 2,
+    "reason": "按扶正与祛邪何者为主区分虚实夹杂证，选C。",
+    "confidence": "high",
+    "basis": "扶正兼祛邪段直接列其条件。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:451",
+    "effectiveContentHash": "81de5a27f263b4b1851a5043315c26c03a9ce6bd88c89fbc7cb39935fe6055e0",
+    "level": 2,
+    "reason": "按情境来自个体还是居住环境区分因人和因地。",
+    "confidence": "medium",
+    "basis": "三因制宜；老幼与年龄干扰项同义，但仍只有B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "年龄和老幼同义使选项冗余，但在否定单选中居处环境仍是唯一答案。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:452",
+    "effectiveContentHash": "b6123a94f7553ce423e75bf118b836f0ca5abdd01d2d554c14e3bcb1c1b86156",
+    "level": 2,
+    "reason": "识别四种相生治法，区分唯一运用相克的佐金平木。",
+    "confidence": "high",
+    "basis": "五行生克确定治法两组。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:453",
+    "effectiveContentHash": "f4c853bee969f0d53609d6463e1ee8b3c4f5d092c52bff181e6efa35a9cb1a06",
+    "level": 2,
+    "reason": "须分清水不足所致心火旺与本脏相火妄动两种近似组合。",
+    "confidence": "high",
+    "basis": "泻南补北条并明确提示勿与相火偏旺等混同。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:488",
+    "effectiveContentHash": "76762d4c1b602ae8da235dfb7944bd8d578f448bacf09522b49e4c15a228549f",
+    "level": 2,
+    "reason": "由所求为阴辨明阴虚，因而是虚热而不是虚寒、实热。",
+    "confidence": "high",
+    "basis": "阴阳互济之调补阴阳及阴虚虚热段。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:489",
+    "effectiveContentHash": "36825fb922a0048e601386faeb7ed8b2af2b52388969b55812c0f08c6988a407",
+    "level": 1,
+    "reason": "题干几乎直接给出正治的教材定义。",
+    "confidence": "high",
+    "basis": "正治条；反治针对表面假象用法方向，仍针对本质。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:535",
+    "effectiveContentHash": "542a21ecb9ac083ca3af107127ad02c11ef07463ff1863f66ac3bb2dbf735df6",
+    "level": 1,
+    "reason": "直接用教材“缓则治本”的适用条件回忆治本。",
+    "confidence": "high",
+    "basis": "治病求本、治标与治本。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:536",
+    "effectiveContentHash": "dd0e1560be7475bbd77a6c9ad996c8864f4a6169aea1245478af472b573c0a10",
+    "level": 2,
+    "reason": "根据虚性闭塞与表象假实，区分塞因塞用和其他各类反治。",
+    "confidence": "high",
+    "basis": "正治与反治之塞因塞用。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:481",
+    "effectiveContentHash": "7b0c66b6c189c5e231d3de513eadc467793ae98a2c1efd726e53e165ee6fa3fd",
+    "level": 2,
+    "reason": "先锁上肢外侧属手阳经，再按前中后分布区分阳明、少阳与太阳。",
+    "confidence": "high",
+    "basis": "十二经脉体表分布规律。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:482",
+    "effectiveContentHash": "f4b5042c22529da93dfc7d2a3c459d83ffb05e1d7763dd51d8c81b117e956d5a",
+    "level": 1,
+    "reason": "直接回忆十二经流注的一组相邻经脉，确定下一站。",
+    "confidence": "high",
+    "basis": "第98页交接及第100页流注图。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:490",
+    "effectiveContentHash": "2858361d987b7c46ceebcba5728604b4351db0a8f2702280b40453951b44ecef",
+    "level": 2,
+    "reason": "在只按主痛部位的限定下辨别教材的后头属足太阳，舌脉不用于此问。",
+    "confidence": "medium",
+    "basis": "分经诊断及足太阳膀胱经循行。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "与教材分经头痛例同构，不是需要综合临床信息的新病例。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:529",
+    "effectiveContentHash": "ee752062e60afd017bb1a1239572528893277bfdca62487b40a2ad2013562e81",
+    "level": 1,
+    "reason": "识别肾经起始原文：起于足小趾下并斜走足心。",
+    "confidence": "high",
+    "basis": "足少阴肾经循行。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:530",
+    "effectiveContentHash": "0210e6983324ab3aef6a8cc53ce7fcc171c661479e87d0cd7369c29b74344d6d",
+    "level": 1,
+    "reason": "“离入出合”是教材直接关联十二经别的专名提示。",
+    "confidence": "high",
+    "basis": "十二经别循行分布。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:322",
+    "effectiveContentHash": "33831539e0d7537ada76d16942e3f8656294ffba4a7d6d3ada33901bac325974",
+    "level": 1,
+    "reason": "题干几乎复用教材关于痰浊随气上逆的直接句式。",
+    "confidence": "high",
+    "basis": "病因痰饮“易于蒙蔽心神”。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  }
+]

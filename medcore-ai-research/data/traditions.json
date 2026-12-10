@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "note": "多体系语料的现状与阻塞记录。只有确认公版且质量可用的才进 corpus。",
+  "traditions": {
+    "tcm": {
+      "name_zh": "中医",
+      "status": "active",
+      "works": [
+        "黄帝内经·素问",
+        "黄帝内经·灵枢",
+        "伤寒论",
+        "金匮要略",
+        "神农本草经",
+        "温病条辨",
+        "针灸甲乙经",
+        "脉经"
+      ],
+      "source": "维基文库（公有领域）",
+      "notes": "靈樞为影印无标点，已自动句读并标记 auto-punctuated"
+    },
+    "buddhist": {
+      "name_zh": "佛教医学",
+      "status": "active",
+      "works": [
+        "佛說佛醫經"
+      ],
+      "source": "维基文库（大正藏，公有领域）",
+      "notes": "篇幅小，需补《佛說醫喻經》《療痔病經》等"
+    },
+    "ayurveda": {
+      "name_zh": "印度传统医学",
+      "status": "active",
+      "works": [
+        "Carakasaṃhitā",
+        "Aṣṭāṅgahṛdaya（Sūtrasthāna）",
+        "Āyurvedamahodadhi（annapānavidhi）"
+      ],
+      "source": "GRETIL（Göttingen 梵文电子文库），TEI XML",
+      "license": "CC BY-NC-SA 4.0",
+      "tier": "noncommercial",
+      "notes": "GRETIL TEI 转写（IAST）；NC-SA 许可，商用须剥离或授权",
+      "count": 1630
+    },
+    "tibetan": {
+      "name_zh": "藏医",
+      "status": "blocked",
+      "works": [],
+      "attempted": [
+        {
+          "source": "zh.wikisource",
+          "what": "《四部医典》",
+          "blocker": "无收录"
+        },
+        {
+          "source": "bo.wikisource",
+          "what": "藏文原典",
+          "blocker": "接口不可达"
+        },
+        {
+          "source": "library.bdrc.io",
+          "what": "BDRC 藏文文库",
+          "blocker": "可达但需 API 授权与文本许可确认"
+        },
+        {
+          "source": "bo.wikisource.org",
+          "what": "藏文维基文库",
+          "blocker": "重定向到 multilingual wikisource，无独立藏文子站"
+        },
+        {
+          "source": "api.bdrc.io",
+          "what": "BDRC 检索 API",
+          "blocker": "连接失败/无 JSON 接口"
+        },
+        {
+          "source": "library.bdrc.io",
+          "what": "BDRC 检索页",
+          "blocker": "返回 JS 壳，无结构化数据接口"
+        },
+        {
+          "source": "purl.bdrc.io/OAI",
+          "what": "BDRC OAI-PMH 接口",
+          "blocker": "HTTP 404，接口路径不可用"
+        },
+        {
+          "source": "archive.org bdrc-W30137",
+          "what": "Rgyud bzi（四部医典）18世纪刻本翻印，**标注 Public Domain**",
+          "blocker": "OCR 质量不可用：藏文识别乱码（示例：『ཤྱིལཝབོ་ཞེསྱ་ཡཐ་ཐྲའཤས་མོ།』），严格过滤后 744 行仍无法成词，入库会污染语料，故未收录并已删除"
+        }
+      ],
+      "next": [
+        "向 BDRC 申请 e-text（人工校对过的藏文电子版）或购买授权",
+        "寻找藏文大藏经的 TEI/Unicode 校对本（如 Tibetan Buddhist Resource Center 的输入项目）",
+        "与藏医学院合作，用小规模人工转录启动（哪怕只 5 部根本续）"
+      ]
+    },
+    "modern": {
+      "name_zh": "现代医学",
+      "status": "active",
+      "works": [
+        "PMC CC BY 4.0 论文 27 篇（针灸/中药/阿育吠陀/机制研究）"
+      ],
+      "source": "NCBI PMC E-utilities（仅收 CC BY）",
+      "notes": "pipeline/fetch_pmc.py 只接受 CC BY，拒绝 BY-NC/ND；证据等级标 clinical",
+      "count": 75
+    }
+  }
+}

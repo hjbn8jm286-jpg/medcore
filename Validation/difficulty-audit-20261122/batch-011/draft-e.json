@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:401",
+    "effectiveContentHash": "983900c609e2e59fa2fe7f795a24a9528ddaff68f3ca570d2a81b0f19c20b124",
+    "level": 1,
+    "reason": "直接匹配上丘视觉反射、下丘听觉反射。",
+    "confidence": "high",
+    "basis": "第六版中脑顶盖。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:432",
+    "effectiveContentHash": "a34a7b6089c1a4ce97471dee432d9de583710a7188371d26b525c46687c77d42",
+    "level": 2,
+    "reason": "区分椎前交感神经节和器官旁/壁内副交感神经节，排除椎旁及感觉神经节。",
+    "confidence": "high",
+    "basis": "第六版内脏运动神经。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:457",
+    "effectiveContentHash": "bea80bff14e7fd3219f953ac7fd8b8de6b6c6e80fcd21d0d1e0a3822a17d6628",
+    "level": 2,
+    "reason": "辨别侧脑室的中央部和三个角，与经室间孔相通而不属于它的第三脑室。",
+    "confidence": "high",
+    "basis": "第六版脑室和脑脊液。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:466",
+    "effectiveContentHash": "a09ea0641d563ce93619c77e5b01f4782b006b5582042985ed90a7cbb94f7018",
+    "level": 2,
+    "reason": "按功能把说话、书写、听觉性、视觉性语言中枢与相应脑回配齐。",
+    "confidence": "high",
+    "basis": "第六版大脑皮质语言中枢。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:482",
+    "effectiveContentHash": "f0af58519e6d8e7f179170fce53de7c9adcbcb4e504d7e379e463fc61247f590",
+    "level": 2,
+    "reason": "必须辨别节后纤维三类走向，发现经灰交通支只覆盖一类。",
+    "confidence": "high",
+    "basis": "第六版交感神经节后纤维去向。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:643",
+    "effectiveContentHash": "8bd75d7615d83d122b6f5aebb4948af91df23ed80bfeeefafbcdb6c621f4a615",
+    "level": 1,
+    "reason": "直接复述灰质的中枢位置及胞体、树突构成。",
+    "confidence": "high",
+    "basis": "第六版神经系统常用术语。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:676",
+    "effectiveContentHash": "c7af58872c6fd78f8512f056329cf2d57b183563eff1429d05bccbc16992fad1",
+    "level": null,
+    "reason": "题干明确要求解释两种损伤表现为何不同，但现存评分答案只比较表现，缺失上位抑制解除和下位直接支配中断两个必要机制。",
+    "confidence": "hold",
+    "basis": "第六版锥体系损伤段给出两机制，现有参考答案/解析没有覆盖；须先补齐评分边界。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:402",
+    "effectiveContentHash": "75dddd9ddd847f58561e7bf203b08e936c8cd65bc2a5da930cb4a7d9509c854e",
+    "level": 1,
+    "reason": "识别小脑齿状核所属小脑而非下丘脑。",
+    "confidence": "high",
+    "basis": "第六版间脑下丘脑及小脑核。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:434",
+    "effectiveContentHash": "55d6881062e96b0b9369d29da77e87b9267fc0e928b6758b89f02d37af1e74c5",
+    "level": 2,
+    "reason": "把绕外科颈/三角肌及坐骨分支/小腿后群的经典整组特征分别配到腋、胫神经。",
+    "confidence": "high",
+    "basis": "第六版腋神经损伤及胫神经；按教材表述，非临床排他征。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:458",
+    "effectiveContentHash": "9c6353cc616653e92907de220e78e0bd5f35ec9291b0cb207aa1b718759a62bd",
+    "level": 2,
+    "reason": "按属骶丛还是腰丛辨别五个神经，选BCD。",
+    "confidence": "high",
+    "basis": "第六版腰丛和骶丛。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:618",
+    "effectiveContentHash": "539a0de01cdcc8cd81fb04c5ad645615fff42bfe32424450b2eebd1def2a4263",
+    "level": 4,
+    "reason": "先由垂体与视交叉毗邻判断受压部位，再用鼻侧视网膜交叉及颞侧视野投射关系解释双颞偏盲；独立关系均是完整回答所需。",
+    "confidence": "medium",
+    "basis": "第六版垂体图7-5及视觉传导通路图9-73，限定累及中央交叉纤维。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:648",
+    "effectiveContentHash": "a246de40153640056845d65981c012575dc56c938de44cf1fe2e71e70efb29bc",
+    "level": 2,
+    "reason": "比较颅内正常状态与椎管硬膜外隙的实际存在性。",
+    "confidence": "high",
+    "basis": "第六版硬脑膜和硬脊膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:644",
+    "effectiveContentHash": "6b4effda80495cd0cc0e3daa23077d0422793c65d832f93845e7fa4afc27be5f",
+    "level": 1,
+    "reason": "直接复述中枢内相似胞体聚集团或柱的定义。",
+    "confidence": "high",
+    "basis": "第六版神经系统常用术语。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:680",
+    "effectiveContentHash": "dcc789bda6e5ffc467300843dd02014d5a6df5e716649feb5350118efe7785e0",
+    "level": 3,
+    "reason": "完整回答须列节段偏差，并将成人脊髓终止位置应用到腰穿位置安全性的解剖解释。",
+    "confidence": "medium",
+    "basis": "第181–182页脊髓节段与椎骨的对应；腰穿一般第3腰椎以下。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:403",
+    "effectiveContentHash": "b5ff703870322dbe9f37ccc298bb3c06e071226262dab9a8c5829c9a8d084eef",
+    "level": 1,
+    "reason": "回忆节细胞轴突集合于视神经盘，经过视神经管。",
+    "confidence": "high",
+    "basis": "第六版视觉传导通路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:440",
+    "effectiveContentHash": "4c868baa8e4ea871679add35430098dde6fd78b64921ddf2241538280096ae1b",
+    "level": 2,
+    "reason": "比较两个硬脑膜隔的位置边界，结合幕切迹特征匹配A/B。",
+    "confidence": "high",
+    "basis": "第六版硬脑膜大脑镰和小脑幕。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:459",
+    "effectiveContentHash": "b89a4d84a70afc9e2c3f0912ecb262a1ccf7383503b85933ed4ea3204ed3356d",
+    "level": 2,
+    "reason": "按颈丛皮支组别筛出四条，排除臂丛尺神经。",
+    "confidence": "high",
+    "basis": "第六版颈丛皮支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:651",
+    "effectiveContentHash": "ccb3b5b87ae3aa85e6d522a50946ff01c3bc54b84e2cdd513b3ec30de086a038",
+    "level": 2,
+    "reason": "按脑室先后串联各孔道，并区分第四脑室三个出口通蛛网膜下隙。",
+    "confidence": "high",
+    "basis": "第六版脑室和脑脊液。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:678",
+    "effectiveContentHash": "8de0926fb34901b1b88092e48590ea5f5d33014aa80586eb6924abe01ac768c0",
+    "level": 1,
+    "reason": "直接认定胸神经前支保留节段性。",
+    "confidence": "high",
+    "basis": "第六版胸神经前支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:649",
+    "effectiveContentHash": "652187bc5f64fb31a06628958e9769d738d5df67e4b438f4143e3ba57c2da8b9",
+    "level": 1,
+    "reason": "复述高级中枢与感受器或效应器之间神经元链的定义。",
+    "confidence": "high",
+    "basis": "第六版神经系统概述、感觉与运动传导通路。"
+  }
+]

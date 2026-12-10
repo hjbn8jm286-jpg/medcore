@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:446",
+    "effectiveContentHash": "c39d5be4268d23a82a4c64dca90c65def611219bee53e84d2d129e1aabe82977",
+    "level": 1,
+    "reason": "直接再认阴阳偏衰总治则“补其不足”，不是某一侧的具体治法。",
+    "confidence": "high",
+    "basis": "阴阳学说及治则调整阴阳。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:505",
+    "effectiveContentHash": "bdd71416ea5b0d728f740dec8000b67baa0db8bf2e11dc855b7c00b972d3d95e",
+    "level": 2,
+    "reason": "按扶持正气的范围，一并辨认补阴阳气血精均归扶正。",
+    "confidence": "high",
+    "basis": "扶正祛邪治则，辅以气血精津液相关段落。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:447",
+    "effectiveContentHash": "a1cefa43d178d5a76add994b89b7ea31582dbff0744dbe9a603d0232b26832c8",
+    "level": 1,
+    "reason": "识别教材直接解释的经典语句：滋阴制相对阳亢。",
+    "confidence": "high",
+    "basis": "阴阳互制之调补阴阳，“壮水之主，以制阳光”。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:548",
+    "effectiveContentHash": "2df911d63efd93153c56dc7a10013336901bb63a9a3a24f1e128d629621dbb08",
+    "level": 2,
+    "reason": "在给定本质和表象一致的前提下区分正治与反治；排除真假相反的A，其余组成BCDE。",
+    "confidence": "medium",
+    "basis": "正治与反治；对给定的教学习例分类，不作实际证候判断。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:448",
+    "effectiveContentHash": "d6189bd2fbddcf729ce6933eae92ee7a0c9ee79aecd9889f0ebed36593c34de6",
+    "level": 2,
+    "reason": "区分主补阴而佐阳与主补阳而佐阴，选择阳中求阴。",
+    "confidence": "high",
+    "basis": "阴阳互济之调补阴阳直接列举两法与引语。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:449",
+    "effectiveContentHash": "7bbc0a983d09d43f2ec89fc7cbf44a028e518ea09bac532aec5f8fc8b13ebb5a",
+    "level": 1,
+    "reason": "亡阴与救阴固脱作直接配对，非诊断或用药方案。",
+    "confidence": "high",
+    "basis": "调整阴阳之回阳救阴段。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:450",
+    "effectiveContentHash": "f4bfa4b3e67a7ff2e5a5c42b3c828f75b6b73f68d3ff49df33a335c37cea2cb2",
+    "level": 2,
+    "reason": "按扶正与祛邪何者为主区分虚实夹杂证，选C。",
+    "confidence": "high",
+    "basis": "扶正兼祛邪段直接列其条件。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:451",
+    "effectiveContentHash": "81de5a27f263b4b1851a5043315c26c03a9ce6bd88c89fbc7cb39935fe6055e0",
+    "level": 2,
+    "reason": "以患者自身特点与居民环境的界线区分因人和因地。",
+    "confidence": "medium",
+    "basis": "三因制宜；老幼与年龄干扰项同义，但仍只有B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:452",
+    "effectiveContentHash": "b6123a94f7553ce423e75bf118b836f0ca5abdd01d2d554c14e3bcb1c1b86156",
+    "level": 2,
+    "reason": "识别四种相生治法，区分唯一运用相克的佐金平木。",
+    "confidence": "high",
+    "basis": "五行生克确定治法两组。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:453",
+    "effectiveContentHash": "f4c853bee969f0d53609d6463e1ee8b3c4f5d092c52bff181e6efa35a9cb1a06",
+    "level": 2,
+    "reason": "须分清水不足所致心火旺与本脏相火妄动两种近似组合。",
+    "confidence": "high",
+    "basis": "泻南补北条并明确提示勿与相火偏旺等混同。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:488",
+    "effectiveContentHash": "76762d4c1b602ae8da235dfb7944bd8d578f448bacf09522b49e4c15a228549f",
+    "level": 2,
+    "reason": "由所求为阴辨明阴虚，因而是虚热而不是虚寒、实热。",
+    "confidence": "high",
+    "basis": "阴阳互济之调补阴阳及阴虚虚热段。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:489",
+    "effectiveContentHash": "36825fb922a0048e601386faeb7ed8b2af2b52388969b55812c0f08c6988a407",
+    "level": 1,
+    "reason": "题干几乎直接给出正治的教材定义。",
+    "confidence": "high",
+    "basis": "正治条；反治针对表面假象用法方向，仍针对本质。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:535",
+    "effectiveContentHash": "542a21ecb9ac083ca3af107127ad02c11ef07463ff1863f66ac3bb2dbf735df6",
+    "level": 1,
+    "reason": "直接用教材“缓则治本”的适用条件回忆治本。",
+    "confidence": "high",
+    "basis": "治病求本、治标与治本。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:536",
+    "effectiveContentHash": "dd0e1560be7475bbd77a6c9ad996c8864f4a6169aea1245478af472b573c0a10",
+    "level": 2,
+    "reason": "根据虚性闭塞与表象假实，区分塞因塞用和其他各类反治。",
+    "confidence": "high",
+    "basis": "正治与反治之塞因塞用。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:481",
+    "effectiveContentHash": "7b0c66b6c189c5e231d3de513eadc467793ae98a2c1efd726e53e165ee6fa3fd",
+    "level": 2,
+    "reason": "先锁上肢外侧属手阳经，再按前中后分布区分阳明、少阳与太阳。",
+    "confidence": "high",
+    "basis": "十二经脉体表分布规律。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:482",
+    "effectiveContentHash": "f4b5042c22529da93dfc7d2a3c459d83ffb05e1d7763dd51d8c81b117e956d5a",
+    "level": 1,
+    "reason": "直接回忆十二经流注的一组相邻经脉，确定下一站。",
+    "confidence": "high",
+    "basis": "第98页交接及第100页流注图。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:490",
+    "effectiveContentHash": "2858361d987b7c46ceebcba5728604b4351db0a8f2702280b40453951b44ecef",
+    "level": 2,
+    "reason": "题干要求只取体表位置，后头对应太阳是教材原有定位示例，不需综合舌脉。",
+    "confidence": "medium",
+    "basis": "分经诊断及足太阳膀胱经循行。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:529",
+    "effectiveContentHash": "ee752062e60afd017bb1a1239572528893277bfdca62487b40a2ad2013562e81",
+    "level": 1,
+    "reason": "识别肾经起始原文：起于足小趾下并斜走足心。",
+    "confidence": "high",
+    "basis": "足少阴肾经循行。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:530",
+    "effectiveContentHash": "0210e6983324ab3aef6a8cc53ce7fcc171c661479e87d0cd7369c29b74344d6d",
+    "level": 1,
+    "reason": "“离入出合”是教材直接关联十二经别的专名提示。",
+    "confidence": "high",
+    "basis": "十二经别循行分布。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:322",
+    "effectiveContentHash": "33831539e0d7537ada76d16942e3f8656294ffba4a7d6d3ada33901bac325974",
+    "level": 1,
+    "reason": "题干几乎复用教材关于痰浊随气上逆的直接句式。",
+    "confidence": "high",
+    "basis": "病因痰饮“易于蒙蔽心神”。"
+  }
+]

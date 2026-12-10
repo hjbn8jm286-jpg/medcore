@@ -1,0 +1,213 @@
+{
+  "build": 114,
+  "total": 1870,
+  "reviewed": 1870,
+  "preciselyGraded": 1795,
+  "held": 75,
+  "remaining": 0,
+  "distribution": {
+    "1": 904,
+    "2": 810,
+    "None": 75,
+    "3": 69,
+    "4": 12
+  },
+  "batches": [
+    {
+      "file": "decisions-000-calibration.json",
+      "sha256": "77753fcd189ef4881d2c77b24a5780f8e992ce16f97c50660e1af8f8a53dfce3",
+      "dispositioned": 37
+    },
+    {
+      "file": "decisions-001.json",
+      "sha256": "818ca27eee960055913f4a9f77f7d4755b647b844ad5a3e420fd60134ce454e9",
+      "dispositioned": 80,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 12,
+      "additionalAdjudicationChecks": 5,
+      "graded": 78,
+      "held": 2
+    },
+    {
+      "file": "decisions-002.json",
+      "sha256": "bf14d7eabbb0162ed5e62c61bd065e1d4958b5828adb5023023586f24e529817",
+      "dispositioned": 100,
+      "graded": 98,
+      "held": 2,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 15,
+      "targetedAdjudications": 16
+    },
+    {
+      "file": "decisions-003.json",
+      "sha256": "7a7b375dfff02b69551f718ddff50f412b6b2b492189ceaf70afe35aa2cabdd3",
+      "dispositioned": 100,
+      "graded": 97,
+      "held": 3,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 13,
+      "targetedAdjudications": 20
+    },
+    {
+      "file": "decisions-004.json",
+      "sha256": "f76a022ea7f197e45fdf49f1cbfed2f6c9b42866629663d0ee6dc8270b432309",
+      "dispositioned": 100,
+      "graded": 95,
+      "held": 5,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 14,
+      "targetedAdjudications": 24
+    },
+    {
+      "file": "decisions-005.json",
+      "sha256": "9003984ce78db4e0318e43c650b4489695b2922256a998a7c2bd6156c9e6724e",
+      "dispositioned": 100,
+      "graded": 94,
+      "held": 6,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 11,
+      "targetedAdjudications": 23
+    },
+    {
+      "file": "decisions-006.json",
+      "sha256": "94c31d0ff5b1038d3ccf5da0866d884ed345acc1e840d5b0c9c87802cdc060d1",
+      "dispositioned": 100,
+      "graded": 93,
+      "held": 7,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 9,
+      "targetedAdjudications": 32
+    },
+    {
+      "file": "decisions-007.json",
+      "sha256": "ea84cc353bc8db22b497e7ccf81a4729b2a1f8a9c9ddd52becf711369fb52cdf",
+      "dispositioned": 100,
+      "graded": 98,
+      "held": 2,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 13,
+      "targetedAdjudications": 18
+    },
+    {
+      "file": "decisions-008.json",
+      "sha256": "ecded5471d41db598853c0af13e940d351b4748863bcf7feccb3c945d6cc8faa",
+      "dispositioned": 100,
+      "graded": 95,
+      "held": 5,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 10,
+      "targetedAdjudications": 24
+    },
+    {
+      "file": "decisions-009.json",
+      "sha256": "344ecc89239078686331a0301ea8e5c2a55a17db6686e3f0dc93217f873e5833",
+      "dispositioned": 100,
+      "graded": 98,
+      "held": 2,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 11,
+      "targetedAdjudications": 19
+    },
+    {
+      "file": "decisions-010.json",
+      "sha256": "f386ded395bbd15f1fe5fb67ac3967dcc213067ce2ce60d5aa0810ca7be7f46c",
+      "dispositioned": 100,
+      "graded": 97,
+      "held": 3,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 12,
+      "targetedAdjudications": 15
+    },
+    {
+      "file": "decisions-011.json",
+      "sha256": "9a23a2a9a944a9c438d81968851b71ab5b012ae4ab30e4c9b701e94dc18b6a87",
+      "dispositioned": 100,
+      "graded": 93,
+      "held": 7,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 12,
+      "targetedAdjudications": 19
+    },
+    {
+      "file": "decisions-012.json",
+      "sha256": "e449654f8f7984a04871ca19c1d5463ee4c2973eef2a93eeb17c4019a6bc1ffc",
+      "dispositioned": 100,
+      "graded": 97,
+      "held": 3,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 9,
+      "targetedAdjudications": 19
+    },
+    {
+      "file": "decisions-013.json",
+      "sha256": "d246b79228c975e3120830b3456bcb16ed5d1ad25af5532d2d504a6ad44f0cdf",
+      "dispositioned": 100,
+      "graded": 95,
+      "held": 5,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 11,
+      "targetedAdjudications": 20
+    },
+    {
+      "file": "decisions-014.json",
+      "sha256": "ceb542a0cefbbfed06f10f23114e825229a6034616e277ee9200f201bc16c1aa",
+      "dispositioned": 100,
+      "graded": 95,
+      "held": 5,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 11,
+      "targetedAdjudications": 21
+    },
+    {
+      "file": "decisions-015.json",
+      "sha256": "e62e0390dcc0fa84a9bd7e27cb3b1096d0470326383a076c0187a9b3ff36ec58",
+      "dispositioned": 100,
+      "graded": 95,
+      "held": 5,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 13,
+      "targetedAdjudications": 12
+    },
+    {
+      "file": "decisions-016.json",
+      "sha256": "9a929aa37db394cbffc98c65c36c1c7f5cb8feda09663231ca50e9a0895a5815",
+      "dispositioned": 100,
+      "graded": 97,
+      "held": 3,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 10,
+      "targetedAdjudications": 18
+    },
+    {
+      "file": "decisions-017.json",
+      "sha256": "d69f9d8f9c80c4d7348919afdbb9675dbea71dee8aaad7965c26d84bb9d32c48",
+      "dispositioned": 100,
+      "graded": 99,
+      "held": 1,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 14,
+      "targetedAdjudications": 15
+    },
+    {
+      "file": "decisions-018.json",
+      "sha256": "eab874770ba2d0d15fb4b6ecd0b41602dd499b235e80f132efd8098ae9c90a84",
+      "dispositioned": 100,
+      "graded": 98,
+      "held": 2,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 10,
+      "targetedAdjudications": 16
+    },
+    {
+      "file": "decisions-019.json",
+      "sha256": "8c44bc2bd092bdc91de85db2c22204ab5df6e573f7caeb564a900dc78cee54b2",
+      "dispositioned": 53,
+      "graded": 48,
+      "held": 5,
+      "independentDispersedSample": 15,
+      "initialExactAgreement": 11,
+      "targetedAdjudications": 13
+    }
+  ],
+  "desktopUnchanged": true
+}

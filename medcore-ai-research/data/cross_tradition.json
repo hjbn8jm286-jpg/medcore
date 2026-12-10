@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "rule": "只允许 analogous / contested / no_equivalent；禁止 equivalent（代码与测试双重校验）",
+  "entries": [
+    {
+      "concept_a": {
+        "tradition": "tcm",
+        "term": "气",
+        "note": "功能与物质统一的动力概念，含脏腑之气、经络之气"
+      },
+      "concept_b": {
+        "tradition": "tibetan",
+        "term": "隆（rlung）",
+        "note": "藏医三因之一，主运动与呼吸，与气有功能重叠"
+      },
+      "relation": "analogous",
+      "reason": "都涉及运动/呼吸功能，但理论框架不同：藏医的隆属三因系统，中医的气属阴阳脏腑系统",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "tcm",
+        "term": "气"
+      },
+      "concept_b": {
+        "tradition": "ayurveda",
+        "term": "prāṇa（प्राण）",
+        "note": "五气之一，主吸入与生命活动"
+      },
+      "relation": "analogous",
+      "reason": "prāṇa 只是五气之一，范围窄于中医的「气」，二者不可直接替换",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "tcm",
+        "term": "肝"
+      },
+      "concept_b": {
+        "tradition": "modern",
+        "term": "liver（肝脏）"
+      },
+      "relation": "contested",
+      "reason": "中医「肝」是功能系统（主疏泄、藏血），包含情志与筋脉功能；解剖学肝脏是器官。同名不同指，学界对此有明确讨论",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "buddhist",
+        "term": "四大（地水火风）"
+      },
+      "concept_b": {
+        "tradition": "tcm",
+        "term": "五行"
+      },
+      "relation": "contested",
+      "reason": "四大是构成要素说，五行是关系与生克模型，结构不同，不可对表",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "tcm",
+        "term": "痰湿",
+        "note": "水液代谢障碍形成的病理产物与体质倾向"
+      },
+      "concept_b": {
+        "tradition": "ayurveda",
+        "term": "āma（आम）",
+        "note": "消化之火不足产生的未消化残质"
+      },
+      "relation": "analogous",
+      "reason": "都指向代谢不全的中间产物，但 āma 强调消化火（agni）不足，中医痰湿强调脾运化与气机，病因模型不同",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "tcm",
+        "term": "脉（脉象）",
+        "note": "寸口六部，候脏腑气血"
+      },
+      "concept_b": {
+        "tradition": "ayurveda",
+        "term": "nāḍī（नाड़ी）",
+        "note": "腕部脉搏诊法，候三因"
+      },
+      "relation": "analogous",
+      "reason": "都是腕部触诊，但 nāḍī 主要判读 vāta/pitta/kapha 三因，中医脉象判读阴阳表里寒热虚实，判读框架不可互换",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "tibetan",
+        "term": "培根（bad-kan）",
+        "note": "藏医三因之一，主寒凉、湿润、消化"
+      },
+      "concept_b": {
+        "tradition": "tcm",
+        "term": "痰湿",
+        "note": "中医病理产物/体质"
+      },
+      "relation": "analogous",
+      "reason": "培根属生理性三因之一，痰湿属病理产物，二者层次不同，只在「寒湿黏滞」特性上相似",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "buddhist",
+        "term": "地水火风四大",
+        "note": "佛教对色法的构成分析"
+      },
+      "concept_b": {
+        "tradition": "ayurveda",
+        "term": "五大（panca-mahābhūta）",
+        "note": "地水火风空，阿育吠陀用以说明体质与药性"
+      },
+      "relation": "analogous",
+      "reason": "同源（均出自印度思想），但阿育吠陀加「空」并用于医学辨证，佛教四大主要用于色法分析，用途不同",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "tcm",
+        "term": "命门",
+        "note": "肾阳根本，部位与功能历代有争议"
+      },
+      "concept_b": {
+        "tradition": "modern",
+        "term": "肾上腺（adrenal gland）",
+        "note": "解剖内分泌器官"
+      },
+      "relation": "contested",
+      "reason": "有学者以肾上腺功能类比命门，但命门部位（右肾/两肾之间）与功能范围（元气、生殖、水液）远超单一腺体，学界未达成共识",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "ayurveda",
+        "term": "doṣa（三因）",
+        "note": "vāta/pitta/kapha 三种体质与病理倾向"
+      },
+      "concept_b": {
+        "tradition": "tcm",
+        "term": "体质（如阳虚质、痰湿质）",
+        "note": "中医体质分类"
+      },
+      "relation": "analogous",
+      "reason": "都是个体化分类体系，但 doṣa 是生理三要素的动态平衡，中医体质是阴阳气血的偏性分类，分类维度不同",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "ayurveda",
+        "term": "vāta",
+        "note": "三因之一，主运动、呼吸、神经活动"
+      },
+      "concept_b": {
+        "tradition": "tcm",
+        "term": "风",
+        "note": "六淫之一，亦指内风（肝风）"
+      },
+      "relation": "analogous",
+      "reason": "两者都与「运动/动摇」特性相关，但 vāta 是体质与病理的三因之一，中医「风」是外邪或内风病机，层级不同",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "ayurveda",
+        "term": "agni",
+        "note": "消化之火，主转化与代谢"
+      },
+      "concept_b": {
+        "tradition": "tcm",
+        "term": "脾胃阳气",
+        "note": "主运化腐熟"
+      },
+      "relation": "contested",
+      "reason": "功能上高度重叠（消化吸收），但 agni 遍布全身（十三种 agni），脾胃阳气限于中焦，学界对能否对表有争议",
+      "reviewed_by": "pending",
+      "sources": []
+    },
+    {
+      "concept_a": {
+        "tradition": "ayurveda",
+        "term": "rasa-dhātu",
+        "note": "七大组织之始，含营养精微"
+      },
+      "concept_b": {
+        "tradition": "tcm",
+        "term": "气血津液",
+        "note": "人体基本物质"
+      },
+      "relation": "analogous",
+      "reason": "都描述营养与体液，但 rasa 属 dhātu 序列（七组织递进），中医气血津液是并列物质系统，结构不同",
+      "reviewed_by": "pending",
+      "sources": []
+    }
+  ]
+}

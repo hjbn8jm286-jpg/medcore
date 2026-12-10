@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:208",
+    "effectiveContentHash": "fc92dffb097082fd87f531eb69be073ee240c0e9538450e106313046cf1637c5",
+    "level": 2,
+    "reason": "区分筛骨所含上、中鼻甲与独立面颅骨下鼻甲",
+    "confidence": "high",
+    "basis": "鼻腔外侧壁"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:488",
+    "effectiveContentHash": "410039244c826b23e7ae5f4f95e2e3ca437941b2aa4ffc2a3060a1fe1b89edac",
+    "level": 1,
+    "reason": "直接回忆前囟闭合时间并再认前后囟的固定差别",
+    "confidence": "high",
+    "basis": "颅囟"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:493",
+    "effectiveContentHash": "fd8967cbcdcb61143bda5b99554de3b71f80e9e8f9be6939f8dea16c2fcbff79",
+    "level": 1,
+    "reason": "直接回忆踝内侧三角韧带坚韧",
+    "confidence": "high",
+    "basis": "踝关节"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:499",
+    "effectiveContentHash": "e685769fdf79a84e9970f5791aa23e715720a0a9ce8d01f9766cb77714acd68e",
+    "level": 2,
+    "reason": "区分椎体间软骨连结与关节突间滑膜关节",
+    "confidence": "high",
+    "basis": "脊柱连结"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:504",
+    "effectiveContentHash": "7fe664a61ad5046e9a9c8629e21ed1af07cb6e7bc0ac288f3038d7759293261e",
+    "level": 3,
+    "reason": "由末节屈曲消失而掌指仍屈定位于作用指间关节的拇长屈肌腱",
+    "confidence": "high",
+    "basis": "前臂肌与拇指"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:2",
+    "effectiveContentHash": "cd1863fed23b67f77bface6b5cce070515d8c5afba7b0067d4130de2a3dc32c6",
+    "level": 4,
+    "reason": "合并失去前推与内侧缘不能贴胸廓两条关系，单靠前推易误选胸小肌",
+    "confidence": "high",
+    "basis": "前锯肌与胸小肌"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:43",
+    "effectiveContentHash": "b576558f2523adaff54bcf1df1bff7d1635a2adc7abc59e990b21c34adac6f44",
+    "level": 2,
+    "reason": "将脊髓终止的位置与下腰蛛网膜下隙内容联系起来解释原理",
+    "confidence": "high",
+    "basis": "脊髓及被膜"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:31",
+    "effectiveContentHash": "4e6fddadebe5df36525738dc0b1ebac0cee1322895532dd7a0d16523f7852c83",
+    "level": 2,
+    "reason": "区分两级静脉汇合：颈内与锁骨下先成头臂静脉，左右头臂再成上腔",
+    "confidence": "high",
+    "basis": "上腔静脉"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:34",
+    "effectiveContentHash": "0a6fe07a78689513eb1eb7c8088506093051a493e0aae7cadc8a6fc06e8b3ab1",
+    "level": 2,
+    "reason": "按右室收缩期区分关闭防房返流的三尖瓣与开放的肺动脉瓣",
+    "confidence": "high",
+    "basis": "心瓣膜"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:37",
+    "effectiveContentHash": "2590757a23d652b4b4670503dad5ef587b82c32269ad4aac72b55c2fb5b047aa",
+    "level": 2,
+    "reason": "区别浆膜脏壁层与纤维性心包的腔界面",
+    "confidence": "high",
+    "basis": "心包"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:40",
+    "effectiveContentHash": "cb62beedd00c8ba8f16c1f50cde86d05d44723392fa134c712fdcb925bd83056",
+    "level": 2,
+    "reason": "区分颈动脉小球的位置与窦壁压力感受器",
+    "confidence": "high",
+    "basis": "颈总动脉"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:42",
+    "effectiveContentHash": "14a4acbce5e870da28e3658ab90c70cd2297834900f2173211fa575d26abc992",
+    "level": 1,
+    "reason": "直接回忆奇静脉汇入上腔静脉",
+    "confidence": "high",
+    "basis": "上腔静脉系"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:45",
+    "effectiveContentHash": "d1977c6a0d6472887a288e904cd3a04930522b45aa0406ddbecfa671dcb4f9a6",
+    "level": 1,
+    "reason": "直接认出心前后略扁而非左右",
+    "confidence": "high",
+    "basis": "心外形"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:48",
+    "effectiveContentHash": "e3b6ec526017873aec89a709a9ba627da76441d7c60b6bedb70fa621d9d3ab65",
+    "level": null,
+    "reason": "原题没有解析，且本版未为五项提供同一临床场景下的常用频率标准；颈外常规/替代使用的界限未定",
+    "confidence": "hold",
+    "basis": "上腔静脉与大隐静脉"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:50",
+    "effectiveContentHash": "800d2e4e21cbfb6c77e5ca45fe8d50c3536bbf32fbb9c96423f9b0d98fba5fe6",
+    "level": null,
+    "reason": "本版正文主要只列食管丛、直肠丛、脐周网，椎静脉丛只见相关图标注未清楚列为主要通路；题干未限定图示或正文，D、E的排除标准不唯一",
+    "confidence": "hold",
+    "basis": "肝门静脉侧支循环与图6-49"
+  }
+]

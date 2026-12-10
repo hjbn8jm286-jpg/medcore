@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:259",
+    "effectiveContentHash": "ac525772e6976f7e5175283414c699b676a12de4215b7a3b16c1c7d6134f75f9",
+    "level": 2,
+    "reason": "辨析输精管越过输尿管的相对方位，前上而非后下。",
+    "confidence": "high",
+    "basis": "解剖6版第101页输尿管位置及相邻关系；判断题键为错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:277",
+    "effectiveContentHash": "1b4c1448f1764fb9591ee9acdda7698c47bf4e19621e753125b66c881dbbd936",
+    "level": 2,
+    "reason": "区分女性前庭开口与通向膀胱或男性尿道的开口；仅尿道外口、阴道口。",
+    "confidence": "high",
+    "basis": "解剖6版女性外生殖器及女性尿道段；按四项完整键，不遗漏阴道口。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:284",
+    "effectiveContentHash": "bf74a827b7d5fbbbd59b07fad136f99e0abd28ac565904484ad98224238dae38",
+    "level": 1,
+    "reason": "回忆三类男性附属腺中唯一不成对的是前列腺。",
+    "confidence": "high",
+    "basis": "解剖6版第106页前列腺；不必另解释其位置功能。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:351",
+    "effectiveContentHash": "c7c83c97d0105645959b699b54f5e4c0687fbe60568ca0d5499bc945c2be1672",
+    "level": 1,
+    "reason": "回忆固定三层名称，按层列出各自组成。",
+    "confidence": "high",
+    "basis": "解剖6版第163页起眼球壁；参考答案范围明确，非结构功能分析。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:348",
+    "effectiveContentHash": "529e60be9824e6e67250da2e07c8e769219206489e50993dfc59925e947b2844",
+    "level": 1,
+    "reason": "由后房经瞳孔到前房，是熟悉房水路径中直接读取下一站；病例不参与推理。",
+    "confidence": "high",
+    "basis": "解剖6版第166页；不要求定位房水外流受阻的部位。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:819",
+    "effectiveContentHash": "d519722511db12f856789490791d0f7fca8a917d16477c6abf4207c19a7fc19f",
+    "level": 1,
+    "reason": "看到肌、肌腱、关节传运动刺激，直接回忆分类名称本体。",
+    "confidence": "high",
+    "basis": "解剖6版第163页感受器分类。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:335",
+    "effectiveContentHash": "b8fb5116dfd7df5c8d030a2eb4a9b12db4c6913c5acdb416a4f9e4f590744974",
+    "level": 1,
+    "reason": "直接复述左右叶、峡及其所在颈部和气管环层次。",
+    "confidence": "high",
+    "basis": "解剖6版第160页；回答范围由参考答案明确，未要求推导吞咽位移。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:617",
+    "effectiveContentHash": "ff01fca02eba9406299e623241a94ff84a56c2e3956e6e2bbab1e78b770ec60a",
+    "level": 1,
+    "reason": "直接确认吞咽伴甲状腺上下移动，不必写出固定机制。",
+    "confidence": "high",
+    "basis": "解剖6版第160页。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:621",
+    "effectiveContentHash": "945ddef10b7b3489e5f79ad99cac8e3c0659e8ebf352593b4605fd60c65f09e6",
+    "level": 1,
+    "reason": "直接认出锥状叶是有时出现而非恒定的结构。",
+    "confidence": "high",
+    "basis": "解剖6版第160页，峡向上延出仅为教材所述情形。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:193",
+    "effectiveContentHash": "788489a99bfdc9352ab7c01ce9a56c75f7b59207e7c5a69b43c29eea399e239b",
+    "level": 2,
+    "reason": "把化气、化血、化神、抗邪同统摄分开，区分精与气的功能归属。",
+    "confidence": "high",
+    "basis": "中基6版精的功能段（至第79页）；按全键ABCD。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:515",
+    "effectiveContentHash": "1d0ac713c0cc2e7432340102d9c41b3cdba3e01d81cfa1d92c474b098b70de93",
+    "level": 2,
+    "reason": "在共同化生基础上按属性、脉内外和功能对照营卫；不用临床推导。",
+    "confidence": "high",
+    "basis": "中基6版第83–84页，解析明确共同来源及三个对照维度。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:196",
+    "effectiveContentHash": "093ca99485e52e2036e1f143e6f2ce2bcc95d48402f9803928a055175d97decc",
+    "level": 2,
+    "reason": "按上走息道与贯心脉两类作用，把呼吸/语言/声音及心律归到宗气，排除生殖。",
+    "confidence": "high",
+    "basis": "中基6版第83页；两类是同一概念的固定分类，非新情境独立推理。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:271",
+    "effectiveContentHash": "f7ffa8cd1b3f7b7614b4c3beb470ae7970a5f07d8248c9ffbf3a73a04e58657d",
+    "level": null,
+    "reason": "两条固定治法本可直接回忆，但前两空语法同位，倒序同样正确；若只认给定顺序则评分边界不成立。",
+    "confidence": "hold",
+    "basis": "中基6版第185–186页支持两条，无教材依据要求该题未标注的固定先后；先核实逐空或倒序均接受。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:562",
+    "effectiveContentHash": "209a2f53fb4d007171e4f0653ae099396fba0f0e078705f63d0306e7b891173d",
+    "level": 2,
+    "reason": "以虚补母、实泻子统领相生治法，再识别五个教材法名而不混入相克法。",
+    "confidence": "high",
+    "basis": "中基6版第189页（并第33页相关总述），明确六项评分点；不要求逐法临床推导。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:437",
+    "effectiveContentHash": "72fa3c9bf6953ac31a75d98a1fc6e1ba1095bc74ba498260a4498315cca956dc",
+    "level": 3,
+    "reason": "把大小便急闭且妨碍原病治疗作为线索，应用标急先治标的规则；其余只给常见表现。",
+    "confidence": "high",
+    "basis": "中基6版第185–186页，一步情境选择，不把考试示例当作临床处置建议。"
+  }
+]

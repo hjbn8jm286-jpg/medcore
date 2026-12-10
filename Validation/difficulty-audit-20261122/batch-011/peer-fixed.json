@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:514",
+    "effectiveContentHash": "eecfcc56745d862b5255e7423589a06ede1a9536e73ff0bf9b4377c37a5e0381",
+    "level": 1,
+    "reason": "相克定义和递克次序均为固定回忆",
+    "confidence": "high",
+    "basis": "本版电子正文：28页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:170",
+    "effectiveContentHash": "76f5c294be0db34d692de1e2df993b84cfbc5d48354299869d392621dfd466dd",
+    "level": 2,
+    "reason": "辨析包括运动、感应、交合的完整定义，排除各单一要素",
+    "confidence": "high",
+    "basis": "本版电子正文：阴阳交感"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:521",
+    "effectiveContentHash": "25d7cb006015119919fea96f973c1b27fc27e8ad3d97574703c3179fde2efd7d",
+    "level": 1,
+    "reason": "直接回忆金曰从革",
+    "confidence": "high",
+    "basis": "本版电子正文：26–27页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:325",
+    "effectiveContentHash": "1ba66cb905cac27f460a705af104d9e1116abea4e1581097d56f9e2dd1035f58",
+    "level": 2,
+    "reason": "区分瘀血致病特征列项与具体脑络表现",
+    "confidence": "high",
+    "basis": "本版电子正文：146–147页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:484",
+    "effectiveContentHash": "fc512774be11192438057a9cfa7da047217d01a5541c5f21ac920b0d6961a262",
+    "level": 1,
+    "reason": "西北燥、东北寒是地域性原例",
+    "confidence": "high",
+    "basis": "本版电子正文：135页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:533",
+    "effectiveContentHash": "faad6bb22eb2b753c05a95a255e2f06f02475fafe401d707ac70bba3f0bcd78b",
+    "level": 1,
+    "reason": "再认典型紫暗舌质",
+    "confidence": "high",
+    "basis": "本版电子正文：147页"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:558",
+    "effectiveContentHash": "7c3a82ec1dc0c01365c5106072979f5be2bc3003029abc50c3af7ed0dd9eb966",
+    "level": 1,
+    "reason": "回忆锥体底朝皮质、尖朝肾窦",
+    "confidence": "high",
+    "basis": "本版电子正文：肾结构"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:562",
+    "effectiveContentHash": "b2b8aa3d8665a4d8b33816e48c85f88b3694326bc51904a8ae28eb5146e2d21e",
+    "level": 1,
+    "reason": "直接回忆女性膀胱后方邻子宫、阴道",
+    "confidence": "high",
+    "basis": "本版电子正文：膀胱位置"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:780",
+    "effectiveContentHash": "0d9346dc130f11f443065bbfc5a1883755958466ec451e8a5760b7c2b5f13ff6",
+    "level": 2,
+    "reason": "区分膀胱体由尖、底界定，排除颈",
+    "confidence": "high",
+    "basis": "本版电子正文：膀胱形态"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:912",
+    "effectiveContentHash": "79108a15996161f1bb22e995fd64a87ffa46dc71cdc8a73d297df5b97b0a979f",
+    "level": 1,
+    "reason": "回忆固定定义的位置、腹膜构成、形态和直立或坐位最低点",
+    "confidence": "high",
+    "basis": "本版电子正文：腹膜陷凹"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:55",
+    "effectiveContentHash": "310d838fc2d48e43ef2e7140879c35e60539c50bfd13ae30dd2c125fa5328614",
+    "level": 1,
+    "reason": "回忆四个固定分部；B“空肠祥”有明显讹字但不改变排除",
+    "confidence": "medium",
+    "basis": "本版电子正文：十二指肠分部"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:61",
+    "effectiveContentHash": "8580ced24e350675ebf04c07306f47e7f160aaef5c51b62bfedfd7be6b8a1724",
+    "level": 2,
+    "reason": "区别门静脉三联与附近其他静脉",
+    "confidence": "high",
+    "basis": "本版电子正文：肝十二指肠韧带"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:457",
+    "effectiveContentHash": "bea80bff14e7fd3219f953ac7fd8b8de6b6c6e80fcd21d0d1e0a3822a17d6628",
+    "level": 1,
+    "reason": "直接再认四个区，第三脑室是另一腔隙",
+    "confidence": "high",
+    "basis": "本版电子正文：侧脑室"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:618",
+    "effectiveContentHash": "539a0de01cdcc8cd81fb04c5ad645615fff42bfe32424450b2eebd1def2a4263",
+    "level": 4,
+    "reason": "由垂体上方的相邻位置推定压迫视交叉，再把交叉鼻侧纤维与颞侧视野对应；仅知相邻无法推出双颞侧偏盲",
+    "confidence": "high",
+    "basis": "本版电子正文：下丘脑和视觉传导"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:651",
+    "effectiveContentHash": "ccb3b5b87ae3aa85e6d522a50946ff01c3bc54b84e2cdd513b3ec30de086a038",
+    "level": 2,
+    "reason": "按单条熟悉的脑室连通关系说明通路，不要求推断堵塞",
+    "confidence": "high",
+    "basis": "本版电子正文：脑脊液循环"
+  }
+]

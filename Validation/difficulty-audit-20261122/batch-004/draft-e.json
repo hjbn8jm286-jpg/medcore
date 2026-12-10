@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:19",
+    "effectiveContentHash": "09be6ad9b7a6cb0bd41b57bf8883fa13131cbff7285c4233f3c59acdbe8b5c80",
+    "level": 1,
+    "reason": "回忆肾主封藏精气、肾精来源及生长发育生殖三个明示要点。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文58–59页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:81",
+    "effectiveContentHash": "b3989aaa7e5c41b7305a1784ffed134d4da86f2be7077d17b02b0488f1af0bc4",
+    "level": 2,
+    "reason": "辨析藏精气与传化物的对举以及两种满实关系的顺序。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文44–45页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:85",
+    "effectiveContentHash": "46f07bf638309b5e3ee4623d09471c0cd64d432115e241e02ec40ef157caa8d9",
+    "level": 2,
+    "reason": "解释心主血脉和心藏神两个功能，并按明示评分项说明二者互用。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文45–47页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:92",
+    "effectiveContentHash": "049e0971b901e2839a20ad00e7b9ba9d1321dc416a1306651688d6c807b6da77",
+    "level": null,
+    "reason": "题干明确限于“生理”，评分明列“主要病理联系”；三项生理关系齐全时是否仍扣分边界冲突。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文71–72页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:138",
+    "effectiveContentHash": "e56e25caacb6b613cee3d70be4223287455d1e3b0d2dcdff94baf75cdac156d6",
+    "level": 2,
+    "reason": "按肾精生髓的已学关系检验骨、齿与脑髓的成组表现；无具体新病例。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文61、67页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:539",
+    "effectiveContentHash": "cc668a57930b93f9706341010284e4b7a7a09e5fa2ac553bc9ab4767f7a7e326",
+    "level": 1,
+    "reason": "认出脑的别称为元神之府；答案A仅存参考答案文本，自动判分另外核实。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文66–67页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:74",
+    "effectiveContentHash": "7efabcabd6c49290e62dc8d569c4e8dceb162ee0af7b57e77245fb9fef945491",
+    "level": 2,
+    "reason": "明示评分要求不只背术语，还要把主宰、通达、明澈落实到脏腑、血脉与神志。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文45–46页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:82",
+    "effectiveContentHash": "c210ad0fa4bd0140f0585cbe53394309872e42967a4357bfcebd0ebe9b55e5cc",
+    "level": 2,
+    "reason": "区分术语的三个层次与其中“部位之三焦”内部的三区划分。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文65–66页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:86",
+    "effectiveContentHash": "076d1f61f202e4476efed25f1e39b335be8b8df562cb44cd05a589b0e7f126d4",
+    "level": 2,
+    "reason": "分述相反方向和典型体现，再解释二者怎样配合及失常；未要求套用新病例。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文48–50页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:93",
+    "effectiveContentHash": "eeb0ee6958908873c00ff4a4b677dde390e6a6b604c64d50b004bc09817820e0",
+    "level": null,
+    "reason": "题干问脾胃关系与升降的含义，评分第四项明确增加失常与治疗启示，解析又只重申失常，满分是否必须提出治疗不清。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文73页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:139",
+    "effectiveContentHash": "1e0d4bf5e0ef10c0bce4d3cc62554dbace6882226624fd58505f1b8c9bdd0e84",
+    "level": 2,
+    "reason": "辨别脾主升包含的升清、升举两项，排除同脏的运化及肌肉功能。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文51–52页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:540",
+    "effectiveContentHash": "5c155e357bd38d92f937f3df31fcd58372a65f1ed110120718a862b8d8d9174b",
+    "level": 1,
+    "reason": "认出汗孔在本段称玄府；答案B仅存参考答案文本，自动判分另外核实。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文51页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:75",
+    "effectiveContentHash": "373e426fa1485e163a7f508366a3ff4e74906b0599fe5b9f13f6f687f44da1f4",
+    "level": 1,
+    "reason": "回忆肺朝百脉的固定定义及助心行血这一明示评分点。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文50页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:94",
+    "effectiveContentHash": "4da366e55e60f60274679576489f87ad74b0265f94247baf8fb340b6fb2f4208",
+    "level": 1,
+    "reason": "直接回忆肾精生髓与脑髓最密切的教材关系。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文67、74页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:87",
+    "effectiveContentHash": "f791cb1afd5b81a4e693881db68002fd480d9250a3a83f65616a49ee0d1e6555",
+    "level": null,
+    "reason": "评分第三项把胃喜润恶燥对举与临床意义绑定，解释却明说胃的对举可选；题干未要求胃，满分边界不清。",
+    "confidence": "hold",
+    "basis": "ISBN 9787524703235 本版电子正文52、64、73页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:278",
+    "effectiveContentHash": "b9d87e1d8cbe8d803ce910ab3bd42bf330222992f8b3fd14f9a944aaf1527ef2",
+    "level": 4,
+    "reason": "分别把失眠心悸与目、经线索归于心血和肝血不足，单一脏腑只能解释部分；还须据同一教学机制举出额外表现。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文47、57、69页；第4问明示举例，答案例非唯一定式"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:140",
+    "effectiveContentHash": "01a9b160602165ee5a27303fb4a1f627536d217701cdfe6a3da281ba16c99057",
+    "level": 2,
+    "reason": "区分肺主一身之气的生成、运行与行水等同脏不同功能。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文49–50页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:76",
+    "effectiveContentHash": "d4d177698eab6e0d8fb96cc5b51d4a8a3836ec501fac6d13b07d4c7f241912c3",
+    "level": 2,
+    "reason": "解释清精微上输与升举内脏在同一上位概念中的职责边界。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文51–52页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:95",
+    "effectiveContentHash": "78ef808b8df73a0fa041d114645e748376604f26c14170084e101d8c4c852e46",
+    "level": 2,
+    "reason": "对照各脏器的固定称谓；胆项教材写“中精之府”，选项用同义腑字，判错基于非本版的“肺为气之府”。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文46、49、58、66–67页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:88",
+    "effectiveContentHash": "51eb86f438583004a3a896c97f8ba54c2aa1512e1c3bab3d2228ee79afe800a2",
+    "level": 1,
+    "reason": "直接提取明确评分的固定三项：贮藏、调节血量、防止出血。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文57–58页"
+  }
+]

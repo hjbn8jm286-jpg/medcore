@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:6",
+    "effectiveContentHash": "ad2c0039e0220ddbdfe9e6c7a0e90a76fe7dffdc08b9da9621bc2702bed2e48a",
+    "level": 2,
+    "reason": "本题情境与教材“夺血者无汗”例证同构；用津血同源与相互资生这一熟悉关系即可区别气津、精血等干扰，不需要新病情判断。",
+    "confidence": "medium",
+    "basis": "第93页；A；题意为教材理论而非给出诊疗方案。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:20",
+    "effectiveContentHash": "24c5c24b85a0176a87f8aea6f3a88fd79a8aac329c14581be31652ebfeda02ed",
+    "level": null,
+    "reason": "气的运动一语即构成标准定义，且参考答案止于此； 评分另要求列升降出入、解析也未补足。完整答分边界与模型不一致。",
+    "confidence": "hold",
+    "basis": "第80页可支持气机定义和基本形式，但需让参考答案与评分对齐，不把原缺项当作难度。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:193",
+    "effectiveContentHash": "788489a99bfdc9352ab7c01ce9a56c75f7b59207e7c5a69b43c29eea399e239b",
+    "level": 1,
+    "reason": "从人精生理功能的固定列表直接识别抗邪与化气、血、神；不把气的统摄列入。",
+    "confidence": "high",
+    "basis": "第46页习题和章内题解；ABCD。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:202",
+    "effectiveContentHash": "09b96d71831dafdbf12ca48d1e9f9ecc66389d9c486ef714e8b81425f5045b02",
+    "level": 2,
+    "reason": "必须分别说明精气、精神、神气间的熟悉关系，而不只列三条定义；无外加情境。",
+    "confidence": "high",
+    "basis": "第49页习题模型与解释均明确完整双向关系的范围。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:507",
+    "effectiveContentHash": "406501406a8e213236aa1ceed8ec856f29805760a90983f532e9acf9f4c2df0b",
+    "level": 1,
+    "reason": "直接回忆水谷之精参与化血的两个成分，肾精已在题干给出。",
+    "confidence": "high",
+    "basis": "第85页；营气、津液；并列两空的顺序在语义上可交换，建议检查自动判分。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:184",
+    "effectiveContentHash": "8364d170bf40ef5ec20d32ba561ef963632b8f5b6a4ee8b21d504aa8b82cf7b6",
+    "level": 1,
+    "reason": "由定义性的“活力很强、运行不息的极细微物质”直接再认气。",
+    "confidence": "high",
+    "basis": "第43页习题题解；B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:21",
+    "effectiveContentHash": "7f8d3ebaff1bb00cbad8b65ea1c2564410c18862389c7fc4b77afa4438a3535d",
+    "level": 1,
+    "reason": "复述气化的定义及所包括的代谢和相互转化，例子不是必答。",
+    "confidence": "high",
+    "basis": "第81页；答案模型与三条评分点对应。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:194",
+    "effectiveContentHash": "ca51c48928b70cebcea3d7f589896397f82d4dd3fa7b17d65ea6584e69df9262",
+    "level": 2,
+    "reason": "区分参与气形成的脾胃、肺、肾与一般参与生理活动的心，按来源分组而非应用新病例。",
+    "confidence": "high",
+    "basis": "第46页习题题解；BCDE 没有漏掉胃主受纳。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:515",
+    "effectiveContentHash": "1d0ac713c0cc2e7432340102d9c41b3cdba3e01d81cfa1d92c474b098b70de93",
+    "level": 2,
+    "reason": "将共同来源与营卫在性质、循行部位、功能上的区别作成组对照。",
+    "confidence": "high",
+    "basis": "第84页；模型与解释均给出来源、性质、运行、功能。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:554",
+    "effectiveContentHash": "341f778e72c88efc72dfa95807b86fa6d1111aeb7a7b430f75d27c1d6599a2fe",
+    "level": 1,
+    "reason": "直接回忆教材的两个标准功能名。",
+    "confidence": "high",
+    "basis": "第86页；濡养、化神；并列两空语义上可交换，建议检查自动判分。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:185",
+    "effectiveContentHash": "8345f63e26fa2989a24753cedbc0cb725487856e2e6598ee4eb69ac7961aacf2",
+    "level": 1,
+    "reason": "按给定选项直接再认一身之气形成相关的三脏组合，不须解释来源。",
+    "confidence": "medium",
+    "basis": "第44页习题；C 是给定唯一最贴切组；勿把本题理解为排除脾胃中胃的贡献。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:22",
+    "effectiveContentHash": "d5ffc550aa86587c930c5c77c605deb045f46df5351d6f3cac158d61093571ee",
+    "level": 1,
+    "reason": "直接复述一切正常水液的定义，覆盖正常内在液体和分泌物。",
+    "confidence": "high",
+    "basis": "第87页，两条评分与答案一致；津与液细分在解析中作扩展。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:195",
+    "effectiveContentHash": "66762d05153abdca6bbede62a30fb7a5acd2700bfec229cb192c97a3e83e1bf2",
+    "level": 1,
+    "reason": "直接逐项识别五种标示的气机失调形式，无需按升降出入判断病例。",
+    "confidence": "high",
+    "basis": "第46页习题；ABCDE；“有”并非要求选项外形式也必须出现。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:563",
+    "effectiveContentHash": "7a67ef421ad8a02b91987679ef5729ef402e069f257b7a6aebba9d745d278125",
+    "level": 2,
+    "reason": "完整回答须区分气对血的三个方向与血对气的两个方向。",
+    "confidence": "high",
+    "basis": "第91–93页；答模和解释边界一致；无须新材料。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:186",
+    "effectiveContentHash": "7431d075664586125bd90c16928f30bb11eb7775e89b3fdcaaed43aa759c95e3",
+    "level": 1,
+    "reason": "由体温恒定直接回忆气的温煦作用这一固定对应。",
+    "confidence": "medium",
+    "basis": "第44页习题范例，B；题干并非要求阐述温煦凉润的动态平衡。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:196",
+    "effectiveContentHash": "093ca99485e52e2036e1f143e6f2ce2bcc95d48402f9803928a055175d97decc",
+    "level": 2,
+    "reason": "按上走息道和贯心脉两组已学功能识别呼吸、语言、发声、心律，排除生殖。",
+    "confidence": "high",
+    "basis": "第46页习题题解；ABCD，心律为中医理论关联，不等同现代因果。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:187",
+    "effectiveContentHash": "a1a2785e6c3b2f99e18de8f46d8a81f70d4b5a7a547d1fcf59a4bb61ad3efa5c",
+    "level": 1,
+    "reason": "术语“最根本、最重要”直接对应元气的教材定义。",
+    "confidence": "high",
+    "basis": "第44页习题答案A。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:197",
+    "effectiveContentHash": "ec6049bf2f8c8264daa0a2a65da177b4e7c8dbf91f18811819ce3a965fbc71fd",
+    "level": 2,
+    "reason": "完整选择需要辨析卫气温养与营气营养、化血的成组差别。",
+    "confidence": "high",
+    "basis": "第47页习题题解；ACD。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:188",
+    "effectiveContentHash": "aff96fda4ebf4f0d8e7630ccd6cdb71a8bc25a49d29ff4e560918af28f75cf6f",
+    "level": 2,
+    "reason": "把呼吸与血运这两项同属宗气的已知组合，同只满足一项的心气区分。",
+    "confidence": "high",
+    "basis": "第44页习题；B，无病历推导。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:198",
+    "effectiveContentHash": "6b4b5835fff8e012578208e8789ccc63e294a0c55775f0844ec5784b65e51fb0",
+    "level": 2,
+    "reason": "根据气、脉、邪与血运的熟悉关系识别推动、温煦和固摄均参与，而不仅仅是直接推动。",
+    "confidence": "high",
+    "basis": "第47页习题题解；ABCDE，题意为列出的影响因素，不要求选项包含血液质量。"
+  }
+]

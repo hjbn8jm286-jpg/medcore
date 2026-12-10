@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:470",
+    "effectiveContentHash": "44233fbdb7f91c4e35997b2a03ed11c57c58a147d0a3d6e7f0aeda579927b104",
+    "level": 1,
+    "reason": "直接识别臀上神经经梨状肌上孔的固定通道。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·骶丛分支和梨状肌上、下孔"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:471",
+    "effectiveContentHash": "2d81993df99c56ad3349cdf608692f2f920d98bd22713a491c2841b7a481c1e6",
+    "level": 1,
+    "reason": "咀嚼肌本体感觉与中脑核是教材的固定对应，题中中脑一词也直接指示。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑干感觉核"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:472",
+    "effectiveContentHash": "01dc46a9ad7d2bdbe179fcf8b2f62b6c86362940374688a44d9072fa6bb05190",
+    "level": 1,
+    "reason": "直接复认颈下与第一胸交感干神经节通常合并。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·颈交感干与颈胸神经节"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:473",
+    "effectiveContentHash": "7b092a94ddad441bec289da98c71149aa27ea2521590cad41bef25401ca57d44",
+    "level": 2,
+    "reason": "需在同一三神经的排列选项中区分内外顺序，不只是认一名称。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑桥外形、延髓脑桥沟"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:474",
+    "effectiveContentHash": "c62a49f6123a19687f75703136b735af934ad033518d62c34d6cf36ea4b20935",
+    "level": 2,
+    "reason": "在同组感觉核里按感觉种类与换元级别分类。解析最后的脊神经节是躯干四肢的首级，不能读成头面部首级。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·三叉神经脑桥核、三叉丘系"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:475",
+    "effectiveContentHash": "d365e621c9060261144845cfe8f80c71d96e48e5a768687dbf302b090a9fd122",
+    "level": 3,
+    "reason": "将第1、2趾相对缘感觉减退或小腿前群无力定位到腓深神经；其中任一典型定位即可在备选中锁定，不需两条独立必要线索。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·骶丛·腓深神经、腓浅神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:476",
+    "effectiveContentHash": "f70828dcb0bd2f8e950aa1143b4058ec5e1176f9177493f58cfc05364fbec89b",
+    "level": 3,
+    "reason": "按前臂外侧皮区或屈肘/旋后异常定位肌皮神经；前一特异皮区已足以从备选锁定，余线索验证。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·臂丛·肌皮神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:506",
+    "effectiveContentHash": "c3695db17df447a6f67c0231834fce0edc35261c9ee47c8a63ae466d223195a1",
+    "level": 1,
+    "reason": "桡神经深支穿旋后肌为教材直接走行；卡压提示不参与选项所问的肌名定位。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·桡神经深支、骨间后神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:520",
+    "effectiveContentHash": "2e8f68286895cc66262ba8dc97526462f46f1c2a1743858523c20360cedbbb6c",
+    "level": 1,
+    "reason": "在腮腺内分支至面肌是面神经的直接教材特征；无需另作鉴别推理。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑神经·面神经腮腺内段"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:616",
+    "effectiveContentHash": "4d2ff909851a7d855689bb958ccfed2e0bea5ba9ca49f68b8739279a1525dabf",
+    "level": 3,
+    "reason": "根据甲状腺邻近关系将术后嘶哑线索定位喉返神经，作单步教学推断。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·迷走神经分支、喉返神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:635",
+    "effectiveContentHash": "a91b5f27e68166cd9bb4bd988dce79a2045135ca97a124c6337809eaf71ab0ef",
+    "level": 1,
+    "reason": "听觉第一级神经元与蜗螺旋神经节是固定关系。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·听觉传导通路、蜗神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:637",
+    "effectiveContentHash": "1c079db34483dd93ba2fbdb606dca04a6aeabb654700198b551cb2b0cc08e1d7",
+    "level": 1,
+    "reason": "成人脊髓下端约第1腰椎体下缘的直接记忆。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓的位置"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:638",
+    "effectiveContentHash": "c28a0a3e7c109c7a07fe39060c463e21fd76d5de32346619533290291977dd50",
+    "level": 1,
+    "reason": "直接复认躯体运动中枢的两个相邻皮质区。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·大脑皮质功能定位"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:653",
+    "effectiveContentHash": "3b1fd7327645c446e2960a9567f41c02c5399a7a93a7b5349bcd50d506f0761e",
+    "level": 1,
+    "reason": "题考教材固定解剖位置记忆，无病例或图示换算。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脊髓位置、终池与腰穿教材段"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:654",
+    "effectiveContentHash": "461718507a896702642d0f2ae0292b8a3f662bdf4252a15291cbc53b23a352f8",
+    "level": 1,
+    "reason": "腹后核是躯体感觉的中继站，直接复认。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·背侧丘脑与感觉中继"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:655",
+    "effectiveContentHash": "6f43cf28fce59d96885ebc39e771495617896beb7782a3a9567c1568a9b891d5",
+    "level": 1,
+    "reason": "尾状核、豆状核等为固定组成；“等”不排除本版另列其他结构。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·端脑基底核"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:656",
+    "effectiveContentHash": "580093d49f0e7250615f65ad4854ce58510186294943036516e42abdb82c25fd",
+    "level": 1,
+    "reason": "内侧面用顶枕沟分隔顶叶和枕叶，直接识别名称。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·大脑半球内侧面"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:657",
+    "effectiveContentHash": "b3875ef611b13a63c0143397f4eebb5a256b7dd4635ea9a8424cbeec7646f59c",
+    "level": 1,
+    "reason": "第四脑室向下连续到中央管，固定交通。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·第四脑室与中央管"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:658",
+    "effectiveContentHash": "845a4d90b0e4adea5e650b40742da78a52cf72735dfd8176208b9985b2aa0ad3",
+    "level": 1,
+    "reason": "嗅神经为感觉性脑神经，是固定分类。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑神经·嗅神经"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:659",
+    "effectiveContentHash": "54bbda88c074d9734fafe6b3cce40d2279d3618e70d7fc5dd668f38b805c6a1b",
+    "level": 1,
+    "reason": "副神经支配胸锁乳突肌、斜方肌，直接复认。",
+    "confidence": "high",
+    "basis": "本版《人体解剖学》第六版·脑神经·副神经"
+  }
+]

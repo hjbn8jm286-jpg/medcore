@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:278",
+    "effectiveContentHash": "bfc5d27d3d557afccead4f685360a101b887a2dd4cab8b151029a4c6b3fa49d4",
+    "level": 2,
+    "reason": "从肉膜平滑肌可舒缩辨识皮褶与温度调节的功能联系。",
+    "confidence": "high",
+    "basis": "解剖6版第107页阴囊；B唯一，非推断新温度情境。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:582",
+    "effectiveContentHash": "a64ab1da7c7ebd7fa84d9934ce4d74ae3f91977ba18f136f7598d8c07186eb58",
+    "level": 2,
+    "reason": "按精子和三种附属腺分泌物区分精液来源，排除膀胱。",
+    "confidence": "high",
+    "basis": "解剖6版男性生殖器总述及第106–107页附属腺；ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:944",
+    "effectiveContentHash": "bb4a3b6c0cf4d9fc00ac06faae8668a220d605c1d6c4201db030832f61a934e2",
+    "level": 1,
+    "reason": "沿教材已有顺序回忆输精管四部分，并填最短、最长和教材描述的固定部位。",
+    "confidence": "high",
+    "basis": "解剖6版第106页输精管；多空为固定事实，不提供操作指导。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:279",
+    "effectiveContentHash": "56b117529f27aa696accdff6116c098d99d1ce7fb8255ee0398ccabcc69aa6ed",
+    "level": 1,
+    "reason": "直接认出肛提肌这一盆膈主要承托肌。",
+    "confidence": "high",
+    "basis": "解剖6版第116页盆膈和肛提肌，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:787",
+    "effectiveContentHash": "61d7fc5a1de5a36f3582e8cd2dc0bdb94a4b2c352811e77f2fe85d1d5480cd32",
+    "level": 2,
+    "reason": "核对前列腺位置、包绕关系及形态，并区分实质性与囊性、底体尖与错误分部。",
+    "confidence": "high",
+    "basis": "解剖6版第106页前列腺，BCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:945",
+    "effectiveContentHash": "99cc50d492b3b54295ea6677ec804034d3874c67c7e8969c74ebc1f4073f293d",
+    "level": 2,
+    "reason": "按尿流方向辨识三部，并在同一分部框架上转换前、后尿道的临床分组。",
+    "confidence": "high",
+    "basis": "解剖6版第109页男性尿道；膜部最短、书内括约肌命名。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:282",
+    "effectiveContentHash": "2fdc5bbe40236603ef0f0b8ce6989ba8638610e7678b6f900ca36265de656b76",
+    "level": 1,
+    "reason": "由会阴共同肌附着点直接认出会阴中心腱，分娩是情境背景。",
+    "confidence": "high",
+    "basis": "解剖6版第116页会阴中心腱，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:788",
+    "effectiveContentHash": "4f18be1a4bb1df2603222525c824753a0d579448161d26c9ff9ecc4c20b5cad6",
+    "level": 2,
+    "reason": "核对附属腺而非生殖腺、位置和排泄管开口，结合分泌功能选ACDE。",
+    "confidence": "high",
+    "basis": "解剖6版第107页尿道球腺，完整四选。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:946",
+    "effectiveContentHash": "c7809ef475e981f8d1f616e8256aa1577c05256d69290e9f07238fe12ef0df0b",
+    "level": 1,
+    "reason": "直接复述阴茎弛软状态下两弯的顺序和恒定弯。",
+    "confidence": "high",
+    "basis": "解剖6版第109页男性尿道，题面已给体位状态。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:286",
+    "effectiveContentHash": "326a85f27b5dfc480781cf5b3d44841447bceeb67ab0c99fd5660cb1c4d67f0d",
+    "level": 1,
+    "reason": "白膜后缘增厚并突入的固定结构名为睾丸纵隔。",
+    "confidence": "high",
+    "basis": "解剖6版第105页附近睾丸段，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:849",
+    "effectiveContentHash": "2a449d8691433168e9d7563f00b59fbc67feb5069f72c696f54b04ba3f27a2dd",
+    "level": 2,
+    "reason": "区分女性输送管道、性腺和泌尿道，选阴道、子宫、输卵管。",
+    "confidence": "high",
+    "basis": "解剖6版女性内生殖器总述，ABC。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:287",
+    "effectiveContentHash": "7b4d4d557732ae194ca67281d14c319ad4d8b986683be2233b8032f3bafca45e",
+    "level": 1,
+    "reason": "直接回忆精直小管在纵隔内吻合为睾丸网这一特定事实。",
+    "confidence": "high",
+    "basis": "解剖6版睾丸及其小管段，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:850",
+    "effectiveContentHash": "2b127fb91ba6c1288d2e4a6464f1f9a5bfd624b374ffff8a523350b63dbf09e6",
+    "level": 1,
+    "reason": "列举生殖细胞、繁殖和性激素三个固定功能，排除非生殖系统功能。",
+    "confidence": "high",
+    "basis": "解剖6版生殖系统总述，ABC；无细分类辨析。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:288",
+    "effectiveContentHash": "bc5c6ae78473721ede601fa2369480ca72a4544e8895742101b9103ef240ccb7",
+    "level": 1,
+    "reason": "直接认出处女膜为阴道口边缘的黏膜皱襞。",
+    "confidence": "high",
+    "basis": "解剖6版女性外生殖器段，A；内容仅定位。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:851",
+    "effectiveContentHash": "9ad7fe9b141c3d59bf746031a4ff272418bdf39c7c5b2bd42c4e17d8fecb64a3",
+    "level": 2,
+    "reason": "沿小管、网和纵隔辨认睾丸内结构，排除附睾管。",
+    "confidence": "high",
+    "basis": "解剖6版睾丸及附睾段；ABDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:289",
+    "effectiveContentHash": "99ac4f9d81ae862530d78d82437f44e454f150e974a9953d8e4f2844f05d1e24",
+    "level": 1,
+    "reason": "直接回忆经产妇宫口典型横裂形态。",
+    "confidence": "high",
+    "basis": "解剖6版第111页子宫腔和子宫口，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:852",
+    "effectiveContentHash": "cf7732af36101409f34f3ec6288227c3a164d61829f3e5374f0a4661b5c1fbf0",
+    "level": 2,
+    "reason": "核对输精管起始、各部和壶腹，区别最长的盆部与腹股沟管部。",
+    "confidence": "high",
+    "basis": "解剖6版第106页输精管段；ABCE；教材所述位置非临床操作。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:290",
+    "effectiveContentHash": "7f11d092ecc53d079a6ce4525bef21790772ee12e07db266f441b2ece2daa9d8",
+    "level": 3,
+    "reason": "把造影剂经管进入盆腔作为已观察线索，推出腹腔口通畅，不能推出排卵。",
+    "confidence": "high",
+    "basis": "解剖6版第84页腹膜腔通连与第110页输卵管；一步把影像描述应用到通路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:853",
+    "effectiveContentHash": "dee307ea6ac6613888165d0e1be1c6faadb19f7a5448fc19732ff195cda2a6f0",
+    "level": 2,
+    "reason": "逐项辨别阴囊层次、腔内容以及阴茎分部、尿道口和海绵体组成。",
+    "confidence": "high",
+    "basis": "解剖6版第107–108页，ABDE，C错误为把根换成颈。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:345",
+    "effectiveContentHash": "bdde831ba2e2e77ef44b130d406ee99c5e9d5069b10239e7f5bf9631f15eb4b8",
+    "level": 3,
+    "reason": "根据切除同一器官后两项功能同时消失，识别卵巢兼具生殖和内分泌功能。",
+    "confidence": "high",
+    "basis": "解剖6版第110页卵巢；临床外壳提供后果线索，但无独立多步诊断。"
+  }
+]

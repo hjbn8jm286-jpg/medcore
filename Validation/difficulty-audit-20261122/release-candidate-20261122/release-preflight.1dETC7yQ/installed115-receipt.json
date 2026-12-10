@@ -1,0 +1,9 @@
+{
+  "version": "0.2.98",
+  "build": 115,
+  "exeSHA": "d4ff8859b6e2e1d40ce663e60e6eb5dbbb33194cc72f178e22c38dfd1f2df2d2",
+  "verifiedAlias": true,
+  "studyStoreChanged": false,
+  "qaSignedSmokePassed": true,
+  "rollbackVerifiedBuild": 114
+}

@@ -1,0 +1,1333 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:235",
+    "effectiveContentHash": "52d801d82ef0cf9c567ff381ac42d1a0b308eb2b383aeef24785c104843b6e15",
+    "level": 1,
+    "reason": "直接辨认网膜囊是小腹膜腔；网膜孔与大腹膜腔相通，不是腔外结构。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:229",
+    "effectiveContentHash": "0cff4c3aad8835793cc48cecd109ff65c5d63c90e641a461039ec16ec9b66bc3",
+    "level": 1,
+    "reason": "从牙冠、颈、根、髓中再认口腔暴露部分为牙冠。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:228",
+    "effectiveContentHash": "43a4a028cac27909c3dc04f413a98dba37433086698ff4af1a82ab97bc356190",
+    "level": 1,
+    "reason": "回忆壁、脏腹膜间的潜在腔隙及少量浆液，完整定义，无额外推理。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:718",
+    "effectiveContentHash": "e24458fe306d37472b5f5d1cda5a7899b96fdc063b43991573752e1dd01feeab",
+    "level": 1,
+    "reason": "回忆消化系统两部分为消化管与消化腺，不是给消化管分段。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第一节 概述；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:234",
+    "effectiveContentHash": "21effd60d4dd874d7df0edc635577734caa18252397561fdb3c0280afe287ceb",
+    "level": 2,
+    "reason": "以近乎全被腹膜包绕为界，在肾、胰大部等对照中选空肠、胃、阑尾。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:531",
+    "effectiveContentHash": "f49dc4edd382f59e898528ffb327458125b70630e971817f2f7d046027318d78",
+    "level": 2,
+    "reason": "两处弯曲的方向要联系教材里的熟悉镜检意义；无新情境。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Independent blind re-read of full model answer."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:233",
+    "effectiveContentHash": "1196453002ec76f1476eb81646ad16e8238535b4527dc9b290d76f81dc9ac8da",
+    "level": 1,
+    "reason": "两小问分别直接检索大乳头在十二指肠降部、阑尾附着盲肠，键 B/E；两事实互不依赖。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:528",
+    "effectiveContentHash": "bfb5bb034f4995f2146a9ed7641072d2dc1ebf6cb18c29b665cdfb1da14a5895",
+    "level": 1,
+    "reason": "直接再认同一括约肌控制胆汁排出且防止肠内容物逆流这组成套功能，题面没有应用情境。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第三节 消化腺；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:230",
+    "effectiveContentHash": "1694f289afce5bc206fb29dd925dd47b3d1a6172d4cf9982966fda3d72e64fd0",
+    "level": 1,
+    "reason": "单一肌肉功能回忆：双侧颏舌肌使舌前伸。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:236",
+    "effectiveContentHash": "343d17ad2baa577c0d0fe50ae882b75db91782e3595ff5495d36f4ef93adb483",
+    "level": 1,
+    "reason": "直接定义贲门为食管入胃处；解析椎体定位不是题干另一个任务。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:719",
+    "effectiveContentHash": "c7101191122a934cd5c5bed91b3770ab801cb01e1e112c139ed1e1b5642212a1",
+    "level": 1,
+    "reason": "直接回忆定义的两个端点；中点关系对称，两空互换在解剖上等价。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第一节 概述；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Blind second read; B114 fill-in uses model answers and self-review."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:517",
+    "effectiveContentHash": "06ad14c3ef44e8cc28b74275451b8e4a6baf99aa8399e4bf102e2b24c1e329c8",
+    "level": 2,
+    "reason": "按腹膜覆盖辨别降部和水平部十二指肠、腹部输尿管、肾，排除横结肠和脾。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:532",
+    "effectiveContentHash": "6b51df0153f31bb04537f49c1345efeda847d1306ccacdabd874fd9e7f9229c6",
+    "level": 1,
+    "reason": "复述腹膜的固定功能清单，不要求推演腹水等临床情境。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "Independent peer confirmed required scope."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:231",
+    "effectiveContentHash": "27e877ffb5e39e0eb4c8da6e98b0fb77ca869bc31e66703e0a1d465fd5f145f3",
+    "level": 1,
+    "reason": "直接回忆通常男性盆腔最低腹膜陷凹，位置为直肠膀胱陷凹；未设体位变化场景。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:237",
+    "effectiveContentHash": "2ade190a42aad07a25226d80fd175b12bc3646e999d0a984d9e830f01f9ba75e",
+    "level": 2,
+    "reason": "区分大小网膜，复述大网膜从胃大弯垂下后返折到横结肠的层次和上下关系。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:731",
+    "effectiveContentHash": "81259da8a11f2f34621d646dae7870d7739c508eccd6c99422059cae4b2a4ce0",
+    "level": 1,
+    "reason": "直接回忆三处成组位置；完整键依次为咽食管相续处、左主支气管交叉处、膈食管裂孔；解析引用原卷多选第5题，单道使用不自足，但键完整。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:526",
+    "effectiveContentHash": "fc6f997ba49854a9c3eae88edc934c110de8e855e6c2d2efecdaadd64e2d1a52",
+    "level": 2,
+    "reason": "区分各舌乳头分布及感觉功能，选轮廓、菌状分布与丝状最多且司一般感觉，排除两项混淆。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:735",
+    "effectiveContentHash": "837944b6000a6193aa4ea63177ad5f94a4bc4adc56961c4213dc022c76a80203",
+    "level": 2,
+    "reason": "比较三对腺体的位置与腺管开口；过时题号影响解析，但不影响自足的参考答案。",
+    "confidence": "medium",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Independent peer distinguished sublingual duct outlets."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:232",
+    "effectiveContentHash": "0a9add6bf067e69823a634fdebb28835282485955785622bfdca9309f30ca2b7",
+    "level": 2,
+    "reason": "以前、两侧覆膜且后面贴腹后壁这组关系区别腹膜间位与内位及完全无覆膜。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第四节 腹膜；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:518",
+    "effectiveContentHash": "b8b9a87c6956bc124842f225fc654aa826dceed0586931eec4fde0355ea56da9",
+    "level": 1,
+    "reason": "定义幽门为胃出口与十二指肠接续；完整参考答案附相邻幽门瓣与括约肌，未要求在情境中应用。",
+    "confidence": "high",
+    "basis": "第六版电子正文，第二节 消化管；以有效题干、完整选项及键/参考答案、解析为评分路径依据。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:243",
+    "effectiveContentHash": "3d2f029156111b2e5ed2d464c535a8a14f9dcd5abf19f0eeaed54f9f26f7b2d1",
+    "level": 1,
+    "reason": "直接判断鼻黏膜按功能分为嗅区和呼吸区，不要求定位嗅区。",
+    "confidence": "high",
+    "basis": "键正确；鼻黏膜教材段。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:242",
+    "effectiveContentHash": "1c81e81019979a0e3b801c3da3d3f63af963f67718f12e268dce35aad2475edb",
+    "level": 1,
+    "reason": "直接回忆喉腔三部的数目；完整分部已随正确选项给出。",
+    "confidence": "high",
+    "basis": "A，喉前庭、喉中间腔、声门下腔。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:238",
+    "effectiveContentHash": "199e55431b5341156378a042968e8fff19fcab7cdc2550b07fdde2ea62b746a5",
+    "level": 1,
+    "reason": "直接复述胸膜隐窝的标准定义，反折和肺缘未完全占据构成同一定义。",
+    "confidence": "high",
+    "basis": "参考定义与教材胸膜隐窝相符；例子不另作必答。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:758",
+    "effectiveContentHash": "1b62e37a2d1fe88cdc4f7afe079c1b9d6f955ec1e2189fe5293e0d01a7224d1d",
+    "level": 1,
+    "reason": "直接回忆鼻的三个组成部分；没有进一步划分。",
+    "confidence": "high",
+    "basis": "三个空与参考答案顺序对应。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:756",
+    "effectiveContentHash": "0a89cea681b1c25d7ec9a95537373a55bea5661004167d0267cf01b1ac7d4799",
+    "level": 2,
+    "reason": "从外侧壁的三对鼻甲中选全，排除属于外鼻的鼻翼及内侧壁的鼻中隔。",
+    "confidence": "high",
+    "basis": "ABD；本版固有鼻腔内外侧壁结构。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:239",
+    "effectiveContentHash": "ae85498c9fe61a1e492379beaa2d93e8879528fc474d45de03e4733ad0f3be81",
+    "level": 2,
+    "reason": "按宽短、叶数、裂及心切迹比较左右成组差异。",
+    "confidence": "high",
+    "basis": "左右肺形态；膈及心位置在解析中，不是额外必需答点。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:240",
+    "effectiveContentHash": "78d1b80d7e4070819455fe88bdae07fb4f0209b28d123adcbf181ec6835f352b",
+    "level": 2,
+    "reason": "解释已讲授的胸廓、膈、胸膜负压及润滑机制，不处理新条件或竞争机制。",
+    "confidence": "medium",
+    "basis": "参考答点明确必要结构连接、胸廓增容及胸膜腔压力；无诊疗要求。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      4
+    ],
+    "adjudicated": true,
+    "review": "Independent peer checks exact 6e taught mechanism; not legacy local ID 240 from a different package."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:244",
+    "effectiveContentHash": "71418315c8b14483b266338713941d8e00bb219fdf501420df12960fcd50040a",
+    "level": 1,
+    "reason": "两个子题各从一个直接特征识别喉结和声带突，两个答案互不依赖。",
+    "confidence": "high",
+    "basis": "配伍文字键A/B；喉软骨形态。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:536",
+    "effectiveContentHash": "a027ab58004da926ab37fa5441bd7e9223a8ebf0302443d757962b66ff13e088",
+    "level": 1,
+    "reason": "直接认出参与声门裂和发声的声襞，其他词不需要再推演。",
+    "confidence": "high",
+    "basis": "C；声襞与声门裂的前部相符，解析不排除后部结构。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:760",
+    "effectiveContentHash": "3986996b14c06b75d10e2bbf4bf7ebecfaeb1e1d7c4722c3d4f516630ee2bd66",
+    "level": 1,
+    "reason": "直接复述声韧带的来源、形态与前后附着，属于一个标准定义。",
+    "confidence": "high",
+    "basis": "弹性圆锥上缘游离增厚，连甲状软骨前角与杓状软骨声带突。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:759",
+    "effectiveContentHash": "e601052ad86baf89a2a8dec7810bf3c10917e35765a34777bc4ef4846e01d988",
+    "level": 1,
+    "reason": "按题给顺序补入鼻中隔、鼻咽、鼻前庭、固有鼻腔；四个事实可独立回忆，没有新方位推导。",
+    "confidence": "high",
+    "basis": "参考答案和完整原文的分区、开口。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:757",
+    "effectiveContentHash": "c0a2bd2403cf80c17a836002dfd64d43062d6b5bd58bcd964045de7b20df0ba0",
+    "level": 2,
+    "reason": "区分软骨、圆锥上下缘和环甲关节的不同作用后，选全正确陈述。",
+    "confidence": "high",
+    "basis": "CE；教材喉连结段明确声韧带和弹性圆锥附着。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:537",
+    "effectiveContentHash": "5240798b1abbe030067672937f621435c3517cd8c1a205f836c444cd699ba908",
+    "level": 2,
+    "reason": "按每一条同名体表标志线比较肺缘和胸膜界，四组数值可由原表读取，未给患者或图像转换。",
+    "confidence": "high",
+    "basis": "第六版表3-2对应6/8、8/10、10/11、T10/T12；肩胛线差一肋已正确保留。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:241",
+    "effectiveContentHash": "4e13b3bcaa5d1cfb776ad3a3aa17ae6c91663b4edee5b73e984facb38b3b9745",
+    "level": 2,
+    "reason": "按分区单位的层级与连接结构分类，对照肺叶、肺段、肺根；「论述」标签本身不等于多阶段推理。",
+    "confidence": "high",
+    "basis": "参考答案明确三项区别及关键结构；不要求病例迁移。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:540",
+    "effectiveContentHash": "d6977f95d08707bb72d7f7c8e0dae431435d7e348a7444671422f2fef7737c74",
+    "level": 2,
+    "reason": "按软骨边缘附着及浅表位置辨识环甲正中韧带，单一解剖关系，没有操作情境。",
+    "confidence": "high",
+    "basis": "B；教材弹性圆锥前部的原始定义。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:761",
+    "effectiveContentHash": "c77d0bde7f55d7915f2ce6b55e84e6806c056051047f2f74c3ed77ed8754b031",
+    "level": 1,
+    "reason": "直接复述声门裂的边界和最狭窄这一教材定义，不需由症状推导。",
+    "confidence": "high",
+    "basis": "位置包括声襞及杓状软骨基底部，和解析一致。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:914",
+    "effectiveContentHash": "69f6e5ce2b0f3d61f0728d2ec1302074b6a988a1a19ddeb7506bbd171b0b8dc1",
+    "level": 1,
+    "reason": "两个固定类别可直接回忆。",
+    "confidence": "high",
+    "basis": "下呼吸道教材分类为气管及各级支气管。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:766",
+    "effectiveContentHash": "0c5d6d8661d964ea99d92de7a983f682b2a6f605b71030ac7831892b4e1b1ea0",
+    "level": 2,
+    "reason": "按是否通过肺门对五项归类，区分气管与主支气管，并保留血管淋巴。",
+    "confidence": "high",
+    "basis": "BCDE；肺门/肺根教材段支持。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:538",
+    "effectiveContentHash": "fdb0f7a9c8be2107b93b5bb829adb1cd9ab29a54c00f9b8533516d941dcc6900",
+    "level": 2,
+    "reason": "先辨纵隔六面外界，再辨胸骨角与心包两种内部分界；按已学结构层级说明，无新推理。",
+    "confidence": "high",
+    "basis": "第六版纵隔分区原文及参考答案相合。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:539",
+    "effectiveContentHash": "7862872ef4a7a0591cd7919c80b107e7f040709b9a91336200f5dd25e26efeaa",
+    "level": 2,
+    "reason": "按上、前、中、后四个既定区域归类主要器官；广度高但可逐区用教材图表直接复述，不需综合证据归因。",
+    "confidence": "high",
+    "basis": "第六版纵隔原文包括后纵隔主支气管，不能用其他分区体系改变参考键。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:566",
+    "effectiveContentHash": "5d43967799474a7d3f208361dc353af3f3f1eea3029ab07bcdd1ad5b52c22cf3",
+    "level": 1,
+    "reason": "直接记忆正常肾纤维囊可与肾实质分离。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：纤维囊与肾表面关系",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:246",
+    "effectiveContentHash": "49a862fb4ba2fac0e1477244d3e3474afe8bb0199cb58b580403d282d37b0f97",
+    "level": 1,
+    "reason": "直接再认标准肾区体表标志；叩击痛没有增加定位步骤。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：第12肋与竖脊肌外缘夹角",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:251",
+    "effectiveContentHash": "39ebe5872861397136298fe4de4bdfffb657cf2e8a81b8a4847829702a9fd6f1",
+    "level": 1,
+    "reason": "直接定义肾盂，说明构成、所在及续接。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99页：肾盂由肾大盏汇成，出肾门后续输尿管",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:777",
+    "effectiveContentHash": "aaf3b3b153d868f71e17cdee34a35844fb7b9d21246f34dcc62be3a3405b114b",
+    "level": 1,
+    "reason": "题干给定上下轴，只复述该轴的三项顺序，不需换算前后轴。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版第99页：肾蒂两轴排列",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Independent 6e p. 99 check."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:247",
+    "effectiveContentHash": "b84eb5e523d7c744d0c1a8955e32964250739fd5a24fa9966fad4873ceecbd38",
+    "level": 2,
+    "reason": "区分共同固定因素与虚构的独立悬吊系膜。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100–101页：肾固定因素与被膜",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:245",
+    "effectiveContentHash": "284584c5fe21a50265d7d64d617507d30b5651030d765a26f6908237d5fbafb1",
+    "level": 1,
+    "reason": "肾乳头到体外是现成的固定路径，不要求从新阻塞定位或推演。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版第99、101–103页：肾盏、肾盂至尿道",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Independent peer criterion aligned to calibration route recall."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:546",
+    "effectiveContentHash": "c28eb125e1bbdd15f18bcaaa4e792b1d72e43df8cce884d35be10251e82a3bd3",
+    "level": 2,
+    "reason": "沿实质分区及尿液流向说明连续结构；没有病例或需推断的机制。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99页：肾柱、肾锥体、乳头、肾盏与肾窦",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:543",
+    "effectiveContentHash": "7f3e01f55e2091c6b85ea8c8af71631a84a7b2d1452685625ac43661a6450110",
+    "level": 1,
+    "reason": "分别按两条直接形态定义再认膀胱颈与膀胱底，文字键 D/C。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第102页：膀胱分部与朝向",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:253",
+    "effectiveContentHash": "ae93a87682e384c475e6787ff07cd551b116fe070419da30d563d5d43227f418",
+    "level": 1,
+    "reason": "直接再认右肾前面上部与肝右叶的固定毗邻。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：右肾前面毗邻",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:252",
+    "effectiveContentHash": "4301be008c6dc002c74cca6f7ab21213fac1dc83bc51911e2d48a855607aa486",
+    "level": 1,
+    "reason": "按明确参考答案复述定义、三部和三处狭窄，不需推导。",
+    "confidence": "medium",
+    "basis": "《人体解剖学》第6版电子版第101–102页：输尿管定义、分部与狭窄",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "Independent peer confirms complete model despite unspecific mark weights."
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:778",
+    "effectiveContentHash": "5036ed31b592c7476d114c9d63769bd697e39e52a217a09a82db42aaae3dfc9e",
+    "level": 1,
+    "reason": "直接填入版次指定的体表椎体高度。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：教材记肾门约平第1腰椎体",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:258",
+    "effectiveContentHash": "db627c4a425bc0770901726c701fa6a885217413303ca773e8a1d4b5f5b9c4d6",
+    "level": 2,
+    "reason": "辨别前后筋膜层按方向的融合、分离、跨行和最内被膜。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第101页：肾筋膜各缘与层间关系",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:545",
+    "effectiveContentHash": "83bf45dad9984560fad0e509e6b94090f0a761a163becf6ad090129f6dbde9e0",
+    "level": 1,
+    "reason": "分别回忆外形与一般位置的教材要点，无需图示或因果推导。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99–100页：肾外形、肾门和腹膜后位置",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:547",
+    "effectiveContentHash": "9c54a4e54998c6d2c548b6250df78c9ca4fb3c168169749d30203e4b79adf436",
+    "level": 2,
+    "reason": "沿形态和位置分项比较男女尿道，并区分其功能。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第103、109页：尿道形态、开口和分部",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:565",
+    "effectiveContentHash": "2563105350e8b327fdbf258aefa11612642d7086de4e8c5f98586a33109208db",
+    "level": 2,
+    "reason": "用教材中两个固定的临床例子辨析涉及的被膜；并非实际操作或新病例，文字键 B/A。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：纤维囊修补与脂肪囊封闭的例示",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:254",
+    "effectiveContentHash": "ec636d5367a2ac7e6ff2a1032b833149ba655baf6871e86d89aca0d5fd785c67",
+    "level": 1,
+    "reason": "直接再认成年女性尿道长度范围。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第103页：女性尿道长约3～5 cm",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:544",
+    "effectiveContentHash": "905036c0c2463fa758639b2db470d558f9debf1f1dcf803f4c9781fdde5fbfc9",
+    "level": 1,
+    "reason": "直接回忆肾窦的定义及主要内容物。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第99页：由肾门深入肾内的腔隙",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:935",
+    "effectiveContentHash": "1cf27324987928cf934a37306d9f414ddf2af692fda55f1e7ecce78fa7ad402c",
+    "level": 1,
+    "reason": "直接填入已学的标准三层清单及内外顺序。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：三层肾被膜",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:776",
+    "effectiveContentHash": "b5f0e55dca6767dea26b100e16ab429025450a8ec2cda0887657b0de708b4fb4",
+    "level": 2,
+    "reason": "在同一肋骨高度下分辨左右肾后面所跨部位；题目直接考教材的侧别对应。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第100页：左侧第12肋过后面中部、右侧过后面上部",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:844",
+    "effectiveContentHash": "af34a06984a27f289302f7057265bfbdc7a22cdb126cbc44087f8eaf15b400fb",
+    "level": 2,
+    "reason": "按输尿管行程将分部边界、同位置狭窄和共同临床意义一一对照，没有新病例要求。",
+    "confidence": "high",
+    "basis": "《人体解剖学》第6版电子版第102页：分段边界、三处狭窄与结石易滞留",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:290",
+    "effectiveContentHash": "e4b0009fecd0a1822280ebf5a0e8b61d6b4c42b0f5f1bd63ec1e727f250c7c5a",
+    "level": null,
+    "reason": "教材寒性收引可使气机收敛，宽泛题干下 A 与原键 E 都有依据。",
+    "confidence": "hold",
+    "basis": "第136–137页，寒为阴邪、凝滞与收引皆为本节内容。需限定“直接导致疼痛的性质”或更换 A 后再定级。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      null
+    ],
+    "adjudicated": true,
+    "review": "Two readers checked 6e pp. 136–137."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:23",
+    "effectiveContentHash": "8ceb3353dce9843ee4f27d4e9c8ae69167a5ceaa4db01f27cd502bd645afbf41",
+    "level": 1,
+    "reason": "复述六淫的标准定义和六类，并可直接补足由六气成为致病外邪的已学条件。",
+    "confidence": "high",
+    "basis": "第135页；参考释义加解释共同覆盖评分三点。",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:270",
+    "effectiveContentHash": "6781dd3d14c2978ebcfd46dd6ab21580e5df62de86f631ce60f9f06e53ada023",
+    "level": 1,
+    "reason": "直接回忆劳神过度主要耗心血、伤脾气所涉两脏。",
+    "confidence": "high",
+    "basis": "第144页；两空心、脾。",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:328",
+    "effectiveContentHash": "9315f80c279135914909f4f5e7b37ef73c7d1c54ed58cbd00b15cdfb0e5d583f",
+    "level": 1,
+    "reason": "按本版四个并列小标题逐项识别，不把另述的相互转化列作第五项。",
+    "confidence": "high",
+    "basis": "第135页；ABCD；明确要求本版小标题，故无宽泛书际争议。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:347",
+    "effectiveContentHash": "375921cf9351e7f31bb550a3fb39cca642684a091a49a41ee4e823284bec0172",
+    "level": 2,
+    "reason": "需比较六气与六淫的共同分类和差别，并指出同一种气候因素在什么条件下成为外邪。",
+    "confidence": "high",
+    "basis": "第135页；解释明确规定定义、共同点、转成致病因素的条件。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:541",
+    "effectiveContentHash": "cb7367563252ef7f616b4b4d94a54d48b6c473aa06d935192ac06d3ca5cf809e",
+    "level": 1,
+    "reason": "由教材固定性质“湿性黏滞”直选湿邪。",
+    "confidence": "high",
+    "basis": "第138页；配伍文本键E。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:291",
+    "effectiveContentHash": "a038a05870f19489232d736b1f68cbd0971e8980fb110eb43d580f0122b0ed18",
+    "level": 2,
+    "reason": "将腠理闭塞与筋脉拘急看作同一典型收引关系，区分其他外邪可能导致的运动不利。",
+    "confidence": "high",
+    "basis": "第137页；B，寒性收引。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:345",
+    "effectiveContentHash": "3660e369af371c384e649a160165dc375f7e39f6fd283a3b462e97b13eecfdd1",
+    "level": 1,
+    "reason": "直接复述痰饮的形成、产物属性及稠浊与清稀这一定义差别。",
+    "confidence": "high",
+    "basis": "第144页；解释明确三项要求。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:329",
+    "effectiveContentHash": "b9d0ea3e84872ee695bb6261085c574c1ec982be38467a6c0ffb34785f4a7c38",
+    "level": 2,
+    "reason": "典型伤津特征支持燥、暑、火热；风邪开泄可能汗出，不等于教材将易伤津列为其典型特征。",
+    "confidence": "medium",
+    "basis": "第137–139页；BCD，暑升散、燥干涩、火热耗津；不是说其他外邪任何情况下绝不伤津。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": true,
+    "review": "Dispersed blind peer and independent checks of 6e pp. 136–138."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:348",
+    "effectiveContentHash": "d5bb487acd01e0ba5a232ae41b37fcf50787294be211059bed10015397cf0de2",
+    "level": 2,
+    "reason": "比较两类熟悉阳邪的共同伤津耗气及季节、挟湿等差异，无新病例。",
+    "confidence": "medium",
+    "basis": "第137–139页；暑性升散易扰心神之签名教材锚点可核；完整作答不要求推导新病例。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Root re-read model and core scope."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:542",
+    "effectiveContentHash": "9c6ef8d7c4e58385388ea6591d47a53adf68f14bc49b1c8f4d840a7dd33d67b4",
+    "level": 1,
+    "reason": "由教材固定性质“燥性干涩”直选燥邪。",
+    "confidence": "high",
+    "basis": "第138页；配伍文本键D。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:292",
+    "effectiveContentHash": "833681db1d76766328d4a535548ef232813546c734bf65df470768cac4fc3ce4",
+    "level": null,
+    "reason": "B 是最直接的凝滞阻滞机制，但教材亦明列 C 所涉伤阳到冷痛的链条；题干未限定最直接，暂缓。",
+    "confidence": "hold",
+    "basis": "第136–137页；B 为疼痛最直接的教材机制。题干“各种”偏宽，但A是收敛、闭腠的描述，非本题直接阻滞机制。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Independent peer specifically found competing C in 6e p. 136; A describes closed pores rather than vascular pain."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:346",
+    "effectiveContentHash": "92b2de92d41e937a8022e31ddf846dd33c0ac01840e20801da295e4ae201bbca",
+    "level": 1,
+    "reason": "直接复述瘀血产物定义及离经积存、脉内或组织留滞两类。",
+    "confidence": "high",
+    "basis": "第146页；血瘀是病机的辨析属说明，不是另一独立解题任务。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:330",
+    "effectiveContentHash": "f3ade67ebbb59ef4b09ebe185a500fbfc69ec2f6b0086f48c7108c9a2a95e923",
+    "level": 1,
+    "reason": "逐项回忆本章疠气致病固定特点，不需鉴别新的传染情境。",
+    "confidence": "high",
+    "basis": "第139页；ABCDE，指传统概括非个案绝对判断。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:517",
+    "effectiveContentHash": "cc50014bd511c51dc3307af7b23a28317e38100700c7dae9efa72267d63d8d98",
+    "level": 1,
+    "reason": "直接列举疼痛、肿块、出血、色象及脉象的教材典型表现。",
+    "confidence": "high",
+    "basis": "第147页；解释列明五组，未要求鉴别具体病例。",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:293",
+    "effectiveContentHash": "20b91c7250289fce6e9eac06866bc7c899307186623f31a24ea5286e5ca1e3b6",
+    "level": 2,
+    "reason": "阳邪为各选项共性，需区别风的开泄与火热、暑的性质。",
+    "confidence": "high",
+    "basis": "第136页；B。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2,
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:331",
+    "effectiveContentHash": "f6b5ec5fd44c843c28dc4f8d5e32e5be5df7563f5d234c45759a3235067443c5",
+    "level": 1,
+    "reason": "直接回忆典型季节与外邪的术语配对，并选夏暑、长夏湿。",
+    "confidence": "high",
+    "basis": "第135页；BC；其他组合不符本版典型配对。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:564",
+    "effectiveContentHash": "33b41c22a6ceab7ccc91f3c4eb8cf7fd220b0cd67e970620dba2e45bc717d239",
+    "level": 2,
+    "reason": "将黏滞分别落实到症状不爽及病程迁延，解释两种体现。",
+    "confidence": "high",
+    "basis": "第138页；解释明确本题要求而非罗列湿之全部性质。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:294",
+    "effectiveContentHash": "0c5114bc82576cd095175bdaf8d30249f85ddf653fe46cc0cbfc9bc41b1f2f49",
+    "level": 2,
+    "reason": "以直中脏腑和客于肌表的熟悉边界区分中寒与伤寒。",
+    "confidence": "medium",
+    "basis": "第136页；D，C为内生寒而非外感直中。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": true,
+    "review": "Root reviewed full options and model."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:332",
+    "effectiveContentHash": "1f4e26120e01ff67671eec96748579833fb9d2d1fe1bbd0ad2b157850dbbebea",
+    "level": 1,
+    "reason": "按教材风邪四项标准清单全选，不因多选本身升难。",
+    "confidence": "medium",
+    "basis": "第136页；ABCE；耗气伤津非本题风邪特征。",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "Root checked complete answer set."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:7",
+    "effectiveContentHash": "15ccca5e1115e41497336a7dfffccbb1cd76041c75346e5fef66712ea426c40b",
+    "level": 1,
+    "reason": "直接回忆手足阳明这对经脉的交接位置是鼻翼旁。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98/100页",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:250",
+    "effectiveContentHash": "75a53649c8e4d3f636c61292f712745302c88779b2b5e177c34c0b11637ecabb",
+    "level": 1,
+    "reason": "直接回忆定义的八条经脉全名；条目多但无需推导。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文109页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:269",
+    "effectiveContentHash": "af3116a8a80ef67db518cd924c69dd53a71b94bc490a6ca23f14a58319a2664d",
+    "level": 1,
+    "reason": "直接回忆两对互为表里的经脉，两个独立空均为固定搭配。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文97–98页",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:234",
+    "effectiveContentHash": "8d0405efec1c664c33b9e4e4d1925db5ef6dfbf7960e96fb297ae12f9d8f662f",
+    "level": 2,
+    "reason": "按同一经脉的主段和肺支辨析联系范围：夹胃、属肝、络胆、注肺，排除心。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文107–108页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:252",
+    "effectiveContentHash": "82bc7dc5e775d4c3910770d0e9296d9838fd7d528088dc21d768a5a828ed811b",
+    "level": 2,
+    "reason": "以手足、阴阳和所属脏腑三维解释命名，各自须对应正确判定条件，不要求背经名。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文97–98页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:543",
+    "effectiveContentHash": "675eec7bca4b8b2719d029e5e43b90acc72abc38c18130d766e4687cb79aa185",
+    "level": 1,
+    "reason": "回忆手阳明入下齿，配伍参考答案 A。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文101页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "B114 source confirms matching uses reference text/self-review, not numeric single choice."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:203",
+    "effectiveContentHash": "8371135266218836927b259d8eff1661685912e162c6026958e7c080597a8327",
+    "level": 2,
+    "reason": "区分十二正经本身的脏腑属络与分支加强或其他循行联系。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文96–98、115–118页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:251",
+    "effectiveContentHash": "54462b9db3a14ee48b62206f84dc84de6057eef813d4c1d1ecec1d4eec62ed63",
+    "level": 1,
+    "reason": "直接回忆十五别络的固定组成与数量。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文96/117页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:509",
+    "effectiveContentHash": "b63b8352bf7c73f9ddfad7d6d5dbbb3cca3bd9a1f7860127f2e0515035560cb6",
+    "level": 1,
+    "reason": "两个固定别称分别对应督脉及冲脉，直接回忆。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文109–110页",
+    "officialBefore": 2,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:235",
+    "effectiveContentHash": "c04e7b67558f6b3112a71d5d5962b44a12581b64a8391936968e84fbaa82d6b7",
+    "level": 2,
+    "reason": "辨析抵达具体内眦与仅联系目系；同一位置对照各经循行。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文104、107、109、113页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:277",
+    "effectiveContentHash": "9f4a55a2324cbfaf22ea311565c5770dd08fef61118c0be52adaf1a21f07d9b9",
+    "level": 2,
+    "reason": "按表里、手足同名阳经、足手阴经三类分别对照交接区域；胸部须理解为胸中。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98页",
+    "officialBefore": 1,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:544",
+    "effectiveContentHash": "7fa611a993c5ded051a705218183d0aca58ddaf9ffdcf8fa332bb325831aa1cc",
+    "level": 1,
+    "reason": "回忆手太阴入寸口，配伍参考答案 C。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文100页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": true,
+    "review": "Exact reference and B114 subjective path."
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:204",
+    "effectiveContentHash": "37c2afd6ec1f066500a95f5a66d24110c6634d85981ff3988e1ade59636eddfb",
+    "level": 2,
+    "reason": "在上肢内侧的熟悉分布关系中，辨认后缘对应手少阴心经，而非按病例推导。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98–99、103页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:553",
+    "effectiveContentHash": "23a6021302306497e3cbb844409f9ec94ef64aaabda4601686c407b235900cdd",
+    "level": 1,
+    "reason": "按教材标题回忆冲脉的两项主要功能，不需推导。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文110页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:236",
+    "effectiveContentHash": "e7d77a8ede9be3d165ae20c4dfcc4f6315b707387e5e2def45275f04a1326a36",
+    "level": 2,
+    "reason": "对照同达肺的路线：经过、入、注、络；教材明示四经均属同入一脏的例子。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101、103、105、108、118页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:205",
+    "effectiveContentHash": "f22bf3f064ba35c3cac74e43e2874024caebde32c009025e326a7593cdcc258c",
+    "level": 1,
+    "reason": "直接回忆足手阴经交于胸中；不必给出各对具体交接点。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1,
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:237",
+    "effectiveContentHash": "7c845a522411126c1fa7a2eda5bd262be1d9c58c2e6ba9a61d621c068edb26fe",
+    "level": 2,
+    "reason": "按足厥阴线路辨认胁肋、阴器、小腹，排除足中趾及下肢内侧后缘。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文107页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:206",
+    "effectiveContentHash": "e35a8965d8eae45fbb0fd7624bcfbdfa187ec31534ec2e3f6a760e3ae14329cf",
+    "level": 1,
+    "reason": "回忆手太阳小肠经头面循行部位为面颊；其余多为别经或足太阳路线。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文99、103页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      1
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:238",
+    "effectiveContentHash": "9196ded933bfe1067120c2159674f2013bb65d6653874867ed2a6de6f960249d",
+    "level": 2,
+    "reason": "对照上下齿的两条直接入齿路线，并区分藏象相关与循行直接进入。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:207",
+    "effectiveContentHash": "52e25e3bf79b9ec27621a4af9af6aa18c34bad10c2131e9d60edca9c66ecec89",
+    "level": 2,
+    "reason": "区分躯干面与阴阳经类别，从胸腹面所走的经中确定足阳明。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文99页",
+    "officialBefore": 3,
+    "reviewerLevels": [
+      2
+    ],
+    "adjudicated": false
+  }
+]

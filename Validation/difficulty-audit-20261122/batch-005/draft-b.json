@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:541",
+    "effectiveContentHash": "d021b303f8c1c46b80856e43c657485a44e7922ca2cb92aa20ca4d2fd409bfd7",
+    "level": 1,
+    "reason": "直接识别后缺口由含平滑肌的膜壁封闭。",
+    "confidence": "high",
+    "basis": "B；教材气管形态，食管毗邻为解释补充。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:762",
+    "effectiveContentHash": "ff17782e04670644039993b6d1c88e0e40c6bea7664a8a9617fdce86de2b6a16",
+    "level": 1,
+    "reason": "直接复述声带的定义及三个固定成分。",
+    "confidence": "high",
+    "basis": "喉腔原文三者为声襞、声韧带、声带肌；解析「4个名词」计入声带本身，不是第四成分。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:763",
+    "effectiveContentHash": "757c9d7e097cdba0f44743858dfa144bb465b90991137b0d675782eea3bdcefc",
+    "level": 2,
+    "reason": "分别比较四种主要喉软骨的形状与其标志结构，配对前角、前弓后板、两突及叶状，不用情境推演。",
+    "confidence": "high",
+    "basis": "参考答案支持四种主要软骨；未断言仅有四种。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:773",
+    "effectiveContentHash": "a23c91874944d3b8961f60bce34a7371cb6729bc1e9eac143cc7aa75c97abe18",
+    "level": 2,
+    "reason": "按同一坐标系核对肺缘与胸膜界，辨一般数量和腋中线、肩胛线的特定数值。",
+    "confidence": "high",
+    "basis": "ABCE；本版表3-2腋中线胸膜第10肋，肩胛线第11肋，「约低2个」为教材概括。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:916",
+    "effectiveContentHash": "b4ed235e673505da73a34b0a5a356a90b2520f41ed8dc21a5a84948ee7290f5d",
+    "level": 1,
+    "reason": "按给定自上而下方向填一条固定分部序列。",
+    "confidence": "high",
+    "basis": "喉前庭、喉中间腔、声门下腔。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:98",
+    "effectiveContentHash": "39507c2853b0c7e453c8d44e29f4c3751baeb6f3e215ae334bbb87343b9f13cb",
+    "level": null,
+    "reason": "参考答案含未经支持的「可达7cm范围」且评分要求位置数据；无法确认学生是否须写这一距离或如何理解其起算点。",
+    "confidence": "hold",
+    "basis": "精确教材肺尖、胸膜顶段均给高出锁骨内侧段2–3 cm；颈根毗邻和气胸关系不挽救有歧义的评分数字。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:542",
+    "effectiveContentHash": "ad47d24637be30f1290e978b80fff1fb0ed898916be817c569287e089b0e2868",
+    "level": 1,
+    "reason": "题干明确问本版气管段所列范围，直接识别原文对应选项。",
+    "confidence": "high",
+    "basis": "A；与甲状腺峡所在水平为两条不同描述。仅评价教材记忆，不当作操作建议。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:767",
+    "effectiveContentHash": "45f1138f21f37c1ff8ddf6e893778b801b44470fd138f5e959ffe6503843c96d",
+    "level": 1,
+    "reason": "复述肺门所在面及一组固定出入结构，构成一个标准定义。",
+    "confidence": "high",
+    "basis": "肺门为纵隔面中央凹陷；所列管道与神经吻合教材。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:764",
+    "effectiveContentHash": "caaa4648ec0cafd6cc5855f854ef16aa6b234ec9ced34057e1decd30b71b07b4",
+    "level": 2,
+    "reason": "以两裂和环状软骨界分别界定三个部分，并区分喉室与喉中间腔。",
+    "confidence": "high",
+    "basis": "参考答案覆盖三部分各自边界和中央侧向隐窝。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:837",
+    "effectiveContentHash": "2160e642a8a7d425c9593f760670c8ce1659914d3e8193d73f340f155abd6107",
+    "level": 2,
+    "reason": "辨一块软骨/两板、前后缘及上下角对应关系，核对所有选项。",
+    "confidence": "high",
+    "basis": "BC；下角与环状软骨成环甲关节，键无冲突。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:917",
+    "effectiveContentHash": "971a645c8ca189d89eac5b010604fe7e7076d2512ba1d47e3f3994b55c0c2ffe",
+    "level": 1,
+    "reason": "直接回忆本版前膜间部与后软骨间部各自对应表述。",
+    "confidence": "high",
+    "basis": "喉腔教材原文明确两项，各空独立，按书考点不是临床诊断。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:99",
+    "effectiveContentHash": "1a9af4867a02b0320f789c06a86612de404892059826ea6ed1e132d797792fb8",
+    "level": null,
+    "reason": "完整参考答案把肺泡列入下呼吸道，而本版明确下呼吸道是气管和各级支气管；参考还额外限定「尤其右下叶」，不能作为书中必需得分点。",
+    "confidence": "hold",
+    "basis": "第六版呼吸系统前言区分肺泡交换场所与呼吸道；主支气管右粗短陡直的解释可采，但分类键有实质冲突。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:750",
+    "effectiveContentHash": "2e2f5477e3d8af5e8e00091eedac6977872de0468bd847975f9a345a5da51cbd",
+    "level": 1,
+    "reason": "直接再认嗅区在上鼻甲及对应鼻中隔。",
+    "confidence": "high",
+    "basis": "B；鼻黏膜功能分区。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:768",
+    "effectiveContentHash": "e3cd5703643f54a91025c5711f75c212320aad64821622764cc6f9df2fd9e95c",
+    "level": 1,
+    "reason": "直接复述肺根所含结构及结缔组织、胸膜包绕的固定定义。",
+    "confidence": "high",
+    "basis": "教材明确区别肺门部位与肺根结构，题面未要求比较两概念。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:769",
+    "effectiveContentHash": "7164725849dac669c3748c70762639b80909abd9ebb0057d356e238791803b69",
+    "level": 2,
+    "reason": "按既定位置及尖、底、面、缘归类成组形态和左肺特征。",
+    "confidence": "high",
+    "basis": "参考答点及肺形态教材，肺尖高出锁骨内侧段2–3 cm。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:838",
+    "effectiveContentHash": "2158709884bbb84bf7e1fbd5f3fbb15890f8c0099144112509a8a225621ac0e9",
+    "level": 2,
+    "reason": "逐项区分喉中间腔和喉室、声门裂位置及声门下腔黏膜特性。",
+    "confidence": "high",
+    "basis": "ACDE；解析末「第三部分」与其他各处的声门下腔一致。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:921",
+    "effectiveContentHash": "75159e34bdb53baaaad40c32f3e30c8e758f1f3b471b7d99ab1f4c9dbf7a7052",
+    "level": 1,
+    "reason": "三个空直接回忆肺位置的固定描述，未要求体表定位。",
+    "confidence": "high",
+    "basis": "胸腔、纵隔两侧、膈上方。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:751",
+    "effectiveContentHash": "e6eca9004bbfa0445391c7a1bb0b42189063629b4f44ec3e23c08f27987bef38",
+    "level": 1,
+    "reason": "直接认喉后邻喉咽而非食管即可选唯一错误项。",
+    "confidence": "high",
+    "basis": "D；定位界限和移动性为正确干扰项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:918",
+    "effectiveContentHash": "5bc79869c99f5e9a56e28fa9007d6d9f288581a6a50576ce3a9b99602098ad99",
+    "level": 1,
+    "reason": "一项标准术语直接复述部位、形态及作为内镜定位标志这一约定用途。",
+    "confidence": "high",
+    "basis": "题库定义与气管隆嵴教材原文相合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:774",
+    "effectiveContentHash": "4fa433baa56b7338d7f46e94b104e092b1d4ff070858349b0437bf51e8160d4e",
+    "level": 2,
+    "reason": "按脏、壁两层及壁胸膜的所在部位对四个部分作分级归类。",
+    "confidence": "high",
+    "basis": "参考答案明确壁胸膜四分部与脏胸膜覆肺入裂。"
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:9",
+    "effectiveContentHash": "ab31a39d9f7e12e1c8cb768003d6f54a502a60bd112ce6a13d8036bcbeba265b",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "肺动脉将右心室送出的静脉血运往肺；经肺换气后的动脉血由肺静脉送回左心房。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 9,
+    "medicallyReviewed": true,
+    "options": [
+      "主动脉",
+      "肺动脉",
+      "头臂干",
+      "肺静脉",
+      "腹腔干"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "血管内流动的血液为静脉血的是 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 9",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:10",
+    "effectiveContentHash": "45eb9667bfdfcbbea1028cd0b11360ffd67a3f532b5cde83cf399495fb30736c",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "大隐静脉位于皮下，是下肢浅静脉；胫前、胫后、腘及股静脉属于深静脉。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 10,
+    "medicallyReviewed": true,
+    "options": [
+      "胫前静脉",
+      "胫后静脉",
+      "大隐静脉",
+      "腘静脉",
+      "股静脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "属于下肢浅静脉的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 10",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:11",
+    "effectiveContentHash": "85e05f323335eea47f639641c214bfc6644a106abe1758e9ed5d0940ac5ca5bf",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "卵圆窝是卵圆孔闭合留下的浅凹，位于房间隔右侧面下部。此处较薄，是房间隔缺损的好发部位。",
+    "kind": "单选",
+    "knowledge": "房间隔",
+    "localID": 11,
+    "medicallyReviewed": true,
+    "options": [
+      "房间隔",
+      "右心耳",
+      "卵圆窝",
+      "界嵴",
+      "以上均不是"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "房间隔缺损常见部位为 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 11",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:12",
+    "effectiveContentHash": "05a8c196a91cae1e7e282096cd30d4b837d03efe3460306abf8d5083e2d85bf5",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "肝门静脉收集胃肠、胆囊、胰、脾等腹腔不成对脏器的静脉血，但不收集作为流出来源的肝本身。",
+    "kind": "单选",
+    "knowledge": "肝门静脉",
+    "localID": 12,
+    "medicallyReviewed": true,
+    "options": [
+      "肝",
+      "脾",
+      "胃和大肠",
+      "胆囊",
+      "胰"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "肝门静脉收集下列脏器的血液,除了 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 12",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:13",
+    "effectiveContentHash": "25c8d3dab563a9def3e4c82f8527fbff276cb24a7fb38a97e200ac338cab95d5",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "心",
+    "localID": 13,
+    "medicallyReviewed": true,
+    "options": [
+      "左侧第4肋间锁骨中线内侧1cm",
+      "右侧第5肋间锁骨中线内侧1cm",
+      "左侧第6肋间锁骨中线内侧1cm",
+      "右侧第6肋间锁骨中线内侧1cm",
+      "左侧第5肋间锁骨中线内侧1cm"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "心尖搏动点位于( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 13",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:14",
+    "effectiveContentHash": "5a0d47f9247ffe4202b9ba3840d197a8f11ad756f8366d7af25725f9a7d8ad50",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "肠系膜上动脉",
+    "localID": 14,
+    "medicallyReviewed": true,
+    "options": [
+      "乙状结肠动脉",
+      "胃十二指动脉",
+      "阑尾动脉",
+      "左结肠动脉",
+      "回结肠动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "属于肠系膜上动脉的分支是( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 14",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:15",
+    "effectiveContentHash": "df853af8770f754937bce8ce25af174194c1630d8bf999372dc2f2c9fd3ec026",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "阑尾、动脉",
+    "localID": 15,
+    "medicallyReviewed": true,
+    "options": [
+      "空回肠动脉",
+      "回结肠动脉",
+      "右结肠动脉",
+      "中结肠动脉",
+      "左结肠动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "阑尾动脉发自 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 15",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:16",
+    "effectiveContentHash": "82dc4831742c373acd7df739e40c0b0b5ceb15d49bc0ef41cbc02eaafea4a243",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "冠状沟环绕心表面，标示心房与心室的分界；前、后室间沟标示两心室在心表面的分界。",
+    "kind": "单选",
+    "knowledge": "心房、心室",
+    "localID": 16,
+    "medicallyReviewed": true,
+    "options": [
+      "前室间沟",
+      "后室间沟",
+      "冠状沟",
+      "室间隔",
+      "界嵴"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "心房和心室在心表面的分界结构为 ()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 16",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:17",
+    "effectiveContentHash": "6ca68f0364ae425ee744f0a7704f3a0f98ffee8884e836ffb2eef4af8f3e9aa8",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "睾丸、静脉",
+    "localID": 17,
+    "medicallyReviewed": true,
+    "options": [
+      "右睾丸静脉注入下腔静脉",
+      "左睾丸静脉成直角注入左肾静脉",
+      "睾丸静脉下段形成蔓状静脉丛",
+      "左睾丸静脉曲张多见",
+      "右睾丸静脉的血液回流较困难"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关睾丸静脉的描述,何者错误? ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 17",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:18",
+    "effectiveContentHash": "98975ab76791c7752f677bf28ded4d886bd56c4b33e48f404cf6354258aa4745",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "胸导管自乳糜池起，经膈的主动脉裂孔进入胸腔，最后入左静脉角；食管裂孔是错误项。",
+    "kind": "单选",
+    "knowledge": "胸导管",
+    "localID": 18,
+    "medicallyReviewed": true,
+    "options": [
+      "始于乳糜池",
+      "收集左、右腰干和肠干的淋巴",
+      "穿膈的食管裂孔入胸腔",
+      "注入左静脉角",
+      "是淋巴的主要收集管"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关胸导管的下列叙述,错误的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 18",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:19",
+    "effectiveContentHash": "b5dc360a326caed2e76880161241f8a4fcc41227f8df2b2a379c5015aa79d06e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "掌浅弓由尺动脉终支与桡动脉掌浅支吻合；掌深弓的对应组合是桡动脉终支和尺动脉掌深支。",
+    "kind": "单选",
+    "knowledge": "掌浅弓、动脉",
+    "localID": 19,
+    "medicallyReviewed": true,
+    "options": [
+      "尺动脉终支和桡动脉终支",
+      "尺动脉终支和桡动脉掌浅支",
+      "桡动脉终支和尺动脉掌浅支",
+      "桡动脉终支和尺动脉掌深支",
+      "尺动脉掌浅支和桡动脉的掌浅支"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "掌浅弓由下列动脉构成 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 19",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:20",
+    "effectiveContentHash": "c3475a2dc7bae5368aa425f47df95a3c16bd7a3e4bf027bd8f65fa81bbf2f83d",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "动脉",
+    "localID": 20,
+    "medicallyReviewed": true,
+    "options": [
+      "颞浅动脉",
+      "眼动脉",
+      "肱动脉",
+      "足背动脉",
+      "颈总动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "活体体表可触摸到搏动的动脉,不包括以下的( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 20",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:21",
+    "effectiveContentHash": "aeb588ef108983af028128ed5048f5d6fad11560e14a47e26459caa30d028687",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "肝门静脉通常由肠系膜上静脉与脾静脉汇合，入肝后在肝内分支，不直接注入上、下腔静脉。",
+    "kind": "单选",
+    "knowledge": "肝门静脉",
+    "localID": 21,
+    "medicallyReviewed": true,
+    "options": [
+      "有静脉瓣",
+      "注入下腔静脉",
+      "注入上腔静脉",
+      "由肠系膜上静脉和脾静脉合成",
+      "收集腹腔内所有器官的静脉血"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "正确叙述肝门静脉的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 21",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:22",
+    "effectiveContentHash": "b402707815c4f3746d29ffa04293ac1fd815b8250fc13f7078383363217e21a1",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "动脉、肾",
+    "localID": 22,
+    "medicallyReviewed": true,
+    "options": [
+      "只分布到肾",
+      "在肾实质内按节段分布",
+      "经肾静脉、肾盂后方入肾门",
+      "左、右肾动脉一样长",
+      "左肾动脉较右肾动脉长"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "正确描述肾动脉的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 22",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:23",
+    "effectiveContentHash": "7129070465a89f022907e4cec8da37951c454e29d20631bf782791f15c58aed0",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "胃由腹腔干系统供血；肠系膜下动脉供应降结肠、乙状结肠和直肠上部，不供应胃。",
+    "kind": "单选",
+    "knowledge": "动脉、胃",
+    "localID": 23,
+    "medicallyReviewed": true,
+    "options": [
+      "肝总动脉",
+      "胃左动脉",
+      "脾动脉",
+      "肝固有动脉",
+      "肠系膜下动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "下列动脉与胃的血液供应无关的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 23",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:24",
+    "effectiveContentHash": "488ddefbbd9bce08154ed48638904b391dc1d977e078be90a6ede05319ef656e",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "乳糜池通常位于第1腰椎体前方，由左、右腰干及肠干汇合。其上续胸导管，穿主动脉裂孔的是胸导管。",
+    "kind": "单选",
+    "knowledge": "乳糜池",
+    "localID": 24,
+    "medicallyReviewed": true,
+    "options": [
+      "由左、右腰干和肠干合成",
+      "合成位置一般在第三腰椎前面",
+      "向上穿膈肌食管裂孔",
+      "穿左膈脚入胸腔",
+      "由肠干膨大形成"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关乳糜池的描述,正确的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 24",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:25",
+    "effectiveContentHash": "1488b7ddcca34c03ab0ae6312f740f1d3a3741c5638a7d1e291eba7c2c6c188b",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "扁桃体、淋巴结、胸腺及脾属于淋巴器官；甲状腺是内分泌腺。",
+    "kind": "单选",
+    "knowledge": "淋巴器官",
+    "localID": 25,
+    "medicallyReviewed": true,
+    "options": [
+      "扁桃体",
+      "淋巴结",
+      "胸腺",
+      "甲状腺",
+      "脾"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "不属于淋巴器官的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 25",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:26",
+    "effectiveContentHash": "53ac21245dd5be0ce93f6f90a3fe02c635b993c341e8b520b74e8d2a1fb56e08",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "支气管、食管、肋间后及心包动脉是胸主动脉分支；肺动脉干起自右心室，不属于胸主动脉分支。",
+    "kind": "单选",
+    "knowledge": "主动脉、动脉",
+    "localID": 26,
+    "medicallyReviewed": true,
+    "options": [
+      "肺动脉",
+      "支气管动脉",
+      "食管动脉",
+      "肋间后动脉",
+      "心包动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "不属于主动脉胸部分支的动脉是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 26",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:27",
+    "effectiveContentHash": "a0235833a99869173f5876f9c3dda01e65b0821917d4bca8e3c2f321eaec9481",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "腹腔干分支供应肝、胆囊、胃和脾等。肾上腺中动脉是腹主动脉的成对脏支，并非腹腔干分支。",
+    "kind": "单选",
+    "knowledge": "腹腔干",
+    "localID": 27,
+    "medicallyReviewed": true,
+    "options": [
+      "肝",
+      "胆囊",
+      "胃",
+      "脾",
+      "肾上腺"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "不是由腹腔干的分支供养的脏器是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 27",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:28",
+    "effectiveContentHash": "306453b0d2fcdee5245d55547cf9ac57d27bfc3d616e6fc440064316a061f582",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "肠系膜下动脉分支供应降结肠、乙状结肠和直肠上部，因此选E。",
+    "kind": "单选",
+    "knowledge": "动脉",
+    "localID": 28,
+    "medicallyReviewed": true,
+    "options": [
+      "十二指肠和胰",
+      "空、回肠",
+      "阑尾、盲肠、升结肠",
+      "升、横、乙状结肠",
+      "降结肠、乙状结肠、直肠上段"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "肠系膜下动脉的分布范围包括()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 28",
+    "textbook": "人体解剖学 · 循环系统"
+  }
+]

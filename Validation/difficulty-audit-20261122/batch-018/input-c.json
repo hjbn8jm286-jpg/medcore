@@ -1,0 +1,547 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:660",
+    "effectiveContentHash": "cb354f5e232fea396180440f2ed649e7d24473a2c95a6622bd97863f283fc283",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "白交通支含有髓的交感节前纤维，存在于全部胸神经和第1～3腰神经与交感干之间；灰交通支含交感节后纤维，连于全部脊神经。",
+    "kind": "单选",
+    "knowledge": "第五节 内脏神经系统",
+    "localID": 660,
+    "medicallyReviewed": false,
+    "options": [
+      "白交通支含节前纤维，连于全部胸神经及第1～3腰神经；灰交通支含节后纤维，连于全部脊神经",
+      "正好相反：白支是节后、只存在于颈段"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "灰交通支与白交通支的区别，正确的是？",
+    "sourceReference": "原题号 AN-1341；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:661",
+    "effectiveContentHash": "15f8987aa8cbe5db63641170b19557c93cdf4ae301687f2546330c379685345b",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "迷走神经的副交感纤维分布于胸、腹腔脏器，结肠左曲以下的消化管除外；小肠由迷走神经供应。",
+    "kind": "单选",
+    "knowledge": "第五节 内脏神经系统",
+    "localID": 661,
+    "medicallyReviewed": false,
+    "options": [
+      "盆内脏神经作为小肠的主要副交感来源",
+      "迷走神经",
+      "眼神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "支配小肠的副交感纤维主要来自？",
+    "sourceReference": "原题号 AN-1343；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:662",
+    "effectiveContentHash": "502702f438e9d2ecfc78e75b5a96ca65efd6ab458ba16fb272f536cf0b04789d",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "硬膜外隙位于硬脊膜与椎管内面骨膜之间。",
+    "kind": "单选",
+    "knowledge": "第六节 脊髓和脑的被膜",
+    "localID": 662,
+    "medicallyReviewed": false,
+    "options": [
+      "硬脊膜与椎管内面骨膜之间",
+      "硬脑膜与蛛网膜之间作为硬膜外隙定义",
+      "蛛网膜与软膜之间"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "硬膜外隙位于？",
+    "sourceReference": "原题号 AN-1345；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:663",
+    "effectiveContentHash": "eba948217aa092b0a4560a0723699d8cd3e174279837306585ef28022b685064",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "大脑前动脉的皮质支分布于额、顶叶内侧面及两叶上外侧面的边缘部。",
+    "kind": "单选",
+    "knowledge": "第八节 脊髓和脑的血管",
+    "localID": 663,
+    "medicallyReviewed": false,
+    "options": [
+      "小脑下面",
+      "枕叶内侧面全部作为大脑前动脉的典型范围",
+      "额、顶叶内侧面及两叶上外侧面的边缘部"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "大脑前动脉主要供应？",
+    "sourceReference": "原题号 AN-1348；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:664",
+    "effectiveContentHash": "0c5d8165a53183b40c276b30b67ec1f8475aa087b00abb879b32e7c1707b7544",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "损伤平面以下，同侧深感觉障碍和上运动神经元性瘫痪，对侧痛温觉障碍通常自损伤以下1～2节段起。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 664,
+    "medicallyReviewed": false,
+    "options": [
+      "只损伤前角的典型表现",
+      "布朗-塞卡（Brown-Séquard）综合征",
+      "只损伤后索的典型表现"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "一侧脊髓半横断后，损伤平面以下出现同侧深感觉障碍与上运动神经元性瘫痪，对侧痛温觉障碍自病灶以下约1～2节段起。该综合征称为？",
+    "sourceReference": "原题号 AN-1354；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:665",
+    "effectiveContentHash": "4be0ab632526c3596b0ef80b13cff70ad39bd5fa42a1c6db0177948f60aaa79e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "距状沟上下的枕叶皮质是视觉中枢；一侧完全受损可致双眼对侧半视野同向性偏盲。",
+    "kind": "单选",
+    "knowledge": "第四节 传导通路",
+    "localID": 665,
+    "medicallyReviewed": false,
+    "options": [
+      "失嗅作为其主要表现",
+      "双眼对侧半视野同向性偏盲",
+      "耳聋作为距状沟损伤的主要表现"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "一侧枕叶距状沟两岸的视觉皮质完全受损，主要出现什么视野改变？",
+    "sourceReference": "原题号 AN-1359；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:668",
+    "effectiveContentHash": "b92ab563762ac795743a22e0a58682a03aa0d6c36433f67b057b01ec8550e05b",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "教材指出，黑质中多巴胺缺乏与震颤麻痹有关。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 668,
+    "medicallyReviewed": false,
+    "options": [
+      "薄束核",
+      "耳蜗核",
+      "黑质",
+      "睫状神经节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "中脑内与躯体运动调节密切相关、黑质病变时与震颤麻痹有关的核团是？",
+    "sourceReference": "原题号 AN-1877；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:671",
+    "effectiveContentHash": "0094ef7486a8909266469c438a83903fdc8ff182597c60a94daa94950a88ff49",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "内囊后肢通过皮质脊髓束。内囊前肢有额桥束，膝部有皮质核束。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 671,
+    "medicallyReviewed": false,
+    "options": [
+      "皮质脊髓束",
+      "皮质核束（皮质脑干束）",
+      "丘脑中央辐射",
+      "视辐射",
+      "额桥束"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "通过内囊膝部的主要下行纤维束是？",
+    "sourceReference": "原题号 AN-2045；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:673",
+    "effectiveContentHash": "8e384e639615bdc5e08406b62bf997274cfa166807c5e15df1d4423a7a67ab6a",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "内侧丘系在延髓位于正中线两侧。躯干和四肢的痛温觉由脊髓丘脑束传导。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 673,
+    "medicallyReviewed": false,
+    "options": [
+      "内侧丘系",
+      "脊髓丘脑侧束",
+      "视束",
+      "嗅球"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患者一侧延髓内侧部受损，出现对侧肢体意识性本体感觉和精细触觉明显障碍，痛温觉基本保留。最可能伤及的结构是？",
+    "sourceReference": "原题号 AN-2197；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:683",
+    "effectiveContentHash": "51f164b1b59c05b70f3255b119f5b8c4a36b02ef46185daed21c713175e0901f",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "脊神经节主要容纳初级感觉神经元的胞体。",
+    "kind": "单选",
+    "knowledge": "第一节 概述",
+    "localID": 683,
+    "medicallyReviewed": false,
+    "options": [
+      "脊神经节（以及部分脑神经感觉神经节）",
+      "脊髓侧角",
+      "脊髓前角",
+      "交感干神经节",
+      "大脑皮质运动区"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "假单极神经元的胞体主要位于下列哪一结构？",
+    "sourceReference": "原题号 AN-2270；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:684",
+    "effectiveContentHash": "a7cba44d67cdca1cc9c84fb2864cc563904476c85dc45cb3b73bbe3411b6e389",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "脊髓后索中薄束在内，楔束在外；楔束仅见于第4胸髓节段及以上。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 684,
+    "medicallyReviewed": false,
+    "options": [
+      "楔束、薄束",
+      "红核脊髓束、前庭脊髓束",
+      "皮质脊髓侧束、脊髓丘脑侧束",
+      "脊髓丘脑侧束、皮质脊髓侧束",
+      "薄束、楔束"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "在颈髓横断面上，后索由内侧向外侧依次为？",
+    "sourceReference": "原题号 AN-2276；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:685",
+    "effectiveContentHash": "83b15945d5a7ff2534c5b2a25cde96f7f05de5049e47e1d2f8fbccb8153263de",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "橄榄位于延髓腹面锥体外侧，其深部为下橄榄核。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 685,
+    "medicallyReviewed": false,
+    "options": [
+      "薄束核",
+      "下橄榄核",
+      "红核",
+      "脑桥核",
+      "齿状核"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "延髓腹侧面、锥体外侧的卵圆形隆起称为橄榄，其深面的主要核团是？",
+    "sourceReference": "原题号 AN-2281；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:686",
+    "effectiveContentHash": "79674f466e57f9f2e1faa84dee84676b9b0f6fb55216ed01704353d23a5b2fd5",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "小脑中脚主要由脑桥进入小脑的纤维构成。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 686,
+    "medicallyReviewed": false,
+    "options": [
+      "由脑桥进入小脑的纤维",
+      "同侧脊髓胸核发出的脊髓小脑后束",
+      "同侧齿状核投向红核的纤维",
+      "视束投射到外侧膝状体的纤维",
+      "锥体束在延髓的交叉纤维"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "小脑中脚内的纤维主要来自？",
+    "sourceReference": "原题号 AN-2286；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:687",
+    "effectiveContentHash": "f198b090cb8824eedc0b247928c85efa95803f75add93daf847f9244ff18fb91",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "小脑上脚主要由小脑进入中脑的纤维构成。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 687,
+    "medicallyReviewed": false,
+    "options": [
+      "小脑上脚",
+      "小脑中脚",
+      "小脑下脚",
+      "大脑脚",
+      "海马伞"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "哪一对小脑脚主要由小脑进入中脑的纤维构成？",
+    "sourceReference": "原题号 AN-2287；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:688",
+    "effectiveContentHash": "c1f523f176634e13903f8b49463e3921eaabe93121b724198740e8e57353e7b3",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "本版教材所列下丘脑腹面的结构包括视交叉、灰结节、漏斗和乳头体。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 688,
+    "medicallyReviewed": false,
+    "options": [
+      "上丘脑",
+      "后丘脑",
+      "底丘脑",
+      "下丘脑",
+      "背侧丘脑的腹后核"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "灰结节、漏斗和乳头体在分部上属于间脑的哪一部分？",
+    "sourceReference": "原题号 AN-2289；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:689",
+    "effectiveContentHash": "7e16368ef7072e9e906ad4f1d529a796d120ff456517ec8041f3fd1f29b57b7c",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "横窦续为乙状窦，乙状窦经颈静脉孔出颅后续为颈内静脉。",
+    "kind": "单选",
+    "knowledge": "第六节 脊髓和脑的被膜",
+    "localID": 689,
+    "medicallyReviewed": false,
+    "options": [
+      "直窦",
+      "乙状窦",
+      "下矢状窦",
+      "海绵窦",
+      "岩上窦"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "横窦续为什么静脉窦？",
+    "sourceReference": "原题号 AN-2296；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:690",
+    "effectiveContentHash": "278be76dca4e074455d9e94f7500bb313f26da6b071ba3bde4ddf83cf12b4ca2",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "教材体表节段对应表列第4胸节平乳头、第10胸节平脐。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 690,
+    "medicallyReviewed": false,
+    "options": [
+      "T2",
+      "T4",
+      "T6",
+      "T10",
+      "T12"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "乳头平面皮肤的节段性感觉神经，通常主要相当于哪一胸神经？",
+    "sourceReference": "原题号 AN-2302；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:691",
+    "effectiveContentHash": "8bdccaa6ef4f34c8cc2573efb15fd3bdf08ef603bfaf4b786038439356a765ea",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "股神经支配股四头肌，并通过皮支分布于大腿前面、经隐神经分布于小腿内侧等；运动及感觉分布符合题设。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 691,
+    "medicallyReviewed": false,
+    "options": [
+      "闭孔神经",
+      "坐骨神经",
+      "股神经",
+      "阴部神经",
+      "腓总神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患者髂窝脓肿切开引流后，出现伸膝不能、髌反射消失，大腿前面及小腿内侧面皮肤感觉减退，但大腿内收及足的跖屈、背屈基本正常。最可能损伤的神经是？",
+    "sourceReference": "原题号 AN-2314；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:695",
+    "effectiveContentHash": "c76804967b6eb843802bcd1d3a90877734f07f318275b5fa9104cd3f034cbee3",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "正中神经在前臂穿过旋前圆肌两头之间，继而行于指浅屈肌和指深屈肌之间，远端经腕管进入手掌。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 695,
+    "medicallyReviewed": false,
+    "options": [
+      "指浅屈肌与指深屈肌之间",
+      "肱桡肌与桡侧腕长伸肌之间",
+      "尺侧腕屈肌深面的腕尺管内",
+      "旋后肌两层之间",
+      "只走行于肱二头肌肌腱的外侧缘，不进入前臂屈肌群深面"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "正中神经在前臂近侧和中份的典型走行位置是？",
+    "sourceReference": "原题号 AN-2370；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:696",
+    "effectiveContentHash": "33b5eb2068e03f7bad803fc9fd359f89e4a0380d8020b88d381e483634f6e2b0",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "前两块蚓状肌由正中神经支配，后两块蚓状肌及骨间肌由尺神经支配；正中神经还支配除拇收肌以外的鱼际肌。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 696,
+    "medicallyReviewed": false,
+    "options": [
+      "4 块蚓状肌全部由正中神经支配",
+      "第 1、2 蚓状肌由正中神经支配，第 3、4 蚓状肌及骨间肌由尺神经支配",
+      "骨间肌由正中神经和桡神经共同支配",
+      "拇收肌由正中神经返支支配",
+      "小鱼际三块肌均由正中神经支配"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于手内在肌的神经支配，正确的是？",
+    "sourceReference": "原题号 AN-2371；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

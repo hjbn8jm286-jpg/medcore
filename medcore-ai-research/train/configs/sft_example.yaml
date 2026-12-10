@@ -1,0 +1,32 @@
+# MedCore SFT 训练配置（模板）
+# 说明：本仓库只提供「数据 + 配置」，实际训练需要 GPU 环境。
+# 数据：train/data/sft.jsonl（由 train/build_sft.py 生成）
+
+run_name: medcore-sft-v0.1
+base_model: <替换为你的底座模型，例如 Qwen3-8B / Llama-3.1-8B>
+method: lora            # lora | full
+
+data:
+  train: train/data/sft.jsonl
+  format: messages      # [{"role","content"}...]
+  max_seq_len: 4096
+  masking: assistant_only   # 只对 assistant 段算 loss
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+train:
+  epochs: 2
+  batch_size: 1
+  grad_accum: 16
+  lr: 1.0e-4
+  warmup_ratio: 0.03
+  bf16: true
+
+eval:
+  # 训练后必须跑 core 基准，低于 95% 不允许发布
+  suite: eval/suites/core.json
+  threshold: 0.95

@@ -1,0 +1,411 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:182",
+    "effectiveContentHash": "7d563139578948fc3574d2fc9b9f121f95cba25c0ecc1cf4b231f58b86e54bac",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "腰椎椎孔呈卵圆形或三角形；上、下关节突的关节面几乎呈矢状位；棘突呈板状，水平伸向后方，棘突间隙较大。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 182,
+    "medicallyReviewed": false,
+    "options": [
+      "椎孔均呈圆形",
+      "棘突短而分叉，水平后伸",
+      "上、下关节突的关节面呈冠状位",
+      "相邻棘突之间的间隙较宽"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于腰椎的描述，正确的是？",
+    "sourceReference": "原题号 orig-009；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:186",
+    "effectiveContentHash": "1c4f784965d6d013373edb244596bd7e093d18723fd5cc7b7ced058f6f8f872a",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "颞下颌关节由颞骨的下颌窝、关节结节和下颌骨的下颌头构成。关节盘由纤维软骨构成，周缘与关节囊相连，将关节腔分为上、下两部分。两侧联合，可做开口、闭口、前进、后退和侧方运动。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 186,
+    "medicallyReviewed": false,
+    "options": [
+      "仅由下颌头与颞骨的下颌窝构成",
+      "关节腔内有关节盘，盘由透明软骨构成",
+      "关节盘的周缘与关节囊相连",
+      "左右两关节联合活动，但只能使下颌骨上提、下降"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于颞下颌关节的描述，正确的是？",
+    "sourceReference": "原题号 orig-025；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:218",
+    "effectiveContentHash": "e1922823626cac192fdaa615ce23159e5fbcf9d07265afccbbb7581d0989d95e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2,
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "股二头肌长头、半腱肌和半膜肌均起于坐骨结节，跨髋及膝；股二头肌短头起于股骨，只跨膝，不能直接伸髋。半腱肌止于胫骨上端内侧，股二头肌主要止于腓骨头。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 218,
+    "medicallyReviewed": false,
+    "options": [
+      "半腱肌止于腓骨头",
+      "股二头肌长头起于坐骨结节",
+      "股二头肌短头起于股骨，不跨髋关节",
+      "股二头肌短头可直接伸髋",
+      "半腱肌和半膜肌均起于坐骨结节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "大腿后群肌肉在起点与跨越关节数上并不完全相同。正确的有？",
+    "sourceReference": "原题号 AN-1585；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:194",
+    "effectiveContentHash": "7e6ddb8b98a29c28199c79b558c834b98393a012bc4d025f945774f67706aa80",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "面颅骨 15 块：成对的上颌骨、鼻骨、泪骨、颧骨、下鼻甲、腭骨，不成对的犁骨、下颌骨、舌骨。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 194,
+    "medicallyReviewed": false,
+    "options": [
+      "15 块",
+      "8 块",
+      "12 块",
+      "23 块"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "面颅骨共有几块？",
+    "sourceReference": "原题号 mcq50-012；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:198",
+    "effectiveContentHash": "bda3f82cab1618e58681d3ac9d6023716f896cb26e50f119bb413bb373d2b39a",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "椎间盘由中央的髓核和周围的纤维环构成，腰部最厚；寰枢椎之间无椎间盘；纤维环后外侧薄弱，髓核易向后外侧突出。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 198,
+    "medicallyReviewed": false,
+    "options": [
+      "髓核易向后外侧脱出，压迫脊神经根",
+      "由中央的纤维环和周围的髓核构成",
+      "胸部的椎间盘最厚",
+      "第 1、2 颈椎之间也有椎间盘"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于椎间盘的描述，正确的是？",
+    "sourceReference": "原题号 new50-007；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:512",
+    "effectiveContentHash": "2044e07bc726989eb4fa7c272934e16b37dc293910b9d377e3ecbc86fb1690bb",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "本版把臀大肌、臀中肌、臀小肌和梨状肌列入髋肌后群，髂腰肌属于髋肌前群。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 512,
+    "medicallyReviewed": false,
+    "options": [
+      "臀大肌",
+      "臀中肌",
+      "臀小肌",
+      "梨状肌",
+      "髂腰肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列哪些属于本版教材所说的髋肌后群（臀肌）？",
+    "sourceReference": "原题号 AN-NOTION-20261112-067；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:662",
+    "effectiveContentHash": "502702f438e9d2ecfc78e75b5a96ca65efd6ab458ba16fb272f536cf0b04789d",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "硬膜外隙位于硬脊膜与椎管内面骨膜之间。",
+    "kind": "单选",
+    "knowledge": "第六节 脊髓和脑的被膜",
+    "localID": 662,
+    "medicallyReviewed": false,
+    "options": [
+      "硬脊膜与椎管内面骨膜之间",
+      "硬脑膜与蛛网膜之间作为硬膜外隙定义",
+      "蛛网膜与软膜之间"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "硬膜外隙位于？",
+    "sourceReference": "原题号 AN-1345；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:684",
+    "effectiveContentHash": "a7cba44d67cdca1cc9c84fb2864cc563904476c85dc45cb3b73bbe3411b6e389",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "脊髓后索中薄束在内，楔束在外；楔束仅见于第4胸髓节段及以上。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 684,
+    "medicallyReviewed": false,
+    "options": [
+      "楔束、薄束",
+      "红核脊髓束、前庭脊髓束",
+      "皮质脊髓侧束、脊髓丘脑侧束",
+      "脊髓丘脑侧束、皮质脊髓侧束",
+      "薄束、楔束"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "在颈髓横断面上，后索由内侧向外侧依次为？",
+    "sourceReference": "原题号 AN-2276；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:691",
+    "effectiveContentHash": "8bdccaa6ef4f34c8cc2573efb15fd3bdf08ef603bfaf4b786038439356a765ea",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "股神经支配股四头肌，并通过皮支分布于大腿前面、经隐神经分布于小腿内侧等；运动及感觉分布符合题设。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 691,
+    "medicallyReviewed": false,
+    "options": [
+      "闭孔神经",
+      "坐骨神经",
+      "股神经",
+      "阴部神经",
+      "腓总神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患者髂窝脓肿切开引流后，出现伸膝不能、髌反射消失，大腿前面及小腿内侧面皮肤感觉减退，但大腿内收及足的跖屈、背屈基本正常。最可能损伤的神经是？",
+    "sourceReference": "原题号 AN-2314；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:699",
+    "effectiveContentHash": "55b5a454f08c0425043fb60051fbed35505cb416c8dbedbaada048ea3f8f9534",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "骶丛位于盆腔内，在骶骨和梨状肌的前面。它由第 4 腰神经前支的一部分、第 5 腰神经前支以及全部骶神经和尾神经前支交织而成。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 699,
+    "medicallyReviewed": false,
+    "options": [
+      "腰大肌前面",
+      "梨状肌前面",
+      "闭孔外肌前面",
+      "臀大肌浅面",
+      "髂肌前面"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "骶丛位于盆腔内，在下列哪一块肌的前面？",
+    "sourceReference": "原题号 AN-2376；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:6",
+    "effectiveContentHash": "43134d027f2ae97f690a0c1b29f58088f76f9a7ed1356dc1431d438e1d147b92",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "必须把小脑扁桃体与枕骨大孔的毗邻记牢。",
+    "kind": "单选",
+    "knowledge": "脑",
+    "localID": 6,
+    "medicallyReviewed": true,
+    "options": [
+      "小脑扁桃体经枕骨大孔疝出压迫延髓",
+      "乙状结肠扭转作为直接颅内原因"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "颅内压增高患者突然呼吸心跳骤停，最危险的是？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑 · AN-1356 · 经典题改写",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:30",
+    "effectiveContentHash": "5400efa00ba35795183bc42a03de152a74a0b147544e97fc8e9bf85f4915fd41",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "传出是面神经。",
+    "kind": "单选",
+    "knowledge": "脑神经",
+    "localID": 30,
+    "medicallyReviewed": true,
+    "options": [
+      "视神经作为角膜反射的唯一传入",
+      "舌下神经",
+      "三叉神经眼神经"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "角膜反射消失，若能闭眼但不能引出反射，首先考虑传入障碍，传入神经是？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑神经 · AN-1363 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:11",
+    "effectiveContentHash": "85e05f323335eea47f639641c214bfc6644a106abe1758e9ed5d0940ac5ca5bf",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "卵圆窝是卵圆孔闭合留下的浅凹，位于房间隔右侧面下部。此处较薄，是房间隔缺损的好发部位。",
+    "kind": "单选",
+    "knowledge": "房间隔",
+    "localID": 11,
+    "medicallyReviewed": true,
+    "options": [
+      "房间隔",
+      "右心耳",
+      "卵圆窝",
+      "界嵴",
+      "以上均不是"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "房间隔缺损常见部位为 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 11",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:19",
+    "effectiveContentHash": "b5dc360a326caed2e76880161241f8a4fcc41227f8df2b2a379c5015aa79d06e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "掌浅弓由尺动脉终支与桡动脉掌浅支吻合；掌深弓的对应组合是桡动脉终支和尺动脉掌深支。",
+    "kind": "单选",
+    "knowledge": "掌浅弓、动脉",
+    "localID": 19,
+    "medicallyReviewed": true,
+    "options": [
+      "尺动脉终支和桡动脉终支",
+      "尺动脉终支和桡动脉掌浅支",
+      "桡动脉终支和尺动脉掌浅支",
+      "桡动脉终支和尺动脉掌深支",
+      "尺动脉掌浅支和桡动脉的掌浅支"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "掌浅弓由下列动脉构成 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 19",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:26",
+    "effectiveContentHash": "53ac21245dd5be0ce93f6f90a3fe02c635b993c341e8b520b74e8d2a1fb56e08",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "支气管、食管、肋间后及心包动脉是胸主动脉分支；肺动脉干起自右心室，不属于胸主动脉分支。",
+    "kind": "单选",
+    "knowledge": "主动脉、动脉",
+    "localID": 26,
+    "medicallyReviewed": true,
+    "options": [
+      "肺动脉",
+      "支气管动脉",
+      "食管动脉",
+      "肋间后动脉",
+      "心包动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "不属于主动脉胸部分支的动脉是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 26",
+    "textbook": "人体解剖学 · 循环系统"
+  }
+]

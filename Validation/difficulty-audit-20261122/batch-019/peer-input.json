@@ -1,0 +1,405 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:208",
+    "effectiveContentHash": "fc92dffb097082fd87f531eb69be073ee240c0e9538450e106313046cf1637c5",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "上、中鼻甲均由筛骨迷路内侧壁突出，下鼻甲才是独立面颅骨。上颌骨和腭骨参与鼻腔壁，但并不发出三个鼻甲。这一区别关系到读片时对骨折来源的定位。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 208,
+    "medicallyReviewed": false,
+    "options": [
+      "上、中鼻甲属于筛骨，下鼻甲独立成骨",
+      "中鼻甲与下鼻甲均为独立骨",
+      "上鼻甲独立，中、下鼻甲属腭骨",
+      "三个鼻甲均由上颌骨发出"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "干颅观察中，筛骨迷路内侧的突起与独立的下鼻甲易混淆。下列区分正确的是？",
+    "sourceReference": "原题号 AN-1510；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:488",
+    "effectiveContentHash": "410039244c826b23e7ae5f4f95e2e3ca437941b2aa4ffc2a3060a1fe1b89edac",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "前囟位于额骨和两侧顶骨之间，呈菱形，约1岁半闭合。后囟位于两顶骨与枕骨之间，呈三角形，出生后约3个月闭合；从骨与缝的关系可知，矢状缝与人字缝交会处是后囟的位置。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 488,
+    "medicallyReviewed": false,
+    "options": [
+      "前囟约1岁半闭合",
+      "前囟位于矢状缝与人字缝相交处",
+      "前囟呈三角形",
+      "后囟出生后约 1 年闭合"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于颅囟的描述，正确的是？",
+    "sourceReference": "原题号 new50-011；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:493",
+    "effectiveContentHash": "fd8967cbcdcb61143bda5b99554de3b71f80e9e8f9be6939f8dea16c2fcbff79",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "内侧三角韧带坚韧，外侧韧带较薄弱。胫、腓骨下端与距骨滑车构成踝关节，不是与跟骨相接；跖屈时较不稳，容易内翻扭伤。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 493,
+    "medicallyReviewed": false,
+    "options": [
+      "内侧有坚韧的三角韧带",
+      "由胫、腓骨下端与跟骨构成",
+      "背屈时最不稳定",
+      "外侧韧带坚韧，很少损伤"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于踝关节的描述，正确的是？",
+    "sourceReference": "原题号 new50-024；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:499",
+    "effectiveContentHash": "e685769fdf79a84e9970f5791aa23e715720a0a9ce8d01f9766cb77714acd68e",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "相邻椎体之间以椎间盘形成软骨连结，相邻椎骨的关节突形成滑膜关节。所列三条韧带既不是滑膜关节，也不是椎间盘。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 499,
+    "medicallyReviewed": false,
+    "options": [
+      "椎间盘为滑膜关节，关节突关节为软骨连结",
+      "棘间韧带为滑膜关节，椎间盘属于缝",
+      "前纵韧带为滑膜关节，黄韧带为软骨连结",
+      "椎间盘为软骨连结，关节突关节为滑膜关节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "相邻两椎骨之间，既有软骨连结又有滑膜关节，其正确组合是( )",
+    "sourceReference": "原题号 AN-1532；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:504",
+    "effectiveContentHash": "7fe664a61ad5046e9a9c8629e21ed1af07cb6e7bc0ac288f3038d7759293261e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "拇长屈肌止于拇指远节指骨底，使拇指指间关节屈曲；拇短屈肌止于近节指骨，主要屈掌指关节。拇长伸肌伸拇指，拇长展肌展拇指。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 504,
+    "medicallyReviewed": false,
+    "options": [
+      "拇短屈肌腱",
+      "拇长伸肌腱",
+      "拇长屈肌腱",
+      "拇长展肌腱"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "拇指末节屈曲消失、其掌指关节仍能主动屈曲，损伤最符合哪条肌腱？",
+    "sourceReference": "原题号 AN-1549；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:2",
+    "effectiveContentHash": "cd1863fed23b67f77bface6b5cce070515d8c5afba7b0067d4130de2a3dc32c6",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "前锯肌既牵引肩胛骨向前，也使其内侧缘贴紧胸廓。胸小肌同样能牵拉肩胛骨向前下方，因此只看“前推无力”容易误选；内侧缘和下角翘起才是鉴别线索。",
+    "kind": "单选",
+    "knowledge": "肌学、肩胛骨的运动、前锯肌",
+    "localID": 2,
+    "medicallyReviewed": false,
+    "options": [
+      "菱形肌",
+      "前锯肌",
+      "胸小肌",
+      "肩胛提肌"
+    ],
+    "packageNamespace": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66",
+    "prompt": "一名学生做双手推墙动作时，右侧肩胛骨内侧缘和下角明显翘起。下列哪块肌肉的作用减弱，最能同时解释“向前推的力量减弱”和“肩胛骨翘起”？",
+    "sourceReference": "原图 7352",
+    "textbook": "人体解剖学 · 标本与应用练习"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:43",
+    "effectiveContentHash": "b576558f2523adaff54bcf1df1bff7d1635a2adc7abc59e990b21c34adac6f44",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "下腰部蛛网膜下隙内主要为马尾及脑脊液，操作需专业执行。",
+    "kind": "单选",
+    "knowledge": "脑脊髓被膜、血管与脑脊液",
+    "localID": 43,
+    "medicallyReviewed": true,
+    "options": [
+      "硬膜囊终止于T12",
+      "成人脊髓已在较高处终止",
+      "该处没有血管",
+      "成人无马尾"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腰穿通常选择下腰椎间隙，其主要解剖依据是？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑脊髓被膜、血管与脑脊液 · AN-0303 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:31",
+    "effectiveContentHash": "4e6fddadebe5df36525738dc0b1ebac0cee1322895532dd7a0d16523f7852c83",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "上腔静脉由左、右头臂静脉汇合而成；同侧颈内静脉与锁骨下静脉先汇成头臂静脉。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 31,
+    "medicallyReviewed": true,
+    "options": [
+      "由颈内静脉和锁骨下静脉汇合而成",
+      "注入右心房",
+      "收纳上肢、头颈和胸壁的静脉血",
+      "沿主动脉升部右缘垂直下降",
+      "内含静脉血"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关上腔静脉的描述,错误的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 31",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:34",
+    "effectiveContentHash": "0a6fe07a78689513eb1eb7c8088506093051a493e0aae7cadc8a6fc06e8b3ab1",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "右心室收缩时，三尖瓣关闭以防血液倒流入右心房，同时肺动脉瓣开放让血液流向肺动脉干，故不同时选两瓣。",
+    "kind": "单选",
+    "knowledge": "心室",
+    "localID": 34,
+    "medicallyReviewed": true,
+    "options": [
+      "二尖瓣",
+      "三尖瓣",
+      "主动脉瓣和二尖瓣",
+      "肺动脉瓣和三尖瓣",
+      "主动脉瓣和肺动脉瓣"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "当右心室收缩时,防止右心室内的血液逆流的装置是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 34",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:37",
+    "effectiveContentHash": "2590757a23d652b4b4670503dad5ef587b82c32269ad4aac72b55c2fb5b047aa",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "心包腔不是纤维心包与浆膜心包之间的间隙，而是浆膜心包脏层和壁层之间的潜在腔隙，内有少量润滑浆液。",
+    "kind": "单选",
+    "knowledge": "心包",
+    "localID": 37,
+    "medicallyReviewed": true,
+    "options": [
+      "分为纤维性心包和浆膜性心包",
+      "浆膜性心包分脏、壁二层",
+      "纤维层与浆膜层共同围成心包腔",
+      "心包腔内有少量浆液",
+      "心包腔内的浆液起润滑作用"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关心包的描述错误的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 37",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:40",
+    "effectiveContentHash": "cb62beedd00c8ba8f16c1f50cde86d05d44723392fa134c712fdcb925bd83056",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "颈动脉小球位于颈总动脉分为颈内、外动脉处的后方，是化学感受器；感受血压变化的是颈动脉窦。",
+    "kind": "单选",
+    "knowledge": "颈动脉",
+    "localID": 40,
+    "medicallyReviewed": true,
+    "options": [
+      "在颈总动脉壁内",
+      "在颈内动脉起始处壁内",
+      "在颈总动脉分叉处后方",
+      "属压力感受器",
+      "以上全不对"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "正确描述颈动脉小球的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 40",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:42",
+    "effectiveContentHash": "14a4acbce5e870da28e3658ab90c70cd2297834900f2173211fa575d26abc992",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "奇静脉向上行走，经右肺根上方拱向前，汇入上腔静脉。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 42,
+    "medicallyReviewed": true,
+    "options": [
+      "右心房",
+      "头臂静脉",
+      "上腔静脉",
+      "下腔静脉",
+      "锁骨下静脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "奇静脉注入()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 42",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:45",
+    "effectiveContentHash": "d1977c6a0d6472887a288e904cd3a04930522b45aa0406ddbecfa671dcb4f9a6",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "心形似倒置圆锥，前后稍扁，并非左右稍扁；心尖朝左前下，心底朝右后上。",
+    "kind": "单选",
+    "knowledge": "心",
+    "localID": 45,
+    "medicallyReviewed": true,
+    "options": [
+      "略似倒置的圆锥体",
+      "左右略扁,周围裹以心包",
+      "心尖朝向左前下方",
+      "心底朝向右后上方",
+      "大小与本人拳头类似"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "关于心脏外形的描述,错误的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 45",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:48",
+    "effectiveContentHash": "e3b6ec526017873aec89a709a9ba627da76441d7c60b6bedb70fa621d9d3ab65",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 48,
+    "medicallyReviewed": true,
+    "options": [
+      "颈外静脉",
+      "头静脉",
+      "大隐静脉",
+      "肘正中静脉",
+      "面静脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "临床上常常不用作静脉穿刺的是 ()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 48",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:50",
+    "effectiveContentHash": "800d2e4e21cbfb6c77e5ca45fe8d50c3536bbf32fbb9c96423f9b0d98fba5fe6",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "肝门静脉、静脉",
+    "localID": 50,
+    "medicallyReviewed": true,
+    "options": [
+      "食管静脉丛",
+      "直肠静脉丛",
+      "脐周静脉网",
+      "椎静脉丛",
+      "子宫阴道静脉丛"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "肝门静脉与上、下腔静脉建立侧支循环的静脉丛(网)不包括 ( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 50",
+    "textbook": "人体解剖学 · 循环系统"
+  }
+]

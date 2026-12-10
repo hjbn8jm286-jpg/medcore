@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:243",
+    "effectiveContentHash": "3d2f029156111b2e5ed2d464c535a8a14f9dcd5abf19f0eeaed54f9f26f7b2d1",
+    "level": 1,
+    "reason": "直接判断鼻黏膜按功能分为嗅区和呼吸区，不要求定位嗅区。",
+    "confidence": "high",
+    "basis": "键正确；鼻黏膜教材段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:242",
+    "effectiveContentHash": "1c81e81019979a0e3b801c3da3d3f63af963f67718f12e268dce35aad2475edb",
+    "level": 1,
+    "reason": "直接回忆喉腔三部的数目；完整分部已随正确选项给出。",
+    "confidence": "high",
+    "basis": "A，喉前庭、喉中间腔、声门下腔。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:238",
+    "effectiveContentHash": "199e55431b5341156378a042968e8fff19fcab7cdc2550b07fdde2ea62b746a5",
+    "level": 1,
+    "reason": "直接复述胸膜隐窝的标准定义，反折和肺缘未完全占据构成同一定义。",
+    "confidence": "high",
+    "basis": "参考定义与教材胸膜隐窝相符；例子不另作必答。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:758",
+    "effectiveContentHash": "1b62e37a2d1fe88cdc4f7afe079c1b9d6f955ec1e2189fe5293e0d01a7224d1d",
+    "level": 1,
+    "reason": "直接回忆鼻的三个组成部分；没有进一步划分。",
+    "confidence": "high",
+    "basis": "三个空与参考答案顺序对应。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:756",
+    "effectiveContentHash": "0a89cea681b1c25d7ec9a95537373a55bea5661004167d0267cf01b1ac7d4799",
+    "level": 2,
+    "reason": "从外侧壁的三对鼻甲中选全，排除属于外鼻的鼻翼及内侧壁的鼻中隔。",
+    "confidence": "high",
+    "basis": "ABD；本版固有鼻腔内外侧壁结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:239",
+    "effectiveContentHash": "ae85498c9fe61a1e492379beaa2d93e8879528fc474d45de03e4733ad0f3be81",
+    "level": 2,
+    "reason": "按宽短、叶数、裂及心切迹比较左右成组差异。",
+    "confidence": "high",
+    "basis": "左右肺形态；膈及心位置在解析中，不是额外必需答点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:240",
+    "effectiveContentHash": "78d1b80d7e4070819455fe88bdae07fb4f0209b28d123adcbf181ec6835f352b",
+    "level": 4,
+    "reason": "需要把胸壁和膈增容、密闭胸膜及压力传递使肺扩张连成机制，并说明薄液层降低摩擦；只说明其中一种关系不能完整解释。",
+    "confidence": "medium",
+    "basis": "参考答点明确必要结构连接、胸廓增容及胸膜腔压力；无诊疗要求。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:244",
+    "effectiveContentHash": "71418315c8b14483b266338713941d8e00bb219fdf501420df12960fcd50040a",
+    "level": 1,
+    "reason": "两个子题各从一个直接特征识别喉结和声带突，两个答案互不依赖。",
+    "confidence": "high",
+    "basis": "配伍文字键A/B；喉软骨形态。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:536",
+    "effectiveContentHash": "a027ab58004da926ab37fa5441bd7e9223a8ebf0302443d757962b66ff13e088",
+    "level": 1,
+    "reason": "直接认出参与声门裂和发声的声襞，其他词不需要再推演。",
+    "confidence": "high",
+    "basis": "C；声襞与声门裂的前部相符，解析不排除后部结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:760",
+    "effectiveContentHash": "3986996b14c06b75d10e2bbf4bf7ebecfaeb1e1d7c4722c3d4f516630ee2bd66",
+    "level": 1,
+    "reason": "直接复述声韧带的来源、形态与前后附着，属于一个标准定义。",
+    "confidence": "high",
+    "basis": "弹性圆锥上缘游离增厚，连甲状软骨前角与杓状软骨声带突。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:759",
+    "effectiveContentHash": "e601052ad86baf89a2a8dec7810bf3c10917e35765a34777bc4ef4846e01d988",
+    "level": 1,
+    "reason": "按题给顺序补入鼻中隔、鼻咽、鼻前庭、固有鼻腔；四个事实可独立回忆，没有新方位推导。",
+    "confidence": "high",
+    "basis": "参考答案和完整原文的分区、开口。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:757",
+    "effectiveContentHash": "c0a2bd2403cf80c17a836002dfd64d43062d6b5bd58bcd964045de7b20df0ba0",
+    "level": 2,
+    "reason": "区分软骨、圆锥上下缘和环甲关节的不同作用后，选全正确陈述。",
+    "confidence": "high",
+    "basis": "CE；教材喉连结段明确声韧带和弹性圆锥附着。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:537",
+    "effectiveContentHash": "5240798b1abbe030067672937f621435c3517cd8c1a205f836c444cd699ba908",
+    "level": 2,
+    "reason": "按每一条同名体表标志线比较肺缘和胸膜界，四组数值可由原表读取，未给患者或图像转换。",
+    "confidence": "high",
+    "basis": "第六版表3-2对应6/8、8/10、10/11、T10/T12；肩胛线差一肋已正确保留。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:241",
+    "effectiveContentHash": "4e13b3bcaa5d1cfb776ad3a3aa17ae6c91663b4edee5b73e984facb38b3b9745",
+    "level": 2,
+    "reason": "按分区单位的层级与连接结构分类，对照肺叶、肺段、肺根；「论述」标签本身不等于多阶段推理。",
+    "confidence": "high",
+    "basis": "参考答案明确三项区别及关键结构；不要求病例迁移。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:540",
+    "effectiveContentHash": "d6977f95d08707bb72d7f7c8e0dae431435d7e348a7444671422f2fef7737c74",
+    "level": 2,
+    "reason": "按软骨边缘附着及浅表位置辨识环甲正中韧带，单一解剖关系，没有操作情境。",
+    "confidence": "high",
+    "basis": "B；教材弹性圆锥前部的原始定义。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:761",
+    "effectiveContentHash": "c77d0bde7f55d7915f2ce6b55e84e6806c056051047f2f74c3ed77ed8754b031",
+    "level": 1,
+    "reason": "直接复述声门裂的边界和最狭窄这一教材定义，不需由症状推导。",
+    "confidence": "high",
+    "basis": "位置包括声襞及杓状软骨基底部，和解析一致。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:914",
+    "effectiveContentHash": "69f6e5ce2b0f3d61f0728d2ec1302074b6a988a1a19ddeb7506bbd171b0b8dc1",
+    "level": 1,
+    "reason": "两个固定类别可直接回忆。",
+    "confidence": "high",
+    "basis": "下呼吸道教材分类为气管及各级支气管。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:766",
+    "effectiveContentHash": "0c5d6d8661d964ea99d92de7a983f682b2a6f605b71030ac7831892b4e1b1ea0",
+    "level": 2,
+    "reason": "按是否通过肺门对五项归类，区分气管与主支气管，并保留血管淋巴。",
+    "confidence": "high",
+    "basis": "BCDE；肺门/肺根教材段支持。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:538",
+    "effectiveContentHash": "fdb0f7a9c8be2107b93b5bb829adb1cd9ab29a54c00f9b8533516d941dcc6900",
+    "level": 2,
+    "reason": "先辨纵隔六面外界，再辨胸骨角与心包两种内部分界；按已学结构层级说明，无新推理。",
+    "confidence": "high",
+    "basis": "第六版纵隔分区原文及参考答案相合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:539",
+    "effectiveContentHash": "7862872ef4a7a0591cd7919c80b107e7f040709b9a91336200f5dd25e26efeaa",
+    "level": 2,
+    "reason": "按上、前、中、后四个既定区域归类主要器官；广度高但可逐区用教材图表直接复述，不需综合证据归因。",
+    "confidence": "high",
+    "basis": "第六版纵隔原文包括后纵隔主支气管，不能用其他分区体系改变参考键。"
+  }
+]

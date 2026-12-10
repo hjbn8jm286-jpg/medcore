@@ -1,0 +1,241 @@
+--- a/Sources/MedCore/StudyView.swift
++++ b/Sources/MedCore/StudyView.swift
+@@ -71,6 +71,7 @@
+     @State private var detachedStartedAt = Date()
+     @State private var lastDetailQuestion: Question?
+     @State private var catalogChapter = ""
++    @State private var catalogDifficulty = 0
+     // nil shows the section directory; an empty string opens all questions in the chapter.
+     @State private var catalogSection: String?
+     @State private var editionPages = EditionPracticePages()
+@@ -89,7 +90,7 @@
+     }
+     private func openSubject(_ name: String?) {
+         browsingTextbookEditions = true; practiceCatalogSubject = name
+-        selectedKind = ""; directoryEdition = ""; directoryQuery = ""; catalogChapter = ""; catalogSection = nil; editionShowsKinds = false
++        selectedKind = ""; directoryEdition = ""; directoryQuery = ""; catalogChapter = ""; catalogSection = nil; editionShowsKinds = false; catalogDifficulty = 0
+         expandedQuestion = false
+     }
+     private func openInstalledChapter(_ name: String) {
+@@ -173,14 +174,14 @@
+         let all, expanded: Bool
+         let libraryBook: String?
+         let search: String
+-        let level: Int
++        let level: Int, catalogLevel: Int
+         let pending: Bool
+         let groups: Set<String>
+         let catalog: Bool, catalogKinds: Bool, chapterQuestions: Bool
+         let subject: String?, edition: String, catalogChapter: String, section: String?, directoryQuery: String
+         let studyHome: UUID?
+     }
+-    private var route: Route { Route(workspace: workspace, scope: scope, book: book, chapter: chapter, topic: topicID, kind: selectedKind, all: showAllQuestions, expanded: expandedQuestion, libraryBook: libraryBook, search: query, level: difficulty, pending: pendingOnly, groups: courseGroups, catalog: browsingTextbookEditions, catalogKinds: editionShowsKinds, chapterQuestions: chapterQuestions, subject: practiceCatalogSubject, edition: directoryEdition, catalogChapter: catalogChapter, section: catalogSection, directoryQuery: directoryQuery, studyHome: homeRequests[.study]) }
++    private var route: Route { Route(workspace: workspace, scope: scope, book: book, chapter: chapter, topic: topicID, kind: selectedKind, all: showAllQuestions, expanded: expandedQuestion, libraryBook: libraryBook, search: query, level: difficulty, catalogLevel: catalogDifficulty, pending: pendingOnly, groups: courseGroups, catalog: browsingTextbookEditions, catalogKinds: editionShowsKinds, chapterQuestions: chapterQuestions, subject: practiceCatalogSubject, edition: directoryEdition, catalogChapter: catalogChapter, section: catalogSection, directoryQuery: directoryQuery, studyHome: homeRequests[.study]) }
+     @State private var past: [Route] = []
+     @State private var future: [Route] = []
+     @State private var replay: Route?
+@@ -196,7 +197,7 @@
+         catalogChapter = target.catalogChapter; catalogSection = target.section; chapterQuestions = target.chapterQuestions
+         workspace = target.workspace; scope = target.scope; book = target.book
+         chapter = target.chapter; topicID = target.topic; showAllQuestions = target.all; selectedKind = target.kind
+-        query = target.search; difficulty = target.level; pendingOnly = target.pending; homeRequests[.study] = target.studyHome
++        query = target.search; difficulty = target.level; catalogDifficulty = target.catalogLevel; pendingOnly = target.pending; homeRequests[.study] = target.studyHome
+         expandedQuestion = target.expanded; libraryBook = target.libraryBook
+         restoreKey = loadedFilterKey != filterKey ? filterKey : nil
+     }
+@@ -210,7 +211,7 @@
+         installedBooks.first { $0.displayTitle == book }
+     }
+     private var filterKey: String {
+-        if catalogActive { return ["edition", practiceCatalogSubject ?? "", currentEdition?.editionID ?? "", catalogChapter, catalogSection ?? "<directory>", String(editionShowsKinds), selectedKind, excludedKindsText, String(showArchived), installedBooks.map { "\($0.id):\($0.version)" }.joined(separator: ",")].joined(separator: "|") }
++        if catalogActive { return ["edition", practiceCatalogSubject ?? "", currentEdition?.editionID ?? "", catalogChapter, catalogSection ?? "<directory>", String(editionShowsKinds), selectedKind, String(catalogDifficulty), excludedKindsText, String(showArchived), installedBooks.map { "\($0.id):\($0.version)" }.joined(separator: ",")].joined(separator: "|") }
+         return "\(chapterQuestions)|\(book)|\(scope.rawValue)|\(query)|\(chapter)|\(difficulty)|\(pendingOnly)|\(topicID)|\(excludedKindsText)|\(showArchived)|\(browsingKinds)|\(selectedKind)|\(homeRequests[.study]?.uuidString ?? "")" }
+     private var layout: some View {
+         NavigationSplitView(columnVisibility: $columns) {
+@@ -432,7 +433,7 @@
+         .onReceive(NotificationCenter.default.publisher(for: Store.archiveChanged).receive(on: RunLoop.main)) { _ in pages.removeAll(); practiceRevision += 1; Task { await load() } }
+         .onChange(of: route) { old, new in
+             if replay == new { replay = nil; return }; replay = nil
+-            if old.workspace == new.workspace && old.book == new.book && old.chapter == new.chapter && old.topic == new.topic && old.kind == new.kind && old.all == new.all && old.expanded == new.expanded && old.libraryBook == new.libraryBook && old.scope == new.scope && old.studyHome == new.studyHome && old.catalog == new.catalog && old.catalogKinds == new.catalogKinds && old.chapterQuestions == new.chapterQuestions && old.subject == new.subject && old.edition == new.edition && old.catalogChapter == new.catalogChapter && old.section == new.section { return }
++            if old.workspace == new.workspace && old.book == new.book && old.chapter == new.chapter && old.topic == new.topic && old.kind == new.kind && old.all == new.all && old.expanded == new.expanded && old.libraryBook == new.libraryBook && old.scope == new.scope && old.studyHome == new.studyHome && old.catalog == new.catalog && old.catalogKinds == new.catalogKinds && old.catalogLevel == new.catalogLevel && old.chapterQuestions == new.chapterQuestions && old.subject == new.subject && old.edition == new.edition && old.catalogChapter == new.catalogChapter && old.section == new.section { return }
+             if old.book.isEmpty && !new.book.isEmpty && old.workspace == new.workspace && old.subject == new.subject { return }
+             past.append(old)
+             if past.count > 100 { past.removeFirst() }
+@@ -674,8 +675,9 @@
+                 ?? versions.first {
+             ForEach(edition.chapters, id: \.title) { entry in
+                 chapterControl(entry.title, menu: menu, selected: workspace == .study && catalogActive && practiceCatalogSubject == section.id && catalogChapter == entry.title) {
++                    let level = catalogActive && currentEdition?.editionID == edition.editionID && practiceCatalogSubject == section.id ? catalogDifficulty : 0
+                     openHome(.study); openSubject(section.id)
+-                    directoryEdition = edition.editionID; catalogChapter = entry.title
++                    directoryEdition = edition.editionID; catalogChapter = entry.title; catalogDifficulty = level
+                     catalogSection = entry.sections.isEmpty ? "" : nil
+                 }
+             }
+@@ -786,7 +788,7 @@
+                     subjectMenu
+                 }
+                 if let versions = ApprovedTextbook.books[subject], let current = currentEdition {
+-                    Picker("教材版本", selection: Binding(get: { current.editionID }, set: { id in if let edition = versions.first(where: { $0.editionID == id }) { StudyEditionPreference.remember(edition) }; selectedKind = ""; directoryEdition = id; directoryQuery = ""; catalogChapter = ""; catalogSection = nil })) {
++                    Picker("教材版本", selection: Binding(get: { current.editionID }, set: { id in if let edition = versions.first(where: { $0.editionID == id }) { StudyEditionPreference.remember(edition) }; selectedKind = ""; directoryEdition = id; directoryQuery = ""; catalogChapter = ""; catalogSection = nil; catalogDifficulty = 0 })) {
+                         ForEach(versions, id: \.editionID) { version in CatalogLabel(version.editionLabel).tag(version.editionID) }
+                     }.labelsHidden()
+                     if current.editionID == LocalTextbookOriginal.edition || current.editionID == LocalIllustratedTextbook.edition {
+@@ -796,6 +798,10 @@
+                     Picker("浏览方式", selection: Binding(get: { editionShowsKinds }, set: { editionShowsKinds = $0; selectedKind = "" })) {
+                         Text(navText("章节资源")).tag(false); Text(navText("全部题型")).tag(true)
+                     }.pickerStyle(.segmented)
++                    Picker("难度", selection: $catalogDifficulty) {
++                        Text(navText("全部难度")).tag(0)
++                        ForEach(1...5, id: \.self) { Text(NavigationInterfaceTranslations.difficultyLabel($0, locale.identifier)).tag($0) }
++                    }.controlSize(.small)
+                     if editionShowsKinds {
+                         editionKindDirectory
+                     } else {
+@@ -813,7 +819,9 @@
+             DirectoryRow(title: navText("全部题型"), back: true) { selectedKind = "" }
+             Text(navText(selectedKind)).font(.headline)
+         }
+-        if selectedKind.isEmpty {
++        if loadedFilterKey != filterKey || (loading && questions.isEmpty) {
++            Spacer()
++        } else if selectedKind.isEmpty {
+             List(kindOrder + kindCounts.keys.filter { !kindOrder.contains($0) }.sorted(), id: \.self) { kind in
+                 let count = kindCounts[kind, default: 0]
+                 Button { selectedKind = kind } label: {
+@@ -1233,6 +1241,7 @@
+         defer { if requestID == token { loading = false } }
+         do {
+             if catalogActive {
++                let level = catalogDifficulty
+                 var cursor = more ? editionPages : EditionPracticePages()
+                 var rows = [Question]()
+                 var counts = [String: Int]()
+@@ -1241,9 +1250,9 @@
+                         cursor = try await EditionPracticePages.prepare(store: store, edition: edition, chapter: catalogChapter, section: catalogSection ?? "", packs: installedBooks)
+                     }
+                     if editionShowsKinds && selectedKind.isEmpty {
+-                        counts = try await store.questionKindCounts(in: cursor.sources, excluded: excludedKinds, hideArchived: !showArchived)
++                        counts = try await store.questionKindCounts(in: cursor.sources, excluded: excludedKinds, hideArchived: !showArchived, difficulty: level)
+                     } else {
+-                        rows = try await cursor.next(store: store, excluded: excludedKinds, hideArchived: !showArchived, kind: editionShowsKinds ? selectedKind : "")
++                        rows = try await cursor.next(store: store, excluded: excludedKinds, hideArchived: !showArchived, kind: editionShowsKinds ? selectedKind : "", difficulty: level)
+                     }
+                 }
+                 guard key == filterKey, requestID == token, !Task.isCancelled else { return }
+--- a/Sources/MedCore/EditionPractice.swift
++++ b/Sources/MedCore/EditionPractice.swift
+@@ -39,13 +39,13 @@
+         return pages
+     }
+ 
+-    mutating func next(store: Store, excluded: Set<String>, hideArchived: Bool, kind: String = "") async throws -> [Question] {
++    mutating func next(store: Store, excluded: Set<String>, hideArchived: Bool, kind: String = "", difficulty: Int = 0) async throws -> [Question] {
+         var result = [Question]()
+         while hasMore && result.count < 50 {
+             try Task.checkCancellation()
+             let source = sources[index]
+             let batch = try await store.browse(textbook: source.book, after: after, chapter: source.chapter,
+-                                                topicID: source.topics, excludedKinds: excluded, hideArchived: hideArchived, kind: kind)
++                                                difficulty: difficulty, topicID: source.topics, excludedKinds: excluded, hideArchived: hideArchived, kind: kind)
+             for q in batch {
+                 after = q.localID
+                 if seen.insert(ExchangeQuestion(question: q).contentHash).inserted { result.append(q) }
+--- a/Sources/MedCore/TCMTextbookLinks.swift
++++ b/Sources/MedCore/TCMTextbookLinks.swift
+@@ -19,7 +19,13 @@
+     }
+     static func source(store:Store,edition:String,chapter:String,section:String) async throws -> QuestionBrowseScope? {
+         guard includes(edition:edition,chapter:chapter,section:section) else {return nil}
+-        let rows = try await store.browse(textbook:book)
++        let rows: [Question]
++        do { rows = try await store.browse(textbook:book) }
++        catch let error as CocoaError where error.code == .fileNoSuchFile {
++            // Starter demos may have been promoted and removed. This
++            // optional supplement must not block the real edition.
++            return nil
++        }
+         guard rows.count == 1, let q=rows.first, match(q) != nil else {return nil}
+         return QuestionBrowseScope(book:book,chapter:"",topics:"")
+     }
+--- a/Sources/MedCoreCore/Store.swift
++++ b/Sources/MedCoreCore/Store.swift
+@@ -275,7 +275,7 @@
+     private static func publicTopicExpression(_ textbook: String) -> String {
+         textbook.hasPrefix("人体解剖学 · ") ? "review_value(q.stem_hash,1,anatomy_topic(q.knowledge,q.prompt))" : "q.knowledge"
+     }
+-    private enum BrowseProjection { case questions, counts, identities }
++    private enum BrowseProjection { case questions, counts, catalogIdentities }
+     private func browseStatement(textbook: String, after: Int64 = 0, mistakes: Bool = false, favorites: Bool = false, pendingOnly: Bool = false, search: String = "", chapter: String = "", difficulty: Int = 0, topicID: String = "", excludedKinds: Set<String> = [], hideArchived: Bool = false, kind: String = "", projection: BrowseProjection) throws -> (OpaquePointer?, Bool) {
+         guard (0...5).contains(difficulty), search.count <= 4000 else { throw StoreError.invalidInput }
+         let isPrivate = textbook.hasPrefix("私人 · ")
+@@ -320,9 +320,21 @@
+         let sql: String
+         switch projection {
+         case .counts: sql = "SELECT \(kindColumn), count(*) FROM \(from) WHERE \(conditions) GROUP BY 1"
+-        case .identities:
+-            let columns = isPrivate || (installed && activePackageSchema >= 2) ? "q.stem_hash,NULL,NULL" : "NULL,q.prompt,q.options"
+-            sql = "SELECT \(kindColumn),\(columns) FROM \(from) WHERE \(conditions)"
++        case .catalogIdentities:
++            let exactRawDigest = isPrivate || (installed && activePackageSchema >= 2)
++            let correctionIDs = ReviewedPublicCorrections.potentialLocalIDs(in: installed ? activeNamespace : nil)
++            let mayCorrect = correctionIDs.isEmpty ? "0" : "q.id IN (" + correctionIDs.map(String.init).joined(separator:",") + ")"
++            // Keep normal rows digest-only. Only possible signed corrections
++            // and old-schema rows need the actual prompt/option payload.
++            func gated(_ expression:String, by guardSQL:String) ->String { "CASE WHEN \(guardSQL) THEN \(expression) END" }
++            let needsText = exactRawDigest ? mayCorrect : "1"
++            let columns = [
++                "q.id", gated("q.textbook",by:mayCorrect), gated("q.prompt",by:needsText), gated("q.options",by:needsText),
++                gated("q.answer",by:mayCorrect), gated("q.explanation",by:mayCorrect), gated(chapterColumn,by:mayCorrect),
++                gated(keywords,by:mayCorrect), kindColumn, gated(difficultyColumn,by:mayCorrect), gated(payloadColumn,by:mayCorrect),
++                exactRawDigest ? "q.stem_hash" : "NULL", mayCorrect
++            ]
++            sql = "SELECT " + columns.joined(separator:",") + " FROM \(from) WHERE \(conditions)"
+         case .questions: sql = MedicalSearch.ordered(base,cursor:"?2",emptyCursor:"0",id:"q.id",terms:searchPlan.1,first:7,fields:[(chapterColumn,10),(keywords,7),("q.prompt",5),("q.explanation",2)],bonus:bonus)
+         }
+         var s: OpaquePointer?
+@@ -349,22 +361,23 @@
+         guard status == SQLITE_DONE else { throw StoreError.invalidInput }
+         return result
+     }
+-    public func questionKindCounts(in sources: [QuestionBrowseScope], excluded: Set<String>, hideArchived: Bool) throws -> [String: Int] {
+-        if sources.count == 1, let source = sources.first {
+-            return try questionKindCounts(textbook: source.book, pendingOnly: false, search: "", chapter: source.chapter, difficulty: 0, topicID: source.topics, excludedKinds: excluded, hideArchived: hideArchived)
+-        }
++    public func questionKindCounts(in sources: [QuestionBrowseScope], excluded: Set<String>, hideArchived: Bool, difficulty: Int = 0) throws -> [String: Int] {
++        guard (0...5).contains(difficulty) else { throw StoreError.invalidInput }
+         var seen = Set<String>(), totals = [String: Int]()
+         for source in sources {
+             try Task.checkCancellation()
+-            let (s, _) = try browseStatement(textbook: source.book, chapter: source.chapter, topicID: source.topics, excludedKinds: excluded, hideArchived: hideArchived, projection: .identities)
++            let (s, installed) = try browseStatement(textbook: source.book, chapter: source.chapter, difficulty: difficulty, topicID: source.topics, excludedKinds: excluded, hideArchived: hideArchived, projection: .catalogIdentities)
+             defer { sqlite3_finalize(s) }
+             var status = sqlite3_step(s)
+             while status == SQLITE_ROW {
+                 try Task.checkCancellation()
+-                let kind = String(cString: sqlite3_column_text(s, 0))
++                let kind = String(cString: sqlite3_column_text(s, 8))
+                 let hash: String
+-                if let raw = sqlite3_column_text(s, 1) { hash = String(cString: raw) }
+-                else {
++                if sqlite3_column_int(s, 12) != 0 {
++                    hash = try ExchangeQuestion(question: hydrateQuestion(s,textbook:source.book,installed:installed)).contentHash
++                } else if let raw = sqlite3_column_text(s, 11) {
++                    hash = String(cString: raw)
++                } else {
+                     let options = try JSONDecoder().decode([String].self, from: Data(String(cString: sqlite3_column_text(s, 3)).utf8))
+                     var row = ExchangeQuestion(textbook: source.book, prompt: String(cString: sqlite3_column_text(s, 2)), options: options, answer: 0, explanation: "")
+                     row.kind = kind
+--- a/Sources/MedCoreCore/PublicSameIDCorrection.swift
++++ b/Sources/MedCoreCore/PublicSameIDCorrection.swift
+@@ -82,6 +82,10 @@
+     }
+     private static let shipped:PublicSameIDPack? = try? read()
+     public static var count:Int {shipped?.byID.count ?? 0}
++    static func potentialLocalIDs(in namespace: String?) -> [Int64] {
++        guard let namespace, let rows = shipped?.byID.values else { return [] }
++        return rows.compactMap { $0.identity.namespace == namespace ? $0.identity.localID : nil }.sorted()
++    }
+     private static func matches(_ q:Question,_ value:PublicSameIDCorrection.Value)->Bool {PublicSameIDCorrection.value(q)==value}
+     public static func apply(_ q:Question)->Question {
+         guard let payload=try? shipped?.correctedPayload(for:q) else{return q}

@@ -1,0 +1,267 @@
+[
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:39",
+    "effectiveContentHash": "6b4a7033911b704e918825cac4bae81c7eb8f48440426ab194ff7edd53d9288d",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "第三脑室再经中脑水管与第四脑室相通。",
+    "kind": "单选",
+    "knowledge": "中枢神经系统",
+    "localID": 39,
+    "medicallyReviewed": true,
+    "options": [
+      "室间孔",
+      "中央管",
+      "正中孔",
+      "中脑水管"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "影像示脑室扩张，侧脑室正常经何通道进入第三脑室？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 中枢神经系统 · AN-0276 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:43",
+    "effectiveContentHash": "b576558f2523adaff54bcf1df1bff7d1635a2adc7abc59e990b21c34adac6f44",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "下腰部蛛网膜下隙内主要为马尾及脑脊液，操作需专业执行。",
+    "kind": "单选",
+    "knowledge": "脑脊髓被膜、血管与脑脊液",
+    "localID": 43,
+    "medicallyReviewed": true,
+    "options": [
+      "硬膜囊终止于T12",
+      "成人脊髓已在较高处终止",
+      "该处没有血管",
+      "成人无马尾"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "腰穿通常选择下腰椎间隙，其主要解剖依据是？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脑脊髓被膜、血管与脑脊液 · AN-0303 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:49",
+    "effectiveContentHash": "04127036149bc0096ab4a39f216595d00907e2679442d3a96722a5ebe30fe0fb",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第九章 神经系统",
+    "developmentOnly": true,
+    "explanation": "下半身纤维在薄束，上半身在楔束。",
+    "kind": "单选",
+    "knowledge": "脊髓",
+    "localID": 49,
+    "medicallyReviewed": true,
+    "options": [
+      "楔束主要传导上肢和上胸部的本体感觉，低位胸段以下尚无楔束汇入",
+      "薄束只存在于颈膨大"
+    ],
+    "packageNamespace": "E1CB0001-0000-4000-8000-000000000001",
+    "prompt": "胸段脊髓横断面上，后索只有薄束而没有明显楔束，是因为？",
+    "sourceReference": "卷01.docx / 第九章 神经系统 / 脊髓 · AN-1355 · 原创教学题",
+    "textbook": "人体解剖学 · 第一节 运动系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:29",
+    "effectiveContentHash": "60eaa0562fde402ca673893bc2cd12ff5a23fb8eaae6f2900003134eb4784fef",
+    "subject": "人体解剖学",
+    "answer": 4,
+    "answerIndices": [
+      4
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "原文件未提供解析。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 29,
+    "medicallyReviewed": true,
+    "options": [
+      "管壁薄",
+      "管腔内有静脉瓣",
+      "体循环静脉有深、浅两类",
+      "静脉之间有丰富的吻合",
+      "静脉管径小于伴行的动脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关静脉特点的说法,错误的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 29",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:30",
+    "effectiveContentHash": "b8848822b133f1134a808a4fa9b534f4308ad75bd37960127557a07f75989581",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "同一侧的颈内静脉与锁骨下静脉汇成头臂静脉，两者汇合处的夹角叫静脉角。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 30,
+    "medicallyReviewed": true,
+    "options": [
+      "颈内、外静脉汇合处",
+      "左、右头臂静脉汇合处",
+      "锁骨下静脉与颈内静脉汇合处",
+      "颈外静脉注入锁骨下静脉处",
+      "奇静脉注入上腔静脉处"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "静脉角位于()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 30",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:31",
+    "effectiveContentHash": "4e6fddadebe5df36525738dc0b1ebac0cee1322895532dd7a0d16523f7852c83",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "上腔静脉由左、右头臂静脉汇合而成；同侧颈内静脉与锁骨下静脉先汇成头臂静脉。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 31,
+    "medicallyReviewed": true,
+    "options": [
+      "由颈内静脉和锁骨下静脉汇合而成",
+      "注入右心房",
+      "收纳上肢、头颈和胸壁的静脉血",
+      "沿主动脉升部右缘垂直下降",
+      "内含静脉血"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "有关上腔静脉的描述,错误的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 31",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:32",
+    "effectiveContentHash": "a0884b5f9207751d168ee673e86c9c994c6ab2b5d9d54c7eb2a6e2ba9422fbcd",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "肝静脉将肝血流直接送入下腔静脉；脾静脉及肠系膜静脉属肝门静脉系统，先汇入肝门静脉系统。",
+    "kind": "单选",
+    "knowledge": "静脉",
+    "localID": 32,
+    "medicallyReviewed": true,
+    "options": [
+      "脾静脉",
+      "肝门静脉",
+      "肝静脉",
+      "肠系膜上静脉",
+      "肠系膜下静脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "直接汇入下腔静脉的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 32",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:33",
+    "effectiveContentHash": "90c419a8c8608671c7cc55a39eda023e3765e427a791c7d4f6736a86913cd6ed",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "左睾丸静脉通常先注入左肾静脉；右侧则直接注入下腔静脉。",
+    "kind": "单选",
+    "knowledge": "睾丸、静脉",
+    "localID": 33,
+    "medicallyReviewed": true,
+    "options": [
+      "左肾静脉",
+      "下腔静脉",
+      "脾静脉",
+      "肝门静脉",
+      "髂外静脉"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "左睾丸静脉通常注入()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 33",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:34",
+    "effectiveContentHash": "0a6fe07a78689513eb1eb7c8088506093051a493e0aae7cadc8a6fc06e8b3ab1",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "右心室收缩时，三尖瓣关闭以防血液倒流入右心房，同时肺动脉瓣开放让血液流向肺动脉干，故不同时选两瓣。",
+    "kind": "单选",
+    "knowledge": "心室",
+    "localID": 34,
+    "medicallyReviewed": true,
+    "options": [
+      "二尖瓣",
+      "三尖瓣",
+      "主动脉瓣和二尖瓣",
+      "肺动脉瓣和三尖瓣",
+      "主动脉瓣和肺动脉瓣"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "当右心室收缩时,防止右心室内的血液逆流的装置是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 34",
+    "textbook": "人体解剖学 · 循环系统"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:35",
+    "effectiveContentHash": "353a0ae0b1bf217ee310e92bab4ecef34d367fa69376ca756a39586ff81f3d9e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "动脉圆锥是右心室流出道；二尖瓣、腱索、乳头肌和主动脉瓣均可见于左心室的相应部位。",
+    "kind": "单选",
+    "knowledge": "心室",
+    "localID": 35,
+    "medicallyReviewed": true,
+    "options": [
+      "二尖瓣",
+      "动脉圆锥",
+      "主动脉瓣",
+      "腱索",
+      "乳头肌"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "不属左心室结构的是()",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 35",
+    "textbook": "人体解剖学 · 循环系统"
+  }
+]

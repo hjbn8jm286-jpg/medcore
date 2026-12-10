@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:508",
+    "effectiveContentHash": "e8a92d28ea09cb749c9c596da90635e84850fb25b6386d825fed8355e3811fed",
+    "level": 1,
+    "reason": "直接填出骨外膜内层，不把增粗混作骺软骨的延长。",
+    "confidence": "high",
+    "basis": "第六版电子第8页：骨外膜内层有能产生新骨质的成骨细胞。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:123",
+    "effectiveContentHash": "2f1ea1d4a2676d385f349faa507743ba1cd28bfa98e04901187088bd51c27d86",
+    "level": 2,
+    "reason": "按单侧收缩规律分别确定同侧侧屈与对侧面转；不需要额外病例信息。",
+    "confidence": "high",
+    "basis": "第六版电子第57页；左侧侧屈、向右转面，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:143",
+    "effectiveContentHash": "8d36f00ac146f349e77b22a28aeaff6d741f8930aea4e145b39565af917ccfbe",
+    "level": 2,
+    "reason": "区别整肌主要伸肘与跨肩长头另外伸肩，排除两关节屈曲。",
+    "confidence": "high",
+    "basis": "第六版电子第48页；B/D，伸肩归长头。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:124",
+    "effectiveContentHash": "d00c1f2f6bd6137d9f26472d8f58f3a360b989162a26e6a2cf224cf2d64fc9f8",
+    "level": 1,
+    "reason": "直接再认教材给出的三角肌萎缩与方形肩关系。",
+    "confidence": "high",
+    "basis": "第六版电子第46页；问萎缩的肌，D，并不声称方形肩仅有这一病因。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:144",
+    "effectiveContentHash": "f75ebb8aac814aa241260c38bfdf73b40d59aa0f65bd94c0d99469efd9ce31ae",
+    "level": 2,
+    "reason": "区分分群主要作用与个别跨肘肌可能的协同，不把后者加入答案。",
+    "confidence": "high",
+    "basis": "第六版电子第48–49页；C/D/E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:125",
+    "effectiveContentHash": "d58aa3a102fffb4da67174f209dd0a2d25074bc2fb60510936a3824a4f3d913b",
+    "level": 1,
+    "reason": "直接回忆肱二头肌短头起自喙突。",
+    "confidence": "high",
+    "basis": "第六版电子第47页肱二头肌条；E，盂上结节为长头。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:145",
+    "effectiveContentHash": "bd8b7fc62a6e346278563cfb690c72af329eb8e29ea54ffebbc3758401ada0b8",
+    "level": 2,
+    "reason": "按股直肌、股内外侧肌、股中间肌分辨各头的起点，并排除髂前上棘。",
+    "confidence": "high",
+    "basis": "第六版电子第52页；B/C/D/E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:126",
+    "effectiveContentHash": "57e9e8e6f016d2d51751858ddb6659034197308d44aba63854624e1d59f11d04",
+    "level": 2,
+    "reason": "辨认三头的起点，特别区别桡神经沟与尺神经沟并辨内下外上。",
+    "confidence": "high",
+    "basis": "第六版电子第48页；C错误，其他定位和动作符合。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:146",
+    "effectiveContentHash": "cd9094cb27f4753c676762373a3ff2678ddd8272028cd19941e34e5851b80675",
+    "level": 2,
+    "reason": "区分整肌跖屈与跨膝腓肠肌屈膝；伸踝不是跖屈。",
+    "confidence": "high",
+    "basis": "第六版电子第53–54、62页；A/C，该版明确称伸踝为背屈。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:127",
+    "effectiveContentHash": "46b7cde8d521d7bde6f0088a339c85ade42d0863216703592a2e61579320b107",
+    "level": 1,
+    "reason": "直接回忆该版把阔筋膜张肌列在髋肌前群。",
+    "confidence": "high",
+    "basis": "第六版电子第51–52页；A，其余列后群。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:174",
+    "effectiveContentHash": "6d92f4db91baa4b15f404f7d299e81d3e91b271b45bc6caba613db24597d04f7",
+    "level": 2,
+    "reason": "把五个熟悉动作归到矢状、冠状和垂直轴；不需要病例或新模型。",
+    "confidence": "high",
+    "basis": "第六版电子方向术语与关节运动条；A/B/C，肘屈与转头分别属另两轴。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:128",
+    "effectiveContentHash": "8f58576eaf5053829fcda18e2932bd5bd278f7d752ccdf54d8a79d782addfc59",
+    "level": 1,
+    "reason": "直接识别臀大肌止于股骨臀肌粗隆。",
+    "confidence": "high",
+    "basis": "第六版电子第52页臀大肌条；D，另有髂胫束但未入选项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:192",
+    "effectiveContentHash": "863c7edd3b672e91553b057c9961b0e716b34e0f4b173b14998c279d186b6864",
+    "level": 2,
+    "reason": "用屈膝与伸膝功能分组，纳入跨膝的缝匠肌并排除股四头肌。",
+    "confidence": "high",
+    "basis": "第六版电子第52–53、61–62页；A/B/C/E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:129",
+    "effectiveContentHash": "550032970fb848e32db118bb686d6db9f0a162258f9a8279da28ec5ba1ecb6fd",
+    "level": 2,
+    "reason": "辨别股四头肌中股直肌跨髋，伸膝同时能屈髋。",
+    "confidence": "high",
+    "basis": "第六版电子第52页；B，其他选项不满足两动作。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:193",
+    "effectiveContentHash": "5402367700cefee5cb4be7874745490b5b98a479c551f2899443546e7f90a78a",
+    "level": 2,
+    "reason": "辨识能跖屈的外侧/后群肌，排除前群背屈肌。",
+    "confidence": "high",
+    "basis": "第六版电子第53–54、62页；B/C/E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:130",
+    "effectiveContentHash": "7319a5165740f0297ffa494e29ea4c1a097f9c3d7ae68d421795101c2a6e7dc4",
+    "level": 2,
+    "reason": "区分腓肠肌与比目鱼肌的浅深关系，并检验整肌和跨膝分部动作。",
+    "confidence": "high",
+    "basis": "第六版电子第54页；C错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:204",
+    "effectiveContentHash": "49a8f12c1c8e77be3879dca289ba7e48828b783df870b67418401f718f8a8dc9",
+    "level": 2,
+    "reason": "在肩肌中区分外展肌与内收、旋内肌。",
+    "confidence": "high",
+    "basis": "第六版电子第41、45–47页；B/C；教材明确冈上肌与三角肌外展。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:175",
+    "effectiveContentHash": "5bca372e3154bc97cc503407b9afbab84f0d532a00b0cea155ab792dba9689ed",
+    "level": 2,
+    "reason": "由鼻漏定位沟通颅前窝和鼻腔顶的筛板；这是教材直接给出的表现，并非新情境推理。",
+    "confidence": "high",
+    "basis": "第六版电子第19、21、214页；C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:205",
+    "effectiveContentHash": "491c43118cacedc1e8847849eee3cb1b92cf43e0e5df3b6fb933228dc8977812",
+    "level": 2,
+    "reason": "区分表情肌和咀嚼肌，颊肌虽辅助处理口内食物仍属表情肌。",
+    "confidence": "high",
+    "basis": "第六版电子第56–57页；B/C/E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:180",
+    "effectiveContentHash": "3ac106aa2e9a70dde0b4452c29b470ee176154222723446a938a00c4488ac821",
+    "level": 2,
+    "reason": "在同类椎骨及肋关节配对中区分胸椎特征。",
+    "confidence": "high",
+    "basis": "第六版电子第10页胸椎与肋骨连结条；D，关节面冠状位为典型特征。"
+  }
+]

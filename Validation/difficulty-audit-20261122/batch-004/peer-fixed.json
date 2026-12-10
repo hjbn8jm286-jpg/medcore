@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:45",
+    "effectiveContentHash": "3267e4213c4b378d79ed2ec0c1a91249e02cac9aa8f17c677584f5b2fd0dd930",
+    "level": 1,
+    "reason": "三个空按固定组成直接回忆，数量提示不引入推理。",
+    "basis": "解剖六版躯干骨总述。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:46",
+    "effectiveContentHash": "97567f9e3c7bdb0535efac703fa18e29d40f80138cb46caab76ece0d95572ab9",
+    "level": 2,
+    "reason": "按形态、位置、前后组件三个轴关联同一椎骨。",
+    "basis": "六版不规则骨直接举椎骨，躯干骨及椎体椎弓段。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:178",
+    "effectiveContentHash": "cf72c594aa7c9b722283c591e21cb26e9df9b154fa6a36c621bafd12c98d4337",
+    "level": 1,
+    "reason": "依参考定义答组织、部位及附着功能，未要求比较。",
+    "basis": "完整名解答点。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:586",
+    "effectiveContentHash": "97ff47cf0806642bb7766eb29b39d9ffe9f5ed97d1d813506a100b100cb6bec0",
+    "level": 1,
+    "reason": "肘窝常用静脉直接对应肘正中静脉。",
+    "basis": "六版上肢浅静脉段肘窝定位。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:307",
+    "effectiveContentHash": "5fb5096001a52cb7c1c85213b9227db9571cb37d84a92e6bed3bbc0d381a6cd6",
+    "level": 1,
+    "reason": "直接识别房间隔分隔左右心房。",
+    "basis": "六版房间隔段，完整 D。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:308",
+    "effectiveContentHash": "fa7a334f1d267aa2f5b4d8e8dc79ef4b3bf6e9d1b18d842ab751e8df34e93c10",
+    "level": 1,
+    "reason": "直接回忆教材的膜部缺损好发。",
+    "basis": "六版同段明确膜部为好发处，A。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:386",
+    "effectiveContentHash": "e1f293f5801e1c803f95f686dd13d46e1c10e0fd513ea2a630d34de7442693fe",
+    "level": 1,
+    "reason": "直接复述脊髓灰质和白质的固定位置。",
+    "basis": "模型只要求基本位置。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:379",
+    "effectiveContentHash": "687c2e4079ea248ae7b130d9c31428ddc6e5797444cf58164749e83ed9dc5897",
+    "level": 1,
+    "reason": "直接识别脑干三个固定分部。",
+    "basis": "C，没有新定位。",
+    "confidence": "high"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:642",
+    "effectiveContentHash": "e89a3e9383465bc9594a043aef027a8dfc6490b8214643d544618c7bc5b7f4be",
+    "level": 1,
+    "reason": "直接回忆主要连合纤维束胼胝体。",
+    "basis": "六版连合纤维段。",
+    "confidence": "high"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:53",
+    "effectiveContentHash": "26d6b08695175c3aa9c062ec54458fed0e0e53995c6de3b94260972d9498dae0",
+    "level": null,
+    "reason": "应用题的评分点同时列诊断、防治与养生，但示范答案没有落实养生；按这份评分表的满分边界不清。",
+    "basis": "六版有整体观及环境与健康段，答案评分仍需对齐。",
+    "confidence": "hold"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:39",
+    "effectiveContentHash": "a17cae17a8d12b5cc30073360575e911031f03ba8f9823b1145dfe3d3e5c9d5a",
+    "level": 1,
+    "reason": "按题干复述气一元论现成四项内容。",
+    "basis": "评分点四项完整且无需新场景。",
+    "confidence": "high"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:59",
+    "effectiveContentHash": "93d0890416826a933d90264bf70b05bb81834c3c729116a3ec22b7b56e25d27f",
+    "level": 2,
+    "reason": "比较三学说的解释对象并概述已教授的理论联系。",
+    "basis": "评分要求整合框架，不需要案例推演。",
+    "confidence": "high"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:85",
+    "effectiveContentHash": "46f07bf638309b5e3ee4623d09471c0cd64d432115e241e02ec40ef157caa8d9",
+    "level": null,
+    "reason": "题干只要求简述两项功能，而评分另列两者相互为用，并要求点明；两项均写清能否满分不明。",
+    "basis": "六版心主血脉、藏神支持功能项；第三评分点与题意边界未对齐。",
+    "confidence": "hold"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:86",
+    "effectiveContentHash": "076d1f61f202e4476efed25f1e39b335be8b8df562cb44cd05a589b0e7f126d4",
+    "level": 2,
+    "reason": "分别说明宣发肃降的方向、主要体现及其相反相成关系。",
+    "basis": "参考与三个评分点对齐，不应用新病例。",
+    "confidence": "high"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:278",
+    "effectiveContentHash": "b9d87e1d8cbe8d803ce910ab3bd42bf330222992f8b3fd14f9a944aaf1527ef2",
+    "level": 4,
+    "reason": "须分别以心神失养、肝血不足解释两组症状，再整合为补养心肝并推举同证伴随表现。",
+    "basis": "病例必要信息来自心、肝不同系统；后续沿同一教材病机外推，无竞争反事实。",
+    "confidence": "medium"
+  }
+]

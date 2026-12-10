@@ -1,0 +1,202 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:533",
+    "effectiveContentHash": "0cd7782053a9d1d0434e6212c2d6b64a9bfba4f05a99bf5d00027599c62ebc52",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆常见胃溃疡位于胃小弯近幽门区。",
+    "basis": "本版第77页胃分部直证 E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:910",
+    "effectiveContentHash": "f47f13e1a11104780ae12d5a7a170200fb9a3e9bd52b4c811a578b046443aaad",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按本版列举的主要系膜与肠段配对，选空肠和阑尾，不把腹膜内位等同有列举系膜。",
+    "basis": "第六版系膜段，AB；题干范围明确。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:912",
+    "effectiveContentHash": "79108a15996161f1bb22e995fd64a87ffa46dc71cdc8a73d297df5b97b0a979f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "由两器官之间位置、腹膜反折与深度/直立低点界定该陷凹。",
+    "basis": "盆腔腹膜陷凹；所需定义点明确。"
+  },
+  {
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:9",
+    "effectiveContentHash": "3d128b9be9174be14ef27b76e9411554fe63b9a4ac15b920bcf36dafa036fa71",
+    "level": 3,
+    "confidence": "high",
+    "reason": "把有无导管的结构原则应用到交换错误的两条箭头，再分别举消化酶与激素功能。",
+    "basis": "胰外分泌/内分泌条目及明确多步要求；修正路线使用同一结构原则。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:534",
+    "effectiveContentHash": "bfe553c044e1879456e7d3a635ee76f631416cafe8d1dcec990eaf8c34608624",
+    "level": null,
+    "confidence": "hold",
+    "reason": "E 在胰头的形态段成立，但 A 脾静脉也在胰头后方与肠系膜上静脉汇合；题干未限定该段列举。",
+    "basis": "消化系统胰形态与循环系统肝门静脉属支均为本版正文，A/E 竞争。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:51",
+    "effectiveContentHash": "fbdd79892a10136a3fc7d7ffb0137b880735e0b8fd8f3a4d351b638e68a5f469",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按镰状韧带、游离缘、冠状韧带和小网膜关系辨别，并排除把静脉导管与动脉导管遗迹混同。",
+    "basis": "本版肝面和冠状韧带图、小网膜段；遗迹为常用解剖术语，键 ABDE。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:95",
+    "effectiveContentHash": "a651352b9b592c23fc693aa3b579f66d18f12b4341dfeec206025003c6e63cce",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "按肝十二指肠韧带、十二指肠上部后、胰头与降部之间、降部壁内追述路线至壶腹和大乳头。",
+    "basis": "第六版输胆管道段；参考答另列可穿经胰头的变异，非本版路线的必要点。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:535",
+    "effectiveContentHash": "c0c71ec3d3b8d4c4541074fad99e0d4d1039a59cbee9f480cb97e40c67367fd3",
+    "level": 2,
+    "confidence": "high",
+    "reason": "从肛管环形肌增厚与邻接外括约肌的骨骼肌区别，选平滑肌。",
+    "basis": "肛管条目，C。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:52",
+    "effectiveContentHash": "91b6e2f26e3eac42c074df113bc0dd65f7fe9699c2604d118a67d348875c0faa",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按空、回肠皱襞、血管弓与淋巴滤泡的典型成组特征筛选；没有给未知肠段要定位。",
+    "basis": "小肠正文与比较图；ABD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:716",
+    "effectiveContentHash": "8b9caa3faf57f8a1e2a3e16ea10ae6fe0da03e8242b5a66894045a535fbd2fa7",
+    "level": 2,
+    "confidence": "high",
+    "reason": "使用本版上消化道止于十二指肠、下消化道自空肠始的界限辨认。",
+    "basis": "消化系统总述的临床分段；C。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:54",
+    "effectiveContentHash": "3d6be884e15e4404a3044e13b88587292d995b0ff32e3cb230c2fbf05890710d",
+    "level": null,
+    "confidence": "hold",
+    "reason": "键要求精确判脾门附近及横结肠/系膜为胃床；本版胃位置仅把胰、左肾、左肾上腺列为胃后壁毗邻，脾另作胃底毗邻。",
+    "basis": "第六版胃位置与网膜囊段未锁定胃床口径，不以其他教材约定静默认证 C/E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:720",
+    "effectiveContentHash": "4f0564541672f730ff68aefc79683cfe29dc225c1c2582d9acd8c93690f3fb57",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分口腔与外界/咽的开口，以及牙弓闭合时仍有磨牙后间隙。",
+    "basis": "口腔形态分部原文，唯一错误 E。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:55",
+    "effectiveContentHash": "310d838fc2d48e43ef2e7140879c35e60539c50bfd13ae30dd2c125fa5328614",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接列出十二指肠上、降、水平、升四部。",
+    "basis": "十二指肠分段，ACDE；B 非键，但“空肠祥”明显笔误宜后续清理。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:721",
+    "effectiveContentHash": "dce630c0e125e64cbba193a90001a2529e56dffa746c31c1352cdc656a95c0bc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分硬腭骨性、软腭骨骼肌/黏膜、中央小舌和两腭弓前后顺序。",
+    "basis": "第六版口腔顶段明文支持 B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:56",
+    "effectiveContentHash": "2a5a497cd1ecf71ea201c466d79b94ddab6319a0f60ce8b19aae1379d79afe00",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按肝门实际出入方向筛选肝管、肝固有动脉、肝门静脉，排除直接入腔静脉的肝静脉。",
+    "basis": "第六版肝脏面横沟及下腔静脉段，ACE；解析次级命名并非最低路径。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:722",
+    "effectiveContentHash": "7d3e84e90ff085dd91739d652561e80817c096bc51d025021305c22804be87e9",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分牙质主体、牙冠釉质、根牙骨质、牙腔牙髓以及牙的形态三分。",
+    "basis": "牙的构造，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:57",
+    "effectiveContentHash": "16cdfab64965577e1f352a6d613a8e629bf12c723868c5c47283972c4710695c",
+    "level": null,
+    "confidence": "hold",
+    "reason": "第六版可证横沟的肝门及2～3条肝静脉入下腔静脉，不能当作明确定义第二、第三肝门与肝短静脉。",
+    "basis": "第六版肝形态与肝门静脉正文；B 的固定数量和 D 术语需精确额外依据。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:723",
+    "effectiveContentHash": "703c108ad93a70ba7693eb66ab6580b4efddda7363a717ba58d2148829bdebab",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用胃分部位置及三层平滑肌的区别排除干扰；肌层由外纵、中环、内斜构成。",
+    "basis": "第六版胃壁段，D。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:58",
+    "effectiveContentHash": "593204ee8b5c238c745ef7a43287d0e7e3c9561cbcc4bf6ca8764890ae137a0c",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接再认胃四分部，排除空肠。",
+    "basis": "胃的分部正文，ACDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:724",
+    "effectiveContentHash": "339796cbec00a5c758fc0dd172477dbdf27835a40935edd3cb66f04df28b5e4d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区别整个小肠的三部分与上下消化道边界穿过十二指肠后，故全属上消化道为错。",
+    "basis": "消化总述及小肠定义，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:60",
+    "effectiveContentHash": "4e74ab87cbddbf167c6fd7e8b3f8c4de28ff1462a120263942d4b340589faf2f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按咽周环的位置归类四种扁桃体，并排除非环内的脾。",
+    "basis": "咽周淋巴组织，ABCD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:725",
+    "effectiveContentHash": "e834c616d0d0bb7c45140f6f31badf95e3b58b517505bc9d9a05a0f3cd11ebdc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用空回肠的长度比例、位置和淋巴滤泡对照，空肠是上2/5。",
+    "basis": "第六版小肠比较正文，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:61",
+    "effectiveContentHash": "8580ced24e350675ebf04c07306f47e7f160aaef5c51b62bfedfd7be6b8a1724",
+    "level": 2,
+    "confidence": "high",
+    "reason": "识别韧带内左右前后三构造，排除肝静脉和下腔静脉。",
+    "basis": "输胆管道与门静脉走行正文，BCE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:726",
+    "effectiveContentHash": "3c835875faf7d6197621ef60c99eabb23347b308a89ca330050d9d058062a299",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分肛管肛窦、痔环、白线与齿状线，肠脂垂属盲肠和结肠。",
+    "basis": "第六版肛管结构，以 E 为排除。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:62",
+    "effectiveContentHash": "fca49c778be1563ecf9ad38eca80ecb3f04abf8a4fbc910c726fc617a737fe40",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接选三大唾液腺，不计胰腺与胆囊。",
+    "basis": "口腔腺，ABD。"
+  }
+]

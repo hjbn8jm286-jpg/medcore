@@ -1,0 +1,627 @@
+[
+  {
+    "adjudicated": true,
+    "basis": [
+      "第六版《中医基础理论》绪论第11页，参考答案和解析给出完整定义。",
+      "李可建、战丽彬第六版《中医基础理论》电子正文 p11，据锁定参考答案。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "6d360042c9aeec8cff42aee814a75100029d9bf6d976153d1446d989256eb896",
+    "id": "E1CB0039-0000-4000-8000-000000000001:573",
+    "level": 1,
+    "officialBefore": 2,
+    "reason": "完整定义直接回忆同一疾病、证不同、治法不同的固定关系，无需另给病例辨证。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "第六版《中医基础理论》绪论第11页，参考答案和解析给出完整定义。",
+      "李可建、战丽彬第六版《中医基础理论》电子正文 p11，据锁定参考答案。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "958d49e237ade5f2e980cdc23ff4573b73fd52f4526b020545aa8d5e777bf8a0",
+    "id": "E1CB0039-0000-4000-8000-000000000001:575",
+    "level": 1,
+    "officialBefore": 2,
+    "reason": "完整定义直接回忆不同病、病机与证候大致相同、相同治法的固定关系，无需另给病例辨证。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第80页，阑尾根部通常投影于脐与右髂前上棘连线中、外三分之一交界。",
+      "解剖 p80：阑尾根部体表投影；A 为脐—右髂前上棘连线中外三分之一交界。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "4492a26a4db64fd0205669ed4eb82f18237e92f6fc33fbcbee03e541f3458432",
+    "id": "E1CB0001-0000-4000-8000-000000000001:195",
+    "level": 1,
+    "officialBefore": 3,
+    "reason": "已明示麦氏点，只辨认其定义性体表标志，不必由患者体征推导。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "签名题面与解析：正常起搏点；其他选项为传导系统结构。",
+      "第六版解剖 p127：窦房结段；A。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "af91f3883fc06d5fdf102efde5e6b5c89c5ecff74ceb1c061351ea95807fbe45",
+    "id": "E1CB0001-0000-4000-8000-000000000001:101",
+    "level": 1,
+    "officialBefore": 3,
+    "reason": "直接回忆心的正常起搏点是窦房结；无需按顺序重建传导路径。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第76页，约15 cm。",
+      "解剖 p76：第一狭窄距中切牙约 15 cm；D。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "b7e8d2e2342cfbbf94de3933d864910b77baa0a4e335272bed4f8f7f4da2b5bd",
+    "id": "E1CB0001-0000-4000-8000-000000000001:199",
+    "level": 1,
+    "officialBefore": 2,
+    "reason": "直接提取第一食管狭窄距中切牙的一个教材距离；其他选项仅改变数值。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第69页，本版以十二指肠末端与空肠起点区分上下消化道。",
+      "解剖 p69；A。仅按所附教材分类，未外推到出血的临床分型。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "4913d95c47ca40284f5eb362ad373de4e59f65529bdcea078c1558d82bfc5dcc",
+    "id": "E1CB0001-0000-4000-8000-000000000001:202",
+    "level": 2,
+    "officialBefore": 2,
+    "reason": "将十二指肠虽属小肠却属上消化道，与其余下消化道器官作边界辨析。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第83页，右锁骨中线平第5肋，勿混同肋间隙。",
+      "解剖 p83；D 为右第5肋，区别于左侧第5肋间。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "150b4b5780e7f260a732c8267cd95968b408df4e1a4129de45a071c3127ed8c0",
+    "id": "E1CB0001-0000-4000-8000-000000000001:209",
+    "level": 1,
+    "officialBefore": 2,
+    "reason": "题干指定右锁骨中线，只需回忆单一表面定位值，不需要左右转换。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第92页，喉室是喉中间腔向两侧突出的隐窝。",
+      "解剖 p92；E。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "ddc9f1c788675738eb1294aa7ec86bd04860a705996624d5bdeb03ce1ec5385f",
+    "id": "E1CB0001-0000-4000-8000-000000000001:226",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "区分同侧前庭襞与声襞之间的外侧隐窝，与两侧同名襞之间或上下其他腔段。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第22页，本版直立位不易引流的上颌窦；并非完全不能引流。",
+      "解剖 p22；C，上颌窦不易引流而非无法引流。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "cc4431cffe2abd6ec0d033d6743ab871c9797683ecc3b4e256d10015c290deb1",
+    "id": "E1CB0001-0000-4000-8000-000000000001:233",
+    "level": 1,
+    "officialBefore": 3,
+    "reason": "题面已给出直立位与高位窦口的完整教材典型条件，直接认出上颌窦即可；不会用新体位计算或推断。",
+    "reviewerLevels": [
+      1,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第95页，正常胸膜腔具负压及少量浆液、无肺。",
+      "解剖 p95；D。负压陈述按教材正常生理语境。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "4dff44fff4c519c1cc655a1067cd5ca8e6ddbaa719cabac490933a17e5664dbb",
+    "id": "E1CB0001-0000-4000-8000-000000000001:239",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "区分胸腔中有肺与胸膜腔作为胸膜两层间的潜在间隙，不需要推断异常状态。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第76页，第二狭窄为左主支气管交叉、T4/T5之间、约25 cm。",
+      "解剖 p76；D 为左主支气管交叉、T4–T5 间及距中切牙约25 cm。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "98348663259f04cdc808de7ff36adc01670553ddd13b6124b4a4ad2fbfe7a2ef",
+    "id": "E1CB0001-0000-4000-8000-000000000001:213",
+    "level": 2,
+    "officialBefore": 2,
+    "reason": "同为左主支气管交叉的两个选项须按本版成组位置与距离排辨；不须从新情境推导。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "教材第78—79页核对其余选项的肠段区域、管壁和淋巴滤泡，其余与本版相符。",
+      "解剖 pp78–79；B 把空肠高密皱襞写给回肠。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "c060b3d99e25ca41f58e4a53e23312793bbb4d214a03861f85fc3e6be16021e8",
+    "id": "E1CB0001-0000-4000-8000-000000000001:217",
+    "level": 2,
+    "officialBefore": 2,
+    "reason": "将空肠和回肠的皱襞相对特征区分，辨认把空肠特征移给回肠的说法。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "题干、全键、解析；第39、53、140、196页，尤其第53页明确用𧿹长伸肌。需要决定题面术语是否足够消歧。",
+      "6e pp39,53,140,196：前群肌及腓深神经、胫前动脉在此前区，腓骨长肌属外侧群。"
+    ],
+    "confidence": "hold",
+    "effectiveContentHash": "91cafbf919055927702868ff007baabeb66a085faf1f93f40e8a5b24aa2a8fd3",
+    "id": "E1CB0001-0000-4000-8000-000000000001:53",
+    "level": null,
+    "officialBefore": 3,
+    "reason": "小腿分区语境和签批键意指足𧿹长伸肌，但选项文字可能指手拇长伸肌；第六版第53页原词为𧿹长伸肌，暂缓，不视为高难。",
+    "reviewerLevels": [
+      null,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "ACDE；第37–38页：盘完整、上下部及滑动/转动。",
+      "6e pp37–38：盘分上下两腔、张口盘与下颌头共同前滑；分腔的主要滑动/转动关系。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "f527cf61ded4823288127e5fafc339e2bbf17507d568d0c6f56ff2a33ba9d3b0",
+    "id": "E1CB0001-0000-4000-8000-000000000001:66",
+    "level": 2,
+    "officialBefore": 5,
+    "reason": "辨清同一关节盘分隔、张口盘髁共同前滑及上下腔的主要运动；是熟悉的组内关系，没有陌生场景推导。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "ADE；第29页关节组成、肌腱和易脱位特点。",
+      "6e p29：关节盂、长头腱、关节囊及前下脱位关系。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "6755a5075ffcc5c0a0a5c10773590b39b3a71acb2009c98dd9de7ae09b5bc011",
+    "id": "E1CB0001-0000-4000-8000-000000000001:69",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "凭肩关节成组结构和性质选 A、D、E，辨长头/短头及囊薄/厚；题面已直接给出脱位方向，未要求由新病例推断。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "定义题，原答案和解析；第103页膀胱三角。",
+      "6e p103：两输尿管口之间的皱襞及内镜标志；快照提供完整参考答案。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "2891ba9eec0f23d53d63081d9fadc4b33b84799845354ffddd2a806277e07ab5",
+    "id": "E1CB0001-0000-4000-8000-000000000001:92",
+    "level": 1,
+    "officialBefore": 2,
+    "reason": "直接写出两输尿管口之间的横行黏膜皱襞；定位意义是解析，不是额外必需答点。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "定义题，原答案和解析；第99页肾形态。",
+      "6e p99：肾内侧缘中部的凹陷及血管、神经、淋巴管、肾盂出入。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "4f2f1d8f52c868b836fb444ceee0d023c38933f1d5e2024651c0eaf122600df3",
+    "id": "E1CB0001-0000-4000-8000-000000000001:93",
+    "level": 1,
+    "officialBefore": 2,
+    "reason": "直接复述肾内侧缘中部的出入结构凹陷，通肾窦为解析补充。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "D；第103页膀胱三角，虽无题库解析，教材明确。",
+      "6e p103：膀胱底内面，两输尿管口及尿道内口围成的区域。快照无解析，但答案可直接确认。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "6f71ac3439ad224c87d217dfa72239c2b009d3803e3df0b64db5500518402d1e",
+    "id": "E1CB0001-0000-4000-8000-000000000001:245",
+    "level": 1,
+    "officialBefore": 3,
+    "reason": "直接再认膀胱三角的三个界点；没有视图转换或定位推导。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "E；第106页射精管、前列腺与膀胱颈/尿生殖膈的关系。",
+      "6e p106：不成对，底邻膀胱颈，尿道和射精管通过。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "98cadf206eb3a09cd0b8ce0448a7655c343395c5ec53c4691ff5216a5efb6dda",
+    "id": "E1CB0001-0000-4000-8000-000000000001:250",
+    "level": 1,
+    "officialBefore": 2,
+    "reason": "唯一正确选项可由“两管穿过前列腺”这一条已学事实直接锁定，不必逐项推断其他结构。",
+    "reviewerLevels": [
+      1,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "ABCD；第78、85页，含纵向四部、球部及腹膜外位。",
+      "6e pp78,85：长度、包绕胰头、四节及球部；降部、水平部为腹膜外位。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "275673c2f44737af0871e7e95ef62c787b2e11d5f3f46f40cb25d5a627e81901",
+    "id": "E1CB0001-0000-4000-8000-000000000001:271",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "再认十二指肠成组形态及球部位置并辨清全程腹膜关系；不是多证据综合推理。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "ABD；第72、75页，完整键和题干中的「或」一致。",
+      "6e pp72,75：咽峡边界、扁桃体窝内容、鼻咽和喉咽隐窝位置。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "2d24895c73e433798d5e3a2beeda32c07bd4c5155249ff1cf5379f6bdff1c5bb",
+    "id": "E1CB0001-0000-4000-8000-000000000001:279",
+    "level": 2,
+    "officialBefore": 2,
+    "reason": "按边界或窝内容归类：腭垂与腭舌弓属边界、腭扁桃体居窝内，排除不同咽区的隐窝；不需要线索串联。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "ABCD；第110页输卵管四部及伞。",
+      "6e p110：子宫部、峡、壶腹、漏斗四部，伞在漏斗口缘。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "38c447f87add93ffbdbb5fe794bec75cbac462b569c5f69e2166a9bee44ff49e",
+    "id": "E1CB0001-0000-4000-8000-000000000001:288",
+    "level": 1,
+    "officialBefore": 4,
+    "reason": "直接回忆教材固定的四部分即可完成全选；输卵管伞不是第五部分，题面无需另行使用层级关系。",
+    "reviewerLevels": [
+      2,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "ACDE；第112页子宫固定装置，骶韧带参与维持前屈。",
+      "6e p112：阔韧带续于脏腹膜、限制侧移；主韧带防脱垂、骶韧带协助前屈及盆底肌支持。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "5724ecb2bd6c9a24bd051e0f91e7595c8667060a2089469c687f17b7b3fb2e12",
+    "id": "E1CB0001-0000-4000-8000-000000000001:289",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "把既学的韧带与其位置、作用相配，并判断盆底肌承托；并列核对，没有情境转换或独立证据合并。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "A；第102页输尿管狭窄，题干明确滤过前段；B 为毗邻、D 已到尿道。",
+      "6e p102：跨髂血管后沿尿流下移至输尿管壁内部；与输精管或子宫动脉交叉不是另列狭窄。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "e82fd053fc858c5d5693944e4a8e9f58286b2bd36896fdb9530f8b1f8c21d3de",
+    "id": "3CA2E291-3F60-47B7-9BBF-CA5A47830C66:5",
+    "level": 3,
+    "officialBefore": 3,
+    "reason": "把三处狭窄顺序应用到结石已过髂血管且继续下行的具体线索，定位剩余狭窄；只做一步方向排除。",
+    "reviewerLevels": [
+      3,
+      3
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第163页；D，先阴损后及阳；不以实际临床诊断作评判。",
+      "D；完整解析的先阴虚、继兼阳虚和「又」区别于单一性质转换。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "7c13acde45da329a20a89f221c9bb5c786d0297d7a17d28525de8cbd28481a83",
+    "id": "E1CB0039-0000-4000-8000-000000000001:1",
+    "level": 3,
+    "officialBefore": 4,
+    "reason": "时间顺序及“又出现”限定先阴虚、后在阴虚基础上兼见阳虚；把阴阳互损的方向规则用于病例，排除完全转化。",
+    "reviewerLevels": [
+      3,
+      3
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第29、31页；肝木先、肺金后，逆金克木方向；仅看某一组症状不足。",
+      "B；症群辨脏与生克方向为互相独立且均必要的判别条件。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "c2c6108005dee1cf2775c6a7bd13de5ba273bb19b7c8bd15b387cf499a9c539d",
+    "id": "E1CB0039-0000-4000-8000-000000000001:2",
+    "level": 4,
+    "officialBefore": 4,
+    "reason": "先把胸胁灼痛等信息定位于肝木，再把咳逆咯血定位于肺金；两组线索都要保留，才能区分反侮、顺乘及母子传变。",
+    "reviewerLevels": [
+      4,
+      4
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第139、171页；E，高热与强直抽搐的典型对应。",
+      "E；典型热盛兼动风，其他选项不能解释高热与抽搐组合。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "47d7116affdf89d900da2442359174212b172179b535e6321ed75bd20e23134b",
+    "id": "E1CB0039-0000-4000-8000-000000000001:8",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "典型高热与抽搐的组合已给出，区分同类动风机制，不需推断新病程。",
+    "reviewerLevels": [
+      2,
+      3
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第161页；B，真实假虚，不是虚实并存或由实转虚。",
+      "B；完整解释明确分真、假两套证据。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "e73081e16784ac915d20ea300270612f3d547f77183f61f09217415b4bb95505",
+    "id": "E1CB0039-0000-4000-8000-000000000001:9",
+    "level": 4,
+    "officialBefore": 4,
+    "reason": "先独立核实硬满拒按、按脉有力等真有实邪，再解释倦怠、神默为似虚，而非实际夹虚；只凭任一组不能排除相邻机制。",
+    "reviewerLevels": [
+      4,
+      4
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第18–19页；评分点普遍性、关联性、规定性、相对性均明确。",
+      "参考答案与考点四项：普遍、关联、规定、相对；为并列直接回忆。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "e8dcf3a76178659ad77f4bccc5770b10ab67023445feb579e52ee014d5b399f4",
+    "id": "E1CB0039-0000-4000-8000-000000000001:40",
+    "level": 1,
+    "officialBefore": 3,
+    "reason": "逐项回忆教材给出的四个属性及各自含义；无须在特定对象上应用，也无交互依赖。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第19页；转化、再分与比较参照变化三点。",
+      "相互转化、内部可分、随比较对象变化。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "a2b6890886bc09b14a7e95ac2e1fd4eadd0bfc7518b18b265d8e4cd7072b2e56",
+    "id": "E1CB0039-0000-4000-8000-000000000001:41",
+    "level": 1,
+    "officialBefore": 3,
+    "reason": "直接回忆相对性的三个标准表现；固定例可作为说明，不要求推导新例。",
+    "reviewerLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第21–22页；两种形式及各自例证；同消、同长两者内部任一正确例即可。",
+      "完整答点含互为消长、同消同长以及各自对应事例。"
+    ],
+    "confidence": "high",
+    "effectiveContentHash": "208b09b4f4e07493d3bae30982dcbe5794497133f1befbc6d2f72547a67b739b",
+    "id": "E1CB0039-0000-4000-8000-000000000001:43",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "完整答案需把例证分别归入一增一减与同步增减，体现单一关系辨析；教材熟例可直接作答。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第22–23页；完整评分点三个；答例不是额外必需项。",
+      "参考答案及考点；急性热案例为补充，不必据它作新判断。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "1d311aeceedd25033c3089c1c762f694696122a9512c9b612a54768bc0fc87ae",
+    "id": "E1CB0039-0000-4000-8000-000000000001:44",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "解释条件、变化形式及内在根据，区分达到条件和使转化成为可能的根据；无需处理新疾病病例。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第23–26页；三组评分点明确，未要求解决病例路径。",
+      "参考答案与考点完整；可按教材框架分别举证，不需要证据间交叉合并。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "07c1a298f40eb685d35b0fe1afb23b1cffad5dc4e422f8371b4ab00355c987b2",
+    "id": "E1CB0039-0000-4000-8000-000000000001:54",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "将同一阴阳纲领分别对应组织生病、诊断与防治药性，说明给定引句；引用教材的成组示例即可，不要求对新病例诊治。",
+    "reviewerLevels": [
+      2,
+      2
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第23页；四个评分点支持直接解释熟悉关系。",
+      "完整评分点包含交感互藏的前提、两类固有关系、量变质变以及自和机制；非条件反事实推演。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "75a727c9bdedb544083bba27b620f042b290a196bb223f4801e020bb20e93b1b",
+    "id": "E1CB0039-0000-4000-8000-000000000001:55",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "答题需陈述教材已有的统一框架和内部关系，而非逐个下定义；无需用该框架处理新材料或排除竞争解释。",
+    "reviewerLevels": [
+      2,
+      4
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第21–23页；疾病例是必需，另举自然现象不是必需。",
+      "完整参考评分点要求疾病例，不能只列两个定义；参考自然例不是另一个必答。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "d0bed45635214dae1fc2bd59a7829157bcd869bb6239c871879ca41a800ea710",
+    "id": "E1CB0039-0000-4000-8000-000000000001:56",
+    "level": 2,
+    "officialBefore": 3,
+    "reason": "解释同一个量变与质变的关系，满分可使用评分点允许的教材原例，不强制将原理用于陌生病例。",
+    "reviewerLevels": [
+      2,
+      3
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "电子正文第31–32页；逻辑主轴为比较相生与相克的成组方向，临床示例不将其绝对化。",
+      "参考答案要求母/子、乘/侮及以肝为例；不要求在未知临床场景做多级反事实。"
+    ],
+    "confidence": "medium",
+    "effectiveContentHash": "314f1198c2e97912b1a9bfcd4b62cf471cec6c96e2f3fe5912455a10f3c19853",
+    "id": "E1CB0039-0000-4000-8000-000000000001:58",
+    "level": 3,
+    "officialBefore": 3,
+    "reason": "以指定肝为起点，把已学五行关系用于器官方向映射，覆盖心肾脾肺及局限；没有需要同时解释并鉴别的具体病例。",
+    "reviewerLevels": [
+      2,
+      4
+    ]
+  },
+  {
+    "adjudicated": true,
+    "basis": [
+      "人体解剖学第六版 pp. 82–83，已单独核验；不改变原题。"
+    ],
+    "confidence": "hold",
+    "effectiveContentHash": "dda18e0ba0eba81934161a2b86faed6121d656fa6e5d00f60be5bcf0c8930217",
+    "id": "E1CB0001-0000-4000-8000-000000000001:219",
+    "level": null,
+    "officialBefore": 2,
+    "reason": "题干写右纵沟的前方，原书与解析说的是右纵沟前部胆囊窝容纳胆囊；不能把位置歧义当难度。",
+    "reviewerLevels": []
+  }
+]

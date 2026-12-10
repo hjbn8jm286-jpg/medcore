@@ -1,0 +1,404 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:155",
+    "effectiveContentHash": "5b04123c5589ce079ecb95bef5d3064219c43ed3268c0259908ac1b0552fcf8e",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerText": "尺骨鹰嘴",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肱三头肌的各头汇入共同肌腱，止于尺骨鹰嘴。",
+    "kind": "填空",
+    "knowledge": "第四节 肌学",
+    "localID": 155,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肱三头肌止于____。",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第37页。",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:139",
+    "effectiveContentHash": "cb8d8bfa378e58e5c87f310df1dd86cc0205eceb7eb6803cbb4ccd932db7586e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "咬肌、颞肌属咀嚼肌，口轮匝肌和颊肌属表情肌。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 139,
+    "medicallyReviewed": false,
+    "options": [
+      "口轮匝肌",
+      "咬肌",
+      "颞肌",
+      "颊肌",
+      "以上都不是"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列骨骼肌中属于咀嚼肌的是（　）",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第34页。",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:177",
+    "effectiveContentHash": "3ee5865a8e35642869b4bda2d115d259a26ce46105fd5d36567688dd5d09816d",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "滑膜",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "外层为纤维膜；滑膜不覆盖关节软骨。",
+    "kind": "填空",
+    "knowledge": "第三节 关节学",
+    "localID": 177,
+    "medicallyReviewed": false,
+    "options": [],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关节囊内层称为____，能分泌滑液。",
+    "sourceReference": "原题号 AN-0070；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:143",
+    "effectiveContentHash": "8d36f00ac146f349e77b22a28aeaff6d741f8930aea4e145b39565af917ccfbe",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1,
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肱三头肌伸肘；其长头跨肩关节，可协助伸肩。",
+    "kind": "多选",
+    "knowledge": "第四节 肌学",
+    "localID": 143,
+    "medicallyReviewed": false,
+    "options": [
+      "屈肘关节",
+      "伸肘关节",
+      "屈肩关节",
+      "伸肩关节",
+      "以上都不是"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肱三头肌的作用是（　）",
+    "sourceReference": "用户供图《人体解剖学核心考点与习题》印刷第35页。",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:174",
+    "effectiveContentHash": "6d92f4db91baa4b15f404f7d299e81d3e91b271b45bc6caba613db24597d04f7",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0,
+      1,
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "前后方向的轴是矢状轴，绕它做收、展和侧屈，A、B、C 正确。D 屈绕冠状轴；E 转头绕垂直轴。",
+    "kind": "多选",
+    "knowledge": "第三节 关节学",
+    "localID": 174,
+    "medicallyReviewed": false,
+    "options": [
+      "肩关节外展",
+      "髋关节内收",
+      "脊柱向左侧屈",
+      "肘关节屈",
+      "头向右转动"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肩、髋、脊柱、肘和头颈的下列动作中，哪些是绕矢状轴完成的？",
+    "sourceReference": "原题号 AN-2523；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:175",
+    "effectiveContentHash": "5bca372e3154bc97cc503407b9afbab84f0d532a00b0cea155ab792dba9689ed",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "筛板位于鼻腔顶，筛孔通向颅前窝。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 175,
+    "medicallyReviewed": false,
+    "options": [
+      "垂直板",
+      "翼板",
+      "筛板",
+      "外板"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "患者鼻部外伤后出现脑脊液鼻漏，最相关的薄骨板是？",
+    "sourceReference": "原题号 AN-0033；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:694",
+    "effectiveContentHash": "e394c0f28868ba1e28c3c50698b37acd88de7de417fb6bf97d10509b2c82b7ae",
+    "subject": "人体解剖学",
+    "answer": -1,
+    "answerIndices": [],
+    "answerText": "第1小问：E；第2小问：D",
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第1小问 E：膈神经为颈丛分支并支配膈。第2小问 D：肌皮神经支配臂前群肌，终支延续为前臂外侧皮神经。",
+    "kind": "配伍",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 694,
+    "medicallyReviewed": false,
+    "options": [
+      "股外侧皮神经",
+      "髂腹下神经",
+      "桡神经深支（骨间后神经）",
+      "肌皮神经",
+      "膈神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "请用同一组选项为各小题配伍；每个选项可用一次、多次或不用。\n(1) 损伤后同侧膈肌运动障碍，严重时可出现呼吸困难的是？\n(2) 损伤后屈肘力量明显减弱，并有前臂外侧皮肤感觉减退的是？",
+    "sourceReference": "原题号 AN-2338；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:447",
+    "effectiveContentHash": "a5adebbcb814e2c5c0a462d41394928b5940873f7d206411af0d632a8e96538f",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "薄束、楔束在延髓下部背面形成薄束结节和楔束结节，其深面即薄束核与楔束核，为意识性本体感觉和精细触觉通路的第二级神经元所在，故选 A。红核、黑质在中脑；脑桥核在脑桥基底；齿状核、顶核是小脑核；丘脑腹后核和膝状体属于间脑。C、B、D、E 均定位错误。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 447,
+    "medicallyReviewed": false,
+    "options": [
+      "薄束核和楔束核",
+      "脑桥核和面神经核",
+      "红核和黑质",
+      "齿状核和顶核",
+      "丘脑腹后核和膝状体"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "延髓背侧面下部，薄束、楔束上端深面的核团分别是？",
+    "sourceReference": "原题号 AN-2280；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:467",
+    "effectiveContentHash": "b05913f68b1ea8aa3a3618b698c4e5c444cb80038e42cb1433a8e9da98bea44a",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "枕大神经是第 2 颈神经后支的皮支，穿过斜方肌上份后管理枕部皮肤，是较粗大、保持节段性的脊神经后支之一。第 1 颈神经主要是运动性的枕下神经；颈丛的皮支来自前支，其中枕小神经也到枕部外侧，但不是枕大神经；面神经耳后支主要含运动纤维；副神经支配胸锁乳突肌和斜方肌。不要把枕大神经写成颈丛（前支）的皮支。",
+    "kind": "单选",
+    "knowledge": "第二节 脊髓和脊神经",
+    "localID": 467,
+    "medicallyReviewed": false,
+    "options": [
+      "第 1 颈神经前支",
+      "第 2 颈神经后支",
+      "第 5 颈神经前支（加入臂丛）",
+      "面神经的耳后支",
+      "副神经"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "枕大神经主要来自哪一神经的后支，并管理枕部皮肤的感觉？",
+    "sourceReference": "原题号 AN-2366；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:472",
+    "effectiveContentHash": "01dc46a9ad7d2bdbe179fcf8b2f62b6c86362940374688a44d9072fa6bb05190",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "颈交感干有颈上、颈中、颈下三对神经节。颈下神经节常与第 1 胸交感干神经节愈合，形成星状神经节（颈胸神经节），位于第 7 颈椎横突与第 1 肋颈之间的前方。A、B 是颈神经节之间的错误组合；D 把胸交感干整体说成一块；E 则是腹腔内的椎前神经节，都不是星状神经节的构成。",
+    "kind": "单选",
+    "knowledge": "第五节 内脏神经系统",
+    "localID": 472,
+    "medicallyReviewed": false,
+    "options": [
+      "颈上神经节与颈中神经节",
+      "颈中神经节与颈下神经节",
+      "颈下神经节与第 1 胸交感干神经节",
+      "全部胸交感干神经节相互融合",
+      "腹腔神经节与主动脉肾节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "星状神经节通常由下列哪两部分愈合而成？",
+    "sourceReference": "原题号 AN-2382；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:635",
+    "effectiveContentHash": "a91b5f27e68166cd9bb4bd988dce79a2045135ca97a124c6337809eaf71ab0ef",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "蜗神经节（螺旋神经节）细胞为听觉传导通路的第一级神经元，其周围突分布于螺旋器，中枢突组成蜗神经。",
+    "kind": "单选",
+    "knowledge": "第三节 脑和脑神经",
+    "localID": 635,
+    "medicallyReviewed": false,
+    "options": [
+      "螺旋神经节（位于蜗轴）",
+      "膝神经节",
+      "前庭神经节",
+      "睫状神经节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "听觉传导通路第一级神经元的胞体所在部位是？",
+    "sourceReference": "原题号 AN-1927；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:657",
+    "effectiveContentHash": "b3875ef611b13a63c0143397f4eebb5a256b7dd4635ea9a8424cbeec7646f59c",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第九章 神经系统",
+    "developmentOnly": false,
+    "explanation": "第四脑室向下通延髓和脊髓的中央管；另经正中孔和两个外侧孔与蛛网膜下隙相通。",
+    "kind": "单选",
+    "knowledge": "第七节 脑室和脑脊液",
+    "localID": 657,
+    "medicallyReviewed": false,
+    "options": [
+      "侧脑室作为直接向下的通路",
+      "延髓和脊髓的中央管"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "第四脑室向下通？",
+    "sourceReference": "原题号 AN-1323；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:856",
+    "effectiveContentHash": "318440c5edd1e9e0ab7ebdde22a12ab0af4a37710f7f00a31e18e32673cdffe5",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "颞浅动脉在外耳门前方上行，跨过颧弓根部至颞部，其分支分布于腮腺和额、顶、颞部软组织，故选D。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 856,
+    "medicallyReviewed": false,
+    "options": [
+      "面动脉",
+      "颈外动脉",
+      "上颌动脉",
+      "颞浅动脉",
+      "椎动脉"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "下列何者在外耳门前方上行，跨颧弓根部至颞部，并分布于额、顶、颞部软组织？",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2508行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:961",
+    "effectiveContentHash": "f968eb2ab228377910d4ce5f5c5e0d2931ffb4fd943321782bece63c15369987",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第六章 循环系统",
+    "developmentOnly": false,
+    "explanation": "头静脉起于手背静脉网桡侧，贵要静脉起于尺侧；肘正中静脉连接两者。因此选A。",
+    "kind": "单选",
+    "knowledge": "第二节 心血管系统",
+    "localID": 961,
+    "medicallyReviewed": false,
+    "options": [
+      "头静脉起自桡侧、贵要静脉起自尺侧；两者可通过肘正中静脉交通",
+      "头静脉起自尺侧、贵要静脉起自桡侧；两者可通过肘正中静脉交通",
+      "头静脉起自桡侧、贵要静脉起自尺侧；两者在肘部没有交通",
+      "二者均起自桡侧，由肘正中静脉交通",
+      "二者均起自尺侧，也不经肘正中静脉交通"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "按本版教材，关于头静脉与贵要静脉的起点和交通，下列配对正确的是（　）",
+    "sourceReference": "用户提供《人体解剖学·126页习题汇编》原稿第2553行；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "E1CB0010-0000-4000-8000-000000000011:6",
+    "effectiveContentHash": "edb78e0d866d17bed8ee79e0119bb0eaad2cf3fdd2a95ec7c3ce93c5ca3b565e",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "chapter": "第六章 循环系统",
+    "developmentOnly": true,
+    "explanation": "中纵隔包含心和心包，因此心位于胸腔的中纵隔。",
+    "kind": "单选",
+    "knowledge": "心",
+    "localID": 6,
+    "medicallyReviewed": true,
+    "options": [
+      "上纵隔内",
+      "前纵隔内",
+      "中纵隔内",
+      "后纵隔内",
+      "下纵隔前部"
+    ],
+    "packageNamespace": "E1CB0010-0000-4000-8000-000000000011",
+    "prompt": "心位于胸腔的( )",
+    "sourceReference": "循环系统复习（选择题）.doc / 循环系统复习（选择题）  / 一、单选题 （共50题，77.5分） / 原题号 6",
+    "textbook": "人体解剖学 · 循环系统"
+  }
+]

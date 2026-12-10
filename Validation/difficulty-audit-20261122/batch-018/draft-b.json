@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:191",
+    "effectiveContentHash": "91b292de18febea3fe38f4a0347dd57271c1c2f183cb18a04a39445c12b4c0db",
+    "level": 2,
+    "reason": "同时对照屈髋、屈膝方向，区分缝匠肌、股直肌和后群肌。",
+    "confidence": "high",
+    "basis": "第六版电子第52–53、61–62页：C；股直肌屈髋伸膝，后群肌主要伸髋屈膝。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:223",
+    "effectiveContentHash": "477a3c2c3aa0a583ec62b4f92c726ae197d1893a2b941430edb61509dd2ef8b0",
+    "level": 2,
+    "reason": "区分股骨近端股骨头颈及两转子，与远端内收肌结节。",
+    "confidence": "high",
+    "basis": "第六版电子第16页股骨条，A/B/C/D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:194",
+    "effectiveContentHash": "7e6ddb8b98a29c28199c79b558c834b98393a012bc4d025f945774f67706aa80",
+    "level": 1,
+    "reason": "直接回忆本版面颅骨总数。",
+    "confidence": "high",
+    "basis": "第六版电子第19页：A，含舌骨共15块。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:224",
+    "effectiveContentHash": "98c1d7ec2656ccb7ba0212f42710e877c606223fa2570f28ab372062036d85b4",
+    "level": 2,
+    "reason": "区分斜方肌上、中、下部与全肌动作，并排除错误的止点。",
+    "confidence": "high",
+    "basis": "第六版电子第40页斜方肌条和第221页副神经条，A/B/C/D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:195",
+    "effectiveContentHash": "e3eb7dbfdaf35b179290ec9a09c216fe2bd9e053f615b5952449a30422d94079",
+    "level": 2,
+    "reason": "在教材所列屈髋和伸髋肌间辨别臀大肌。",
+    "confidence": "high",
+    "basis": "第六版电子第51–53、61页，C；其余三项均可屈髋。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:225",
+    "effectiveContentHash": "2c6bdd0e131b03f88c9c027a61af119a08bdbd464e55deb1ac5404d894438ce0",
+    "level": 2,
+    "reason": "区分臂前群、臂后群和前臂；不因名称有肱而将肱桡肌归入。",
+    "confidence": "high",
+    "basis": "第六版电子第46–48页，A/B/C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:196",
+    "effectiveContentHash": "3d690417e3c4418d92a944b94c75da830b52d4947f497a6d3de0fb2ef2237bca",
+    "level": 1,
+    "reason": "直接对应骺软骨骨化后的遗留结构名称。",
+    "confidence": "high",
+    "basis": "第六版电子第6页，D骺线。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:484",
+    "effectiveContentHash": "3dee9eebbba47d1e0c5ad2a54d723a9d56f9ed5cc6fd9d19bbaff710795de4ac",
+    "level": 2,
+    "reason": "区分胫骨内侧髁、内踝及粗隆与邻骨的内上髁、外踝。",
+    "confidence": "high",
+    "basis": "第六版电子第16–17页下肢骨，A/C/E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:197",
+    "effectiveContentHash": "cbb751fd4d35148002e5f85274a2c272658cc41bc0002b42b5397e352a079048",
+    "level": 2,
+    "reason": "区分骶骨融合数、孔数、骶角定位与耳状面配对。",
+    "confidence": "high",
+    "basis": "第六版电子第11页，C；骶角定位骶管裂孔。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:485",
+    "effectiveContentHash": "1025558cc5229edef64bbb29ed729cc6f941e1a8251ba35f76365dca9f5662a0",
+    "level": 2,
+    "reason": "按肘关节的组成、关节囊加固及屈伸功能辨认完整正确组。",
+    "confidence": "high",
+    "basis": "第六版电子第29–31页，B/C/D；亦参与前臂旋转，但选项没有说仅屈伸。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:198",
+    "effectiveContentHash": "bda3f82cab1618e58681d3ac9d6023716f896cb26e50f119bb413bb373d2b39a",
+    "level": 2,
+    "reason": "辨别纤维环与髓核位置、易突出方向及有无椎间盘的节段。",
+    "confidence": "high",
+    "basis": "第六版电子第25–26页，A；后外侧较弱，脱出可压迫神经根。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:496",
+    "effectiveContentHash": "a57337f243e812776fafe1d01c4ec542110eef93e6c11b138821477ed12acbc0",
+    "level": 2,
+    "reason": "同时区分内外侧半月板形状及共有的形态、功能和材质。",
+    "confidence": "high",
+    "basis": "第六版电子第34–35页，A/B/C/D；E错：半月板为纤维软骨而非透明软骨。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:199",
+    "effectiveContentHash": "4902d24aa6ff1b9045d3391176b0cdd5f43af3173dda79cb234b37a68eb548e6",
+    "level": 1,
+    "reason": "直接识别垂体窝位于蝶骨体上方的蝶鞍。",
+    "confidence": "high",
+    "basis": "第六版电子蝶骨及颅中窝条，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:505",
+    "effectiveContentHash": "1754e1c8a8b60cf64dadc0c129249ca2dc7fa9d2195b095ec20dea8d6f6691a3",
+    "level": 2,
+    "reason": "按本版鱼际分组排除前臂的拇长屈肌和小鱼际的小指对掌肌。",
+    "confidence": "high",
+    "basis": "第六版电子第50页，A/D/E；本版还列拇收肌但未设为选项。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:200",
+    "effectiveContentHash": "53f909f818ccf1ab16bdafbdd48461966bf7fe79186d864e4c025e2a477564aa",
+    "level": 1,
+    "reason": "直接再认教材写明易发生骨折的肱骨外科颈。",
+    "confidence": "high",
+    "basis": "第六版电子第13页，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:511",
+    "effectiveContentHash": "d9b9a533b2c6176171a0d16327c9571f3d2345c7a151c7735226444b55606250",
+    "level": 2,
+    "reason": "区分一般起止约定与相对定点/动点，识别腱膜及可止于皮肤的例外。",
+    "confidence": "high",
+    "basis": "第六版电子第38–39、56–57页，A/B/C/D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:201",
+    "effectiveContentHash": "9df66ab54d4724a6b3b9567ba4b2dbb58ca16336f5872606c351791fcbe62cf6",
+    "level": 1,
+    "reason": "按教材记忆腕骨近侧列自桡向尺的原顺序。",
+    "confidence": "high",
+    "basis": "第六版电子第14页，C；没有给出新图或方向换算。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:512",
+    "effectiveContentHash": "2044e07bc726989eb4fa7c272934e16b37dc293910b9d377e3ecbc86fb1690bb",
+    "level": 2,
+    "reason": "根据本版分组区分共享的髋肌后群及前群髂腰肌。",
+    "confidence": "high",
+    "basis": "第六版电子第51–52页，A/B/C/D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:202",
+    "effectiveContentHash": "e67e696c8b6841223236469d2d9b972a45819de4835c7a693ffc943b8ed77554",
+    "level": 2,
+    "reason": "区分寰枢旋转与邻近寰枕关节俯仰、侧屈。",
+    "confidence": "high",
+    "basis": "第六版电子第27页，B。"
+  },
+  {
+    "id": "F1CB0001-0000-4000-8000-000000000701:1",
+    "effectiveContentHash": "6c835c75e1fd0442b0fc50b0408cadc205a351843f6a5d0a3f8669ed3a060072",
+    "level": 2,
+    "reason": "在三个主要膈裂孔之间正确配对椎体高度及通过结构，再排除肋间神经支配。",
+    "confidence": "high",
+    "basis": "第六版电子第43页列T8/T10/T12及通过物，第220页区分腹部迷走神经前、后干；A/B/C/D。"
+  }
+]

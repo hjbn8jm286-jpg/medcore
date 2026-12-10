@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:11",
+    "effectiveContentHash": "71a521449caa740240f7c7fd51e09de3f648d84b101b62d5c12a18b47551137a",
+    "level": 1,
+    "reason": "直接复述相互关联、对立双方与属性概括的定义，无须判断实际例子。",
+    "confidence": "high",
+    "basis": "第18页；模型涵盖三个评分点。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:38",
+    "effectiveContentHash": "ba201f9452911fa673c0f25c25858dd2267b7d75c2529009d1dfb4067442e14a",
+    "level": 2,
+    "reason": "须说明有形和无形是聚散的不同状态，并解释二者怎样互转。",
+    "confidence": "high",
+    "basis": "第14页，两个评分点明确，不是只列形式名称。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:53",
+    "effectiveContentHash": "26d6b08695175c3aa9c062ec54458fed0e0e53995c6de3b94260972d9498dae0",
+    "level": null,
+    "reason": "评分明确要求养生中的运用，而完整参考答案只列整体观、生理、病理、诊断与治疗，未补齐养生，解释也未给养生答法。",
+    "confidence": "hold",
+    "basis": "第14–17页为本节范围；应补足该版养生示例或调整评分边界再定级。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:62",
+    "effectiveContentHash": "580fbf13557b55bffbb779801d93463525f0bcd142499c69c264fd6a7947942a",
+    "level": 1,
+    "reason": "直接回忆本版将辛、甘、淡归为阳的固定组。",
+    "confidence": "high",
+    "basis": "第25页，B；题目用“五味”传统概称，并不据总个数定难度。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:70",
+    "effectiveContentHash": "84ff702b54c4a75e15a5a81d9a759aa12fd349418f1d3233a82ee02eb8f2e036",
+    "level": 2,
+    "reason": "须辨清同增同减与此长彼消，识别 D、E 均为阳长阴消的互为消长。",
+    "confidence": "high",
+    "basis": "第22页，ABC；未列阳随阴消，不影响在给定选项中全选。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:493",
+    "effectiveContentHash": "7f381a43c5e22f23e5bc3bf285c2f60defd50ea0ec27491b956af57f1d5c33a3",
+    "level": 1,
+    "reason": "由土直接配教材固定称谓稼穑。",
+    "confidence": "high",
+    "basis": "第26–27页，C；其它选项为木火金水固定称谓。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:506",
+    "effectiveContentHash": "816fed49ccff34d44e4cf28685414935dd21078d4dec5f80113522b58190b58e",
+    "level": 1,
+    "reason": "直接回忆五脏阴阳细分中两个固定称谓。",
+    "confidence": "high",
+    "basis": "第24页，心、肾，两个空的称谓不同，不互换。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:12",
+    "effectiveContentHash": "20af6a563554fa037dfb2c30b578245271258c2690f51c5d24272faaa72c873e",
+    "level": 1,
+    "reason": "直接复述相互依存、互为根本的定义，不要求实际辨析病案。",
+    "confidence": "high",
+    "basis": "第21页，评分点都有；互用和转化是解析中的边界提示。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:39",
+    "effectiveContentHash": "a17cae17a8d12b5cc30073360575e911031f03ba8f9823b1145dfe3d3e5c9d5a",
+    "level": 1,
+    "reason": "按教材清单回忆四条基本内容，所要求的解释仍是各条固定表述。",
+    "confidence": "high",
+    "basis": "第15–16页，四条评分与参考答案相符，无须分析新材料。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:57",
+    "effectiveContentHash": "7e9a8049c5b2f6bbd7f19af884a346f65e8b2f0070c46d39cda14b152d1cde65",
+    "level": 2,
+    "reason": "把熟悉的相生与相克分别联系到相应治则，并说明五行在用药、传变等已知领域的用法；教材例足以完成，不用独立为新病例决策。",
+    "confidence": "medium",
+    "basis": "第31–33页及题内四组评分点；这是教材理论陈述，不是临床操作。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:63",
+    "effectiveContentHash": "735185139a172a23ffdf6a0ce6281405098651a47b23b9302ab2bfde583df3e3",
+    "level": 2,
+    "reason": "区分转化的条件、过程及内在根据；在互根单独与互藏互根完整表述中选择后者。",
+    "confidence": "high",
+    "basis": "第22页，C，物极属转化条件。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:71",
+    "effectiveContentHash": "0a83b8135d9268ca8956f1874286d245d109cb0d27e9c04589026404dccefac9",
+    "level": 2,
+    "reason": "将母子相及归入相生异常、乘侮归入相克异常，排除正常制化。",
+    "confidence": "high",
+    "basis": "第29–30页，ABCD；只要求辨析熟悉的正常和异常类别。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:494",
+    "effectiveContentHash": "824c8870285cd4e71d43041ded660f8084b91e6590a62f5a67f810fce8cec443",
+    "level": 1,
+    "reason": "由木直接配教材固定称谓曲直。",
+    "confidence": "high",
+    "basis": "第26–27页，A。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:13",
+    "effectiveContentHash": "f2390af8c80f4ab0be717f543af6e5d6ef5f095b725415ab1e0f03992b3f69ee",
+    "level": 1,
+    "reason": "直接复述定义；消长是量变，不须举情境解释转化。",
+    "confidence": "high",
+    "basis": "第21–22页；量变要求在解析中明示，与参考定义互补。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:42",
+    "effectiveContentHash": "63ca46b6cc07695ab4a080b07b4b030211b337b2062f1d7ed9fa4a32660a1db4",
+    "level": 1,
+    "reason": "题干要求教材六项基本内容，各项分别复述即可；未要求说明六项相互关系。",
+    "confidence": "high",
+    "basis": "第20–23页，六条评分都与模型一一对应。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:59",
+    "effectiveContentHash": "93d0890416826a933d90264bf70b05bb81834c3c729116a3ec22b7b56e25d27f",
+    "level": 2,
+    "reason": "完整回答要区分三说各自主旨并说明熟悉的教材关联，而不只分别给定义；可直接阐释章末框架，无需判断新论证。",
+    "confidence": "medium",
+    "basis": "第35页复习思考题，四条评分点与模型一致。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:64",
+    "effectiveContentHash": "9de0bcd6fc62f9792e9229b634714c711f713250841366ae6cb9cf2273db0870",
+    "level": 2,
+    "reason": "题干已经给出健脾补肺的治法；只须把脾土、肺金与相生关系对应，症状不必用于另行辨证。",
+    "confidence": "medium",
+    "basis": "第33页，C；常见培土生金的描述，不因病例外壳升至L3。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:73",
+    "effectiveContentHash": "f1bb8796b77c304de8cba6f96d92c72769ea78a78445dc550b4a5a5070bf7895",
+    "level": 2,
+    "reason": "按一组熟悉的相生与相克治法关系筛选四项，识别滋水涵木属相生。",
+    "confidence": "high",
+    "basis": "第33页，ABCD；辨析应用名称而不应用于新的临床情境。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:14",
+    "effectiveContentHash": "f505816611a320ff24155fa94fba5ccdef6420e8bb1c35dfe1dc63bc206a5baa",
+    "level": 1,
+    "reason": "按定义复述所胜方向及制约太过，不需由具体情况判断乘侮。",
+    "confidence": "high",
+    "basis": "第29页；所胜方向等同于顺相克方向。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:45",
+    "effectiveContentHash": "7a373d95a2323d33f253da2b27d6f1094dfb17b9b0319f10f129cf531c47d662",
+    "level": 2,
+    "reason": "完整说明偏盛损有余、偏衰补不足以及相同寒热表象下虚实治则的差别；没有新病例。",
+    "confidence": "high",
+    "basis": "第25页；三个评分点齐全，互根互用是模型中的扩展。"
+  }
+]

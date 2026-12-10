@@ -1,0 +1,20 @@
+{
+  "en": {
+    "reference": "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+    "terms": {
+      "主动脉裂孔": "aortic hiatus",
+      "食管裂孔": "oesophageal hiatus",
+      "腔静脉孔": "caval foramen",
+      "膈": "diaphragm"
+    }
+  },
+  "fr": {
+    "reference": "https://anatomie-fmpm.uca.ma/wp-content/uploads/2022/06/Diaphragme.pdf",
+    "terms": {
+      "主动脉裂孔": "hiatus aortique",
+      "食管裂孔": "hiatus œsophagien",
+      "腔静脉孔": "foramen de la veine cave inférieure",
+      "膈": "diaphragme"
+    }
+  }
+}

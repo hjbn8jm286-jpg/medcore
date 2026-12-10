@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:15",
+    "effectiveContentHash": "4967c242c43fe60006633583481a98b458c027385f2e6737a6590c71670b40b6",
+    "level": 1,
+    "reason": "直接复述所不胜、反向克制的固定定义。",
+    "confidence": "high",
+    "basis": "答案覆盖三个评分点；相乘对照为解析辅助。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:46",
+    "effectiveContentHash": "fec3ad873e755cc348d041445fb53a2d672e25e3daa71f43603eda29911d589e",
+    "level": 1,
+    "reason": "分别列出五行固定特性及常见引申，不需要按新现象归类。",
+    "confidence": "high",
+    "basis": "五条评分点对应曲直、炎上、稼穑、从革、润下。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:65",
+    "effectiveContentHash": "0e70d3724478f9d38166a181349088a8858957c083d35ebecc5a3622b313726c",
+    "level": 1,
+    "reason": "根据固定的“怒胜思”对应直接选怒。",
+    "confidence": "medium",
+    "basis": "D；题目明确为教材“以情胜情”框架，无新情境推导。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:176",
+    "effectiveContentHash": "852c1ad3304fba20b419a437db50beef0916eb9328c745c28e484f63f5973fd4",
+    "level": 1,
+    "reason": "按阴阳属性熟悉清单直接选辛、甘；淡味未给出。",
+    "confidence": "high",
+    "basis": "AC；其余酸苦咸归阴。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:26",
+    "effectiveContentHash": "26938c215c32ff2beceaaff5aae068cb13de1310baf639445a5a20aab3b34648",
+    "level": 1,
+    "reason": "按明确的哲学语境复述气的物质、运动及万物本原定义。",
+    "confidence": "high",
+    "basis": "三个评分点均在参考答案内。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:47",
+    "effectiveContentHash": "2568c15b51ff5b5cbbf14d7b30f78be1f97883dc9e971752e1b35ae73096ae22",
+    "level": 2,
+    "reason": "需区别按自身形象类比与依据既知联系推演，并为各法配合适的已知示例。",
+    "confidence": "high",
+    "basis": "两个评分点均要求方法及例，复述教材实例即可。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:67",
+    "effectiveContentHash": "0d87d090cde822fe864c37ca1b4b85cb4dcc580e851b2863fdfe8b4c6d4842ba",
+    "level": 2,
+    "reason": "题面已给滋阴措施，根据虚热与实热的教材区分辨认阳病治阴。",
+    "confidence": "medium",
+    "basis": "A；典型阴虚表现及治法已给，不须再决定治疗方案。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:177",
+    "effectiveContentHash": "e8e924f6410159d01a2f2becca9ff49cba4601ea264a7c68d82e544a2047603d",
+    "level": 1,
+    "reason": "直接识别外、表、背相对属阳的固定对照。",
+    "confidence": "high",
+    "basis": "ABD；腹和五脏不符合本题对照组。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:27",
+    "effectiveContentHash": "e5f0e3f275fb12c816fd7a6c565966ae285949d3d328b5d40f7ad9694aebd827",
+    "level": 1,
+    "reason": "直接复述哲学语境中气机定义及六个形式。",
+    "confidence": "high",
+    "basis": "升降出入聚散在参考答案和评分均明确，勿与医学义仅举四形式混淆。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:48",
+    "effectiveContentHash": "2807d2ad56eac5d46732a9b8842d4e10eab45dd7e75849168fee0706573eff76",
+    "level": 2,
+    "reason": "需同时辨明生/克的固定次序和以我为参照时关系的方向。",
+    "confidence": "high",
+    "basis": "完整答案对应四评分，母子、所胜和所不胜边界一致。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:68",
+    "effectiveContentHash": "67ad83bcdc920ec37b35c9f5f66ee0508fab2533defcdc44b4652524583e442a",
+    "level": 2,
+    "reason": "区分泛称“水侮土”和同时交代土虚成因的具体名词；因果路径已由题干给出。",
+    "confidence": "medium",
+    "basis": "本版第31页；C；题干的完整术语条件可明确排除B。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:178",
+    "effectiveContentHash": "09577b650d13b9518b667a15f366466f5cb1c43752c53b9808e828db73c13ba6",
+    "level": 2,
+    "reason": "区分整体性质反向转化与一方损及另一方。",
+    "confidence": "medium",
+    "basis": "ABE；热甚、寒极、重阳在教材语境表达到极点，不把互损算作质的转化。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:28",
+    "effectiveContentHash": "cbcad075b0fb3bbecd9aeb69b9ff0dd3fa02bd4584f65ce2ecbda65350d18af1",
+    "level": 1,
+    "reason": "直接复述气的运动所产生各种变化的固定概念。",
+    "confidence": "high",
+    "basis": "评分只要求气化定义；形化附加说明不作为必答。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:49",
+    "effectiveContentHash": "018663a8c7c27d2de681598289cd95966028e11f7ee855f9a9e48c51e084bdb0",
+    "level": 2,
+    "reason": "辨析相乘与相侮的顺逆方向、共有成因及可同时发生的关系。",
+    "confidence": "high",
+    "basis": "四个评分点在模型中均有，题内无新现象要求。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:69",
+    "effectiveContentHash": "d4a27ea749923dd41e824294a48594803340569a26fb653af1ecc116066f3b26",
+    "level": 2,
+    "reason": "区分在同一阴阳分类内继续分层和互藏的表述角度。",
+    "confidence": "medium",
+    "basis": "D；备选实际考“特性”，互藏不是该题所列特性标签。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:179",
+    "effectiveContentHash": "7f5eaf9632cb5ac2799e99815488b5f88aa226ceade7985814b8ae090ea381be",
+    "level": null,
+    "reason": "“可以导致”未限定异常传变；木仍可克土、生火，且若木病累及子亦可能表现母病及子，原解析只将题干按乘侮理解，无法排除较宽答案。",
+    "confidence": "hold",
+    "basis": "BD 是已学木旺乘土、木反侮金。建议将题干限定“相克关系异常中的传变”，或改干扰项。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:29",
+    "effectiveContentHash": "36335c97698a07e98c3f219ae156a5f1bc946bffd55ecd0b48b0d29ae1f57bc9",
+    "level": 1,
+    "reason": "直接复述阴中有阳、阳中有阴的固定定义。",
+    "confidence": "high",
+    "basis": "参考和评分均一致；内在依据是附加解释。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:50",
+    "effectiveContentHash": "06688fc8e11b88cfd9237aef1f970f7e2603ab1ef8c0dd25b9267468cc2b33a3",
+    "level": 2,
+    "reason": "辨清病由母到子或由子及母，并各用已学例说明方向。",
+    "confidence": "high",
+    "basis": "参考例肾病及肝、心病及肝满足要求；无须处理陌生病情。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:165",
+    "effectiveContentHash": "a68a53a37617831281412c3ee32be62916e269de6c8b127c495c0ae6b0a8b3e7",
+    "level": 1,
+    "reason": "直接回忆心在五脏阴阳配属中的固定名称。",
+    "confidence": "high",
+    "basis": "A；题解说明与肺对照，作答不要求重建二层推论。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:498",
+    "effectiveContentHash": "f901b969e392a69ec3d4633623c48fec50e295fe12414e8a2b51812291905387",
+    "level": 1,
+    "reason": "按本版固定归类选择所给选项中的甘、辛。",
+    "confidence": "high",
+    "basis": "CD；未列淡，不纳入作答。"
+  }
+]

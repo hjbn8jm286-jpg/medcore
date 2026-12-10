@@ -1,0 +1,106 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:323",
+    "effectiveContentHash": "2e9a66bcb7a1dbb51f0b1bec3172791ee0c881f6e3aa06eeb990cbc04aecff52",
+    "level": 2,
+    "reason": "区分痰饮的四个教材概括与结石直接损伤脉络；并非声称所有病机中仅结石可损伤脉络。",
+    "confidence": "high",
+    "basis": "本版第145、148页痰饮及结石致病特点"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:324",
+    "effectiveContentHash": "2a59b2b918f6a1419e03a4063a4664ef25588593b69be85df22e6ceb4e62ea3b",
+    "level": 2,
+    "reason": "求四类病因病机的交集：过逸少动与三类有形病理产物均可使气机不畅；不需病例应用。",
+    "confidence": "high",
+    "basis": "本版第144–148页过逸及痰饮、瘀血、结石"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:325",
+    "effectiveContentHash": "1ba66cb905cac27f460a705af104d9e1116abea4e1581097d56f9e2dd1035f58",
+    "level": 2,
+    "reason": "从教材列出的瘀血特点中排除痰蒙清窍；瘀阻脑络能致神昏不等同“易于蒙蔽神明”的典型机制。",
+    "confidence": "high",
+    "basis": "本版第145、146–147页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:326",
+    "effectiveContentHash": "219cf939f637fb6bf6e845dc7b8ce2b1210b1cd6ccb345798a1a828a904efe51",
+    "level": 1,
+    "reason": "原文固定说法及其总括标题直接对应，水液代谢、气机受阻等只是具体机制。",
+    "confidence": "high",
+    "basis": "本版第145页痰饮致病特点"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:327",
+    "effectiveContentHash": "5ae02761304ca1187e29461276a903d35a8f33d138497bbb38cfb8493978d91c",
+    "level": 1,
+    "reason": "直接复认教材列出的四个常见部位；不把各部位都当作相同结构。",
+    "confidence": "high",
+    "basis": "本版第148页结石致病特点"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:483",
+    "effectiveContentHash": "04a66bc3a8a6c6710e7e70c43f94c24f8de005707ccae42fd661bf5d2acd91db",
+    "level": 2,
+    "reason": "明确只取骤变，不按㖞斜的运动表现作答；对照数变与主动的界限。",
+    "confidence": "high",
+    "basis": "本版第136页风性善行而数变、风性主动"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:484",
+    "effectiveContentHash": "fc512774be11192438057a9cfa7da047217d01a5541c5f21ac920b0d6961a262",
+    "level": 1,
+    "reason": "题干是教材在地域性条目下原有的成对实例，直接再认。",
+    "confidence": "high",
+    "basis": "本版第135页六淫致病的地域性"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:485",
+    "effectiveContentHash": "e1732d1a35e8a2d4bf429b0a732448dda31ea399336a3fc27cb595112d4a895b",
+    "level": 1,
+    "reason": "教材固定语“一气一病，症状相似”直接指向疠气。",
+    "confidence": "high",
+    "basis": "本版第139页疠气致病特点"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:531",
+    "effectiveContentHash": "71eab5cedda14bfaab15a637b2500ed3b2b5c60be86fd77cf0fa85076f5a4570",
+    "level": 1,
+    "reason": "痛无定处是教材直接列出的善行表现，题未给需要另作定位的病例。",
+    "confidence": "high",
+    "basis": "本版第136页风善行而数变"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:532",
+    "effectiveContentHash": "d55fa8cd2eb7e2bc97882cab8c046029233c1f871276ee264f8a273611b9b36f",
+    "level": 1,
+    "reason": "直接识别怒则气上的固定对应。",
+    "confidence": "high",
+    "basis": "本版第141页七情影响脏腑气机"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:533",
+    "effectiveContentHash": "faad6bb22eb2b753c05a95a255e2f06f02475fafe401d707ac70bba3f0bcd78b",
+    "level": 1,
+    "reason": "教材列明舌质紫暗为瘀血色诊所见，直接匹配。",
+    "confidence": "high",
+    "basis": "本版第147页瘀血"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:537",
+    "effectiveContentHash": "2017debe82bd25c4da81f2cc1a27034f5deec44fe2e417cae7f23bdc16cdccd3",
+    "level": 3,
+    "reason": "在题设教学情境中由恶风、汗出等表证线索归于开泄型风邪；非据此作真实患儿单一病因判断。",
+    "confidence": "high",
+    "basis": "本版第136页风邪轻扬开泄"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:577",
+    "effectiveContentHash": "dcb8ce35217301a45837bf96fa87e6dbe0d1c271cfea9725b0fec7f3d0c2e543",
+    "level": 1,
+    "reason": "在选项中直接识别教材明列的同义称谓乖戾之气；不是以同义词代替完整医学定义。",
+    "confidence": "high",
+    "basis": "本版第139页疠气概念"
+  }
+]

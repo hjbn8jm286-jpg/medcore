@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:73",
+    "effectiveContentHash": "41a4deac32c0560bf355270c497a2414cf04d0ef9769d7325c374fff99852051",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以关节囊前附转子间线、后包内侧三分之二判断后方外侧三分之一在外。",
+    "basis": "第六版髋关节囊，D。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:93",
+    "effectiveContentHash": "a4ad960a161b2833e0b7618066dd94760c1d1f09d9e7cdc4115f3aab09bd926d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较五个关节的辅助结构，选择腕、颞下颌的关节盘而非肩髋的关节唇。",
+    "basis": "本版桡腕和颞下颌关节，CE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:149",
+    "effectiveContentHash": "0e8f0fd8c7e86e082d25fedcef50315049e037fedbfd65343dd75ec2a29d7936",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "由脊柱两侧沟及双侧收缩后伸认出竖脊肌，再配仰头。",
+    "basis": "第六版竖脊肌走行和双侧作用清楚，也称骶棘肌；比较级非必要特征。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:74",
+    "effectiveContentHash": "b42d4c13da5dedaf332c53fff70088df27e16291fe6b3e0a72f3c225e51ac930",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨膝关节组成、半月板、囊和运动，排除腓骨、关节唇及环转。",
+    "basis": "膝关节条目，C。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:94",
+    "effectiveContentHash": "10b16b93b8c6566c81c445dce112c88f572a4e4da7460d9a9d7f93cd4e4c74fe",
+    "level": 2,
+    "confidence": "high",
+    "reason": "逐关节检查囊内韧带以及盘，排除髋膝和颞下颌。",
+    "basis": "本版肘桡骨环状韧带为囊纤维层形成，非独立囊内韧带；本版总论把半月板纳入特殊关节盘，AB。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:150",
+    "effectiveContentHash": "8274f5310f8b8442ef9f6f9ff9f3136f889dfcfd8f5f4068cc37106ad2fb445f",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆胸上肢肌和胸固有肌两类；无需比较肌起止本身。",
+    "basis": "第六版胸肌分组，题未指定列表顺序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:75",
+    "effectiveContentHash": "549f4b77b2a740fcb6fa414020e816565c3b4139633bf0ede1c8b6f5d2359208",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以膝囊内与前方/两侧囊周布局区分前交叉及其余项。",
+    "basis": "本版膝关节特点，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:131",
+    "effectiveContentHash": "8c24ec04435d092fe94f2aee6b5887f149b7aacf7deebb178f7fc982f3150171",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较筋膜、腱鞘分层、腱系膜通路和滑膜囊的交通，选全 ABC。",
+    "basis": "第六版肌的辅助装置，滑膜折转为血管神经走行处。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:151",
+    "effectiveContentHash": "c4c467ff5cdecfb0b1f8e7424aba27f00d6914e7a7b7ae44abad101dae441093",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "分别按形态、部位、功能归类膈，再列三种不同裂孔。",
+    "basis": "第六版膈肌属躯干肌、扁薄阔肌且参与呼吸；后三空未定顺序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:76",
+    "effectiveContentHash": "56ed5a8454d1f4895dc3766148764f61d9a6eabb4feae6bd9630aa1d26280bfc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "识别膝相关的交叉韧带、半月板、翼襞及髌上囊，股骨头韧带在髋。",
+    "basis": "本版膝髋条目，排除 E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:132",
+    "effectiveContentHash": "34d9350501ad1bd1a4b132d8ac76893e5943aa8048124b2d1d7adbd06b966389",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分肌的位置分类与形态分类，排除阔肌，选躯干、头颈、上下肢。",
+    "basis": "第六版骨骼肌配布，ACDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:152",
+    "effectiveContentHash": "8757a815a488a1ae29df0c5e2abd33d70bae820c4a9f3656f717cf5daa88694b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按前外侧腹壁实际浅深依次排列外斜、内斜和横肌。",
+    "basis": "本版腹肌段，三个空有指定顺序。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:77",
+    "effectiveContentHash": "c8381d92a62086571f0b07d232f38032321e79f332e7ac1e3c720bf8410c451f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "把下颌头及颞骨关节面与囊、外强化带、盘和双侧运动相互区分。",
+    "basis": "本版颞下颌关节，A。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:133",
+    "effectiveContentHash": "ce1788487ad35ea03d16a739030177b3505f8e9b46e08b7987385f40b749c9c2",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按所在部位和层次筛选斜方、背阔，排除深部竖脊或颈/腹肌。",
+    "basis": "第六版躯干背肌，AD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:153",
+    "effectiveContentHash": "72babe887334e1033026488cca4584250505aa7983bbd56aee3936f080dfadd2",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接回忆头肌分面肌和咀嚼肌，和其他部位无关。",
+    "basis": "第六版头肌段；两空无先后限定，面肌的同义词表情肌见解释。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:114",
+    "effectiveContentHash": "1f2d4d319f972ffb5cd07b5069bfdfdd7efec5a88c72b295f383ace0d4df1714",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以本版骨骼肌总论区分结构、附着点的相对称谓及长短阔轮匝的形态分类。",
+    "basis": "本版明列每块肌肌腹和肌腱，且轮匝是第四类，E 唯一错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:134",
+    "effectiveContentHash": "6f6f6bf338043c47c95dfc3b315ff3bc1a1da6e960d762c9631ba7cefe8eb986",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分作用于上肢带/上肢的胸肌与肋间固有肌，选胸大胸小及前锯。",
+    "basis": "本版胸肌分组，ABE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:154",
+    "effectiveContentHash": "7da5ce728b3bfa97fbe5eff06ef5574a59a0959413f370878e20045841e0db70",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "区分肱二头肌整体的屈肘、前臂旋后和其长头协助屈肩。",
+    "basis": "第六版第48页明确已旋前条件；前两空的列举顺序未限定。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:115",
+    "effectiveContentHash": "ad46f5daea82f458330389aadaf485971d9b7f4ed6e30952c982051cb8904567",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接将形成肌间隔归入深筋膜。",
+    "basis": "第六版筋膜段，B。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:135",
+    "effectiveContentHash": "54e7a330167bb20972d17f84313699421b875dd081f6e422147e4b7a8faf8b8b",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按本版对固定肩带时胸肌提肋及普通呼吸肌功能的归类，选胸大胸小、外肋间和膈。",
+    "basis": "第六版胸肌/肋间肌和膈，ABCE；题面明确教材概括，不套用其他资料的内肋间部分例外。"
+  }
+]

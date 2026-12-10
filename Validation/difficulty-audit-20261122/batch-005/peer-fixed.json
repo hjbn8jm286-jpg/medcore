@@ -1,0 +1,122 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:529",
+    "effectiveContentHash": "278a889dd88aff0c7da62a71857f89d8acc3340c313fda2a61257989ea97ccbc",
+    "level": 1,
+    "reason": "复述系膜根是腹后壁附着线，并记其固定止起及斜行方向。",
+    "confidence": "high",
+    "basis": "解剖6版第87页系膜；固定定义，并非按切面推定走向。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:744",
+    "effectiveContentHash": "1cbedc8f599552ba852843c7cb2a653f8a3ee0d326db896ae72d4aa815704fa8",
+    "level": 1,
+    "reason": "直接回忆主要右季肋与腹上区、少量左季肋的教材分布。",
+    "confidence": "high",
+    "basis": "解剖6版第83页肝的位置。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:519",
+    "effectiveContentHash": "9a0ee8d00bcd6c27756c336e8ae3b14e5e51adebed1b76882eb29f0893118566",
+    "level": 1,
+    "reason": "回忆闭合牙列后仍由最后磨牙后隙相通这一单一事实。",
+    "confidence": "high",
+    "basis": "解剖6版第72页，腮腺导管口只开入前庭。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:763",
+    "effectiveContentHash": "757c9d7e097cdba0f44743858dfa144bb465b90991137b0d675782eea3bdcefc",
+    "level": 2,
+    "reason": "按教材主要四类软骨对照各自的板、弓、突和叶状结构，避免串类。",
+    "confidence": "high",
+    "basis": "解剖6版喉软骨段；参考答案按四类给出完整范围，而非要求逐项比较功能或临床推导。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:764",
+    "effectiveContentHash": "caaa4648ec0cafd6cc5855f854ef16aa6b234ec9ced34057e1decd30b71b07b4",
+    "level": 2,
+    "reason": "按前庭裂和声门裂确定三区边界，区别中间腔和向侧方延伸的喉室。",
+    "confidence": "high",
+    "basis": "解剖6版第92页；参考答案明确两界与三区。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:838",
+    "effectiveContentHash": "2158709884bbb84bf7e1fbd5f3fbb15890f8c0099144112509a8a225621ac0e9",
+    "level": 2,
+    "reason": "逐项辨析黏膜下组织与水肿、最窄部位、喉室与中间腔及三区；唯一B为教材正确条目。",
+    "confidence": "high",
+    "basis": "解剖6版第92页喉腔，完整反选ACDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:779",
+    "effectiveContentHash": "ae4adff51e7e76cc4468faa99bc44d7fd4d5aff5083507a664227db0aa95be4d",
+    "level": 1,
+    "reason": "直接回忆肾门出入各结构由结缔组织包裹成束即肾蒂。",
+    "confidence": "high",
+    "basis": "解剖6版第99页肾的形态和构造；位置、构成、内容范围清楚。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:840",
+    "effectiveContentHash": "1583d61dda2d21a62e1fffe08377ef6ed138f20bd70f556b462a0ddccf4e336a",
+    "level": 2,
+    "reason": "辨析两侧长度、肾蒂内容、前后排列和肾窦概念，不混淆两个定义。",
+    "confidence": "high",
+    "basis": "解剖6版第99页，按教材A/B/E成立，C把动静脉颠倒，D是肾窦。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:551",
+    "effectiveContentHash": "ff64625408a93fc4ffb0a77dfe730ffeabc52bd0fa9c0bb0919aa16188b262e8",
+    "level": 1,
+    "reason": "直接认出正常左肾上端常见椎体平面；无体表投影转换。",
+    "confidence": "high",
+    "basis": "解剖6版第100页；A为第11胸椎体下缘。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:296",
+    "effectiveContentHash": "dc51e92bfb2add23f8590b34e25a7b9809d74c90430e94e22bae4d8565ed42c8",
+    "level": 2,
+    "reason": "题眼是症状偏在下肢，辨析趋下而非重浊、黏滞或伤阳的一般性质。",
+    "confidence": "high",
+    "basis": "中基6版第138页以水肿及下部病候解释湿性趋下；不是从陌生病例辨证。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:299",
+    "effectiveContentHash": "d78cd1d2fd4a931abfa1b701d7443e011ba0650adf552782d5d77c7eaac0b7c3",
+    "level": 2,
+    "reason": "从病程缠绵区分湿性黏滞与趋下、重浊等相邻概念。",
+    "confidence": "high",
+    "basis": "中基6版湿邪致病特点段（第138页）；典型表述直接对应C。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:340",
+    "effectiveContentHash": "c7610b3f565438dd852e2446d865eac68533f33f3da2167a5c78ae240945badf",
+    "level": 1,
+    "reason": "逐项回忆瘀血特点清单，前面三项是教材所列影响，固定、多样也在同一节。",
+    "confidence": "high",
+    "basis": "中基6版第146页起；全选不是难度增长，不要求推断症状。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:209",
+    "effectiveContentHash": "97aa6acf8dd96db465f19517e6d6ed99404c907a180a9e176cbfcc47b1c9fbfb",
+    "level": 1,
+    "reason": "根据绕阴器至小腹这一固定路线片段直接回忆足厥阴肝经。",
+    "confidence": "high",
+    "basis": "中基6版第107页，D唯一。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:212",
+    "effectiveContentHash": "6ad5523647e23f24f288d4bd2c1d6ef8ca4c4d35964fe2703f371f6cca8f2c83",
+    "level": 1,
+    "reason": "直接回忆手太阴肺经起于中焦，而非其属络之肺。",
+    "confidence": "high",
+    "basis": "中基6版第100页，B唯一。"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:246",
+    "effectiveContentHash": "6df600bdc3dc023e4f649624995518f1523c1e8a51d2e0bc73873d930a1f8fc7",
+    "level": 2,
+    "reason": "沿足少阴肾经辨别四个经行部位，同时排除别经的气街。",
+    "confidence": "high",
+    "basis": "中基6版第105页附近足少阴循行及足阳明循行，完整键ABDE。"
+  }
+]

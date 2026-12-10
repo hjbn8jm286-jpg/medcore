@@ -1,0 +1,378 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:203",
+    "effectiveContentHash": "0f78d13c3705f7ea4eaba2f0169d9dc3b90c761efa44bf7f2efacedfdd0fb5a4",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肌腱袖由冈上肌、冈下肌、小圆肌和肩胛下肌的腱构成；大圆肌不参与。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 203,
+    "medicallyReviewed": false,
+    "options": [
+      "冈上肌",
+      "冈下肌",
+      "小圆肌",
+      "大圆肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "参与构成肌腱袖(肩袖)的肌不包括？",
+    "sourceReference": "原题号 new50-032；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:208",
+    "effectiveContentHash": "fc92dffb097082fd87f531eb69be073ee240c0e9538450e106313046cf1637c5",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "上、中鼻甲均由筛骨迷路内侧壁突出，下鼻甲才是独立面颅骨。上颌骨和腭骨参与鼻腔壁，但并不发出三个鼻甲。这一区别关系到读片时对骨折来源的定位。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 208,
+    "medicallyReviewed": false,
+    "options": [
+      "上、中鼻甲属于筛骨，下鼻甲独立成骨",
+      "中鼻甲与下鼻甲均为独立骨",
+      "上鼻甲独立，中、下鼻甲属腭骨",
+      "三个鼻甲均由上颌骨发出"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "干颅观察中，筛骨迷路内侧的突起与独立的下鼻甲易混淆。下列区分正确的是？",
+    "sourceReference": "原题号 AN-1510；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:209",
+    "effectiveContentHash": "2f395ba73b3b343c0b8ccec836153f816c6d4cc15a4fbca2dfccd4a7ccc789a6",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "两侧耻骨联合面借纤维软骨构成的耻骨间盘相连，属于软骨连结，没有典型的关节腔，因而不是滑膜关节，也不能归入车轴关节。缝见于颅骨等骨与骨之间的纤维连结，与耻骨联合不同。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 209,
+    "medicallyReviewed": false,
+    "options": [
+      "车轴关节",
+      "软骨连结",
+      "纤维连结中的缝",
+      "滑膜关节中的复关节"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "耻骨联合损伤的影像上，可见两骨间纤维软骨组织而无典型滑膜腔。它应被归为哪种连结？",
+    "sourceReference": "原题号 AN-1531；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:210",
+    "effectiveContentHash": "276c02a95c2cf3f46edafc0ce450ee45f2697f884d03d8cdcf74ae360d9073ef",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "髂腰肌止于股骨小转子，强力收缩可牵拉该处骨块。臀中肌及梨状肌主要止于大转子区域；股外侧肌经股四头肌共同肌腱止于髌骨，再经髌韧带连接胫骨粗隆。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 210,
+    "medicallyReviewed": false,
+    "options": [
+      "股外侧肌",
+      "梨状肌",
+      "臀中肌",
+      "髂腰肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "屈髋时出现疼痛，且小转子有撕脱骨折。最可能牵拉该骨块的肌是？",
+    "sourceReference": "原题号 AN-1547；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:356",
+    "effectiveContentHash": "3759149eed0fdfc1ae435c14eb220ee04e53f5281c7df756d0518c4b62ca629c",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "面神经损伤可导致闭眼障碍。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 356,
+    "medicallyReviewed": false,
+    "options": [
+      "闭合睑裂，受面神经支配",
+      "开大睑裂，受展神经支配"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "眼轮匝肌的作用和神经支配是？",
+    "sourceReference": "原题号 AN-1179；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:486",
+    "effectiveContentHash": "f5dd7b6d418a70d59c9275559e1918e23b3b5a44fb20b2b516984da9a07c0350",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "三角肌整体收缩使肩外展，前部使肩前屈并略旋内，后部使肩后伸并略旋外。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 486,
+    "medicallyReviewed": false,
+    "options": [
+      "前屈、旋内",
+      "后伸并略旋外",
+      "前屈、旋外",
+      "后伸、旋内"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "三角肌后部肌纤维的作用是使肩关节？",
+    "sourceReference": "原题号 mcq50-024；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:487",
+    "effectiveContentHash": "c45389ee89252d762906026133d17b17601d47dea392dfd135a8463b31547fe2",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "寰椎呈环形，由前弓、后弓和两个侧块组成，无椎体和棘突；齿突属枢椎。横突孔是颈椎的特征，寰椎也有横突孔。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 487,
+    "medicallyReviewed": false,
+    "options": [
+      "有椎体和齿突",
+      "有发达的棘突",
+      "横突上无横突孔",
+      "由前弓、后弓及两个侧块构成"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于寰椎的描述，正确的是？",
+    "sourceReference": "原题号 new50-005；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:488",
+    "effectiveContentHash": "410039244c826b23e7ae5f4f95e2e3ca437941b2aa4ffc2a3060a1fe1b89edac",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "前囟位于额骨和两侧顶骨之间，呈菱形，约1岁半闭合。后囟位于两顶骨与枕骨之间，呈三角形，出生后约3个月闭合；从骨与缝的关系可知，矢状缝与人字缝交会处是后囟的位置。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 488,
+    "medicallyReviewed": false,
+    "options": [
+      "前囟约1岁半闭合",
+      "前囟位于矢状缝与人字缝相交处",
+      "前囟呈三角形",
+      "后囟出生后约 1 年闭合"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于颅囟的描述，正确的是？",
+    "sourceReference": "原题号 new50-011；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:489",
+    "effectiveContentHash": "a0a38d7f0978760fc2fc8114bf4fa2320fe4ed7169a0dd11656d9e9968cff816",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "下颌孔位于下颌支内面中部，通下颌管。颏孔则位于下颌体外面。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 489,
+    "medicallyReviewed": false,
+    "options": [
+      "颏孔",
+      "下颌切迹",
+      "下颌孔",
+      "茎乳孔"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "位于下颌支内面中部的孔是？",
+    "sourceReference": "原题号 new50-012；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:490",
+    "effectiveContentHash": "07feb1d33926d3a36175fbe121135947c7eacaf88d84a432f2d592aeed6ccfc9",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "肩胛骨下角平对第7肋或第7肋间隙，是背部体表定位标志；上角平对第2肋。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 490,
+    "medicallyReviewed": false,
+    "options": [
+      "第 2 肋",
+      "第7肋或第7肋间隙",
+      "第 9 肋",
+      "第 11 肋"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "肩胛骨下角平对何处？",
+    "sourceReference": "原题号 new50-018；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:491",
+    "effectiveContentHash": "8ad3e750dafa66f855792baf82af2d3ebec6ee12bba5e63e020e9c3f0f06c444",
+    "subject": "人体解剖学",
+    "answer": 3,
+    "answerIndices": [
+      3
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "两侧髂嵴最高点的连线约平第4腰椎棘突，可作为腰椎穿刺定位标志。",
+    "kind": "单选",
+    "knowledge": "第二节 骨学",
+    "localID": 491,
+    "medicallyReviewed": false,
+    "options": [
+      "第 12 胸椎棘突",
+      "第 2 腰椎棘突",
+      "第 1 骶椎棘突",
+      "第 4 腰椎棘突"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "两侧髂嵴最高点的连线约平对哪一个棘突？",
+    "sourceReference": "原题号 new50-019；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:492",
+    "effectiveContentHash": "97603e3c43f241e59cdd82bb002a6d1dad9e294be245b4bb471bf8ae70860d4e",
+    "subject": "人体解剖学",
+    "answer": 1,
+    "answerIndices": [
+      1
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "张口过大、过猛且关节囊松弛时，下颌头可滑至关节结节前方而不能退回下颌窝，形成前脱位。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 492,
+    "medicallyReviewed": false,
+    "options": [
+      "下颌窝后方",
+      "关节结节前方",
+      "外耳道内",
+      "颅中窝内"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "颞下颌关节发生前脱位时，下颌头移到哪里？",
+    "sourceReference": "原题号 new50-022；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:493",
+    "effectiveContentHash": "fd8967cbcdcb61143bda5b99554de3b71f80e9e8f9be6939f8dea16c2fcbff79",
+    "subject": "人体解剖学",
+    "answer": 0,
+    "answerIndices": [
+      0
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "内侧三角韧带坚韧，外侧韧带较薄弱。胫、腓骨下端与距骨滑车构成踝关节，不是与跟骨相接；跖屈时较不稳，容易内翻扭伤。",
+    "kind": "单选",
+    "knowledge": "第三节 关节学",
+    "localID": 493,
+    "medicallyReviewed": false,
+    "options": [
+      "内侧有坚韧的三角韧带",
+      "由胫、腓骨下端与跟骨构成",
+      "背屈时最不稳定",
+      "外侧韧带坚韧，很少损伤"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "关于踝关节的描述，正确的是？",
+    "sourceReference": "原题号 new50-024；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:494",
+    "effectiveContentHash": "725717396d6e3799abd436b8d3683991d2c6fe0ad204474318794e1535c47054",
+    "subject": "人体解剖学",
+    "answer": 2,
+    "answerIndices": [
+      2
+    ],
+    "catalogEditionID": "9787524700302",
+    "chapter": "第一章 运动系统",
+    "developmentOnly": false,
+    "explanation": "前臂旋前主要由旋前圆肌和旋前方肌完成；肱二头肌和旋后肌可使前臂旋后。",
+    "kind": "单选",
+    "knowledge": "第四节 肌学",
+    "localID": 494,
+    "medicallyReviewed": false,
+    "options": [
+      "肱二头肌和旋后肌",
+      "肱肌和肱桡肌",
+      "旋前圆肌和旋前方肌",
+      "尺侧腕屈肌和桡侧腕屈肌"
+    ],
+    "packageNamespace": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F",
+    "prompt": "使前臂旋前的主要肌是哪一组？",
+    "sourceReference": "原题号 new50-033；邵水金《人体解剖学》第六版电子正文",
+    "textbook": "人体解剖学"
+  }
+]

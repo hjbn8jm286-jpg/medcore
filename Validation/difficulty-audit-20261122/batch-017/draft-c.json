@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:424",
+    "effectiveContentHash": "420fc90d47c716e381e2f335ebe150a067967eda7cae790b02a0a14fe4df65ac",
+    "level": 1,
+    "reason": "从明确给出的头面部痛温觉和第二级直接回忆换元核。",
+    "confidence": "high",
+    "basis": "B；三叉神经脊束核，其他选项为不同传入层级或通路。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:669",
+    "effectiveContentHash": "ee01e21e7252fb989d551c525306b14a47b9febdce6e0ab72249f81f4a75193e",
+    "level": 2,
+    "reason": "区分中脑内参与运动的核团与经过的下行纤维，并排除其他脑区运动核。",
+    "confidence": "high",
+    "basis": "ABC；红核和黑质为核团，脚底锥体束为传导；题目并不只问灰质。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:694",
+    "effectiveContentHash": "e394c0f28868ba1e28c3c50698b37acd88de7de417fb6bf97d10509b2c82b7ae",
+    "level": 3,
+    "reason": "由膈肌的运动缺失和另一小问前臂外侧皮区、屈肘无力定位两神经；第二小问至少需把症状换译为神经的支配关系。",
+    "confidence": "medium",
+    "basis": "E/D；输出所有小问。备选已足以定位，屈肘并非只能由单个神经驱动，故不升要求两条独立线索的L4。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:425",
+    "effectiveContentHash": "d133c303036eb6f7305fbe2c8e29ba2e7cc56486a903b9af51d1864606e3404c",
+    "level": 3,
+    "reason": "须将题设右视束损害映射至双眼对侧视野，而非误将视束侧别照抄为视野侧别。",
+    "confidence": "medium",
+    "basis": "C；右侧视束携右半视网膜信息对应双眼左半视野。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:670",
+    "effectiveContentHash": "7516e57cf301eefc4f8a090c048128d7ff0f7a4150914fdf2ba68b86f5233d7c",
+    "level": 1,
+    "reason": "直接再认腰丛发出并分布于下肢的三条神经。",
+    "confidence": "high",
+    "basis": "ABC，归属是教材分支表，排除骶丛坐骨神经及颈丛膈神经。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:705",
+    "effectiveContentHash": "db5695d411aee79fbda663f4d385f984c2ff8fa91febde2c89b080042c0b95bf",
+    "level": 2,
+    "reason": "按颅部核团的中脑/脑桥及传出神经和靶器官成组对应，两个小问已给典型定位和神经。",
+    "confidence": "medium",
+    "basis": "A/B；下泌涎核与腮腺、迷走神经背核与胸腹脏器不同。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:442",
+    "effectiveContentHash": "1a0bb3286ab208316026a45378e021523fe264fbb12913b28479498537a7f10d",
+    "level": 1,
+    "reason": "直接回忆三层被膜由外至内的固定顺序。",
+    "confidence": "high",
+    "basis": "B；硬膜、蛛网膜、软膜。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:692",
+    "effectiveContentHash": "008e95fff27141a5ee275ad461d4bdfa0fccfb74eaaa6ead539998b7ca3e82a4",
+    "level": 1,
+    "reason": "按教材四对小脑核的固定清单直接认出给定三项。",
+    "confidence": "high",
+    "basis": "BCE；球状核未列入选项。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:76",
+    "effectiveContentHash": "0efb153c8303612c182ab8c37e400c6b04970474b8d532daa185059596aa4845",
+    "level": 2,
+    "reason": "须分清胸腰交感的白交通支与含骶副交感节前纤维的盆内脏神经。",
+    "confidence": "medium",
+    "basis": "A/C；灰交通支主要为交感节后，迷走非骶来源。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:446",
+    "effectiveContentHash": "5452185ee049c90807bd7451143cf6d380495eae04b467c862b16cadde66bbe6",
+    "level": 1,
+    "reason": "直接回忆C8经C7–T1间孔这一已学例外。",
+    "confidence": "medium",
+    "basis": "C；颈神经八对、颈椎七块，题面未设新坐标情况。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:447",
+    "effectiveContentHash": "a5adebbcb814e2c5c0a462d41394928b5940873f7d206411af0d632a8e96538f",
+    "level": 1,
+    "reason": "由薄、楔束上端深面直接回忆同名的薄束核和楔束核。",
+    "confidence": "high",
+    "basis": "A；其他选项不具有该延髓部位。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:448",
+    "effectiveContentHash": "bb3f826a6ac497e724f365ef52e7f4a9b625ea7b274dc4b95bb11d80c2074129",
+    "level": 1,
+    "reason": "直接认识指定两核的神经内分泌功能，不需由激素变化推病变。",
+    "confidence": "high",
+    "basis": "C；合成在核，传送至神经垂体；不是垂体后叶代为合成。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:449",
+    "effectiveContentHash": "5d9747adbd1622b66cd1dba23aab64d0d6025461aaad008e0f0a66586d331acc",
+    "level": 1,
+    "reason": "直接回忆豆状核由壳和苍白球组成。",
+    "confidence": "high",
+    "basis": "A；尾状核和壳属不同的教材归组。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:450",
+    "effectiveContentHash": "1c75b97869d3b6171fca7567746604fcc7dbdb96271d780300f4481b6e47fd88",
+    "level": 1,
+    "reason": "直接回忆直窦通常向后的一个汇入部位。",
+    "confidence": "high",
+    "basis": "D，窦汇；题面“通常”不排除变异。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:451",
+    "effectiveContentHash": "02f32d9e1fc43ab7aa9f68b78a4a0eace375c2f398b8929bdf3a633005030e64",
+    "level": 1,
+    "reason": "直接从已给神经点位置对应颈丛皮支。",
+    "confidence": "high",
+    "basis": "E；手术阻滞是解释附加，不需靠操作信息推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:452",
+    "effectiveContentHash": "672511c1816a4c7e355fa35180fdd750e55618d0145d3384ab81af03b8fb2e9e",
+    "level": 1,
+    "reason": "按明确给出的头面部痛温觉及二级上行直接回忆所属纤维束。",
+    "confidence": "high",
+    "basis": "A，三叉丘系；躯干四肢的脊髓丘脑束不适用。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:453",
+    "effectiveContentHash": "d07e397f14807b2ffce342bd7df266c15615a82ae658a075993e7f3e4bb07baf",
+    "level": 3,
+    "reason": "把枕叶病损后反射仍存在的现象用于判断反射弧绕开皮质；一条熟悉反射途径可以解释。",
+    "confidence": "medium",
+    "basis": "C；传入至顶盖前区，传出经动眼神经，说明本例差异；不必另建两处独立病变，不升L4。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:467",
+    "effectiveContentHash": "b05913f68b1ea8aa3a3618b698c4e5c444cb80038e42cb1433a8e9da98bea44a",
+    "level": 1,
+    "reason": "直接回忆枕大神经的固定来源。",
+    "confidence": "high",
+    "basis": "B，C2后支；枕小神经是不同前支来源。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:468",
+    "effectiveContentHash": "520495093a13e1899a0956fb75b0cd84748c854baa51fd704125f0fc3d5e6b4d",
+    "level": 1,
+    "reason": "直接回忆膈神经贴在前斜角肌前面的毗邻。",
+    "confidence": "high",
+    "basis": "C；未要求用新影像或病变推断。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:469",
+    "effectiveContentHash": "7fa8f6c9bef1ce1e82d820067e5bec9ce4d8420e6451d2b3874bd16258ffc51a",
+    "level": 1,
+    "reason": "直接回忆肌皮神经通常穿喙肱肌再走向臂前群。",
+    "confidence": "high",
+    "basis": "B；相邻其它神经穿行关系不是必答。"
+  }
+]

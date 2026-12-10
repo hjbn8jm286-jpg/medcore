@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:752",
+    "effectiveContentHash": "ffe34357bcdf6c1233787236cab697fb4a17a0e0d33d9ca2f493e83b1db4cbe7",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区别喉与咽的功能、上下相续和前后位置，确认发音器官而非共用通道。",
+    "basis": "第六版喉位置及功能，E。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:775",
+    "effectiveContentHash": "c6d6be5467cc533b9d189f8c69475b0d4fb88437dc0c7bc00b0496d96ef1f8c4",
+    "level": 2,
+    "confidence": "medium",
+    "reason": "比较胸腔和左右胸膜潜在间隙的边界、内容与相通关系，不将肺误作胸膜腔内器官。",
+    "basis": "第六版胸膜条目；答案明确、未列各点权重。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:915",
+    "effectiveContentHash": "49f1459a6b76d2bcc0f2867966f4d16fde4e1b08052517b6f6a049f4be1b12da",
+    "level": 2,
+    "confidence": "high",
+    "reason": "以右侧作参照将左主支气管特征判为细、长、较水平。",
+    "basis": "主支气管走向比较，BCE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:922",
+    "effectiveContentHash": "9ae1e233482f1c700ed4b4610359ce50050dfb40179daf854633b0650892936f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "依据前缘缺口及其下方突起区别心切迹和左肺小舌，二空不能互换。",
+    "basis": "肺的外形条目。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:927",
+    "effectiveContentHash": "ee4e165a729a50eefbfba18117d65d72f91b85aa556a6f32488ab080afae639f",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用两处壁胸膜返折的边界与最低部位界定该潜在间隙。",
+    "basis": "胸膜隐窝原文同样列半环形。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:753",
+    "effectiveContentHash": "dfe1ae871742cf1f0e1d2e85079dc748c89b471bab0ae116fdf38437b649eddf",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨别喉上下两襞、裂和分腔，唯 B 将上方一对误作声襞。",
+    "basis": "第六版喉腔段以上方前庭襞、下方声襞；D/E 按襞或相应裂的水平同义理解。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:920",
+    "effectiveContentHash": "285544a949b5682e005e12e72e3fb92e7f7ac3b65d31bb7e125a4987ba6fb344",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较左右肺裂、叶数、右较短、左前缘心切迹和小舌，选全错误 ABD。",
+    "basis": "肺外形及分叶第六版，注意题问错误。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:926",
+    "effectiveContentHash": "5871af3725858b038ea520786e1a8330d234fbc0d40f9d9290afd1bb4c39585d",
+    "level": 1,
+    "confidence": "medium",
+    "reason": "直接列出膈、肋、纵隔和胸膜顶；这里无顺序要求。",
+    "basis": "壁胸膜四分，题面未指定填空次序，程序未测。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:928",
+    "effectiveContentHash": "053700e624bc4a7388b9bd66a077323d3195b12de20642da24c7b604e2881933",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用胸膜顶与肺尖、邻近胸膜、胸廓上口及锁骨之间的空间关系定义。",
+    "basis": "第六版壁胸膜相关段。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:754",
+    "effectiveContentHash": "374cdeca6e3f60c743f5617a64f484bef07bcc24287017e87808ffc8e1e070ae",
+    "level": 2,
+    "confidence": "high",
+    "reason": "比较气管与食管位置、C 形支架和正确分叉平面，选颈部和胸部。",
+    "basis": "气管形态与分部，E；题面环形非后方开口 C 形。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:925",
+    "effectiveContentHash": "a47f5c338c687e4b3c4b63052f0cd2668de3fbc65219d37d5a08aacd9bd4e9f4",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分纵隔下界/侧界及全纵隔上下和下纵隔前中后三分两个层级。",
+    "basis": "第六版纵隔条目，错误项 BCDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:755",
+    "effectiveContentHash": "8af866424ece49b6ed01403d29d136835d5e2c4b70e74d5fab6a3723cc45dc19",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接回忆气管杈位于胸骨角平面，其他选项均非该地标。",
+    "basis": "本版气管段 C；呼吸系统总述喉仍属上呼吸道，不以气管杈为界。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:59",
+    "effectiveContentHash": "8d926d7ba9caef7c7977db0d2472f3ad6bf479bba2ff4393986f336b806caf11",
+    "level": 2,
+    "confidence": "high",
+    "reason": "辨别喉上内外支和喉返的感觉/运动分工，并认出双侧损伤的已知后果。",
+    "basis": "喉神经支配，完整 ABCD；无新的损伤定位问题。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:765",
+    "effectiveContentHash": "5cb28d7d48b66b602c26ddd46be8159e1ce2a8951c793d60e9933cb33cc18b94",
+    "level": 2,
+    "confidence": "high",
+    "reason": "逐项比较膈面、肺表面、分叶及下缘和左小舌的位置，选脏胸膜覆盖。",
+    "basis": "肺外形和脏胸膜，B。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:63",
+    "effectiveContentHash": "1ef3f3612b0d58ffa65f3b7f335a6af0300922ad2063486f08bdd86da66ead00",
+    "level": 1,
+    "confidence": "high",
+    "reason": "直接选出右肺斜裂和水平裂，其余不属肺。",
+    "basis": "肺的分叶条目，AD。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:770",
+    "effectiveContentHash": "6ce359dc07f6f1a361f4b104de83f667e0ecb1d8e7913bea390def3a6b1a5ecc",
+    "level": 2,
+    "confidence": "high",
+    "reason": "对比壁、脏胸膜的覆盖和左右不相通，判断只在同侧移行围成腔。",
+    "basis": "胸膜条目，C。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:280",
+    "effectiveContentHash": "c646d5abebcffd87d8cf6d0601fa9d8a0c6a3de8c5915b0cf8702625b416429d",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按覆盖部位选全壁胸膜不同分区并排除肺胸膜。",
+    "basis": "胸膜分部，BCDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:771",
+    "effectiveContentHash": "9d2af258452b606b83cf405bb31789f312d9778186f45596c66ed78b4db724f6",
+    "level": 2,
+    "confidence": "high",
+    "reason": "用肋膈隐窝的返折、形状、位置和本版充气时仍存在区分错误。",
+    "basis": "第六版胸膜隐窝原文明列深吸气也不会伸入；D 尤其不应说隐窝消失。"
+  },
+  {
+    "id": "E1CB0001-0000-4000-8000-000000000001:281",
+    "effectiveContentHash": "3945ee573adf68ba6b8af60325578c60ca171f9df8932b7f7e9c32949f0b37d6",
+    "level": 2,
+    "confidence": "high",
+    "reason": "区分位于侧壁的前庭襞、声襞和喉室，与两侧结构之间的裂。",
+    "basis": "第六版喉腔段，CDE。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:772",
+    "effectiveContentHash": "78e36f5aa83b23e337653e704b43a4471a5e3fb39727b9f45724a4044fb1b973",
+    "level": 2,
+    "confidence": "high",
+    "reason": "按精确纵隔胸膜边界、心包分界与略左偏辨别错误，E 为直接已知变形关系。",
+    "basis": "本版纵隔位置描述 E；“两肺间所有结构”范围过宽。"
+  }
+]

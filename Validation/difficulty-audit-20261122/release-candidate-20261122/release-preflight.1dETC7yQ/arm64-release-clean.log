@@ -1,0 +1,346 @@
+Building for production...
+[0/9] Write sources
+[1/9] Copying AnatomyApplied.sig
+[1/9] Copying AnatomyApplied.manifest
+[3/9] Copying ReviewedDifficultyOverlay.json
+[3/9] Copying AnatomyApplied.sqlite
+[5/9] Write sources
+[6/9] Write swift-version--1AB21518FC5DEDBE.txt
+[8/15] Compiling MedCoreCore AnatomyTopics.swift
+[9/16] Compiling MedCoreCore CapturedChoiceParser.swift
+[10/17] Compiling MedCoreCore BrowseMetadata.swift
+[11/17] Compiling MedCoreCore AccountLibrary.swift
+[12/17] Compiling MedCoreCore AdditionalFormats.swift
+[13/17] Compiling MedCoreCore BundledPractice.swift
+[14/17] Emitting module MedCoreCore
+[15/22] Compiling MedCoreCore ChapterCatalog.swift
+[16/23] Compiling MedCoreCore ExamFocus.swift
+[17/23] Compiling MedCoreCore Contributions.swift
+[18/23] Compiling MedCoreCore DatabaseMigrations.swift
+[19/23] Compiling MedCoreCore Contracts.swift
+[20/23] Compiling MedCoreCore DevelopmentPackage.swift
+[21/28] Compiling MedCoreCore FocusReview.swift
+[22/29] Compiling MedCoreCore KnowledgeExcerptQuiz.swift
+[23/29] Compiling MedCoreCore GoogleOAuthProtocol.swift
+[24/29] Compiling MedCoreCore InlineChoiceParser.swift
+[25/29] Compiling MedCoreCore Knowledge.swift
+[26/29] Compiling MedCoreCore GiftExchange.swift
+[27/34] Compiling MedCoreCore KnowledgeExchange.swift
+[28/35] Compiling MedCoreCore MedCoreRuntimeProfile.swift
+[29/35] Compiling MedCoreCore MaterialQuiz.swift
+[30/37] Compiling MedCoreCore LocalApprovedPackage.swift
+[31/37] Compiling MedCoreCore LegacyWordHTML.swift
+[32/37] Compiling MedCoreCore LocalizedQuestion.swift
+[33/40] Compiling MedCoreCore MedicalSearch.swift
+[34/41] Compiling MedCoreCore ObjectiveExplanationCache.swift
+[35/41] Compiling MedCoreCore ObjectiveFeedback.swift
+[36/43] Compiling MedCoreCore NativeQuestionParquet.swift
+[37/43] Compiling MedCoreCore MistakeReview.swift
+[38/45] Compiling MedCoreCore PersonalBackup.swift
+[39/45] Compiling MedCoreCore PersonalCenter.swift
+[40/47] Compiling MedCoreCore PersonalAIProfile.swift
+[41/47] Compiling MedCoreCore ParquetExchange.swift
+[42/49] Compiling MedCoreCore PackageInstaller.swift
+[43/50] Compiling MedCoreCore PrivateTextbooks.swift
+[44/51] Compiling MedCoreCore NumberedExamParser.swift
+[45/52] Compiling MedCoreCore PublicGlossary.swift
+[46/53] Compiling MedCoreCore PrivateImport.swift
+[47/54] Compiling MedCoreCore QuestionArchive.swift
+[48/55] Compiling MedCoreCore PublicQuestionDedup.swift
+[49/56] Compiling MedCoreCore PublicSameIDCorrection.swift
+[50/57] Compiling MedCoreCore ReviewPrompts.swift
+[51/58] Compiling MedCoreCore PersonalExamArchive.swift
+[52/58] Compiling MedCoreCore PracticeReport.swift
+[53/60] Compiling MedCoreCore ResourceLibrary.swift
+[54/61] Compiling MedCoreCore QuestionTextTemplate.swift
+[55/62] Compiling MedCoreCore SQLiteConnection.swift
+[56/63] Compiling MedCoreCore AppLog.swift
+[57/64] Compiling MedCoreCore SemanticIndex.swift
+[58/65] Compiling MedCoreCore Connectivity.swift
+[59/66] Compiling MedCoreCore QuestionExchange.swift
+[60/67] Compiling MedCoreCore LocalFiles.swift
+[61/68] Compiling MedCoreCore ReviewedDifficultyOverlay.swift
+[62/69] Compiling MedCoreCore CryptoService.swift
+[63/70] Compiling MedCoreCore NetworkClient.swift
+[64/71] Compiling MedCoreCore PendingLogout.swift
+[65/72] Compiling MedCoreCore StudyTextEditor.swift
+[66/73] Compiling MedCoreCore StructuredAnswer.swift
+[67/74] Compiling MedCoreCore StructuredExport.swift
+[68/75] Compiling MedCoreCore ReviewedQuestions.swift
+[69/75] Compiling MedCoreCore RubricReview.swift
+[70/77] Compiling MedCoreCore HTTPSyncTransport.swift
+[71/78] Compiling MedCoreCore SyncAdapterRegistry.swift
+[72/79] Compiling MedCoreCore PrivateQuestionReference.swift
+[73/80] Compiling MedCoreCore KnowledgeSyncAdapter.swift
+[74/81] Compiling MedCoreCore SyncEngine.swift
+[75/82] Compiling MedCoreCore SyncUploadBatch.swift
+[76/83] Compiling MedCoreCore TextbookSelectionAI.swift
+[77/84] Compiling MedCoreCore SyncLedger.swift
+[78/84] Compiling MedCoreCore SyncProtocol.swift
+[79/84] Compiling MedCoreCore resource_bundle_accessor.swift
+[80/84] Compiling MedCoreCore Store.swift
+[81/84] Compiling MedCoreCore TopicCatalog.swift
+[82/84] Compiling MedCoreCore BusinessSyncAdapter.swift
+[83/90] Emitting module MedCore
+[84/90] Compiling MedCore AExamEvidenceChecks.swift
+[85/90] Compiling MedCore AChapterBankEvidenceChecks.swift
+[86/90] Compiling MedCore AChapterBankTextbookEvidence.swift
+[87/90] Compiling MedCore AExamTextbookEvidence.swift
+[88/90] Compiling MedCore AIFormattedResponse.swift
+[89/96] Compiling MedCore AIReviewViews.swift
+[90/96] Compiling MedCore ActualContentTranslationChecks.swift
+[91/96] Compiling MedCore AliasTextbookLinks.swift
+[92/96] Compiling MedCore AccountDataControls.swift
+[93/96] Compiling MedCore AdditionalTextbookLinks.swift
+[94/96] Compiling MedCore AdvancedAIInterfaceTranslations.swift
+[95/102] Compiling MedCore AppleAccountView.swift
+[96/102] Compiling MedCore AppUpdateControl.swift
+[97/102] Compiling MedCore ApprovedTCMEvidence.swift
+[98/105] Compiling MedCore AppIconSettings.swift
+[99/105] Compiling MedCore AnswerOptionKeys.swift
+[100/107] Compiling MedCore Batch29TextbookLinks.swift
+[101/107] Compiling MedCore Batch30TextbookLinks.swift
+[102/109] Compiling MedCore AnswerCorrectionPreview.swift
+[103/110] Compiling MedCore CardioRespTextbookLinks.swift
+[104/111] Compiling MedCore Batch28TextbookLinks.swift
+[105/111] Compiling MedCore ApprovedTextbooks.swift
+[106/113] Compiling MedCore ApprovedTCMQuestions.swift
+[107/114] Compiling MedCore CatalogLabel.swift
+[108/115] Compiling MedCore BundledUrinaryQuestions.swift
+[109/115] Compiling MedCore BatchRemovalView.swift
+[110/117] Compiling MedCore ChapterDirectory.swift
+[111/117] Compiling MedCore ChapterResourceSelectionView.swift
+[112/119] Compiling MedCore ContentAdaptationProgressView.swift
+[113/119] Compiling MedCore ContentAdaptationInterfaceTranslations.swift
+[114/121] Compiling MedCore CommunitySubmission.swift
+[115/122] Compiling MedCore ContentTranslationAvailability.swift
+[116/123] Compiling MedCore ContentExplanationChecks.swift
+[117/124] Compiling MedCore ContentAdaptationChecks.swift
+[118/124] Compiling MedCore ContentAdaptationCoordinator.swift
+[119/126] Compiling MedCore ContentTranslationCacheChecks.swift
+[120/127] Compiling MedCore ContentTranslationCache.swift
+[121/128] Compiling MedCore ContentTranslationInterfaceTranslations.swift
+[122/128] Compiling MedCore ContributionAIReview.swift
+[123/130] Compiling MedCore ContentTranslationBatchChecks.swift
+[124/131] Compiling MedCore DigestiveTextbookLinks.swift
+[125/132] Compiling MedCore DeepSeekDesk.swift
+[126/133] Compiling MedCore CuratedTCMTranslation.swift
+[127/134] Compiling MedCore DeepSeekModelPicker.swift
+[128/134] Compiling MedCore DetachablePane.swift
+[129/136] Compiling MedCore DocumentEditor.swift
+[130/137] Compiling MedCore CloudInterfaceTranslations.swift
+[131/138] Compiling MedCore ExactPublicKnowledgeLinks.swift
+[132/139] Compiling MedCore DriveQuestionSync.swift
+[133/140] Compiling MedCore EmailAccountView.swift
+[134/140] Compiling MedCore EditionPractice.swift
+[135/142] Compiling MedCore ExamBlueprintSuggestion.swift
+[136/143] Compiling MedCore ExamDocuments.swift
+[137/144] Compiling MedCore ExpandedTextbookLinks.swift
+[138/145] Compiling MedCore ExamScopeControls.swift
+[139/145] Compiling MedCore ExamSessionView.swift
+[140/147] Compiling MedCore ExplanationPractice.swift
+[141/148] Compiling MedCore FocusReviewCard.swift
+[142/149] Compiling MedCore ExportInterfaceTranslations.swift
+[143/150] Compiling MedCore GoogleAccountView.swift
+[144/151] Compiling MedCore HiddenExamTimerChecks.swift
+[145/152] Compiling MedCore HoverButtonStyle.swift
+[146/153] Compiling MedCore GoogleLoopbackReceiver.swift
+[147/154] Compiling MedCore ExchangeView.swift
+[148/155] Compiling MedCore InlineTextbookPane.swift
+[149/156] Compiling MedCore ImportInterfaceTranslations.swift
+[150/157] Compiling MedCore InlineExamPersistenceChecks.swift
+[151/158] Compiling MedCore InterfaceLanguage.swift
+[152/159] Compiling MedCore KnowledgeExcerptQuizChecks.swift
+[153/160] Compiling MedCore DocumentBridge.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/DocumentBridge.swift:117:24: warning: no 'async' operations occur within 'await' expression
+115 | extension DocumentBridge {
+116 |     static func check() async throws {
+117 |         let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+    |                        `- warning: no 'async' operations occur within 'await' expression
+118 |         guard reminder.identifier == "medcore.review.daily",
+119 |               reminder.content.userInfo["destination"] as? String == "mistakes",
+[154/161] Compiling MedCore KnowledgeLoadLifecycle.swift
+[155/162] Compiling MedCore KnowledgeSourceBar.swift
+[156/163] Compiling MedCore KnowledgeExcerptQuizView.swift
+[157/164] Compiling MedCore LocalAnatomyFiguresChecks.swift
+[158/165] Compiling MedCore KnowledgeBinding.swift
+[159/166] Compiling MedCore LocalAnatomyFigures.swift
+[160/167] Compiling MedCore LocalIllustratedTextbook.swift
+[161/168] Compiling MedCore LocalIllustratedTextbookChecks.swift
+[162/169] Compiling MedCore LocalKnowledgeDynamicChecks.swift
+[163/170] Compiling MedCore LocalKnowledgeCoverage.swift
+[164/171] Compiling MedCore LocalKnowledgeLookup.swift
+[165/172] Compiling MedCore LocalSavedPaperVisibility.swift
+[166/173] Compiling MedCore LocalTCMTextbookCandidateChecks.swift
+[167/174] Compiling MedCore LocalTextbookCandidateLookup.swift
+[168/175] Compiling MedCore LocalTCMTextbookCandidateMatcher.swift
+[169/176] Compiling MedCore LoginLanding.swift
+[170/177] Compiling MedCore LocalKnowledgeMatcher.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/LocalKnowledgeMatcher.swift:156:9: warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+154 |     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
+155 |     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
+156 |     var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    |         `- warning: variable 'stalePublic' was never mutated; consider changing to 'let' constant
+157 |     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
+158 |     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
+[171/178] Compiling MedCore LocalTextbookCandidateMatcher.swift
+[172/179] Compiling MedCore MixedQuestionPractice.swift
+[173/180] Compiling MedCore MedCoreSettings.swift
+[174/181] Compiling MedCore MultiAnchorTextbookLinks.swift
+[175/182] Compiling MedCore MultiAnchorRegressionChecks.swift
+[176/183] Compiling MedCore NativePanels.swift
+[177/184] Compiling MedCore NativePrint.swift
+[178/185] Compiling MedCore KnowledgeView.swift
+[179/186] Compiling MedCore NativeEditingCommands.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/NativeEditingCommands.swift:139:58: warning: use '#selector' instead of explicitly constructing a 'Selector'
+137 |         let sub = NSMenu(title: group)
+138 |         if group == "编辑" {
+139 |             sub.addItem(NSMenuItem(title: "Cut", action: Selector(("cut:")), keyEquivalent: "x"))
+    |                                                          `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+140 |             sub.addItem(NSMenuItem(title: "Copy", action: Selector(("copy:")), keyEquivalent: "c"))
+141 |             sub.addItem(NSMenuItem(title: "Paste", action: Selector(("paste:")), keyEquivalent: "v"))
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/NativeEditingCommands.swift:140:59: warning: use '#selector' instead of explicitly constructing a 'Selector'
+138 |         if group == "编辑" {
+139 |             sub.addItem(NSMenuItem(title: "Cut", action: Selector(("cut:")), keyEquivalent: "x"))
+140 |             sub.addItem(NSMenuItem(title: "Copy", action: Selector(("copy:")), keyEquivalent: "c"))
+    |                                                           `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+141 |             sub.addItem(NSMenuItem(title: "Paste", action: Selector(("paste:")), keyEquivalent: "v"))
+142 |         }
+
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/NativeEditingCommands.swift:141:60: warning: use '#selector' instead of explicitly constructing a 'Selector'
+139 |             sub.addItem(NSMenuItem(title: "Cut", action: Selector(("cut:")), keyEquivalent: "x"))
+140 |             sub.addItem(NSMenuItem(title: "Copy", action: Selector(("copy:")), keyEquivalent: "c"))
+141 |             sub.addItem(NSMenuItem(title: "Paste", action: Selector(("paste:")), keyEquivalent: "v"))
+    |                                                            `- warning: use '#selector' instead of explicitly constructing a 'Selector'
+142 |         }
+143 |         item.submenu = sub
+[180/187] Compiling MedCore MedCoreApp.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/MedCoreApp.swift:157:90: warning: no 'async' operations occur within 'await' expression
+155 |         if CommandLine.arguments.contains("--responsive-reader-checks") { try checkResponsiveReaderLayout(); try checkReaderPageMetrics(); try checkTextbookChapterNavigation(); return }
+156 |         if CommandLine.arguments.contains("--hidden-exam-timer-checks") { try await checkHiddenExamTimer(); return }
+157 |         if CommandLine.arguments.contains("--local-saved-paper-visibility-checks") { try await checkLocalSavedPaperVisibility(); return }
+    |                                                                                          `- warning: no 'async' operations occur within 'await' expression
+158 |         if CommandLine.arguments.contains("--inline-exam-persistence-checks") { try await checkInlineExamPersistence(); try checkHiddenExamKeys(); return }
+159 |         if CommandLine.arguments.contains("--native-menu-localization-checks") { try checkNativeMenuLocalization(); return }
+[181/188] Compiling MedCore NavigationInterfaceTranslations.swift
+[182/189] Compiling MedCore NavigationMenu.swift
+[183/190] Compiling MedCore NewLocalePreviewChecks.swift
+[184/191] Compiling MedCore OnDeviceContentTranslation.swift
+[185/192] Compiling MedCore NearbyPhotoReceiver.swift
+[186/193] Compiling MedCore NoteDestinations.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/NoteDestinations.swift:38:45: warning: 'sharingServices(forItems:)' was deprecated in macOS 13.0: Use -[NSSharingServicePicker standardShareMenuItem] instead. [#DeprecatedDeclaration]
+36 |             Button("从笔记文件插入…") { Task { await insertFile() } }
+37 |             Divider()
+38 |             let services = NSSharingService.sharingServices(forItems: [document])
+   |                                             `- warning: 'sharingServices(forItems:)' was deprecated in macOS 13.0: Use -[NSSharingServicePicker standardShareMenuItem] instead. [#DeprecatedDeclaration]
+39 |             let notes = NSSharingService(named: .init("com.apple.Notes.SharingExtension"))
+40 |             if let notes, notes.canPerform(withItems: [document]), !services.contains(where: { $0.title == notes.title }) {
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[187/194] Compiling MedCore OriginalReadingTools.swift
+[188/195] Compiling MedCore NoteImportService.swift
+[189/196] Compiling MedCore PDFQuizBook.swift
+[190/197] Compiling MedCore PaperOutput.swift
+[191/198] Compiling MedCore PDFQuizImport.swift
+[192/199] Compiling MedCore PasteQuestionsView.swift
+[193/200] Compiling MedCore PaperSyncAdapter.swift
+[194/201] Compiling MedCore PersonalAISettings.swift
+[195/202] Compiling MedCore PersonalControls.swift
+[196/203] Compiling MedCore PostAnswerEvidenceAIEntry.swift
+[197/204] Compiling MedCore PrivateEditionMetadataChecks.swift
+[198/205] Compiling MedCore PrivatePointEditor.swift
+[199/206] Compiling MedCore PersonalCenterView.swift
+[200/207] Compiling MedCore PrivateImportLinkChecks.swift
+[201/208] Compiling MedCore PaperView.swift
+[202/209] Compiling MedCore ProtocolMetadataSyncAdapter.swift
+[203/210] Compiling MedCore PrivateSyncRuntime.swift
+[204/211] Compiling MedCore PublicKnowledgePresentation.swift
+[205/212] Compiling MedCore PublicKnowledgeImages.swift
+[206/213] Compiling MedCore PublicPracticeSeed.swift
+[207/214] Compiling MedCore PublicPracticeEvidence.swift
+[208/215] Compiling MedCore PublicPracticeCatalogView.swift
+[209/216] Compiling MedCore PublicPracticeCatalog.swift
+[210/217] Compiling MedCore QuestionContentTranslationView.swift
+[211/218] Compiling MedCore QuestionImageExport.swift
+[212/219] Compiling MedCore QuestionEditionContext.swift
+[213/220] Compiling MedCore QuestionKnowledgeEntry.swift
+[214/221] Compiling MedCore QuestionCapture.swift
+[215/222] Compiling MedCore ReaderContentTranslation.swift
+[216/223] Compiling MedCore QuizPractice.swift
+[217/224] Compiling MedCore ReaderPageMetrics.swift
+[218/225] Compiling MedCore ReaderResponsiveLayout.swift
+[219/226] Compiling MedCore ReaderViewportTools.swift
+[220/227] Compiling MedCore QuestionStudyDetail.swift
+[221/228] Compiling MedCore ReaderRealLayoutChecks.swift
+[222/229] Compiling MedCore RemoteAnnouncements.swift
+[223/230] Compiling MedCore RelatedEvidenceAI.swift
+[224/231] Compiling MedCore RelatedQuestionsView.swift
+[225/232] Compiling MedCore RemoteChapters.swift
+[226/233] Compiling MedCore ResourceFavoriteButton.swift
+[227/234] Compiling MedCore ReviewAIInterfaceTranslations.swift
+[228/235] Compiling MedCore ReviewedAnatomyIntakeEvidence.swift
+[229/236] Compiling MedCore ReaderInterfaceTranslations.swift
+[230/237] Compiling MedCore ResourceLibraryView.swift
+[231/238] Compiling MedCore ReviewedAnatomyIntakeEvidenceChecks.swift
+[232/239] Compiling MedCore ReviewedPublicCorrectionsChecks.swift
+[233/240] Compiling MedCore ReviewedLocalizedContentChecks.swift
+[234/241] Compiling MedCore ReviewedQuizLocalizations.swift
+[235/242] Compiling MedCore ReviewedTCMBankEvidence.swift
+[236/243] Compiling MedCore SearchCompletions.swift
+[237/244] Compiling MedCore ReviewedTCMBankEvidenceChecks.swift
+[238/245] Compiling MedCore ReviewedKnowledgeLinks.swift
+[239/246] Compiling MedCore SearchHighlights.swift
+[240/247] Compiling MedCore ReviewedTextbookTranslationView.swift
+[241/248] Compiling MedCore SelectableQuestionText.swift
+[242/249] Compiling MedCore SettingsMainStrings.swift
+[243/250] Compiling MedCore SettingsAppearanceStrings.swift
+[244/251] Compiling MedCore ShortcutInterfaceTranslations.swift
+[245/252] Compiling MedCore SidebarControl.swift
+[246/253] Compiling MedCore ShortcutSettings.swift
+[247/254] Compiling MedCore StudyGenerator.swift
+[248/255] Compiling MedCore StudyLanguage.swift
+[249/256] Compiling MedCore StudyPanePolicy.swift
+[250/257] Compiling MedCore StudyScroll.swift
+[251/258] Compiling MedCore StudyNotifications.swift
+[252/259] Compiling MedCore SystemFileActions.swift
+[253/260] Compiling MedCore SyncConflictPanel.swift
+[254/261] Compiling MedCore SystemPermissions.swift
+[255/262] Compiling MedCore TCMTextbookLinks.swift
+[256/263] Compiling MedCore TextbookCandidateChecks.swift
+[257/264] Compiling MedCore TextbookChapterNavigation.swift
+[258/265] Compiling MedCore TextbookEvidenceEntry.swift
+[259/266] Compiling MedCore TextbookEvidenceSet.swift
+[260/267] Compiling MedCore TextbookMarkDraft.swift
+[261/268] Compiling MedCore MenuInterfaceTranslations.swift
+[262/269] Compiling MedCore TextbookSections.swift
+[263/270] Compiling MedCore ThreeFingerSwipe.swift
+[264/271] Compiling MedCore TextbookSelectionAIView.swift
+[265/272] Compiling MedCore TopicReviewView.swift
+[266/273] Compiling MedCore UpdateApprovedPackage.swift
+[267/274] Compiling MedCore VoiceSearchButton.swift
+[268/275] Compiling MedCore VerifiedTextbookLinks.swift
+[269/275] Compiling MedCore WorkspacePresentation.swift
+[270/275] Compiling MedCore TextbookOriginalView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/TextbookOriginalView.swift:368:162: warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+366 |                     .coordinateSpace(name: "original-pages")
+367 |                     .background(ReaderPanSurface(enabled: handTool))
+368 |                     .background(GeometryReader { geometry in Color.clear.onAppear { readerHeight = geometry.size.height; onViewportObservation?(geometry.size) }.onChange(of: geometry.size) { readerHeight = $0.height; onViewportObservation?($0) } })
+    |                                                                                                                                                                  `- warning: 'onChange(of:perform:)' was deprecated in macOS 14.0: Use `onChange` with a two or zero parameter action closure instead. [#DeprecatedDeclaration]
+369 |                     .onPreferenceChange(OriginalPageFrames.self) { frames in
+370 |                         // Reflow can temporarily expose the preceding page before
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[271/275] Compiling MedCore SettingsAccountStrings.swift
+[272/275] Compiling MedCore StudyView.swift
+/Users/dangzihao/Documents/ChatGPT/MedCore/Validation/difficulty-audit-20261122/release-candidate-20261122/release-preflight.1dETC7yQ/exact-source/Sources/MedCore/StudyView.swift:367:17: warning: no calls to throwing functions occur within 'try' expression
+ 365 |                 // Changing language must keep the window interactive. Inventory runs
+ 366 |                 // in this background task and must not wait for every translation job.
+ 367 |                 try await Task.yield()
+     |                 `- warning: no calls to throwing functions occur within 'try' expression
+ 368 |                 for target in adaptationTargets {
+ 369 |                     try Task.checkCancellation()
+[273/275] Compiling MedCore ExamInterfaceTranslations.swift
+[273/275] Write Objects.LinkFileList
+[274/275] Linking MedCore
+Build of product 'MedCore' complete! (124.69s)

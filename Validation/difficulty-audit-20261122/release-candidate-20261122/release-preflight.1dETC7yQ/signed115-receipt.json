@@ -1,0 +1,253 @@
+{
+  "path": "/Users/dangzihao/Applications/MedCore-backups/.b115-stage.94i7pzlz/MedCore.app",
+  "contents": {
+    "Contents/embedded.provisionprofile": [
+      "file",
+      "b86054131da0fb4c0a169017da0243f77d8537e6e1b6e912d4d0cfef019a5a02"
+    ],
+    "Contents/Info.plist": [
+      "file",
+      "cf029866b09a350a284530a6a37841b977178c34ba60f5f3c97fd8ea8d1070af"
+    ],
+    "Contents/_CodeSignature/CodeResources": [
+      "file",
+      "0f1f38ce98c56c55af1fea10bfe517f3969e81704108b70f0c369c3ea7995325"
+    ],
+    "Contents/MacOS/MedCore": [
+      "file",
+      "d4ff8859b6e2e1d40ce663e60e6eb5dbbb33194cc72f178e22c38dfd1f2df2d2"
+    ],
+    "Contents/Resources/ReviewedPublicCorrections.json": [
+      "file",
+      "ca6fd7eec33cbec36426578c8db7930c7557304129657602aafc5e73d1837234"
+    ],
+    "Contents/Resources/container-migration.plist": [
+      "file",
+      "c6ec935bcf63ed7e6e32343a893711ed4469c7391f1ba952ed2117c339194417"
+    ],
+    "Contents/Resources/ReviewedAnatomyIntakeEvidence.json": [
+      "file",
+      "feec616aa5d015da9316409b9b86214267d8c93a27ddc17039ae0eb5756bf603"
+    ],
+    "Contents/Resources/StudyEnglish.lzfse": [
+      "file",
+      "02f6cc70f67904e6f7df2c7a6124a7e9dd993bb8e44519756afff0212919553f"
+    ],
+    "Contents/Resources/CatalogEnglish.json": [
+      "file",
+      "ba8adbbdda402ff7ad5785cbb1f1fb19bb4fc73234d52c20588c3fc690eded04"
+    ],
+    "Contents/Resources/GoogleSignInMark.png": [
+      "file",
+      "02a4cce1291be249ec27b9e54a6c0f8264b3e0b2892e36a96a0539a9102aa9f5"
+    ],
+    "Contents/Resources/MedicalTerms.json": [
+      "file",
+      "9aa749ae693c7fa0e2a79d390f0bc2eb3fd3a88b15f0c63ceac83de026ee2456"
+    ],
+    "Contents/Resources/ReviewedQuizLocalizations.json": [
+      "file",
+      "704987ec097392d7eeec9b994114268c0dd15dfc8be52c7fdd9f1f9b56121847"
+    ],
+    "Contents/Resources/ReviewedTextbookTranslations.json": [
+      "file",
+      "dca2601273618f1b3b8c6a6d4d097724eddae7eafa346a1c4c4e6f254e5b57f5"
+    ],
+    "Contents/Resources/MedCore.icns": [
+      "file",
+      "5a34bb955ddeb411b53689bba42f67d2a2446aefc788d0f3c4466949b98cba05"
+    ],
+    "Contents/Resources/EditionContents.json": [
+      "file",
+      "b1009169f01e19f9855a99c19ef58ee7c2427d3d0b2bd7d83f021671817d3f31"
+    ],
+    "Contents/Resources/QuestionTranslations.json": [
+      "file",
+      "8b43d5fda62e6490111dd2ca80d40e9cb05a52e0424f1376b8c50ccf563208be"
+    ],
+    "Contents/Resources/de.lproj/TextbookCatalog.strings": [
+      "file",
+      "af5fd9a91486de7276f365e8cfd10606a02af2042af72abcdb6590df02118147"
+    ],
+    "Contents/Resources/de.lproj/Localizable.strings": [
+      "file",
+      "d9632b7bb3fa60ece50ad785b7a838deed1dbe729fd815f23192568242c0f92a"
+    ],
+    "Contents/Resources/ar.lproj/TextbookCatalog.strings": [
+      "file",
+      "3abcfff76dc0a1765577de7d56c154a0a575eed96e7b946805f53a256ac2e1d6"
+    ],
+    "Contents/Resources/ar.lproj/Localizable.strings": [
+      "file",
+      "14bdf419e647bf5bb9dc79051ea1dd425518588e97e3ae5fc3a4e75ebe355110"
+    ],
+    "Contents/Resources/zh-Hans.lproj/Localizable.strings": [
+      "file",
+      "90b8cc72d66eac0eb0f154e68ee175a84cd488de343c439837b87fc51ba264dd"
+    ],
+    "Contents/Resources/ja.lproj/TextbookCatalog.strings": [
+      "file",
+      "ed46243c1234ad5e731eec57c856d94279dba3c0631c507f535941357c753c37"
+    ],
+    "Contents/Resources/ja.lproj/Localizable.strings": [
+      "file",
+      "5d454af0edb5d4168ddb8b7808483397d0fd4ec5d61b5346a921cb80a93be4b0"
+    ],
+    "Contents/Resources/en.lproj/TextbookCatalog.strings": [
+      "file",
+      "773fcf9f42813476112a1e54db1fdef38291fde889c866743eaeac809eb0fd49"
+    ],
+    "Contents/Resources/en.lproj/Localizable.strings": [
+      "file",
+      "1d5c7e4b31bfe7451152198e365212777b96a89f07daa59202096210bbf221fe"
+    ],
+    "Contents/Resources/es.lproj/TextbookCatalog.strings": [
+      "file",
+      "e0c16b3d9cda259363c1f80acfec31ee9140c8d363a4c7c1f9af08368a79c74a"
+    ],
+    "Contents/Resources/es.lproj/Localizable.strings": [
+      "file",
+      "8d3867d5e331fd46fde81dae848e12d0d9215032f6d2a595a27626c95176dd1b"
+    ],
+    "Contents/Resources/it.lproj/Localizable.strings": [
+      "file",
+      "03080cea489d370eb86cd266327dcd97a440f918b537b25625ec9333e35e90de"
+    ],
+    "Contents/Resources/PublicKnowledgeImages/veins-zh.pdf": [
+      "file",
+      "e360e221e8bd0df233bf7c872bdbf426fed03f4be87f3e6d778f24393b7b7a4a"
+    ],
+    "Contents/Resources/PublicKnowledgeImages/arteries-zh.pdf": [
+      "file",
+      "f3f6ac23d348b3c5e915cd83a759e9b234f32926bb7452933e673fe3fa3376d4"
+    ],
+    "Contents/Resources/PublicKnowledgeImages/veins-en.pdf": [
+      "file",
+      "63050e7d2c4013abda510607213a4ebe8ad97ff886ed9e7ccc4eeced716bd8f3"
+    ],
+    "Contents/Resources/PublicKnowledgeImages/arteries-en.pdf": [
+      "file",
+      "d53e269ac07d524de11a4a4cb0417caebf3a889fefd7f28aab0779ea958a91b9"
+    ],
+    "Contents/Resources/PublicKnowledgeImages/manifest.json": [
+      "file",
+      "05544f1b9e19281ddd4775a1e542fd88cf6370aaa32fdb8c4b14f1032a28113b"
+    ],
+    "Contents/Resources/ko.lproj/TextbookCatalog.strings": [
+      "file",
+      "81ea7e80019434e9cab902f04ada7d5b0a5a66bf2eb84b926fd709e6a4e690d8"
+    ],
+    "Contents/Resources/ko.lproj/Localizable.strings": [
+      "file",
+      "1eaf383d06945f0335628f030e82ff601250e1ea1643eaff8826b67146bf0572"
+    ],
+    "Contents/Resources/zh-Hant.lproj/TextbookCatalog.strings": [
+      "file",
+      "f9c0327518696dec4e6f78279ce56e1b1c54a73a569ace532b093cd1aa8e11f4"
+    ],
+    "Contents/Resources/zh-Hant.lproj/Localizable.strings": [
+      "file",
+      "a27e7b9093bfc1fc264c526fd4d5fb7038094691bc7fa1f4ccdb8f826c008499"
+    ],
+    "Contents/Resources/ru.lproj/TextbookCatalog.strings": [
+      "file",
+      "21305fe2824f6dc8b32e6e78845b33dd35b126f80234e54562c951a8f7ae887d"
+    ],
+    "Contents/Resources/ru.lproj/Localizable.strings": [
+      "file",
+      "7c6e92a3f9b6d6ccf5463f3b44045cd6df140eb9d08a210df5df77458cb086e6"
+    ],
+    "Contents/Resources/IconThemes/Jade.png": [
+      "file",
+      "bf60ecabc7ada0983931b2d4ab39cd4ec7296378d102d34ceca1b5f2bf7784b6"
+    ],
+    "Contents/Resources/IconThemes/Meridian.png": [
+      "file",
+      "ce6b0c9f0deabcdf0f95338a6a98da6319563c563dd85068f50d60f8989fe757"
+    ],
+    "Contents/Resources/IconThemes/Silk.png": [
+      "file",
+      "4ef09041b873e327ef832208bf03c34f00a7b94da37b4b45444c9e79766c4cc2"
+    ],
+    "Contents/Resources/IconThemes/Academy.png": [
+      "file",
+      "866ff78822c1909c7f7a540cc732dc4bfad9dd3f71fc3b5252b56c6578e6328f"
+    ],
+    "Contents/Resources/IconThemes/Ivory.png": [
+      "file",
+      "96c7e7420fc47157c7ef24beef34486bc56bde0072f91f5d6dd31a54880a12da"
+    ],
+    "Contents/Resources/IconThemes/Ink.png": [
+      "file",
+      "3c992a93e3d22db59dcc639c90ee0e5cd7d1094e83f6bd425ece4012f65666a2"
+    ],
+    "Contents/Resources/IconThemes/Frost.png": [
+      "file",
+      "64175aacc2d4fce98891414dec342747d8d8dd408755bd4a73b120a1e4b53123"
+    ],
+    "Contents/Resources/IconThemes/Silver.png": [
+      "file",
+      "8c8c44bd91d18dd5336ac8f043f0d8d0ab15744f00e04ac4da2c486d291d58df"
+    ],
+    "Contents/Resources/IconThemes/Indigo.png": [
+      "file",
+      "6edf50e4f361c780a871064cf802e2676da38588f2d6ce32126ff77eda65956c"
+    ],
+    "Contents/Resources/IconThemes/Seal.png": [
+      "file",
+      "19498334fdff7b62f1a4692ad87672c4d8fc84d01b087f9830a1c43419cf2bcf"
+    ],
+    "Contents/Resources/IconThemes/Folio.png": [
+      "file",
+      "dab7c1bc36c66f96a85d9b45c39c5a3c9dc9453d658959c87000b81ca4996940"
+    ],
+    "Contents/Resources/IconThemes/Shanhai.png": [
+      "file",
+      "3c4c669633531d62ae82dbe1b61e2ed2715ac20334f801c27d95caf09163fbe3"
+    ],
+    "Contents/Resources/fr.lproj/TextbookCatalog.strings": [
+      "file",
+      "19506f37fb0e7fefb2212b86941495df586ea3555fb43e2cd60e4ac27921139b"
+    ],
+    "Contents/Resources/fr.lproj/Localizable.strings": [
+      "file",
+      "6c6812bcde62312724f19cbd3877ccdb97ea57d28dff1cb918a81ce6b8989c67"
+    ],
+    "Contents/Resources/id.lproj/Localizable.strings": [
+      "file",
+      "982bf54d0db4f96d8b4183ef90842a0964c2c73cbacc9bfe2e289efc75508de0"
+    ],
+    "Contents/Resources/pt.lproj/TextbookCatalog.strings": [
+      "file",
+      "a3b08481ae887a6a66536e7e1c17cf6589402e820bc452905a33d34ff44391ab"
+    ],
+    "Contents/Resources/pt.lproj/Localizable.strings": [
+      "file",
+      "ad61bb3540727d85121c025c8889e7b0292b14ec6b00ee9e5b081683a3d5940f"
+    ],
+    "Contents/Resources/MedCore_MedCoreCore.bundle/AnatomyApplied.sig": [
+      "file",
+      "69fdd3b50b9c3d26965f50dd6572daba70450726a9ce2ed3c119f378e3e6b2ef"
+    ],
+    "Contents/Resources/MedCore_MedCoreCore.bundle/AnatomyApplied.manifest": [
+      "file",
+      "b5f70412f39fc8d6eb68a0fc7df2ca7db03e4faafd24ea933d5999fd3272e75f"
+    ],
+    "Contents/Resources/MedCore_MedCoreCore.bundle/ReviewedDifficultyOverlay.json": [
+      "file",
+      "af16aec496eb0ac2b8d469425caaa2465aad5adb2f2e1b0dcb2b5cd3fcaecf3e"
+    ],
+    "Contents/Resources/MedCore_MedCoreCore.bundle/AnatomyApplied.sqlite": [
+      "file",
+      "fa75879961a82ddcbd06ce17504828d636a43f2c0c3db6cab3694de6650edd8c"
+    ]
+  },
+  "aliasIdentity": [
+    8761991,
+    8085618,
+    "daadbffe9030e7473e0cb04540f57b20c0f8aa969eefd52605777aff81669d8e"
+  ],
+  "localizationCount": 886,
+  "build": 115,
+  "exeSHA": "d4ff8859b6e2e1d40ce663e60e6eb5dbbb33194cc72f178e22c38dfd1f2df2d2"
+}

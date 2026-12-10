@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:368",
+    "effectiveContentHash": "dc3ffed73b11ee2c6351d305ec5caf7ad7c91985470c86a8b0a660e22eac8f73",
+    "level": 3,
+    "reason": "把同侧听力与面肌受损映射到同一已给出的骨性通道，作情境定位；直接背共同走行也可缩短，列边界。",
+    "confidence": "medium",
+    "basis": "第六版面神经、前庭蜗神经：共同经内耳门及内耳道；分别关联面肌与听觉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:373",
+    "effectiveContentHash": "42b967590f192c2818e4889a1acd439b88adb921e28b0828a72e8fbdb396879d",
+    "level": 2,
+    "reason": "题中已明示鼓索；逐项辨认其来源、味觉功能，并区分分支损伤和主干或蜗神经损伤，不需发现新病灶。",
+    "confidence": "medium",
+    "basis": "第六版面神经鼓索段：走鼓室，含舌前2/3味觉纤维，无支配面肌的运动成分。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:386",
+    "effectiveContentHash": "e1f293f5801e1c803f95f686dd13d46e1c10e0fd513ea2a630d34de7442693fe",
+    "level": 1,
+    "reason": "直接回忆脊髓横断面灰质、白质的位置和形态。",
+    "confidence": "high",
+    "basis": "第六版脊髓内部结构：中部H形灰质、周围白质成索。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:394",
+    "effectiveContentHash": "7afb67567fa8d2a8bfbac6490dbc7d60734b0f5d3a9761fd662023cb7161b044",
+    "level": 1,
+    "reason": "直接判断两根合成混合性脊神经这一命题。",
+    "confidence": "high",
+    "basis": "第六版脊髓和脊神经：前根与后根汇合，运动与感觉纤维合行。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:395",
+    "effectiveContentHash": "8d10290b0040ea7b85040d77d491bc65b4ef4d11e528558abc9ff019aaa41a05",
+    "level": 1,
+    "reason": "复述周围神经系统胞体聚集的定义。",
+    "confidence": "high",
+    "basis": "第六版神经系统常用术语：胞体聚集在周围称神经节，中枢称核。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:412",
+    "effectiveContentHash": "6100db5bf0aca65b264b48b1a3f7717ec473b3c7864c3a0a4588564443d3f2fb",
+    "level": 1,
+    "reason": "两小问独立按典型细胞定位选前角和侧角，文字键 A/C。",
+    "confidence": "high",
+    "basis": "第六版脊髓灰质：前角躯体运动、胸腰段侧角交感节前。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:420",
+    "effectiveContentHash": "d54218da15c98d2b36e3aac4def44346c7d71ba56681bc9a61e110c61c55fca5",
+    "level": 2,
+    "reason": "逐支配对孔裂与分布区，并区分 V3 的运动支；没有病变新情境。",
+    "confidence": "medium",
+    "basis": "第六版三叉神经段：V1经眶上裂入眶、V2经圆孔、V3经卵圆孔及各自分布。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:465",
+    "effectiveContentHash": "3003045a73c4cc657af3014e3714ec3c16f612dcffab9a0c05f726dce4812bef",
+    "level": 1,
+    "reason": "在耳神经节已给出的情况下回忆腮腺节前纤维的来源。",
+    "confidence": "high",
+    "basis": "第六版舌咽神经段：节前纤维至耳神经节换元，节后随耳颞神经。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:379",
+    "effectiveContentHash": "687c2e4079ea248ae7b130d9c31428ddc6e5797444cf58164749e83ed9dc5897",
+    "level": 1,
+    "reason": "再认脑干标准三部分清单。",
+    "confidence": "high",
+    "basis": "第六版脑干段：中脑、脑桥、延髓。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:393",
+    "effectiveContentHash": "8b74e6f8882bae4a691c8c65401cea4df1ea317d89af646a89eb83a3468a5cf2",
+    "level": 2,
+    "reason": "辨析哪些动脉段围成环，区别邻近但非组成的动脉。",
+    "confidence": "high",
+    "basis": "第六版脑的血管：大脑动脉环及颈内、大脑前后动脉近段和交通支。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:387",
+    "effectiveContentHash": "b95b665acaed5b8fb6890e599c5ca99cbfe7af656de6e9047dc9f54fdfff2d30",
+    "level": 1,
+    "reason": "复述小脑标准位置与三对小脑脚，都是指定的直接事实。",
+    "confidence": "high",
+    "basis": "第六版小脑位置及连接：颅后窝、脑桥延髓背侧，与脑干经三对小脑脚连接。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:428",
+    "effectiveContentHash": "bc8092e83a4e5ea9fd4d350b609d901a416aacaedc43fb66615756eee052ac1a",
+    "level": 2,
+    "reason": "区分锥体交叉和前束节段交叉，识别“侧束再次完全交叉”的错误。",
+    "confidence": "high",
+    "basis": "第六版皮质脊髓束：延髓下端交叉成侧束，少数未交叉纤维成前束。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:415",
+    "effectiveContentHash": "3e8abeb12ac341a556e54bc97fb34b34adaaab2b379a3334a7bf87bff18c947e",
+    "level": 1,
+    "reason": "回忆锥体交叉的部位、纤维及交叉后束名作为定义。",
+    "confidence": "high",
+    "basis": "第六版延髓外形及皮质脊髓束：锥体交叉及侧束。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:413",
+    "effectiveContentHash": "6e99faa01997cf0a6e428bc4b7658d480b1f8b76ac31f360d337d48977bb6261",
+    "level": 1,
+    "reason": "两功能分别直接对应薄束和脊髓丘脑侧束，文字键 A/D。",
+    "confidence": "high",
+    "basis": "第六版脊髓白质：薄束传下半身本体和精细触觉，脊髓丘脑侧束主要传痛温觉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:421",
+    "effectiveContentHash": "e207f55bca5dfaffafd8e3236d6c1c4c72cbe598838a9856ca7f816bb614dbcc",
+    "level": 2,
+    "reason": "比较上、下面肌核群受皮质核束支配的侧别，复述经典两类病变的面部表现。正常机制和典型区别均为教材直接讲授，无新增病例。",
+    "confidence": "medium",
+    "basis": "第六版皮质核束：面神经核上下部的双侧/主要对侧支配及核上、核下瘫表现。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:642",
+    "effectiveContentHash": "e89a3e9383465bc9594a043aef027a8dfc6490b8214643d544618c7bc5b7f4be",
+    "level": 1,
+    "reason": "直接填联系两半球的主要连合束。",
+    "confidence": "high",
+    "basis": "第六版连合纤维：胼胝体。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:389",
+    "effectiveContentHash": "0ae462dcc38ab6f0d8239e8a0b2b776746bd088c5000c12eb67e0599d82742d7",
+    "level": 1,
+    "reason": "直接再认脑脊液主要产生结构，不需应用于回流障碍。",
+    "confidence": "high",
+    "basis": "第六版脑脊液：脑室脉络丛为主要生成结构。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:427",
+    "effectiveContentHash": "8466291af33fd4bb653d5223f0314ae8888400b23614c6fd99a2306a77f2313b",
+    "level": 2,
+    "reason": "按同一已学感觉通路辨析三级神经元与交叉层次；没有附加定位场景。",
+    "confidence": "high",
+    "basis": "第六版感觉传导通路：脊神经节、延髓薄楔核及丘脑腹后外侧核，延髓交叉。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:396",
+    "effectiveContentHash": "c48c6364ab8e3aa8936b403840a12aae9f55cf63aec9fb58d1aed78dcaf5b183",
+    "level": 1,
+    "reason": "依照章内固定清单复述各区脊神经对数。",
+    "confidence": "high",
+    "basis": "第六版脊神经概述：颈8、胸12、腰5、骶5、尾1。"
+  },
+  {
+    "id": "5D4BC0A9-3107-56D5-B3CE-AD1E2D0DDC2F:429",
+    "effectiveContentHash": "d233d89b2a50a8c9c7daade6fc4c59c78c898231c9e9e1f0d3ef11ef340d0bb8",
+    "level": 2,
+    "reason": "在意识性与非意识性两类本体感觉的传导终点之间辨析。",
+    "confidence": "high",
+    "basis": "第六版感觉通路：脊髓小脑后束进小脑，非意识性；意识性基于后索内侧丘系。"
+  }
+]

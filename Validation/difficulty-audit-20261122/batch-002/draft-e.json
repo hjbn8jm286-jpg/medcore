@@ -1,0 +1,162 @@
+[
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:7",
+    "effectiveContentHash": "15ccca5e1115e41497336a7dfffccbb1cd76041c75346e5fef66712ea426c40b",
+    "level": 1,
+    "reason": "直接回忆手足阳明这对经脉的交接位置是鼻翼旁。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98/100页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:250",
+    "effectiveContentHash": "75a53649c8e4d3f636c61292f712745302c88779b2b5e177c34c0b11637ecabb",
+    "level": 1,
+    "reason": "直接回忆定义的八条经脉全名；条目多但无需推导。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文109页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:269",
+    "effectiveContentHash": "af3116a8a80ef67db518cd924c69dd53a71b94bc490a6ca23f14a58319a2664d",
+    "level": 1,
+    "reason": "直接回忆两对互为表里的经脉，两个独立空均为固定搭配。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文97–98页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:234",
+    "effectiveContentHash": "8d0405efec1c664c33b9e4e4d1925db5ef6dfbf7960e96fb297ae12f9d8f662f",
+    "level": 2,
+    "reason": "按同一经脉的主段和肺支辨析联系范围：夹胃、属肝、络胆、注肺，排除心。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文107–108页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:252",
+    "effectiveContentHash": "82bc7dc5e775d4c3910770d0e9296d9838fd7d528088dc21d768a5a828ed811b",
+    "level": 2,
+    "reason": "以手足、阴阳和所属脏腑三维解释命名，各自须对应正确判定条件，不要求背经名。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文97–98页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:543",
+    "effectiveContentHash": "675eec7bca4b8b2719d029e5e43b90acc72abc38c18130d766e4687cb79aa185",
+    "level": 1,
+    "reason": "直接回忆经脉与下齿的对应；参考答案A对应手阳明。 原生答案字段无选项键，需单独验证配伍界面是否按答案文本判分。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文101页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:203",
+    "effectiveContentHash": "8371135266218836927b259d8eff1661685912e162c6026958e7c080597a8327",
+    "level": 2,
+    "reason": "区分十二正经本身的脏腑属络与分支加强或其他循行联系。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文96–98、115–118页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:251",
+    "effectiveContentHash": "54462b9db3a14ee48b62206f84dc84de6057eef813d4c1d1ecec1d4eec62ed63",
+    "level": 1,
+    "reason": "直接回忆十五别络的固定组成与数量。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文96/117页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:509",
+    "effectiveContentHash": "b63b8352bf7c73f9ddfad7d6d5dbbb3cca3bd9a1f7860127f2e0515035560cb6",
+    "level": 1,
+    "reason": "两个固定别称分别对应督脉及冲脉，直接回忆。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文109–110页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:235",
+    "effectiveContentHash": "c04e7b67558f6b3112a71d5d5962b44a12581b64a8391936968e84fbaa82d6b7",
+    "level": 2,
+    "reason": "辨析抵达具体内眦与仅联系目系；同一位置对照各经循行。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文104、107、109、113页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:277",
+    "effectiveContentHash": "9f4a55a2324cbfaf22ea311565c5770dd08fef61118c0be52adaf1a21f07d9b9",
+    "level": 2,
+    "reason": "按表里、手足同名阳经、足手阴经三类分别对照交接区域；胸部须理解为胸中。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:544",
+    "effectiveContentHash": "7fa611a993c5ded051a705218183d0aca58ddaf9ffdcf8fa332bb325831aa1cc",
+    "level": 1,
+    "reason": "直接回忆经脉与寸口的对应；参考答案C对应手太阴。 原生答案字段无选项键，需单独验证配伍界面是否按答案文本判分。",
+    "confidence": "medium",
+    "basis": "ISBN 9787524703235 本版电子正文100页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:204",
+    "effectiveContentHash": "37c2afd6ec1f066500a95f5a66d24110c6634d85981ff3988e1ade59636eddfb",
+    "level": 2,
+    "reason": "在上肢内侧的熟悉分布关系中，辨认后缘对应手少阴心经，而非按病例推导。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98–99、103页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:553",
+    "effectiveContentHash": "23a6021302306497e3cbb844409f9ec94ef64aaabda4601686c407b235900cdd",
+    "level": 1,
+    "reason": "按教材标题回忆冲脉的两项主要功能，不需推导。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文110页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:236",
+    "effectiveContentHash": "e7d77a8ede9be3d165ae20c4dfcc4f6315b707387e5e2def45275f04a1326a36",
+    "level": 2,
+    "reason": "对照同达肺的路线：经过、入、注、络；教材明示四经均属同入一脏的例子。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101、103、105、108、118页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:205",
+    "effectiveContentHash": "f22bf3f064ba35c3cac74e43e2874024caebde32c009025e326a7593cdcc258c",
+    "level": 1,
+    "reason": "直接回忆足手阴经交于胸中；不必给出各对具体交接点。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文98页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:237",
+    "effectiveContentHash": "7c845a522411126c1fa7a2eda5bd262be1d9c58c2e6ba9a61d621c068edb26fe",
+    "level": 2,
+    "reason": "按足厥阴线路辨认胁肋、阴器、小腹，排除足中趾及下肢内侧后缘。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文107页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:206",
+    "effectiveContentHash": "e35a8965d8eae45fbb0fd7624bcfbdfa187ec31534ec2e3f6a760e3ae14329cf",
+    "level": 1,
+    "reason": "回忆手太阳小肠经头面循行部位为面颊；其余多为别经或足太阳路线。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文99、103页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:238",
+    "effectiveContentHash": "9196ded933bfe1067120c2159674f2013bb65d6653874867ed2a6de6f960249d",
+    "level": 2,
+    "reason": "对照上下齿的两条直接入齿路线，并区分藏象相关与循行直接进入。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文101页"
+  },
+  {
+    "id": "E1CB0039-0000-4000-8000-000000000001:207",
+    "effectiveContentHash": "52e25e3bf79b9ec27621a4af9af6aa18c34bad10c2131e9d60edca9c66ecec89",
+    "level": 2,
+    "reason": "区分躯干面与阴阳经类别，从胸腹面所走的经中确定足阳明。",
+    "confidence": "high",
+    "basis": "ISBN 9787524703235 本版电子正文99页"
+  }
+]

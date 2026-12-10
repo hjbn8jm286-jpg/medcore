@@ -1,0 +1,10 @@
+[0/1] Planning build
+Building for debugging...
+[0/4] Write sources
+[1/4] Write swift-version--1AB21518FC5DEDBE.txt
+[3/6] Compiling MedCore TCMTextbookLinks.swift
+[4/6] Emitting module MedCore
+[4/7] Write Objects.LinkFileList
+[5/7] Linking MedCore
+[6/7] Applying MedCore
+Build of product 'MedCore' complete! (4.30s)
