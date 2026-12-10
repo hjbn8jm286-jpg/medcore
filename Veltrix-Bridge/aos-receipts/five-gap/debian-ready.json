@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-27T16:06:51Z",
+  "iso_path": "/Users/dangzihao/Veltrix-Workspace/aos/vm-images/debian-13.8.0-amd64-netinst.iso",
+  "iso_bytes": 794820608,
+  "sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+  "sha256_expected": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+  "sha256_ok": true,
+  "utm_package": "/Users/dangzihao/Library/Containers/com.utmapp.UTM/Data/Documents/Debian-x64.utm",
+  "utm_iso_present": true,
+  "utm_iso_sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+  "utm_iso_matches": true,
+  "disk_img_bytes": 17179869184,
+  "arch": "x86_64",
+  "memory_mb": 2048,
+  "started": false,
+  "swap_percent": 88.9,
+  "reason_not_started": "swap 88.9% >= 75; gate forbids VM start per user instruction",
+  "d004_status": "ISO complete + UTM package ready; install deferred until swap relief"
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<stdin>", line 22, in <module>
+  File "/Users/dangzihao/Documents/ChatGPT/MedCore/Veltrix-Bridge/./ai_hub.py", line 725, in run_adapter_task
+    _run_single(task, runner, approve, confirm_effects, mac_action)
+  File "/Users/dangzihao/Documents/ChatGPT/MedCore/Veltrix-Bridge/./ai_hub.py", line 686, in _run_single
+    return _finish(task, started)
+  File "/Users/dangzihao/Documents/ChatGPT/MedCore/Veltrix-Bridge/./ai_hub.py", line 486, in _finish
+    save_adapter_task(task)
+  File "/Users/dangzihao/Documents/ChatGPT/MedCore/Veltrix-Bridge/./ai_hub.py", line 467, in save_adapter_task
+    path = task_path(task['id'])
+  File "/Users/dangzihao/Documents/ChatGPT/MedCore/Veltrix-Bridge/./ai_hub.py", line 459, in task_path
+    raise ValueError('任务编号无效')
+ValueError: 任务编号无效

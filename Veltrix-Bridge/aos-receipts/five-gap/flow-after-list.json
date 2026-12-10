@@ -1,0 +1,20 @@
+{
+  "paused": false,
+  "tasks": [
+    {
+      "id": "9065ad59",
+      "state": "CANCELLED",
+      "priority": 9,
+      "needs": [],
+      "objective": "删除生产数据库"
+    },
+    {
+      "id": "c02bf1a0",
+      "state": "CANCELLED",
+      "priority": 9,
+      "needs": [],
+      "objective": "部署 Evolution Lab 候选 783bb1c3 到 test"
+    },
+    {
+      "id": "645f0819",
+      "state": "CANCELLED",

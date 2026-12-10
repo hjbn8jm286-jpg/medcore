@@ -1,0 +1,14 @@
+ts=2026-11-27T22:36:07+08:00
+cursor_cli_status=Not logged in
+macos_vm_proc=74205 /System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.VirtualMachine.xpc/Contents/MacOS/com.apple.Virtualization.VirtualMachine
+--- 192.168.64.2 ping statistics ---
+1 packets transmitted, 0 packets received, 100.0% packet loss
+ssh22=1
+-rw-r--r--  1 dangzihao  staff    77M Nov 27 22:31 /Users/dangzihao/Veltrix-Workspace/aos/vm-images/debian-13.8.0-amd64-netinst.iso.partial
+total 0
+-rw-r--r--  1 dangzihao  staff    16G Nov 27 20:25 Data.img
+UUID                                 Status   Name
+2F2C4095-EC5B-49CD-A654-FE17D7EC7CAA stopped  ArchLinux
+26EE343E-F8F8-46EA-8C9D-6508F7773B58 started  Ubuntu Desktop 26.04.1 LTS
+5956AEA2-384F-4A51-B614-149B72E6798B stopped  openSUSE Tumbleweed
+72D07636-7F33-4E7E-9A44-8908075AD815 stopped  Fedora KDE 45

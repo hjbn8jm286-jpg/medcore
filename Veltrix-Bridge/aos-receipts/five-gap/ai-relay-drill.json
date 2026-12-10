@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "final_status": "completed",
+  "final_provider": "deepseek",
+  "requested": "codex",
+  "fallback": {
+    "from": "codex",
+    "reason": "codex:quota_exhausted（Codex 额度明确耗尽（usage limit），按接管链转交）"
+  },
+  "error_kind": null,
+  "error": "",
+  "output": "OK deepseek relay took over\n",
+  "calls": 2,
+  "call_heads": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex exec --sandbox read-only --skip-git-repo-check --epheme",
+    "/Users/dangzihao/Applications/DeepSeek Harness.app/Contents/MacOS/DeepSeek Harness /Users/dangzihao/Applications/DeepSee"
+  ]
+}

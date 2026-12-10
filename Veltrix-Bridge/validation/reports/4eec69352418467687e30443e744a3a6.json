@@ -1,0 +1,11 @@
+{
+  "action": "status",
+  "codes": {
+    "fedora": 255,
+    "ubuntu": 255,
+    "opensuse": 255,
+    "arch": 255,
+    "windows": 2,
+    "macos-vm": 2
+  }
+}

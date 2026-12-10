@@ -1,0 +1,6 @@
+ID        PRI  STATE      KIND      任务                                       年龄  尝试
+22e04d97  p9  completed command  echo resident-ok; date +%T         185182s  try1
+2123541b  p5  completed command  echo VELTRIXOS-ALIVE; uname -s     185204s  try1
+ef5d820e  p5  completed command  echo second-job                    185203s  try1
+131f4fef  p5  completed command  echo service-v2-ok                 185137s  try1
+d2d3c668  p3  completed command  echo AOS-DR-PERSIST-$(date +%s)        2s  try1

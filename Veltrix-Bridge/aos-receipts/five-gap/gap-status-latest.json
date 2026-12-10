@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-27T16:06:51Z",
+  "cursor": "PASS",
+  "macos_vm": "PASS_VIA_VELTRIX_HUB",
+  "reboot_persist": "PASS",
+  "reboot_persist_evidence": "vosd-hostpersist-verdict-latest.json (hard kill+launchd relaunch+spool job completed); soft DR prior; full Mac reboot NOT_RUN",
+  "ai_relay": "PASS",
+  "debian": "ISO_COMPLETE_UTM_READY_NOT_STARTED",
+  "iso_sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+  "iso_bytes": 794820608,
+  "swap_percent": 88.9,
+  "allow_vm_start": false
+}

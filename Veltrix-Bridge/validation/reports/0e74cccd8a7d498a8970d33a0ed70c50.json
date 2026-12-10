@@ -1,0 +1,14 @@
+{
+  "action": "status",
+  "codes": {
+    "fedora": 255,
+    "ubuntu": 255
+  },
+  "host": {
+    "memory_free_percent": 54,
+    "worker_limit": 2
+  },
+  "started": "2026-11-21T13:14:38.949399+00:00",
+  "finished": "2026-11-21T13:14:38.961705+00:00",
+  "logs": "/Users/dangzihao/Documents/ChatGPT/MedCore/Veltrix-Bridge/validation/logs/0e74cccd8a7d498a8970d33a0ed70c50"
+}

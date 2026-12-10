@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-27T16:06:19Z",
+  "drill": "vosd_hard_persist_reverify_post_cursor_crash",
+  "marker": "VOSD_HOSTPERSIST_20261128-000616",
+  "job_id": "64054811558b49719e4ad2a0f27cab3a",
+  "before_pid": 6629,
+  "after_pid": 7026,
+  "final_pid": 7026,
+  "pid_changed": true,
+  "relaunch_ok": true,
+  "job_line": "64054811  p8  completed command  echo VOSD_HOSTPERSIST_20261128-000     2s  try1",
+  "job_completed": true,
+  "marker_in_logs": false,
+  "launchd": {
+    "KeepAlive": true,
+    "RunAtLoad": true,
+    "runs_note": "see launchd receipt"
+  },
+  "cursor_crash_survival": "prior vosd pid 73834 uptime ~13800s at reopen after Cursor HTTP 503 — vosd survived IDE crash",
+  "full_mac_reboot": "NOT_RUN_needs_user_auth",
+  "verdict": "PASS"
+}

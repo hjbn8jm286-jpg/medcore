@@ -1,0 +1,4 @@
+data/corpus/*.jsonl
+kg/graph.json
+__pycache__/
+*.pyc

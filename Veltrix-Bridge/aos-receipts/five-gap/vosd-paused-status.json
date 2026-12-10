@@ -1,0 +1,31 @@
+{
+ "home": "/Users/dangzihao/Veltrix-Workspace",
+ "kernel_alive": true,
+ "stats": {
+  "total": 4,
+  "by_state": {
+   "completed": 4
+  },
+  "paused": true,
+  "uptime_s": 0.0
+ },
+ "paused": true,
+ "heartbeat": {
+  "pid": 1120,
+  "host": "dangzihaodeMacBook-Air",
+  "at": 1795781679.064471,
+  "at_iso": "2026-11-27T20:14:39",
+  "version": "0.1.0",
+  "executed": 0,
+  "port": 8802,
+  "stats": {
+   "total": 4,
+   "by_state": {
+    "completed": 4
+   },
+   "paused": false,
+   "uptime_s": 91291.1
+  },
+  "health": {}
+ }
+}

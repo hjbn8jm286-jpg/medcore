@@ -1,0 +1,1 @@
+LIVE_URL=https://cursor.com/loginDeepControl?challenge=9z-IzRz9y-xw4BlMswHoKV0ywBngwoI_BrDLL5v5XeI&uuid=737027cc-ffc4-40bf-9b03-bfa94dc3aef9&mode=login&redirectTarget=cli&supportsSelectedTeamLogin=true
