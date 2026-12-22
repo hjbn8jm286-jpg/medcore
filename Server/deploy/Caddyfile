@@ -72,3 +72,7 @@ getmedcore.com {
         respond 404
     }
 }
+
+www.getmedcore.com {
+    redir https://getmedcore.com{uri} 308
+}

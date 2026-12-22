@@ -8,3 +8,7 @@ getmedcore.com {
 	}
 	reverse_proxy portal:8000
 }
+
+www.getmedcore.com {
+	redir https://getmedcore.com{uri} 308
+}

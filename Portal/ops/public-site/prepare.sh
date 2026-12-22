@@ -39,8 +39,12 @@ cp "$site/downloads.caddy" root/downloads.caddy
 cp payload/routes.caddy root/portal-routes.caddy
 python3 - <<'PY'
 from pathlib import Path
+import re
 s=Path('original.Caddyfile').read_text()
-start=s.index('getmedcore.com {\n')
+# Match the apex host at line start so www.getmedcore.com is not treated as the website block.
+apex=re.search(r'(?m)^getmedcore\.com \{\n', s)
+assert apex, 'missing getmedcore.com site block'
+start=apex.start()
 prefix,website=s[:start],s[start:]
 old="""    @homepage {
         method GET HEAD
@@ -57,7 +61,11 @@ if old in website:
 else: assert website.count(inc)==1
 Path('candidate.Caddyfile').write_text(prefix+website)
 # Exercise exactly this site's actual handlers, access list and assets in an isolated Caddy.
-preview=website.replace('getmedcore.com {\n','https://getmedcore.com:8443 {\n    tls /preview/cert.pem /preview/key.pem\n',1)
+preview=re.sub(r'(?m)^getmedcore\.com \{\n','https://getmedcore.com:8443 {\n    tls /preview/cert.pem /preview/key.pem\n',website,count=1)
+assert preview!=website
+# Isolated preview only binds the apex host; drop the www redirect so Caddy does not request a public certificate.
+preview=re.sub(r'(?m)^www\.getmedcore\.com \{\n(?:[ \t].*\n)*\}\n?','',preview)
+assert 'www.getmedcore.com' not in preview
 Path('preview.Caddyfile').write_text('{\n    admin off\n    auto_https disable_redirects\n}\n'+preview)
 PY
 openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=getmedcore.com -addext 'subjectAltName=DNS:getmedcore.com' -keyout key.pem -out cert.pem >/dev/null 2>&1
