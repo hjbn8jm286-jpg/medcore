@@ -48,6 +48,36 @@ CREATE TABLE IF NOT EXISTS labels(owner TEXT NOT NULL,id TEXT NOT NULL,label TEX
 """
 
 
+def checked_size(directory, name, row):
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.\-]+", name):
+        raise ValueError("Invalid archive name")
+    file = directory / name
+    if not file.is_file() or file.is_symlink():
+        raise ValueError("Missing verified archive: " + name)
+    size = file.stat().st_size
+    if "bytes" in row and size != row["bytes"]:
+        raise ValueError("Archive size mismatch: " + name)
+    with file.open("rb") as stream:
+        if hashlib.file_digest(stream, "sha256").hexdigest() != row["sha256"]:
+            raise ValueError("Archive checksum mismatch: " + name)
+    return size
+
+
+def read_platforms(path, directory):
+    platforms = json.loads(path.read_text())
+    names = set()
+    for key, platform in platforms.items():
+        if key not in ("windows", "linux") or not platform["packages"]:
+            raise ValueError("Unsupported platform release")
+        for package in platform["packages"]:
+            name = package["name"]
+            if name in names or package["arch"] not in ("x64", "arm64"):
+                raise ValueError("Invalid platform package")
+            names.add(name)
+            checked_size(directory, name, package)
+    return platforms
+
+
 def read_catalog(path, directory):
     rows = json.loads(path.read_text())
     catalog = {}
@@ -67,17 +97,26 @@ def read_catalog(path, directory):
         if type(r.get("public", True)) is not bool:
             raise ValueError("Invalid release visibility")
         date.fromisoformat(r["published"])
-        name = f"MedCore-{v}-{b}-{arch}.{fmt}"
-        file = directory / name
-        if not file.is_file() or file.is_symlink():
-            raise ValueError("Missing verified archive: " + name)
-        with file.open("rb") as stream:
-            if hashlib.file_digest(stream, "sha256").hexdigest() != r["sha256"]:
-                raise ValueError("Archive checksum mismatch: " + name)
+        storage_name = f"MedCore-{v}-{b}-{arch}.{fmt}"
+        name = storage_name
+        if "url" in r:
+            official = f"MedCore-{v}-{b}.{fmt}"
+            allowed = {
+                f"{prefix}/{n}": n
+                for prefix in ("https://getmedcore.com/downloads", "https://dl.getmedcore.com")
+                for n in (official, storage_name)
+            }
+            if r["url"] not in allowed:
+                raise ValueError("Unexpected public download URL")
+            name = allowed[r["url"]]
+        # Older staging checkouts stored ZIPs with an architecture suffix.
+        file_name = name if (directory / name).exists() else storage_name
         catalog[b] = dict(
             r,
             name=name,
-            size=file.stat().st_size,
+            alias=storage_name,
+            file_name=file_name,
+            size=checked_size(directory, file_name, r),
             zh=r["notes"],
             en=r["notes_en"],
             visible=bool(r.get("public", True)),
@@ -133,10 +172,15 @@ def create_app():
     directory = Path(
         os.environ.get("PORTAL_DOWNLOADS", DEPLOY / "public-mac/downloads")
     ).resolve()
-    catalog = read_catalog(
-        Path(os.environ.get("PORTAL_RELEASES", DEPLOY / "website/releases.json")),
-        directory,
-    )
+    manifest = Path(os.environ.get("PORTAL_RELEASES", HERE / "ops/stage-releases.json"))
+    catalog = read_catalog(manifest, directory)
+    platform_path = manifest.with_name("platform-releases.json")
+    platforms = read_platforms(platform_path, directory) if platform_path.exists() else {}
+    platform_files = {p["name"]: p for platform in platforms.values() for p in platform["packages"]}
+    for release in catalog.values():
+        if {release["name"], release["alias"]} & platform_files.keys():
+            raise ValueError("A platform package conflicts with a Mac release")
+
     admins = set(os.environ.get("PORTAL_ADMIN_IDS", "").split(",")) - {""}
     with sqlite3.connect(path) as con:
         con.executescript(SCHEMA)
@@ -286,23 +330,37 @@ def create_app():
     @app.after_request
     def protect(r):
         r.headers["X-Content-Type-Options"] = "nosniff"
+        r.headers["X-Frame-Options"] = "DENY"
+        r.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
         r.headers["Referrer-Policy"] = (
             "no-referrer" if request.path == "/auth/apple/finish" else "same-origin"
         )
         r.headers["Content-Security-Policy"] = (
             "default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'self' https://appleid.apple.com; base-uri 'none'; object-src 'none'"
         )
+        if request.path.startswith("/auth/") or request.path.endswith(("/admin", "/account")):
+            r.headers["X-Robots-Tag"] = "noindex, nofollow"
         if not request.path.startswith(("/assets/", "/downloads/")):
             r.headers["Cache-Control"] = "private, no-store"
         if u.scheme == "https":
-            r.headers["Strict-Transport-Security"] = "max-age=31536000"
+            r.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
         return r
+
+    download_origin = os.getenv("PORTAL_DOWNLOAD_ORIGIN", "").rstrip("/")
+    if download_origin:
+        du = urlsplit(download_origin)
+        if du.scheme != "https" or du.netloc not in {"getmedcore.com", "dl.getmedcore.com"}:
+            raise ValueError("Unsupported PORTAL_DOWNLOAD_ORIGIN")
+
+    def download_url(name):
+        return f"{download_origin}/{name}" if download_origin else f"/downloads/{name}"
 
     local_review = os.getenv("PORTAL_LOCAL_REVIEW") == "1"
     app.jinja_env.globals.update(
         local_review=local_review,
         t=tr,
         url=url,
+        download_url=download_url,
         csrf=csrf,
         stamp=stamp,
         P=PAGES,
@@ -340,10 +398,22 @@ def create_app():
         from flask import Response
 
         return Response(
-            "User-agent: *\nDisallow: /zh/admin\nDisallow: /en/admin\nDisallow: /auth/\nSitemap: "
+            "User-agent: *\nAllow: /\nSitemap: "
             + origin
             + "/sitemap.xml\n",
             mimetype="text/plain",
+        )
+
+    @app.get("/.well-known/security.txt")
+    def security_txt():
+        from flask import Response
+
+        return Response(
+            "Contact: mailto:jueshiqinyin@qq.com\n"
+            "Expires: 2027-12-31T23:59:59.000Z\n"
+            "Preferred-Languages: zh, en\n"
+            f"Canonical: {origin}/.well-known/security.txt\n",
+            mimetype="text/plain; charset=utf-8",
         )
 
     @app.get("/sitemap.xml")
@@ -366,12 +436,15 @@ def create_app():
 
     @app.get("/downloads/<name>")
     def download(name):
-        row = next((r for r in release_list() if r["name"] == name), None)
+        row = next((r for r in release_list() if name in (r["name"], r["alias"])), None)
+        if row is None:
+            row = platform_files.get(name)
         if row is None:
             abort(404)
         return send_from_directory(
             directory,
-            name,
+            row.get("file_name", name),
+            download_name=name,
             as_attachment=True,
             conditional=True,
             etag=row["sha256"],
@@ -386,6 +459,7 @@ def create_app():
         kw = {}
         if page in ("home", "download", "changelog"):
             kw["releases"] = release_list()
+            kw["platforms"] = platforms
         if page == "account" and session.get("token"):
             try:
                 kw["who"] = profile()
