@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import Translation
 import MedCoreCore
@@ -237,3 +238,4 @@ import MedCoreCore
         print("Question cache \(language): \(counts.joined(separator:", "))")
     }
 }
+#endif

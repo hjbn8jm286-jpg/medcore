@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -31,3 +32,4 @@ func checkAChapterBankEvidence(questionsData: Data, textbookRoot: URL) throws {
     try require(count==24,"完整24处段落")
     print("A chapter-bank native evidence: 12 exact questions / 24 exact paragraphs / 2 legacy question identities / 10 new; changed key, edition, chapter, or package fail closed; no Store")
 }
+#endif

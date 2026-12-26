@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -36,3 +37,4 @@ func checkKnowledgeExcerptQuiz() throws {
     }
     print("Knowledge excerpt quiz: bounded JSON, source/evidence/answer spans, flexible stem, duplicate and invalid shape guards, empty result and both model payloads passed; mock only")
 }
+#endif

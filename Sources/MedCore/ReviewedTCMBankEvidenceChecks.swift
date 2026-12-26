@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -39,3 +40,4 @@ func checkReviewedTCMBankEvidence(questions: Data, textbookRoot: URL) throws {
     try require(paragraphs==429,"完整 429 处原文段落")
     print("Reviewed TCM bank evidence: \(parsed.count) exact questions / \(paragraphs) original paragraphs; absent IDs and altered key/chapter/edition/digest fail closed; installed local data read only")
 }
+#endif

@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 
 /// Isolated strings, ledger directory and injected translator only. No real scan or model.
@@ -36,3 +37,4 @@ import Foundation
  try require(!String(decoding:bytes,as:UTF8.self).contains("synthetic edited"))
  print("PASS synthetic: pause/resume, distinct aliases, restart/cache hit, cache purge recovery, edited source, unavailable no-spin, stale completion rejected, no source text in ledger")
 }
+#endif

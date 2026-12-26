@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -40,3 +41,4 @@ func checkAExamEvidence(paperData: Data, textbookRoot: URL) throws {
     try require(count == 19, "完整19处原文段落")
     print("A evidence: native FixedExam12 / registry19 exact paragraphs / book manifest+text+28 figures / stale key, wrong or missing ISBN, source-only identity and held Q54 fail closed; no Store")
 }
+#endif

@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -50,3 +51,4 @@ func checkMultiAnchorRegression() throws {
     } else { throw OriginalTextError.invalid("Independent multi-anchor regression requires registered evidence fixture") }
     print("Independent multi-anchor: order/all segments/either stale/missing/cross-ID/cross-fingerprint/candidate/duplicate/registry rejection passed; synthetic only")
 }
+#endif

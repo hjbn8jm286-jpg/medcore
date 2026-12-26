@@ -17,8 +17,8 @@ final class GoogleLoopbackReceiver: @unchecked Sendable {
     func start() async throws -> URL {
         try await withTaskCancellationHandler {
             try await withCheckedThrowingContinuation { continuation in
-                queue.async {
-                    guard !self.stopped else { continuation.resume(throwing: CancellationError()); return }
+                queue.async { [weak self] in
+                    guard let self, !self.stopped else { continuation.resume(throwing: CancellationError()); return }
                     self.ready = continuation
                     do {
                         let parameters = NWParameters.tcp

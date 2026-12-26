@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import AppKit
 
@@ -42,3 +43,4 @@ func checkLocalIllustratedTextbook() throws {
     try rejects { _ = try run(valid) }
     print("Local illustrated textbook: 8 isolated checks passed")
 }
+#endif

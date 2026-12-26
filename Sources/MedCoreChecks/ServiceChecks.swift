@@ -34,5 +34,31 @@ func serviceChecks() async throws {
     rejected = false
     do { _ = try await NetworkClient().data(for: URLRequest(url: URL(string: "http://example.com")!)) } catch NetworkError.insecureURL { rejected = true }
     try verify(rejected)
-    print("PASS: authenticated encryption, tamper/context rejection, atomic files, traversal/symlink/size limits, HTTPS enforcement")
+    // Verify chunked URLSessionDataDelegate path and maximumBytes enforcement.
+    let cfg = URLSessionConfiguration.ephemeral
+    cfg.protocolClasses = [ChunkedStubProtocol.self]
+    let stubClient = NetworkClient(session: URLSession(configuration: cfg))
+    let stubURL = URL(string: "https://stub.medcore.invalid/payload")!
+    let fetched = try await stubClient.data(for: URLRequest(url: stubURL), maximumBytes: 128_000)
+    try verify(fetched == ChunkedStubProtocol.payload)
+    rejected = false
+    do { _ = try await stubClient.data(for: URLRequest(url: stubURL), maximumBytes: 1024) } catch NetworkError.responseTooLarge { rejected = true }
+    try verify(rejected)
+    print("PASS: authenticated encryption, tamper/context rejection, atomic files, traversal/symlink/size limits, HTTPS enforcement, chunked NetworkClient")
+}
+
+private final class ChunkedStubProtocol: URLProtocol, @unchecked Sendable {
+    static let payload = Data((0..<65_536).map { UInt8($0 & 0xFF) })
+    override class func canInit(with request: URLRequest) -> Bool { request.url?.host == "stub.medcore.invalid" }
+    override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
+    override func startLoading() {
+        let response = HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: "HTTP/1.1", headerFields: nil)!
+        client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
+        let data = Self.payload
+        for offset in stride(from: 0, to: data.count, by: 4096) {
+            client?.urlProtocol(self, didLoad: data[offset..<min(offset + 4096, data.count)])
+        }
+        client?.urlProtocolDidFinishLoading(self)
+    }
+    override func stopLoading() {}
 }

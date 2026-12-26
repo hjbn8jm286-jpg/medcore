@@ -1,3 +1,4 @@
+#if DEBUG
 import AppKit
 import SwiftUI
 import MedCoreCore
@@ -68,3 +69,4 @@ import MedCoreCore
     try require(!window.isVisible, "never shown or focused")
     print("Explanation native checks: actual multi-choice before/after, Hant/original, immutable keys/order; actual Q5 English/original component cache-only. Full exam UI not asserted; no submission or credential access.")
 }
+#endif

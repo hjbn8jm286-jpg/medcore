@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -43,3 +44,4 @@ func checkReviewedAnatomyIntakeEvidence(questions: Data, book: Data) throws {
     }
     print("Reviewed anatomy intake evidence: \(approved.count) exact questions / \(total) original paragraphs; four held; native all-paragraph validation; no Store")
 }
+#endif

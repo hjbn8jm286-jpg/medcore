@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import AppKit
 
@@ -48,3 +49,4 @@ func checkLocalAnatomyFigures() throws {
     try TextbookEvidenceSet(links:[link]).validate(document:document)
     print("Anatomy optional overlay: missing/approved/page grouping/edition/changed text/unapproved/duplicate/missing page/traversal/changed PNG/symlink and unchanged citation checks passed; temp only")
 }
+#endif

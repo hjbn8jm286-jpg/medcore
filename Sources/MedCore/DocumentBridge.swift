@@ -114,7 +114,7 @@ import MedCoreCore
 
 extension DocumentBridge {
     static func check() async throws {
-        let reminder = await StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
+        let reminder = StudyNotifications.dailyRequest(minutes: 20 * 60 + 15)
         guard reminder.identifier == "medcore.review.daily",
               reminder.content.userInfo["destination"] as? String == "mistakes",
               let trigger = reminder.trigger as? UNCalendarNotificationTrigger, trigger.repeats,

@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -47,3 +48,4 @@ func checkPrivateEditionMetadata() async throws {
     try require((try? invalid.validate()) == nil, "untrimmed metadata rejected without guessing")
     print("Private edition metadata: actual temporary import/browse/resolve/reopen/practice/export/legacy/dedup/conflict checks passed")
 }
+#endif

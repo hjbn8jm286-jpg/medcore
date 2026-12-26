@@ -136,9 +136,9 @@ struct NativeMenuLocalization: View {
         let item = NSMenuItem(title: group, action: nil, keyEquivalent: "")
         let sub = NSMenu(title: group)
         if group == "编辑" {
-            sub.addItem(NSMenuItem(title: "Cut", action: Selector(("cut:")), keyEquivalent: "x"))
-            sub.addItem(NSMenuItem(title: "Copy", action: Selector(("copy:")), keyEquivalent: "c"))
-            sub.addItem(NSMenuItem(title: "Paste", action: Selector(("paste:")), keyEquivalent: "v"))
+            sub.addItem(NSMenuItem(title: "Cut", action: #selector(NSText.cut(_:)), keyEquivalent: "x"))
+            sub.addItem(NSMenuItem(title: "Copy", action: #selector(NSText.copy(_:)), keyEquivalent: "c"))
+            sub.addItem(NSMenuItem(title: "Paste", action: #selector(NSText.paste(_:)), keyEquivalent: "v"))
         }
         item.submenu = sub
         root.addItem(item)

@@ -32,17 +32,25 @@ struct MobileRoot: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     /// DEBUG 构建下用 -uiPreview 启动参数打开本地预览（不联网、不登录）。
     private var isPreviewMode: Bool {
+        #if DEBUG
         ProcessInfo.processInfo.arguments.contains("-uiPreview")
+        #else
+        false
+        #endif
     }
 
-    /// 验收用：-loginToken=<t> -loginUser=<uid> 直接写入会话并登录。
+    /// 验收用：-loginToken=<t> -loginUser=<uid> 直接写入会话并登录（仅 DEBUG 可用）。
     private var bootstrapCredentials: (token: String, user: String)? {
+        #if DEBUG
         var t = "", u = ""
         for a in ProcessInfo.processInfo.arguments {
             if a.hasPrefix("-loginToken=") { t = String(a.dropFirst("-loginToken=".count)) }
             if a.hasPrefix("-loginUser=") { u = String(a.dropFirst("-loginUser=".count)) }
         }
         return (t.isEmpty || u.isEmpty) ? nil : (t, u)
+        #else
+        return nil
+        #endif
     }
     @State private var selectedBook: String?
     @State private var importing = false
@@ -206,11 +214,19 @@ struct MobileRoot: View {
             let local = try await Store().library(forAccount:scope)
             // The profile directory is new or already scoped; never adopt a legacy shared library.
             guard try await local.privateSyncOwnership(scope:scope,claim:true) else { throw SyncFailure.invalidAccount }
+            // 首次使用时装内置题库包（iOS 端此前从未调用，导致课程库只有示例数据）
+            try? await local.installBundledAnatomyPractice()
             let titles = try await local.textbooks()
             try Task.checkCancellation()
             store = local; token = secret; books = titles; ready = true
-            if UserDefaults.standard.string(forKey:"mobile.device") == nil { UserDefaults.standard.set(UUID().uuidString,forKey:"mobile.device") }
-            let device = UserDefaults.standard.string(forKey:"mobile.device")!
+            let device: String
+            if let existing = UserDefaults.standard.string(forKey: "mobile.device"), !existing.isEmpty {
+                device = existing
+            } else {
+                let created = UUID().uuidString
+                UserDefaults.standard.set(created, forKey: "mobile.device")
+                device = created
+            }
             var nextRenewal = Date.distantPast
             let documents = try PrivateDocumentLibrary.forAccount(endpoint:url,user:user,token:String(decoding:secret,as:UTF8.self))
             var registered = false
@@ -917,6 +933,8 @@ struct IPadPreviewHost: View {
             do {
                 // scope 必须是 64 位小写十六进制
                 let local = try await Store().library(forAccount: String(repeating: "a", count: 64))
+
+                try? await local.installBundledAnatomyPractice()
                 await MainActor.run { store = local }
             } catch {
                 await MainActor.run { failed = true }
@@ -1541,10 +1559,20 @@ struct IPadAI: View {
     }
 
     private func saveKey() {
-        guard let pf = profile else { return }
+        guard let pf = profile else { error = "配置不可用"; return }
+        let trimmed = key.trimmingCharacters(in: .whitespacesAndNewlines)
         Task {
-            try? await RubricReview.keys.write(Data(key.utf8), name: pf.credential)
-            await MainActor.run { saved = true }
+            do {
+                if trimmed.isEmpty {
+                    try await RubricReview.keys.remove(pf.credential)
+                    await MainActor.run { key = ""; saved = false; error = "" }
+                } else {
+                    try await RubricReview.keys.write(Data(trimmed.utf8), name: pf.credential)
+                    await MainActor.run { key = trimmed; saved = true; error = "" }
+                }
+            } catch {
+                await MainActor.run { self.error = "保存密钥失败，请重试。" }
+            }
         }
     }
 

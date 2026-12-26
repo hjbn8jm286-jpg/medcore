@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -85,3 +86,4 @@ func checkExamResume() async throws {
 
     print("PASS: exam resume (persistence roundtrip, orphan-paper skip, recorded exclusion, expiry)")
 }
+#endif

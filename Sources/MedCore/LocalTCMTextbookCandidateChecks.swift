@@ -1,3 +1,4 @@
+#if DEBUG
 import CryptoKit
 import Foundation
 import MedCoreCore
@@ -82,3 +83,4 @@ func checkLocalTCMAutomaticRoutes(textbookRoot: URL, anatomyPath: URL) async thr
     }
     print("Offline TCM evidence routes: same pinned paragraphs for reader and AI preparation, unbound no route, anatomy pin and legacy matcher unchanged; temporary Store only, no network")
 }
+#endif

@@ -1,3 +1,4 @@
+#if DEBUG
 import AppKit
 import SwiftUI
 import MedCoreCore
@@ -124,3 +125,4 @@ func checkReaderRealLayout(allowBackgroundWindow: Bool = false, language:String 
     print("Reader additional checks: info40/0/80 actual height, page/selection retained, zoom150/100 left reset passed; peak mounted NSTextViews=\(maxMountedTextViews) (not FPS)")
     print("Actual reader layout: \(samples) page/width samples passed; pages 2/63/80 exact text retained, left origin, backgroundPreview=\(allowBackgroundWindow), isolated preferences")
 }
+#endif

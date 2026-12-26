@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -56,3 +57,4 @@ func checkPrivateImportLinks(bookData:Data) async throws {
     try require(TextbookEvidenceRegistry.links(for:wrongCopy).isEmpty,"wrong edition exact duplicate blocked")
     print("Private import E2E: actual JSON intake/explicit edition/new ID/answer/reopen/PDF direct/public+private dynamic/empty/wrong/missing edition passed; isolated Store, no GUI")
 }
+#endif

@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -32,3 +33,4 @@ func checkTextbookCandidateCoverage(data:Data,bookData:Data) throws {
     }
     print("TEXTBOOK_UNIQUE total=\(groups.count) verified=\(verified) candidate=\(candidate) none=\(none); candidates are not verified evidence")
 }
+#endif

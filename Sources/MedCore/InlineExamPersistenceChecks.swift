@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -64,3 +65,4 @@ func checkInlineExamPersistence() async throws {
     try require(try await reopenedStore.personalSummary().attempts == before + 2, "reopened Store retry remains idempotent")
     print("Inline exam persistence: 12 checks passed (isolated actual APIs; hidden UI/timer delivery not exercised)")
 }
+#endif

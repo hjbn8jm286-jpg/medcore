@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -66,3 +67,4 @@ import MedCoreCore
     print("Actual reviewed assets: \(book.pages.count) page-language rows verified; \(quiz.items.count) quiz rows: matched \(matched), absent fixture \(missing), declined \(declined). No original/cache/DB changes.")
     guard declined==0,missing==0 else {throw OriginalTextError.invalid("Not all reviewed quiz identities validated against fixture")}
 }
+#endif

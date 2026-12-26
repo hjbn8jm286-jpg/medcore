@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 
@@ -40,3 +41,4 @@ func checkLocalKnowledgeDynamic() async throws {
     try require(try await lookup().isEmpty, "removed resource stays absent")
     print("Dynamic knowledge: empty/add both/rename/restore/delete/public update/remove passed; synthetic temporary Store only")
 }
+#endif

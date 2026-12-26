@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import Translation
 import NaturalLanguage
@@ -36,3 +37,4 @@ import NaturalLanguage
  }
  try require(VerifiedTextbookLinks.hash(loaded.document.pages[95]!)==bookHash,"Source page changed")
 }
+#endif

@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 
 @MainActor func checkContentTranslationCache() async throws {
@@ -78,3 +79,4 @@ import Foundation
     try require(peak == 1, "bounded single worker across different keys")
     print("Content translation cache: per-field hash/languages/order/reopen, no-model retry, identity output, concurrent dedup and late cancellation pass; synthetic temp cache only")
 }
+#endif

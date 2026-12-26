@@ -153,7 +153,7 @@ func checkLocalKnowledgeMatcher() throws {
     urinary["prompt"]="输尿管中狭窄在哪里？"
     let middle=try JSONDecoder().decode(Question.self,from:JSONSerialization.data(withJSONObject:urinary))
     try require(LocalKnowledgeMatcher.matches(question:middle,points:[point("first","输尿管的第一个狭窄位于肾盂移行处",pub:true)],subject:"人体解剖学",editionID:"edition1").isEmpty,"first narrowing not middle")
-    var stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
+    let stalePublic=point("stale","骨的形态分类",pub:true,refs:[q.id])
     try require(match([stalePublic]).isEmpty,"supplier public references require semantic corroboration")
     var completeNarrowing=point("complete","输尿管的第一个狭窄位于起始处",pub:true)
     completeNarrowing.body="输尿管第二个狭窄在小骨盆入口跨髂血管处。"

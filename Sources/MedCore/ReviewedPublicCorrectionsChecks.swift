@@ -1,3 +1,4 @@
+#if DEBUG
 import Foundation
 import MedCoreCore
 func checkReviewedPublicCorrections(fixture:String,anatomy:String,tcm:String)throws {
@@ -19,3 +20,4 @@ func checkReviewedPublicCorrections(fixture:String,anatomy:String,tcm:String)thr
     }
     print("Reviewed public correction fixture: \(qs.count) same identities, \(changed) content edits, \(refs) exact anchors")
 }
+#endif

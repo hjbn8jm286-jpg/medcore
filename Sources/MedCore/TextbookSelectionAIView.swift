@@ -118,6 +118,7 @@ struct TextbookSelectionAIView: View {
         }
     }
 }
+#if DEBUG
 @MainActor func checkTextbookSelectionAI() throws {
     try checkPublicKnowledgeImageCatalog()
     func require(_ ok: Bool) throws { if !ok { throw OriginalTextError.invalid("Selection AI check failed") } }
@@ -160,3 +161,4 @@ struct TextbookSelectionAIView: View {
     try require((try? TextbookSelectionAI.request(excerpt:"字",question:"",model:"other-provider",key:"x")) == nil)
     print("Textbook selection AI: 17 synthetic request/native-selection/error checks passed; no credentials, network or textbook read")
 }
+#endif

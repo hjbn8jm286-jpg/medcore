@@ -61,18 +61,48 @@ extension Store {
         return result
     }
 
-    func checkPublicDuplicates(staged: URL, replacing packageID:String)throws {
+    // Factory demos are not previously published content. Keep their files and old
+    // study identities intact, but do not let one exact seeded sample reject a whole
+    // verified package. Customized legacy banks must still be checked.
+    func isUntouchedFactoryDemo(name:String, source:URL) -> Bool {
+        guard let seed=Self.starterQuestions.first(where:{$0.1==name}),
+              source.lastPathComponent==CryptoService.sha256(Data(name.utf8))+".sqlite" else {return false}
+        var db:OpaquePointer?, s:OpaquePointer?
+        defer {sqlite3_finalize(s);sqlite3_close(db)}
+        guard sqlite3_open_v2(source.absoluteString+"?mode=ro",&db,SQLITE_OPEN_READONLY | SQLITE_OPEN_URI,nil)==SQLITE_OK,
+              sqlite3_prepare_v2(db,"SELECT id,textbook,prompt,options,answer,explanation FROM questions LIMIT 2",-1,&s,nil)==SQLITE_OK,
+              sqlite3_step(s)==SQLITE_ROW else {return false}
+        let col0 = sqlite3_column_int64(s, 0)
+        let col1 = sqlite3_column_text(s, 1).map { String(cString: $0) }
+        let col2 = sqlite3_column_text(s, 2).map { String(cString: $0) }
+        let col3 = sqlite3_column_text(s, 3).map { String(cString: $0) }
+        let col4 = sqlite3_column_int(s, 4)
+        let col5 = sqlite3_column_text(s, 5).map { String(cString: $0) }
+        let finished = sqlite3_step(s) == SQLITE_DONE
+        return col0 == seed.0 && col1 == seed.1 && col2 == seed.2 &&
+               col3 == seed.3 && col4 == Int32(seed.4) && col5 == seed.5 && finished
+    }
+
+    func checkPublicDuplicates(staged: URL, replacing packageID:String, editionID:String?)throws {
         let url=try fingerprintIndex(for:staged,incoming:true)
         var dbIndex:OpaquePointer?, packs:OpaquePointer?
         defer{sqlite3_finalize(packs);sqlite3_close(dbIndex)}
         guard sqlite3_open_v2(url.path,&dbIndex,SQLITE_OPEN_READONLY,nil)==SQLITE_OK,
-              sqlite3_prepare_v2(db,"SELECT filename,title FROM installed_packages WHERE package_id<>? UNION ALL SELECT filename,name FROM packages",-1,&packs,nil)==SQLITE_OK else{throw PackageError.invalidDatabase}
+              sqlite3_prepare_v2(db,"SELECT filename,title,0 FROM installed_packages WHERE package_id<>?1 AND (?2 IS NULL OR json_extract(CAST(manifest AS TEXT),'$.catalogEditionID') IS NULL OR json_extract(CAST(manifest AS TEXT),'$.catalogEditionID')=?2) UNION ALL SELECT filename,name,1 FROM packages",-1,&packs,nil)==SQLITE_OK else{throw PackageError.invalidDatabase}
         _ = packageID.withCString{sqlite3_bind_text(packs,1,$0,-1,unsafeBitCast(-1,to:sqlite3_destructor_type.self))}
+        if let editionID {
+            _ = editionID.withCString{sqlite3_bind_text(packs,2,$0,-1,unsafeBitCast(-1,to:sqlite3_destructor_type.self))}
+        } else {
+            _ = sqlite3_bind_null(packs,2)
+        }
         var step=sqlite3_step(packs)
         while step==SQLITE_ROW {
             let source=folder.appendingPathComponent(String(cString:sqlite3_column_text(packs,0)))
-            let existing=try fingerprintIndex(for:source,incoming:false)
             let title=String(cString:sqlite3_column_text(packs,1))
+            if sqlite3_column_int(packs,2)==1 && isUntouchedFactoryDemo(name:title,source:source) {
+                step=sqlite3_step(packs); continue
+            }
+            let existing=try fingerprintIndex(for:source,incoming:false)
             try DatabaseMigrations.execute(dbIndex,"ATTACH DATABASE '"+existing.path.replacingOccurrences(of:"'",with:"''")+"' AS prior")
             var match:OpaquePointer?
             do {

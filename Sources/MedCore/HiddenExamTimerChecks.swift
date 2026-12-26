@@ -1,3 +1,4 @@
+#if DEBUG
 import AppKit
 import SwiftUI
 import MedCoreCore
@@ -61,3 +62,4 @@ func checkHiddenExamTimer() async throws {
     try require(!window.isVisible, "test window never shown")
     print("Hidden exam timer passed: actual future-deadline view, invisible host, two records once; isolated defaults AI off")
 }
+#endif

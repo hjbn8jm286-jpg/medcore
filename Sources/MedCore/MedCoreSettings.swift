@@ -130,12 +130,14 @@ struct MedCoreSettings: View {
                 if smartEnabled { PersonalAISettings(); AIReviewSettings() }
             case .appearance:
                 Section { if #available(macOS 15.0, *) { LanguageDownloads() } else { FixedLanguagePicker() } }
+                OfflineTranslationPacksSection()
                 EditorSizeSetting(title: t("输入字号"))
                 AppIconSettings()
             case .permissions:
                 StudyNotificationSettings()
                 SystemPermissions()
             case .account:
+                MembershipPurchaseView()
                 Section(t("本机学习账户")) {
                     EmailAccountView()
                     AccountMethodsView()

@@ -43,7 +43,8 @@ final class NearbyPhotoReceiver: @unchecked Sendable {
     }
 
     func start() {
-        queue.async {
+        queue.async { [weak self] in
+            guard let self else { return }
             do {
                 guard let host = Self.host() else { throw NSError(domain: "NearbyPhoto", code: 1, userInfo: [NSLocalizedDescriptionKey:"请先连接 Wi-Fi 或热点。"]) }
                 let params = NWParameters.tcp
