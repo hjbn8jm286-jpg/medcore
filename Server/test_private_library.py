@@ -83,4 +83,57 @@ class Library(unittest.TestCase):
                 with self.client.get(file_url,headers=headers) as recovered:
                     self.assertEqual(hashlib.sha256(recovered.data).hexdigest(),digest)
 
+    def test_upload_streams_without_holding_lock_and_rate_limits(self):
+        import fcntl, io
+        from private_library import folder
+        self.client = account.app.test_client()
+        with tempfile.TemporaryDirectory() as root, patch.dict(os.environ, MEDCORE_PRIVATE_VOLUME=root, MEDCORE_LIBRARY_TEST_VOLUME="1"):
+            user, token = self.sign_in("library-stream@example.com")
+            headers = self.auth(token)
+            payload = b"chunk-stream-check" * 2048
+            digest = hashlib.sha256(payload).hexdigest()
+            lock_free_during_stream = []
+
+            class ProbingStream:
+                def __init__(self, data, lock_path):
+                    self._buf = io.BytesIO(data)
+                    self._lock_path = lock_path
+                    self._checked = False
+
+                def tell(self):
+                    return self._buf.tell()
+
+                def seek(self, offset, whence=0):
+                    return self._buf.seek(offset, whence)
+
+                def read(self, n=-1):
+                    if not self._checked:
+                        self._checked = True
+                        with open(self._lock_path, "a") as fh:
+                            try:
+                                fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                                lock_free_during_stream.append(True)
+                                fcntl.flock(fh, fcntl.LOCK_UN)
+                            except BlockingIOError:
+                                lock_free_during_stream.append(False)
+                    return self._buf.read(n)
+
+            user_root = folder(user)
+            lock_path = user_root.parent / (user_root.name + ".lock")
+            res = self.client.put(
+                "/v1/private-library/files/" + digest,
+                input_stream=ProbingStream(payload, lock_path),
+                content_length=len(payload),
+                headers=headers,
+            )
+            self.assertEqual(res.status_code, 204)
+            self.assertEqual(lock_free_during_stream, [True])
+            # Verify upload rate limit triggers after 30 requests in window.
+            statuses = []
+            for i in range(30):
+                b = f"rate-{i}".encode()
+                d = hashlib.sha256(b).hexdigest()
+                statuses.append(self.client.put("/v1/private-library/files/" + d, data=b, headers=headers).status_code)
+            self.assertIn(429, statuses)
+
 del Fixture

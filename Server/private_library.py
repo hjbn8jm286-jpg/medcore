@@ -77,72 +77,88 @@ def valid_uuid(value):
         return False
 
 
-def register(app, current_account, transaction):
+def register(app, current_account, transaction, limit=None):
     prefix = "/v1/private-library"
     max_file = 256 * 1024 * 1024
     quota = 2 * 1024 * 1024 * 1024
 
+    def enforce_limit(scope, maximum, seconds):
+        if limit is not None:
+            limit(scope, maximum, seconds)
+
+    def recover_retired(root):
+        retired = root.with_suffix(".retired")
+        if retired.exists() and not root.exists():
+            retired.rename(root)
+
+    def used_bytes(root):
+        if not root.is_dir():
+            return 0
+        return sum(p.stat().st_size for p in root.iterdir() if re.fullmatch("[a-f0-9]{64}", p.name))
+
     @app.before_request
     def library_limit():
-        if request.path == prefix or request.path.startswith(prefix + "/"):
-            user = current_account()["id"]
-            lock = account_lock(user)
-            root = lock.__enter__()
-            from flask import g
-            g.private_library_lock = lock
-            current_account()
-            retired = root.with_suffix(".retired")
-            if retired.exists() and not root.exists():
-                retired.rename(root)
         if request.path.startswith(prefix+"/files/"):
             request.max_content_length = max_file
-
-    @app.teardown_request
-    def release_library_lock(error):
-        from flask import g
-        lock = g.pop("private_library_lock", None)
-        if lock:
-            lock.__exit__(None, None, None)
 
     @app.get(prefix)
     def library_list():
         user = current_account()["id"]
-        with catalog(user) as (db,_):
-            rows = db.execute("SELECT id,name,kind,digest,size,value,version FROM entries ORDER BY id")
-            return jsonify(entries=[dict(r) for r in rows])
+        enforce_limit("library-list:" + user, 120, 60)
+        with account_lock(user) as root:
+            current_account()
+            recover_retired(root)
+            with catalog(user) as (db,_):
+                rows = db.execute("SELECT id,name,kind,digest,size,value,version FROM entries ORDER BY id")
+                return jsonify(entries=[dict(r) for r in rows])
 
     @app.put(prefix+"/files/<checksum>")
     def upload(checksum):
         user = current_account()["id"]
         if not re.fullmatch("[0-9a-f]{64}",checksum):
             abort(400)
+        enforce_limit("library-upload:" + user, 30, 600)
         size = request.content_length
         if size is None or not 0 < size <= max_file:
             abort(413)
-        with catalog(user) as (db,root):
-            path = root / checksum
-            if path.is_file():
+        with account_lock(user) as root:
+            current_account()
+            recover_retired(root)
+            root.mkdir(mode=0o700, exist_ok=True)
+            if (root / checksum).is_file():
                 return "",204
-            used = sum(p.stat().st_size for p in root.iterdir() if re.fullmatch("[a-f0-9]{64}",p.name))
-            if used + size > quota or shutil.disk_usage(root).free < size + 64*1024*1024:
-                abort(507)
-            temp = root / "upload.partial"
-            hasher = hashlib.sha256()
-            try:
-                count = 0
-                with temp.open("wb") as out:
-                    while chunk := request.stream.read(256*1024):
-                        count += len(chunk)
-                        hasher.update(chunk)
-                        out.write(chunk)
-                    out.flush()
-                    os.fsync(out.fileno())
-                if count != size or hasher.hexdigest() != checksum:
-                    abort(422)
+            if used_bytes(root) + size > quota or shutil.disk_usage(root).free < size + 64*1024*1024:
+                abort(app.response_class(status=507))
+        # Stream and hash outside account_lock and SQLite transactions so slow uploads
+        # never stall concurrent metadata operations or account-level locks.
+        temp = root.parent / f".upload-{root.name}-{uuid.uuid4().hex}.partial"
+        hasher = hashlib.sha256()
+        try:
+            count = 0
+            fd = os.open(temp, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+            with os.fdopen(fd, "wb") as out:
+                while chunk := request.stream.read(256*1024):
+                    count += len(chunk)
+                    if count > max_file:
+                        abort(413)
+                    hasher.update(chunk)
+                    out.write(chunk)
+                out.flush()
+                os.fsync(out.fileno())
+            if count != size or hasher.hexdigest() != checksum:
+                abort(422)
+            with account_lock(user) as locked_root:
                 current_account()
+                recover_retired(locked_root)
+                locked_root.mkdir(mode=0o700, exist_ok=True)
+                path = locked_root / checksum
+                if path.is_file():
+                    return "",204
+                if used_bytes(locked_root) + size > quota or shutil.disk_usage(locked_root).free < 64*1024*1024:
+                    abort(app.response_class(status=507))
                 temp.replace(path)
-            finally:
-                temp.unlink(missing_ok=True)
+        finally:
+            temp.unlink(missing_ok=True)
         return "",204
 
     @app.get(prefix+"/files/<checksum>")
@@ -150,9 +166,13 @@ def register(app, current_account, transaction):
         user = current_account()["id"]
         if not re.fullmatch("[0-9a-f]{64}",checksum):
             abort(400)
-        path = folder(user) / checksum
-        if not path.is_file():
-            abort(404)
+        enforce_limit("library-download:" + user, 240, 60)
+        with account_lock(user) as root:
+            current_account()
+            recover_retired(root)
+            path = root / checksum
+            if not path.is_file():
+                abort(404)
         response = send_file(path, mimetype="application/octet-stream", conditional=True, etag=checksum)
         response.cache_control.no_store = True
         return response
@@ -160,6 +180,7 @@ def register(app, current_account, transaction):
     @app.put(prefix+"/entries/<key>")
     def update(key):
         user = current_account()["id"]
+        enforce_limit("library-entry:" + user, 120, 60)
         body = request.get_json(silent=True)
         if not isinstance(body,dict):
             abort(400)
@@ -178,20 +199,22 @@ def register(app, current_account, transaction):
                 abort(400)
         else:
             abort(400)
-        with catalog(user) as (db,root):
+        with account_lock(user) as locked_root:
             current_account()
-            old = db.execute("SELECT * FROM entries WHERE id=?",(key,)).fetchone()
-            if old and old["operation"] == operation:
-                if (old["kind"],old["name"],old["digest"],old["value"]) != (kind,name,checksum,value):
+            recover_retired(locked_root)
+            with catalog(user) as (db,root):
+                old = db.execute("SELECT * FROM entries WHERE id=?",(key,)).fetchone()
+                if old and old["operation"] == operation:
+                    if (old["kind"],old["name"],old["digest"],old["value"]) != (kind,name,checksum,value):
+                        abort(409)
+                    return jsonify(version=old["version"])
+                if (old["version"] if old else 0) != version:
                     abort(409)
-                return jsonify(version=old["version"])
-            if (old["version"] if old else 0) != version:
-                abort(409)
-            if checksum and not (root/checksum).is_file():
-                abort(422)
-            if not old and db.execute("SELECT count(*) FROM entries").fetchone()[0] >= 10000:
-                abort(413)
-            size = (root/checksum).stat().st_size if checksum else 0
-            db.execute("INSERT OR REPLACE INTO entries VALUES(?,?,?,?,?,?,?,?)",
-                       (key,name,kind,checksum,size,value,version+1,operation))
-            return jsonify(version=version+1)
+                if checksum and not (root/checksum).is_file():
+                    abort(422)
+                if not old and db.execute("SELECT count(*) FROM entries").fetchone()[0] >= 10000:
+                    abort(413)
+                size = (root/checksum).stat().st_size if checksum else 0
+                db.execute("INSERT OR REPLACE INTO entries VALUES(?,?,?,?,?,?,?,?)",
+                           (key,name,kind,checksum,size,value,version+1,operation))
+                return jsonify(version=version+1)

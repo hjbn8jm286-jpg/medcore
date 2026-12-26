@@ -10,4 +10,4 @@ COPY *.py ./
 COPY deploy/preflight.py deploy/backup_sqlite.py ./deploy/
 USER 10001:10001
 EXPOSE 8000
-CMD ["sh", "-c", "python deploy/preflight.py && exec gunicorn --bind 0.0.0.0:8000 --workers 2 --threads 2 --timeout 60 --error-logfile - account:app"]
+CMD ["sh", "-c", "python deploy/preflight.py && exec gunicorn --bind 0.0.0.0:8000 --workers 2 --threads 4 --timeout 60 --error-logfile - account:app"]

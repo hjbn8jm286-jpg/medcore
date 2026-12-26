@@ -379,6 +379,8 @@ def apple_web_callback():
     # The app checks state before redeeming the single-use code. Only the
     # originating app holds the raw nonce required for the token exchange.
     state = request.form.get("state", "")
+    if state.startswith("desktop."):
+        return desktop_apple.browser_callback()
     website = re.fullmatch(r"site\.[A-Za-z0-9_-]{43}", state) is not None
     if not website and not re.fullmatch(r"[A-Fa-f0-9-]{36}", state):
         abort(400)
@@ -470,6 +472,9 @@ def apple():
         db().execute("INSERT INTO accounts(id,apple,created) VALUES(?,?,?) ON CONFLICT(apple) DO NOTHING",(secrets.token_hex(16),claims["sub"],now))
         return session(db().execute("SELECT id FROM accounts WHERE apple=?", (claims["sub"],)).fetchone()[0])
 
+from apple_desktop import register as register_apple_desktop
+desktop_apple = register_apple_desktop(app, db, transaction, secret, limit)
+
 from google_auth import register as register_google
 register_google(app, db, transaction, digest, limit, field, session)
 
@@ -485,7 +490,7 @@ from private_sync import register as register_private_sync
 register_private_sync(app, db, transaction, digest, limit)
 
 from private_library import register as register_private_library
-register_private_library(app, current_account, transaction)
+register_private_library(app, current_account, transaction, limit=limit)
 
 
 from portal_account import register as register_portal_account

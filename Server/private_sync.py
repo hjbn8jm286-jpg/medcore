@@ -1,6 +1,7 @@
 """MedCore private-sync API. Payloads stay opaque; this module does not apply business tables."""
 import base64
 import binascii
+from contextlib import contextmanager
 import math
 import os
 import hashlib
@@ -30,6 +31,7 @@ MAX_PAYLOAD = 1_000_000
 MAX_BATCH = 100
 MAX_BODY = 4_000_000
 MAX_RESPONSE = 10_000_000
+DEFAULT_ACCOUNT_QUOTA_BYTES = 256 * 1024 * 1024
 INT64_MAX = 2**63 - 1
 
 SCHEMA = """
@@ -220,7 +222,35 @@ def register(app, db, transaction, digest, limit):
             ),
         )
 
-    def apply_record(account, incoming):
+    @contextmanager
+    def read_snapshot():
+        db().execute("BEGIN")
+        try:
+            yield
+        finally:
+            if db().in_transaction:
+                db().execute("ROLLBACK")
+
+    def table_exists(name):
+        return bool(db().execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (name,)).fetchone())
+
+    def account_quota_bytes():
+        raw = os.environ.get("MEDCORE_SYNC_ACCOUNT_QUOTA_BYTES")
+        if raw is None:
+            return DEFAULT_ACCOUNT_QUOTA_BYTES
+        try:
+            return max(0, int(raw))
+        except ValueError:
+            return DEFAULT_ACCOUNT_QUOTA_BYTES
+
+    def account_used_bytes(account):
+        return db().execute(
+            "SELECT (SELECT COALESCE(SUM(LENGTH(payload)),0) FROM sync_records WHERE account=?) + "
+            "(SELECT COALESCE(SUM(LENGTH(payload)),0) FROM sync_changes WHERE account=?)",
+            (account, account),
+        ).fetchone()[0]
+
+    def apply_record(account, incoming, budget=None):
         key = (account, incoming["entity"], incoming["id"])
         stored = db().execute(
             "SELECT * FROM sync_records WHERE account=? AND entity=? AND id=?",
@@ -261,6 +291,14 @@ def register(app, db, transaction, digest, limit):
             abort(400)
         if current >= INT64_MAX:
             abort(500)
+        if budget is not None:
+            old_len = len(stored["payload"]) if stored else 0
+            new_len = len(incoming["payload"])
+            # Each accepted write appends to sync_changes and updates sync_records.
+            delta = new_len + (new_len - old_len)
+            if delta > 0 and budget["used"] + delta > budget["quota"]:
+                abort(app.response_class(status=507))
+            budget["used"] += delta
         seq = next_seq(account)
         version = seq  # monotonic across this account, not just this record
         db().execute(
@@ -357,37 +395,39 @@ def register(app, db, transaction, digest, limit):
         limit("account-export:" + account, 120, 60)
         limit_count = integer(body.get("limit", 100), 1, MAX_BATCH)
         cursor = body.get("cursor", "")
-        db().execute("BEGIN")
-        current_user()
-        if cursor == "":
-            high = db().execute("SELECT COALESCE(MAX(seq),0) FROM sync_changes WHERE account=?", (account,)).fetchone()[0]
-            after = 0
-        else:
-            match = re.fullmatch(r"([0-9]{1,19})[.]([0-9]{1,19})[.]([a-f0-9]{64})", cursor) if isinstance(cursor, str) else None
-            if not match:
-                abort(410)
-            high, after = map(int, match.groups()[:2])
-            if not 0 <= after <= high <= INT64_MAX or not hmac_equal(match[3], digest(f"export:{account}:{high}:{after}")):
-                abort(410)
-        rows = db().execute("""SELECT r.* FROM sync_changes r WHERE r.account=? AND r.seq>? AND r.seq<=?
-            AND r.is_deleted=0 AND NOT EXISTS (SELECT 1 FROM sync_changes newer WHERE newer.account=r.account
-              AND newer.entity=r.entity AND newer.id=r.id AND newer.seq>r.seq AND newer.seq<=?)
-            ORDER BY r.seq LIMIT ?""", (account, after, high, high, limit_count + 1))
-        selected, used, more = [], 1024, False
-        for row in rows:
-            if len(selected) == limit_count:
-                more = True
-                break
-            item = public_record(row, account)
-            size = len(app.json.dumps(item, ensure_ascii=True).encode()) + 1
-            if selected and used + size > 3_800_000:
-                more = True
-                break
-            selected.append(item)
-            used += size
-            after = row["seq"]
-        rows.close()
-        profile = db().execute("SELECT id,email,created FROM accounts WHERE id=?", (account,)).fetchone()
+        with read_snapshot():
+            current_user()
+            if cursor == "":
+                high = db().execute("SELECT COALESCE(MAX(seq),0) FROM sync_changes WHERE account=?", (account,)).fetchone()[0]
+                after = 0
+            else:
+                match = re.fullmatch(r"([0-9]{1,19})[.]([0-9]{1,19})[.]([a-f0-9]{64})", cursor) if isinstance(cursor, str) else None
+                if not match:
+                    abort(410)
+                high, after = map(int, match.groups()[:2])
+                if not 0 <= after <= high <= INT64_MAX or not hmac_equal(match[3], digest(f"export:{account}:{high}:{after}")):
+                    abort(410)
+            rows = db().execute("""SELECT r.* FROM sync_changes r WHERE r.account=? AND r.seq>? AND r.seq<=?
+                AND r.is_deleted=0 AND NOT EXISTS (SELECT 1 FROM sync_changes newer WHERE newer.account=r.account
+                  AND newer.entity=r.entity AND newer.id=r.id AND newer.seq>r.seq AND newer.seq<=?)
+                ORDER BY r.seq LIMIT ?""", (account, after, high, high, limit_count + 1))
+            selected, used, more = [], 1024, False
+            try:
+                for row in rows:
+                    if len(selected) == limit_count:
+                        more = True
+                        break
+                    item = public_record(row, account)
+                    size = len(app.json.dumps(item, ensure_ascii=True).encode()) + 1
+                    if selected and used + size > 3_800_000:
+                        more = True
+                        break
+                    selected.append(item)
+                    used += size
+                    after = row["seq"]
+            finally:
+                rows.close()
+            profile = db().execute("SELECT id,email,created FROM accounts WHERE id=?", (account,)).fetchone()
         token = f"{high}.{after}." + digest(f"export:{account}:{high}:{after}") if more else ""
         extra = {}
         if cursor == "" and os.environ.get("MEDCORE_PRIVATE_VOLUME"):
@@ -424,8 +464,15 @@ def register(app, db, transaction, digest, limit):
                                       (digest(request.headers["Authorization"][7:]),)).fetchone()[0]
                 if time.time() - authenticated > 600:
                     abort(401)
-            for table in ("google_flows", "google_identities", "sync_receipts", "sync_changes", "sync_records", "sync_devices", "sessions"):
+            for table in ("google_flows", "google_identities", "sync_v2_accounts", "sync_receipts", "sync_changes", "sync_records", "sync_devices", "sessions"):
                 db().execute(f"DELETE FROM {table} WHERE account=?", (account,))
+            if table_exists("push_devices"):
+                db().execute("DELETE FROM push_devices WHERE owner=?", (account,))
+            if table_exists("billing_legacy_accounts"):
+                db().execute("DELETE FROM billing_legacy_accounts WHERE account=?", (account,))
+            for billing_table in ("hosted_claims", "hosted_subs", "founder_paid"):
+                if table_exists(billing_table):
+                    db().execute(f"UPDATE {billing_table} SET account=NULL WHERE account=?", (account,))
             db().execute("DELETE FROM challenges WHERE instr(email,?)=1", ("method:"+account+":",))
             if row["email"]:
                 db().execute("DELETE FROM challenges WHERE email IN (?,?)", (row["email"], "reset:" + row["email"]))
@@ -486,8 +533,9 @@ def register(app, db, transaction, digest, limit):
         with transaction():
             current_user()
             check_protocol(account, protocol)
+            budget = {"used": account_used_bytes(account), "quota": account_quota_bytes()}
             for item in parsed:
-                kind, value = apply_record(account, item)
+                kind, value = apply_record(account, item, budget=budget)
                 if kind == "ack":
                     acknowledgments.append({
                         "entity": item["entity"], "id": item["id"],
@@ -518,34 +566,34 @@ def register(app, db, transaction, digest, limit):
             abort(400)
         limit_count = integer(body.get("limit"), 1, MAX_BATCH)
         limit("sync-pull:" + account, 120, 60)
-        db().execute("BEGIN")
-        current_user()
-        protocol = integer(body.get("syncProtocol", 1), 1, 2)
-        check_protocol(account, protocol)
-        domain = "cursor" if protocol == 1 else "cursor-v2"
-        after = decode_cursor(account, body["cursor"], domain)
-        # Do not materialize up to 100 MB of payloads before enforcing a limit.
-        selected = []
-        used = 512  # envelope, hasMore, signed cursor and separators
-        cursor_seq = after
-        high = db().execute(
-            "SELECT IFNULL(MAX(seq), 0) FROM sync_changes WHERE account=?", (account,),
-        ).fetchone()[0]
-        rows = db().execute(
-            "SELECT * FROM sync_changes WHERE account=? AND seq>? AND seq<=? ORDER BY seq LIMIT ?",
-            (account, after, high, limit_count),
-        )
-        try:
-            for row in rows:
-                item = public_record(row, account)
-                size = len(app.json.dumps(item, separators=(",", ":"), ensure_ascii=True).encode("utf-8")) + 1
-                if selected and used + size > MAX_RESPONSE:
-                    break
-                if used + size > MAX_RESPONSE:
-                    abort(413)
-                selected.append(item)
-                used += size
-                cursor_seq = row["seq"]
-        finally:
-            rows.close()
+        with read_snapshot():
+            current_user()
+            protocol = integer(body.get("syncProtocol", 1), 1, 2)
+            check_protocol(account, protocol)
+            domain = "cursor" if protocol == 1 else "cursor-v2"
+            after = decode_cursor(account, body["cursor"], domain)
+            # Do not materialize up to 100 MB of payloads before enforcing a limit.
+            selected = []
+            used = 512  # envelope, hasMore, signed cursor and separators
+            cursor_seq = after
+            high = db().execute(
+                "SELECT IFNULL(MAX(seq), 0) FROM sync_changes WHERE account=?", (account,),
+            ).fetchone()[0]
+            rows = db().execute(
+                "SELECT * FROM sync_changes WHERE account=? AND seq>? AND seq<=? ORDER BY seq LIMIT ?",
+                (account, after, high, limit_count),
+            )
+            try:
+                for row in rows:
+                    item = public_record(row, account)
+                    size = len(app.json.dumps(item, separators=(",", ":"), ensure_ascii=True).encode("utf-8")) + 1
+                    if selected and used + size > MAX_RESPONSE:
+                        break
+                    if used + size > MAX_RESPONSE:
+                        abort(413)
+                    selected.append(item)
+                    used += size
+                    cursor_seq = row["seq"]
+            finally:
+                rows.close()
         return response_json(records=selected, cursor=encode_cursor(account, cursor_seq, domain), hasMore=cursor_seq < high)
