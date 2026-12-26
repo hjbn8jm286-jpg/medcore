@@ -12,7 +12,7 @@ total_kb=0
 count=0
 
 for dir in Validation/difficulty-audit-* Validation/quiz-localization-* \
-           Validation/tcm-catalog-* Validation/desktop-language* Validation/desktop-*; do
+           Validation/tcm-catalog-* Validation/desktop-*; do
     [ -d "$dir" ] || continue
     case "$dir" in
         Validation/*) ;;

@@ -15,3 +15,10 @@ build/
 # 安装包不进 git：由 scripts/release.sh 产出、部署时上传到服务器 /srv/medcore-public/downloads。
 # 仓库只保留下载页、白名单与 releases.json。
 /Server/deploy/public-mac/downloads/*
+
+# Windows / .NET / Python / Node 构建与依赖缓存（避免拖慢 git status 与 swift build）
+/Windows/Avalonia/artifacts/
+/Windows/**/bin/
+/Windows/**/obj/
+.venv*/
+/Portal/qa/node_modules/
