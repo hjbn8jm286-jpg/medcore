@@ -1,39 +1,52 @@
 # Imported inside the public website's existing site block; keep its download and legacy policy handlers.
-header {
-    Strict-Transport-Security "max-age=31536000; includeSubDomains"
-    X-Content-Type-Options nosniff
-    Referrer-Policy strict-origin-when-cross-origin
-    Permissions-Policy "camera=(), microphone=(), geolocation=()"
-    X-Frame-Options DENY
-    -Server
-    -Via
+@portalAssets {
+    method HEAD GET
+    path /assets/portal-*
 }
+handle @portalAssets {
+    root * /srv/medcore-public
+    header Cache-Control "public, max-age=31536000, immutable"
+    file_server
+}
+
+@portalFavicon {
+    method HEAD GET
+    path /favicon.ico
+}
+handle @portalFavicon {
+    root * /srv/medcore-public/portal-current
+    header Cache-Control "public, max-age=86400"
+    file_server
+}
+
 @homeZh {
     method HEAD GET
     path / /zh/
 }
 handle @homeZh {
     root * /srv/medcore-public/portal-current
-    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
-    header Cache-Control "no-cache"
+    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    header Cache-Control "public, max-age=300, s-maxage=1800, stale-while-revalidate=86400"
     rewrite * /zh/index.html
     file_server {
         disable_canonical_uris
     }
 }
+
 @homeEn {
     method HEAD GET
     path /en/
 }
 handle @homeEn {
     root * /srv/medcore-public/portal-current
-    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
-    header Cache-Control "no-cache"
+    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    header Cache-Control "public, max-age=300, s-maxage=1800, stale-while-revalidate=86400"
     rewrite * /en/index.html
     file_server {
         disable_canonical_uris
     }
 }
+
 @languageWithoutSlash {
     method HEAD GET
     path /zh /en
@@ -41,6 +54,88 @@ handle @homeEn {
 handle @languageWithoutSlash {
     redir {path}/ 308
 }
+
+# Promotion-friendly short URL redirects (default to zh)
+@shortDownload {
+    method HEAD GET
+    path /download /download/ /downloads /downloads/
+}
+handle @shortDownload {
+    redir * /zh/download 308
+}
+
+@shortPricing {
+    method HEAD GET
+    path /pricing /pricing/ /price /plus
+}
+handle @shortPricing {
+    redir * /zh/#pricing 308
+}
+
+@shortIPad {
+    method HEAD GET
+    path /ipad /ipad/ /ios /testflight
+}
+handle @shortIPad {
+    redir * /zh/download#ipad 308
+}
+
+@shortFeatures {
+    method HEAD GET
+    path /features /features/
+}
+handle @shortFeatures {
+    redir * /zh/features 308
+}
+
+@shortTextbooks {
+    method HEAD GET
+    path /textbooks /textbooks/
+}
+handle @shortTextbooks {
+    redir * /zh/textbooks 308
+}
+
+@shortPractice {
+    method HEAD GET
+    path /practice /practice/
+}
+handle @shortPractice {
+    redir * /zh/practice 308
+}
+
+@shortAI {
+    method HEAD GET
+    path /ai /ai/
+}
+handle @shortAI {
+    redir * /zh/ai 308
+}
+
+@shortChangelog {
+    method HEAD GET
+    path /changelog /changelog/ /releases
+}
+handle @shortChangelog {
+    redir * /zh/changelog 308
+}
+
+@shortRoadmap {
+    method HEAD GET
+    path /roadmap /roadmap/
+}
+handle @shortRoadmap {
+    redir * /zh/roadmap 308
+}
+
+@shortHelp {
+    method HEAD GET
+    path /help /help/ /support /support/ /faq
+}
+handle @shortHelp {
+    redir * /zh/help 308
+}
+
 @shortPrivacy {
     method HEAD GET
     path /privacy /privacy.html
@@ -48,25 +143,70 @@ handle @languageWithoutSlash {
 handle @shortPrivacy {
     redir * /zh/privacy 308
 }
+
+@shortTerms {
+    method HEAD GET
+    path /terms /terms.html
+}
+handle @shortTerms {
+    redir * /zh/terms 308
+}
+
 @publicPortalPages {
     method HEAD GET
     path /zh/features /en/features /zh/textbooks /en/textbooks /zh/practice /en/practice /zh/ai /en/ai /zh/download /en/download /zh/changelog /en/changelog /zh/roadmap /en/roadmap /zh/help /en/help /zh/privacy /en/privacy /zh/terms /en/terms
 }
 handle @publicPortalPages {
     root * /srv/medcore-public/portal-current
-    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
-    header Cache-Control "no-cache"
+    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    header Cache-Control "public, max-age=300, s-maxage=1800, stale-while-revalidate=86400"
     rewrite * {path}.html
     file_server {
         disable_canonical_uris
     }
 }
+
 @portalSearchMetadata {
     method HEAD GET
     path /robots.txt /sitemap.xml /.well-known/security.txt
 }
 handle @portalSearchMetadata {
     root * /srv/medcore-public/portal-current
-    header Cache-Control "no-cache"
+    header Cache-Control "public, max-age=3600"
     file_server
+}
+
+# J-Chat 1.6.0
+@jchatShortcut {
+    method GET HEAD
+    path /jchat /jchat/
+}
+handle @jchatShortcut {
+    redir * /zh/jchat 302
+}
+@jchatPage {
+    method GET HEAD
+    path /zh/jchat /en/jchat
+}
+handle @jchatPage {
+    root * /srv/medcore-public/portal-current
+    header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https:; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
+    header Cache-Control "no-store"
+    header Referrer-Policy "no-referrer"
+    rewrite * {path}.html
+    file_server {
+        disable_canonical_uris
+    }
+}
+@jchatQuota {
+    method POST
+    path /jchat-trial/status /jchat-trial/start /jchat-trial/cancel /jchat-trial/finish
+}
+handle @jchatQuota {
+    request_body {
+        max_size 256
+    }
+    reverse_proxy unix//srv/medcore-public/.jchat-socket/quota.sock {
+        header_up -Authorization
+    }
 }

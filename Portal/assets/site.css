@@ -1,3 +1,17 @@
+@font-face {
+  font-family: "MedCore WenKai";
+  src: url("/assets/fonts/wenkai-headings.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Spectral";
+  src: url("/assets/fonts/spectral-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 :root {
   color-scheme: light;
   --brand-teal: #14b8a6;
@@ -234,9 +248,9 @@ nav summary,
   color: var(--ink);
   margin: 0;
   line-height: 1.12;
-  font-family: Georgia, "Songti SC", "STSong", serif;
-  font-weight: 550;
-  letter-spacing: -0.045em;
+  font-family: "Spectral", Georgia, "Songti SC", serif;
+  font-weight: 400;
+  letter-spacing: -0.025em;
 }
 .herocopy h1 {
   font-size: clamp(48px, 5.3vw, 86px);
@@ -658,3 +672,86 @@ nav a[aria-current] {
   max-height: 540px;
   object-fit: contain;
 }
+
+.study-hero {
+  grid-template-columns: minmax(0, 0.83fr) minmax(0, 1.17fr);
+}
+.study-hero h1 { font-size: clamp(42px, 4.2vw, 70px); }
+.study-gallery { min-width: 0; }
+.study-controls { display: flex; gap: 1.25rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+.study-controls a { display: inline-flex; align-items: center; min-height: 32px; font-weight: 600; }
+.study-controls a[aria-current="step"] { text-decoration: underline; text-underline-offset: 0.3em; }
+.study-film {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain; border: 1px solid var(--line); border-radius: 14px;
+}
+.study-frame { margin: 0; flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+.study-frame a { display: block; }
+.study-frame img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; }
+.study-frame figcaption {
+  display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap;
+  gap: 0.25rem 0.75rem; padding: 0.6rem 1rem; border-top: 1px solid var(--line);
+}
+.home-release p { max-width: 70ch; }
+@media (max-width: 830px) { .study-hero { grid-template-columns: minmax(0, 1fr); } }
+.stack .panel > a:not(.button) { text-decoration: underline; text-underline-offset: 0.18em; }
+@media (max-width: 650px) { .study-frame img { aspect-ratio: 4 / 3; } }
+.herocopy h1,
+.pagehead h1 {
+  font-family: Georgia, "Songti SC", "STSong", serif;
+  font-weight: 550;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+:lang(zh) :is(.band, .reading) h2 {
+  font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.015em;
+}
+:lang(en) .reading h2 { font-family: "Spectral", Georgia, serif; font-weight: 400; }
+.reading p { max-width: 68ch; font-size: 1.0625rem; line-height: 1.78; }
+:lang(zh) .reading p { max-width: 38em; line-height: 1.9; }
+.kicker { font-weight: 550; letter-spacing: 0.035em; }
+
+#pricing .pricing-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch;margin-top:26px}
+#pricing .pricing-card{display:flex;flex-direction:column;min-width:0;padding:clamp(18px,1.85vw,28px);border-radius:16px;scroll-margin-top:100px}
+#pricing .pricing-card h3{font-family:inherit;font-size:clamp(18px,1.6vw,22px);margin:9px 0 16px;line-height:1.25;min-height:2.5em}
+#pricing .price-badge{display:inline-flex;align-self:flex-start;align-items:center;min-height:25px;padding:3px 9px;font-size:12px;font-weight:650;line-height:1.2;border-radius:99px;background:var(--wash);color:var(--blue)}
+#pricing .price-badge.founder{background:#f4e5bd;color:#68460c}
+#pricing .pricing-card.founder{border-color:#ba9650}
+#pricing .pricing-card.annual{border-color:var(--blue)}
+#pricing .price-line{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:7px;row-gap:0;margin:0 0 18px;color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;min-height:56px}
+#pricing .price-value{font-size:clamp(29px,3vw,41px);font-weight:690;letter-spacing:-.05em;font-variant-numeric:tabular-nums;line-height:1}
+#pricing .price-period{font-size:14px;color:var(--muted);white-space:nowrap}
+#pricing .price-sub{font-size:14px;line-height:1.55;margin:0 0 14px;color:var(--muted);min-height:3em}
+#pricing .pricing-card ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}
+#pricing .pricing-card li{display:flex;gap:8px;font-size:14px;line-height:1.45;color:var(--muted)}
+#pricing .pricing-card li:before{content:"✓";color:var(--blue);font-weight:700;flex:none}
+#pricing .pricing-card .actions{margin-top:auto;padding-top:8px;display:block}
+#pricing .pricing-card .button{width:100%;box-sizing:border-box;justify-content:center;text-align:center;min-height:44px;font-size:14px}
+#pricing .pricing-card .button[disabled]{opacity:.75;cursor:not-allowed}
+#pricing .pricing-note{margin-top:22px}
+@media(max-width:1199px){#pricing .pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#pricing .pricing-card h3{min-height:0}}
+@media(max-width:639px){#pricing .pricing-grid{grid-template-columns:minmax(0,1fr);gap:12px}#pricing .pricing-card{padding:20px}#pricing .price-line{min-height:0}#pricing .price-sub{min-height:0}#pricing .pricing-card h3{margin-bottom:12px}}
+
+/* 2.0.2 Promotion & Conversion Enhancements */
+.metrics-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:8px 0 12px}
+.metric-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.metric-val{display:block;font-size:clamp(26px,2.5vw,36px);font-weight:720;letter-spacing:-.03em;color:var(--accent);line-height:1.15;font-variant-numeric:tabular-nums}
+.metric-label{display:block;margin-top:8px;font-size:14px;font-weight:600;color:var(--ink)}
+.metric-sub{display:block;margin-top:4px;font-size:13px;color:var(--muted);line-height:1.45}
+.platform-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.platform-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:99px;font-size:12.5px;font-weight:580;background:var(--wash);color:var(--text);border:1px solid var(--line)}
+.platform-pill.beta{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.pricing-details{margin-top:20px}
+.pricing-details .pricing-note{margin-top:12px;font-size:13.5px;line-height:1.7}
+.support-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--wash);border:1px solid var(--line);border-radius:16px;padding:26px 30px}
+.support-band h2{font-size:clamp(22px,2.2vw,30px);margin:0 0 6px}
+.support-band p{margin:0;color:var(--muted);max-width:56ch}
+.support-band .actions{margin:0}
+.ipad-card-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(200px,260px);gap:24px;align-items:center}
+.ipad-preview-thumb{border-radius:12px;border:1px solid var(--line);overflow:hidden;background:var(--wash)}
+.ipad-preview-thumb img{display:block;width:100%;height:auto}
+@media(max-width:1024px){.metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:639px){.metrics-grid{grid-template-columns:minmax(0,1fr);gap:12px}.ipad-card-layout{grid-template-columns:minmax(0,1fr)}.support-band{padding:20px}}

@@ -1,37 +1,82 @@
 <section class="hero study-hero">
   <div class="herocopy">
-    <p class="kicker"><span></span>{{t('医学学习工作台','Medical learning workspace')}}</p>
+    <p class="kicker"><span></span>{{t('MedCore 2.0.2 (Build 308) · 四端内容对齐','MedCore 2.0.2 (Build 308) · 4-Platform Aligned')}}</p>
     <h1>{{t('从一道错题，','From a missed question')}}<br><em>{{t('回到教材原文。','back to the textbook.')}}</em></h1>
-    <p class="lead">{{t(*intro)}}</p>
+    <p class="lead">{{t('内置 41 本权威中西医教材全文、43,874 道核定题库与 43,625 条教材证据出处，附带 12 语种全离线医学译库；macOS、Windows、Linux 与 iPad 四端内容完全一致。','41 full medical textbooks, 43,874 verified questions, 43,625 textbook evidence & PDF citations, and a 12-language offline translation pack — identically aligned across macOS, Windows, Linux & iPad.')}}</p>
     <div class="actions">
-      {% if releases %}<a class="button primary" download href="{{download_url(releases[0].name)}}">{{t('下载 Mac 版','Download for Mac')}} <span aria-hidden="true">↓</span></a>{% endif %}
-      <a class="button" href="{{url('download')}}#platforms">{{t('查看其他平台','Other platforms')}} <span aria-hidden="true">→</span></a>
+      {% if releases %}<a class="button primary" data-os-cta download href="{{download_url(releases[0].name)}}">{{t('下载 Mac 通用版','Download for Mac')}} <span aria-hidden="true">↓</span></a>{% endif %}
+      <a class="button" href="{{url('download')}}#platforms">{{t('查看全部平台与 iPad','All platforms & iPad')}} <span aria-hidden="true">→</span></a>
     </div>
-    {% if releases %}<small>MedCore {{releases[0].version}} ({{releases[0].build}}) · macOS {{releases[0].minimum_macos}}+</small>{% endif %}
+    <div class="platform-strip" aria-label="{{t('支持平台','Supported platforms')}}">
+      <a class="platform-pill" href="{{url('download')}}#mac-308">macOS · {{t('Apple 已公证','Notarized')}}</a>
+      <a class="platform-pill" href="{{url('download')}}#windows">Windows · x64 / ARM64</a>
+      <a class="platform-pill" href="{{url('download')}}#linux">Linux · x64 / ARM64</a>
+      <a class="platform-pill beta" href="{{url('download')}}#ipad">iPad · TestFlight</a>
+    </div>
   </div>
   {% set steps=[
-    ('review',t('查看解析','Review the answer'),t('这道肾实质题选错了 E。对照正确选项 D，阅读参考解析。','Answer E was marked incorrect. Compare it with D and read the explanation.')),
-    ('evidence',t('定位教材','Find the passage'),t('打开第六版《人体解剖学》，查看原文页标 99 和定位短句。','Trace the answer to page label 99 in Human Anatomy, 6th edition. The source excerpt is in Chinese.')),
-    ('practice',t('回到练习','Return to practice'),t('回到随堂测验，再做一次这道肾实质题。','Try the renal parenchyma question again in a practice quiz.'))
+    ('review',t('查看解析','Review the answer'),t('对照参考答案与详尽解析，快速识别易错选项。','Compare your answer against the reference key and full rationale.'),'/assets/build235-review-'~lang~'.webp',t('MedCore · 错题解析','MedCore · Answer Review')),
+    ('evidence',t('定位教材','Find the passage'),t('一键跳转至对应教材版次与原文页码，高亮核对依据。','Jump directly to the exact textbook edition and page to verify the source passage.'),'/assets/build235-evidence-'~lang~'.webp',t('MedCore · 教材依据定位','MedCore · Textbook Evidence')),
+    ('practice',t('回到练习','Return to practice'),t('回到章节测验或错题组卷，围绕同一知识点再练一次。','Return to chapter quizzes or targeted mistake drills on the same concept.'),'/assets/build235-practice-'~lang~'.webp',t('MedCore · 题库练习','MedCore · Focused Practice')),
+    ('ipad',t('iPad 分栏','iPad workspace'),t('iPadOS 2.0.2 (308) 完整内置 41 本教材、43,874 题与离线译库，现已提交 TestFlight。','iPadOS 2.0.2 (308) ships with the same 41 textbooks, 43,874 questions & offline pack — now on TestFlight.'),'/assets/ipad-202-preview.webp',t('MedCore iPad · 2.0.2 (308)','MedCore iPad · 2.0.2 (308)'))
   ] %}
   <div class="study-gallery" data-gallery>
     <div class="study-controls" role="group" aria-label="{{t('选择学习步骤','Choose a study step')}}">
-      {% for id,title,caption in steps %}<a href="#study-{{id}}" data-step>{{title}}</a>{% endfor %}
+      {% for id,title,caption,img,tag in steps %}<a href="#study-{{id}}" data-step>{{title}}</a>{% endfor %}
     </div>
     <div class="study-film" data-film tabindex="0" role="region" aria-label="{{t('MedCore 学习过程截图','MedCore study walkthrough')}}">
-      {% for id,title,caption in steps %}
+      {% for id,title,caption,img,tag in steps %}
       <figure id="study-{{id}}" class="study-frame">
-        <a href="/assets/build235-{{id}}-{{lang}}.webp" aria-label="{{t('查看大图','View full-size screenshot')}} · {{title}}">
-          <img src="/assets/build235-{{id}}-{{lang}}.webp" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} alt="{{title}} · {{caption}}">
+        <a href="{{img}}" aria-label="{{t('查看大图','View full-size screenshot')}} · {{title}}">
+          <img src="{{img}}" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} alt="{{title}} · {{caption}}">
         </a>
-        <figcaption><span>{{caption}}</span><small>MedCore · Build 235</small></figcaption>
+        <figcaption><span>{{caption}}</span><small>{{tag}}</small></figcaption>
       </figure>
       {% endfor %}
     </div>
   </div>
 </section>
+
+<section class="band" aria-label="{{t('核心医学内容规模','Core medical library metrics')}}">
+  <div class="metrics-grid">
+    <div class="metric-card">
+      <span class="metric-val">{{t('41 本','41 Books')}}</span>
+      <span class="metric-label">{{t('权威中西医教材全文','Full Medical Textbooks')}}</span>
+      <span class="metric-sub">{{t('保留完整版次与章节目录，离线秒开','Complete editions & chapter trees, offline-first')}}</span>
+    </div>
+    <div class="metric-card">
+      <span class="metric-val">43,874</span>
+      <span class="metric-label">{{t('核定去重题库','Verified Question Bank')}}</span>
+      <span class="metric-sub">{{t('6,696 核心基础题 + 37,178 习题集全覆盖','6,696 signed core + 37,178 workbook questions')}}</span>
+    </div>
+    <div class="metric-card">
+      <span class="metric-val">43,625</span>
+      <span class="metric-label">{{t('教材证据与原页出处','Textbook & PDF Citations')}}</span>
+      <span class="metric-sub">{{t('6,447 条核定教材定位 + 37,178 条习题出处','6,447 reviewed links + 37,178 workbook citations')}}</span>
+    </div>
+    <div class="metric-card">
+      <span class="metric-val">{{t('12 种语言','12 Languages')}}</span>
+      <span class="metric-label">{{t('全离线医学译库','Offline Translation Pack')}}</span>
+      <span class="metric-sub">{{t('1,374,901+ 条离线译文 · 四端逐字节一致','1.37M+ offline entries · byte-identical on 4 OSes')}}</span>
+    </div>
+  </div>
+</section>
+
 <section class="band"><div class="sectionhead"><h2>{{t('学习工具','Study tools')}}</h2><a href="{{url('features')}}">{{t('功能总览','All features')}} →</a></div>{{featurecards()}}</section>
 {% if releases %}{% set current=releases[0] %}
 <section class="band home-release"><div class="sectionhead"><h2>{{t('本版更新','What’s new')}} · {{current.version}} ({{current.build}})</h2><a href="{{url('changelog')}}">{{t('全部更新记录','All release notes')}} →</a></div>
 <p>{{current.en if lang=='en' else current.zh}}</p></section>{% endif %}
 {% include '_pricing.html' %}
+
+<section class="band">
+  <div class="support-band">
+    <div>
+      <h2>{{t('需要安装协助或申请 iPad TestFlight 内测？','Need setup help or an iPad TestFlight invite?')}}</h2>
+      <p>{{t('遇到下载校验、Windows SmartScreen 放行、订单兑换问题，或希望体验 iPad 2.0.2 (308) TestFlight 内测，欢迎随时联系我们。','Reach out anytime for installer verification, Windows SmartScreen guidance, billing support, or iPad 2.0.2 (308) TestFlight access.')}}</p>
+    </div>
+    <div class="actions">
+      <a class="button primary" href="mailto:jueshiqinyin@qq.com?subject=MedCore%202.0.2%20%E5%92%A8%E8%AF%A2%E4%B8%8E%E5%8F%8D%E9%A6%88">{{t('联系支持邮箱','Email Support')}} ↗</a>
+      <a class="button" href="{{url('help')}}">{{t('查看帮助中心','Help Center')}} →</a>
+    </div>
+  </div>
+</section>

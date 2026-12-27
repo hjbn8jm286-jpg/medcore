@@ -52,13 +52,38 @@
         <p>{{t('首次运行安装套件后，从新建的 MedCore 应用菜单入口启动。','Run the kit once, then launch MedCore from the new application menu entry.')}}</p>{{package_link(p,title)}}</details>{% endfor %}
       <details class="fold">
         <summary>{{t('核对安装包','Verify the downloads')}} · SHA-256</summary>
-        {% if os=='windows' %}<p>{{t('此 Windows 安装包尚未进行代码签名。可在 PowerShell 使用 Get-FileHash 核对文件，并保持 SmartScreen 开启。','These Windows installers are unsigned. Use Get-FileHash in PowerShell to check the file and keep SmartScreen enabled.')}}</p>{% endif %}
+        {% if os=='windows' %}<p>{{t('此 Windows 安装包目前尚未购买商业 EV 代码签名证书。下载后请先在 PowerShell 运行 Get-FileHash 核对下方完整 SHA-256；首次运行若弹出 Windows SmartScreen 提示，点击「更多信息」→「仍要运行」即可。','These Windows builds do not yet carry a commercial EV code-signing certificate. Verify the full SHA-256 below in PowerShell using Get-FileHash; if SmartScreen prompts on first launch, choose More info → Run anyway.')}}</p>{% endif %}
         <dl>{% for p in r.packages %}<div><dt>{{p.name}}</dt><dd><code>{{p.sha256}}</code></dd></div>{% endfor %}</dl>
       </details>
     </article>
     {% endfor %}
+    <article class="panel release" id="ipad">
+      <div class="sectionhead"><h3>iPadOS 2.0.2 · {{t('TestFlight 内测','TestFlight Beta')}}</h3><span class="tag">Build 308</span></div>
+      <div class="ipad-card-layout">
+        <div>
+          <p>{{t('与 macOS / Windows / Linux 2.0.2 逐字节一致：完整内置 41 本权威教材全文、43,874 道核定题库、43,625 条证据与出处及 12 语种离线译库，支持 Apple 登录与跨设备同步。Build 308 已上传至 App Store Connect TestFlight。','Byte-for-byte aligned with macOS, Windows, and Linux 2.0.2: all 41 textbooks, 43,874 verified questions, 43,625 citations, and the 12-language offline pack with Sign in with Apple and cloud sync. Build 308 has been uploaded to App Store Connect TestFlight.')}}</p>
+          <dl class="facts">
+            <div><dt>{{t('系统要求','Requires')}}</dt><dd>iPadOS 17.0+</dd></div>
+            <div><dt>{{t('分发通道','Distribution')}}</dt><dd>App Store Connect · TestFlight</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="button primary" href="mailto:jueshiqinyin@qq.com?subject=MedCore%20iPad%202.0.2%20TestFlight%20%E5%86%85%E6%B5%8B%E7%94%B3%E8%AF%B7&body=%E8%AF%B7%E5%A1%AB%E5%86%99%E4%BD%A0%E7%9A%84%20Apple%20ID%20%E9%82%AE%E7%AE%B1%EF%BC%9A">{{t('申请 iPad TestFlight 内测','Request TestFlight Invite')}} ↗</a>
+            <a href="{{url('help')}}">{{t('查看安装说明','Setup FAQ')}} →</a>
+          </div>
+        </div>
+        <a class="ipad-preview-thumb" href="/assets/ipad-202-preview.webp" aria-label="{{t('查看 iPad 2.0.2 界面大图','View full-size iPad 2.0.2 preview')}}">
+          <img loading="lazy" decoding="async" width="960" height="1280" src="/assets/ipad-202-preview.webp" alt="{{t('MedCore iPadOS 2.0.2 (Build 308) 分栏工作台界面','MedCore iPadOS 2.0.2 (Build 308) split-view interface')}}">
+        </a>
+      </div>
+    </article>
     </div>
   </section>
+  <aside class="panel" id="jchat">
+    <div class="sectionhead"><h2>J-Chat</h2><span class="tag">{{t('独立应用 · Mac','Standalone · Mac')}}</span></div>
+    <p>{{t('自配模型，和多位 AI 一起讨论、写作与编程。无需安装 MedCore。','Configure your own models to discuss, write, and code with multiple AIs. Works without installing MedCore.')}}</p>
+    <div class="actions"><a class="button" download href="/downloads/J-Chat-1.7.0-universal.zip">{{t('下载 J-Chat','Download J-Chat')}} ↓</a><a href="/{{lang}}/jchat">{{t('网页版体验与安装说明','Web preview & setup guide')}} →</a></div>
+    <small>1.7.0 · macOS 14+ · Apple silicon / Intel · 2.2 MB</small>
+  </aside>
   {% if releases|length>1 %}
   <details class="fold" id="history"><summary>{{t('Mac 历史版本','Previous Mac releases')}}</summary><div class="stack">{% for r in releases[1:] %}{{mac_release(r)}}{% endfor %}</div></details>
   {% endif %}
