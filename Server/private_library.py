@@ -5,12 +5,15 @@ import os
 import re
 import shutil
 import sqlite3
+import tempfile
 import time
 import uuid
 from contextlib import closing, contextmanager
 from pathlib import Path
 
-from flask import abort, jsonify, request, send_file
+from flask import abort, after_this_request, jsonify, request, send_file
+
+from data_at_rest import MAGIC, decrypt, encrypt, encryption_enabled
 
 
 def volume():
@@ -68,6 +71,28 @@ def retire_library(user):
             raise
         if retired.exists():
             shutil.rmtree(retired)
+
+
+def file_encrypted(path):
+    with Path(path).open("rb") as handle:
+        return handle.read(len(MAGIC)) == MAGIC
+
+
+def plain_size(path):
+    path = Path(path)
+    if not file_encrypted(path):
+        return path.stat().st_size
+    return len(decrypt(path.read_bytes()))
+
+
+def decrypt_to_temp(stored):
+    fd, name = tempfile.mkstemp(prefix="medcore-lib-", suffix=".plain")
+    try:
+        os.write(fd, decrypt(stored))
+    finally:
+        os.close(fd)
+    os.chmod(name, 0o600)
+    return name
 
 
 def valid_uuid(value):
@@ -156,7 +181,16 @@ def register(app, current_account, transaction, limit=None):
                     return "",204
                 if used_bytes(locked_root) + size > quota or shutil.disk_usage(locked_root).free < 64*1024*1024:
                     abort(app.response_class(status=507))
-                temp.replace(path)
+                if encryption_enabled():
+                    sealed = locked_root / f".seal-{uuid.uuid4().hex}"
+                    try:
+                        sealed.write_bytes(encrypt(temp.read_bytes()))
+                        os.chmod(sealed, 0o600)
+                        sealed.replace(path)
+                    finally:
+                        sealed.unlink(missing_ok=True)
+                else:
+                    temp.replace(path)
         finally:
             temp.unlink(missing_ok=True)
         return "",204
@@ -173,8 +207,24 @@ def register(app, current_account, transaction, limit=None):
             path = root / checksum
             if not path.is_file():
                 abort(404)
-        response = send_file(path, mimetype="application/octet-stream", conditional=True, etag=checksum)
+            encrypted = file_encrypted(path)
+        serve = path
+        cleanup = None
+        if encrypted:
+            cleanup = decrypt_to_temp(path.read_bytes())
+            serve = Path(cleanup)
+        allowed = {path.resolve()}
+        if cleanup:
+            allowed.add(Path(cleanup).resolve())
+        if Path(serve).resolve() not in allowed:
+            abort(404)
+        response = send_file(serve, mimetype="application/octet-stream", conditional=True, etag=checksum)
         response.cache_control.no_store = True
+        if cleanup:
+            @after_this_request
+            def _cleanup(resp):
+                Path(cleanup).unlink(missing_ok=True)
+                return resp
         return response
 
     @app.put(prefix+"/entries/<key>")
@@ -214,7 +264,7 @@ def register(app, current_account, transaction, limit=None):
                     abort(422)
                 if not old and db.execute("SELECT count(*) FROM entries").fetchone()[0] >= 10000:
                     abort(413)
-                size = (root/checksum).stat().st_size if checksum else 0
+                size = plain_size(root/checksum) if checksum else 0
                 db.execute("INSERT OR REPLACE INTO entries VALUES(?,?,?,?,?,?,?,?)",
                            (key,name,kind,checksum,size,value,version+1,operation))
                 return jsonify(version=version+1)

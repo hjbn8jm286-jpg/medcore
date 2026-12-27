@@ -50,3 +50,11 @@ class LoginTest(unittest.TestCase):
         self.assertEqual(existing.status_code, 200)
         self.assertEqual(existing.json["userID"], created.json["userID"])
         self.assertEqual([row["id"] for row in accounts()], [created.json["userID"]])
+
+    def test_unauthorized_api_errors_are_json(self):
+        client = account.app.test_client()
+        response = client.get("/v1/auth/methods")
+        self.assertEqual(response.status_code, 401)
+        self.assertEqual(response.mimetype, "application/json")
+        self.assertEqual(response.json["status"], 401)
+        self.assertEqual(response.headers["X-Content-Type-Options"], "nosniff")

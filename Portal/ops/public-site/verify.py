@@ -58,7 +58,7 @@ def main():
             assert f"/{lang}/privacy" in dom.hrefs, path
             assert dom.lang == ("zh-CN" if lang == "zh" else "en") and dom.forms == 0, path
             if path.endswith("/privacy"):
-                assert "mailto:jueshiqinyin@qq.com" in dom.hrefs and "2026-11-26" in data.decode(), path
+                assert "mailto:jueshiqinyin@qq.com" in dom.hrefs and "2026-12-27" in data.decode(), path
         if name.endswith(".woff2"):
             headers = subprocess.check_output(flags + ["-fI",base+path],text=True).lower()
             assert "content-type: font/woff2" in headers, path

@@ -2,6 +2,13 @@
     email {$ACME_EMAIL}
     admin off
 }
+
+http://{$MEDCORE_DOMAIN} {
+    header -Server
+    header -Via
+    redir https://{host}{uri} 308
+}
+
 {$MEDCORE_DOMAIN} {
     tls {
         issuer acme
@@ -15,11 +22,13 @@
         max_size 256MiB
     }
     header {
-        Strict-Transport-Security "max-age=31536000"
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
         X-Content-Type-Options nosniff
         Referrer-Policy no-referrer
         Permissions-Policy "camera=(), microphone=(), geolocation=()"
         X-Frame-Options DENY
+        Cross-Origin-Opener-Policy same-origin
+        Cross-Origin-Resource-Policy same-site
         -Server
         -Via
     }
@@ -39,11 +48,13 @@
 getmedcore.com {
     root * /srv/medcore-public
     header {
-        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
         X-Content-Type-Options nosniff
         Referrer-Policy strict-origin-when-cross-origin
         Permissions-Policy "camera=(), microphone=(), geolocation=()"
         X-Frame-Options DENY
+        Cross-Origin-Opener-Policy same-origin
+        Cross-Origin-Resource-Policy same-origin
         -Server
         -Via
     }

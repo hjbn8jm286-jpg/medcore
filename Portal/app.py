@@ -338,12 +338,14 @@ def create_app():
         r.headers["Content-Security-Policy"] = (
             "default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; form-action 'self' https://appleid.apple.com; base-uri 'none'; object-src 'none'"
         )
+        r.headers["Cross-Origin-Opener-Policy"] = "same-origin"
+        r.headers["Cross-Origin-Resource-Policy"] = "same-origin"
         if request.path.startswith("/auth/") or request.path.endswith(("/admin", "/account")):
             r.headers["X-Robots-Tag"] = "noindex, nofollow"
         if not request.path.startswith(("/assets/", "/downloads/")):
             r.headers["Cache-Control"] = "private, no-store"
         if u.scheme == "https":
-            r.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
+            r.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains; preload"
         return r
 
     download_origin = os.getenv("PORTAL_DOWNLOAD_ORIGIN", "").rstrip("/")
@@ -412,6 +414,7 @@ def create_app():
             "Contact: mailto:jueshiqinyin@qq.com\n"
             "Expires: 2027-12-31T23:59:59.000Z\n"
             "Preferred-Languages: zh, en\n"
+            f"Policy: {origin}/zh/privacy\n"
             f"Canonical: {origin}/.well-known/security.txt\n",
             mimetype="text/plain; charset=utf-8",
         )

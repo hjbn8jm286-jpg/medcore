@@ -1,4 +1,8 @@
 # Imported inside the public website's existing site block; keep its download and legacy policy handlers.
+header {
+    Cross-Origin-Opener-Policy same-origin
+    Cross-Origin-Resource-Policy same-origin
+}
 @portalAssets {
     method HEAD GET
     path /assets/portal-*
@@ -190,6 +194,7 @@ handle @jchatShortcut {
 }
 handle @jchatPage {
     root * /srv/medcore-public/portal-current
+    # Trial users call their own HTTPS model endpoints; connect-src must keep https:.
     header Content-Security-Policy "default-src 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https:; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"
     header Cache-Control "no-store"
     header Referrer-Policy "no-referrer"

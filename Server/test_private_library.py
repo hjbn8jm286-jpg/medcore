@@ -136,4 +136,24 @@ class Library(unittest.TestCase):
                 statuses.append(self.client.put("/v1/private-library/files/" + d, data=b, headers=headers).status_code)
             self.assertIn(429, statuses)
 
+    def test_encrypted_library_roundtrip_and_range(self):
+        self.client = account.app.test_client()
+        with tempfile.TemporaryDirectory() as root, patch.dict(os.environ, MEDCORE_PRIVATE_VOLUME=root, MEDCORE_LIBRARY_TEST_VOLUME="1", MEDCORE_DATA_KEY="44"*32):
+            user, token = self.sign_in("library-encrypt@example.com")
+            headers = self.auth(token)
+            payload = b"encrypted-library-bytes"*20
+            digest = hashlib.sha256(payload).hexdigest()
+            url = "/v1/private-library/files/" + digest
+            self.assertEqual(self.client.put(url, data=payload, headers=headers).status_code, 204)
+            from private_library import folder
+            stored = (folder(user) / digest).read_bytes()
+            self.assertTrue(stored.startswith(b"MCENC1"))
+            self.assertNotEqual(stored, payload)
+            with self.client.get(url, headers=headers) as downloaded:
+                self.assertEqual(downloaded.data, payload)
+            ranged = self.client.get(url, headers=dict(headers, Range="bytes=2-8"))
+            self.assertEqual(ranged.status_code, 206)
+            self.assertEqual(ranged.data, payload[2:9])
+            ranged.close()
+
 del Fixture

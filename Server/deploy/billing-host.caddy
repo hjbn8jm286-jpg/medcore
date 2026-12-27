@@ -1,0 +1,38 @@
+# Optional billing host block. Import only after billing.getmedcore.com already
+# terminates on this Caddy process. Do not add this host to the default API
+# Caddyfile until certificate issuance and Cloudflare SSL mode are confirmed.
+http://billing.getmedcore.com {
+    header -Server
+    header -Via
+    redir https://{host}{uri} 308
+}
+
+billing.getmedcore.com {
+    tls {
+        issuer acme
+    }
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        Permissions-Policy "camera=(), microphone=(), geolocation=()"
+        X-Frame-Options DENY
+        Cross-Origin-Opener-Policy same-origin
+        Cross-Origin-Resource-Policy same-site
+        Content-Security-Policy "default-src 'none'; frame-ancestors 'none'; base-uri 'none'"
+        -Server
+        -Via
+    }
+    handle /healthz {
+        reverse_proxy api:8000
+    }
+    handle /v1/billing/webhook {
+        request_body {
+            max_size 1MB
+        }
+        reverse_proxy api:8000
+    }
+    handle {
+        respond 404
+    }
+}

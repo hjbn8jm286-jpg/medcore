@@ -139,7 +139,12 @@ def register(app, db, transaction, current_account, limit, provider=None, webhoo
         if body.get("plan") in hosted_links:
             status=access(acc["id"])
             if (body["plan"]=="jchat" and status["jchat"]) or (body["plan"]!="jchat" and status["plus"]):abort(409)
-            if body["plan"]=="founder" and status["founderRemaining"]==0:abort(409)
+            if body["plan"]=="founder":
+                try:
+                    with transaction():
+                        founder().reserve(acc["id"], acc["email"])
+                except BillingError:
+                    abort(409)
             return jsonify(checkoutUrl=hosted_links[body["plan"]],purchaseCodeRequired=True)
         if founder_enabled and body["plan"]=="founder":abort(503)
         if not configured or not enabled or os.getenv("MEDCORE_CREEM_PROVIDER_BLOCKED")=="1": abort(503)

@@ -12,6 +12,8 @@ import time
 
 from flask import abort, jsonify, request
 
+from data_at_rest import decrypt, encrypt
+
 ENTITIES = (
     "attempt",
     "mistake",
@@ -189,14 +191,14 @@ def register(app, db, transaction, digest, limit):
             "modifiedAt": row["modified_at"],
             "syncVersion": row["server_version"],
             "isDeleted": bool(row["is_deleted"]),
-            "payload": base64.b64encode(row["payload"]).decode("ascii"),
+            "payload": base64.b64encode(decrypt(row["payload"])).decode("ascii"),
             "revision": row["revision"],
             "clockTrusted": False,
         }
 
     def same_content(stored, incoming):
         return (
-            stored["payload"] == incoming["payload"]
+            decrypt(stored["payload"]) == incoming["payload"]
             and stored["is_deleted"] == incoming["is_deleted"]
             and stored["modified_at"] == incoming["modified_at"]
             and stored["device_id"] == incoming["device_id"]
@@ -211,6 +213,9 @@ def register(app, db, transaction, digest, limit):
             abort(500)
         return current + 1
 
+    def stored_payload(record):
+        return encrypt(record["payload"])
+
     def write_change(account, record, version, seq):
         db().execute(
             """INSERT INTO sync_changes(
@@ -218,7 +223,7 @@ def register(app, db, transaction, digest, limit):
             ) VALUES(?,?,?,?,?,?,?,?,?,?)""",
             (
                 account, seq, record["entity"], record["id"], record["device_id"],
-                record["modified_at"], version, record["is_deleted"], record["payload"], record["revision"],
+                record["modified_at"], version, record["is_deleted"], stored_payload(record), record["revision"],
             ),
         )
 
@@ -244,11 +249,13 @@ def register(app, db, transaction, digest, limit):
             return DEFAULT_ACCOUNT_QUOTA_BYTES
 
     def account_used_bytes(account):
-        return db().execute(
-            "SELECT (SELECT COALESCE(SUM(LENGTH(payload)),0) FROM sync_records WHERE account=?) + "
-            "(SELECT COALESCE(SUM(LENGTH(payload)),0) FROM sync_changes WHERE account=?)",
-            (account, account),
-        ).fetchone()[0]
+        used = 0
+        for table in ("sync_records", "sync_changes"):
+            for (payload,) in db().execute(
+                f"SELECT payload FROM {table} WHERE account=?", (account,)
+            ):
+                used += len(decrypt(payload))
+        return used
 
     def apply_record(account, incoming, budget=None):
         key = (account, incoming["entity"], incoming["id"])
@@ -292,7 +299,7 @@ def register(app, db, transaction, digest, limit):
         if current >= INT64_MAX:
             abort(500)
         if budget is not None:
-            old_len = len(stored["payload"]) if stored else 0
+            old_len = len(decrypt(stored["payload"])) if stored else 0
             new_len = len(incoming["payload"])
             # Each accepted write appends to sync_changes and updates sync_records.
             delta = new_len + (new_len - old_len)
@@ -314,7 +321,7 @@ def register(app, db, transaction, digest, limit):
                 revision=excluded.revision""",
             (
                 account, incoming["entity"], incoming["id"], incoming["device_id"],
-                incoming["modified_at"], version, incoming["is_deleted"], incoming["payload"], incoming["revision"],
+                incoming["modified_at"], version, incoming["is_deleted"], stored_payload(incoming), incoming["revision"],
             ),
         )
         write_change(account, incoming, version, seq)

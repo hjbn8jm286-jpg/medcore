@@ -184,3 +184,23 @@ class PrivateSyncTest(unittest.TestCase):
         self.assertEqual(reply.json["acknowledgments"][0]["id"], fresh["id"])
         self.assertEqual(len(reply.json["competingRecords"]), 1)
         self.assertEqual(reply.json["competingRecords"][0]["id"], original["id"])
+
+    def test_encrypted_payloads_roundtrip_and_legacy_plaintext(self):
+        user, token = self.sign_in("sync-encrypt@example.com")
+        self.register(token)
+        item = record(userID=user, payload="cHJpdmF0ZQ==")
+        self.assertEqual(self.push(user, token, [item]).status_code, 200)
+        with patch.dict(os.environ, {"MEDCORE_DATA_KEY": "33" * 32}):
+            nxt = record(userID=user, id=str(uuid.uuid4()), revision=str(uuid.uuid4()), payload="bmV3LWVuYw==")
+            self.assertEqual(self.push(user, token, [nxt]).status_code, 200)
+            pulled = self.pull(user, token)
+            payloads = {row["id"]: row["payload"] for row in pulled.json["records"]}
+            self.assertEqual(payloads[item["id"]], item["payload"])
+            self.assertEqual(payloads[nxt["id"]], nxt["payload"])
+            with account.app.app_context():
+                stored = account.db().execute(
+                    "SELECT payload FROM sync_records WHERE account=? AND id=?",
+                    (user, nxt["id"]),
+                ).fetchone()[0]
+            self.assertTrue(bytes(stored).startswith(b"MCENC1"))
+            self.assertGreater(len(stored), len(b"new-enc"))

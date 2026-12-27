@@ -15,6 +15,7 @@ from email.message import EmailMessage
 import jwt
 from email_validator import EmailNotValidError, validate_email
 from flask import Flask, abort, g, has_request_context, jsonify, redirect, request
+from werkzeug.exceptions import HTTPException
 from werkzeug.security import check_password_hash, generate_password_hash
 
 app = Flask(__name__)
@@ -497,10 +498,25 @@ from portal_account import register as register_portal_account
 register_portal_account(app, db, current_account, digest, transaction)
 
 
+@app.errorhandler(HTTPException)
+def json_api_error(err):
+    if request.path.startswith("/v1/"):
+        name = (err.name or "error").lower().replace(" ", "_")
+        return jsonify(error=name, status=err.code), err.code
+    return err.get_response()
+
+
 @app.after_request
 def protect_private_responses(response):
     if request.path.startswith(("/v1/auth/", "/v1/account/", "/v1/private-sync/", "/v1/private-library")):
         response.headers["Cache-Control"] = "no-store"
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("X-Frame-Options", "DENY")
+    response.headers.setdefault("Referrer-Policy", "no-referrer")
+    response.headers.setdefault("Cross-Origin-Opener-Policy", "same-origin")
+    response.headers.setdefault("Cross-Origin-Resource-Policy", "same-site")
+    if request.path.startswith("/v1/"):
+        response.headers.setdefault("Content-Security-Policy", "default-src 'none'; frame-ancestors 'none'; base-uri 'none'")
     return response
 
 

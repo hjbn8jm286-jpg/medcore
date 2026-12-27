@@ -127,6 +127,7 @@ class PortalTest(unittest.TestCase):
         self.assertEqual(response.headers["X-Frame-Options"], "DENY")
         self.assertIn("camera=()", response.headers["Permissions-Policy"])
         self.assertIn("includeSubDomains", response.headers["Strict-Transport-Security"])
+        self.assertEqual(response.headers["Cross-Origin-Opener-Policy"], "same-origin")
         self.assertEqual(response.headers["X-Robots-Tag"], "noindex, nofollow")
         self.assertIn("Secure", response.headers["Set-Cookie"])
         self.assertIn("no-store", response.headers["Cache-Control"])
